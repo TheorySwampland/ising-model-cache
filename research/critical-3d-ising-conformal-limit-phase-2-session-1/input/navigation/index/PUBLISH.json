@@ -1,0 +1,12 @@
+{
+  "publish_at": "2026-10-26T23:33:33Z",
+  "source_branch": "dev",
+  "source_commit": "2507fccc6a31240fa6889daba5fb32802ced5e3b",
+  "source_dirty": true,
+  "finding": 6751,
+  "result": 6020,
+  "gap": 731,
+  "relation": 7299,
+  "graph_sha256": "8842ce1a038f84112cf05c4d18aea9e0be4918cd36f853b1046a04aef58cc207",
+  "command": "uv run navigation/dev/generic/script/build.py --config navigation/dev/config/ising.yaml"
+}
