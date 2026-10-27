@@ -17,6 +17,7 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Retained flow](work/retained-flow.md) | Nested exact records give a martingale source budget and full-spin tilted-law reconstruction with fourth-order entropy error independent of the number of levels |
 | [Separator flow](work/separator-flow.md) | Retained separator spins give exact local posterior factors, local backward kernels and a finite-range retained law; smooth-source reconstruction is controlled uniformly over all feasible records |
 | [Separator observables](work/separator-observables.md) | Sparse separator fields vanish in the original law; one interior magnetization per block approximates field moments and source tilts while preserving positive-source inequalities |
+| [Separator response](work/separator-response.md) | Uniform smooth-source conditional channels, Fisher information and entropy-budget estimates quantify the extra information carried by separators after block magnetizations |
 | [Source growth](work/source-growth.md) | Arbitrary-source pressure domination, pressure normalization, compactness, and the plus-boundary interface |
 | [Boundary pressure](work/boundary-pressure.md) | Scalar block-sum entropy bridge, actual surface-order bound, and finite-field screening |
 | [Boundary entropy response](work/boundary-entropy-response.md) | Actual o(R^2) entropy improvement, hard-event free-energy cancellation, positive-source response, and a precise annular FK criterion |
@@ -25,6 +26,7 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Correlation scale](work/correlation-scale.md) | Direct reflected-current deduction of logarithmic bubble growth and positive logarithmic density of substantial correlation scales, without an exponent assumption |
 | [Current pressure](work/current-pressure.md) | Dimension-three marginal current intersections exclude bounded P(h)/h^(4/3); a non-Gaussian fixed-power limit must have 1/2<Delta<3/4 |
 | [Pressure length](work/pressure-length.md) | Actual pressure-scale variance and fourth-cumulant lower bounds in terms of the running magnetic amplitude; their decay does not prove noncollapse |
+| [Pressure adaptive scale](work/pressure-adaptive-scale.md) | Finite-window quantitative current mixing forces an iterated-logarithmic lower growth of the running magnetic amplitude; variance normalization separately gives nonzero tangents with separated covariance |
 | [Annular screening](work/annular-screening.md) | Exact full-shell entropy contraction, nested-shell product and wired-arm contraction in terms of the actual annular free energy |
 | [Pressure scaling](work/pressure-scaling.md) | Conditional pure-power and non-Gaussian criteria, quantitative fourth cumulant, and normalization drift |
 | [Pressure entropy criterion](work/pressure-entropy-criterion.md) | Bounded scalar entropy prevents pressure-tangent collapse; two scalar hypotheses imply non-Gaussian pure-power tangents |
@@ -32,7 +34,9 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Magnetic scale](work/magnetic-scale.md) | Positive logarithmic density of usable pressure scales, homogeneous magnetic resolvent, and vanishing of its explicit diagonal contribution at continuum pressure scale |
 | [Collective response](work/collective-response.md) | Exact conditional covariance budget carries finite-source and homogeneous magnetic response; the former has an O(a^(1/2)) predictor error, with the signed comparison explicitly adopted |
 | [Local pressure response](work/local-pressure-response.md) | Field-dependent surface error controls local pressure and magnetization; a quantitative reverse comparison localizes homogeneous covariance response in expanding source boxes |
+| [Bond response](work/bond-response.md) | Microscopic gradient response separates an O(P) explicit term from a necessary collective term; exact weakened-interface budgets give a new conditional noncollapse criterion |
 | [Conditional nonlinearity](work/conditional-nonlinearity.md) | Public GHS gives a positive pinned third-cumulant budget that exactly detects continuum non-Gaussianity; a positive lower bound remains open |
+| [Pin response density](work/pin-response-density.md) | One-pin responses have bounded smooth partially smeared continuum densities; sparse separator pins carry vanishing nonlinear budget, and positive-test response needs only ordinary GHS |
 | [Pressure covariance](work/pressure-covariance.md) | Conditional susceptibility powers, quantitative contact removal, covariance comparability, bounded insertions, and gapless spectral estimates |
 | [Pressure endpoint](work/pressure-endpoint.md) | Corrected OS growth on all multi-variable tests and strict exclusion of p<=6/5 for a nonzero tangent with a global Lp source bound, using the named reconstruction and massless rigidity theorems |
 | [Pressure dilation](work/pressure-dilation.md) | Three unproved full-mesh Gaussian-variance limits imply pressure regular variation, exact unique covariance and non-Gaussian tangents; amplitude and higher-law uniqueness remain separate |
