@@ -2,7 +2,7 @@
 
 日期：2026-10-27（Asia/Shanghai）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成两个自然研究批次：真实铁磁 Ising 的比较定理和全阶推论，以及有限强度 transfer 的实际模型反例和原格点 Poisson 源尺度恒等式。一项明确的 Phase 1 有限分支缺口已有完整推导；宏观非高斯下界、指定纯幂归一化、全序列极限和完整 Möbius 协变仍未证明。
+**原题仍开放。** 本单元已完成三个自然研究批次。最新一批把非负包络下的协方差比较提升为完整 signed Loewner 序，给出保留真实残项的全观察强度 transfer 预算，并将原 Poisson 源的尺度漂移和 quadrupole 响应写成两个明确的正缺陷测度问题。另有实际 tetrahedral quartet 的全偶数阶 signed Hessian 推论。宏观非高斯下界、指定纯幂归一化、全序列极限和完整 Möbius 协变仍未证明。
 
 ## 起点
 
@@ -10,7 +10,7 @@
 
 完整目标仍是 `input/problem.md` 的联合命题：指定临界自由 Gibbs 态、某个固定 \(\Delta_\sigma\in(1/2,1)\) 和常数 \(c>0\)、全部实格距的 \(\mathcal S'\) 分布收敛、全部 Schwartz 混合矩、非高斯性、完整标量 OS 性质、分离点光滑关联及包含 SCT 的 Möbius 协变。当前结果没有改变模型或这些量词。
 
-团队分别推进条件边界比较、signed 源 Hessian 和共形/尺度机制，并继续追踪新比较定理的有限强度应用。依照入口的探索优先要求，没有再组织独立复核轮次。新稿保留完整推导和适用范围，状态为作者层面证明，尚待另行复核；未声称文献优先权。第一批已发布为 `fa18be4b6ee7096073d967495a6c09f69abc4eb5`。发布保留了并行新增的 session-2，全部写入只限本单元。
+团队分别推进条件边界比较、signed 源 Hessian 和共形/尺度机制，并继续追踪新比较定理的有限强度应用。依照入口的探索优先要求，没有再组织独立复核轮次。新稿保留完整推导和适用范围，状态为作者层面证明，尚待另行复核；未声称文献优先权。前两批已发布为 `fa18be4b6ee7096073d967495a6c09f69abc4eb5` 和 `040c1bb4da2e5085d836131ab23f3c59710d6625`。本次继续时完整重读入口，远端起点为后一提交；发布前发现 session-2 新增提交 `b3219edd59dd20d99f217498b63801de0d3044fd`，其改动全部保留。本单元全部写入仍限于 session-1。
 
 ## 已完成的有限模型结果
 
@@ -162,19 +162,170 @@ t^2E\bigl[|\nabla_HX_a|^2e^{tX_a}\bigr]
 
 该量为一个有限的共形必要检验。即使证明其消失，仍不能省略完整高阶球面 Ward 层次。
 
+## 第三批：signed 比较与实际响应预算
+
+### 完整外场包络矩阵序
+
+完整推导：[normalization-02.md](../work/normalization-02.md)，(G7)–(G18)。
+
+对任意有限 pairwise Ising 铁磁图、任意实外场 \(g\) 与 \(H\geq|g|\)，现在证明
+
+\[
+\boxed{\operatorname{Cov}_H\preceq\operatorname{Cov}_g.}
+\]
+
+这里是允许任意实 signed 线性测试源的完整 Loewner 序。证明在真实零场铁磁图上加入两个自由辅助自旋 \(a,b\)，并对线性源作精确条件投影 \(RZ=Z-E(Z\mid a,b)\)。两个 binary 端点的 odd 条件均值仍为线性源，因此固定对第四形式的 PSD 可以直接用于 \(RZ\)。若 \(r=Eab\)，有
+
+\[
+\operatorname{Cov}_g(Z,W)-\operatorname{Cov}_H(Z,W)
+=\frac{2}{1-r^2}[-\kappa_4(RZ,RW,a,b)].
+\]
+
+所有 tilted mean 项均在投影中支付。一个辅助自旋还给正场下的精确耗散式
+
+\[
+-\kappa_{3,h}(Z,W,\sigma_i)
+=D^{i\tau}(Z-E_hZ\,\tau,\;W-E_hW\,\tau),
+\qquad h\geq0.
+\]
+
+于是正场逐坐标增加时，任意 signed 源的协方差矩阵均下降；两端条件协方差的 \(\sigma_a\sigma_b\) 系数为负半定矩阵。自由穷竭与确定性 \(\ell^1\) 截断把结果传入指定临界自由态中的实际 summable 倾斜。该结果不比较任意混号外场与零场的 Loewner 序，也不改变已找到的 posterior energy-channel 反例。
+
+### 实际 tetrahedral quartet 的全部偶数阶
+
+同稿 §7 对原立方格上的
+
+\[
+T_R=\{(R,R,R),(R,-R,-R),(-R,R,-R),(-R,-R,R)\}
+\]
+
+使用其实际 exchangeable marginal，证明等权 \(H=\sum_{i\in T_R}\sigma_i\) 与任意 **支持在该 quartet 上** 的 signed \(Z\) 满足
+
+\[
+(-1)^{n-1}\kappa_{2n}(Z,Z,H,\ldots,H)
+\geq\frac{r_n}{2}[-\kappa_4(Z,Z,H,H)]
+\geq r_n EZ^2,\qquad n\geq2.
+\]
+
+这是在 Phase 1 六阶结果上的全阶延伸。完整证明把 radial 与 transverse sector 的虚场协方差写成具有非负系数的有理函数；四站点 marginal 没有被假定为 pairwise Ising。一般 exterior signed \(Z\) 仍未覆盖，正实场单调性也未被当作 squared-strength complete monotonicity。
+
+### 全观察强度的残余条件方差预算
+
+完整推导：[retained-response-02.md](../work/retained-response-02.md)。
+
+保留真实 spin record \(\mathscr R\)，令
+
+\[
+P=E(X\mid\mathscr R),\quad V_R=\operatorname{Var}(X\mid\mathscr R),
+\quad C=EX^2,\quad \alpha=EP^2/C,\quad\epsilon=1-\alpha.
+\]
+
+对两个独立副本 retained overlap 的任意共同 Markov 观察 \(Y\)，原与 predictor 的归一化 even response 有精确式
+
+\[
+m_Y-1=\alpha(m_{*,Y}-1)+e_Y,
+\qquad e_Y=E(V_R/C\mid Y)-\epsilon.
+\]
+
+若确定性 \(L_R\leq V_R\leq K_R\)，则
+
+\[
+\boxed{Ee_Y^2
+\leq\frac{(EV_R-L_R)(K_R-EV_R)}{C^2}
+\leq\frac{(K_R-L_R)^2}{4C^2}.}
+\]
+
+上端可取已知 DSS free-complement variance；本单元外场包络比较使下端可取实际 all-plus pins 下的 discarded variance。允许任意数量的附着端点和非线性 predictor。恒定条件方差给精确 transfer，即使其均值很大。
+
+在原 Gaussian overlap 观察中，同一预算还控制整个强度轴上 first-response kernel 的平方积分和 residual martingale 的最大值；second-response kernel 有保留实际 posterior covariance 的矩阵夹界。嵌套消元按最终真实 \(V_R\) 一次计费，未丢弃各层残项的交叉相关。
+
+与 Phase 1 已支付的原临界 cubic grid ceiling 合成后，得到新的实际模型结果：对方差归一化的正紧支源和 \(r(L)\leq L^{2/3-\eta}\)，任意固定 \(0<\eta<2/3\)，全部 Gaussian 强度下的 even-response \(L^2\) 误差为 \(O(L^{-2\eta})\)，整个强度轴的 first-kernel 平方积分误差为 \(O(L^{-4\eta})\)。该应用明确保留原网格 marginal 与非线性 predictor；旧 susceptibility 界和 conditional-variance ceiling 均按来源署名，没有重复计作新结果。方差归一化用于比较定理，未替换原题要求的纯幂归一化。
+
+同稿 §9 只读衔接了并行 session-2 在 `b3219edd59dd20d99f217498b63801de0d3044fd` 的 block-record 结果：若实际记录的条件预测误差满足 \(\|X-E(X\mid\mathscr R)\|_4\leq h\)，共同记录观察的 even-response \(L^2\) 误差至多 \(h^2/C\)，全强度 first-kernel 平方积分至多 \(h^4/C^2\)。该衔接保留实际方差 \(C\)；一般 microscopic overlap 不是 block magnetization record 的函数，因此没有替换观察。session-2 的 plus-boundary/free scalar entropy 与空间谱尾缺口仍然开放。
+
+## 第三批：正缺陷测度与尺度选择
+
+### 有限强度的原尺度方程
+
+完整推导：[scale-pressure-02.md](../work/scale-pressure-02.md)。令
+
+\[
+\mathscr H_a(q,t)=\tfrac12t^2EX_a(q)^2-\log Ee^{tX_a(q)},
+\quad
+K_t(x,y)=\operatorname{Cov}_0(\sigma_x,\sigma_y)
+-\operatorname{Cov}_{tX_a}(\sigma_x,\sigma_y).
+\]
+
+\(K_t\) 同时逐项非负及 PSD。以 \(w_xw_yK_t(x,y)\) 归一化成真实正 pair law \(\Pi_{a,q,t}\)，取球面方向平均
+\(\eta_a=E_\Pi(u_x\cdot u_y)\)。完整 signed 比较支付
+
+\[
+0\leq\eta_a\leq1,\qquad
+(\Delta_H+\lambda t\partial_t)\mathscr H_a
+=s^2\eta_a t^2\partial_t^2\mathscr H_a.
+\]
+
+Lee–Yang 给 \(\vartheta=t\mathscr H_{tt}/\mathscr H_t\in[1,3]\)。在原中心、原实格距 \(a=e^{-\ell}\) 上，得到
+
+\[
+\mathscr H_{\ell\ell}-3\mathscr H_\ell
+=t\mathscr H_t(s^2\eta_a\vartheta-\lambda)
++O(e^{-\gamma/a}).
+\]
+
+未知 signed 量现在精确为原 pair angle 相对
+\(\eta_* =\Delta/(s\vartheta)\) 的偏差。单 bump 前提下的未来指数核 resolvent 把 \(\mathscr H_\ell\) 写成该偏差的实际尺度积分；一侧符号或绝对可积性足以给单源 pressure-deficit 收敛。这些角度估计本身尚未获得，且 variance 的收敛仍须另付。
+
+四阶时令 \(\mathcal K_a=-\kappa_4(X_a,X_a,X_a,X_a)>0\)，其正四点缺陷测度的 pair angle 为 \(\eta_0\)。精确式为
+
+\[
+\mathcal K''-3\mathcal K'
+=12s^2\mathcal K\left(\eta_0-\frac{\Delta}{3s}\right)
++O(e^{-\gamma/a}).
+\]
+
+对角项下界 \(\mathcal K_a\geq c_1a^{4s-3}\) 支付相对误差，仍不足以给非高斯正 floor。在单 bump 界下，该式证明：\(\eta_0\) 不可能在整个尾部严格低于 \(\Delta/(3s)\)；如果它在整个尾部严格高于这个值，则 \(\mathcal K_a\) 按明确正幂趋零，该正源接近自身 matched Gaussian。没有声称真实临界角度满足后一个假设。
+
+### Quadrupole 的正角向测度
+
+完整推导：[symmetry-02.md](../work/symmetry-02.md)。另一个真实 pair law 使用
+\(w_xw_y\int_0^tK_u(x,y)du\)，其边际记为 \(\nu_t\)。两种 pair law 的归一化不同。令
+\(\mathcal D=\mathscr H/t^2\)、\(d=V-m/t\)、\(\Gamma_t=\operatorname{Cov}_t(\nabla_HX)\)，有限 mesh 有
+
+\[
+\nabla_H\mathcal D=sd\,\nu_t(u),
+\qquad
+\nabla_H^2\mathcal D
+=\Gamma_0-\Gamma_t-sd[I-(s+1)\nu_t(uu^T)].
+\]
+
+这给含完整尺度漂移的 Riccati 型矩阵下界及全强度 \(|\nabla_H\log\mathcal D|\leq4s\)，均不需要极限或未知临界幂律。
+
+只有在另给纯幂/Riesz 与所需矩极限后，才得到
+
+\[
+\mathcal A(t)=s(s+1)d(t)\nu_t(Q),\qquad
+-\lambda\min\{d,L/3\}\leq\mathcal A(t)
+\leq\lambda\min\{d/3,L\},\quad L=m/t.
+\]
+
+特别是 \(-\lambda Kt^2/6\leq\mathcal A(t)\leq\lambda Kt^2/18\)。这是同一非高斯缺陷对共形各向异性的定量控制；\(\nu_t(Q)=0\) 仍是尚未支付的 signed cancellation，不能由区间界推得。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-* 两端分支：普遍系数一有限强度比较已被实际有限模型反例排除。继续走这条路线须保留生成能量项与主响应的真实交叉项，或证明较大常数、源依赖余项或特殊临界几何的估计。一般三维 exterior 还有更多连接端点，不能直接套用两端消元。
-* Signed Hessian：四个不同基源站点开始出现 \(E[Z^2\sigma_1\sigma_2\sigma_3\sigma_4]\) 的 exterior parity 项。三对第四阶正半定形式的共同平方完成尚未控制此项，宏观支持仍未覆盖。
-* 归一化：即使扩大 raw Hessian 符号范围，实际尺度流的方差补偿与有符号尾积分仍须另行证明。尚未选出指数、固定振幅或唯一的非高斯尺度极限。
-* 共形/尺度路线：优先研究精确 Poisson 权下的正背景 quadrupole 磁化或其原 current 表示，以及尺度平衡中 \((\partial_\ell^2-3\partial_\ell)F\) 的真正控制。能量迹的正性和解析小余项已支付；再次估计这些量不能代替有符号角向响应或尺度尾。
+* Retained response：在原临界 grid regime，discarded even-source contribution 已有全观察强度的小预算。下一项是同一实际输出 law 下 retained 非线性 predictor 的 even response，需达到 (RB31) 对信号量 \(A\) 的依赖，并仍需正 \(A\) floor。再次估计已小的 conditional variance 不能支付 surviving predictor。
+* Signed Hessian：正实场已有完整 signed 矩阵单调性，实际 tetrahedral quartet 的 quartet-supported 方向已有全阶结果。四个基源站点而 signed 方向遍及一般 exterior 时的 parity 项仍未控制；一般宏观源的全阶 alternating Hessian 仍开放。
+* 归一化：优先估计真实 \(\Pi_{a,t}\) 中 \(\eta_a-\Delta/(s\vartheta_a)\) 的一侧符号或尺度尾积分，或者四阶 \(\eta_0-\Delta/(3s)\)。它们已通过精确原尺度方程与幅度连接，当前正性只给区间。仍未选出指数、固定振幅或唯一尺度 law。
+* 共形：在真实 integrated-deficit measure 中控制 \(\nu_t(Q)\)，并在有限 mesh 保留其第一矩所代表的尺度漂移。局部第二梯度检验即使关闭，完整高阶 spherical Ward 层次仍需证明。现有矩阵界没有把角向矩强制成圆球矩。
 
 ## 失败尝试与接续方式
 
 本批还探索了一般 \(G^{-1}\) 非对角符号及一腿 amputated 四点 cone。有限图计算没有找到反例，也没有产生新符号证明；不据此改善任何宏观结论。原有至多五个总自旋、平行路径和受限局部 DLR 结论保持各自范围。高阶接触残余路线的既有全 \(L^p\) 界也未在本批升级为所需的真实 tilted-pressure 控制。
+
+第三批还停止了两个容易丢项的尝试：把 real-field Loewner 单调性反复微分以直接推出全部 alternating Hessian，和把嵌套消元各层的数值平方预算当作实际 response 的正交平方和。前者没有付高阶符号，后者会丢掉真实交叉相关；稿件保留了分别有效的有限强度积分与最终条件方差预算。
 
 接续时先完整重读 `ENTRY.md`，再读本状态文件及相关新稿，按实际需要回到固定 Phase 1 原文。不必重演已完成且未变化的检查。下一批优先推进上面列出的实际源/实际概率律估计，并保留自然批次之间新增的并行 unit 内容。
