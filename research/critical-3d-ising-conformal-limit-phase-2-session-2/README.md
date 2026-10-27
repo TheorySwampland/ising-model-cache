@@ -1,0 +1,22 @@
+# Critical 3D Ising conformal limit — Phase 2, session 2
+
+The task and authority are in [ENTRY.md](ENTRY.md); the exact mathematical proposition is in [input/problem.md](input/problem.md). The frozen inputs are read only.
+
+Start with [current research status](output/status.md). The full proposition remains open in this research record.
+
+## Current work
+
+| Note | Main purpose |
+|---|---|
+| [Bałaban transfer](work/balaban-transfer.md) | Explain which constructive-RG ideas led to actual Ising estimates and which closures remain missing |
+| [Conditional fluctuation](work/conditional-fluctuation.md) | Exact dimer fiber, obstruction to uniform fiber mass, averaged fluctuation control, and mesoscopic replacement |
+| [Conditional locality](work/conditional-locality.md) | Exact Fourier-modulus formulation, nonlinear conditional predictor, and the limit of covariance-only bounds |
+| [Source growth](work/source-growth.md) | Arbitrary-source pressure domination, pressure normalization, compactness, and the plus-boundary interface |
+| [Boundary pressure](work/boundary-pressure.md) | Scalar block-sum entropy bridge, actual surface-order bound, and finite-field screening |
+| [Pressure scaling](work/pressure-scaling.md) | Conditional pure-power and non-Gaussian criteria, quantitative fourth cumulant, and normalization drift |
+| [Pressure entropy criterion](work/pressure-entropy-criterion.md) | Bounded scalar entropy prevents pressure-tangent collapse; two scalar hypotheses imply non-Gaussian pure-power tangents |
+| [Pressure tangent](work/pressure-tangent.md) | Actual-model finite mirrors, continuous stationarity, moment determinacy, and full polynomial spectral wedges |
+| [Reflection route](work/reflection-route.md) | Direct two-mirror lemma and a smaller-premise conditional all-order rotation theorem |
+| [Pressure rotation bridge](work/pressure-rotation-bridge.md) | Exact one-bump reduction and actual tangent rotations, adopting the named frozen covariance and hierarchy statements |
+
+Written proofs distinguish original-model conclusions from conditional analytic statements. No Lean formalization or independent review is asserted.
