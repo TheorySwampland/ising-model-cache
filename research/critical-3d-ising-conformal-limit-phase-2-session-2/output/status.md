@@ -1,8 +1,8 @@
 # Research status — Phase 2, session 2
 
-Updated: 2026-10-27 (UTC). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
+Updated: 2026-10-27 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: this batch starts from published main f307c1393ebfc9eb2462b236aa8788f599befbc0 and preserves the concurrent session-1 additions at c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9. The new public Ding--Song--Sun input upgrades ordinary separator fibers to an all-record, all-strength source class, including arbitrary terminal retained weights. A positive nested linear source on separator planes transfers actual connected responses, while the exact retained influence matrix is proved noncontracting. Hierarchical finite-box gluing pays the entire explicit gradient pressure cost; this conclusion overlaps the concurrently published reflected-cut construction and is credited below. Actual weak-coupling and small-field estimates further confine the remaining pressure deficit to a finite covariance-weighted far-current region. Its upper bound is still unproved. The necessary original-target range 1/2<Delta_sigma<3/4 is unchanged, and the complete proposition remains open.
+Continuation checkpoint: this batch starts from published main 6dac6b3e2dbe314e1fee6ca8ca0a2b71496d0434 and preserves the concurrent session-1 additions at 938e0e7dfd1dc2bce65dcb9296a7456289573e51. The uniform ordinary-fiber bound now gives local analytic source counterterms of every fixed order and a record-standardized scalar Gaussian innovation. Quadratic plane-offset averaging transfers the complete nonlinear source budget in both directions on an explicit window, retaining named signed-comparison and Binder-growth premises. Whole-interface summation pays full pressure-length layers along every child boundary, leaving a finite current integral with homogeneous bulk insertions. A direct public Fourier-square argument gives an odd-surface Gaussian bound; with the separately adopted PSD magnetic split, it pays a specified low-mode pressure contribution at the target scale. The weak-coupling constant mode, the higher tangential modes and the bulk-current survival bound remain unclosed. The necessary original-target range 1/2<Delta_sigma<3/4 is unchanged, and the complete proposition remains open.
 
 ## 1. Exact target and present verdict
 
@@ -40,6 +40,10 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 * Interface-allocation.md applies the previous public reflected-square derivative estimate to entire finite gluing components and sums their interface areas over dyadic scales. Its positive explicit/collective decomposition retains the already named signed inverse-covariance adoption; the scalar gradient bound and the direct total-cost estimates in interface-survival.md do not need that adoption.
 * Concurrent session 1's magnetic-interface-01.md at c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9 was read in full during integration. RC1--RC2 and RC18--RC26 give the overlapping finite-cut/dyadic pressure result, while RC38--RC42 apply this unit's previous public switching and near-insertion estimates. The present notes credit that overlap and add the finite collective-production window, the DSS weak-interface estimate, and a paid restriction to the covariance-weighted middle region. Its stronger signed odd-sector resolvent is not needed for these public scalar bounds.
 * Concurrent normalization-07.md at that same commit was read in full. Its positive convolution envelope, source gauges and whole-strength pressure-deficit comparison are credited inputs to retained-interaction-response.md, Section 10. The new plane-preserving translation argument gives a one-sided relative nonlinear budget, explicitly adopting the inherited fourth-root, fractional and pressure-sublevel gauge theorems. It does not derive those theorems from DSS. The outcome and setup of concurrent retained-response-07.md were also consulted: that distinct quadratic noisy-channel theorem keeps the true conditional predictor and is not transferred to the linear plane source.
+* Fiber-counterterm.md derives its complex zero-free disk, local cumulant remainder, normalized reconstruction and conditional scalar CLT from the public uniform-fiber bound, finite energy and elementary complex analysis. Its counterterm approximation does not assume field tightness, a terminal-record entropy bound, or the signed covariance adoption. Exact nested coefficient identities are recorded; iterative closure of a truncated critical interaction is not inferred.
+* Plane-defect-transfer.md explicitly adopts normalization-04.md's N11 signed positive-field covariance comparison for its signed Jensen direction. Its asymptotic scale and ordinary-pin conclusions also adopt the actual Binder-growth and influence inputs with the frozen-Gaussian provenance specified in normalization-07.md and magnetic-localization-04.md at c0d38e2. These are not supplied by public DSS. The whole-strength pressure result implies the fractional and fourth-defect comparisons without a separate fractional Minkowski premise.
+* Concurrent session-1 magnetic-interface-02.md and interface-boundary-01.md at 938e0e7 were read in full by the corresponding research contributors; retained-response-08.md, especially its relevant Sections 7--8, was read for comparison. The field/scale probability and magnetization-square clock, the even-sector boundary feedback threshold, and the whole-strength nonlinear-predictor transfer are credited in the respective new notes. Their overlapping conclusions are preserved. No statement about an uninspected concurrent symmetry result is used.
+* Interface-depth.md uses finite differentiation, GKS/GHS, original homogeneous infrared control and positive summation. Its scalar weak-band payment also has a finite-rectangle GHS proof, independently recorded in the concurrent TF41; the stronger earlier half-boundary inequality retains its DSS proof. Surface-mode-response.md's odd-source Gaussian theorem is a direct finite Fourier-square calculation. Only its positive mode allocation and collective split adopt the named signed inverse-covariance decomposition. The odd estimate does not prove the concurrent even-sector spectral hypothesis.
 * Other research units, root instructions, and frozen inputs are not modified. Publications preserve any concurrent main-branch work using the current tree and an expected-head update.
 
 ## 3. Results for the original model
@@ -106,6 +110,12 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 | Complete finite-interface gradient and explicit pressure cost | Public switching pays O(log ell) per active edge on each finite component; the adopted positive inverse split gives A_L <= CP log(2+L)/L, overlapping the credited concurrent reflected-cut result | [IA8--IA23](../work/interface-allocation.md) |
 | Actual finite collective-production window | With the same adopted positive split, a pressure fraction is generated between lengths comparable to u=sqrt(P)/h and u^2; no identification with the pressure length | [IA26--IA31](../work/interface-allocation.md) |
 | Weak coupling and small fields have summable actual costs | DSS pays the whole s<=kappa/ell portion by C kappa P; P(t)<=ell^(-3) costs O(L^(-3)); the remaining deficit is a finite weighted far-current integral | [IS9--IS25](../work/interface-survival.md) |
+| Uniform analytic local source counterterm | Every separator record has an explicit complex zero-free disk and order-N log-partition error C_N A^(N+1) v q^(N-1); reconstruction with the true source-dependent kernel has symmetric KL at most the square of that error under any terminal weight | [FC9--FC23](../work/fiber-counterterm.md) |
+| Conditional Gaussian scalar innovation | Finite energy and the uniform conditional source norm give a variance-relative cumulant bound; at ell~a^theta, theta>2/5, the record-standardized residual is uniformly asymptotically normal and independent of retained observables | [FC24--FC30](../work/fiber-counterterm.md) |
+| Two-sided whole-strength plane-source transfer | Under the named signed comparison and Binder-growth inputs, pressure deficits, fourth and Mellin budgets, Lee--Yang root probability and actual pin response transfer with paid relative errors at m~R^(7/24)/sqrt(log R) | [PD25--PD49](../work/plane-defect-transfer.md) |
+| Whole-boundary depth and finite bulk-current reduction | All insertion layers of thickness max(P(t)^(-1/3),eta sqrt(P(t))/t) cost C[P(h)^(2/3)/L+eta P(h)]; a moving upper cutoff and terminal-field window leave an actual finite bulk integral | [ID12--ID24](../work/interface-depth.md) |
+| Public odd-surface Gaussian domination | Any pair of identical finite half measures joined by matching bridges J has log E exp(f dot eta)<=norm(f)^2/(2J), for eta equal to the difference of the face spins; conditioning on pair averages is outside this theorem | [SMR1--SMR7](../work/surface-mode-response.md) |
+| Paid low-mode pressure budget with explicit remainder | With the adopted PSD magnetic split, an s-dependent low-mode projection costs C/(L R^2), hence C P(h)^(2/3)/L at R=P(h)^(-1/3); the excluded weak constant mode has a stated logarithmic cost and the positive higher-mode budget remains | [SMR17--SMR25](../work/surface-mode-response.md) |
 
 The three central formulas are
 
@@ -1655,30 +1665,277 @@ After normalizing each source by its own variance, the plane-flow error and the 
 
 At R=a^(-1), ell=am comparable to a^theta and theta>1/3, the lower-factor loss tends to zero without a Binder-growth premise or division by a small fourth defect. This guarantees relative retention from below of the original nonlinear budget; it allows the plane source to carry a larger one. No two-sided source comparison, differentiated covariance-deficit bound or pin-budget transfer follows from it. A possibly vanishing original defect is not made nonzero. The detailed translation-preserving cover and scope are RI48--RI55 in [retained-interaction-response.md](../work/retained-interaction-response.md).
 
+### 4.38 Uniform local source counterterms and a conditional innovation
+
+Let X_a(f)=b_a sum_x f(ax) sigma_x, ell=am, and keep only the separator spins S_m. For each ordinary interior I, center its source conditionally and call it Y_I. The public all-record sub-Gaussian bound gives E_s exp(tY_I)<=exp(D_I t^2/2), with D_I<=Cm^2 sum_(x in I) w_x^2. On the weighted source ball ||f||_H<=A, set v=b_a^2 a^(-3)m^2 and q_0=b_a m^(5/2). Then sum_I D_I<=CA^2v and max_I sqrt(D_I)<=CAq_0.
+
+An elementary consequence of the real sub-Gaussian inequality is a complex zero-free disk: the centered MGF stays within one half of 1 when |z|sqrt(D_I) is small. Its analytic logarithm K_I obeys |K_I(z)|<=CD_I|z|^2 there, and Cauchy's inequality bounds every fixed cumulant coefficient. Let Gamma_m(tf;s) be the exact conditional log MGF and let C_(m,N) retain its conditional mean plus its cumulants through degree N. Then
+
+\[
+\boxed{
+\left|\Gamma_m(tf;s)-\mathcal C_{m,N}(tf;s)\right|
+\le C_N |t|^{N+1}A^{N+1}v q_0^{N-1},
+\qquad |t|Aq_0\le c.
+}
+\tag{S126}
+\]
+
+Every coefficient is an actual finite-interior conditional cumulant, local in the adjacent separator record. No ferromagnetic sign is assigned to the nonlinear polynomial. In particular C_(m,2)(f;s)=M_m(f;s)+V_m(f;s)/2 with the exact conditional mean and variance.
+
+For any nonnegative integrable terminal weight F measurable on S_M with m dividing M, let mu^F be the original law reweighted by F. Use exp(C_(m,N)) as the approximate retained source and the true source-dependent product kernel K_f^m to reconstruct the spins. If delta_N bounds the remainder at t=1, the two reconstructed laws share the same conditional kernel, and a bounded log-density interpolation proves
+
+\[
+\left|\log E_{\mu^F}e^{X_a(f)}-\log Z_N^F\right|\le\delta_N,
+\qquad
+D(\mu_f^F\Vert\widetilde\mu_{f,N}^F)
++D(\widetilde\mu_{f,N}^F\Vert\mu_f^F)\le\delta_N^2,
+\qquad
+\|\mu_f^F-\widetilde\mu_{f,N}^F\|_{\rm TV}\le\delta_N/2.
+\tag{S127}
+\]
+
+There is no entropy or density assumption on the common F. This is source-dependent reconstruction, not application of a zero-source heat-bath kernel.
+
+At b_a=P^(-1)(a^3)<=Ca^(9/4), ell comparable to a^theta and 0<theta<1, the explicit bound is
+
+\[
+\delta_N(A)\le C_N A^{N+1}
+a^{(5N-1)\theta/2-(N+1)/4}.
+\tag{S128}
+\]
+
+It tends to zero when theta>(N+1)/(2(5N-1)). The thresholds for N=1,2,3 are 1/4,1/6,1/7, and their limit is 1/10. Any fixed theta>1/10 therefore admits a sufficiently large fixed order; the endpoint and an order increasing with the mesh are not claimed. At ell~sqrt(a), delta_N<=C_N A^(N+1)a^(N-1/2), so the quadratic counterterm has TV error O(A^3a^(3/2)) and symmetric KL error O(A^6a^3).
+
+At a candidate fixed-power normalization b_a=c a^(3-Delta), without assuming field tightness, the same calculation gives
+
+\[
+\delta_N(A)\le C_{N,c}A^{N+1}
+a^{(5N-1)\theta/2+(N+1)(1/2-\Delta)}.
+\tag{S129}
+\]
+
+These source-expansion windows are larger than the window in which the bare residual field vanishes. A small counterterm remainder does not imply that discarding the conditional variance approximates that field.
+
+There is also a variance-relative statement. Conditioning on one interior parity gives independent spins whose fields are bounded by 6 beta_c. Choosing the parity with greater squared source mass yields Var_s(Y_I)>=c_beta sum_I w_x^2 and hence D_I/Var_s(Y_I)<=Cm^2. A sub-Gaussian tail split then gives |kappa_n(Y_I)|/n!<=C_0 C_1^n Var_s(Y_I)[C sqrt(D_I log(2+m))]^(n-2). For fixed nonzero Schwartz f, let sigma_m(s)^2=Var(X_a(f)|S_m=s) and R_m=X_a(f)-M_m. Consequently
+
+\[
+\log E_s e^{itR_m/\sigma_m(s)}
+=-t^2/2+O_{f,t}\!\left(
+a^{3/2}m^{5/2}\sqrt{\log(2+m)}\right).
+\tag{S130}
+\]
+
+The estimate is uniform over all separator records and survives arbitrary terminal weights. At theta>2/5 the error vanishes, including against any uniformly bounded retained observable. The normalizer depends on f and on the record: this is a scalar standardized innovation, not a linear white-noise field or a nonzero limit theorem for the original order parameter.
+
+The exact nested source identity also displays the generated terms. With E_M denoting conditional expectation onto S_M,
+
+\[
+\begin{aligned}
+M_M&=E_M M_m,\\
+V_M&=E_M V_m+\operatorname{Var}(M_m\mid S_M),\\
+\kappa_3(X\mid S_M)
+&=E_M\kappa_3(X\mid S_m)+\kappa_3(M_m\mid S_M)
+ +3\operatorname{Cov}(M_m,V_m\mid S_M).
+\end{aligned}
+\tag{S131}
+\]
+
+These identities prohibit replacing the coarse coefficients by simple averages of the fine ones. A norm controlling repeated truncations of the critical retained interaction is still required. The complete derivation is [fiber-counterterm.md](../work/fiber-counterterm.md), FC1--FC32.
+
+### 4.39 Two-sided transfer of the whole nonlinear plane-source budget
+
+For X=sum_x b f((x-c)/R) sigma_x and the positive linear plane source Z=sum_x (A_m w)_x sigma_x, put V=EX^2, K=-kappa_4(X), B=K/V^2. Under the explicitly adopted signed positive-field comparison PD10, the earlier translated cover and a new quadratic offset estimate give
+
+\[
+\zeta_{R,m}=C_f\left\{\frac mR+
+\frac{m^2}{R^{4/3}B}\right\},
+\qquad
+\sup_{t>0}\left|
+\frac{\mathscr H_Z(t)}{\mathscr H_X(t)}-1
+\right|\le C\zeta_{R,m},
+\quad
+\mathscr H_Y(t)=\tfrac12t^2\operatorname{Var}Y-\log Ee^{tY}.
+\tag{S132}
+\]
+
+The error is relative to the actual nonlinear deficit, not to the variance. Every offset Z_r is evaluated on the same original spin configuration. Its mean coefficient vector is a short translation average of w. If bar Z is their average and V_*=max_r Var Z_r, the Hessian of the source deficit is t^2(G-C_(tq)). Its first variation cancels under the offset average, giving the exact production bound
+
+\[
+0\le \frac1m\sum_r\mathscr H_{Z_r}(t)
+       -\mathscr H_{\bar Z}(t)
+\le \frac{t^2}{2}\min\{1,t^2V_*\}
+       \frac1m\sum_r E(Z_r-\bar Z)^2.
+\tag{S133}
+\]
+
+The last variance is at most C_f m^2 R^(-4/3)V by the paid plane flow and BL2. Combining it with the Lee--Yang lower bound H_X(t)>=Kt^4/[24(1+Vt^2/2)] pays all strengths, including near zero and infinity. The Jensen direction is signed; public entrywise DSS cannot replace the adopted Loewner bound. No separate fourth-root or fractional Minkowski theorem is needed for the consequences of (S132).
+
+After dividing X and Z by their own actual standard deviations, (S132) still holds with the same order of error. It implies relative O(zeta) transfer of the fourth defect and every complete 2<p<4 pressure-Mellin functional. A controlled second-difference argument gives relative O(sqrt(zeta)) transfer of the scalar covariance deficit at every positive strength. The defect-normalized Lee--Yang root probabilities are close in the metric specified in PD36--PD39; a naive differentiation of a pressure comparison is not used.
+
+The explicit asymptotic window additionally adopts the original Binder-growth input g_R=inf_c R^(3/4)log(2+R) B_(R,c) tending to infinity, with the frozen provenance stated in the note. Then
+
+\[
+m\asymp\frac{R^{7/24}}{\sqrt{\log(2+R)}}
+\quad\Longrightarrow\quad
+\zeta_{R,m}\le C_f\left[
+\frac{R^{-17/24}}{\sqrt{\log(2+R)}}+\frac1{g_R}\right]\longrightarrow0.
+\tag{S134}
+\]
+
+Equivalently m~R^(1-theta) works for theta>17/24. The amplitudes b cancel. Keeping the named maximal-influence and ordinary-pin capture inputs, the actual integrated nonlinear pin responses obey, for each finite T_0,
+
+\[
+\sup_{0<T\le T_0}
+\left|\frac{\mathcal N_{Z/\sqrt{\operatorname{Var}Z}}(T)}
+{\mathcal N_{X/\sqrt V}(T)}-1\right|
+\le C_{f,T_0}\left[\sqrt{\zeta_{R,m}}+\frac1{RB}\right]
+\longrightarrow0.
+\tag{S135}
+\]
+
+The pin supports remain different: the plane source pins only plane sites. Total budget transfer is not a total-variation identification of spatial mark laws. The common nonlinear budget can still tend to zero. Concurrent session-1 retained-response-08.md DT79--DT83 obtains the same whole-strength budget scale for the nonlinear conditional predictor through a different compensation mechanism. That overlap is credited; the positive linear source here retains its own Lee--Yang roots and original-spin pin identities. Details are [plane-defect-transfer.md](../work/plane-defect-transfer.md), PD1--PD49.
+
+### 4.40 Whole-boundary layers and a finite bulk-current core
+
+On each actual finite reflected gluing rectangle, sum the mixed response R_(e,z)=Cov(sigma_x sigma_y,sigma_z) over all active edges before estimating its insertion z. The integral in coupling is exactly the increase of the mean at z between the separated children and the joined rectangle. It is nonnegative and at most min(M(t),Ct ell^2). If d(z) is the distance to the boundary of its own child, elementary rectangular counting then gives, for any thickness a(t)>=1,
+
+\[
+\mathcal B_L[a](h)
+\le C\int_0^h a(t)
+\min\left\{\frac{M(t)}L,\sqrt{tM(t)}\right\}\,dt.
+\tag{S136}
+\]
+
+This counts all tangential locations and all faces, including the exterior free boundary. Put R(t)=P(t)^(-1/3) and u(t)=sqrt(P(t))/t. From P(t)<=tM(t)<=2P(t), the thickness a_eta(t)=1+ceil(max(R(t),eta u(t))) has the bound
+
+\[
+\boxed{
+\mathcal B_L[a_\eta](h)
+\le C\left[\frac{P(h)^{2/3}}L+\eta P(h)\right].
+}
+\tag{S137}
+\]
+
+Thus an entire pressure-length boundary layer is paid, not only the previous square-root-pressure-length neighborhood of an individual edge. A further scale-dependent version pays thickness ell^theta R(t)^(1-theta) at cost C_theta P(h)[R(h)/L]^(1-theta), 0<=theta<1.
+
+Two positive truncations make the remaining geometry finite. The field interval t<delta h costs exactly P(delta h)-p_L^f(delta h)<=delta P(h). GHS gives g'_ell(t)<=CM(t)^2/(t ell), so the moving scale region ell>Q u(t)^2 costs at most CP(h)/Q. On the retained field interval, u(h)<=u(t)<=delta^(-1/2)u(h), giving a finite upper graph length Q delta^(-1)u(h)^2.
+
+Let W_(L,h)^bulk be the original covariance-weighted current integral restricted to
+
+\[
+\delta h\le t\le h,\qquad
+\kappa/\ell\le s\le1-\varepsilon_h,\qquad
+\ell=2^kL\le Q u(t)^2,\qquad
+d(z)>1+\lceil\max\{R(t),\eta u(t)\}\rceil,
+\tag{S138}
+\]
+
+where epsilon_h=min(1/2,P(h)^(2/3)/M(h)^2). Its integrand is exactly m_y C(x,z)a(x,z;y) plus its reflected term, with the original current-deletion survival ratio. The retained z has a full homogeneous neighborhood inside one child. Summing the paid complements gives
+
+\[
+\boxed{
+0\le P(h)-p_L^{\rm f}(h)-\mathcal W^{\rm bulk}_{L,h}
+\le C\left[\frac{P(h)^{2/3}}L
+ +(\kappa+\eta+\delta+Q^{-1})P(h)\right].
+}
+\tag{S139}
+\]
+
+No separate L^(-3) small-field error is needed: the layer condition automatically excludes R(t)>=ell. The scalar weak-band cost C kappa P also follows directly from the finite-rectangle GHS mean bound, as concurrently recorded in TF41; the older stronger half-boundary inequality still uses DSS. The exact susceptibility-weighted magnetization-square clock of concurrent magnetic-interface-02.md represents the same current measure with this bulk indicator.
+
+At L=ceil(qR(h)), fixed sufficiently large q,Q and small positive kappa,eta,delta imply p_L^f(h)>=P(h)/2 or W_(L,h)^bulk>=P(h)/4. The latter is a positive response obligation, not its upper bound. The ratio u(h)/R(h) and the number of retained scales can still grow. No homogeneous mixing estimate has yet been paid for the weighted survival factor. The full construction is [interface-depth.md](../work/interface-depth.md), ID1--ID27.
+
+### 4.41 Odd-source Gaussian domination and a paid surface-mode allocation
+
+Join two identical finite half measures by matching bridges of coupling J=s beta_c>0. After integrating out each half interior independently, their face vectors tau,tau' have law proportional to nu(tau)nu(tau')exp(J tau dot tau'). For eta=tau-tau', completing the square expresses its MGF as exp(||f||^2/(2J)) times a translated Gaussian-kernel ratio. The Fourier weight of that kernel is exp(-||k||^2/(2J))|phi_nu(k)|^2>=0, so its translated value is maximal at zero. Hence the public finite-dimensional theorem is
+
+\[
+\boxed{
+\log E e^{f\cdot\eta}\le\frac{\|f\|_2^2}{2s\beta_c},
+\qquad
+\operatorname{Cov}(\eta)\preceq(s\beta_c)^{-1}I.
+}
+\tag{S140}
+\]
+
+It holds for every real face source and arbitrary identical half fields. For the normalized odd face vector Y=eta/sqrt(2), its covariance S_(s,h) is bounded by (2s beta_c)^(-1)I. This theorem does not use the signed covariance adoption or a Fourier multiplier for an inhomogeneous graph. Conditioning on pair averages destroys the product nu(tau)nu(tau'); the old dimer fiber obstruction remains.
+
+The mode allocation additionally adopts the positive magnetic inverse split used in IA11--IA13. Its odd compression gives
+
+\[
+T_{s,h}=S_{s,0}-S_{s,h}=A^-_{s,h}+B^-_{s,h},
+\qquad
+0\preceq A^-_{s,h},B^-_{s,h}\preceq T_{s,h}
+\preceq(2s\beta_c)^{-1}I.
+\tag{S141}
+\]
+
+Here A^- is the explicit contribution and B^- the collective one. The pressure gain of one gluing step is beta_c/|Q| times the s-integral of Tr T. Any rank-r projection therefore costs at most Cr log(1/delta)/ell^3 on s>=delta. Selecting physical tangential frequencies lambda<=Lambda^2/R^2 in the face Neumann Laplacian and summing scales gives C log(1/delta)[L^(-3)+Lambda^2/(LR^2)]. The chosen Laplacian basis need not diagonalize the covariance.
+
+A full-coupling allocation uses the elementary two-dimensional spectral count N_F^+(lambda)<=C|F|lambda. For L>=R>=1, set
+
+\[
+\Pi^{\rm low}_{s,R}
+=1_{(0,s/R^2]}(\Delta_F)
+ +1_{\{s\ge R^2/|F|\}}\Pi_0,
+\qquad
+\Pi^0_{s,R}=1_{\{s<R^2/|F|\}}\Pi_0,
+\qquad
+\Pi^{\rm high}_{s,R}=1_{(s/R^2,\infty)}(\Delta_F).
+\tag{S142}
+\]
+
+These projections sum to the identity. The first has rank at most C|F|s/R^2, cancelling the 1/s in (S141). Their positive pressure series satisfy the exact decomposition and the paid bound
+
+\[
+P(h)-p_L^{\rm f}(h)
+=\mathcal P_L^{\rm low}+\mathcal P_L^0+\mathcal P_L^{\rm high},
+\qquad
+\boxed{\mathcal P_L^{\rm low}(h;R)\le\frac{C}{LR^2}.}
+\tag{S143}
+\]
+
+The same bound holds for the collective low-mode part. At R=P(h)^(-1/3), it is exactly CP(h)^(2/3)/L. The excluded weak-coupling constant mode is bounded using the minimum of the Gaussian estimate, the public scalar trace bound |F|M(h)^2, and the critical infrared face row sum C ell. This gives
+
+\[
+\boxed{
+\mathcal P_L^0(h;R)
+\le\frac{C}{L^3}
+\log\left[1+R^2\min\{M(h)^2,L^{-1}\}\right].
+}
+\tag{S144}
+\]
+
+At L=ceil(qR), R=P(h)^(-1/3), its ratio to P(h) can still grow as log R/q^3. The higher-mode contribution is retained exactly and positively; no decay estimate for it has been assumed. SMR25 subtracts the paid explicit, low-mode and constant-mode terms from the total pressure deficit to identify the forced high-mode collective budget when that difference is positive.
+
+An elementary one-bridge example makes the missing information concrete. The zero-field normalized odd face covariance is always 1-tanh J, whatever the half graph; its magnetic loss is (1-tanh^2 J)m_H(h)^2/[1+tanh J m_H(h)^2]. The isolated half's even-source response m_H is extra information. Finite star halves exhibit this distinction but are not counterexamples for the original nearest-neighbor rectangles. The concurrent interface-boundary-01.md controls complementary even-sector feedback below its stated half-boundary covariance threshold; (S140) does not prove that threshold condition. See [surface-mode-response.md](../work/surface-mode-response.md), SMR1--SMR28.
+
 ## 5. What the Bałaban analogy actually changed
 
 The analogy led to an exact eliminated-variable model, a test of uniform fiber estimates, and a distinction between source approximation and control of the retained critical interaction. It also prompted an explicit normalization drift rather than treating a field-strength factor as already constant. The detailed explanation and primary references are in [balaban-transfer.md](../work/balaban-transfer.md).
 
 The dimer construction still has no uniform fiber mass: its conditional graph strengthens couplings, so the ordinary-interior DSS bound does not remove that obstruction. Averaged fluctuations, shrinking-mesoscopic replacement and the sparse-exception approximation remain available there. True conditional centering also supports a hierarchy of retained records with one terminal source budget, rather than an error proportional to the number of levels.
 
-For separator-only records, a stronger result is now paid. The interiors are ordinary finite ferromagnetic Ising graphs, so the public arbitrary-field covariance theorem supplies a uniform susceptibility and source norm for every boundary record. This gives explicit power errors through arbitrarily many nested local updates, even under any integrable terminal-record weight. The source approximation does not need a bound on that weight's entropy. A generic entropy-ball version still cannot pay the full grid cut: its improved sufficient budget grows at least as m under the actual surface-order cut entropy.
+For separator-only records, the interiors are ordinary finite ferromagnetic Ising graphs, so the public arbitrary-field covariance theorem supplies a uniform susceptibility and source norm for every boundary record. The new complex zero-free disk turns that norm into a local counterterm expansion of every fixed degree, with an explicit remainder and normalized source reconstruction under any integrable terminal weight. At pressure normalization, increasing the fixed degree permits physical block powers arbitrarily close to 1/10 from above. Exact nested cumulant identities show which mixed source coefficients are generated. They do not yet give a norm stable under repeated truncations of the retained critical interaction. A generic entropy-ball version still cannot pay the full grid cut: its improved sufficient budget grows at least as m under the actual surface-order cut entropy.
 
-There is also a positive, local, exactly nested linear source carried by the separator planes. Its explicit divergence flow pays the approximation of the original field and connected responses, while its positive coefficients retain GKS, GHS and Lee--Yang directly. With the additional source-gauge premises, a plane-preserving convolution cover also transfers the original nonlinear budget relatively from below over the whole strength axis. The exact retained action now has an all-background boundary Hessian bound and a conditional-pair comparison on original finite graphs. These estimates coexist with a proved obstruction to strict Dobrushin contraction: the exact periodic influence matrix has spectral radius at least one at every fixed scale. A constructive interaction class must retain and control this critical behavior.
+There is also a positive, local, exactly nested linear source carried by the separator planes. Its explicit divergence flow pays the approximation of the original field and connected responses, while its positive coefficients retain GKS, GHS and Lee--Yang directly. With the additional signed comparison and actual Binder-growth premises, offset averaging now gives two-sided relative control of the complete nonlinear budget, including actual pin response and defect-normalized Lee--Yang root probability on the stated scale window. This complements the concurrent nonlinear-predictor construction. The exact retained action has an all-background boundary Hessian bound and a conditional-pair comparison on original finite graphs. These estimates coexist with a proved obstruction to strict Dobrushin contraction: the exact periodic influence matrix has spectral radius at least one at every fixed scale. A constructive interaction class must retain and control this critical behavior.
 
 The older source-sensitive information theorem after block magnetizations has its own scope and entropy budget. Neither it nor the new uniform ordinary-fiber theorem bounds the zero-source separator law itself, or compares two arbitrary terminal weights. The growing boundary alphabet and surface interactions remain real features. Concurrent session 1's microscopic boundary-information floor is compatible with vanishing information loss for smooth source experiments.
 
-The checkerboard calculation gives an explicit short-distance counterpart: an eliminated white-noise fluctuation independent of any supplied pressure tangent, its deterministic leading quadratic source correction, and a strictly negative generated four-spin coefficient in the local retained action. It makes the distinction between harmless eliminated fluctuations and a still uncontrolled retained critical law concrete, without using a numerical critical exponent.
+The checkerboard calculation gives an explicit short-distance counterpart: an eliminated white-noise fluctuation independent of any supplied pressure tangent, its deterministic leading quadratic source correction, and a strictly negative generated four-spin coefficient in the local retained action. The new ordinary-interior theorem also gives a uniform Gaussian scalar innovation after normalizing by each record's conditional variance. That record-dependent normalization has a different scope from a linear white-noise field. Both calculations make the distinction between controlled eliminated fluctuations and a still uncontrolled retained critical law concrete, without using a numerical critical exponent.
 
 The spatial pin density still separates a missing lower bound from concentration: any nonzero fixed-source nonlinear budget has a smooth partially smeared spatial carrier, while sparse separator pins carry vanishing mass. The pressure route has now changed its gluing order. Entire finite-component gradient costs are paid before subsequent scales are assembled, and the dyadic interface areas make the explicit pressure contribution summable. The concurrent reflected-cut record reaches the same conclusion and is credited. This avoids the old simultaneous-path far-normal premise for the new pressure estimate, without proving that separate premise.
 
-The direct current route further restricts the unpaid estimate: weak coupling, very small fields, near insertions, a strip next to full coupling, and the large-scale tail all have explicit costs. The remaining positive response lives in the finite weighted region (S119). Its upper bound, or another mechanism preventing its scale escape, is the next pressure-scale question. No controlled critical RG trajectory, nonzero pressure tangent or non-Gaussian fixed point has been constructed by these source and interface estimates.
+The direct current route now pays a full pressure-length layer along every boundary of each child, all tangential positions included. Together with weak coupling, a strong-coupling strip, a common relative field cutoff and a moving upper graph scale, this leaves the smaller finite bulk region (S138)--(S139). The insertion has a full unchanged homogeneous neighborhood, while all susceptibility and current-survival weights remain actual. The next geometric task is its weighted survival estimate, not an unweighted maximum over vertices or a replacement of its field clock by dt/t.
+
+The reflection route supplies a second concrete constructive separation. An elementary Fourier-square calculation controls every odd face source by a Gaussian norm. With the separately adopted positive magnetic split, an explicit low-mode projection consumes only CP(h)^(2/3)/L of the pressure budget. The weak-coupling constant mode retains a logarithmic bound, and the higher tangential modes remain positive and unestimated. Even magnetic response can live in those unpaid sectors despite the odd-source Gaussian bound. A controlled critical RG trajectory, a nonzero pressure tangent and a non-Gaussian fixed point have not been constructed by these source and interface estimates.
 
 ## 6. Remaining targets and immediate continuation
 
-1. **A nonzero collective response on a fixed physical support.** The hierarchical explicit-gradient contribution is paid. Prove the collective upper bound (S114), or control the finite covariance-weighted middle-region integral in (S119)--(S121) strongly enough to keep a pressure fraction in a fixed physical free box. Its weak-coupling and small-field regions no longer require a conjecture. The remaining scale cutoff can still grow relative to P^(-1/3), and a positive current budget alone does not prevent collapse. Bounded u_R, an equivalent wired-mass quantile, a positive K_a floor, or tightness of the concurrent positive dyadic scale budget remain alternative routes. The old simultaneous-path BR22 is a separate open estimate, not an extra premise of the hierarchical route.
-2. **Control the retained critical interaction beyond the paid source class.** The separator-only kernels now have an all-record source bound, and a positive nested linear plane source preserves the original bounded-source experiment. Establish a mesh-stable effective interaction class with quantitative control of its necessary noncontracting direction and its coupling to these sources. Strict contraction of the exact zero-source Dobrushin matrix is ruled out by (S110). The boundary alphabet grows, its available Hessian norm is O(m), and the checkerboard action generates many-spin terms. Complete independent-cell cutting still fails the improved generic entropy criterion, with v_a H_cut>=c m. The old dimer CP14 is a distinct locality target and is not needed for the new local channel.
+1. **A nonzero collective response on a fixed physical support.** The hierarchical explicit-gradient contribution and the specified surface low modes are paid. Control the actual bulk-current integral in (S138)--(S139), or the remaining weak constant mode and high-mode response in (S142)--(S144), strongly enough to retain a pressure fraction in a fixed physical free box. The former now has a homogeneous neighborhood at every retained insertion; the latter must connect odd surface fluctuations with even magnetic response. The scale cutoff can still grow relative to P^(-1/3), the constant-mode estimate can retain a logarithm, and a positive response budget alone does not prevent collapse. The concurrent half-boundary spectral threshold is a concrete possible criterion, not a property supplied by the odd-source bound. Bounded u_R, an ordinary wired-mass quantile, a positive K_a floor, or tightness of the positive dyadic scale budget remain alternative routes. The old simultaneous-path BR22 is separate from these finite-gluing estimates.
+2. **Control the retained critical interaction beyond the paid source expansion.** The separator-only kernels now have an all-record analytic source class and fixed-order local counterterms. The positive plane source also preserves the complete relative nonlinear budget on its stated adopted-input window. Establish a mesh-stable effective interaction class controlling the generated terms in (S131), its necessary noncontracting direction and its coupling to these sources. Strict contraction of the exact zero-source Dobrushin matrix is ruled out by (S110). The boundary alphabet grows, its available Hessian norm is O(m), and the checkerboard action generates many-spin terms. Complete independent-cell cutting still fails the improved generic entropy criterion, with v_a H_cut>=c m. Source-dependent reconstruction must not be confused with erasing residual fluctuations by a zero-source kernel. The old dimer CP14 remains a distinct locality target.
 3. **Covariance and normalization.** Establish the three full-mesh Gaussian variance limits in Section 4.12, or another actual-model mechanism giving pressure regular variation and exact covariance. The new finite-observable criterion separates this task from full higher-moment uniqueness. Remove the remaining slowly varying amplitude by paying the logarithmic primitive.
 4. **Original normalization and uniqueness.** Obtain nondegeneracy, the required fixed pure-power amplitude and full-sequence higher-moment convergence at that normalization. A unique covariance under a conditional criterion does not identify the non-Gaussian law.
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
-The work above consists of exploratory calculations, not independent audits. This batch adds four manuscripts: a uniform ordinary-fiber source class, a positive retained plane source and interaction response, hierarchical allocation of the explicit interface cost, and a paid reduction of the current-survival problem to its finite middle region. The DSS applications and the direct total-cost reduction use public scalar theorems and the stated original-model inputs. The positive inverse-covariance split keeps its explicit adopted signed comparison; the one-sided relative nonlinear source result separately states its adopted source-gauge premises. Overlapping concurrent finite-cut work and the new convolution synthesis are credited and preserved. Fixed-support pressure noncollapse, the original normalization and full-mesh uniqueness remain unpaid except in the stated conditional packages. The new manuscripts were read during integration; source scope, cross-links, displayed labels and publication boundaries are part of that integration, not independent or proof-assistant certification.
+The work above consists of exploratory calculations, not independent audits. This batch adds fiber-counterterm.md, plane-defect-transfer.md, interface-depth.md and surface-mode-response.md. The local analytic source expansion, conditional scalar innovation, whole-boundary layer estimate and odd-source Gaussian theorem use public scalar inputs and finite calculations. The plane-source nonlinear comparison retains its named signed and Binder-growth premises; the positive spectral allocation retains the named signed magnetic split. Concurrent whole-strength predictor, field-clock and even-boundary results are credited and preserved. The full new manuscripts and the added attribution were read during integration; source scope, cross-links, displayed labels and publication boundaries are checked as part of that integration. Fixed-support pressure noncollapse, the required normalization, full-mesh uniqueness and special conformal covariance remain unpaid. No independent or proof-assistant certification is asserted.
