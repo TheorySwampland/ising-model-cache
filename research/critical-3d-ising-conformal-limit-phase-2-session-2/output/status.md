@@ -2,7 +2,7 @@
 
 Updated: 2026-10-27 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: this batch starts from published main 49f1c565df74194b36742e46d1d820b2b6409726. It adds original-model deductions from the published reflected-current inequality, including chi_R>=c R^(4/3), logarithmic bubble growth, and a positive logarithmic density of substantial correlation scales. Exact conditional projection now gives quadratic source/cumulant error and fourth-order retained-source entropy error. Pressure-good scales also have positive logarithmic density. An adopted magnetic inverse comparison yields a thermodynamic positive remainder that carries all potentially surviving continuum magnetic covariance response. A special p=4/3 pressure upper bound would pay noncollapse without boundary entropy, but that pressure upper bound is not proved. The original proposition remains open.
+Continuation checkpoint: this batch starts from published main 5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef. A dimension-three marginal current-intersection derivation, using Panis' published qualitative multi-current mixing theorem, excludes a bounded upper amplitude P(h)<=A h^(4/3). The same argument restricts the original non-Gaussian fixed-power target to 1/2<Delta_sigma<3/4, without assuming a pressure exponent. Nested exact records now give full-spin source reconstruction with fourth-order relative-entropy error independent of the number of scales. A positive single-pin third-cumulant budget detects continuum non-Gaussianity using ordinary GHS; its lower bound remains open. Separately, an explicitly adopted signed covariance comparison identifies the collective finite-source and homogeneous magnetic response with integrated conditional covariance asymmetry. The original proposition remains open.
 
 ## 1. Exact target and present verdict
 
@@ -25,6 +25,8 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 * YM inspiration: RP1 at `ethanwsussman/Yang--Mills-LLM-experiment`, commit `af96f9c5ec6d05a5c8f251256d87970d73b7f25a`. Its unvetted general rotation theorem is not used as a black box.
 * A concurrent session-1 retained-response result at 4c5e2dde76579b79e0cc926dbc13b7c40d3bd166 is used read only in annular-screening.md, Section 7. Its deterministic variance ceiling and actual conditional predictor are explicit inputs to that short cross-route corollary.
 * The new reflected-current input is Duminil-Copin--Panis, arXiv:2404.05700v2, Theorem 1.3 and its MMS comparison. The new lattice deductions do not use the frozen tangent package. Magnetic-scale.md separately adopts the Phase 1 signed covariance comparison through session 1's magnetic-inverse-01.md at 49f1c565df74194b36742e46d1d820b2b6409726; its full-test vanishing result also uses the already named tangent clustering inputs.
+* Current-pressure.md imports Panis, arXiv:2406.15243v2, Theorem 2.5/(2.8), for the actual nearest-neighbor graph in d>=3. It combines that theorem with graph-level switching, backbone estimates and deterministic annular counting from Aizenman--Duminil-Copin, arXiv:1912.07973v4. The dimension-three geometry, separated-annulus construction and smearing estimates are written in the new note. Neither the four-dimensional triviality conclusion nor a long-range Ising theorem is imported into the target model.
+* Conditional-nonlinearity.md's zero-source scalar result uses ordinary public GKS/GHS, critical continuity and finite-mesh Lee--Yang bounds. Collective-response.md separately retains the named signed covariance adoption for arbitrary signed tests and finite positive source strengths. Retained-flow.md uses the standard discrete martingale BDG inequality; its remaining conditional-projection and source estimates are derived in that note.
 * Other research units, root instructions, and frozen inputs are not modified. Publications preserve any concurrent main-branch work using the current tree and an expected-head update.
 
 ## 3. Results for the original model
@@ -58,6 +60,11 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 | Logarithmic bubble lower bound and positive density of substantial correlation scales | Direct deduction from the published reflected-current inequality and MMS: sum_(B_R) G^2>=c log R, with the precise scale density in CS4 | [Correlation scale](../work/correlation-scale.md) |
 | Positive logarithmic density of subquadratic source-good pressure meshes | For each 4/3<p<2, density at least (3p-4)/(4(p-1)); no noncollapse or endpoint-density claim | [MS7--MS18](../work/magnetic-scale.md) |
 | Homogeneous magnetic resolvent and explicit diagonal defect vanishing | Resolvent adopts the named signed covariance input; mean-zero O(a^(1/2)) estimate is direct; all-test/full-mesh vanishing additionally adopts tangent clustering | [MS20--MS40](../work/magnetic-scale.md) |
+| No bounded magnetic h^(4/3) amplitude | limsup P(h)/h^(4/3)=infinity, limsup M(h)/h^(1/3)=infinity, and liminf b_a/a^(9/4)=0; no strict exponent improvement is asserted | [CP1--CP35](../work/current-pressure.md) |
+| Necessary dimension range for the original non-Gaussian target | Delta>3/4 prevents full-mesh second-moment convergence; Delta=3/4 with bounded fixed-power second moments forces Gaussian limits | [Current pressure, direct target corollary](../work/current-pressure.md) |
+| Multistage source reconstruction without a scale-count penalty | Exact nested conditional records; total connected-response budget O(epsilon^r), full-spin KL error O(epsilon^4), TV error O(epsilon^2) from the terminal residual alone | [RF1--RF28](../work/retained-flow.md) |
+| Positive pinned third-cumulant diagnostic | Actual zero-field Ising state; the regression term vanishes and the positive pin budget converges to minus the fourth cumulant; all positive compact tests give an iff Gaussianity criterion | [CN3--CN19](../work/conditional-nonlinearity.md) |
+| Finite-source and homogeneous conditional covariance budgets | Exact actual-law identities; PSD signs adopt the named signed comparison, local predictor error is O(a^(1/2)), and homogeneous comparison has explicit resolvent error | [CR5--CR30](../work/collective-response.md) |
 
 The three central formulas are
 
@@ -85,7 +92,7 @@ The three central formulas are
 
 ### 4.1 Pressure power plus a same-normalization variance witness
 
-If the original magnetic pressure obeys P(h)<=C h^p near zero, with 1<p<2, then b_a=c a^{3/p} yields uniform subquadratic Laplace growth, tightness, and all fixed mixed-moment subsequential convergence. If some smear has a positive variance liminf at this **same** normalization, every tangent has a non-Gaussian marginal. The target range is 6/5<p<3/2. Neither input has been proved here for any such p.
+If the original magnetic pressure obeys P(h)<=C h^p near zero, with 1<p<2, then b_a=c a^{3/p} yields uniform subquadratic Laplace growth, tightness, and all fixed mixed-moment subsequential convergence. If some smear has a positive variance liminf at this **same** normalization, every tangent has a non-Gaussian marginal. The original target allowed 6/5<p<3/2 in this parametrization; Section 4.17 now restricts a successful non-Gaussian fixed-power construction to 6/5<p<4/3. Neither the needed pressure upper bound nor a matching variance floor has been proved here for a p in that remaining interval.
 
 For a nonnegative compact smear X with variance v and log E exp(tX)<=K|t|^p, the Lee--Yang product yields the quantitative bound
 
@@ -320,7 +327,7 @@ A_\Delta=\frac{v_1}
 
 Thus these three scalar limits imply full-mesh convergence of all second moments, and every tangent is nonzero and non-Gaussian with the exact same two-point function. They do not imply uniqueness of higher moments. Dilation acts on the tangent set and becomes a symmetry of the full law only if that remaining uniqueness is supplied.
 
-The normalizer still has the form b_a=a^q L(a), with L slowly varying. A fixed finite positive pure-power amplitude is equivalent here to L(a) tending to a finite positive limit; variance alone detects the failure if L tends to zero, infinity or distinct positive values. The amplitude primitive and special conformal covariance remain open. See [pressure-dilation.md](../work/pressure-dilation.md).
+The normalizer still has the form b_a=a^q L(a), with L slowly varying. A fixed finite positive pure-power amplitude is equivalent here to L(a) tending to a finite positive limit; variance alone detects the failure if L tends to zero, infinity or distinct positive values. The new current-pressure result implies liminf L(a)=0 if this conditional criterion yields p=4/3 (q=9/4). Thus a finite positive fixed-power amplitude is now excluded at that endpoint, although a pressure-normalized regularly varying endpoint with a drifting amplitude is not excluded. The amplitude primitive and special conformal covariance remain open. See [pressure-dilation.md](../work/pressure-dilation.md) and [current-pressure.md](../work/current-pressure.md).
 
 ### 4.13 Reflected currents give actual fluctuation lower bounds
 
@@ -360,7 +367,7 @@ G(x)\asymp(1+|x|)^{-3/2},\qquad
 
 Thus (S22) alone gives nonzero, non-Gaussian tangents at the fixed pure power a^(9/4), with all mixed-moment subsequential convergence and a strict negative fourth cumulant. No boundary entropy, bounded u_R, or FK quantile is needed for this implication. The actual lower pressure bound makes every pressure tangent nonzero as well under (S22).
 
-The special hypothesis (S22) remains unproved; no actual pressure exponent 4/3 is assigned. More generally an upper pressure power p in [6/5,4/3], with alpha=6/p-3, gives only cR^(3-alpha)<=chi_R<=CR^alpha through this argument. The two powers match at p=4/3 alone. This identifies the scope of the reflected-current shortcut, not a closure for the remaining range. See [boundary-load.md](../work/boundary-load.md).
+The implication from (S22) is retained as a correct conditional derivation. The new current-intersection argument in Section 4.17 now excludes its premise for the target model, so this package cannot be used as an attainable noncollapse shortcut. More generally an upper pressure power p in [6/5,4/3), with alpha=6/p-3, gives only cR^(3-alpha)<=chi_R<=CR^alpha through this argument. The two powers match only at the now-excluded bounded-amplitude endpoint. See [boundary-load.md](../work/boundary-load.md) and [current-pressure.md](../work/current-pressure.md).
 
 ### 4.14 Substantial correlation scales and logarithmic bubble growth
 
@@ -470,18 +477,171 @@ Consequently **all potentially surviving pressure-scale magnetic covariance resp
 The same note shows that if zero-field pressure tangents collapse, the homogeneous-field experiment at h=b(a) can converge to a nonzero deterministic constant field with density in [1,2]. This is not a contradiction: the thermodynamic homogeneous field is not a finite continuum source tilt, and the exchange still needs a local-to-thermodynamic estimate. See [magnetic-scale.md](../work/magnetic-scale.md), which preserves the adopted status of every nonpublic covariance input.
 
 
+### 4.17 Marginal currents exclude the bounded magnetic endpoint
+
+The newly imported Panis theorem gives qualitative mixing of finitely many currents in the actual nearest-neighbor model for d>=3, uniformly in their remote source positions. It does not assert a rate. Under the conditional two-sided estimate G(x) comparable to (1+|x|)^(-3/2), the new note constructs the needed local annulus event directly.
+
+The radii r, r^3, r^9, r^18, r^54, r^162 make the four backbone/depleted-current failure probabilities O(1/r) in dimension three. The first and second moments of the middle-annulus intersection count are respectively bounded below by c log r and above by C(log r)^2. Hence the two unique annulus crossing clusters intersect with probability bounded away from zero, uniformly in the far endpoints. Between successive annuli one may insert arbitrarily large gaps so that the qualitative mixing errors form a prescribed geometric sequence.
+
+Source removal, root switching and deterministic annular counting then yield
+\[
+|U_4(x_1,x_2,x_3,x_4)|
+\le\varepsilon(L)\sum_u\prod_{i=1}^4G(u-x_i),
+\qquad\varepsilon(L)\longrightarrow0,
+\tag{S33}
+\]
+when the four external points have mutual distances greater than L. This is derived for the actual dimension-three current graph. The normalization R^(-9/4) makes the full smeared tree sum bounded. Configurations with a pair at distance at most L contribute at most
+C_f(chi_L R^(-3/2)+(L+1)^3 R^(-3)).
+First sending R to infinity and then L to infinity proves
+\[
+\kappa_4\!\left(R^{-9/4}\sum_x f(x/R)\sigma_x\right)\longrightarrow0
+\tag{S34}
+\]
+for each compact smooth f under that two-sided correlation premise.
+
+If P(h)<=A h^(4/3) near zero, Section 4.13 supplies precisely that premise, a positive variance floor and a global L^(4/3) source bound. The finite-mesh Lee--Yang estimate (S4) instead forces
+\[
+-\kappa_4(Y_R(f))\ge\frac{81}{512}\frac{v_0^4}{K^3}>0
+\]
+for a positive bump. This contradiction proves the actual-model conclusions
+\[
+\boxed{
+\limsup_{h\downarrow0}\frac{P(h)}{h^{4/3}}=\infty,\qquad
+\limsup_{h\downarrow0}\frac{M(h)}{h^{1/3}}=\infty,\qquad
+\liminf_{a\downarrow0}\frac{b_a}{a^{9/4}}=0.
+}
+\tag{S35}
+\]
+The assertions concern limsup or liminf; a divergent limit, a strict pressure exponent and pressure-field collapse are not inferred.
+
+There is also a direct consequence for the original target, with no pressure-power hypothesis. If Delta>3/4, the substantial correlation scales in Section 4.14 force the second moment of a fixed positive bump at normalization c a^(3-Delta) to diverge along a sequence. At Delta=3/4, bounded full-mesh second moments give chi_R<=C R^(3/2). The same MMS/reflected-current argument as in Section 4.13 then gives the two-sided correlation premise, so (S34) holds. Lee--Yang makes every positive compactly smeared limiting marginal Gaussian; positive linear combinations and analyticity give a Gaussian field. Therefore any field satisfying the original non-Gaussian conjunction must have
+\[
+\boxed{\tfrac12<\Delta_\sigma<\tfrac34.}
+\tag{S36}
+\]
+This excludes part of the original allowed parameter interval; it does not negate its existential claim. Full proof and exact imported graph identities are in [current-pressure.md](../work/current-pressure.md).
+
+### 4.18 Iterated exact source reconstruction with one terminal error
+
+Let Q_0 contain all spins and let Q_0 superset Q_1 superset ... superset Q_J be nested actual retained records. For a fixed original smooth source X, write M_j=E[X|Q_j], D_j=M_j-M_(j+1), and suppose only the terminal residual X-M_J is subGaussian with scale epsilon. The reversed sequence of conditional expectations is a martingale starting at zero. Its maximal and quadratic-variation bounds, together with a dual Doob projection estimate, control the entire hierarchy:
+\[
+\left\|\sum_{j=0}^{J-1}
+ |\kappa_r(D_j\mid Q_{j+1})|\right\|_p
+\le C_{r,p}\epsilon^r.
+\tag{S37}
+\]
+The constants are independent of J. Fixed source tilts are handled by the original exponential-moment budget; the increments are not incorrectly treated as martingale differences under the new tilt.
+
+Put
+\[
+w_j=\log E[e^{D_j}\mid Q_{j+1}]\ge0,\qquad
+S=\sum_jw_j.
+\]
+The exact sum satisfies ||S||_p=O(epsilon^2); subtracting half the predictable quadratic variation leaves O(epsilon^3). Start the coarsest record with density proportional to e^(M_J) and draw each finer record from its actual conditional kernel tilted by e^(D_j-w_j). These are normalized kernels. The reconstructed complete spin law has the exact density
+\[
+\frac{d\widetilde\mu_X}{d\mu}
+=\frac{e^{X-S}}{E e^{M_J}}.
+\tag{S38}
+\]
+Relative to the true source tilt mu_X, both directions of relative entropy are O(epsilon^4), while total variation and every fixed smeared polynomial moment error are O(epsilon^2). There is no multiplication by the number of levels.
+
+Nested dyadic block multipoles supply exact retained records. At terminal physical block side ell comparable to a^theta, 0<theta<1, fixed degree k gives epsilon_a^2<=C a^gamma with gamma=(2k+4)theta-1/2. For gamma>0 and J=O(log(1/a)),
+\[
+D(\mu_X\|\widetilde\mu_X)+D(\widetilde\mu_X\|\mu_X)
+=O(a^{2\gamma}),\qquad
+\|\mu_X-\widetilde\mu_X\|_{\rm TV}=O(a^\gamma).
+\tag{S39}
+\]
+For k=0, theta=1/3, these rates are a^(5/3) and a^(5/6).
+
+The construction still requires the actual zero-source retained law, nonlinear predictors and backward kernels. It proves stable iteration of source reconstruction; it does not construct a spatially local effective interaction or identify a critical fixed point. See [retained-flow.md](../work/retained-flow.md).
+
+### 4.19 Magnetic response as an actual positive pin budget
+
+For psi>=0, let X_(a,psi)=b_a sum_i psi(ai)sigma_i and use the genuine finite-source tilt e^(t X_(a,psi)) of the prescribed infinite zero-field state. Write Z_f=b_a sum_i f(ai)sigma_i, w_i=b_a psi(ai), m_i=E_t sigma_i, v_i=1-m_i^2 and c_i^f=Cov_t(Z_f,sigma_i). The exact binary conditional identity gives
+\[
+-\partial_t\operatorname{Cov}_t(Z_f,Z_g)
+=\mathcal A(t;f,g)+\mathcal Q(t;f,g),
+\tag{S40}
+\]
+where
+\[
+\mathcal A=\sum_iw_i\,\frac{2m_i}{v_i}\,c_i^fc_i^g,\qquad
+\mathcal Q=\frac12\sum_iw_i v_i
+\bigl[\operatorname{Cov}_t(Z_f,Z_g\mid\sigma_i=-)
+-\operatorname{Cov}_t(Z_f,Z_g\mid\sigma_i=+)\bigr].
+\tag{S41}
+\]
+Both forms are positive semidefinite under the explicitly adopted signed covariance comparison. The latter sign is not identified with ordinary entrywise GHS.
+
+Pressure domination bounds m_i by C a^3/b_a. Infrared control bounds |c_i^f| by C_f b_a a^(-2). Thus for every fixed finite T,
+\[
+0\le\int_0^T\mathcal A(t;f,f)\,dt
+\le C_{T,\psi,f} b_a^2a^{-4}\le C_{T,\psi,f}a^{1/2}.
+\tag{S42}
+\]
+The full finite-source covariance loss is consequently its integrated conditional covariance asymmetry plus this explicit small error. For compact psi the pins are exactly restricted to its source support. This does not make the conditional law of the remaining spins local.
+
+For a homogeneous field h>0, let Q_h be the sum over all sites of the unweighted conditional forms and put alpha(h)=2M(h)/(1-M(h)^2). The positive-field susceptibility bound pays the infinite-volume homogeneous derivative:
+\[
+-C_h'=\alpha(h)C_h^2+Q_h,\qquad J_h=\int_0^hQ_u\,du.
+\tag{S43}
+\]
+Commutation of translation-invariant covariance operators and the earlier resolvent comparison give
+\[
+\boxed{0\preceq J_h-B_h\preceq G-R_{d(h)}.}
+\tag{S44}
+\]
+The right side vanishes at pressure scale on every Schwartz test with the previously named tangent-clustering inputs. This represents the surviving magnetic remainder through actual conditional laws, with no inverse covariance in the new statistic. Fixed-positive-field spatial tails are also summable, but their near-critical joint limit remains unpaid. The finite-source response measures have no atom at zero source strength. No positive lower bound for either budget has been proved. See [collective-response.md](../work/collective-response.md).
+
+### 4.20 A scalar non-Gaussianity witness needing only ordinary GHS
+
+For a nonnegative summable lattice source X=sum_i w_i sigma_i in the original zero-field state, write v=E X^2 and c_i=E[X sigma_i]. Spin flip gives the exact decomposition
+\[
+\boxed{
+-\kappa_4(X)=
+2\sum_iw_ic_i^3
++\sum_iw_i[-\kappa_3(X\mid\sigma_i=+)].
+}
+\tag{S45}
+\]
+Each summand is nonnegative. The conditional plus-pin Ising law has nonnegative induced fields, so ordinary GHS supplies the conditional third-cumulant sign. No signed covariance adoption is needed here.
+
+If w_i=b_a psi(ai), b_a tends to zero and v_a stays bounded, GKS, GHS and monotonicity yield
+\[
+\sup_i c_i\le t^{-1}e^{t^2v_a/2}M(t b_a\|\psi\|_\infty)
+\longrightarrow0.
+\]
+Therefore the first term in (S45) vanishes. For pressure normalization it is at most C(a^3/b_a)^2=o(1). Define the remaining positive budget
+\[
+\mathcal K_a(\psi)=
+\sum_i b_a\psi(ai)[-\kappa_3(X_{a,\psi}\mid\sigma_i=+)].
+\tag{S46}
+\]
+Along each actual moment-convergent tangent,
+\[
+\mathcal K_a(\psi)\longrightarrow-\kappa_4(\Phi(\psi)).
+\tag{S47}
+\]
+The finite-mesh Lee--Yang lower bound then implies that the entire tangent is Gaussian if and only if this budget tends to zero for every nonnegative compact smooth psi. The zero field is included in that criterion.
+
+A positive liminf of this budget for even one such psi would simultaneously force noncollapse and a strictly non-Gaussian marginal, since 0<=K_a<=2v_a^2. Under an already supplied nonzero subquadratic tangent its positive lower bound follows quantitatively from Lee--Yang; the converse direction does not supply a new model lower bound automatically. At finite source strength the same quantity is the zero-strength derivative of the conditional covariance budget in Section 4.19, and the integrated budget realizes the scalar Gaussian free-energy deficit. See [conditional-nonlinearity.md](../work/conditional-nonlinearity.md).
+
+
 ## 5. What the Bałaban analogy actually changed
 
 The analogy led to an exact eliminated-variable model, a test of uniform fiber estimates, and a distinction between averaged control and inductive effective-density closure. It also prompted an explicit normalization drift rather than treating a field-strength factor as already constant. The detailed explanation and primary references are in [balaban-transfer.md](../work/balaban-transfer.md).
 
-The concrete result is that **uniformly massive fibers are unavailable for this dimer map, while averaged fluctuations, shrinking-mesoscopic replacement and a quantitative sparse-exception approximation are available**. Retaining the exceptional cluster colors now gives a uniformly small, finite-range conditional action for the original smooth sources. True conditional centering also controls finite source tilts and all fixed connected responses after averaging the geometry. These conclusions separate source integration from the law of the retained variables: correlations of that geometry, locality of its nonlinear predictor, and the class of the next effective density remain unclosed. No controlled iterative critical RG trajectory or non-Gaussian fixed point has been constructed.
+The concrete result is that **uniformly massive fibers are unavailable for this dimer map, while averaged fluctuations, shrinking-mesoscopic replacement and a quantitative sparse-exception approximation are available**. Retaining the exceptional cluster colors gives a uniformly small, finite-range conditional action for the original smooth sources. True conditional centering now supports a growing hierarchy of exact retained records: a terminal fluctuation budget controls all connected source responses and normalized reconstruction of the full tilted spin law, without an error proportional to the number of levels.
+
+This advances the iterative source-integration component. The actual zero-source retained law and conditional kernels are still required inputs; their spatial locality and a stable class of effective interactions remain unclosed. The new positive pinned cumulant and conditional covariance budgets locate the remaining collective nonlinearity in actual spin statistics. A lower bound for those budgets could connect source integration to noncollapse, but has not been derived. No controlled critical RG trajectory or non-Gaussian fixed point has been constructed.
 
 ## 6. Remaining targets and immediate continuation
 
-1. **Noncollapse at the actual normalization.** Prove bounded u_R, its equivalent ordinary wired-mass lower quantile, or another spatial-to-pressure comparison. The reflected-current lower bounds and scale-density results supply actual fluctuation mass but have not matched it to b_a. The p=4/3 upper-pressure shortcut is a precisely isolated special case, not an assumed exponent or the default physical target. Intersecting pressure-good scales with a quantitatively sufficient set of noncollapse scales is another route.
-2. **The retained effective law.** The eliminated smooth-source contribution is now controlled through all fixed cumulants and finite source tilts. Derive a spatially stable norm for the true predictor and retained density, or a collective estimate for the positive magnetic remainder B_h. Rooted disagreement-cluster uniform integrability CP14 remains a possible sufficient locality target, but is not needed for the source-error result already proved. Uniform small-color action and a large analytic source radius do not by themselves close a second integration step.
+1. **A nonzero collective budget at the actual normalization.** Prove a positive liminf for K_a(psi) on one fixed positive bump, bounded u_R, its equivalent ordinary wired-mass lower quantile, or another spatial-to-pressure comparison. The reflected-current estimates supply actual fluctuation mass but have not matched it to b_a. The bounded-amplitude p=4/3 upper-pressure shortcut is now excluded for the target model and is no longer a viable premise. Pressure-good scales with a quantitatively sufficient noncollapse budget remain a possible route.
+2. **The retained effective law.** A growing hierarchy of exact conditional source integrations is now controlled without a scale-count penalty. Derive spatial control of the true predictors, retained zero-source law and conditional kernels, or a scale-stable lower/locality estimate for the positive conditional covariance budget J_h and its local-source counterpart. Rooted disagreement-cluster uniform integrability CP14 remains a possible sufficient locality target, but is not required for the source-reconstruction results already proved. Controlled iteration of the source kernels does not identify a spatially closed effective-interaction class.
 3. **Covariance and normalization.** Establish the three full-mesh Gaussian variance limits in Section 4.12, or another actual-model mechanism giving pressure regular variation and exact covariance. The new finite-observable criterion separates this task from full higher-moment uniqueness. Remove the remaining slowly varying amplitude by paying the logarithmic primitive.
 4. **Original normalization and uniqueness.** Obtain nondegeneracy, the required fixed pure-power amplitude and full-sequence higher-moment convergence at that normalization. A unique covariance under a conditional criterion does not identify the non-Gaussian law.
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
-The work above consists of exploratory calculations, not independent audits. The new lattice correlation and source-error estimates are actual-model deductions with the displayed provenance; the noncollapse, normalization and uniqueness inputs remain unpaid except in explicitly conditional packages. The complete proof obligations in items 4--5 remain open. Written proof steps and narrowly selected primary sources are the validation in this batch; no numerical simulation or software test could certify these theorem claims.
+The work above consists of exploratory calculations, not independent audits. The current-intersection exclusion, pure-power dimension restriction, multistage source estimates and scalar pin diagnostic have complete written derivations with the displayed published inputs. The arbitrary-signed-test covariance response keeps its explicit nonpublic comparison adoption. Noncollapse, normalization and uniqueness remain unpaid except in the stated conditional packages. The complete proof obligations in items 4--5 remain open. Written proof steps and narrowly selected primary sources are the validation in this batch; no numerical simulation or software test could certify these theorem claims.
