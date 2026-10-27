@@ -12,14 +12,18 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Conditional fluctuation](work/conditional-fluctuation.md) | Exact dimer fiber, obstruction to uniform fiber mass, averaged fluctuation control, and mesoscopic replacement |
 | [Conditional locality](work/conditional-locality.md) | Exact Fourier-modulus formulation, nonlinear conditional predictor, and the limit of covariance-only bounds |
 | [Conditional paths](work/conditional-paths.md) | Exact two-replica FK mixture, root-cluster uniform-integrability target, Gaussian occupancy bound, and failure of residual Lee--Yang closure |
+| [Residual integrability](work/residual-integrability.md) | Actual exponential cluster-occupancy budget, finite-range conditional color action, and sparse-exception field approximation; susceptibility uniform integrability remains open |
 | [Source growth](work/source-growth.md) | Arbitrary-source pressure domination, pressure normalization, compactness, and the plus-boundary interface |
 | [Boundary pressure](work/boundary-pressure.md) | Scalar block-sum entropy bridge, actual surface-order bound, and finite-field screening |
 | [Boundary entropy response](work/boundary-entropy-response.md) | Actual o(R^2) entropy improvement, hard-event free-energy cancellation, positive-source response, and a precise annular FK criterion |
+| [Scalar boundary entropy](work/scalar-boundary-entropy.md) | Replace hard entropy by standardized boundary mean, noisy scalar overlap, or an ordinary wired-mass quantile; derive conditional strict infrared improvements |
+| [Annular screening](work/annular-screening.md) | Exact full-shell entropy contraction, nested-shell product and wired-arm contraction in terms of the actual annular free energy |
 | [Pressure scaling](work/pressure-scaling.md) | Conditional pure-power and non-Gaussian criteria, quantitative fourth cumulant, and normalization drift |
 | [Pressure entropy criterion](work/pressure-entropy-criterion.md) | Bounded scalar entropy prevents pressure-tangent collapse; two scalar hypotheses imply non-Gaussian pure-power tangents |
 | [Pressure record selection](work/pressure-record-selection.md) | Select subquadratic pressure tangents using the actual critical magnetic lower bound; bounded entropy alone then implies a nonzero non-Gaussian selected tangent |
 | [Pressure covariance](work/pressure-covariance.md) | Conditional susceptibility powers, quantitative contact removal, covariance comparability, bounded insertions, and gapless spectral estimates |
 | [Pressure endpoint](work/pressure-endpoint.md) | Corrected OS growth on all multi-variable tests and strict exclusion of p<=6/5 for a nonzero tangent with a global Lp source bound, using the named reconstruction and massless rigidity theorems |
+| [Pressure dilation](work/pressure-dilation.md) | Three unproved full-mesh Gaussian-variance limits imply pressure regular variation, exact unique covariance and non-Gaussian tangents; amplitude and higher-law uniqueness remain separate |
 | [Pressure tangent](work/pressure-tangent.md) | Actual-model finite mirrors, continuous stationarity, moment determinacy, and full polynomial spectral wedges |
 | [Reflection route](work/reflection-route.md) | Direct two-mirror lemma and a smaller-premise conditional all-order rotation theorem |
 | [Pressure rotation bridge](work/pressure-rotation-bridge.md) | Exact one-bump reduction and actual tangent rotations, adopting the named frozen covariance and hierarchy statements |

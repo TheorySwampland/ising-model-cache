@@ -1,8 +1,8 @@
 # Research status — Phase 2, session 2
 
-Date: 2026-10-27. Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
+Updated: 2026-10-26 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: the second batch starts from published main `b3219edd59dd20d99f217498b63801de0d3044fd`; its entropy, conditional-locality, clustering and pressure-selection/covariance results were published in `7bc16c046748f691326f8229c60e1f79da1d8721`. The endpoint continuation additionally proves a strict necessary inequality p>6/5 for a nonzero actual tangent with a global Lp source bound, adopting the named frozen covariance/rotation results and standard OS II/massless Jost--Schroer theorems. It also supplies corrected OS growth on arbitrary multi-variable tests. The original proposition remains open.
+Continuation checkpoint: this batch starts from published main 669f471ef4ad4ad8e336b5ae7449b3077b67608b, which includes the preceding entropy/pressure batch 7bc16c046748f691326f8229c60e1f79da1d8721 and the strict endpoint deduction. It weakens the noncollapse input to a standardized boundary mean or noisy overlap, derives an exact annular entropy channel, obtains an actual sparse-exception cluster approximation, and gives a three-scalar-limit criterion for exact covariance and pressure regular variation. The new uniform mean and scalar convergence inputs are not proved. The original proposition remains open.
 
 ## 1. Exact target and present verdict
 
@@ -23,6 +23,7 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 * Starting main commit: `cc607915133250b682262c5385a8052277f363cc`.
 * Frozen predecessor: `ACACIA0047/ising-model` at `ad44e35149b82033b1705c47aabe30227b469c73`, read only. The local navigation is a guide to sources, not an assumption that all indexed claims are established.
 * YM inspiration: RP1 at `ethanwsussman/Yang--Mills-LLM-experiment`, commit `af96f9c5ec6d05a5c8f251256d87970d73b7f25a`. Its unvetted general rotation theorem is not used as a black box.
+* A concurrent session-1 retained-response result at 4c5e2dde76579b79e0cc926dbc13b7c40d3bd166 is used read only in annular-screening.md, Section 7. Its deterministic variance ceiling and actual conditional predictor are explicit inputs to that short cross-route corollary.
 * Other research units, root instructions, and frozen inputs are not modified. Publications preserve any concurrent main-branch work using the current tree and an expected-head update.
 
 ## 3. Results for the original model
@@ -42,7 +43,11 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 | Scalar block-sum entropy controls the actual plus-boundary mean and pressure budget | Exact inequalities BP4 and BP15; subsequent shell/GHS argument improves its actual upper bound to o(R^2) | [Boundary pressure](../work/boundary-pressure.md), [ER4--ER6](../work/boundary-entropy-response.md) |
 | Conditional locality equals a uniform residual-spectrum modulus | Exact finite-torus equivalence; linear retained observables miss the relevant predictor | [CL8, CL14--CL20](../work/conditional-locality.md) |
 | Conditional locality equals root-cluster uniform integrability in an exact replica FK mixture | Actual finite-torus identity and equivalence; Gaussian occupancy bound does not yet prove the required uniform integrability | [CP7--CP22](../work/conditional-paths.md) |
+| Exponential moment for the cluster intersection-square sum and sparse exceptional occupancy | Actual replica/FK tori and their local-limit augmentation; preserves the original free-state spin marginal | [Residual integrability](../work/residual-integrability.md) |
+| Sparse-exception modification at pressure scale with error and physical short-cluster diameter O(a^(1/8)) | A coupled approximation of the actual field; conditional color locality does not imply locality after averaging the geometry | [Residual integrability](../work/residual-integrability.md) |
 | Averaged replica residual fails Ising Wick and Lee--Yang structure | Actual one-site fourth cumulant is strictly positive, with explicit off-imaginary mgf zeros | [CP33--CP37](../work/conditional-paths.md) |
+| Exact annular KL contraction and nested-shell entropy product | All finite outer-record laws; contraction depends on the actual unknown annular free energy F_R | [AS5--AS20](../work/annular-screening.md) |
+| Gaussian-observed entropy/overlap and ordinary wired-mass criterion | Exact equivalences with the standardized plus-block mean; no uniform bound is inferred | [SB8--SB24](../work/scalar-boundary-entropy.md) |
 | Full-law mixing, all-moment OS clustering, unique OS vacuum | Every pressure tangent, adopting the already named frozen covariance tail; association transfer and nonlinear covariance bound proved directly | [AC3--AC16](../work/association-clustering.md) |
 | Corrected OS II linear-growth bound on arbitrary multi-variable Schwartz tests | Every pressure tangent; positive moment measures and the Ising pairing bound give a direct weighted-measure proof | [EP4--EP7](../work/pressure-endpoint.md) |
 | Selected pressure tangent has a subquadratic source envelope and no contacts | Actual critical magnetic lower bound plus record-scale selection; the selected tangent may be zero | [RS3--RS12, RS19--RS20](../work/pressure-record-selection.md) |
@@ -139,6 +144,8 @@ A_-h^p\le P(h)\le A_+h^p\quad(h\downarrow0),
 
 would imply tightness, same-normalization nondegeneracy, all mixed-moment subsequential convergence, and a strictly negative compact-smear fourth cumulant at the original pure-power normalization b_a=c a^{3/p}. No separate variance exponent is assumed in this implication. With the named frozen symmetry inputs adopted, those tangents also have the rotational and regular-hierarchy conclusions above; the new association argument supplies clustering and the unique OS vacuum. **Uniqueness of the tangent, exact two-point power and special conformal covariance remain open even under (S7).** The full derivation is [pressure-entropy-criterion.md](../work/pressure-entropy-criterion.md), with the further consequences in [pressure-covariance.md](../work/pressure-covariance.md).
 
+The present continuation weakens the entropy premise in this entire noncollapse argument to bounded standardized plus-block mean, as explained in Section 4.9. Bounded hard scalar entropy remains sufficient, but is no longer the preferred missing input.
+
 ### 4.5 Selected non-Gaussian tangents need no pressure regular-variation hypothesis
 
 The actual critical mean-field lower bound M(h)>=c h^(1/3) supplies P(h)>=c' h^(4/3). For p>4/3, P(h)/h^p tends to infinity as h goes to zero. Choosing record maxima of this ratio gives scales h_n with P(sh_n)/P(h_n)<=s^p for s>=1 in the relevant small-field interval. A diagonal choice p_n decreasing to 4/3, combined with a_n=P(h_n)^(1/3), yields an actual pressure tangent obeying
@@ -205,18 +212,121 @@ This implication does not assume bounded scalar entropy, a lower pressure power,
 
 If the upper pressure hypothesis P(h)<=C h^p holds with 1<p<=6/5, tightness and the absence of any nonzero tangent imply convergence to zero along **all** real meshes at b_a=c a^(3/p), with every fixed mixed moment tending to zero. This is a conditional zero-limit result at that normalization, not a negation of the original proposition's possible normalization with Delta>1/2. In the nonzero two-sided-pressure/entropy package, the strict lower bound on p is now a consequence rather than an additional independent restriction.
 
+### 4.9 Scalar overlap and a typical wired-mass event suffice for noncollapse
+
+Put V_R=Var_mu(S_(B_R)) and
+
+\[
+u_R=\frac{E_{B_{2R},+}S_{B_R}}{\sqrt{V_R}}.
+\tag{S13}
+\]
+
+Actual GHS and domain comparison give Var_+(S_(B_R))<=V_R. The direct pressure bridge is
+
+\[
+L^3P(b)\le C u_{\lfloor L/3\rfloor}\sqrt{Q_L(b)}
+                  +\tfrac12Q_L(b).
+\tag{S14}
+\]
+
+Thus sup_R u_R<infinity suffices for nonzero pressure tangents and, together with the actual record-scale construction, a selected nonzero non-Gaussian tangent. This is weaker than controlling the hard scalar entropy d_R, which implies u_R^2<=2d_R.
+
+Add independent Gaussian observation noise of variance exactly V_R to each block-sum law, without changing the target field. If tilde d_R and tilde o_R denote the resulting relative entropy and overlap, then
+
+\[
+\frac{u_R^2}{4}\le\widetilde d_R\le1+\frac{u_R^2}{2},
+\qquad
+2\Phi_{\rm G}\!\left(-\frac{\sqrt{u_R^2+2}}2\right)
+\le\widetilde o_R\le
+\min\!\left(1,\frac{16}{u_R^2+8}\right).
+\tag{S15}
+\]
+
+Consequently bounded u_R, bounded observed entropy and uniformly positive observed overlap are equivalent. Positive overlap of the unsmoothed scalar laws is already sufficient. No atomwise comparison or log-concavity of the magnetization distribution is assumed.
+
+There is also an ordinary outer-wired FK formulation, without an additionally pinned inner shell. Let W_R count vertices in B_R connected to the fixed-plus exterior of B_(2R). Exact conditional coloring gives E W_R=E_+S_(B_R) and Var W_R<=V_R. A scale-uniform event
+
+\[
+\Pr\{W_R\le K\sqrt{V_R}\}\ge\epsilon>0
+\tag{S16}
+\]
+
+therefore implies u_R<=K+sqrt((1-epsilon)/epsilon). Conversely bounded u_R gives such a lower quantile. The event permits boundary clusters to enter the observation block while restricting their aggregate mass at the fluctuation scale. It is a weaker geometric target than complete annular nonconnection.
+
+The same note proves that the orientation part of hard scalar entropy costs at most log 2; any divergence is in the distribution of |S|. It also gives an exact projected Fisher-score route to (S13). Under bounded u_R, the actual infrared bound and the explicitly adopted endpoint theorem further imply chi_R=o(R^2), m_R^+=o(R^(-1/2)), P(h)=o(h^(6/5)), M(h)=o(h^(1/5)), and b_a/a^(5/2)->infinity. No positive exponent gap is derived. All uniform hypotheses remain unpaid; see [scalar-boundary-entropy.md](../work/scalar-boundary-entropy.md).
+
+### 4.10 Annular free energy controls an entire inward entropy channel
+
+Let F_R=log(Z_(++)/Z_(-+))=-log epsilon_R for the exact annulus already defined, with epsilon_R its physical nonconnection probability. For the actual conditional channel Pi_R from outer-shell records to inner-shell records, ferromagnetic log-supermodularity gives a common component of weight e^(-2F_R). Thus for arbitrary outer-record laws alpha,beta,
+
+\[
+D(\alpha\Pi_R\|\beta\Pi_R)
+\le(1-e^{-2F_R})D(\alpha\|\beta).
+\tag{S17}
+\]
+
+This retains the full interior partition weight and applies to mixed-sign records without using GHS at mixed fields. On nested dyadic shells, the deep-interior entropy is at most the single top-shell cost F_top times the product of these contraction factors. A uniform finite F_R would yield polynomial full-configuration entropy screening in the ratio of radii.
+
+The same physical annular probability gives m_(2R)^+<=(1-epsilon_R)m_R^+. Combined with the classical critical lower bound m_R^+>=c/R, an eventual uniform F_R<C<log2 is impossible. Thus critical annular interaction cannot be treated as arbitrarily weak. No uniform finite F_R has been proved, and large-radius-ratio screening alone does not pay the comparable-radius noncollapse input. See [annular-screening.md](../work/annular-screening.md).
+
+A read-only combination with session 1's retained-response budget gives two further exact implications. For a genuinely separating retained grid, the plus-boundary source mean equals the mean of its true nonlinear conditional predictor, with no mean-replacement error. The outward annular channel also contracts chi-square; when the discarded conditional variance is measurable inside the first shell, the complete Brownian observation response budget gains the spatial factor product_j(1-e^(-2F_j)). No scale-uniform factor or signal-relative response estimate is thereby obtained. The pinned source, hypotheses and formulas are in AS23--AS30.
+
+### 4.11 A sparse-exception approximation from the actual replica geometry
+
+In the exact replica/FK augmentation, let
+
+\[
+\mathcal V_B=\sum_C|C\cap B|^2.
+\]
+
+Conditional fair coloring and Gaussian integration upgrade the source bound to
+
+\[
+E\exp\!\left(\frac{\beta_c\mathcal V_B}{|B|}\right)
+\le\sqrt2.
+\tag{S18}
+\]
+
+Let E_n be the vertices belonging to clusters larger than n. Connectedness gives |E_n cap B|<=mathcal V_(B^(+n))/(n+1). Consequently for boxes of side R>=n and every fixed moment order r, the exceptional occupancy has Lr norm at most C_r |B|/(n+1). Unlike a first-moment density estimate, this controls arbitrary bounded modifications on those vertices in every fixed field moment.
+
+At pressure normalization the actual lower bound P(h)>=c h^(4/3) gives b_a<=C a^(9/4). Choosing n=floor(a^(-7/8)) therefore makes both the physical diameter of a retained small color cluster and the Lr error of arbitrary uniformly bounded fine-spin modifications on exceptional dimers O(a^(1/8)), for every fixed Schwartz test. The local-limit construction keeps the original infinite free spin law as a marginal; it does not assert that two limiting replicas are conditionally independent given the entire infinite retained record.
+
+Conditioned on the geometry, the small colors have an explicit finite-range log-cosh source action and controlled higher source responses. The actual finite posterior kernel also has finite-range approximations with uniform ell^p error at most (4 beta_c)^(-1)(n+1)^(-(1-1/p)) for every p>1. The ell^1 endpoint is still the unpaid rooted-cluster uniform integrability.
+
+Averaging the random geometry can reintroduce distant higher correlations: the fourth cumulant has the exact decomposition -2 E sum_C a_C^4 + 3 Var(sum_C a_C^2). Color deletion by itself does not construct an iterated effective-measure class. See [residual-integrability.md](../work/residual-integrability.md).
+
+### 4.12 Three full-mesh Gaussian variance limits determine exact covariance
+
+Let psi(x)=exp(-|x|^2/2), psi_R(x)=psi(x/R), and v_a(R)=Var Phi_a(psi_R) at pressure normalization. Suppose only the three scalar quantities v_a(1), v_a(2), v_a(3) converge along **all real meshes**, with the first limit positive. These convergence assertions are new unpaid inputs, not consequences of subsequence compactness.
+
+The exact lattice dilation identity determines the limits of b_a/b_(a/2) and b_a/b_(a/3). Their multiplicative cocycle and monotonicity extend the ratios from the dense group generated by 2 and 3 to every radius. Hence b_a is regularly varying with index q and P with index p=3/q. The actual magnetic lower bound gives p<=4/3. The adopted radial covariance and strict endpoint theorem force p>6/5.
+
+Moreover every tangent has Var Phi(psi_R)=v_1 R^(2q). Gaussian autocorrelation makes this a Laplace transform of the radial covariance measure. Uniqueness of that transform identifies the entire covariance, including the absence of a contact atom:
+
+\[
+C_0(r)=A_\Delta r^{-2\Delta},\qquad
+\frac12<\Delta=3-\frac3p\le\frac34,\qquad
+A_\Delta=\frac{v_1}
+ {2^{4-2\Delta}\pi^{5/2}\Gamma(3/2-\Delta)}.
+\tag{S19}
+\]
+
+Thus these three scalar limits imply full-mesh convergence of all second moments, and every tangent is nonzero and non-Gaussian with the exact same two-point function. They do not imply uniqueness of higher moments. Dilation acts on the tangent set and becomes a symmetry of the full law only if that remaining uniqueness is supplied.
+
+The normalizer still has the form b_a=a^q L(a), with L slowly varying. A fixed finite positive pure-power amplitude is equivalent here to L(a) tending to a finite positive limit; variance alone detects the failure if L tends to zero, infinity or distinct positive values. The amplitude primitive and special conformal covariance remain open. See [pressure-dilation.md](../work/pressure-dilation.md).
+
 ## 5. What the Bałaban analogy actually changed
 
 The analogy led to an exact eliminated-variable model, a test of uniform fiber estimates, and a distinction between averaged control and inductive effective-density closure. It also prompted an explicit normalization drift rather than treating a field-strength factor as already constant. The detailed explanation and primary references are in [balaban-transfer.md](../work/balaban-transfer.md).
 
-The concrete result is that **uniformly massive fibers are unavailable for this dimer map, while averaged fluctuations and shrinking-mesoscopic replacement are available**. No controlled iterative critical RG trajectory or non-Gaussian fixed point has been constructed.
+The concrete result is that **uniformly massive fibers are unavailable for this dimer map, while averaged fluctuations, shrinking-mesoscopic replacement and a quantitative sparse-exception approximation are available**. The present cluster decomposition gives a finite-range conditional color action outside a controlled exceptional set. Correlations of its random geometry and the class of the next effective density remain unclosed. No controlled iterative critical RG trajectory or non-Gaussian fixed point has been constructed.
 
 ## 6. Remaining targets and immediate continuation
 
-1. **Averaged locality.** Prove rooted disagreement-cluster uniform integrability CP14, equivalently the uniform Fourier modulus CL16/CL20. The actual occupancy and path-overlap formulas now expose the missing sparse-long-cluster estimate. Higher connected responses and a second-step effective class still need control; the exact residual Lee--Yang obstruction rules out an automatic reuse of the original Ising class.
-2. **Boundary payment.** Improve the actual o(R^2) entropy bound toward a bound useful in (S6). The new integrated shell response or the precisely defined plus/plus FK nonconnection criterion are sufficient routes. The worst-shell GHS bound remains too large even if supplied the expected boundary magnetization power; further screening or likelihood averaging is necessary.
-3. **Normalization and contact.** The rotation, clustering and corrected-OS-growth package is paid for each pressure tangent with the named frozen inputs adopted. Contacts are removed along the selected subquadratic tangent, and at all orders under the conditional pressure power. A nonzero global Lp tangent forces p>6/5, but nondegeneracy and pressure asymptotics remain actual-model targets, as does an admissible constant pure-power amplitude.
-4. **Original normalization and uniqueness.** Obtain nondegeneracy, a dimension in (1/2,1), a constant pure-power amplitude, and full-sequence convergence.
+1. **Boundary payment.** Prove bounded u_R, or the equivalent positive observed overlap or ordinary wired-mass lower quantile (S16). This is the preferred sufficient input for noncollapse; the stronger hard entropy and worst-record annular criteria need not be imposed. The projected scalar response preserves information which a full boundary-variance estimate discards. None of these uniform estimates is proved.
+2. **Averaged locality.** Prove rooted disagreement-cluster uniform integrability CP14, equivalently the uniform Fourier modulus CL16/CL20, or derive a sufficient iterated response estimate from the new sparse-exception decomposition. Finite-range conditional colors do not control the correlations of the random geometry. Higher connected responses after its integration and a second-step effective class remain open.
+3. **Covariance and normalization.** Establish the three full-mesh Gaussian variance limits in Section 4.12, or another actual-model mechanism giving pressure regular variation and exact covariance. The new finite-observable criterion separates this task from full higher-moment uniqueness. Remove the remaining slowly varying amplitude by paying the logarithmic primitive.
+4. **Original normalization and uniqueness.** Obtain nondegeneracy, the required fixed pure-power amplitude and full-sequence higher-moment convergence at that normalization. A unique covariance under a conditional criterion does not identify the non-Gaussian law.
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
 The work above consists of exploratory calculations, not independent audits. The new scalar entropy and pressure criteria specify remaining original-model estimates; they do not discharge them. The complete proof obligations in items 4--5 remain open. Written proof steps and narrowly selected primary sources are the validation in this batch; no numerical simulation or software test could certify these theorem claims.
