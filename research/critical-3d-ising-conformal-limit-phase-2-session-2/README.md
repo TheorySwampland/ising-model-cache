@@ -11,6 +11,7 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Bałaban transfer](work/balaban-transfer.md) | Explain which constructive-RG ideas led to actual Ising estimates and which closures remain missing |
 | [Conditional fluctuation](work/conditional-fluctuation.md) | Exact dimer fiber, obstruction to uniform fiber mass, averaged fluctuation control, and mesoscopic replacement |
 | [Conditional locality](work/conditional-locality.md) | Exact Fourier-modulus formulation, nonlinear conditional predictor, and the limit of covariance-only bounds |
+| [Checkerboard noise](work/checkerboard-noise.md) | Exact local integration identifies an independent ultraviolet white noise, a deterministic leading quadratic source correction and improved entropy reconstruction; the retained action generates negative four-spin terms |
 | [Conditional paths](work/conditional-paths.md) | Exact two-replica FK mixture, root-cluster uniform-integrability target, Gaussian occupancy bound, and failure of residual Lee--Yang closure |
 | [Residual integrability](work/residual-integrability.md) | Actual exponential cluster-occupancy budget, finite-range conditional color action, and sparse-exception field approximation; susceptibility uniform integrability remains open |
 | [Replica geometry](work/replica-geometry.md) | Quadratic generating-function/cumulant replacement, fourth-order retained-source entropy error, uniform small-color source action, and mesoscopic multipole records |
@@ -18,6 +19,7 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Separator flow](work/separator-flow.md) | Retained separator spins give exact local posterior factors, local backward kernels and a finite-range retained law; smooth-source reconstruction is controlled uniformly over all feasible records |
 | [Separator observables](work/separator-observables.md) | Sparse separator fields vanish in the original law; one interior magnetization per block approximates field moments and source tilts while preserving positive-source inequalities |
 | [Separator response](work/separator-response.md) | Uniform smooth-source conditional channels, Fisher information and entropy-budget estimates quantify the extra information carried by separators after block magnetizations |
+| [Retained entropy flow](work/retained-entropy-flow.md) | Separator spins alone support nested zero-source local heat-bath kernels with vanishing smooth-source entropy loss; direct bond deletion still costs microscopic surface-order entropy |
 | [Source growth](work/source-growth.md) | Arbitrary-source pressure domination, pressure normalization, compactness, and the plus-boundary interface |
 | [Boundary pressure](work/boundary-pressure.md) | Scalar block-sum entropy bridge, actual surface-order bound, and finite-field screening |
 | [Boundary entropy response](work/boundary-entropy-response.md) | Actual o(R^2) entropy improvement, hard-event free-energy cancellation, positive-source response, and a precise annular FK criterion |
@@ -35,6 +37,8 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Collective response](work/collective-response.md) | Exact conditional covariance budget carries finite-source and homogeneous magnetic response; the former has an O(a^(1/2)) predictor error, with the signed comparison explicitly adopted |
 | [Local pressure response](work/local-pressure-response.md) | Field-dependent surface error controls local pressure and magnetization; a quantitative reverse comparison localizes homogeneous covariance response in expanding source boxes |
 | [Bond response](work/bond-response.md) | Microscopic gradient response separates an O(P) explicit term from a necessary collective term; exact weakened-interface budgets give a new conditional noncollapse criterion |
+| [Interface gradient](work/interface-gradient.md) | Public switching pays an O(log L) near-plane gradient budget and weighted all-space estimates on the actual cutting path; the unweighted far-normal tail is isolated |
+| [Interface current](work/interface-current.md) | Exact current deletion identifies magnetic survival on weakened graphs; near insertions cost O(P^(2/3)), leaving an explicit far-survival criterion for the total interface cost |
 | [Conditional nonlinearity](work/conditional-nonlinearity.md) | Public GHS gives a positive pinned third-cumulant budget that exactly detects continuum non-Gaussianity; a positive lower bound remains open |
 | [Pin response density](work/pin-response-density.md) | One-pin responses have bounded smooth partially smeared continuum densities; sparse separator pins carry vanishing nonlinear budget, and positive-test response needs only ordinary GHS |
 | [Pressure covariance](work/pressure-covariance.md) | Conditional susceptibility powers, quantitative contact removal, covariance comparability, bounded insertions, and gapless spectral estimates |

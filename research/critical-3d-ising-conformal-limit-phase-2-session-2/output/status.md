@@ -2,7 +2,7 @@
 
 Updated: 2026-10-27 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: this batch starts from published main 9935bd98d1aa26489af94be5e428729115ac0a9b and preserves the concurrent session-1 additions at df84fb4f9a4c238aff8594eac0f2bca520cc3ebe. Finite-window quantitative current mixing now gives an explicit iterated-logarithmic lower growth for the running magnetic amplitude A_*, strengthening the previous unboundedness result without a strict exponent change. The local separator representation gains a uniform smooth-source information norm, conditional-channel estimates and an entropy-budget extension. One-pin responses have uniquely identified smooth partially smeared continuum densities; scalar positive-test response needs only ordinary GHS and cannot concentrate on sparse separator pins. A separate bond-gradient decomposition pays an O(P) explicit term, a positive microscopic collective lower bound and a logarithmically divergent thermal collective budget; the actual weakened-interface upper bounds needed for fixed-support noncollapse remain open. The necessary original-target range 1/2<Delta_sigma<3/4 is unchanged, and the complete proposition remains open.
+Continuation checkpoint: this batch starts from published main c2e894f5e02b5b57601a2571180929ef1dd008fd and preserves the concurrent session-1 additions at e6ef4ca8908ab62ccd4ea3d8b1d43c5f9724740e. The new work targets actual local integration and the weakened-interface estimates left open in the previous batch. Exact checkerboard elimination identifies a separate ultraviolet white-noise limit and the deterministic quadratic source correction. A separator-only heat-bath flow replaces hard moment labels by actual nested conditional kernels with an additive source-entropy budget. Public current identities pay near-interface gradient and near-insertion magnetic contributions; their precise far tails remain open. The necessary original-target range 1/2<Delta_sigma<3/4 is unchanged, and the complete proposition remains open.
 
 ## 1. Exact target and present verdict
 
@@ -32,6 +32,10 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 * Pressure-adaptive-scale.md uses Panis v2 Theorem 5.3, Lemma 5.4 and the switching identities to derive a quantitative mixing estimate conditional on a finite marginal-correlation window. The qualitative general d=3 mixing theorem is not represented as a published quantitative theorem. All current paths remain unrestricted, with explicit root-tail and small-source cutoffs.
 * Pin-response-density.md uses ordinary GKS/GHS and the actual pressure source bound. Concurrent session 1's magnetic-localization-03.md at df84fb4f9a4c238aff8594eac0f2bca520cc3ebe was read in full; its overlapping pin-localization principle and different variance-normalized/Poisson scope are credited. It is not required by the new smooth-insertion proof. Separator-response.md independently develops source-family information rather than the concurrent all-strength Mellin transfer.
 * Bond-response.md retains the named signed covariance adoption only for its positive operator decomposition. Its scalar thermal pressure identity uses ordinary public inequalities. The homogeneous infrared estimate uniform on a fixed positive-beta interval is sourced to Froehlich--Simon--Spencer, Theorems 2.1--2.3 and Corollary 2.5; it is not assigned to weakened-edge graphs.
+* Checkerboard-noise.md uses the actual DLR product on one bipartite class, the existing pressure source bound and critical uniqueness from Aizenman--Duminil-Copin--Sidoravicius, arXiv:1311.1937v3, Theorem 1.2/Corollary 1.4 and Appendix B. Its white-noise, source-counterterm and entropy statements are derived in the note. No signed covariance adoption is needed.
+* Retained-entropy-flow.md uses original-state FKG/infrared control, monotonicity of actual finite conditional means, the existing pressure source envelope and elementary conditional entropy identities. Its kernels retain only separator spins. The cut-KL lower bound is an independent finite-energy/induced-matching calculation, not an assertion about the field-dependent interface pressure.
+* Interface-gradient.md uses the finite-graph random-current four-point identity from Aizenman--Duminil-Copin, arXiv:1912.07973v4, Sections 3.1--3.2. Interface-current.md uses that paper's source-removal Lemma A.1 and ordinary ghost switching. The new inequalities retain the specified weakened graphs; homogeneous infrared control is used only after restoring edges or at the restored endpoint. Neither note imports a four-dimensional scaling theorem, and the total-cost noncollapse implication needs no signed covariance adoption.
+* Concurrent session 1's retained-response-06.md at e6ef4ca8908ab62ccd4ea3d8b1d43c5f9724740e was read in full. Its microscopic boundary-information lower bound is complementary context, not an input to the new nested heat-bath proof. The introduction and initial spatial estimates of magnetic-localization-04.md were also consulted; its additional frozen growth inputs are not silently adopted by this batch.
 * Other research units, root instructions, and frozen inputs are not modified. Publications preserve any concurrent main-branch work using the current tree and an expected-head update.
 
 ## 3. Results for the original model
@@ -82,6 +86,12 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 | Smooth spatial pin-response density | At pressure normalization every fixed one-pin mixed cumulant is O(a^3/b); each supplied moment tangent uniquely determines bounded smooth partially smeared densities, with local uniform convergence | [PDN2--PDN23](../work/pin-response-density.md) |
 | Positive scalar response and microscopic pin invisibility | Ordinary GHS gives the positive-test continuum conditional covariance response; separator pin budget is O(1/m), while a single pin changes a fixed smooth-probe vector by O(a^3/b) in W1 | [PDN24--PDN33](../work/pin-response-density.md) |
 | Microscopic bond-gradient and thermal collective budgets | The explicit homogeneous bond term is O(P); the adopted positive collective term has a spectral lower bound and a normalized beta-integral at least (2/9)log(1/h)-C | [BR1--BR13](../work/bond-response.md) |
+| Exact checkerboard ultraviolet noise and source correction | All-mesh white-noise limit independent of every supplied pressure tangent; deterministic leading quadratic source term and o(epsilon^2) higher-cumulant errors, epsilon^2=b^2 a^(-3) | [CB17--CB27](../work/checkerboard-noise.md) |
+| Checkerboard source reconstruction and generated local interactions | Both KL errors are o(epsilon^4) using the exact source-dependent product kernel; the zero-source retained action has an explicitly negative four-spin coefficient | [CB4--CB7, CB28--CB31](../work/checkerboard-noise.md) |
+| Separator-only local entropy flow | Actual source-independent zero-source heat-bath kernels are nested projections; signed smooth-source endpoint KL is controlled and the sum of forward multiscale losses is exactly the terminal loss | [EF13--EF15, EF25--EF39](../work/retained-entropy-flow.md) |
+| Dynamically preserved entropy class and microscopic cutting obstruction | The heat-bath coupling costs C(v+qH); both KLs for deleting a finite bond set are comparable to its size, and q H_cut>=c m^2 rules out using this sufficient entropy budget for full grid cutting | [EF43--EF56](../work/retained-entropy-flow.md) |
+| Near-plane integrated gradient bound | Actual simultaneous cut interpolation, full transverse extent: normal depths at most L cost O(log L); summable normal weights admit an all-space torus-limsup bound | [IG5--IG14](../work/interface-gradient.md) |
+| Current-deletion formula and target-scale near magnetic cost | Actual finite weakened graphs: exact cavity magnetization identity; all near insertions at radius ceil(P(t)^(-1/6)) contribute at most C P(h)^(2/3) to the averaged interface response | [IC6, IC12--IC16](../work/interface-current.md) |
 
 The three central formulas are
 
@@ -1110,6 +1120,218 @@ would imply F_(B_L)(h)>=L^3P(h)/2 for L=ceil(rP(h)^(-1/3)) and sufficiently larg
 Both interface upper bounds remain unproved. The homogeneous Fourier estimate cannot be transferred to those graphs by assertion. Even changing only a single bond gives the exact identity E'(J)=-[r_h(J)+r_0(J)]E(J), so weakening that bond increases its own field response; separate GKS monotonicity of the two pair correlations does not order their difference across the full cutting path. See [bond-response.md](../work/bond-response.md).
 
 
+### 4.29 Exact checkerboard integration separates ultraviolet noise from the retained field
+
+Keep every odd spin and condition on their sigma-algebra O. The even spins are independent, with local fields H_x=beta_c sum_(y~x) sigma_y, conditional means m_x=tanh H_x and variances v_x=sech^2 H_x. Let vbar=E v_0>0. At pressure normalization,
+
+\[
+X_a(f)=M_a(f)+\epsilon_a\Xi_a(f),\qquad
+M_a(f)=E[X_a(f)\mid O],\quad
+\epsilon_a^2=b_a^2a^{-3}\le Ca^{3/2}.
+\tag{S85}
+\]
+
+Here Xi_a(f)=a^(3/2) sum_(x even) f(ax)(sigma_x-m_x). Conditional independence gives all-record sub-Gaussian bounds. Critical uniqueness gives spatial averaging of the bounded local variance v_x, with no mixing-rate assumption. Consequently Xi_a converges along all meshes to a centered white noise W of covariance
+
+\[
+E[W(f)W(g)]=\frac{\bar v}{2}\int fg.
+\tag{S86}
+\]
+
+Its conditional characteristic function given O tends in L1 to a deterministic Gaussian characteristic function. Thus it is asymptotically independent of every bounded mesh-dependent retained observable. Along any pressure tangent, (X_a,Xi_a) converges jointly to (Phi,W) with independent components and all mixed moments. The factor epsilon_a tends to zero, so this separate white-noise limit is not an added contact component inside Phi; Phi may still vanish.
+
+The exact centered conditional log source correction is
+
+\[
+W_a(f)=\sum_{x\in E}\{
+\log\cosh(H_x+b_af(ax))-\log\cosh H_x-b_af(ax)m_x\}.
+\]
+
+It has the deterministic leading term
+
+\[
+W_a(f)=\epsilon_a^2\frac{\bar v}{4}\int f^2
+       +o_{L^p}(\epsilon_a^2),\qquad p<\infty.
+\tag{S87}
+\]
+
+The same expansion is locally uniform for complex finite source families. It follows that the covariance of X_a minus that of M_a equals epsilon_a^2 vbar integral(fg)/2+o(epsilon_a^2), while every connected cumulant of order at least three differs by o(epsilon_a^2). Uniform exponential moments justify analytic logarithms and differentiation. No polynomial rate is assigned to the little-o term.
+
+Replace the exact odd-spin source marginal by exp(M_a(f))/Z_M and reconstruct even spins with the actual source-tilted Bernoulli kernels. The resulting law tilde_mu_f obeys
+
+\[
+D(\mu_f\Vert\widetilde\mu_f)
+ +D(\widetilde\mu_f\Vert\mu_f)=o(\epsilon_a^4),\qquad
+\|\mu_f-\widetilde\mu_f\|_{\rm TV}=o(\epsilon_a^2).
+\tag{S88}
+\]
+
+In contrast, the genuine zero-source heat-bath reset has both entropy costs epsilon_a^2 vbar integral(f^2)/4+o(epsilon_a^2). The two kernels have distinct source dependence.
+
+The retained zero-source action is exactly sum_(x even) log[2 cosh(beta_c sum_(y~x) sigma_y)]. Its four-spin Walsh coefficient is log[cosh(6beta_c)/(cosh^2(4beta_c)cosh(2beta_c))]/32<0. Thus the next effective action already leaves the nearest-neighbor pair class, even though its marginal FKG inequalities survive. This is a paid single integration and source correction, not an interaction-norm closure. See [checkerboard-noise.md](../work/checkerboard-noise.md).
+
+### 4.30 Separator-only heat baths give an exact multiscale entropy flow
+
+Let S_m be the sigma-algebra of spins on the planes with one coordinate divisible by m. Retain only these spins and resample the finite open m-cube interiors from their original conditional Ising laws. This defines a local, source-independent kernel H_m. The finite-interior DLR product and nested grids give
+
+\[
+\mu\mathsf H_m=\mu,\qquad
+\mathsf H_m\mathsf H_M=\mathsf H_M\mathsf H_m=\mathsf H_M
+\quad(m\mid M).
+\tag{S89}
+\]
+
+No block magnetization or hard moment constraint is retained. The source dependence is an exact local sum of boundary-conditioned finite-volume log partition ratios.
+
+Conditional mean spins are increasing functions of the separator spins. FKG of the original separator marginal and total covariance therefore give 0<=E Cov(sigma_x,sigma_y | S_m)<=G(x-y), entrywise. Distinct interiors are conditionally independent. Original infrared control yields
+
+\[
+E\operatorname{Var}(X_a(f)\mid S_m)
+\le C\|f\|_{\mathcal H}^2v_a,
+\qquad v_a=b_a^2a^{-5}\ell^2,\quad\ell=am.
+\]
+
+The deterministic ceiling is q_a=m v_a. The average in the actual law has gained a factor m; no boundary-uniform infrared estimate is presumed. The pressure envelope bounds source-marginal likelihoods in every Lp, and tilting a single interior costs at most exp(C R b_a m^3). Optimizing Holder consequently proves the signed-source endpoint estimate
+
+\[
+D(\mu_f\Vert\mu_f\mathsf H_m)
+ +D(\mu_f\mathsf H_m\Vert\mu_f)
+\le C_Rv_a\exp\{C_R b_am^3+C_R\sqrt{\log(2+m)}\}.
+\tag{S90}
+\]
+
+It is uniform on the radius-R ball of the weighted source Hilbert space H used in separator-response.md. EF25 supplies explicit growth in R and a cross-weight conditional-variance estimate, so the conditional entropy integral uses the correct endpoint marginal. The same estimate controls the Fisher loss and conditional source-parameter information. At nonnegative backgrounds the same-background Fisher bound improves to C v_a through GHS; that does not automatically improve the two-background entropy estimate.
+
+For nested dyadic m_0=1<m_1<...<m_J, put nu_j=mu_f H_(m_j). Their densities are nested conditional expectations of e^(X_a(f))/Z. Hence
+
+\[
+\boxed{
+\sum_{j=1}^JD(\nu_{j-1}\Vert\nu_j)
+ =D(\mu_f\Vert\nu_J)
+ =D(\mu_f\Vert\mu)-D(\nu_J\Vert\mu).
+}
+\tag{S91}
+\]
+
+The terminal estimate (S90) controls the entire sum, regardless of the number of scales. Only the forward successive divergences telescope; the terminal reverse divergence is bounded separately.
+
+If ell is comparable to a^theta, the heat-bath error vanishes for theta>1/4. The existing direct separator-source error vanishes for theta<3/4. Conditional entropy chain rules combine these two operations on the window 1/4<theta<3/4. At theta=1/2 the full-spin reconstruction has KL at most C_R a^(1/2) exp(C_R sqrt(log(1/a))) and TV at most a^(1/4-o(1)). The source insertion remains a nonlinear function of the retained boundary spins after their direct linear source has been removed. The explicit bounds also allow source radii R_a=o(sqrt(log(1/a))).
+
+A broader class is dynamically stable as well. A refined conditional exponential-square estimate keeps the actual mean variance and proves, for any nu with H=D(nu||mu),
+
+\[
+E_\nu\bigl[X_a(g)-E_\mu(X_a(g)\mid S_m)\bigr]^2
+\le C\|g\|_{\mathcal H}^2(v_a+q_aH),\qquad
+D(\nu\mathsf H_m\Vert\mu)\le H.
+\tag{S92}
+\]
+
+The natural heat-bath coupling has the same terminal mean-square bound. Thus the sufficient condition v_a+q_aH_a->0 survives every nested step. This generic entropy-ball statement is weaker than the special smooth-source estimate and is not used to restrict its larger scale window.
+
+There is an explicit obstruction to applying that generic criterion to independent-cell cutting. For every finite cut-bond set E, an induced matching has at least |E|/84 members. Conditional on all other spins, each selected pair has four probabilities at least exp(-22beta)/4, and the cut-energy polynomial has a quadratic Walsh coefficient one. Integrating this conditional variance lower bound along the cut interpolation yields
+
+\[
+\frac{\beta^2e^{-22\beta}}{168}|E|
+\le D(\mu_{\rm full}\Vert\mu_{\rm cut}),\,
+       D(\mu_{\rm cut}\Vert\mu_{\rm full})
+\le2\beta|E|.
+\tag{S93}
+\]
+
+In a fixed physical box, a mesoscopic grid has |E| comparable to a^(-2)/ell. Since P(h)<=h implies b_a>=a^3, its actual cut entropy obeys q_a H_cut>=c m^2, which diverges. The sufficient criterion in (S92) therefore cannot pay this cut. This is a limitation of that entropy mechanism, not a theorem that cutting changes the continuum field. Source-dependent pressure cancellation remains a separate possibility. The complete derivation is [retained-entropy-flow.md](../work/retained-entropy-flow.md).
+
+### 4.31 The near-plane gradient budget is now paid by public switching
+
+Keep the original finite torus, its L-cube cutting pattern, and the simultaneous interpolation of all crossing couplings from zero to beta_c. If P is one cut plane, theta_P its reflection, and e={x,theta_P x}, set a=G_s(z,x) and b=G_s(z,theta_P x). The zero-field four-point current identity gives -U_4<=2 min(a^2,b^2), hence
+
+\[
+\partial_{J_e}G_s(z,\theta_Pz)
+ =a^2+b^2+U_4\ge |a^2-b^2|\ge(a-b)^2.
+\tag{S94}
+\]
+
+Summing over e in this plane and then adding the other nonnegative GKS derivatives bounds the plane sum by beta_c^(-1) dG_s(z,theta_Pz)/ds. Integrating pays
+
+\[
+\int_0^1\sum_{e\in P}|(G_sq_e)(z)|^2\,ds
+\le\frac{G_1(z,\theta_Pz)-G_0(z,\theta_Pz)}{\beta_c}
+\le\frac{G_1(z,\theta_Pz)}{\beta_c}.
+\tag{S95}
+\]
+
+The derivative allocated to one plane and the derivative of the full cutting path are kept distinct. The proof does not assume that G_0 of the reflected pair is zero; this matters for odd periodic tilings.
+
+Weight each observation by w(n), where n is its circular normal depth from the source bond's plane, and average the original BR20 budget over the crossing bonds. For every nonnegative summable w, critical uniqueness and the elementary torus bound G_T<=1 give
+
+\[
+\limsup_{N\to\infty}\mathscr V_{N,L}[w]
+\le\frac2{\beta_c}\sum_{n\ge0}w(n)G((2n+1)e_1)
+\le C\sum_{n\ge0}\frac{w(n)}{1+n}.
+\tag{S96}
+\]
+
+The infrared estimate enters only at the fully restored homogeneous endpoint. Thus the depth window n<=L costs O(log L)=o(L), including every transverse observation site. Each dyadic normal slab costs O(1), and the all-space weight (1+n/L)^(-eta) costs O_eta(log L) for eta>1. The separate infinite-periodic-graph statement permits eta>0; it is not identified with the original torus limsup.
+
+Let T_L(R)=limsup_N mathscr V_(N,L)[1_(n>R)]. The exact remaining obligation is
+
+\[
+\mathscr T_L(R)\le\overline{\mathscr V}_L
+ \le C\log(2+R)+\mathscr T_L(R),\qquad
+\text{BR22}\ \Longleftrightarrow\ \mathscr T_L(L)=o(L).
+\tag{S97}
+\]
+
+A sufficient, still unproved mechanism is decay of the fraction alpha_(N,L,P,z) of the mirror-pair correlation response allocated to this single plane: alpha<=C(1+n/L)^(-eta), eta>1. It would turn (S96) into a full unweighted O(log L) estimate. Counting intervening planes by itself does not control their derivative shares. See [interface-gradient.md](../work/interface-gradient.md).
+
+### 4.32 Current deletion isolates the unpaid far magnetic insertions
+
+On any finite weakened graph with homogeneous field t>0, adjoin the ghost g. Under the doubled current with sources {x,z} and empty, let T be the cluster of x, conditioned not to contain g. Define
+
+\[
+a_t(x,z;y)=E\left[\frac{m_y^{G\setminus T}(t)}{m_y^G(t)}
+                     \,\middle|\,g\notin T\right]\in[0,1],
+\]
+
+with the depleted magnetization zero when y belongs to T. Switching and the source-removal identity give, for distinct x,y,z,
+
+\[
+\operatorname{Cov}_t(\sigma_x\sigma_y,\sigma_z)
+ =m_y C_t(x,z)a_t(x,z;y)
+  +m_x C_t(y,z)a_t(y,z;x).
+\tag{S98}
+\]
+
+Through monotone FK coupling the ratio is the probability that a ghost connection survives deletion, conditional on that connection in the full graph. The suppression factor is on the actual weakened graph, not a homogeneous replacement.
+
+Use finite free boxes tiled into L-cubes and average their entire crossing-bond interpolation. Its total response E_(N,L)(h) has the same thermodynamic bulk-pressure identity as the periodic BR sum. Split each magnetic insertion at r(t)=ceil(P(t)^(-1/6)). GHS and restoration of missing edges bound C_t(x,z) by the original G(x-z), so all near insertions cost at most C M(t)r(t)^2. After integrating the field,
+
+\[
+0\le\mathscr E_{N,L}(h)-\mathscr T_{N,L}(h)
+\le C\int_0^hM(t)P(t)^{-1/3}\,dt
+\le CP(h)^{2/3}.
+\tag{S99}
+\]
+
+This is uniform in finite volumes, tile sizes and weakening parameters. If the insertion radius exceeds the graph diameter, the far term is zero. The letter T here denotes the far magnetic response; it is distinct from the gradient tail in (S97).
+
+The remaining far term is exactly the sum of the right side of (S98) over distant z, crossing bonds and the full weakening/field path. Let Gamma_(N,L)(r,t) be the interface average of m_x m_y times the two oriented supremal far-survival factors, with the factor 1/2 specified in IC18. Finite-graph GHS gives t partial_t m_x<=m_x and therefore
+
+\[
+\mathscr T_{N,L}(h)
+\le2\int_0^h\frac{\Gamma_{N,L}(r(t),t)}t\,dt.
+\tag{S100}
+\]
+
+The precise sufficient new geometric target is Gamma_(N,L)(ceil(P(t)^(-1/6)),t)<=C_*P(t)^(2/3), uniformly for every specified N,L and all 0<t<=h_0. Its small-field range includes fields whose pressure length exceeds L. Convexity then makes the integral at most 3C_*P(h)^(2/3), paying the complete cutting cost and yielding
+
+\[
+P(h)-L^{-3}F_{B_L}^{\rm free}(h)
+\le C'P(h)^{2/3}/L.
+\tag{S101}
+\]
+
+For L=ceil(qP(h)^(-1/3)) with a sufficiently large fixed q, this would imply h^2 Var_mu S_(B_L)>=L^3P(h), hence fixed-support pressure noncollapse. Because this route bounds the total cost, it bypasses the separate BR22 assumption and needs only public scalar inequalities and switching. The far-survival estimate is unproved. A finite deleted hole does not by itself regularize the critical zero-field susceptibility, so replacing the positive-field cavity magnetization by a finite zero-field susceptibility is unavailable. All graph and limit conventions are in [interface-current.md](../work/interface-current.md).
+
 ## 5. What the Bałaban analogy actually changed
 
 The analogy led to an exact eliminated-variable model, a test of uniform fiber estimates, and a distinction between averaged control and inductive effective-density closure. It also prompted an explicit normalization drift rather than treating a field-strength factor as already constant. The detailed explanation and primary references are in [balaban-transfer.md](../work/balaban-transfer.md).
@@ -1120,14 +1342,18 @@ The separator enlargement now pays spatial locality for a precise new record. It
 
 The source-sensitive information result now gives one quantitative norm in which the additional separator response is small: after block magnetizations, its Fisher gain, conditional source-channel entropy and source-parameter information vanish uniformly over a whole smooth-source ball. This survives reweighting within an explicit retained-entropy budget. It does not bound the original zero-source separator law or make its conditional reconstruction local. The boundary alphabet and interaction norms can still grow, and no contraction to a critical effective law is proved.
 
-The spatial pin density also separates a missing lower bound from a possible concentration problem: any nonzero fixed-source nonlinear budget has a smooth partially smeared spatial carrier, while sparse separator pins contribute vanishing mass. The current route quantifies how slowly the running endpoint pressure amplitude can grow, and the bond route identifies the weakened-interface gradient and collective bounds that would move the large-box result to a fixed pressure-scale box. These are additional paid estimates and precise remaining targets; no controlled critical RG trajectory or non-Gaussian fixed point has been constructed.
+The new separator-only flow supplies a different and genuinely local source-independent channel. Its original-law average variance is smaller than its all-record ceiling, and nested conditional projections make the total forward entropy loss equal the terminal loss. This controls arbitrarily many local updates in a smooth-source information class, including a dynamically invariant generic entropy ball. It does not identify an interaction-potential class preserved with a small norm. The actual finite-cut entropy lower bound also explains why replacing the retained law by independent cells is not paid by this generic entropy budget. Concurrent session 1's microscopic boundary-information floor is compatible with these source-sensitive conclusions.
+
+The checkerboard calculation gives an explicit short-distance counterpart: an eliminated white-noise fluctuation independent of any supplied pressure tangent, its deterministic leading quadratic source correction, and a strictly negative generated four-spin coefficient in the local retained action. It makes the distinction between harmless eliminated fluctuations and a still uncontrolled retained critical law concrete, without using a numerical critical exponent.
+
+The spatial pin density also separates a missing lower bound from a possible concentration problem: any nonzero fixed-source nonlinear budget has a smooth partially smeared spatial carrier, while sparse separator pins contribute vanishing mass. The current route quantifies how slowly the running endpoint pressure amplitude can grow. The present interface continuation additionally pays the near-plane O(log L) gradient budget and the near-insertion O(P^(2/3)) magnetic cost, using public switching on the actual graphs. It leaves a far-normal gradient tail and a positive-field current-deletion survival budget. A bound for the latter would control the full pressure cutting cost directly. No controlled critical RG trajectory or non-Gaussian fixed point has been constructed.
 
 ## 6. Remaining targets and immediate continuation
 
-1. **A nonzero collective budget on a fixed physical support.** The pressure-length floor is explicit in A and A_* but can decay, and the actual positive pin-response floor in (S64) still lives on expanding boxes. The new concrete interface targets are (S84): an o(L) weakened-graph zero-field gradient budget and an O(P^(2/3)) averaged collective bond response. They would pay noncollapse on a fixed pressure-scale box. Bounded u_R, an equivalent wired-mass quantile, or a direct positive K_a floor remain alternative routes. The smooth pin density does not itself supply mass, and the quantitative endpoint-amplitude exclusion does not remove the scale mismatch.
-2. **Close the source-sensitive retained-law class.** Uniform conditional-channel, Fisher and entropy-budget bounds now control the extra smooth-source information in the separator record. Establish a corresponding mesh-stable control of the original zero-source retained law, or a critical contraction, despite its growing interface alphabet and hard moment constraints. The source-independent reconstruction channel may be nonlocal. The old dimer CP14 remains a distinct locality target and is not needed for the enlarged-record conclusions.
+1. **A nonzero collective budget on a fixed physical support.** The pressure-length floor is explicit in A and A_* but can decay, and the positive pin-response floor in (S64) still lives on expanding boxes. The gradient part of (S84) is now equivalent to the far-normal tail T_L(L)=o(L); its entire near-plane window is already O(log L). The separate current route has paid the near magnetic insertions at O(P^(2/3)). Its precise remaining target is the averaged far-survival bound IC20, uniformly over the actual finite cutting graphs and the whole small-field interval. Proving it would bound the total cut cost and bypass the separate BR22 condition. Bounded u_R, an equivalent wired-mass quantile, or a direct positive K_a floor remain alternative routes. Neither the smooth pin density nor the endpoint-amplitude exclusion removes the scale mismatch.
+2. **Control the retained critical law beyond the paid source-information flow.** The separator-only kernels now give a local, source-independent and exactly nested entropy flow without hard moment constraints. Establish a corresponding mesh-stable effective-potential class, quantitative critical contraction, or retained-law nondegeneracy, despite the growing interface alphabet and surface interactions. The checkerboard action explicitly generates many-spin terms. Direct independent-cell cutting cannot be paid by the generic separator-only entropy budget, since q_a H_cut grows at least as m^2; more selective source cancellation remains available. The old dimer CP14 is a distinct locality target and is not needed for the new local channel.
 3. **Covariance and normalization.** Establish the three full-mesh Gaussian variance limits in Section 4.12, or another actual-model mechanism giving pressure regular variation and exact covariance. The new finite-observable criterion separates this task from full higher-moment uniqueness. Remove the remaining slowly varying amplitude by paying the logarithmic primitive.
 4. **Original normalization and uniqueness.** Obtain nondegeneracy, the required fixed pure-power amplitude and full-sequence higher-moment convergence at that normalization. A unique covariance under a conditional criterion does not identify the non-Gaussian law.
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
-The work above consists of exploratory calculations, not independent audits. This batch records complete derivations of the finite-window current estimate and running-amplitude growth, the smooth-source information norm and retained-entropy extension, the smooth single-pin response densities, and the homogeneous bond-gradient/thermal budgets with an exact weakened-interface criterion. The arbitrary-signed-test operator decompositions keep their explicit nonpublic comparison adoption; the scalar pin-density route uses ordinary public inequalities. Fixed-support pressure noncollapse, the original normalization and full-mesh uniqueness remain unpaid except in the stated conditional packages. Adaptive variance-normalized subsequences and the larger-box positive budget do not change those quantifiers. Written proofs and narrowly selected primary sources are the validation in this batch; no numerical simulation or software test could certify these theorem claims.
+The work above consists of exploratory calculations, not independent audits. This batch adds complete derivations of checkerboard ultraviolet noise and source counterterms, a separator-only nested heat-bath entropy flow with an actual cut-KL obstruction, a near-plane integrated gradient bound, and a current-deletion representation paying near magnetic insertions. These new mechanisms use public scalar inequalities, the actual DLR specification, switching and the original infrared/pressure inputs. Earlier arbitrary-signed-test inverse-covariance decompositions retain their explicit nonpublic comparison adoption; it is not needed for the new direct total-cut criterion. Fixed-support pressure noncollapse, the original normalization and full-mesh uniqueness remain unpaid except in the stated conditional packages. All four new manuscripts were read during integration, and their links, displayed-label consistency and publication boundaries were checked. These are written exploratory proofs, not numerical or proof-assistant certification.
