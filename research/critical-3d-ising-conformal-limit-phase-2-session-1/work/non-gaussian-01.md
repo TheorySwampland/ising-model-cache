@@ -4,7 +4,9 @@ Date: 2026-10-27. Phase 2, session 1. Author development; no separate independen
 
 ## Result
 
-This note closes the specifically recorded Phase 1 gap **“The stronger two-terminal conditional-variance sign”**. For any finite zero-field pairwise Ising ferromagnet, two retained terminal spins \(a,b\), and a nonnegative interior source \(X=\sum_iw_i\sigma_i\),
+**Provenance correction, continuation batch.** The two-terminal conditional-variance sign and the full signed envelope covariance comparison already follow from [frozen Phase 1 unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md, Sections 2--3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), blob 0737ca3d32e3fbb2078b86e61830b2560bdb92c7. That original was read in full in the fourth batch. The older unit 3.3.6 gap is therefore a cross-unit reconciliation, not a newly established sign theorem here. This manuscript retains its disagreement-set representation, stochastic domination proof, and explicit retained-source coefficient applications. See [provenance-01.md](provenance-01.md).
+
+This note gives a disagreement-set proof and source application of the specifically recorded Phase 1 question **“The stronger two-terminal conditional-variance sign”**. For any finite zero-field pairwise Ising ferromagnet, two retained terminal spins \(a,b\), and a nonnegative interior source \(X=\sum_iw_i\sigma_i\),
 
 \[
 \operatorname{Var}(X\mid \sigma_a=\sigma_b=+1)
@@ -288,8 +290,8 @@ The positive remainder also identifies the coefficient exactly:
 where the disagreement experiment is on the branch interior and \(L\) compares its \(+-\) and \(++\) fields. Indeed the variance difference in (DG18) is
 \((\nu_0-\nu_1)-(\nu_0+\nu_1)=-2\nu_1\), so its factor of two cancels.
 
-This fills the precise gap in Phase 1 unit 3.3.6, [batch13-two-terminal-source.md, §7, TP28](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md). That source retained \(\nu_1\leq0\) as open and proved only
-\(\nu_1\leq2g\min(\eta_a^2,\eta_b^2)\). Its finite search did not prove the sign; the new input is (DG14).
+This answers the precise question recorded in Phase 1 unit 3.3.6, [batch13-two-terminal-source.md, §7, TP28](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md). That source retained \(\nu_1\leq0\) as open and proved only
+\(\nu_1\leq2g\min(\eta_a^2,\eta_b^2)\). Its finite search did not prove the sign. The frozen 3.3.2 conditional-covariance theorem already proves the sign across units; (DG14) supplies the disagreement-set formulation used here.
 
 ## 7. Retained-source consequence
 
@@ -364,6 +366,7 @@ The energy insertion in (DG22) remains present. These coefficient and zero-stren
 The designated Phase 2 entry, full original problem, and input notes were read in full. Phase 1 sources were read at immutable commit ad44e35149b82033b1705c47aabe30227b469c73:
 
 * [Unit 3.3.6 TP manuscript](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md), especially TP3, TP6–16, and TP24–28. Its elimination identities and original bounds are credited as prior work.
+* [Unit 3.3.2 fourth-cumulant matrix and field comparison](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), Sections 2--3. The full original, read in the fourth batch, already proves the signed two-terminal and envelope covariance order. This corrects the first-batch attribution, without changing its disagreement-set proof or coefficient consequences.
 * [Unit 3.3.6 batch 13 direction](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-direction-and-intake.md), §4. The recorded stronger-sign gap motivated the new representation.
 * [Unit 3.3.3 exact singleton transport](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md), all sections. Its Theorem 1 already proves \(D(u;P)\geq G_{uw}D(w;P)\) for every odd occurrence list and passes to the prescribed critical free state. The older one-leg gap in the frontier is therefore already closed across Phase 1 units; that inequality is not new session output. Its fixed-root factor does not pay the remaining relative spatial modulus.
 

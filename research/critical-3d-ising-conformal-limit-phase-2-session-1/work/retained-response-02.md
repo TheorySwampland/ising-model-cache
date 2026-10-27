@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Phase 2, session 1. Author development with complete analytic derivations; separate independent review is pending. This continues [the actual finite-strength obstruction](retained-response-01.md). No numerical experiment is a premise.
 
+**Provenance correction.** The full signed field-envelope Loewner order was already proved in [Phase 1 unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md, §3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) at frozen commit ad44e35149b82033b1705c47aabe30227b469c73. Earlier wording calling that field-envelope strengthening new in this unit was incorrect. The local DG2 argument is an alternate positive-source comparison proof. The retained-response, residual-density, and observation-strength budgets below remain this note's increment; their mathematical statements are unchanged.
+
 ## Result and provenance
 
 The coefficient-one multiplicative comparison fails in the genuine five-spin model of the preceding note. There is nevertheless a useful replacement which keeps the actual source, actual retained marginal, and common observation density. It uses the **size of the discarded conditional variance**, and works for arbitrary attachment geometry, with the exact possibly nonlinear conditional predictor.
@@ -59,7 +61,7 @@ Consequently the even-source error is \(O(\chi_r/\chi_{\lfloor L\rfloor})\) in \
 
 The deterministic variance ceiling itself is **prior input**, not a new tail theorem. Phase 1 unit 3.3.8 explicitly records it in [CQ4](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md), and proves the stronger grid-dependent estimate in [amplitude-mechanism.md, §§2–4](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md). The present increment is its use in the actual two-replica observation experiment, the bounded residual density, the all-strength response budget, and the composition statement. The exact two-terminal response identity is prior TP19–TP23; the proof below extends its conditional-expectation form to nonlinear predictors and pays its residual.
 
-There is a further improvement using the new field-envelope comparison DG2: the all-plus retained pin gives a deterministic lower bound \(L_R\le V\). The response budget then depends on the **boundary dependence** of the discarded variance:
+There is a further response improvement using the prior Phase 1 field-envelope comparison: the all-plus retained pin gives a deterministic lower bound \(L_R\le V\). The response budget then depends on the **boundary dependence** of the discarded variance:
 
 \[
  Ee_Y^2
@@ -216,7 +218,7 @@ In the finite model of §1, put
  \tag{RB16a}
 \]
 
-This is the actual discarded-source variance under all-plus retained pins. Every other retained configuration induces a field \(h\) with \(|h_x|\le H_x\). The field-envelope theorem DG2 in [non-gaussian-01.md](non-gaussian-01.md), summed with positive \(w_xw_y\), proves
+This is the actual discarded-source variance under all-plus retained pins. Every other retained configuration induces a field \(h\) with \(|h_x|\le H_x\). The already proved full signed field-envelope order in [Phase 1 unit 3.3.2, §3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) applies to this source. The local DG2 proof in [non-gaussian-01.md](non-gaussian-01.md), summed with positive \(w_xw_y\), gives an alternate derivation of the same bound:
 
 \[
  \boxed{L_R\le V\le K_R.}
@@ -581,7 +583,7 @@ Its complement consists of finite cells \(rz+\{1,\ldots,r-1\}^3\). The finite-ra
 
 The exact cell majorant is also at most one by positivity and comparison with the full covariance. Only finitely many cells meet the compact source at fixed \(L\). Its nonlinear predictor \(P_{L,r}=E[X_L\mid\mathscr R_r]\) consequently depends on finitely many grid spins. The overlap experiment can observe any finite subset of the entire grid, including sites outside those cells. The constants below do not depend on that set or its strengths.
 
-DG2 also gives the grid lower endpoint
+The same prior field-envelope comparison also gives the grid lower endpoint
 
 \[
  L_{L,r}
@@ -706,6 +708,7 @@ The root guide, the assigned unit's entire `ENTRY.md`, its current status, and b
 * [Unit 3.3.6, gaussian-allocation-observation.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md), GA4–GA20: actual Gaussian channel, innovation formula, source response kernel, and physical-deficit/signal interface. The posterior-covariance obstruction in GA21–GA26 is respected.
 * [Unit 3.3.8, amplitude-mechanism.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), §§1–4 and §7: native susceptibility inputs, original critical grid law, deterministic conditional covariance majorant, and exact nested original-field projection. These inputs are credited rather than independently re-audited.
 * [Unit 3.3.8, conditional-covariance-batch-03.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md), CQ4 and §8: the prior deterministic variance ceiling and the remaining predictor/covariance-law gap.
+* [Unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md, §3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md): the already proved full signed field-envelope Loewner order, credited for the all-plus lower conditional-variance endpoint. The local positive-source argument supplies an alternate proof, not a new strengthening over this frozen result.
 * Ding, Song and Sun, *A New Correlation Inequality for Ising Models with External Fields*, [arXiv:2107.09243v3, Corollary 1.3](https://arxiv.org/pdf/2107.09243). The finite graph/field convention and exact covariance statement were read in the primary PDF. Only that cited theorem is imported; its induction proof is not re-proved here.
 
 All new response estimates above are analytic consequences with the actual conditional laws displayed. No separate numerical calibration or independent review cycle was added.

@@ -1,10 +1,12 @@
 # A positive pair angle and the original scale drift
 
-Date: 2026-10-27 (Asia/Shanghai). This note continues the exact Poisson source of `symmetry-01.md`, using the signed positive-field covariance order proved in `normalization-02.md`. The finite-mesh statements concern the prescribed critical free Ising law itself. The new identities and conditional implications have complete author-level derivations below; no independent review or historical priority is claimed.
+Date: 2026-10-27 (Asia/Shanghai). This note continues the exact Poisson source of `symmetry-01.md`, using the established Phase 1 signed positive-field covariance order, with a conditional-projection presentation in `normalization-02.md`. The finite-mesh statements concern the prescribed critical free Ising law itself. The new identities and conditional implications have complete author-level derivations below; no independent review or historical priority is claimed.
+
+**Source correction.** The full signed envelope comparison, including positive-field Loewner monotonicity, was already proved in [Phase 1 `fourth-cumulant-matrix-and-field-comparison.md`, Section 3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), frozen blob `0737ca3d32e3fbb2078b86e61830b2560bdb92c7`. It is an inherited input here. The pressure, pair-angle, and scale deductions below retain their stated scope.
 
 ## 1. Result and scope
 
-The centered gradient-covariance loss under a positive Poisson tilt is nonnegative. More precisely, its ratio to the scalar susceptibility loss is the mean dot product of two spherical directions under a genuine positive pair measure. The new Loewner comparison proves that this mean lies in \([0,1]\), despite individual dot products having either sign.
+The centered gradient-covariance loss under a positive Poisson tilt is nonnegative. More precisely, its ratio to the scalar susceptibility loss is the mean dot product of two spherical directions under a genuine positive pair measure. The established Loewner comparison proves that this mean lies in \([0,1]\), despite individual dot products having either sign.
 
 This gives an exact finite-strength scale equation in which the unpaid term is one explicit angular selection error. A future resolvent expresses the original logarithmic-scale derivative in terms of that error. At fourth order the pair measure is an actual positive four-spin-defect marginal. A persistent strict angular surplus forces a quantitative decay of the fourth defect, while a persistent strict angular shortfall is incompatible with a bounded positive-bump variance. These are conditional criteria and an obstruction, not estimates of the actual angle at criticality.
 
@@ -61,7 +63,7 @@ K_t(x,y)=\operatorname{Cov}_0(\sigma_x,\sigma_y)
 There are two different positivity inputs:
 
 * Every entry of \(K_t\) is nonnegative, by the fixed-pair field comparison.
-* \(K_t\) is positive semidefinite on arbitrary signed summable sources, by the new ghost-projection theorem in `normalization-02.md`, (G10)--(G14).
+* \(K_t\) is positive semidefinite on arbitrary signed summable sources, by the established Phase 1 envelope comparison, Section 3 cited above, and its summable-source passage presented in `normalization-02.md`, (G10)--(G14).
 
 Both pass to this infinite summable source by the exhaustion and truncation argument in that note. Neither statement discards a tilted mean.
 
@@ -108,7 +110,7 @@ Define \(\eta_a(q,t)=\Pi_{a,q,t}[u(x)\cdot u(y)]\). Loewner positivity gives \(\
 
 If the denominator is zero, all terms in its nonnegative sum vanish, hence \(\mathscr L_a=0\); setting \(\eta_a=0\) preserves the last equality. This convention is unnecessary at a nontrivial fixed-mesh positive source, but handles degeneracy without division.
 
-The sign of the dot product was not removed term by term. It is the PSD quadratic-form sum in (S8) that pays its nonnegative average. This is precisely where the stronger signed-field theorem advances the preceding batch.
+The sign of the dot product was not removed term by term. It is the PSD quadratic-form sum in (S8) that pays its nonnegative average. This is where the established signed-field comparison enters the angular derivation.
 
 ## 4. An exact positive pressure equation
 
@@ -459,7 +461,7 @@ The band is not proved. Even with it, an \(L^2\) bound on \(k'\) does not supply
 The root `AGENTS.md`, this unit's full `ENTRY.md`, the previous status, and `symmetry-01.md` were read on continuation. The designated model and all-real-mesh target remain unchanged.
 
 * [symmetry-01.md](symmetry-01.md): exact Poisson eigen-equation, original-center exponential alias estimate, single-bump tail/derivative passage, and the positive-source Lee--Yang product.
-* [normalization-02.md](normalization-02.md), (G7)--(G18): new full signed envelope order, positive-field covariance dissipation, and fixed-mesh infinite-volume passage. This is the new sign input in (S9)--(S12).
+* Phase 1 `3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md`, Section 3, at the frozen commit and blob linked in the source correction above: the prior signed envelope and positive-field Loewner comparison. [normalization-02.md](normalization-02.md), (G7)--(G18), supplies the local conditional-projection presentation, covariance-dissipation identity, and fixed-mesh summable-source passage. The inherited covariance order supplies the sign used in (S9)--(S12).
 * [symmetry-02.md](symmetry-02.md): the distinct integrated-deficit pair measure, its complete finite-mesh Hessian, and the conditional quadrupole consequence. Its formulas retain the scale derivatives that (S16) resolves here.
 * [Ding--Song--Sun, arXiv:2107.09243v3](https://arxiv.org/abs/2107.09243): the fixed-pair covariance maximum used to obtain the fourth PSD form. The ghost deduction itself is written out in this unit.
 * [Newman--Wu, arXiv:1708.08820](https://arxiv.org/abs/1708.08820): the positive weighted Ising Lee--Yang class and product representation, already adopted with its exact scope in `symmetry-01.md`.

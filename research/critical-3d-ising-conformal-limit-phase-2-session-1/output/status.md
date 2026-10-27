@@ -1,8 +1,10 @@
 # 研究状态
 
-日期：2026-10-27（Asia/Shanghai）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
+日期：2026-10-27（UTC；America/Los_Angeles 为 2026-10-26）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成三个自然研究批次。最新一批把非负包络下的协方差比较提升为完整 signed Loewner 序，给出保留真实残项的全观察强度 transfer 预算，并将原 Poisson 源的尺度漂移和 quadrupole 响应写成两个明确的正缺陷测度问题。另有实际 tetrahedral quartet 的全偶数阶 signed Hessian 推论。宏观非高斯下界、指定纯幂归一化、全序列极限和完整 Möbius 协变仍未证明。
+**原题仍开放。** 本单元已完成第四个自然研究批次的完整稿件。本轮得到正磁场的显式逆协方差与全强度 signed 损失下界、\(2<p<4\) 的分数阶源泛函及定量 Hessian、树上单边源的真实 Gaussian 响应估计，并用实际有限铁磁模型排除了缺陷核反射正性和普遍角度选择符号两条机制。宏观非高斯下界、指定纯幂归一化、全序列极限和完整 Möbius 协变仍未证明。
+
+**来源更正。** 本轮完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。上一批把核心 Loewner 序记为新增强化的归属需要撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
 ## 起点
 
@@ -10,7 +12,9 @@
 
 完整目标仍是 `input/problem.md` 的联合命题：指定临界自由 Gibbs 态、某个固定 \(\Delta_\sigma\in(1/2,1)\) 和常数 \(c>0\)、全部实格距的 \(\mathcal S'\) 分布收敛、全部 Schwartz 混合矩、非高斯性、完整标量 OS 性质、分离点光滑关联及包含 SCT 的 Möbius 协变。当前结果没有改变模型或这些量词。
 
-团队分别推进条件边界比较、signed 源 Hessian 和共形/尺度机制，并继续追踪新比较定理的有限强度应用。依照入口的探索优先要求，没有再组织独立复核轮次。新稿保留完整推导和适用范围，状态为作者层面证明，尚待另行复核；未声称文献优先权。前两批已发布为 `fa18be4b6ee7096073d967495a6c09f69abc4eb5` 和 `040c1bb4da2e5085d836131ab23f3c59710d6625`。本次继续时完整重读入口，远端起点为后一提交；发布前发现 session-2 新增提交 `b3219edd59dd20d99f217498b63801de0d3044fd`，其改动全部保留。本单元全部写入仍限于 session-1。
+团队继续并行推进实际 retained response、源泛函和共形/尺度机制。依照入口的探索优先要求，没有组织独立复核轮次。新稿保留完整推导、源对象、适用范围和未支付假设，状态为作者层面证明，尚待另行委托复核；未声称文献优先权。
+
+前三批已发布为 `fa18be4b6ee7096073d967495a6c09f69abc4eb5`、`040c1bb4da2e5085d836131ab23f3c59710d6625` 和 `4c5e2dde76579b79e0cc926dbc13b7c40d3bd166`。第三批发布时保留了 session-2 直至 `669f471ef4ad4ad8e336b5ae7449b3077b67608b` 的并行内容。第四批从 `4c5e2dd` 继续，完整重读入口和当前状态；所有写入仍限于 session-1。
 
 ## 已完成的有限模型结果
 
@@ -40,7 +44,7 @@
 \qquad -2\eta_a\eta_b\leq\nu_1\leq0.
 \]
 
-由此关闭缓存条目 `u336-o-two-terminal-variance-sign-gap` 的明确有限图问题，并将同一实际 retained-source 的界改进为
+该符号由 frozen unit 3.3.2 已有定理覆盖，缓存条目 `u336-o-two-terminal-variance-sign-gap` 据此作跨 unit 衔接。本单元保留 disagreement-set 推导，并将同一实际 retained-source 的界明确改进为
 
 \[
 0\leq\Lambda_{ab}\leq2v_av_b
@@ -164,11 +168,11 @@ t^2E\bigl[|\nabla_HX_a|^2e^{tX_a}\bigr]
 
 ## 第三批：signed 比较与实际响应预算
 
-### 完整外场包络矩阵序
+### 完整外场包络矩阵序的本地表述（核心定理已有）
 
 完整推导：[normalization-02.md](../work/normalization-02.md)，(G7)–(G18)。
 
-对任意有限 pairwise Ising 铁磁图、任意实外场 \(g\) 与 \(H\geq|g|\)，现在证明
+对任意有限 pairwise Ising 铁磁图、任意实外场 \(g\) 与 \(H\geq|g|\)，本地条件投影重新导出 frozen Phase 1 unit 3.3.2 已有比较
 
 \[
 \boxed{\operatorname{Cov}_H\preceq\operatorname{Cov}_g.}
@@ -235,7 +239,7 @@ m_Y-1=\alpha(m_{*,Y}-1)+e_Y,
 \leq\frac{(K_R-L_R)^2}{4C^2}.}
 \]
 
-上端可取已知 DSS free-complement variance；本单元外场包络比较使下端可取实际 all-plus pins 下的 discarded variance。允许任意数量的附着端点和非线性 predictor。恒定条件方差给精确 transfer，即使其均值很大。
+上端可取已知 DSS free-complement variance；Phase 1 已有外场包络比较使下端可取实际 all-plus pins 下的 discarded variance。允许任意数量的附着端点和非线性 predictor。恒定条件方差给精确 transfer，即使其均值很大。
 
 在原 Gaussian overlap 观察中，同一预算还控制整个强度轴上 first-response kernel 的平方积分和 residual martingale 的最大值；second-response kernel 有保留实际 posterior covariance 的矩阵夹界。嵌套消元按最终真实 \(V_R\) 一次计费，未丢弃各层残项的交叉相关。
 
@@ -257,7 +261,7 @@ K_t(x,y)=\operatorname{Cov}_0(\sigma_x,\sigma_y)
 \]
 
 \(K_t\) 同时逐项非负及 PSD。以 \(w_xw_yK_t(x,y)\) 归一化成真实正 pair law \(\Pi_{a,q,t}\)，取球面方向平均
-\(\eta_a=E_\Pi(u_x\cdot u_y)\)。完整 signed 比较支付
+\(\eta_a=E_\Pi(u_x\cdot u_y)\)。Phase 1 已有完整 signed 比较支付
 
 \[
 0\leq\eta_a\leq1,\qquad
@@ -311,11 +315,157 @@ Lee–Yang 给 \(\vartheta=t\mathscr H_{tt}/\mathscr H_t\in[1,3]\)。在原中�
 
 特别是 \(-\lambda Kt^2/6\leq\mathcal A(t)\leq\lambda Kt^2/18\)。这是同一非高斯缺陷对共形各向异性的定量控制；\(\nu_t(Q)=0\) 仍是尚未支付的 signed cancellation，不能由区间界推得。
 
+## 第四批：有限强度定量化与实际模型障碍
+
+### 正磁场的逆协方差增量
+
+完整推导：[magnetic-inverse-01.md](../work/magnetic-inverse-01.md)。
+
+有限零场背景的铁磁图上，记 \(G=C_0\)、\(C_h=\operatorname{Cov}_h(\sigma)\)、\(m_i=E_h\sigma_i\)、\(v_i=1-m_i^2\)，\(\Sigma_i^\pm\) 为条件在 \(\sigma_i=\pm1\) 时其余记录坐标的真实协方差。得到精确式
+
+\[
+\partial_{h_i}C_h^{-1}
+=\frac{2m_i}{v_i}e_ie_i^{\mathsf T}
++\frac{v_i}{2}C_h^{-1}
+\widetilde{(\Sigma_i^--\Sigma_i^+)}C_h^{-1}.
+\]
+
+第二项由已有绝对场比较为 PSD。沿任意逐坐标增加的正场路径积分，并用 \(m_i\geq\tanh h_i\)，得到
+
+\[
+\boxed{C_h\preceq
+\left(G^{-1}+\operatorname{diag}(\sinh^2h_i)\right)^{-1}.}
+\]
+
+独立自旋和任意相互作用图上的单站点场均达到等号。无限临界自由态仅使用包含改场站点的有限 record 逆矩阵；未引入整个临界协方差的逆。
+
+对非负源 \(w\)、\(V=w^{\mathsf T}Gw>0\) 和任意 signed 测试 \(Z=z\cdot\sigma\)，正源矩展开给
+\(m_i(tw)\geq t(Gw)_i e^{-Vt^2/2}\)，从而得到实际 all-strength 下界
+
+\[
+\boxed{\operatorname{Var}_0Z-\operatorname{Var}_{tw}Z
+\geq\frac{t^2}{1+\frac32Vt^2}
+\sum_iw_i(Gw)_i(Gz)_i^2.}
+\]
+
+小强度端点是 **已有** rooted 第四形式；本轮增量是全强度定量化与实际条件余项。标量式传入指定临界自由态的绝对可和源。稿件还积分得到原 pressure deficit 的显式下界。
+
+### \(2<p<4\) 的分数阶源泛函与 smoothing 预算
+
+完整推导：[normalization-03.md](../work/normalization-03.md)。对非负源 \(W_w\)，定义
+
+\[
+F_p(w)=\frac1{c_p}\int_0^\infty
+\left\{\frac{t^2V(w)}2-\log Ee^{tW_w}\right\}t^{-p-1}dt,
+\quad c_p=-\frac{\pi}{p\sin(\pi p/2)}>0,\quad 2<p<4.
+\]
+
+该式等于正源 Lee–Yang 逆平方零点参数的 \(\sum_j\lambda_j^{p/2}\)。它去除极限中可能出现的 Gaussian factor，并具有适用于任意、包括宏观 support 的 signed Hessian：
+
+\[
+D^2F_p(w)[z,z]
+=\frac1{c_p}\int_0^\infty t^{1-p}
+[\operatorname{Var}_0Z-\operatorname{Var}_{tw}Z]\,dt\geq0.
+\]
+
+结合本轮磁场估计，进一步付出显式部分：
+
+\[
+\boxed{
+D^2F_p(w)[z,z]\geq
+\frac p2\left(\frac{3V}{2}\right)^{(p-4)/2}
+\sum_iw_i(Gw)_i(Gz)_i^2.}
+\]
+
+\(N_p=F_p^{1/p}\) 在正源 cone 上有 Minkowski、单调性与
+\(|N_p(f)-N_p(g)|\leq\sqrt{\operatorname{Var}W_{|f-g|}/2}\)。
+平移 smoothing 的损失精确等于实际磁场 covariance deficit 的正积分，以上下界可插入得到定量 production。所有强度两端均有显式预算：
+
+\[
+\int_0^\varepsilon R(t)t^{-p-1}\frac{dt}{c_p}
+\leq\frac{K\varepsilon^{4-p}}{24c_p(4-p)},\qquad
+\int_A^\infty R(t)t^{-p-1}\frac{dt}{c_p}
+\leq\frac{VA^{2-p}}{2c_p(p-2)}.
+\]
+
+并有
+
+\[
+(K/12)^{1/4}\leq N_p
+\leq(V/2)^{(4-p)/(2p)}(K/12)^{(p-2)/(2p)}.
+\]
+
+因此有界方差下 \(N_p\to0\) 与 \(K\to0\) 等价。固定 mesh 的 Poisson 源满足
+\((\Delta_H+\lambda)N_p\geq0\)；该应用没有选出临界指数或证明正极限。
+
+来源区别已明确：Phase 1 的 fourth-root Minkowski 和 \(1<p<2\) 未减 pressure Mellin 为已有结果，本轮构造的是 \(2<p<4\) 减方差 pressure 家族及其全强度 signed Hessian。未证明一般高阶 alternating cumulant Hessian。
+
+### 树上单边源的真实 Gaussian even response
+
+完整推导：[retained-response-03.md](../work/retained-response-03.md)。
+
+自由零场有限树上，原正源支持于一条边的端点；观察站点可位于树上任意位置，观察强度仍满足原条件
+
+\[
+\|D_u(G_I\circ G_I)D_u\|_{\rm op}\leq1.
+\]
+
+保留原 \(C=EX^2\)、\(a_i=(EX\sigma_i)^2/C\) 和
+\(A=\sum_i u_i^2a_i^2\)，则实际 Gaussian overlap 实验在每个 \(t\geq0\) 满足
+
+\[
+\boxed{\operatorname{Var}(m_t)\leq t^2A/8,\qquad
+\delta_X=\frac{3C^2-EX^4}{2C^2}\geq3A/8.}
+\]
+
+证明使用树 overlap 的真实 pair-Ising 表示。切断源边后两个 endpoint predictor \(r_a,r_b\) 独立，实际未切 output density 相对乘积 law 精确为
+\(1+\rho^2 r_a r_b\)。其 reciprocal normalization 全程保留，再用 DSS 与 filtering 支付两侧 reconstruction variance。
+
+允许任意有环 one-terminal source decorations，只观察树 core 的 overlaps，且 exact predictor 仍支持于一条 core 边时，同一原信号界无损传递。一般跨多个树顶点的源会产生共享观察的路径交叉项；原 critical grid 的 retained marginal 和 predictor 也仍不在该定理范围。
+
+### 缺陷核的 RP 障碍与选择符号翻转
+
+完整推导：[symmetry-03.md](../work/symmetry-03.md)。
+
+真实反射对称四自旋链在正对称场下，反射 covariance-loss block 精确为
+
+\[
+K_h^\theta
+=\rho_c(\rho,1)^{\mathsf T}(\rho,1)
+-c_h(a,1)^{\mathsf T}(a,1),\qquad
+\det K_h^\theta=-\rho_c c_h(\rho-a)^2<0.
+\]
+
+这里 \(a<\rho\) 是实际倾斜叶子条件均值的斜率。强度积分仍有固定负方向，初始第四缺陷反射块也有严格负行列式。均匀耦合和真正 Poisson 权的情形均已包含；另给完整有理证书。因此原测度 RP 与普通 PSD 不足以把 RP 传给即时、积分或第四 defect kernel。
+
+同一固定二自旋 Poisson 模型，取 \(\tanh J=3/5,\Delta=3/4\)，其选择误差
+\(\eta\vartheta-\Delta/s\) 的符号等于
+
+\[
+5\sinh(2t)-2t[\cosh(2t)+4].
+\]
+
+它在 \(t=\log2\) 时正，在 \(t=3\) 时负。故单凭一般铁磁性与 Poisson 源几何，不能得到普遍的选择符号。有限链不具备原无限临界立方格的平移结构；该障碍没有反驳原题。
+
+普通 PSD 仍给 reversible Markov kernel 的 centered 正性和
+\(\eta\geq|b|^2\)。已有 one-leg transport 给有限 support minorization，常数随 support 增长退化。更具体地，原临界态中两个远隔自旋的 fourth-defect Markov kernel 有
+\(\lambda_2=(1-G)/(1+3G)\to1\)，排除了对所有有限正源统一的 spectral gap。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
+
+第四批明确了新的优先点：
+
+* 在正场逆协方差的实际条件余项中寻找具有空间尺度信息的集体下界。当前 rooted 信号在假定的正常纯幂 regime 下仍可为 \(O(a^{2\Delta})\)，不能支付宏观非高斯性。
+* 把已闭合的树单边 response 扩展到共享路径或原 grid 的非线性 predictor，保留相同输出 law、交叉项与原 \(A\)。仍需 \(A\) 的正 floor。
+* 直接控制原临界、宏观 Poisson defect measure 的角向量。有限模型反例排除了普遍 RP 继承和一般铁磁几何的固定选择符号；需要真正使用临界空间结构。
+* 用分数阶 Mellin smoothing 的真实 production 追踪源变化，同时付出原方差变化。现有正积分给连续家族的预算，未自动产生尺度收敛。
+
+前批中仍有效的具体缺口如下：
+
 
 * Retained response：在原临界 grid regime，discarded even-source contribution 已有全观察强度的小预算。下一项是同一实际输出 law 下 retained 非线性 predictor 的 even response，需达到 (RB31) 对信号量 \(A\) 的依赖，并仍需正 \(A\) floor。再次估计已小的 conditional variance 不能支付 surviving predictor。
 * Signed Hessian：正实场已有完整 signed 矩阵单调性，实际 tetrahedral quartet 的 quartet-supported 方向已有全阶结果。四个基源站点而 signed 方向遍及一般 exterior 时的 parity 项仍未控制；一般宏观源的全阶 alternating Hessian 仍开放。
@@ -324,8 +474,12 @@ Lee–Yang 给 \(\vartheta=t\mathscr H_{tt}/\mathscr H_t\in[1,3]\)。在原中�
 
 ## 失败尝试与接续方式
 
-本批还探索了一般 \(G^{-1}\) 非对角符号及一腿 amputated 四点 cone。有限图计算没有找到反例，也没有产生新符号证明；不据此改善任何宏观结论。原有至多五个总自旋、平行路径和受限局部 DLR 结论保持各自范围。高阶接触残余路线的既有全 \(L^p\) 界也未在本批升级为所需的真实 tilted-pressure 控制。
+前批曾探索了一般 \(G^{-1}\) 非对角符号及一腿 amputated 四点 cone。有限图计算没有找到反例，也没有产生新符号证明；不据此改善任何宏观结论。原有至多五个总自旋、平行路径和受限局部 DLR 结论保持各自范围。高阶接触残余路线的既有全 \(L^p\) 界也未在本批升级为所需的真实 tilted-pressure 控制。
 
 第三批还停止了两个容易丢项的尝试：把 real-field Loewner 单调性反复微分以直接推出全部 alternating Hessian，和把嵌套消元各层的数值平方预算当作实际 response 的正交平方和。前者没有付高阶符号，后者会丢掉真实交叉相关；稿件保留了分别有效的有限强度积分与最终条件方差预算。
+
+第四批对 squared-strength covariance complete monotonicity 的有限探索没有产生证明或有效反例；近零方向的数值符号没有被当作证据。该问题及 exterior-four-site 高阶方向仍开放。有关缺陷 RP 与选择符号的失败已由上述实际模型解析证书落实，后续无需重复搜寻同类普遍机制。
+
+第四批只读接入了 session-2 的 pressure-entropy criterion：有界 plus-block/infinite-free 标量熵及额外纯幂 pressure 若被支付，可以防止其归一化 tangent 坍缩；这两个假设未由本单元结果证明，未借用其条件结论作为原题输入。
 
 接续时先完整重读 `ENTRY.md`，再读本状态文件及相关新稿，按实际需要回到固定 Phase 1 原文。不必重演已完成且未变化的检查。下一批优先推进上面列出的实际源/实际概率律估计，并保留自然批次之间新增的并行 unit 内容。

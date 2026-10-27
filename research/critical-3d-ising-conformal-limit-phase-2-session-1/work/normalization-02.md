@@ -4,7 +4,9 @@ Date: 2026-10-27 (Asia/Shanghai). Unit: `critical-3d-ising-conformal-limit-phase
 
 ## Result and scope
 
-The fixed-pair fourth-cumulant positive semidefinite form retained in `normalization-01.md` has a stronger real-field consequence than the entrywise comparison used in the preceding batch. A linear conditional projection onto two free auxiliary spins proves
+**Provenance correction, continuation batch.** The full signed absolute-field Loewner comparison below was already proved in [frozen Phase 1 unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md, Sections 2--3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), blob 0737ca3d32e3fbb2078b86e61830b2560bdb92c7. Reading that full original in the next continuation identified the overlap. This corrects the preceding batch's attribution of the core comparison as a new strengthening; its mathematical statement and proof remain valid. The conditional-projection formulas below are a local presentation and a basis for applications. The quartet-supported all-order development in Section 7 remains a separate contribution. See [provenance-01.md](provenance-01.md).
+
+The fixed-pair fourth-cumulant positive semidefinite form retained in `normalization-01.md` gives the inherited real-field comparison by a linear conditional projection onto two free auxiliary spins:
 
 \[
 \boxed{\operatorname{Cov}_{H}\preceq\operatorname{Cov}_{g}
@@ -14,7 +16,7 @@ The fixed-pair fourth-cumulant positive semidefinite form retained in `normaliza
 
 This is full Loewner order on the covariance matrix of the original spins: its quadratic directions can have arbitrary real signs. In particular, on the nonnegative orthant the covariance matrix decreases in every nonnegative field direction. There is an exact positive-semidefinite representation for both the finite covariance gap and its infinitesimal derivative. The result applies to every finite pairwise ferromagnetic Ising graph, and passes to summable tilts and signed summable directions in the prescribed infinite critical free state.
 
-The two-terminal conditional covariance coefficient is consequently negative semidefinite as a matrix, strengthening the earlier conclusion for nonnegative source coefficients. None of these statements compares an arbitrary mixed field with zero in Loewner order. The finite-strength overlap-channel counterexample in `retained-response-01.md` remains valid: it concerns a different quadratic response and its actual cross terms.
+The two-terminal conditional covariance coefficient is consequently negative semidefinite as a matrix. This consequence, too, is already covered by the frozen Phase 1 theorem and reconciles the stronger-sign gap left in another Phase 1 unit. None of these statements compares an arbitrary mixed field with zero in Loewner order. The finite-strength overlap-channel counterexample in `retained-response-01.md` remains valid: it concerns a different quadratic response and its actual cross terms.
 
 A second consequence, developed in Section 7, advances the four-site source branch. At the genuine lattice tetrahedral quartet, every alternating even signed cumulant Hessian is positive for directions supported on that quartet, with a sharp comparison to the fourth form. This extends the Phase 1 sixth-order quartet theorem to all orders. Exterior signed directions at four source sites remain open.
 
@@ -436,6 +438,7 @@ The conditional theorem also propagates to an actual finite graph obtained by at
 The full root `AGENTS.md`, this unit's `ENTRY.md`, its preceding status, and `work/normalization-01.md` were read. The source task and permissions are unchanged. No other research unit or input cache was edited.
 
 * [Ding--Song--Sun, arXiv:2107.09243v3, Corollary 1.3](https://arxiv.org/pdf/2107.09243), page 2: directly read for the arbitrary-real-field fixed-pair comparison. This is the only non-elementary input to (G1)--(G18).
+* [Phase 1 unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), read in full in the subsequent continuation: the prior full signed envelope comparison and two-terminal conditional covariance order. This source supersedes any original new-result attribution for the core real-field order in this note.
 * [Phase 1 `source-hessian-batch-02.md`](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-hessian-batch-02.md), read in full at the frozen commit: actual tetrahedral realization, its sixth-order bound, and the unchanged exterior parity obstruction. Section 7 here uses its precise marginal hypotheses, then supplies the new all-order generating-function decomposition.
 * [Own `normalization-01.md`](normalization-01.md): retained fourth form and three-site results, used without a repeat validation round.
 * [Own `non-gaussian-01.md`](non-gaussian-01.md), [own `retained-response-01.md`](retained-response-01.md), and [own `symmetry-01.md`](symmetry-01.md): the scope of the existing boundary/response/Poisson routes, as recorded in the unit status.

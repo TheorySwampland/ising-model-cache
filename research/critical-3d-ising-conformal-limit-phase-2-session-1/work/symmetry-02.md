@@ -1,6 +1,8 @@
 # A positive angular measure for the nonlinear magnetic deficit
 
-Date: 2026-10-27. Exploration with complete author-level derivations; independent review remains outstanding. This note continues [symmetry-01.md](symmetry-01.md) and uses the positive-field Loewner theorem proved in [normalization-02.md](normalization-02.md). It does not prove the original scaling-limit proposition.
+Date: 2026-10-27. Exploration with complete author-level derivations; independent review remains outstanding. This note continues [symmetry-01.md](symmetry-01.md) and uses the established Phase 1 positive-field Loewner comparison, with a conditional-projection presentation in [normalization-02.md](normalization-02.md). It does not prove the original scaling-limit proposition.
+
+**Source correction.** The full signed envelope comparison, including positive-field Loewner monotonicity, was already proved in [Phase 1 `fourth-cumulant-matrix-and-field-comparison.md`, Section 3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), frozen blob `0737ca3d32e3fbb2078b86e61830b2560bdb92c7`. It is an inherited input here. The angular-measure and geometric deductions below retain their stated scope.
 
 ## 1. Result and scope
 
@@ -41,7 +43,7 @@ K_t(i,j)\ge0\quad\text{entrywise},\qquad K_t\succeq0
 \tag{A3}
 \]
 
-The first is the zero-field maximum covariance comparison. The second is the positive-field Loewner theorem of the companion [normalization-02.md](normalization-02.md): covariance decreases in matrix order when a nonnegative field is increased coordinatewise. Its proof uses a free ghost and a Schur complement of the fixed-pair zero-field fourth-cumulant form. A3 applies to arbitrary signed test vectors in its matrix statement; it is not inferred merely from entrywise positivity.
+The first is the zero-field maximum covariance comparison. The second is the positive-field consequence of the established Phase 1 envelope theorem, Section 3 cited above: covariance decreases in matrix order when a nonnegative field is increased coordinatewise. The companion [normalization-02.md](normalization-02.md) supplies a conditional-projection presentation using free ghosts and the fixed-pair zero-field fourth-cumulant form. A3 applies to arbitrary signed test vectors in its matrix statement; it is not inferred merely from entrywise positivity.
 
 Only the finite-graph statement is needed initially. Section 6 passes the resulting identities to the prescribed critical free state, with the original summable source and its actual tilt.
 
@@ -355,7 +357,7 @@ Constancy of the onepoint law makes \(\nabla\mathcal D=\nabla^2\mathcal D=0\). E
 \tag{A34}
 \]
 
-The target Riesz covariance gives \(\Gamma_0=\lambda V I/4\). The onepoint trace identity gives \(\operatorname{tr}\Gamma_t=\lambda L(t)\). The new positive-field Loewner comparison therefore gives
+The target Riesz covariance gives \(\Gamma_0=\lambda V I/4\). The onepoint trace identity gives \(\operatorname{tr}\Gamma_t=\lambda L(t)\). The established positive-field Loewner comparison therefore gives
 
 \[
 \boxed{
@@ -481,7 +483,7 @@ Even A46 would settle only the displayed quadrupole/Fisher test. The complete hi
 ## 9. Source and handoff
 
 * [symmetry-01.md](symmetry-01.md), Sections 2, 5–8: the original Poisson family, the one-bump tail/moment extension, the conditional Stein/Lee–Yang trace identity, and the explicit quadrupole.
-* [normalization-02.md](normalization-02.md): the new positive-field covariance monotonicity in Loewner order. This supplies the matrix part of A3; the entrywise part alone would not pay A21, A35, or A39.
+* Phase 1 `3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md`, Section 3, at the frozen commit and blob linked in the source correction above: the prior signed envelope and positive-field Loewner comparison. [normalization-02.md](normalization-02.md) supplies the local conditional-projection presentation and summable-source passage. The inherited matrix order supplies the matrix part of A3; entrywise comparison alone would not pay A21, A35, or A39.
 * [scale-pressure-02.md](scale-pressure-02.md): the companion finite-scale pressure equation with the instantaneous covariance-loss angular pair measure.
 * Phase 1 `research/critical-3d-ising-conformal-limit-3/work/spherical-response.md`, fixed at `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`: the earlier rooted-current all-order Ward expansion and its absolute positive-envelope limitation. The present real-positive-field measure keeps the signed quadrupole under a normalized nonnegative defect law instead of trying to suppress the interaction amplitude.
 * Charles M. Newman and Wei Wu, [Lee–Yang Property and Gaussian multiplicative chaos](https://arxiv.org/abs/1708.08820): positive weighted Ising sources and the Lee–Yang product input. The elementary comparisons A25–A26 are derived here.
