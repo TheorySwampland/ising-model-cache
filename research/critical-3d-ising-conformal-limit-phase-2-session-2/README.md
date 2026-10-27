@@ -11,12 +11,17 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Bałaban transfer](work/balaban-transfer.md) | Explain which constructive-RG ideas led to actual Ising estimates and which closures remain missing |
 | [Conditional fluctuation](work/conditional-fluctuation.md) | Exact dimer fiber, obstruction to uniform fiber mass, averaged fluctuation control, and mesoscopic replacement |
 | [Conditional locality](work/conditional-locality.md) | Exact Fourier-modulus formulation, nonlinear conditional predictor, and the limit of covariance-only bounds |
+| [Conditional paths](work/conditional-paths.md) | Exact two-replica FK mixture, root-cluster uniform-integrability target, Gaussian occupancy bound, and failure of residual Lee--Yang closure |
 | [Source growth](work/source-growth.md) | Arbitrary-source pressure domination, pressure normalization, compactness, and the plus-boundary interface |
 | [Boundary pressure](work/boundary-pressure.md) | Scalar block-sum entropy bridge, actual surface-order bound, and finite-field screening |
+| [Boundary entropy response](work/boundary-entropy-response.md) | Actual o(R^2) entropy improvement, hard-event free-energy cancellation, positive-source response, and a precise annular FK criterion |
 | [Pressure scaling](work/pressure-scaling.md) | Conditional pure-power and non-Gaussian criteria, quantitative fourth cumulant, and normalization drift |
 | [Pressure entropy criterion](work/pressure-entropy-criterion.md) | Bounded scalar entropy prevents pressure-tangent collapse; two scalar hypotheses imply non-Gaussian pure-power tangents |
+| [Pressure record selection](work/pressure-record-selection.md) | Select subquadratic pressure tangents using the actual critical magnetic lower bound; bounded entropy alone then implies a nonzero non-Gaussian selected tangent |
+| [Pressure covariance](work/pressure-covariance.md) | Conditional susceptibility powers, quantitative contact removal, covariance comparability, bounded insertions, and gapless spectral estimates |
 | [Pressure tangent](work/pressure-tangent.md) | Actual-model finite mirrors, continuous stationarity, moment determinacy, and full polynomial spectral wedges |
 | [Reflection route](work/reflection-route.md) | Direct two-mirror lemma and a smaller-premise conditional all-order rotation theorem |
 | [Pressure rotation bridge](work/pressure-rotation-bridge.md) | Exact one-bump reduction and actual tangent rotations, adopting the named frozen covariance and hierarchy statements |
+| [Association and clustering](work/association-clustering.md) | Full-law mixing, all-order OS clustering, and a unique OS vacuum from actual association and the adopted covariance decay |
 
 Written proofs distinguish original-model conclusions from conditional analytic statements. No Lean formalization or independent review is asserted.
