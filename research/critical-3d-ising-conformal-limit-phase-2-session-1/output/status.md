@@ -2,7 +2,7 @@
 
 日期：2026-10-27（America/Los_Angeles）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第五批完整研究稿。本轮在原临界自由态中证明：Gaussian/Poisson 宏观正源的显式单点逆协方差项在整个线性自旋 Hilbert 空间的算子范数中趋零，有限强度的真实条件余项与原第四缺陷有双边比较；分数阶泛函得到 signed Hessian 上界、保留方差修正的 smoothing 预算及完整 scalar-law 分离准则；原 Poisson 半径变化被写成正平移混合，并得到全部正磁场强度统一的平移响应界；树上源的全强度响应从单边扩展到任意大小星形核心。宏观余项正下界、固定纯幂幅度、全序列高阶极限及完整 Möbius 协变仍未支付。
+**原题仍开放。** 本单元已完成第六批完整研究稿。本轮取得原固定纯幂源到真实非线性条件预测的全强度/Mellin 误差估计，并将其接入 session-2 已证明的精确局部 separator record；证明 Poisson 归一化 source marks 的空间 Harnack、密度、尾界与体积阶熵，且无需非高斯 floor；为原 Poisson dilation 构造显式正 Lévy 核、宏观跳尺度预算及实际条件余项的空间 Dirichlet 表示；把树上的全强度 even response 扩展到任意双中心源，并排除一条不能跨深度迭代的辅助 odd 预算。宏观非线性正下界、固定纯幂幅度、全序列高阶极限及完整 Möbius 协变仍未支付。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -14,7 +14,7 @@
 
 团队继续并行推进实际 retained response、源泛函和共形/尺度机制。依照入口的探索优先要求，没有组织独立复核轮次。新稿保留完整推导、源对象、适用范围和未支付假设，状态为作者层面证明，尚待另行委托复核；未声称文献优先权。
 
-前三批已发布为 `fa18be4b6ee7096073d967495a6c09f69abc4eb5`、`040c1bb4da2e5085d836131ab23f3c59710d6625` 和 `4c5e2dde76579b79e0cc926dbc13b7c40d3bd166`。第三批发布时保留了 session-2 直至 `669f471ef4ad4ad8e336b5ae7449b3077b67608b` 的并行内容。第四批发布为 `1bc5894f22379c43ea5795c3c6f18dda48166b16`。第五批从远端 `49f1c565df74194b36742e46d1d820b2b6409726` 继续，完整重读远端入口与当前状态，只读衔接 session-2 新状态及其 pressure-dilation 结果。发布前又读取其并行提交 `5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef` 的完整 magnetic-scale 原稿，并在最新树上保留该批全部内容。所有写入仍限于 session-1。
+前三批已发布为 `fa18be4b6ee7096073d967495a6c09f69abc4eb5`、`040c1bb4da2e5085d836131ab23f3c59710d6625` 和 `4c5e2dde76579b79e0cc926dbc13b7c40d3bd166`。第三批发布时保留了 session-2 直至 `669f471ef4ad4ad8e336b5ae7449b3077b67608b` 的并行内容。第四批发布为 `1bc5894f22379c43ea5795c3c6f18dda48166b16`。第五批从远端 `49f1c565df74194b36742e46d1d820b2b6409726` 继续，完整重读远端入口与当前状态，只读衔接 session-2 新状态及其 pressure-dilation 结果。发布前又读取其并行提交 `5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef` 的完整 magnetic-scale 原稿，并在最新树上保留该批全部内容。第五批随后发布为 `9511aeb7d09e57e4bb755330e9caa0b088659833`，保留 session-2 至 `51cc9777d90c571a2efb25c272ad47d7ab92e4ff`。第六批从该发布继续，完整重读入口与当前状态，并只读衔接 session-2 的 current-pressure、collective-response、conditional-nonlinearity、retained-flow 及本批实际采用的 block-flow / susceptibility 推导。发布前继续完整读取并行提交 `9935bd98d1aa26489af94be5e428729115ac0a9b` 的 separator-flow 与 separator-observables，将本轮全强度源传递接入其既有精确局部记录；以保留该并行提交的最新树为发布基础。所有写入仍限于 session-1。
 
 ## 已完成的有限模型结果
 
@@ -661,20 +661,234 @@ E_{tX_a}\partial_{z_i}\partial_{z_j}X_a
 
 允许原记录条件下的 one-terminal source decorations、合法未观察 corridor 和独立 forest 求和。一般多层树源与 critical grid 的 nonlinear predictor 尚未覆盖。已有一般 forest 物理缺陷界 \(\delta_X\geq A/2\) 已明确署名，未重新计作本轮增量。
 
+## 第六批：原纯幂源的非线性投影与真实响应的空间定位
+
+### 原归一化下的全强度 source transfer 与完整 Mellin 误差
+
+完整推导：[normalization-05.md](../work/normalization-05.md)。
+
+在原概率空间中令 \(Y=E[X\mid\mathcal Q]\)、\(R=X-Y\)。保留真实 conditional centering \(E[R\mid\mathcal Q]=0\)，并设 X 有 sub-Gaussian proxy A、R 有 proxy \(\varepsilon^2\)。Y 不必是线性自旋源，其 law 不必有 Lee–Yang 性质。沿实际插值 \(H_s=Y+sR\) 得到精确关系
+
+\[
+d(t):=\log E e^{tX}-\log E e^{tY}
+=t^2\int_0^1(1-s)\operatorname{Var}_{tH_s}(R)\,ds.
+\]
+
+熵变分控制实际 tilted residual，因而 d(t) 与两种 full-spin source tilts 的双向相对熵都有全强度预算，由
+\(\varepsilon\sqrt A\,t^2\) 和
+\(\varepsilon^2t^2(1+At^2)\) 的较小者控制。真实 retained marginal 还保留精确条件密度比，其双向熵在
+\(h=\varepsilon^2t^2(1+At^2)\to0\) 时为 \(O(h^2)\)。
+
+对 spin-flip equivariant 的真实记录，variance-subtracted even Mellin 差在近零端有 \(O(\varepsilon^2At^4)\)，全轴有 \(O(\varepsilon\sqrt A\,t^2)\)。将两端在同一积分中拼接得到
+
+\[
+\boxed{
+|F_p(X)-\widetilde F_p(Y)|
+\le C_p(A\varepsilon^2)^{p/4},\qquad 2<p<4.
+}
+\]
+
+这里 \(\widetilde F_p(Y)\) 是带符号的 variance-subtracted Mellin 泛函；没有给非线性 predictor 加上 Lee–Yang 根谱、正性或凸性。该结果超出旧稿的固定强度 Taylor 误差，支付整个半轴的积分。
+
+对原题原封不动的
+\(X_a=c a^{3-\Delta}\sum_i f(ai)\sigma_i\)，实际 IR 给
+\(A_a\le C a^{1-2\Delta}\)，允许该 proxy 发散。采用已署名的实际 degree-k block 记录、物理块长 \(\ell\asymp a^\theta\)，其 exact conditional prediction 满足
+
+\[
+\varepsilon_a^2\le C a^{1-2\Delta+(2k+4)\theta}.
+\]
+
+因此只要
+\(\gamma=(2k+4)\theta+2-4\Delta>0\)，
+固定强度的 log-MGF 与 full-spin 熵误差为 \(O(a^\gamma)\)，retained 熵为 \(O(a^{2\gamma})\)，完整 Mellin 误差为 \(O(a^{\gamma p/4})\)。具体选 \(k=0,\ \ell\asymp a^{1/2}\)，便对原题整个候选区间 \(1/2<\Delta<1\) 得到
+
+\[
+\boxed{
+|F_p(X_a)-\widetilde F_p(Y_a)|
+\le C_p a^{p(1-\Delta)}.
+}
+\]
+
+相应 source-transfer 窗口可增长到
+\(t=o(a^{-(1-\Delta)})\)。这不假定 bump 方差一致有界，也没有证明原场的方差、pressure 或极限存在。
+
+该结论现可具体实现于 **block sums 加 separator spins 的精确局部记录**。session-2 在固定提交 `9935bd9` 的 SF9、SF10、SF14--SF19 已证明真实 posterior 的逐块条件独立、有限范围 retained Gibbs specification、局部 predictor 与 backward kernels；SF22 已证明扩大记录后同一 Taylor--Neumann flow 的误差界保持。本稿 (T55)--(T57) 将上述全强度、完整 Mellin 及 finite-radius production 预算直接传递到该记录，原误差常数不增。保留 separator 的完整源贡献，未把正线性 retained vector 的 Lee--Yang 性质赋给非线性 predictor；界面状态数和相互作用仍随块长增长，尚未得到统一有效势控制。
+
+另对按实际方差归一化的正空间源，采用 session-2 从 reflected-current 不等式导出的无条件
+\(\chi_R\ge cR^{4/3}\)，得到
+\(\varepsilon_a^2\le C a^{-2/3}\ell^{2k+4}\)。
+取 \(k=0,\ell\asymp a^{1/3}\)，完整 fractional-shape 误差为 \(O(a^{p/6})\)，无需再假定 noncollapse。该稿还将有限步正 source-mixture 的已知 Jensen 预算转移到原 nonlinear predictor，并保留相应加性误差。
+
+### 逐 pin 的实际条件响应与不依赖 floor 的 normalized mark 空间界
+
+完整推导：[magnetic-localization-03.md](../work/magnetic-localization-03.md)。
+
+令 \(E_0X^2=1\)、\(g_i=E_0X\sigma_i\)、
+\(\nu_i=w_i g_i\)，所以 \(\sum_i\nu_i=1\)。
+对 \(|z_i|\le Lw_i\) 的任意 signed 线性测试 Z，本轮用保留 distinguished pin 的 mixed pairing/cumulant 估计证明
+
+\[
+\boxed{
+0\le Q_i(t;Z,Z)
+=\frac{w_i(1-m_i(t)^2)}2
+ [\operatorname{Var}_t(Z\mid\sigma_i=-)
+ -\operatorname{Var}_t(Z\mid\sigma_i=+)]
+\le C_TtL^2\nu_i,\quad0\le t\le T.
+}
+\]
+
+该界覆盖完整有限 signed 测试矩阵。Poisson 源支配每个固定 Schwartz 测试；Gaussian 源支配每个固定 compact smooth 测试。原 Gaussian/Poisson comparison 给
+\(\nu_i\le CR^{-3}\mathrm{profile}(i/R)\)，于是 integrated pin measure 有均匀空间密度和尾界，\(o(R^3)\) 个 pins 不能承载非消失的绝对响应。显式 predictor 部分仍以 \(O(R^{-1})\) 退去。
+
+更强的 normalized 结论针对 Poisson 源
+\(w_i=(1+|i-c|^2/R^2)^{-s}\)，\(s=3-\Delta\)，以及
+\(\mathcal F=V,\mathcal K,F_p\)，其 degree 分别为 \(d=2,4,p\)。
+定义真正的正 source-mark 概率
+
+\[
+\omega_i^{\mathcal F}
+=\frac{w_iD\mathcal F(w)[e_i]}{d\mathcal F(w)}.
+\]
+
+坐标 gradient 的 order preservation、原 integer stationarity 和 Poisson log-Lipschitz 给
+
+\[
+e^{-ds|h|/R}\omega_i^{\mathcal F}
+\le\omega_{i+h}^{\mathcal F}
+\le e^{ds|h|/R}\omega_i^{\mathcal F},
+\qquad
+\sup_i\omega_i^{\mathcal F}\le C_sR^{-3}.
+\]
+
+再以真实 positive radius mixture、positive-cone Minkowski 及连续中心到整数中心的显式权比较，证明
+
+\[
+\boxed{
+\omega^{\mathcal F}(|x|>L)
+\le C_s L^{-2\alpha},
+\qquad
+\alpha=s-\tfrac32\in(\tfrac12,1).
+}
+\]
+
+这些 normalized bounds 没有未知 defect floor 或
+\(V^{d/2}/\mathcal F\) 因子，允许 \(\mathcal F\to0\)。
+极限 mark density 在局部一致收敛的子列上严格正、log-Lipschitz，物理一阶矩一致可积，且原离散 mark 熵满足
+\(H(\omega)=3\log R+O(1)\)。
+
+旧 positive pin remainder
+\(P_X=\sum_iw_i[-\kappa_3(X\mid\sigma_i=+)]\)
+的归一 marks 也有相同 volume density 上界；其尾界仍须保留 \(K_X/P_X\)。两自旋解析式说明 \(P_X^{1/4}\) 不具有所需 Minkowski 性，故不能把上面的 tail proof 无条件复制给它。所有 single-mark 空间界均不意味着两个 marks 宏观分离，也不提供 total defect 正下界。
+
+### 原 Poisson dilation 的显式正 Lévy 核与宏观跳预算
+
+完整推导：[symmetry-05.md](../work/symmetry-05.md)。
+
+本轮从 Bessel quotient 的 slit-plane resolvent 推出显式正核
+
+\[
+\boxed{
+n_\alpha(y)=\frac1{\pi^3|y|}
+\int_0^\infty
+\frac{v e^{-v|y|}}{J_\alpha(v)^2+Y_\alpha(v)^2}\,dv>0.
+}
+\]
+
+它在短距离为 \(\asymp |y|^{-4}\)，在远距离为
+\(\asymp |y|^{-3-2\alpha}\)，log-radius 的核为
+\(n_{\alpha,r}(y)=r^{-3}n_\alpha(y/r)\)。
+有限 radius mixture 同时得到完整无限可分表示，没有把 Fourier quotient 的正值当作概率核证明。
+
+原 lattice source 的中心 cell 平均满足精确空间 Dirichlet 公式
+
+\[
+\mathcal P_{\mathcal F}
+=d\Delta\overline{\mathcal F}
+-r\partial_r\overline{\mathcal F}
+=\int \mathfrak e_{\mathcal F}(y)n_{\alpha,r}(y)\,dy,
+\]
+
+其中 \(\mathfrak e_{\mathcal F}\) 是真实正插值源下的 symmetrized Bregman energy，signed source difference、中心积分和 symmetric compensation 均保留。
+Poisson source 的点态对数梯度控制与非负坐标 Hessian 支付
+
+\[
+\boxed{
+\mathcal P_{\mathcal F}^{|y|<\varepsilon r}
+\le C\varepsilon\overline{\mathcal F},\qquad
+\mathcal P_{\mathcal F}^{|y|>Lr}
+\le C L^{-2\alpha}\overline{\mathcal F}.
+}
+\]
+
+这里归一的是原 \(\mathcal F\)，不是未知的 total production；因此不隐藏正 floor。原 nearest-neighbor DLR 还给每个固定 mesh、每个非空宏观 annulus 上的严格正 production，但该证明的强度可以随 mesh 增长，未给 uniform coercivity。
+
+将第五批 conditional relative resolvent 插入每个正 source segment 后，完整 signed spatial production 分解为正条件余项与已支付误差：
+
+\[
+0\le\mathcal P_{F_p}^{A}
+-\mathcal P_{p}^{\mathrm{cond},A}
+\le
+C_p(a/r)^{(p-2)/2}\overline V^{p/2-1}
+\mathcal P_V^{A}.
+\]
+
+原固定纯幂参数下还可使用
+\(C_p(a/r)^{(1-\Delta)(p-2)}\mathcal P_V^A\)。
+实际磁场随插值参数改变，未替换成端点场。新的 mark 空间界与这里的 jump-length 空间界控制不同变量，合并使用时仍需真正的 collective lower response。
+
+### 双中心树源的全强度预算与一个严格的深度障碍
+
+完整推导：[retained-response-05.md](../work/retained-response-05.md)。
+
+在有限自由零场铁磁树上，允许正源支持在两个相邻中心及各自任意多个相邻叶子，观察遍及原整棵树。原 \(M,A,C\) 保持不变。在 \(\|M\|_{\rm op}\le1\) 下，
+
+\[
+\boxed{\operatorname{Var}(m_t)\le64t^2A\qquad(t\ge0).}
+\]
+
+弱段保留两个相关中心的真实 output mixture 和 reciprocal density，全部共享坐标项均纳入。强段把中央源项独立保留，仅在其上界侧透露一个中心；另一侧的 biased output density 由中央边系数支付。最终保留
+\(\operatorname{Var}(m_t)\le(t+12t^2)A\)，与弱段在 \(t=1/16\) 拼接。常数不随两侧叶子数、观察数或外侧树大小增长。
+
+另一方面，拟将特殊 odd root-to-source 线性预算直接迭代到任意树深度的做法，已有严格反例：每边 \(\rho=1/2\) 的原路径、\(u_j^2=3/5\)、固定 \(t=20/3\)，仍满足原 \(M\le I\)，但实际 odd response 与拟议 root-weighted budget 的比至少为
+
+\[
+\frac9{64(n+1)}\left(\frac{49}{40}\right)^n\to\infty.
+\]
+
+此例的原源是单自旋，故 even response 恒为 1；它没有反驳目标 even \(A\)-bound。它精确排除了证明中一条无法跨深度照搬的辅助估计。
+
+### 并行来源的地位
+
+只读采用 session-2 的实际 block-flow residual bound 与无条件
+\(\chi_R\ge cR^{4/3}\)，具体原稿及 theorem/formula 位置已在 normalization-05 列出。旧 pinned-GHS decomposition 继续署名冻结 Phase 1，未将 session-2 的重新表达再计作新结论。
+
+session-2 的 current-pressure 作者推导还排除了有界 \(h^{4/3}\) pressure amplitude，并把原题若成立时的候选指数限制为
+\(1/2<\Delta<3/4\)。本轮完整读其证明与输入边界作路线衔接；本批新 source-transfer 与 spatial-localization 估计不依赖该排除，仍在原题整个 \(1/2<\Delta<1\) 区间成立。其限制不构成对原存在性命题的否定。
+
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第五批后的优先点：
+第六批后的优先点：
+
+* **宏观条件响应的正下界。** 在固定宏观 pin 区域、固定强度窗口或固定 Poisson jump annulus 上，控制真实 conditional covariance/resolvent 的集体量。已支付的空间紧性与逐 pin 上界仍允许全部质量趋零。
+* **真实 retained predictor 的有效 law。** 原纯幂源的 eliminated contribution 已能在增长强度及完整 Mellin 积分中控制，并接入精确局部 separator record；下一项应控制局部相互作用随块长的增长及 surviving response，不能再以 source approximation 代替其 law 的控制。
+* **多标记几何与尺度漂移。** 单 mark 的 normalized 密度、尾界、熵及一阶矩已支付；需要两个或多个 marks 的相对位置、pair-angle/partial-diagonal 控制，或 production 的真实尺度尾部，才能推进共形与归一化。
+* **跨层级 retained response。** 双中心类已闭合，直接迭代辅助 odd root-weighted 线性预算已被原模型反例排除。继续必须保留额外源项或建立不同的跨层预算。
+* **全序列唯一性与振幅。** fractional observables 的分离准则和 source transfer 已有；实际全实格距收敛及固定纯幂幅度仍需独立的尺度估计。
+
+第五批路线记录：
+
 
 * **原条件余项正下界。** 对完整 normalized Gaussian/Poisson 源，证明 \(r_X(1)\) 的尺度一致正 floor；固定强度、单 pin 概率、relative inverse 及显式单点项误差已经支付，剩下的是实际 covariance contrast 的集体量。
 * **临界 production 比较。** 控制 Poisson 原尺度的 nonlinear production 与 variance production 的相对大小，或方差时钟中 \(j_p\) 的未来平均。正性、上界和解析性尚未支付它们的尺度尾部。
 * **高阶唯一性与振幅。** 在同一已支付方差尺度上证明足够正源的 \(F_{p_j}\) 全实格距收敛。标准化 root 谱不包含振幅，固定纯幂常数仍需未归一化观测的正极限。
 * **更一般的 retained response。** 将星形的 reciprocal-density/共享坐标预算扩展到多个分叉层级，或直接处理原 grid 的 nonlinear predictor；仍需宏观原信号 \(A\) floor。
 
-第四批中仍有效的优先点：
+第四批路线记录（其中树源类别已按第五、六批扩大）：
 
 
 * 在正场逆协方差的实际条件余项中寻找具有空间尺度信息的集体下界。当前 rooted 信号在假定的正常纯幂 regime 下仍可为 \(O(a^{2\Delta})\)，不能支付宏观非高斯性。
@@ -701,5 +915,7 @@ E_{tX_a}\partial_{z_i}\partial_{z_j}X_a
 第四批只读接入了 session-2 的 pressure-entropy criterion：有界 plus-block/infinite-free 标量熵及额外纯幂 pressure 若被支付，可以防止其归一化 tangent 坍缩；这两个假设未由本单元结果证明，未借用其条件结论作为原题输入。
 
 第五批没有追加数值搜索或独立复核。variance-normalized smoothing 的普遍单调性已由精确五自旋证书排除；原 Poisson amplitude-compensated production 的正性则已支付，两者的归一化不同。后续应控制实际临界 residual production，不能混用这两个符号结论。
+
+第六批没有追加独立审查或数值搜索。两项失败已保留解析证书：pinned remainder 的第四根不满足所需正 cone Minkowski；一般深度的辅助 odd root-weighted 预算不能由原 \(M,A\) 中的线性相关直接支付。finite-mesh strict positivity、single-mark spreading 和正 Lévy production 均没有被升级为未证明的宏观 floor。
 
 接续时先完整重读 `ENTRY.md`，再读本状态文件及相关新稿，按实际需要回到固定 Phase 1 原文。不必重演已完成且未变化的检查。下一批优先推进上面列出的实际源/实际概率律估计，并保留自然批次之间新增的并行 unit 内容。
