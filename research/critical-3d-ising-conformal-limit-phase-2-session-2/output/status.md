@@ -2,7 +2,7 @@
 
 Updated: 2026-10-27 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: this batch starts from published main 5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef. A dimension-three marginal current-intersection derivation, using Panis' published qualitative multi-current mixing theorem, excludes a bounded upper amplitude P(h)<=A h^(4/3). The same argument restricts the original non-Gaussian fixed-power target to 1/2<Delta_sigma<3/4, without assuming a pressure exponent. Nested exact records now give full-spin source reconstruction with fourth-order relative-entropy error independent of the number of scales. A positive single-pin third-cumulant budget detects continuum non-Gaussianity using ordinary GHS; its lower bound remains open. Separately, an explicitly adopted signed covariance comparison identifies the collective finite-source and homogeneous magnetic response with integrated conditional covariance asymmetry. The original proposition remains open.
+Continuation checkpoint: this batch starts from published main 9511aeb7d09e57e4bb755330e9caa0b088659833, preserving the concurrent session-1 additions after this unit's previous 51cc977 batch. Retaining a sparse separator grid now gives an exact local retained Gibbs specification, product posterior interiors and local backward kernels. Their smooth-source corrections have a pointwise bound uniform over every feasible record and arbitrary terminal-record reweighting. Original-state infrared control makes the separator field negligible and permits approximation by one interior magnetization per block, with global GKS/GHS/Lee--Yang source structure preserved. Separate quantitative pressure/amplitude and local-to-homogeneous response estimates advance scale matching but do not give a uniform variance or nonlinear-response floor. The previous current-intersection exclusion and necessary range 1/2<Delta_sigma<3/4 remain in force. The full proposition remains open.
 
 ## 1. Exact target and present verdict
 
@@ -27,6 +27,8 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 * The new reflected-current input is Duminil-Copin--Panis, arXiv:2404.05700v2, Theorem 1.3 and its MMS comparison. The new lattice deductions do not use the frozen tangent package. Magnetic-scale.md separately adopts the Phase 1 signed covariance comparison through session 1's magnetic-inverse-01.md at 49f1c565df74194b36742e46d1d820b2b6409726; its full-test vanishing result also uses the already named tangent clustering inputs.
 * Current-pressure.md imports Panis, arXiv:2406.15243v2, Theorem 2.5/(2.8), for the actual nearest-neighbor graph in d>=3. It combines that theorem with graph-level switching, backbone estimates and deterministic annular counting from Aizenman--Duminil-Copin, arXiv:1912.07973v4. The dimension-three geometry, separated-annulus construction and smearing estimates are written in the new note. Neither the four-dimensional triviality conclusion nor a long-range Ising theorem is imported into the target model.
 * Conditional-nonlinearity.md's zero-source scalar result uses ordinary public GKS/GHS, critical continuity and finite-mesh Lee--Yang bounds. Collective-response.md separately retains the named signed covariance adoption for arbitrary signed tests and finite positive source strengths. Retained-flow.md uses the standard discrete martingale BDG inequality; its remaining conditional-projection and source estimates are derived in that note.
+* The new separator notes use the actual nearest-neighbor DLR specification, the already sourced original infrared/Gaussian-flow estimates and finite conditional algebra. They enlarge the retained record; they do not assert that the old dimer or moment-only predictor has become local. Positive-source inequalities for the global retained vector are inherited through its positive linear map, not assigned to arbitrary constrained posterior fibers.
+* Session 1's new magnetic-inverse-02.md and normalization-04.md at 9511aeb7d09e57e4bb755330e9caa0b088659833 were consulted read only. Their source-comparison provenance is retained. No other unit is changed by this continuation.
 * Other research units, root instructions, and frozen inputs are not modified. Publications preserve any concurrent main-branch work using the current tree and an expected-head update.
 
 ## 3. Results for the original model
@@ -65,6 +67,12 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 | Multistage source reconstruction without a scale-count penalty | Exact nested conditional records; total connected-response budget O(epsilon^r), full-spin KL error O(epsilon^4), TV error O(epsilon^2) from the terminal residual alone | [RF1--RF28](../work/retained-flow.md) |
 | Positive pinned third-cumulant diagnostic | Actual zero-field Ising state; the regression term vanishes and the positive pin budget converges to minus the fourth cumulant; all positive compact tests give an iff Gaussianity criterion | [CN3--CN19](../work/conditional-nonlinearity.md) |
 | Finite-source and homogeneous conditional covariance budgets | Exact actual-law identities; PSD signs adopt the named signed comparison, local predictor error is O(a^(1/2)), and homogeneous comparison has explicit resolvent error | [CR5--CR30](../work/collective-response.md) |
+| Exact local separator representation and uniform-record source reconstruction | Enlarged records of separator spins and block moments; product posterior, finite-range retained Gibbs law and local backward kernels are exact; pointwise source error survives arbitrary integrable terminal-record weights | [SF9--SF33](../work/separator-flow.md) |
+| Scalar-block approximation with invisible separator observables | Actual original law, one interior block sum per cell; at ell~a^(1/3), all fixed field moments differ O(a^(5/12)), full-spin source KL is O(a^(5/6)), and TV is O(a^(5/12)) | [SO3--SO19](../work/separator-observables.md) |
+| Positive-source inequality and pin-budget transfer through the block map | Unconditioned retained vector is a positive linear image of original spins; GKS/GHS/Lee--Yang survive; constrained fibers are outside this claim | [SO24--SO27](../work/separator-observables.md) |
+| Quantified pressure-scale variance and fourth-cumulant floors | Q>=c/(A^2 A_*); exact endpoint records have v>=cL^(-3) and -kappa_4>=cL^(-12), potentially vanishing as the magnetic amplitude L grows | [PL1--PL33](../work/pressure-length.md) |
+| Field-dependent local pressure and magnetization errors | Actual finite-source free-state tilt; public GKS/GHS give surface error 3 beta_c L^2 M(h)^2 and its linear mean-response derivative bound | [LP3--LP12](../work/local-pressure-response.md) |
+| Reverse covariance localization and a nonzero large-box pin budget | Signed covariance localization keeps its adopted comparison; the integrated scalar budget needs no variance premise but is paid only on expanding pressure-scale boxes | [LP15--LP30](../work/local-pressure-response.md) |
 
 The three central formulas are
 
@@ -628,20 +636,238 @@ The finite-mesh Lee--Yang lower bound then implies that the entire tangent is Ga
 A positive liminf of this budget for even one such psi would simultaneously force noncollapse and a strictly non-Gaussian marginal, since 0<=K_a<=2v_a^2. Under an already supplied nonzero subquadratic tangent its positive lower bound follows quantitatively from Lee--Yang; the converse direction does not supply a new model lower bound automatically. At finite source strength the same quantity is the zero-strength derivative of the conditional covariance budget in Section 4.19, and the integrated budget realizes the scalar Gaussian free-energy deficit. See [conditional-nonlinearity.md](../work/conditional-nonlinearity.md).
 
 
+### 4.21 Retaining separators pays exact locality and uniform fibers
+
+Enlarge the retained record by keeping the coordinate separator spins
+Sigma_m={x: some x_i is divisible by m}, together with each block's fixed-degree polynomial spin moments. For dyadic m these records are exactly nested. The open interiors are disconnected once Sigma_m is specified. The original infinite-volume DLR property therefore gives a product of finite constrained interior laws, directly as an identity of the prescribed infinite posterior.
+
+The zero-source retained law has the finite-volume weight
+\[
+\nu_m(s,t)\propto
+\exp\!\left\{\beta_c\sum_{e\subset\Sigma_m}s_es'_e\right\}
+\prod_B Z_{I_B}(s_{\partial I_B},t_B),
+\tag{S48}
+\]
+and the same local factors specify its infinite-volume retained Gibbs law. Feasibility constraints are local in interior-moment coordinates. The true conditional predictor is a sum of functions of one interior record and its boundary spins. The exact backward kernel also factors over parent interiors, with each factor a finite constrained partition-tensor ratio. Hence the RF reconstruction uses actual local kernels for this enlarged record.
+
+Taylor subtraction is now accompanied by conditional independence. Each centered local source remainder has a deterministically bounded range; the elementary bounded-range exponential estimate gives
+\[
+0\le S=\sum_j w_j
+\le\Lambda_a
+:=C_{k,f}b_a^2a^{-6}\ell^{2k+5}
+\le C_{k,f}a^{-3/2}\ell^{2k+5}
+\tag{S49}
+\]
+on every feasible record through all dyadic stages. The sum is geometric and has no factor equal to the number of stages.
+
+For any nonnegative integrable terminal-record weight F, the true and reconstructed complete source laws therefore satisfy
+\[
+e^{-\Lambda_a}\le
+\frac{d\widetilde\mu_{X,F}}{d\mu_{X,F}}
+\le e^{\Lambda_a},\qquad
+D_{\rm both}=O(\Lambda_a^2),\qquad
+{\rm TV}=O(\Lambda_a).
+\tag{S50}
+\]
+These are pointwise bounds, so F may concentrate on rare feasible records; no original-law exponential control of F is presumed.
+
+The direct separator source is deterministically at most C b_a a^(-3)/m. With k=1 and ell~a^(2/9), the complete-source reconstruction has uniform KL O(a^(1/9)) and TV O(a^(1/18)); deleting the separator source has its separate O(a^(1/36)) error. Original-law averaged estimates remain faster and have a different quantifier.
+
+This settles locality for the enlarged record, not the old dimer uniform-integrability question. The retained cell alphabet grows at least as 2^(3m^2-3m+1), interface interactions have an area-order bound O(m^2), and constrained on-site free energies can be volume order. Thus a fixed-state-space small-interaction RG class and a critical contraction remain unpaid. Full derivations are in [separator-flow.md](../work/separator-flow.md).
+
+### 4.22 Sparse interface observables vanish and simple block sources suffice
+
+For the actual original law, the infrared bound improves the deterministic separator estimate substantially. Counting sparse planes gives
+\[
+|\Sigma_m\cap B_r(x)|\le C(r^3/m+r^2+1).
+\]
+For every real Schwartz f and am<=1 this implies
+\[
+\sum_{y\in\Sigma_m}|f(ay)|\le C_f a^{-3}/m,\qquad
+\sup_x\sum_{y\in\Sigma_m}\frac{|f(ay)|}{1+|x-y|}
+\le C_f a^{-2}/m.
+\]
+Therefore the separator field is subGaussian, using original GKS/GHS, with scale
+\[
+\boxed{
+\rho_a=C_f\frac{b_a a^{-5/2}}m
+      \le C_f\frac{a^{3/4}}{\ell}.
+}
+\tag{S51}
+\]
+This is an original-law statement, not a bound under arbitrary terminal-record reweighting. It makes the separator contribution vanish for ell~a^theta with theta<3/4.
+
+Let T_B be the interior block magnetization and let bar f_B be the average of f(ax) over the full block. The simple coarse observable
+\[
+\Psi_{a,m}(f)=b_a\sum_B\bar f_B T_B
+\tag{S52}
+\]
+uses only one scalar per block. The difference from the original field is the block-Neumann mean-zero flow remainder plus a sparse separator source. Its subGaussian scale is at most
+\[
+C_f\left(a^{-1/4}\ell^2+\frac{a^{3/4}}\ell\right).
+\tag{S53}
+\]
+At the dyadic choice ell~a^(1/3),
+\[
+\boxed{
+\|\Phi_a(f)-\Psi_{a,m}(f)\|_{L^p}=O(a^{5/12}),\quad
+D(\mu_{\Phi(f)}\|\mu_{\Psi(f)})
++D(\mu_{\Psi(f)}\|\mu_{\Phi(f)})=O(a^{5/6}),
+\quad {\rm TV}=O(a^{5/12}).
+}
+\tag{S54}
+\]
+Every fixed mixed field moment and cumulant also differs by O(a^(5/12)). The entropy proof interpolates the two actual linear spin sources and uses the original pressure envelope; it does not require a signed covariance comparison. At this same block size, the all-record bound in (S49) already vanishes with k=0, as O(a^(1/6)).
+
+More generally k=0 works with 3/10<theta<3/4 if both the uniform source correction and original-law interface contribution are to vanish. At theta=3/8, deleting the terminal separator source and performing the full local reconstruction gives KL O(a^(3/4)) and TV O(a^(3/8)).
+
+The retained vector of separator spins and interior block magnetizations is a positive linear image of the original spins, and this remains true under each further blocking. Nonnegative retained source fields therefore reproduce nonnegative original site fields. Global retained GKS/GHS and Lee--Yang source statements survive exactly, even though the retained density contains multispin potentials and local constraints. These properties are not assigned to individual constrained posterior fibers.
+
+The scalar pin budget transfers as well:
+\[
+|\mathcal K(\Phi_a(f))-\mathcal K(\Psi_{a,m}(f))|
+\le C_f a^{5/12}+C_f(a^3/b_a)^2=o(1)
+\tag{S55}
+\]
+at ell~a^(1/3) for f>=0. A positive lower bound for either budget would therefore apply to the other. The inequality does not provide that lower bound.
+
+The separator variables remain auxiliary variables in the zero-source retained law. Their small direct field contribution does not justify integrating them out or asserting locality of the block-magnetization marginal alone. See [separator-observables.md](../work/separator-observables.md).
+
+
+### 4.23 Pressure-length fluctuation and cumulant floors with an explicit amplitude cost
+
+For the actual pressure define
+\[
+R(h)=P(h)^{-1/3},\quad D(h)=P(h)/h^2,\quad
+A(h)=P(h)/h^{4/3},\quad
+A_*(h)=\sup_{s\ge h}P(s)/s^{4/3}.
+\]
+The supremum is finite because P(s)<=s at large s. Put Q(h)=h^2R(h)^3 chi_(R(h)). A new all-small-field estimate is
+\[
+\boxed{
+Q(h)\ge c\max\left\{
+h^2P(h)^{-13/9},\
+\frac1{A(h)^2A_*(h)}
+\right\},\qquad Q(h)\le C.
+}
+\tag{S56}
+\]
+The first term is the earlier all-radius fluctuation bound; the second is the new running-amplitude comparison.
+
+Its proof uses the source h to get chi_r<=CD for r<=R, and uses the larger-source amplitude envelope to get chi_r<=C A_*^(3/2) r^(3/2) for r<=T=kappa R A/A_*. Splitting the weighted axis sum at this paid cutoff gives H_(R/4)<=C A_* D^(1/3). The reflected-current inequality then supplies chi_R>=cD/(A^2 A_*). The alternative T<1 is handled directly, without extending the source estimate below h.
+
+The previous CP exclusion guarantees exact global record fields h_L with A(h_L)=A_*(h_L)=L tending to infinity. For one fixed positive compact bump, at the exact pressure normalization,
+\[
+\boxed{
+v_{h_L}\ge cL^{-3},\qquad
+-\kappa_4(X_{h_L})\ge cL^{-12}.
+}
+\tag{S57}
+\]
+The large optimizing source in the Lee--Yang argument is legitimate: defining A_* over all larger fields gives a bound K(A_*/A)|t|^(4/3) for every |t|>=1. More generally the fourth-cumulant floor is c/[A^5 A_*^7].
+
+These are actual finite-mesh lower bounds whose constants deteriorate with the magnetic amplitude. They do not give a positive limiting floor. The new term in (S56) need not dominate the old one; under a hypothetical pure pressure power it is stronger near the marginal endpoint, specifically for p>9/7.
+
+The pinned nonlinear budget keeps its separate residual:
+\[
+\mathcal K_{h_L}\ge[cL^{-12}-CL^2h_L^{2/3}]_+.
+\tag{S58}
+\]
+A sharper variance-sensitive estimate is
+R_h<=C v_h^3/(h^2R(h)^6).
+It yields K_(h_L)>=cL^(-12) when the finite-scale condition R(h_L)>=C_1 L^3 holds. The existence of infinitely many such records is not proved, and even that displayed floor tends to zero.
+
+This supplies a quantified cost for matching spatial and magnetic scales, without assuming an exponent or bounded boundary entropy. The recently inspected magnetic mass-scaling theorem in arXiv:2608.24868v1 is a d>=4 result and is not transferred to d=3. Full calculations and source scope are in [pressure-length.md](../work/pressure-length.md).
+
+### 4.24 Local-to-homogeneous pressure and response with a paid length
+
+Let B_L be a lattice cube of side L and F_B(h)=log E_mu exp(h S_B), in the original infinite critical state. Interpolating the bonds between tiles gives the public-GKS/GHS estimates
+\[
+\boxed{
+0\le L^3P(h)-F_{B_L}(h)\le3\beta_cL^2M(h)^2,
+\qquad
+0\le M(h)-\frac{F_{B_L}'(h)}{L^3}
+\le\frac{6\beta_cM(h)^2}{hL}.
+}
+\tag{S59}
+\]
+For each cut edge the pressure-increment derivative is between zero and m_xm_y<=M(h)^2. Differentiating in h, GHS and concavity bound its derivative by 2M(h)^2/h. This pays the first-moment error directly.
+
+The missing exterior field also has an exact positive response representation. With field u in B and v outside,
+\[
+L^3P(h)-F_{B_L}(h)
+=\int_0^hdu\int_0^u dv
+ \sum_{x\in B_L,y\notin B_L}C_{u,v;B_L}(x,y).
+\tag{S60}
+\]
+Its integral is bounded by the surface cost in (S59). A single-point version bounds the missing magnetization at distance L inside a source region by 6 beta_c M(h)^2/(hL).
+
+Under the explicitly adopted signed Loewner comparison, positive-form Cauchy--Schwarz converts this missing mean into a bound for arbitrary signed covariance observables:
+\[
+0\le C_{h1_A}[z,z]-C_h[z,z]
+\le2M(h)\left[
+ \sum_x|z_x|\sqrt{M(h)-m_{h1_A}(x)}
+ \right]^2.
+\tag{S61}
+\]
+For a fixed compact continuum test at h=b_a this gives
+\[
+0\le
+\operatorname{Var}_{b_a1_{A_{a,R}}}Z_{a,f}
+-\operatorname{Var}_{b_a}Z_{a,f}
+\le C_f\frac{\lambda_a}{R-r_f},
+\qquad
+\lambda_a=\frac{aM(b_a)}{b_a}\asymp\frac{a^4}{b_a^2}.
+\tag{S62}
+\]
+Thus source radii R_a with R_a/lambda_a tending to infinity recover the homogeneous total covariance response, and hence the collective remainder after the already paid diagonal defect vanishes. Cutoff approximation extends this to Schwartz tests. No near-critical uniform susceptibility-tail theorem is assumed.
+
+There is also a scalar regression estimate valid without a variance upper bound. For any finite nonnegative source X=sum_i w_i sigma_i,
+\[
+\int_0^T A_X(t)\,dt
+\le
+-\log\!\left(1-M(T\max_iw_i)^2\right)
+\operatorname{Var}_0X.
+\tag{S63}
+\]
+The proof uses c_i(t)<=c_i(0), c_i(t)=m_i'(t), and integrates 2m_i m_i'/(1-m_i^2) exactly. It is not asserted as a relative operator bound for arbitrary signed directions.
+
+Combining (S59) and (S63) supplies a positive finite-source pin budget with no variance premise. On the already available pressure-record fields for any fixed 4/3<p<2, choose a fixed large T and a cube with
+L>=12 beta_c M(h)^2/P(h).
+For all sufficiently small such fields,
+\[
+\boxed{
+\frac12\int_0^T(T-t)^2Q_{L,h}(t)\,dt
+\ge\frac14 L^3P(h)T^2.
+}
+\tag{S64}
+\]
+The algebraic integrated lower bound uses scalar GHS and the exact pin identity; the termwise positive conditional covariance interpretation keeps its adopted signed-comparison provenance. Away from strength zero, normalized pin-response measures also approach the third derivative of P(th)/P(h), with explicit error.
+
+The spatial quantifier is essential. The proved sufficient lengths M(h)/h and M(h)^2/P(h) are comparable, and at pressure normalization their physical size obeys
+\[
+a\,M(b_a)/b_a=\lambda_a\ge c a^{-1/2}.
+\tag{S65}
+\]
+Thus (S64) is paid on expanding physical boxes, and (S62) localizes the homogeneous experiment only after expanding the source further. Neither identifies it with a fixed continuum compact-source tilt or supplies fixed-support noncollapse. A sharper estimate must use cancellations or screening discarded by the cut-edge bound. See [local-pressure-response.md](../work/local-pressure-response.md).
+
+
 ## 5. What the Bałaban analogy actually changed
 
 The analogy led to an exact eliminated-variable model, a test of uniform fiber estimates, and a distinction between averaged control and inductive effective-density closure. It also prompted an explicit normalization drift rather than treating a field-strength factor as already constant. The detailed explanation and primary references are in [balaban-transfer.md](../work/balaban-transfer.md).
 
 The concrete result is that **uniformly massive fibers are unavailable for this dimer map, while averaged fluctuations, shrinking-mesoscopic replacement and a quantitative sparse-exception approximation are available**. Retaining the exceptional cluster colors gives a uniformly small, finite-range conditional action for the original smooth sources. True conditional centering now supports a growing hierarchy of exact retained records: a terminal fluctuation budget controls all connected source responses and normalized reconstruction of the full tilted spin law, without an error proportional to the number of levels.
 
-This advances the iterative source-integration component. The actual zero-source retained law and conditional kernels are still required inputs; their spatial locality and a stable class of effective interactions remain unclosed. The new positive pinned cumulant and conditional covariance budgets locate the remaining collective nonlinearity in actual spin statistics. A lower bound for those budgets could connect source integration to noncollapse, but has not been derived. No controlled critical RG trajectory or non-Gaussian fixed point has been constructed.
+The separator enlargement now pays spatial locality for a precise new record. Its zero-source retained law, conditional predictors and backward kernels have exact finite-cell formulas. Bounded conditional ranges control the complete smooth-source correction uniformly even on rare records. The original infrared estimate also permits one scalar interior block magnetization per cell as the displayed field observable, while the separator spins remain auxiliary variables in the retained measure. Global positive-source correlation inequalities survive that linear block map exactly.
+
+The constructive obstruction has consequently moved to quantitative control of this local model: its boundary alphabet and interaction norms grow, no contraction to a critical effective law is proved, and the auxiliary interfaces cannot simply be marginalized away on the strength of their small field contribution. The positive pin budget is now nonzero on explicitly large boxes, but the available spatial comparison does not bring that lower bound to a fixed pressure-scale box. No controlled critical RG trajectory or non-Gaussian fixed point has been constructed.
 
 ## 6. Remaining targets and immediate continuation
 
-1. **A nonzero collective budget at the actual normalization.** Prove a positive liminf for K_a(psi) on one fixed positive bump, bounded u_R, its equivalent ordinary wired-mass lower quantile, or another spatial-to-pressure comparison. The reflected-current estimates supply actual fluctuation mass but have not matched it to b_a. The bounded-amplitude p=4/3 upper-pressure shortcut is now excluded for the target model and is no longer a viable premise. Pressure-good scales with a quantitatively sufficient noncollapse budget remain a possible route.
-2. **The retained effective law.** A growing hierarchy of exact conditional source integrations is now controlled without a scale-count penalty. Derive spatial control of the true predictors, retained zero-source law and conditional kernels, or a scale-stable lower/locality estimate for the positive conditional covariance budget J_h and its local-source counterpart. Rooted disagreement-cluster uniform integrability CP14 remains a possible sufficient locality target, but is not required for the source-reconstruction results already proved. Controlled iteration of the source kernels does not identify a spatially closed effective-interaction class.
+1. **A nonzero collective budget on a fixed physical support.** The pressure-length floor is now explicit in A and A_*, but it can decay. The pin-response floor in (S64) is actual and needs no variance premise, but its physical source box diverges. Improve the spatial comparison from M(h)/h to the pressure length P(h)^(-1/3), or control the amplitude cost, bounded u_R, an equivalent wired-mass quantile, or K_a on a fixed bump. The bounded-amplitude p=4/3 shortcut remains excluded.
+2. **Uniform control of the now-local retained model.** The separator record has exact local predictors, conditional kernels and a retained Gibbs specification; simple block observables preserve the source inequalities. The remaining task is a scale-stable interaction norm or critical contraction despite the growing interface alphabet and hard moment constraints. Small direct separator fields do not authorize integrating away the separator information. The old dimer CP14 remains a distinct locality target and is not needed for these enlarged-record conclusions.
 3. **Covariance and normalization.** Establish the three full-mesh Gaussian variance limits in Section 4.12, or another actual-model mechanism giving pressure regular variation and exact covariance. The new finite-observable criterion separates this task from full higher-moment uniqueness. Remove the remaining slowly varying amplitude by paying the logarithmic primitive.
 4. **Original normalization and uniqueness.** Obtain nondegeneracy, the required fixed pure-power amplitude and full-sequence higher-moment convergence at that normalization. A unique covariance under a conditional criterion does not identify the non-Gaussian law.
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
-The work above consists of exploratory calculations, not independent audits. The current-intersection exclusion, pure-power dimension restriction, multistage source estimates and scalar pin diagnostic have complete written derivations with the displayed published inputs. The arbitrary-signed-test covariance response keeps its explicit nonpublic comparison adoption. Noncollapse, normalization and uniqueness remain unpaid except in the stated conditional packages. The complete proof obligations in items 4--5 remain open. Written proof steps and narrowly selected primary sources are the validation in this batch; no numerical simulation or software test could certify these theorem claims.
+The work above consists of exploratory calculations, not independent audits. The new separator factorization, uniform conditional source bounds, sparse-interface observable estimates, amplitude-dependent fluctuation floors and magnetic boundary comparisons have complete written derivations with their displayed inputs. The arbitrary-signed-test covariance response keeps its explicit nonpublic comparison adoption. Fixed-support noncollapse, normalization and uniqueness remain unpaid except in the stated conditional packages; the larger-box positive budget does not change those quantifiers. The complete proof obligations in items 4--5 remain open. Written proof steps and narrowly selected primary sources are the validation in this batch; no numerical simulation or software test could certify these theorem claims.
