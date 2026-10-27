@@ -2,7 +2,7 @@
 
 日期：2026-10-27（America/Los_Angeles）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第八批完整研究稿。本轮以实际反射切割图的 odd covariance 耗散，支付显式压力边界项 \(CP(h)\log L/L\)，将该路径的剩余障碍集中到 collective interface response。完整正块源现能以相对误差保留方差、四阶缺陷、全部 fractional functionals 和整个强度轴的磁压缺陷；真正有限强度 pin 响应的三个空间标记已有联合定位、record-scale 分离与有限场角度上界。另证明真实条件预测器在明确消失噪声下的连续观测误差为二次残差，并相对保留到匹配 Gaussian 的 Hellinger 缺陷。宏观非零缺陷、固定纯幂幅度、全序列高阶极限及完整 Möbius 协变仍未支付。
+**原题仍开放。** 本单元已完成第九批完整研究稿。实际切面压力生产现有精确磁场边缘与 susceptibility 加权的 \(d(m_e^2)\) current 时钟，早期场区间已有总量预算；另给出完整 even 切面反馈的半边界谱条件及其有限图阈值障碍。原固定幂源的正角向尺度方程现有不依赖非高斯 floor 的未来尾界，并以可积误差接到真实 pin 响应。实际棋盘格消元的第四缺陷误差降为原协方差接触和，Poisson 源下为 \(O(R^{-3})\)；任意嵌套深度的非碰撞第四标记精确保留，在较小块尺度上完整预测器更相对保留整个强度轴与全部 Mellin 预算。实际 far-current 存活上界、宏观非零缺陷、固定纯幂幅度、全序列高阶极限及完整 Möbius 协变仍未支付。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -19,6 +19,8 @@
 第六批随后发布为 `df84fb4f9a4c238aff8594eac0f2bca520cc3ebe`。第七批从该提交继续，完整重读根指南、入口与输入文档，读取并采用同一固定 snapshot 的 pressure-length 和 local-pressure-response；后续为实际 profile 迁移回到冻结 Phase 1 的 Gaussian 增长及四标记尾原稿。发布前保留 session-2 新提交 `c2e894f5e02b5b57601a2571180929ef1dd008fd`，未修改其他 unit。
 
 第七批发布为 `e6ef4ca8908ab62ccd4ea3d8b1d43c5f9724740e`，保留上述 session-2 并行提交。第八批从该 main 接续，完整重读入口及输入文档，并只读采用 session-2 新的 interface、pin-density 和 source-channel 结果以选择新推进点。发布准备阶段又完整读取并行提交 `f307c1393ebfc9eb2462b236aa8788f599befbc0` 的 interface-gradient 与 interface-current，将其公开 switching 和 near-insertion 结果接到本批实际 dyadic 切割路径；在包含该提交的 main 树上保留全部并行内容。所有新推导仍写入 session-1。
+
+第八批发布为 `c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9`。第九批从该 main 接续，完整重读根指南、入口及两份输入文档。先完整读取 session-2 的 checkerboard-noise 与 retained-entropy-flow；研究过程中又完整读取其并行提交 `6dac6b3e2dbe314e1fee6ca8ca0a2b71496d0434` 的 interface-allocation、interface-survival 与 uniform-fiber-source。新旧结果的重合、增量和采用关系均在新稿署名，其他 unit 保持只读，发布树保留并行内容。
 
 ## 已完成的有限模型结果
 
@@ -1379,19 +1381,289 @@ root 完整读取 session-2 的 bond-response 与 pressure-adaptive-scale；两�
 
 显式边界项已得到实际图上的控制；正块源与真实条件预测器则分别在其适用的观测层相对保留非高斯预算。它们尚未产生 collective interface 的上界或缺陷总量的正 floor。特别是标量连续观测的小总变差不能直接控制数量随尺度增长的全部 susceptibility modes；有限强度联合几何也不能代替相应概率质量。
 
+## 第九批：终端场 current 时钟、正角向尺度预算与实际消元
+
+### 界面生产的磁场方向不再需要未知的零端点控制
+
+完整推导：[magnetic-interface-02.md](../work/magnetic-interface-02.md)，(TF1)–(TF42)。
+
+令 \(\gamma_j(h)=f_{2^jL}(h)-f_{2^{j-1}L}(h)\) 为原反射路径的完整压力增量。GKS 给 \(\gamma_j'(h)\ge0\)，据此构造真实的联合概率 \(\mathbb W_{h,L}\)：其尺度边缘仍是上轮的正 dyadic 预算，而磁场边缘精确为
+\[
+\boxed{
+\mathbb W_{h,L}([0,u]\times\mathbb N_0)=\frac{P(uh)}{P(h)},
+\quad
+u^2\le\frac{P(uh)}{P(h)}\le u,
+\quad
+u\le\frac{hM(uh)}{P(h)}\le2.
+}
+\]
+由此，整个 \(0<t<\lambda h\) 区间在全部切割尺度上的边界生产至多为 \(\lambda P(h)\)。非塌缩的充分判据可以只要求控制某个固定 \(0<\lambda<1\) 下的最后一段场 \([\lambda h,h]\)。该区间所有压力长度均与 \(R_P(h)=P(h)^{-1/3}\) 可比，无需再把很小中间场的巨大压力长度塞入当前盒子。
+
+若压力归一化场沿某序列对所有固定紧支正源塌缩，则对每个固定尺度索引 \(J\)，至少 \(1-\lambda\) 的联合生产质量必须留在 \(t/h\in[\lambda,1]\)，同时逃向 \(j>J\)。这支付的是**磁场方向的紧性**；未支付空间尺度方向的紧性。
+
+对一个实际反射桥键 \(e=\{x,y\}\)，两端均值相等，记为 \(m_e(t)\)。用实际 connected susceptibility 定义
+\[
+\pi_{x,t}(z)=\frac{C_t(x,z)}{\partial_t m_x(t)}.
+\]
+把 session-2 已有的精确 current-deletion identity 对 \(z\) 用该概率平均，得到
+\[
+\boxed{
+\sum_{z\notin N_e(\rho)}
+\operatorname{Cov}_t(\sigma_x\sigma_y,\sigma_z)
+=\overline d_e(\rho,t)\,\partial_t[m_e(t)^2].
+}
+\]
+其中 \(\overline d_e\in[0,1]\) 同时保留 far insertion 的真实概率和 fresh deleted-graph magnetization ratio。新的时钟为 \(d[m_e^2]\)，积分自带有限总质量；未再以 \(dt/t\) 上界替代，也未取 insertion site 的 supremum。
+
+令 \(\mathcal B_L^\partial(h)\) 是明确 dyadic 切面平均的 endpoint 磁化平方，\(p_{h,L}^{\lambda,\rho}\) 是相应真实 clock/current 概率下的终端场远端存活事件。则有精确等式
+\[
+\boxed{
+\mathcal T_L^{\lambda,\rho}(h)
+=\frac{3\beta_c}{L}\mathcal B_L^\partial(h)
+                              p_{h,L}^{\lambda,\rho},
+\qquad \mathcal B_L^\partial(h)\le M(h)^2.
+}
+\]
+\(\mathcal B_L^\partial\) 是边界磁化平方预算，不是 Binder 缺陷。near insertions 在固定 \(\rho\) 下的代价为
+\[
+\mathcal N_L^{\lambda,\rho}(h)
+\le C\frac{\rho^2}{L}[P(h)-P(\lambda h)].
+\]
+因此取 \(\rho=\lceil P(\lambda h)^{-1/6}\rceil\) 后，尚未证明的具体充分目标变为
+\[
+\boxed{
+\mathcal B_L^\partial(h)p_{h,L}^{\lambda,\rho}
+\le C_*P(h)^{2/3},
+\qquad L\ge\lambda^{-2/3}P(h)^{-1/3}.
+}
+\]
+它只要求一个实际联合平均。若支付，则固定充分大的 \(r\) 下，\(L=\lceil rR_P(h)\rceil\) 的 free-box pressure 占 bulk pressure 的正比例；旧 endpoint records 随后给非高斯 tangent。这个 survival 上界仍开放。
+
+此外，大 dyadic 尺度和 \(s\) 接近 \(1\) 的窄区间均有明确误差。接入并行 session-2 的已付 weak-coupling budget 后，剩余积分可以限制到有限个盒子、\([\lambda h,h]\)、\(s\in[\kappa/\ell_j,1-\delta_h]\)，而删去部分的总压力误差至多
+\[
+\left[\lambda+C\rho^2/L+2\varepsilon+C'\kappa\right]P(h).
+\]
+\(\delta_h\) 可以趋零，最大盒长仍可达到旧的 \(M(h)^2/P(h)\) 长度；没有把它们改称固定 subcritical gap 或压力尺度 tightness。
+
+来源关系已明确：并行 `interface-survival.md` 同时支付了按尺度选取的小场区间、weak band、strong strip 和 large-scale tail，并保留 covariance-weighted far integral。本稿不重计这些共同结论；其增量是联合 field marginal、固定场比例截断、精确 \(m_e^2\) clock 及与并行 weak-band 支付的结合。
+
+### Even 反射反馈：把半边界磁化传到完整切面响应
+
+完整推导：[interface-boundary-01.md](../work/interface-boundary-01.md)，(HB1)–(HB30)。
+
+上批 odd sector 控制反射差源；本批对均匀磁场所属的 even sector 给出不同方向的比较。令 \(C_{H,h}\) 为实际孤立半图在场 \(h\) 的 connected covariance，桥耦合为 \(sJ\)，\(F\) 为半图的桥端点集合。自由 ghost 中采用中心化 signed linear source \(\widetilde Z=Z-\langle Z\rangle_h\tau\)，旧 two-pin projection 得
+\[
+\partial_s C_{s,h}^+
+\preceq C_{s,h}^+
+\operatorname{diag}_F\!\left[J\frac{1-\rho_x(s,h)}{1+\rho_x(s,h)}\right]
+C_{s,h}^+,
+\]
+\[
+\boxed{
+(C_{s,h}^+)^{-1}
+\succeq C_{H,h}^{-1}-\frac{1-e^{-2Js}}2P_F.
+}
+\]
+\(\rho_x\) 是实际桥两端的 raw correlation。所有逆矩阵均为有限图对象；只有右侧正定时才取逆上界。
+
+定义
+\[
+q_h=J\|C_{H,h}|_{F\times F}\|_{\rm op},\qquad
+B_0(h)=J\sum_{x\in F}m_{H,h}(x)^2,
+\qquad Q_J=\frac{2J}{1-e^{-2J}}.
+\]
+GHS 的逐项磁化导数与非负向量点乘后，给出边界平方磁化的闭合反馈界，从而证明
+\[
+\boxed{
+q_h\le\bar q<Q_J
+\quad\Longrightarrow\quad
+\Delta_1(h)\le C(J,\bar q)B_0(h).
+}
+\]
+这里 \(\Delta_1\) 是完整恢复切面的磁压增量，保留实际半图的场 \(h\) 磁化。没有把 Loewner 序用成逐项序。
+
+仅有 \(q_h\le Q_J\) 而无固定 gap 时，还得到
+\[
+B_s\le B_0(1-s)^{-\gamma_J},\qquad \gamma_J=2e^{2J}.
+\]
+将其与末端 strip 的原 \(JA M(h)^2\) 界优化，若 \(b_H^2=|F|^{-1}\sum_Fm_{H,h}^2\)，则
+\[
+\Delta_1(h)
+\le\frac{J|F|}{\gamma_J-1}
+\left[\gamma_J M^{2-2/\gamma_J}b_H^{2/\gamma_J}-b_H^2\right].
+\]
+这提供了 \(s\uparrow1\) 的明确退化率，以及可接入上一节 cutoff 的半边界衰减机制。
+
+该谱条件不能普遍忽略：对每个 \(\bar q>Q_J\)，稿中构造两个配对的有限 Curie–Weiss 半图，使全部实际 \(q_{N,h}<\bar q\)，但 \(\Delta_{N,1}(h)/B_{0,N}(h)\) 随 \(N\) 无界。Hubbard 积分给出完整证明，没有数值扫描。另有确切四自旋例子显示 \(\log\) bridge ratio 对 \(\tanh(sJ)\) 可局部严格凸，不能用未经证明的凹性外推初始响应。这些是普遍有限铁磁图的机制边界，未被当作原临界三维模型的反例。
+
+对真正临界半盒，\(q_h\) 的尺度一致谱界和 \(b_H(h)\) 的衰减仍开放。若额外支付 \(q_h\le\bar q<Q_{\beta_c}\) 及 \(b_H^2\le CP(h)^{2/3}\)，则 HB20–21 会控制整个 cut pressure 及其 far-current 部分；当前没有假定这些条件已成立。
+
+### 正角向尺度预算：未来窗口现在有已付尾界
+
+完整推导：[symmetry-08.md](../work/symmetry-08.md)，(AB1)–(AB43)。
+
+保留原固定幂源 \(w_{R,\zeta}=c2^sR^{-s}p((i-\zeta)/R)\)、\(s=3-\Delta\)，以及已有 \(2<p<4\) 的 \(F_p\) 与 \(N_p=F_p^{1/p}\)。本批构造全强度正联合律
+\[
+d\mathbb C_{p,w}(t,i,j,k)
+\propto t^{2-p}[-w_iw_jw_k\kappa_{tw}(\sigma_i,\sigma_j,\sigma_k)]\,dt.
+\]
+总质量精确为 \(c_p p(p-1)(p-2)F_p\)，pair marginal 为归一化 \(F_p\) Hessian，one-mark marginal 为已有的 \(\nu_p\)。pair PSD 给
+\[
+e_p=E_{\Pi_p}(U_i\!\cdot U_j)-|E_{\nu_p}U_i|^2\ge0.
+\]
+这是中心化的 pair energy，与原固定场角 \(\eta_R(T)\) 不同。
+
+已有 hyperbolic subsolution 恒等式右端可精确解释为
+\[
+(\Delta_H+s\Delta)N_p=s^2(p-1)N_pe_p.
+\]
+旧 Hessian/Schur 和 hyperbolic inequality 保留原归属。本批新推导从该原等式得到正的一阶尺度预算。令 \(\ell=\log R\)，\(\bar n_p\) 为 \(N_p\) 的分数中心平均，\(\bar e_p\) 为 \(N_p\)-加权的中心平均角能量，
+\[
+\mathcal P_p=\Delta\bar n_p-\bar n_p',\qquad
+b_p=\mathcal P_p/\bar n_p.
+\]
+则
+\[
+\mathcal P_p'-s\mathcal P_p=-s^2(p-1)\bar n_p\bar e_p,
+\]
+\[
+\boxed{
+b_p(\ell)=s^2(p-1)\int_0^\infty e^{-sv}
+\frac{\bar n_p(\ell+v)}{\bar n_p(\ell)}\bar e_p(\ell+v)\,dv.
+}
+\]
+实际有界自旋给 \(\bar n_p\le CR^\Delta\)，因此未来端点已付，无需 P17 或非高斯 floor。截到固定未来 log-scale 窗口 \([0,L]\) 的余项至多
+\[
+\boxed{\frac{s^2(p-1)}{s-\Delta}e^{-(s-\Delta)L}.}
+\]
+该界不含未知 \(F_p\) 或 \(K\) 分母。原 lattice center 通过已有全 Mellin alias 和微观多项式下界恢复，只有指数小误差；没有把 center averaging 或 variance normalization 换成新的目标。
+
+#### 接到真正的全强度 pin 响应
+
+实际 regression 分量满足新的全强度估计
+\[
+\int_0^\infty t^{2-p}A_i(t)\,dt
+\le\frac{2}{4-p}w_i g_i^{p-1}.
+\]
+证明使用真实 conditional contrast \(r_i=m_i'/(1-m_i^2)\) 的旧单调性，随后积分 \(m_i\,dm_i\)。结合 \(\eta_{\rm inf}\le C/R\) 与已署名的旧 Binder 增长，对
+\[
+\boxed{16/5<p<4}
+\]
+有
+\[
+\|\mathbb Q_{p,w}-\mathbb C_{p,w}\|_{\rm TV}
+\le C_{p,s}R^{-\kappa_p}(\log R)^{p/4},
+\qquad\kappa_p=5p/16-1>0.
+\]
+误差在 \(dR/R\) 下可积。真实 \(Q\) 的两 leaf 矩阵仍精确 PSD，因此其中心化角能量 \(e_p^Q\ge0\)。主尺度预算可把 \(e_p\) 换成这个真实非负 pin-leaf 能量，只增加可积误差；未使用 root–leaf PSD。
+
+#### 强度逃逸仍等价于 Binder 问题
+
+全强度相对 capture 不意味着固定强度窗口 capture。用 \(\tau=t\sqrt V\) 标准化后，本批证明
+\[
+\boxed{
+B_R\to0
+\quad\Longleftrightarrow\quad
+\mathbb C_{p,w_R}\{\tau\le T\}\to0
+\quad\text{对每个固定 }T>0.
+}
+\]
+\(p>16/5\) 时同样传到 \(\mathbb Q\)。因此这些 law 可以空间紧、彼此 TV 接近，却把响应质量送往无穷强度。尚未支付的选择问题是 \(b_p\) 的实际正积分是否选中非零目标 \(\Delta\)，而不是仅证明正性。
+
+#### 相对半径公式和两条被排除的捷径
+
+原 fourth tensor 与 Dirichlet dispersion 给正的 Stieltjes 表示。稿件逐项核对幅度：height-one profile 的前因子为 \(R^{8s}\)，原 fixed-power fourth defect 的前因子为 \(R^{4s}\)。设 \(\beta=4s-3/2\)，相应后验变量 \(Z_R=R^2/(R^2+x)\)，则
+\[
+\bar\eta_0
+=1-\frac{\beta(\beta+1)}{3s^2}E[Z_R(1-Z_R)].
+\]
+角选择因此变成实际 relative dispersion 位于 \(x\asymp R^2\) 的明确 annulus moment 目标，仍未得到其目标值。
+
+其 scale Fisher information 满足
+\[
+I_R=4\beta^2\operatorname{Var}Z_R
+=\partial_\ell^2\log\bar K
+ +\frac{12s^2}{\beta+1}(1-\bar\eta_0).
+\]
+旧 record gap 强制它有正的 logarithmic-scale 平均，不能将这个尚未扣除 dilation transport 的 Fisher 量当作可积耗散。另两个有限耦合铁磁图的实际 Poisson 源分别给有限场角的严格上升、严格下降，排除了只凭现有正性断言普遍 strength-angle 单调性的路线。
+
+### 实际消元：接触误差、任意嵌套深度与完整强度轴
+
+完整推导：[retained-response-08.md](../work/retained-response-08.md)，(DT1)–(DT83)。
+
+令 \(X=\sum_iw_i\sigma_i\)、\(w_i\ge0\)，\(M=E[X\mid\mathcal O]\) 是保留 odd sublattice 后的真实条件预测器。条件 Bernoulli product 已由并行单元支付，本批保留其全部条件累积量，得到
+\[
+\kappa_4(X)-\kappa_4(M)
+=6\operatorname{Cov}(M^2,V)+4E[MT]+EC+3\operatorname{Var}V,
+\]
+其中 \(V,T,C\) 分别是被消元残差的条件二、三、四阶累积量。最后的 variance-mixture 项没有被省去，其余项也没有被赋予未经证明的共同符号。
+
+保留 double-current 分解中的补集相关，得到局部偶观测的两条跨区相关界；结合实际六邻居函数的 Walsh 展开，证明
+\[
+\boxed{
+|\kappa_4(X)-\kappa_4(M)|
+\le C_{\beta_c}\sum_i(w_ig_i)^2,
+\qquad g_i=E[X\sigma_i].
+}
+\]
+这是同一原概率律下的估计，不要求 retained marginal 仍是 pair Ising law。对按实际方差标准化的 Poisson 源，已有 one-mark envelope 给 \(O(R^{-3})\)；对固定正 compact profile，基础 IR 与方差输入给 \(O(R^{-7/3})\)。二者相对原 Binder 缺陷均消失，使用的仍是已署名的旧增长输入
+\[
+\inf_c R^{3/4}\log(2+R)B_{R,c}\longrightarrow\infty.
+\]
+这些更强的误差率采用原源归一化；若再将预测器按自身方差归一化，会另增加 \(O(R^{-4/3})\) 的相对改变量。
+
+局部偶观测界还给条件方差密度的定量平均。令 \(H_Y(t)=\operatorname{Var}(Y)t^2/2-\log Ee^{tY}\)，得到固定强度窗口上的相对保留，并支付 \(|t|\le\sqrt{\alpha\log R}\)、任意固定 \(\alpha<19/12\)。被去除的残差 \(r=X-M\) 自身则满足整个强度轴的一侧界
+\[
+H_r(t)\le\bar v\sum_{i\in E}
+\left[\tfrac12t^2w_i^2-\log\cosh(tw_i)\right].
+\]
+因此其正压力及正 Mellin 缺陷，相对原正预算均消失；没有把依赖的 \(M\) 与 \(r\) 当作独立源相加。UV 白噪声分离另得到 \(O(R^{-1})=o(B_R)\) 的 characteristic-functional 与固定高阶混合累积量精度；实际 \((X,\mathrm{UV})\) 联合式保留准确 Gaussian 交叉协方差，未删去目前仅知为 \(O(R^{-2/3})\) 的该项。
+
+对任意 \(1=m_0\mid m_1\mid\cdots\mid m_J=m\) 的实际 separator-only 记录，定义 \(\phi_x^{(m_j)}=E[\sigma_x\mid\mathcal S_{m_j}]\)。若每个终端 interior 至多含一个插入，则任取不同中间层 \(j_1,\ldots,j_n\) 都有
+\[
+\boxed{
+\kappa(\phi_{x_1}^{(m_{j_1})},\ldots,\phi_{x_n}^{(m_{j_n})})
+=\kappa(\sigma_{x_1},\ldots,\sigma_{x_n}).
+}
+\]
+证明来自终端条件独立、实际局部后验和 tower property，不累加层数误差。四阶张量在这一非碰撞区域逐点继承原非负缺陷。原近碰撞预算至多 \(C(1+m)^3\sup_i(w_ig_i)\)，因此该区域保留 \(1-o(1)\) 的原正第四质量。这里控制的是明确的正标记部分；完整预测器仍有终端单元内可能带符号的接触项。
+
+采用并行 `uniform-fiber-source.md` 的普通 separator interior 全记录 sub-Gaussian 上界后，还可对完整预测器使用旧 T28 与原标量 Lee–Yang 下界。若条件残差 proxy 为 \(D\le S=\operatorname{Var}X\)，\(K=-\kappa_4(X)>0\)，则
+\[
+\boxed{
+\sup_{t\ne0}\left|\frac{H_M(t)}{H_X(t)}-1\right|
+\le(12288e+6)\frac{DS}{K}.
+}
+\]
+同一个相对误差同时控制全部 \(2<p<4\) 的完整 Mellin 预算。它是源幅度不变的比值；不向非线性预测器赋予 Lee–Yang 性质。真实 checkerboard 自然满足误差趋零条件；separator-only 的适用尺度要与正标记结论分开：
+
+| 实际对象 | 已付终端块边范围 | 结论范围 |
+|---|---|---|
+| 完整预测器的全强度压力及全部 Mellin 预算 | \(m=O(R^{7/24}/\sqrt{\log(2+R)})\) | 全部标量源缺陷相对保留 |
+| Poisson 源的非碰撞第四标记 | \(m=O(R^{3/4}/[\log(2+R)]^{1/3})\) | 任意中间层选择下精确张量等式，保留 \(1-o(1)\) 原正质量 |
+| Compact 源的非碰撞第四标记 | \(m=O(R^{19/36}/[\log(2+R)]^{1/3})\) | 同一精确标记结论，采用较弱空间包络 |
+
+较大的两种非碰撞窗口未被用来宣称完整预测器预算已受控。普通 separator interior 的 arbitrary boundary field 比较也不适用于 exact moment fibers。
+
+### 本批来源与完成边界
+
+root 完整读取了四份新稿，并只读衔接上述五份 session-2 原稿；新稿列有固定 commit、精确 blob 与实际采用公式。retained-response-08 的标准有限 current 分解采用 Duminil-Copin–Goswami–Raoufi 原文 §2.2，两条跨区因子的应用在稿内推导，未采用 ordered-phase 衰减定理。uniform-fiber-source 所用 Ding–Song–Sun Corollary 1.3 由 root 返回原文核对：其 arbitrary-field 结论是逐项 connected covariance 比较，未扩大成 signed Loewner 序。已有 signed projection、positive-cone gauge、Binder 增长、near-collision 机制与 hyperbolic subsolution 均保留原归属。
+
+本批未组织独立复核或数值搜索。原题的模型、固定幂归一化和全部实格距量词保持不变；新稿是作者层面的完整推导，待另行委托数学复核。联合 current 时钟、正角向尾界和相对消元预算各自缩小了具体估计的范围，但它们尚未产生正的宏观缺陷总量，也未证明完整共形极限。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第八批后的优先点：
+第九批后的优先点：
 
-* **Collective interface 与宏观总量。** 反射 dyadic 路径的显式边界项已相对消失，near magnetic insertions 也已有目标尺度。下一项是 RC25 的加权 collective response 界、RC42 的具体 current-deletion survival 积分界，或正尺度预算不逃逸估计。它们会支付 pressure-length noncollapse，并在 endpoint records 上给非高斯 tangent；当前均未证明。原归一化 \(B_R\) 的正 floor 仍是直接目标，旧衰减下界和已有几何均允许总量消失。
-* **真实 retained 观测 law。** 正块源的完整非高斯预算已能相对传递；非线性条件预测器也在消失观测噪声下相对保留 Gaussian Hellinger 缺陷。应控制其中一方随尺度的实际 law 或正预算。微观 posterior 不可压缩与 moment-fiber 符号障碍仍在；标量通道精度不能直接支付增长的多模式 susceptibility trace。
-* **有限场角度选择与全尺度几何。** 原有限场 covariance-deficit angle 在旧 record 集上已有 \(0\le\eta_R(T)\le1-c\)，真实 Q 的完整联合响应也已分离。仍需相对于 \(\Delta/(3s)\) 的关键一侧符号、全尺度相对控制，或 production 的尺度尾积分；这些不能由上界严格小于 1 得到。
-* **跨层级 retained response。** 双中心类已闭合，直接迭代辅助 odd root-weighted 线性预算已被原模型反例排除。继续必须保留额外源项或建立不同的跨层预算。
-* **全序列唯一性与振幅。** 原场与正块源的 variance-normalized 与 defect-normalized 根谱已有定量比较，真实预测观测也保留相对非高斯缺陷；两边仍可能共同漂移或 Gaussian 化。需要一个实际 retained law 的全实格距收敛和非零总量，另支付固定纯幂幅度与原题全部高阶、OS 和共形量词。
+* **终端场的实际 current 存活平均。** 先控制 TF30 的 \(\mathcal B_L^\partial p\le CP^{2/3}\)，或其已去掉 early field、near insertion、weak band、末端 strip 及大尺度尾的有限积分。磁场边缘已紧；若仍塌缩，质量只能在剩余空间尺度逃逸。不能用 \(s=0\) 处错误的点态存活衰减代替这一加权估计。
+* **临界半边界的 even 反馈。** HB20–21 把完整切面上界转成具体的半图 \(q_h\) 与 \(b_H(h)\) 条件。需要真正临界几何提供谱控制及边界磁化衰减，或直接给二者的混合预算。一般有限图中阈值以上的统一放大控制已被解析反例排除；odd sector 耗散不能代替 even 磁化模。
+* **真实 retained law 的宏观稳定性。** 任意深度的非碰撞第四预算已精确传递，较小终端窗口更保留完整强度轴。下一步是同一实际 retained law 的尺度稳定、宏观正 floor，或较大块尺度上的终端接触项估计。再次只估计已小的 conditional variance，或把正标记等式当作完整累积量等式，都不能支付这个缺口。
+* **正角向预算的目标值。** AB25 的未来积分已有显式指数尾，并可换成真实 pin-leaf 能量且只有可积误差。需要控制 \(b_p-\Delta\) 的一侧符号或可积性，或者直接支付标准化强度边缘的 tightness。后者与 Binder 正 floor 等价；空间 tightness 和全强度 capture 不能替代它。Stieltjes 的 annulus moment 仍需其实际目标值，未扣除 dilation transport 的 Fisher 量不能充当可积耗散。
+* **全序列、固定幅度与共形量词。** 在上述任一路线产生宏观非零总量后，仍需原固定幂源的全实格距收敛与固定幅度、高阶混合矩、完整 OS 和 Möbius/SCT 协变。现有相对保留允许两边共同漂移或共同 Gaussian 化，不能单独选出指数和唯一极限 law。
 
 第五批路线记录：
 
@@ -1434,5 +1706,7 @@ root 完整读取 session-2 的 bond-response 与 pressure-adaptive-scale；两�
 第七批进一步明确三项边界：一般 Mellin 源误差不能期待无条件的二次小量，单自旋缩放已达到一次阶；删除 separator 源的现有误差不足以覆盖完整候选区间；exact moment fibers 即使全 plus 边界也会出现正三阶和正四阶累积量。完整微观 posterior 的面积阶不可压缩结论不排除指定连续观测的有效描述。新增 TV 等价、共同中心核和 record 分离均未被升级为非零幅度或全尺度共形性。
 
 第八批没有把新相对误差当作非零 floor。反射 trace 只用于实际对称切割路径；两种不同外场下的上界不能相减产生 collective bound。磁压误差的求导由额外 Lee–Yang 四阶导数界支付。连续通道的二次残差取消发生在积分掉 fine spins 后，不能套回保留全部微观配置的 KL。finite-strength joint law、零强度四标记 law 和 transported inverse response 继续保持各自对象与尺度限制。
+
+第九批进一步隔离了四项不能越过的边界。原压力生产的 field marginal 与裸 \(m_e^2\) 时钟的边缘并不相同；有限尺度截断也未支付压力尺度 tightness。半边界谱条件没有在原临界盒上被证明。全强度 pin capture 仍允许响应向无穷标准化强度逃逸，有限铁磁图也不支持普遍的 strength-angle 单调性。最后，非碰撞 retained 张量的精确等式不覆盖同一终端 interior 的重复插入；完整预测器只在单独支付的较小窗口使用全轴结论。这些边界都保留在新稿和本状态中，未以普遍机制假设填补。
 
 接续时先完整重读 `ENTRY.md`，再读本状态文件及相关新稿，按实际需要回到固定 Phase 1 原文。不必重演已完成且未变化的检查。下一批优先推进上面列出的实际源/实际概率律估计，并保留自然批次之间新增的并行 unit 内容。
