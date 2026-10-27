@@ -19,6 +19,7 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Pressure entropy criterion](work/pressure-entropy-criterion.md) | Bounded scalar entropy prevents pressure-tangent collapse; two scalar hypotheses imply non-Gaussian pure-power tangents |
 | [Pressure record selection](work/pressure-record-selection.md) | Select subquadratic pressure tangents using the actual critical magnetic lower bound; bounded entropy alone then implies a nonzero non-Gaussian selected tangent |
 | [Pressure covariance](work/pressure-covariance.md) | Conditional susceptibility powers, quantitative contact removal, covariance comparability, bounded insertions, and gapless spectral estimates |
+| [Pressure endpoint](work/pressure-endpoint.md) | Corrected OS growth on all multi-variable tests and strict exclusion of p<=6/5 for a nonzero tangent with a global Lp source bound, using the named reconstruction and massless rigidity theorems |
 | [Pressure tangent](work/pressure-tangent.md) | Actual-model finite mirrors, continuous stationarity, moment determinacy, and full polynomial spectral wedges |
 | [Reflection route](work/reflection-route.md) | Direct two-mirror lemma and a smaller-premise conditional all-order rotation theorem |
 | [Pressure rotation bridge](work/pressure-rotation-bridge.md) | Exact one-bump reduction and actual tangent rotations, adopting the named frozen covariance and hierarchy statements |

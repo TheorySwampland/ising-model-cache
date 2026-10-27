@@ -2,7 +2,7 @@
 
 Date: 2026-10-27. Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: the second batch starts from published main `b3219edd59dd20d99f217498b63801de0d3044fd`. It advances boundary entropy, conditional locality, clustering, and the pressure selection/covariance consequences. The endpoint p=6/5 is not resolved in this checkpoint.
+Continuation checkpoint: the second batch starts from published main `b3219edd59dd20d99f217498b63801de0d3044fd`; its entropy, conditional-locality, clustering and pressure-selection/covariance results were published in `7bc16c046748f691326f8229c60e1f79da1d8721`. The endpoint continuation additionally proves a strict necessary inequality p>6/5 for a nonzero actual tangent with a global Lp source bound, adopting the named frozen covariance/rotation results and standard OS II/massless Jost--Schroer theorems. It also supplies corrected OS growth on arbitrary multi-variable tests. The original proposition remains open.
 
 ## 1. Exact target and present verdict
 
@@ -44,6 +44,7 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 | Conditional locality equals root-cluster uniform integrability in an exact replica FK mixture | Actual finite-torus identity and equivalence; Gaussian occupancy bound does not yet prove the required uniform integrability | [CP7--CP22](../work/conditional-paths.md) |
 | Averaged replica residual fails Ising Wick and Lee--Yang structure | Actual one-site fourth cumulant is strictly positive, with explicit off-imaginary mgf zeros | [CP33--CP37](../work/conditional-paths.md) |
 | Full-law mixing, all-moment OS clustering, unique OS vacuum | Every pressure tangent, adopting the already named frozen covariance tail; association transfer and nonlinear covariance bound proved directly | [AC3--AC16](../work/association-clustering.md) |
+| Corrected OS II linear-growth bound on arbitrary multi-variable Schwartz tests | Every pressure tangent; positive moment measures and the Ising pairing bound give a direct weighted-measure proof | [EP4--EP7](../work/pressure-endpoint.md) |
 | Selected pressure tangent has a subquadratic source envelope and no contacts | Actual critical magnetic lower bound plus record-scale selection; the selected tangent may be zero | [RS3--RS12, RS19--RS20](../work/pressure-record-selection.md) |
 
 The three central formulas are
@@ -100,6 +101,8 @@ The frozen actual-model covariance theorem, finite-mirror regularity theorem, co
 This advances the rotation component at the scope of actual pressure tangents. The zero law is still permitted, and neither pure-power normalization nor full-sequence convergence is supplied.
 
 The second-batch [association-clustering.md](../work/association-clustering.md) additionally pays clustering at this same scope. FKG passes to vectors of nonnegative smeared fields. For associated vectors X,Y, the explicit four-monotone-functions argument gives |Cov(F(X),G(Y))| bounded by the sum of cross covariances times coordinate Lipschitz constants. The adopted C_0(r)<=A/r outer bound makes these cross covariances tend to zero. Density and stationarity then extend this to every pair of L2 observables, proving strong mixing of the full field law. All polynomial moments cluster, and the OS semigroup converges to the one-dimensional vacuum projection. This establishes a unique vacuum, with no claim of a positive gap. No entropy or pressure-power premise is used for this implication.
+
+The endpoint continuation also supplies the corrected OS II linear-growth axiom on **arbitrary multi-variable Schwartz tests**. For w(x)=(1+|x|^2)^(-N/2), N>3, the source bound gives a finite weighted covariance J. Positivity and the full-measure Ising pairing bound then give |S_n(F)|<=e^(J/2) n! |F|_(Nn). This closes the reconstruction regularity obligation at the same tangent-level scope; it is stronger than separate temperedness or a bound on product smears. The exact norm and external OS II theorem are recorded in [pressure-endpoint.md, Section 2](../work/pressure-endpoint.md).
 
 ### 4.3 Normalization drift
 
@@ -178,6 +181,30 @@ The interaction equals the double integral of Cov_(uU+vT)(S_U,S_T) over nonnegat
 
 For the dimer branch, conditional duplication cancels the mixed-sign fields from the disagreement spins. The averaged absolute conditional covariance is twice the connection probability in an explicitly normalized mixture of zero-field FK measures with doubled conditional couplings. Its mixture weight contains an inverse conditional partition function. CF26 is equivalent to uniform integrability of the rooted cluster size X_L; only E X_L<=1/(8 beta) is currently known. The new largest-cluster occupancy bound is 2 exp(-2 beta m^2/|B|), which allows sparse long clusters and does not pay uniform integrability. The one-site disagreement field has positive fourth cumulant and off-axis mgf zeros, so the original Ising Wick/Lee--Yang structure is unavailable as an automatic next-step effective-measure class. See [conditional-paths.md](../work/conditional-paths.md).
 
+### 4.8 A nonzero global Lp pressure tangent must be strictly above the canonical endpoint
+
+Suppose an actual tangent has, for all real t and Schwartz f,
+
+\[
+\log\mathbb E e^{t\Phi(f)}\le K|t|^p\|f\|_p^p,
+\qquad 1<p<2.
+\tag{S11}
+\]
+
+With the named frozen covariance, mass-representation and rotation conclusions adopted, the new [pressure-endpoint.md](../work/pressure-endpoint.md) proves
+
+\[
+\Phi\ne0\quad\Longrightarrow\quad p>6/5,
+\qquad \Delta=3-3/p>1/2.
+\tag{S12}
+\]
+
+For p<6/5 the covariance bound at small radii contradicts any nonzero positive radial mass mixture. At p=6/5, contact removal and C_0(r)<=A/r imply a finite positive total spectral mass M. The canonical ultraviolet dilations R^(-5/2) Phi(f(./R)) retain (S11) with the same constant and have a subsequential covariance limit M/(4 pi |x|). Association proves clustering again for this ultraviolet limit; the corrected OS growth estimate above pays the full reconstruction hypothesis. The standard massless Jost--Schroer--Pohlmeyer theorem forces the reconstructed field to be free. Uniform positive Wick domination excludes equal-time and contact contributions, so the entire Euclidean law is Gaussian. Its quadratic log moment-generating function contradicts the global |t|^(6/5) bound.
+
+This implication does not assume bounded scalar entropy, a lower pressure power, exact scale invariance or a mass gap. It does depend on the explicitly imported frozen actual-tangent proofs and the standard published reconstruction/rigidity theorems; no independent re-certification of those inputs is claimed. No quantitative gap above 6/5 follows.
+
+If the upper pressure hypothesis P(h)<=C h^p holds with 1<p<=6/5, tightness and the absence of any nonzero tangent imply convergence to zero along **all** real meshes at b_a=c a^(3/p), with every fixed mixed moment tending to zero. This is a conditional zero-limit result at that normalization, not a negation of the original proposition's possible normalization with Delta>1/2. In the nonzero two-sided-pressure/entropy package, the strict lower bound on p is now a consequence rather than an additional independent restriction.
+
 ## 5. What the Bałaban analogy actually changed
 
 The analogy led to an exact eliminated-variable model, a test of uniform fiber estimates, and a distinction between averaged control and inductive effective-density closure. It also prompted an explicit normalization drift rather than treating a field-strength factor as already constant. The detailed explanation and primary references are in [balaban-transfer.md](../work/balaban-transfer.md).
@@ -188,7 +215,7 @@ The concrete result is that **uniformly massive fibers are unavailable for this 
 
 1. **Averaged locality.** Prove rooted disagreement-cluster uniform integrability CP14, equivalently the uniform Fourier modulus CL16/CL20. The actual occupancy and path-overlap formulas now expose the missing sparse-long-cluster estimate. Higher connected responses and a second-step effective class still need control; the exact residual Lee--Yang obstruction rules out an automatic reuse of the original Ising class.
 2. **Boundary payment.** Improve the actual o(R^2) entropy bound toward a bound useful in (S6). The new integrated shell response or the precisely defined plus/plus FK nonconnection criterion are sufficient routes. The worst-shell GHS bound remains too large even if supplied the expected boundary magnetization power; further screening or likelihood averaging is necessary.
-3. **Normalization and contact.** The rotation and clustering package is paid for each pressure tangent with the named frozen inputs adopted. Contacts are removed along the selected subquadratic tangent, and at all orders under the conditional pressure power. Nondegeneracy and pressure asymptotics remain actual-model targets, as does an admissible constant pure-power amplitude.
+3. **Normalization and contact.** The rotation, clustering and corrected-OS-growth package is paid for each pressure tangent with the named frozen inputs adopted. Contacts are removed along the selected subquadratic tangent, and at all orders under the conditional pressure power. A nonzero global Lp tangent forces p>6/5, but nondegeneracy and pressure asymptotics remain actual-model targets, as does an admissible constant pure-power amplitude.
 4. **Original normalization and uniqueness.** Obtain nondegeneracy, a dimension in (1/2,1), a constant pure-power amplitude, and full-sequence convergence.
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
