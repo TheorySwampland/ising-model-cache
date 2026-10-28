@@ -2,7 +2,148 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-## Latest Bałaban continuation
+## Latest Bałaban continuation: scalar locality and retained critical response
+
+This batch continues from main c394e0d3b62d4cf01af7377e8dff2867598377a1,
+with the available research team concentrated on the Bałaban route.
+It crosses the preceding fixed-network and full-cell-variable
+restrictions: **one original spin per coarse site now has a complete
+local action after every finite repeated decimation**. Source
+information and leading magnetic pressure are controlled separately.
+The full original conformal-limit proposition remains open.
+
+| New result | Exact scope and proof |
+|---|---|
+| Hidden mass for every fixed period | For Omega_L=Z^3 minus L Z^3, L>=2, covariance row sum is at most finite chi_L and ambient radius-r tail at most chi_L exp(-r/xi_L), uniformly over finite hidden subgraphs, weakened bonds and every real field/retained record. The constants depend on L: [HF7–HF13](../work/balaban-hidden-flow.md). |
+| Exact repeated scalar local orbit | Retain eta_z=sigma_(Lz). Each exact marginal has the complete exponential-diameter potential, and D_M D_L mu=D_(LM) mu. Recanonicalization uses the terminal hidden pair graph, so finite depth causes no additional count factor: HF14–HF16 and [SD19–SD20](../work/balaban-scalar-decimation.md). |
+| An explicit second-integration certificate | In a period-three cell retain the four tetrahedral sites, eliminating 23/27 of all sites. A 32,010-state, five-step-memory automaton satisfies 100Bv<399v with exact positive integer weights; chi=70000 and rho=399/400: HF1–HF6 and [hidden-flow-certificate.py](../work/hidden-flow-certificate.py). |
+| Single-anchor source sufficiency | Cell-integrated coefficients give a neutral discrepancy flow with energy at most 29 L^3 sum w_x^2. At pressure normalization every fixed source Lp error is O(a^(3/4)L^(3/2)); all mixed moments are preserved if L=o(a^(-1/2)): SD2–SD12. |
+| Exact zero-source reconstruction | The same source-independent conditional kernel reconstructs the coarse source law with full-spin symmetric KL O(a^(3/2)L^3) and TV O(a^(3/4)L^(3/2)): SD13–SD18. The true zero-source marginal and decoder are retained. |
+| A full-mesh local-action diagonal | An implicit schedule L(a)->infinity with L+chi_L+xi_L<=a^(-1/4) gives complete retained-law TV error O(a^(7/4)) in a fixed physical original-spin box, uniformly in its fine exterior record, at physical range O(a^(3/4)log(1/a)): SD21–SD25. |
+| Leading magnetic pressure equivalence | With Q_L(h)=L^(-3)P_dec,L(L^3h), P<=Q_L<=(sqrt(P)+sqrt(29/(2 beta_c)) times abs(h)L^(3/2))^2. Hence Q_L(h)/P(h)->1 at fixed L, or whenever h^2L(h)^3/P(h)->0: [BDP1–BDP18](../work/balaban-decimation-pressure.md). |
+| Relative nonlinear preservation by scalar cell sums | A fixed grid and one magnetization per interior preserve the whole-strength Laplace deficit and the actual normalized fourth defect within factors 1+O(m^(-1)+aM), after arbitrary nested aggregation up to side M: [BN9–BN27](../work/balaban-nonlinear-flow.md). No signed-Loewner or Binder-growth premise is used. |
+| Positive nonlinear observable inside the scalar law | Soft pinning by density 1+S_B/abs(B) gives a nonpositive third cumulant and an exact positive nonlinear budget. Grouping increases this budget for a fixed source; the microscopic regression tends to zero. A fixed positive Schwartz probe detects all actual non-Gaussian field tangents: BN28–BN38. |
+| Deterministic geometric response modes | A neutral L-by-L face charge has an explicit outward flow of energy at most (5/4)L norm(q)^2. A fixed patch projection has rank at most 6(n/L)^2 and controls the actual averaged boundary response by (5 beta_c/4)L: [BM1–BM13](../work/balaban-boundary-mode.md). |
+| Finite-dimensional local nonlinear response record | A dyadic polynomial frame has weighted tail trace tau_J=C 2^(-(2s-1)J). On raw-score good cubes, retain exact low-mode means and a finite centered-moment label; on bad cubes keep the original adjacent boundary. The complete bounded source ball has an all-record error and corresponding symmetric-KL bound: BM37–BM49. |
+| Paid exceptional response regions | The actual joint bad-chart probability is at most A_X(sqrt(2) exp(-K/8))^(abs(I)/64). It also bounds occurrence at any common level of a nested schedule without a depth factor; connected bad components have exponential size tails. Ordinary separator labels are local: [BE7–BE22](../work/balaban-exceptional-response.md). |
+
+### The mass mechanism and its provenance
+
+The fixed-period theorem is a new deduction with a specified
+published geometric input. Aizenman--Grimmett Section 4, before
+equation (4.7), supplies a local current-surgery comparison for
+plus-boundary magnetization derivatives. The original paper omits
+the detailed combinatorial proof of that assertion; this record
+adopts it explicitly. The weight argument extends to independently
+varying bonds in a fixed positive interval. Routing every active
+edge, through common endpoints inside period-aligned boxes, to a
+periodic hole-incident edge gives a derivative comparison with
+C_L<=C(L+1)^3 g^(C'(L+1)). A characteristic in coupling/temperature
+space proves the periodic weak-bond critical gap
+\[
+ \beta_c(j_{\rm weak})-\beta_c
+       \ge\frac{\beta_c}{8C_L}>0 .
+\]
+Aizenman--Barsky--Fernandez Section 5.2 explicitly covers periodic
+Hamiltonians; its sharpness theorem then gives finite hidden
+susceptibility and exponential decay. GKS graph domination and
+the public arbitrary-real-field DSS theorem finish HF13.
+No translation-invariant critical-point theorem is directly
+assigned to the periodic graph. No estimate of xi_L from this
+temperature gap alone is claimed.
+
+The separate four-spin certificate uses only the already adopted
+critical-coupling bound tanh(beta_c)<1/4, the positive path estimate
+and DSS. Its integer supersolution has degree 40, weight ratio
+at most 47, and minimum row margin
+10079661528057611239910171. The author ran the new certificate
+successfully using uv and exact integer/rational arithmetic.
+Previously checked certificates were not rerun.
+
+The primary external inputs were consulted at the relevant scope:
+[Aizenman--Grimmett](https://www.statslab.cam.ac.uk/~grg1000/papers/jsp63-817.pdf),
+Section 4, pp. 832–834;
+[Aizenman--Barsky--Fernandez](https://webspace.science.uu.nl/~ferna107/papers/_87_ABF_JSP.pdf),
+Section 5.2, pp. 371–372; and
+[Ding--Song--Sun](https://arxiv.org/html/2107.09243v3),
+Corollary 1.3 and Remark 1.4.
+The explicit cell/face flows, pressure comparison, positive
+soft-pin identity, conditional Gram-matrix estimates and
+maximal inequality deductions are written in the new notes.
+
+Publication synchronization found concurrent session-1 commit
+0ef13b7c3419f74fa6b3cfbb9fa748ffe1b8fa8f, which is preserved.
+Its [normalization-10.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-10.md)
+was read in full at that commit. It independently reaches the
+same fixed-period hidden-mass conclusion through local current
+comparison, using quasi-transitive sharpness on the deleted
+graph rather than the periodic weak-bond sharpness route used
+here. This parallel overlap is credited without a priority
+claim. Its later Poisson-source nonlinear retention adopts
+previous variance/Binder inputs; those premises are not added
+to this batch's direct anchor-source, pressure, or positive
+scalar-sum arguments.
+
+The team also read concurrent
+[interface-boundary-04.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-04.md)
+in full at that commit (blob 8cb52afe8d71227138fca776ca75335d66bf27f4).
+Its QL4–QL17 and QL39–QL40 independently overlap the hidden-kernel,
+complete scalar effective-action, finite-window localization,
+and further-decimation conclusions here. The explicit action
+constructions differ: lexicographic conditional odds there,
+coupling interpolation of local bond expectations here. Its
+additional complete-axis transfer to a local nonlinear predictor
+retains its stated source inputs. The new four-spin integer
+certificate, scalar-anchor flow/pressure comparison and joint
+exceptional-response derivations keep their own stated scopes.
+This synchronization records substantive parallel overlap, not
+an independent audit or an exclusivity claim. The concurrent
+files and earlier sidecar guides remain unchanged.
+
+### What the advance changes
+
+The previous obstruction was that no new coarse transformation
+had been shown to leave a complete local effective action.
+For scalar anchor decimation that question is now answered at
+every fixed finite accumulated period. The source-flow proof
+additionally shows that these sparse retained spins carry all
+the limiting smooth source information at the stated scales,
+and the leading small-field pressure is preserved exactly in
+the relative asymptotic sense.
+
+There is a necessary loss of microscopic mass with period:
+HF17 proves that a common upper bound for all chi_L would imply
+finite susceptibility of the original critical system by
+embedding arbitrarily large critical free boxes between the
+holes. Therefore the next useful target is the **quantitative
+growth and renormalization of the strong scalar interaction**,
+not a period-independent hidden susceptibility.
+
+The response branch now supplies deterministic modes, complete
+nonlinear source charts, local bad labels and an exponential
+spatial cost for their exceptional sets. It still retains the
+true zero-source distribution of the response record. Paying
+its local nonlinear interaction activities and changing the
+chart across unbounded physical scales remain separate work.
+The common-level maximal estimate does not allow each cube to
+choose a different integration level.
+
+The nonlinear scalar-sum branch preserves an existing Binder
+budget relatively and expresses its limiting value through a
+positive soft-pin observable. It does not prove an absolute
+positive lower bound. That map differs from the single-anchor
+map; their distinct conclusions are not interchanged.
+
+The implicit slow diagonal gives finite-box action approximation,
+not stability of an infinite-volume critical state under
+arbitrary interaction truncation. All original requirements on
+noncollapse, a fixed nonzero pure-power amplitude, full-mesh
+uniqueness, and complete Möbius covariance remain unresolved.
+The research advance is the local scalar orbit and its controlled
+critical source/pressure interfaces, with the remaining strong
+flow obligation now explicitly isolated.
+
+## Previous Bałaban checkpoint: massive separator and complete block density
 
 This continuation starts from main f3af2a10360d98855dff441eec50ba8e9c18fbc2 and concentrates on the Bałaban route as directed. The full original proposition remains open. The strongest new result is an actual complete block-density decomposition into a strong finite-range core and an exponentially small distant remainder, obtained by changing which geometric region is eliminated.
 

@@ -1,6 +1,6 @@
 # What the Bałaban route contributes to this Ising exploration
 
-Updated: 2026-10-28. This is a synthesis of the calculations in this unit, with explicit limits on the analogy. The exact critical nearest-neighbor Z^3 Ising proposition remains the target. Section 7 records the new uniformly massive separator integration and complete local-action result; the earlier dimer obstruction remains valid for its different block map.
+Updated: 2026-10-28. This is a synthesis of the calculations in this unit, with explicit limits on the analogy. The exact critical nearest-neighbor Z^3 Ising proposition remains the target. Section 8 advances the Section 7 separator construction to every finite repeated one-spin decimation, source sufficiency, leading-pressure equivalence, and local response charts with paid exceptional regions. The earlier dimer obstruction remains valid for its different block map.
 
 ## 1. The transferable proof architecture
 
@@ -16,7 +16,7 @@ For this unit the resulting concrete questions are:
 4. Does the effective measure produced by one step satisfy assumptions allowing the next step?
 5. Can a normalization be selected with tightness, nondegeneracy, a constant pure-power amplitude, and a unique limit?
 
-The calculations in Sections 2--6 pay parts of questions 1--3 and supply a scalar interface for question 5. The new Section 7 proves a specified repeated-step closure inside a fixed massive original separator network, and an exact finite-range block core with an exponentially small distant remainder. Closure of that strong core under genuinely new coarse transformations in question 4 remains open.
+The calculations in Sections 2--6 pay parts of questions 1--3 and supply a scalar interface for question 5. Section 7 proves repeated-step closure inside a fixed massive original separator network and an exact finite-range block core. Section 8 removes that fixed-network restriction at every finite scalar-decimation stage. Quantitative control of the strong core as the accumulated period grows remains the unanswered part of question 4.
 
 ## 2. An exact block calculation and a genuine worst-record obstruction
 
@@ -170,3 +170,136 @@ Two complementary calculations make the iteration target sharper.
 The thin-film specialization additionally replaces the **whole actual exterior marginal** on a fixed pressure-sized component by a finite-range positive density with total-variation error \(O(h^{10/9})\); the complete dyadic pressure replacement has the same relative error. Critical correlations of that finite-range density remain to be estimated.
 
 The next step is the evolution of the strong finite-range core in (BT8), together with the record dependence and nonlinear response of its retained modes. The fixed-network theorem must not be extended to an accumulating deleted union that approaches the full critical graph without a new mass estimate. Nor may the many-spin visible action be fed into a pair-Ising covariance theorem. The present batch pays actual conditional integration, full interaction locality and specified composition laws; it does not construct the critical fixed point or settle the full conformal limit.
+
+## 8. A scalar local orbit and a quantitative source interface
+
+The continuation from main c394e0d3 supplies the additional mass
+estimate required at the end of Section 7. In
+[balaban-hidden-flow.md](balaban-hidden-flow.md), HF13 proves that
+for every fixed L>=2 the complement of L Z^3 has finite hidden
+susceptibility chi_L and exponential ambient-distance covariance
+tails, uniformly over every retained spin record, every real
+source background, and every finite hidden subgraph. The proof
+adopts the local geometric current-surgery assertion preceding
+Aizenman--Grimmett (4.7), extends its weights to a bounded
+inhomogeneous positive-coupling interval, transports derivatives
+to periodically weakened bonds, and obtains a strict critical
+temperature gap. Aizenman--Barsky--Fernandez Section 5.2 explicitly
+supplies sharpness for the periodic weak-bond model. This is not
+an unsupported application of a translation-invariant critical
+point theorem to a punctured graph.
+
+Consequently the exact coarse variable can be a single original
+spin eta_z=sigma_(Lz). The complete-action construction gives a
+summable exponential-diameter potential for its exact law nu_L.
+Restriction and relabeling compose exactly:
+\[
+ D_M(D_L\mu)=D_{LM}\mu .
+ \tag{BT9}
+\]
+Every finite cumulative period has such a local action. The mass
+constants depend on that period, and HF17 proves that chi_L cannot
+stay bounded over all L. Thus the new result pays existence and
+locality of the finite-stage scalar orbit; the growth of its strong
+interaction remains a genuine critical-flow problem.
+
+The same note has a separate fully explicit enlargement of the
+old period-three hidden set: retain just the four tetrahedral
+residues (1,1,1), (1,2,2), (2,1,2), (2,2,1). A five-step-memory
+walk automaton with 32,010 states has an exact positive integer
+supersolution 100Bv<399v, giving chi=70000 and rho=399/400 after
+the accepted critical-coupling bound. The integer certificate
+checks all transition rows and rational tails; it does not use
+a numerical critical temperature or Perron eigenvalue.
+
+### Source information and leading pressure
+
+[balaban-scalar-decimation.md](balaban-scalar-decimation.md)
+assigns each retained anchor the sum of the original coefficients
+in its cell. An explicit internal Neumann charge flow proves
+\[
+ d_L(w)^2\le\frac{29}{\beta_c}L^3\sum_xw_x^2,\qquad
+ E_\mu e^{t(X-Y_L)}\le e^{t^2d_L(w)^2/2}.
+ \tag{BT10}
+\]
+At pressure normalization all fixed source moments differ by
+O(a^(3/4)L^(3/2)), and the actual source-tilted full-spin law has
+symmetric KL O(a^(3/2)L^3) from the coarse experiment decoded
+with the same exact zero-source hidden kernel. Therefore
+L=o(a^(-1/2)) preserves all finite collections of pressure
+observables and their mixed moments. No hidden-mass constant
+enters this source estimate.
+
+An implicit slower full-mesh schedule with
+L+chi_L+xi_L<=a^(-1/4) gives, in every fixed physical original-spin
+box and uniformly over its fine exterior record, a complete
+finite-range retained density with TV error O(a^(7/4)) and
+physical interaction range O(a^(3/4)log(1/a)). The exact exterior
+law is retained. This does not assert stability of an entire
+infinite-volume critical Gibbs state under arbitrary action
+truncation.
+
+[balaban-decimation-pressure.md](balaban-decimation-pressure.md)
+adds a strong-core thermodynamic comparison:
+\[
+ P(h)\le L^{-3}P_{\mathrm{dec},L}(L^3h)
+ \le\left(\sqrt{P(h)}
+       +\sqrt{\frac{29}{2\beta_c}}\,|h|L^{3/2}\right)^2 .
+ \tag{BT11}
+\]
+The available P(h)>=c|h|^(4/3) therefore implies identical leading
+magnetic pressure at every fixed period after this explicit source
+and density conversion. The conclusion remains valid when
+h^2L(h)^3/P(h)->0. It does not fix a pressure power or amplitude.
+
+### Relative nonlinearity and local response coordinates
+
+A different scalar map retains interior-cell magnetizations.
+[balaban-nonlinear-flow.md](balaban-nonlinear-flow.md) proves
+two-sided relative preservation of variance, the fourth defect,
+and the whole-strength nonlinear Laplace deficit, with relative
+error O(m^(-1)+aM) after arbitrary nested aggregation up to side M.
+It uses positive-source GHS and Lee--Yang, without the earlier
+signed-Loewner or Binder-growth premises. A soft plus pin with
+density 1+S_B/|B| yields an exact positive third-cumulant budget
+inside the scalar law. Aggregating a fixed terminal source only
+increases that budget. Its regression contribution vanishes
+under the existing unit-variance argument; a positive limiting
+lower bound remains unproved.
+
+[balaban-boundary-mode.md](balaban-boundary-mode.md) replaces a
+record-adaptive mode choice by explicit deterministic neutral
+face flows of energy at most (5/4)L||q||^2. Its weighted dyadic
+tail has a flow trace budget tau_J=C_(p,s)2^(-(2s-1)J), s>1/2.
+For the ordinary separator record, retain finitely many exact
+conditional mean coordinates and a finite centered-moment label
+on good cubes. Retain the original adjacent boundary on bad
+cubes. This approximates the complete bounded source ball with
+an all-record error controlled by tau_J and the finite moment
+accuracy.
+
+[balaban-exceptional-response.md](balaban-exceptional-response.md)
+pays the joint cost of that raw quadratic badness score. Gaussian
+flow Gram matrices, conditional Jensen and a reverse-martingale
+maximal inequality give
+\[
+ \Pr_X\{\exists j:\ I\text{ is all bad at level }j\}
+ \le A_X(\sqrt2 e^{-K/8})^{|I|/64}.
+ \tag{BT12}
+\]
+For large fixed K the bad connected component has an exponential
+size tail, uniformly over the depth of any nested record schedule
+using the same chart family. The event uses one common level;
+arbitrary separate choices of levels are not covered. For the
+separator-spin record the bad labels and response coordinates
+are local by DLR; hard moment-only records have no such locality
+conclusion.
+
+The resulting constructive priority is now precise: control the
+period-dependent strong scalar action and the zero-source weight
+of these response records, and prove a positive lower nonlinear
+budget. The exact local orbit, accurate source reconstruction,
+leading-pressure comparison and exceptional-region estimates do
+not yet supply those missing critical estimates. Fixed-amplitude
+normalization, full-mesh uniqueness and the complete conformal
+limit remain open.

@@ -8,6 +8,12 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban hidden flow](work/balaban-hidden-flow.md) | Every fixed-period one-spin decimation has a uniformly massive hidden graph and a complete local effective action; a separate 32,010-state integer certificate pays an explicit four-spin second integration |
+| [Bałaban scalar decimation](work/balaban-scalar-decimation.md) | One original spin per coarse site, exact repeated composition, cell-flow source error and zero-source reconstruction; a slow full-mesh diagonal has vanishing physical action range |
+| [Bałaban decimation pressure](work/balaban-decimation-pressure.md) | Exact scalar decimation preserves leading magnetic pressure at each fixed period, with an explicit two-sided comparison and growing-period window |
+| [Bałaban nonlinear flow](work/balaban-nonlinear-flow.md) | Scalar cell magnetizations retain the whole nonlinear Laplace deficit relatively; an exact positive soft-pin cumulant budget survives repeated aggregation |
+| [Bałaban boundary modes](work/balaban-boundary-mode.md) | Explicit neutral-face flows give deterministic geometric response modes and a finite-dimensional local nonlinear response record with exact relevant means |
+| [Bałaban exceptional response](work/balaban-exceptional-response.md) | Joint quadratic-score and connected-region tails pay exceptional response charts, with no common-level depth loss; ordinary separator labels are local |
 | [Bałaban separator mass](work/balaban-separator-mass.md) | A six-type exact path certificate makes the entire intersecting separator network uniformly massive at criticality, at every exterior record; the separator is eliminated and the cell interiors are retained |
 | [Bałaban local action](work/balaban-interface-locality.md) | Complete induced interaction, fixed-network iterative closure, and a strong finite-range block core with an exponentially small distant remainder; actual film exterior-law localization |
 | [Bałaban source composition](work/balaban-source-composition.md) | Exact joint source-jet semigroup, terminal-only reconstruction error, logarithmic-order endpoint accuracy, and a sharper sparse-network source corollary |
