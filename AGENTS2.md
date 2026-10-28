@@ -4,6 +4,8 @@
 
 * `research/<unit>/`: workspace for one task.
 
+* `navigation/`: read-only snapshot of the Phase 1 Finding DAG, shared input of research units.
+
 * `sidecar/`: non-authoritative material related to research units.
 
 * `template/`: templates related to research units.
