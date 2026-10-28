@@ -1,6 +1,6 @@
-# 方向 3：精确粗粒化的构造性重整化群
+# 方向 5：精确粗粒化的构造性重整化群
 
-日期：2026-10-28。用途：供后续 session 开题、选择引理和检查依赖。研究基线：`ACACIA0047/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。 总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。用途：供后续 session 开题、选择引理和检查依赖。研究基线：`ACACIA0047/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。 总导航见 [README.md](../../../sidecar/README.md)。
 
 **地位：非权威研究路线文档。** 本文整理已有文献、仓库探索稿及建议的下一步，不宣称新的证明。仓库稿件的“作者推导”不等于公开定理或独立复核通过；下面标为“待证目标”的陈述均不能作为已有输入。具体执行范围由当次用户任务和仓库入口确定。
 
@@ -84,11 +84,11 @@ $$
 
 ## 5. 从 RG 到原题还需哪些接口
 
-即使得到不动点吸引，也须追踪每层场幅度。若场归一化相对预期幂律的乘法修正为 $1+\varepsilon_j$，则 $\sum_j|\varepsilon_j|<\infty$ 是得到有限非零固定振幅的一个充分条件；仅有 $\varepsilon_j\to0$ 可能留下慢变因子。这个接口由 [方向 4](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md)专门处理。
+即使得到不动点吸引，也须追踪每层场幅度。若场归一化相对预期幂律的乘法修正为 $1+\varepsilon_j$，则 $\sum_j|\varepsilon_j|<\infty$ 是得到有限非零固定振幅的一个充分条件；仅有 $\varepsilon_j\to0$ 可能留下慢变因子。这个接口由 [方向 6](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)专门处理。
 
-还须补齐离散步长 $a=b^{-j}$ 与任意实格距之间的比较、全部混合矩控制、各向异性恢复及局部算符重整化。[方向 7](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/07-stress-ward.md)处理完整 Ward 与 Möbius 接口。
+还须补齐离散步长 $a=b^{-j}$ 与任意实格距之间的比较、全部混合矩控制、各向异性恢复及局部算符重整化。[方向 9](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md)处理完整 Ward 与 Möbius 接口。
 
-[方向 1](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/01-random-current.md)和[方向 2](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md)可为进入可控类提供绝对非退化量；[方向 6](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md)尝试只在可观测响应层闭合，是本方向的替代闭合方式；[方向 8](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/08-certified-bootstrap.md)可认证有限入口与局部估计，但不能替代无穷尾和吸引域证明。
+[方向 3](../../critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md)和[方向 4](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md)可为进入可控类提供绝对非退化量；[方向 8](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md)尝试只在可观测响应层闭合，是本方向的替代闭合方式；[方向 10](../../critical-3d-ising-conformal-limit-phase-2-session-10/input/direction.md)可认证有限入口与局部估计，但不能替代无穷尾和吸引域证明。
 
 ## 6. 失败信号与进展判据
 

@@ -1,6 +1,6 @@
-# 方向 7：格点应力张量、局域 Ward 恒等式与共形提升
+# 方向 9：格点应力张量、局域 Ward 恒等式与共形提升
 
-日期：2026-10-28。分析基准：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。本文是非权威研究路线图，不是完整证明、独立复核或形式化认证。公开结果、仓库探索结论与拟议引理具有不同证据地位。总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。分析基准：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。本文是非权威研究路线图，不是完整证明、独立复核或形式化认证。公开结果、仓库探索结论与拟议引理具有不同证据地位。总导航见 [README.md](../../../sidecar/README.md)。
 
 ## 精确目标
 
@@ -60,15 +60,15 @@ $$
 ## 可执行里程碑
 
 1. **定义真正的格点探针。** 选一个有限支持的剪切或无迹各向异性扰动，精确写出一、二阶响应以及恢复原模型的条件。依赖有限图 Gibbs 微分恒等式；交付应包含全部生成插入和可能的热混合，先不声称应力张量已存在。
-2. **控制一个张量插入及混合。** 对该插入与分离平滑自旋源建立一致分布界，找出可用的重整化条件。依赖 [03-constructive-rg.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md) 的算符控制或 [06-observable-rg.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md) 的响应转移。不能只证明裸 bond 差不为零。
+2. **控制一个张量插入及混合。** 对该插入与分离平滑自旋源建立一致分布界，找出可用的重整化条件。依赖 [03-constructive-rg.md](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md) 的算符控制或 [06-observable-rg.md](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) 的响应转移。不能只证明裸 bond 差不为零。
 3. **证明一个完整平移 Ward 关系。** 固定二点自旋源，保留插入碰撞区域，在连续极限验证应力荷的作用。首批无需同时证明全部 $n$，但须给出可推广的误差范数。此结果比一个形式散度恒等式更有验收价值。
 4. **建立非共形前提下的 virial 排除。** 目标为相关向量算符空间的谱间隙或等价相关界，而非检查有限几个“看起来可能”的算符。依赖尺度结构与算符完备性；之后才推进迹 Ward 恒等式及全阶层级。
 
 ## 转向标准与接口
 
-若探针引起未受控的热 relevant 分量，应先解决临界流形的切向投影。若第二次粗粒化后生成的算符不在空间内，应退回建立混合矩阵与余项范数。若只有全局尺度恒等式，应将它交给 [04-scaling-normalization.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md)，不能标为局域 Weyl 或特殊共形结论。若 virial 下界使用了 CFT 谱假设，应降为候选选择证据。
+若探针引起未受控的热 relevant 分量，应先解决临界流形的切向投影。若第二次粗粒化后生成的算符不在空间内，应退回建立混合矩阵与余项范数。若只有全局尺度恒等式，应将它交给 [04-scaling-normalization.md](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)，不能标为局域 Weyl 或特殊共形结论。若 virial 下界使用了 CFT 谱假设，应降为候选选择证据。
 
-[01-random-current.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/01-random-current.md) 与 [02-pressure-screening.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md) 负责非退化及非 Gaussian 输入；[05-critical-phi4-bridge.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/05-critical-phi4-bridge.md) 可提供另一种连续张量构造，但必须把 Ward 插入一致传回原 Ising。[08-certified-bootstrap.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/08-certified-bootstrap.md) 可以认证有限格点响应界；连续 CFT bootstrap 适合在共形极限已建立后进一步识别谱。2025 年含 stress tensor 的混合 bootstrap 提供高精度参考数据，不承担本路线的存在性前提。[P4]
+[01-random-current.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md) 与 [02-pressure-screening.md](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md) 负责非退化及非 Gaussian 输入；[05-critical-phi4-bridge.md](../../critical-3d-ising-conformal-limit-phase-2-session-7/input/direction.md) 可提供另一种连续张量构造，但必须把 Ward 插入一致传回原 Ising。[08-certified-bootstrap.md](../../critical-3d-ising-conformal-limit-phase-2-session-10/input/direction.md) 可以认证有限格点响应界；连续 CFT bootstrap 适合在共形极限已建立后进一步识别谱。2025 年含 stress tensor 的混合 bootstrap 提供高精度参考数据，不承担本路线的存在性前提。[P4]
 
 ## 下次会话入口
 

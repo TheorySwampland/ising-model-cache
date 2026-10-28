@@ -1,6 +1,6 @@
-# 方向 2：磁压、有限尺度与 FK 边界屏蔽
+# 方向 4：磁压、有限尺度与 FK 边界屏蔽
 
-日期：2026-10-28。研究基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。定位：供后续会话接续的非权威策略路线图；本文不构成证明、独立复核或对仓库作者推导的认证。文中的统一边界屏蔽条件尚未得到证明。 总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。研究基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。定位：供后续会话接续的非权威策略路线图；本文不构成证明、独立复核或对仓库作者推导的认证。文中的统一边界屏蔽条件尚未得到证明。 总导航见 [README.md](../../../sidecar/README.md)。
 
 ## 问题与第一目标
 
@@ -96,7 +96,7 @@ $$
    $$
 
    同尺度不塌缩会排除零场；次二次增长排除非零高斯边际。须保留源指数矩和混合矩的极限控制。这里的 $4/3$ 只是选定切线的增长包络，不能据此宣布 $\Delta_\sigma=3/4$。
-4. **升级尺度结论。** 将选尺度屏蔽推进到全部尺度，再结合方向 4 证明正则变化、慢变因子消除与固定振幅。直到方向 6 完成全律识别，才可声称无需抽子序列。
+4. **升级尺度结论。** 将选尺度屏蔽推进到全部尺度，再结合方向 6 证明正则变化、慢变因子消除与固定振幅。直到方向 8 完成全律识别，才可声称无需抽子序列。
 
 ## 进展标准与失败边界
 
@@ -108,7 +108,7 @@ $$
 
 ## 方向接口与下一会话
 
-[方向 1](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/01-random-current.md) 的 pin 预算可检测这里产生的非高斯性；[方向 4](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md) 处理压力归一化向固定纯幂的升级；[方向 6](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md) 处理不同切线的全律识别。[方向 8](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/08-certified-bootstrap.md) 可辅助寻找有限尺度候选不等式，但数值曲线不能代替任意大尺度的屏蔽证明。
+[方向 3](../../critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md) 的 pin 预算可检测这里产生的非高斯性；[方向 6](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md) 处理压力归一化向固定纯幂的升级；[方向 8](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) 处理不同切线的全律识别。[方向 10](../../critical-3d-ising-conformal-limit-phase-2-session-10/input/direction.md) 可辅助寻找有限尺度候选不等式，但数值曲线不能代替任意大尺度的屏蔽证明。
 
 - 依次阅读 R0、R3 的 SB1–SB16、R4 的记录选尺度段落；需要源紧性时再读 R1。
 - 对照基线后的变动，确定 PS 或投影 Fisher 长度中的一个作为主任务。

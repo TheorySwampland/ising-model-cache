@@ -1,6 +1,6 @@
-# 方向 4：标度刚性与固定纯幂归一化
+# 方向 6：标度刚性与固定纯幂归一化
 
-日期：2026-10-28。用途：供后续 session 研究指数、运行归一化和固定振幅。研究基线：`ACACIA0047/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。 总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。用途：供后续 session 研究指数、运行归一化和固定振幅。研究基线：`ACACIA0047/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。 总导航见 [README.md](../../../sidecar/README.md)。
 
 **地位：非权威研究路线文档。** 公开结果、仓库作者推导与本文建议的待证目标分别说明。本文没有证明临界指数、固定振幅或场极限唯一性，也不把冻结导航的检查标签视为证明。具体执行范围由当次任务及仓库入口确定。
 
@@ -102,7 +102,7 @@ $$
 
 才可将原题的固定纯幂场归一化为单位二点振幅。这个选择以 $L_*$ 和 $A$ 的存在为前提，不能预先宣布。
 
-**首个可实施目标：**从 [方向 3](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md) 或 [方向 6](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md) 的横向稳定中导出一个实际可积误差；或者直接控制磁压比值的对数漂移。若只能证明每层误差趋零，应继续检查其尺度和是否收敛。
+**首个可实施目标：**从 [方向 5](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md) 或 [方向 8](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) 的横向稳定中导出一个实际可积误差；或者直接控制磁压比值的对数漂移。若只能证明每层误差趋零，应继续检查其尺度和是否收敛。
 
 ## 6. 四点输运能提供什么
 
@@ -114,11 +114,11 @@ $$
 
 ## 7. 建议的研究批次与完成判据
 
-1. **非退化接口。** 从 [方向 2](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md) 取得或明确保留同一 $b(a)$ 下的方差正下界。若仅有另一个方差归一化的非零切线，不能直接借来证明 $v_1>0$。
+1. **非退化接口。** 从 [方向 4](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md) 取得或明确保留同一 $b(a)$ 下的方差正下界。若仅有另一个方差归一化的非零切线，不能直接借来证明 $v_1>0$。
 2. **标量尺度阶段。** 针对 V3 的一个固定源族建立全尺度收敛机制。记录定理控制的是方差、比例、导数还是某个抽取子序列。
 3. **振幅阶段。** 证明目标 B，或给出足以推出 B 的可求和误差。目标 A 与 B 分开陈述。
-4. **全律阶段。** 将二点结果接入 [方向 6](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md) 的生成泛函或混合矩唯一性。相同协方差不会确定非高斯联合律。
-5. **共形阶段。** 将已固定的标度与幅度传入 [方向 7](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/07-stress-ward.md)；尺度关系不直接提供特殊共形 Ward 恒等式。
+4. **全律阶段。** 将二点结果接入 [方向 8](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) 的生成泛函或混合矩唯一性。相同协方差不会确定非高斯联合律。
+5. **共形阶段。** 将已固定的标度与幅度传入 [方向 9](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md)；尺度关系不直接提供特殊共形 Ward 恒等式。
 
 可计为本方向的实质成果：一个全实格距的方差比值极限、一个控制尺度相位的估计、一个实际归一化漂移的可积界，或排除某种真实 Ising 张量渐近的证明。数值有效指数平台、有限尺度拟合与抽取子序列都只能标为辅助信息。
 

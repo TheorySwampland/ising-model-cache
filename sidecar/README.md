@@ -20,14 +20,18 @@ $$
 
 | 编号 | 文档 | 主要接口 | 第一项值得攻克的目标 |
 | --- | --- | --- | --- |
-| 1 | [原始随机电流的宏观交叠](01-random-current.md) | 非高斯相互作用的绝对强度 | 原模型归一化四阶缺陷的正下界，或等价的正 pin 非线性预算 |
-| 2 | [磁压有限尺度与 FK 边界屏蔽](02-pressure-screening.md) | 固定物理尺度上的非退化性 | 标准化边界均值有界，或有限自由盒保留正比例磁压 |
-| 3 | [精确粗粒化的构造性 RG](03-constructive-rg.md) | 完整临界有效作用量 | 强有限程 core 在新的粗粒化下的稳定性及远端尾项传播 |
-| 4 | [标度刚性与固定纯幂归一化](04-scaling-normalization.md) | 指数、正则变化、固定振幅 | 全实格距的方差尺度比收敛及可求和的归一化漂移 |
-| 5 | [临界局域 phi4 与硬自旋桥梁](05-critical-phi4-bridge.md) | 独立连续场构造与普适性 | 对软硬自旋插值一致的临界红外估计 |
-| 6 | [可观测量层面的 RG 收缩](06-observable-rg.md) | 非高斯全联合律唯一性 | 不同真实保留律间、临界方向之外的平滑响应收缩 |
-| 7 | [应力张量与 Ward 恒等式](07-stress-ward.md) | 完整共形协变 | 受控的局部应力插入、接触项及平移 Ward 恒等式 |
-| 8 | [格点 bootstrap 与跨尺度证书](08-certified-bootstrap.md) | 将关键估计转为可核查证明 | 严格有限入口证书与解析跨尺度传播判据 |
+| 1 | [待定](../research/critical-3d-ising-conformal-limit-phase-2-session-1/input/direction.md) | 待定 | 待定 |
+| 2 | [待定](../research/critical-3d-ising-conformal-limit-phase-2-session-2/input/direction.md) | 待定 | 待定 |
+| 3 | [原始随机电流的宏观交叠](../research/critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md) | 非高斯相互作用的绝对强度 | 原模型归一化四阶缺陷的正下界，或等价的正 pin 非线性预算 |
+| 4 | [磁压有限尺度与 FK 边界屏蔽](../research/critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md) | 固定物理尺度上的非退化性 | 标准化边界均值有界，或有限自由盒保留正比例磁压 |
+| 5 | [精确粗粒化的构造性 RG](../research/critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md) | 完整临界有效作用量 | 强有限程 core 在新的粗粒化下的稳定性及远端尾项传播 |
+| 6 | [标度刚性与固定纯幂归一化](../research/critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md) | 指数、正则变化、固定振幅 | 全实格距的方差尺度比收敛及可求和的归一化漂移 |
+| 7 | [临界局域 phi4 与硬自旋桥梁](../research/critical-3d-ising-conformal-limit-phase-2-session-7/input/direction.md) | 独立连续场构造与普适性 | 对软硬自旋插值一致的临界红外估计 |
+| 8 | [可观测量层面的 RG 收缩](../research/critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) | 非高斯全联合律唯一性 | 不同真实保留律间、临界方向之外的平滑响应收缩 |
+| 9 | [应力张量与 Ward 恒等式](../research/critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md) | 完整共形协变 | 受控的局部应力插入、接触项及平移 Ward 恒等式 |
+| 10 | [格点 bootstrap 与跨尺度证书](../research/critical-3d-ising-conformal-limit-phase-2-session-10/input/direction.md) | 将关键估计转为可核查证明 | 严格有限入口证书与解析跨尺度传播判据 |
+
+方向 N 由研究单元 `research/critical-3d-ising-conformal-limit-phase-2-session-N/` 承担，文档为该单元的 `input/direction.md`。
 
 每份文档均包含原题接口、公开研究背景、仓库出发点、符号、待证目标、首轮里程碑、失败信号、其他方向的接口和来源。编号用于导航，不表示八条互相独立的完整证明，也不是成功概率排名。
 
@@ -35,7 +39,7 @@ $$
 
 基线及提交前更新中，精确消元、局部源反项、完整局部作用量、条件重构和非线性预算转移的发展，明显快于对保留临界联合律的控制。下一阶段需要使这些工具产生绝对非零量或真正的临界跨尺度稳定性。[Session 1 状态][status1]、[基线 Session 2 状态][status2]、[更新状态][latest-status]
 
-建议优先以方向 1、2 争取第一个非高斯或非退化定理，以方向 3、4 建立通向完整原题的结构；方向 7 平行准备局部场论接口。方向 5 和 6 保留不同的闭合机制，方向 8 为多条路线提供有限尺度证书。具体投入应由新证据调整，不应平均分配或为了保持八个标签而重复同一估计。
+建议优先以方向 3、4 争取第一个非高斯或非退化定理，以方向 5、6 建立通向完整原题的结构；方向 9 平行准备局部场论接口。方向 7 和 8 保留不同的闭合机制，方向 10 为多条路线提供有限尺度证书。具体投入应由新证据调整，不应平均分配或为了保持八个标签而重复同一估计。
 
 ## 共同的证明边界
 

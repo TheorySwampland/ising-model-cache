@@ -1,6 +1,6 @@
-# 方向 8：可认证格点 Bootstrap 与有限尺度归纳
+# 方向 10：可认证格点 Bootstrap 与有限尺度归纳
 
-日期：2026-10-28。基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。性质：非权威战略路线图，供后续会话接续；计算计划和归纳准则均为待开发目标，不是已经获得的证明证书。本文区分公开定理、数值证据、仓库探索性推导与新增研究目标。 总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。性质：非权威战略路线图，供后续会话接续；计算计划和归纳准则均为待开发目标，不是已经获得的证明证书。本文区分公开定理、数值证据、仓库探索性推导与新增研究目标。 总导航见 [README.md](../../../sidecar/README.md)。
 
 ## 提交前增量
 
@@ -60,7 +60,7 @@ $$
 
 先选一个明确的尺度量 $\mathcal Q_R$，再证明解析归纳定理：若某有限窗口满足带严格余量的条件，则由真实 current、separator 或 RG 恒等式推出下一尺度仍满足同一条件，且误差可求和。最后才用 LP/SDP 证书验证初始窗口。
 
-例如目标可选“$u_R$ 的一致上界”“固定源的非高斯预算下界”或[方向 6](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md)的横向响应收缩。具体递推及其临界参数作用域尚未建立。仅扩大优化半径、看到稳定小数或拟合幂律，不能替代这条有限到无限的桥。
+例如目标可选“$u_R$ 的一致上界”“固定源的非高斯预算下界”或[方向 8](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md)的横向响应收缩。具体递推及其临界参数作用域尚未建立。仅扩大优化半径、看到稳定小数或拟合幂律，不能替代这条有限到无限的桥。
 
 ## 第一阶段交付
 
@@ -81,7 +81,7 @@ $\beta_c$ 不能用高精度数值估计直接替代。需要严格包含它的�
 
 若高精度仅缩小固定距离的二点区间，而没有得到尺度传播余量，应停止盲目增加 SDP 尺寸。若目标正性依赖未经证明的谱隙、signed covariance 比较或临界指数输入，须将证书明确标为附条件。若数值不可行没有对偶证书，则只能记录求解器未找到可行点。CFT 的允许区域也不证明其中存在实际 CFT，更不识别原格点模型。
 
-[方向 1](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/01-random-current.md)、[方向 2](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md)提供值得认证的原模型不等式；[方向 3](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md)和方向 6 提供可能的尺度传播机制；[方向 4](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md)处理固定纯幂与连续尺度；[方向 7](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/07-stress-ward.md)若证明共形及谱前提，才允许将 P4 用于条件识别。排序上，本方向是跨路线的可证计算支撑，尚非一条独立完整解法。
+[方向 3](../../critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md)、[方向 4](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md)提供值得认证的原模型不等式；[方向 5](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md)和方向 8 提供可能的尺度传播机制；[方向 6](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)处理固定纯幂与连续尺度；[方向 9](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md)若证明共形及谱前提，才允许将 P4 用于条件识别。排序上，本方向是跨路线的可证计算支撑，尚非一条独立完整解法。
 
 ## 下次会话入口
 

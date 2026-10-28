@@ -1,6 +1,6 @@
-# 方向 1：原始随机电流的宏观相互作用与非高斯下界
+# 方向 3：原始随机电流的宏观相互作用与非高斯下界
 
-日期：2026-10-28。研究基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。定位：供后续会话接续的非权威策略路线图；本文不构成新定理、独立复核或对既有作者推导的认证。所有“拟证目标”均尚未完成。 总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。研究基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。定位：供后续会话接续的非权威策略路线图；本文不构成新定理、独立复核或对既有作者推导的认证。所有“拟证目标”均尚未完成。 总导航见 [README.md](../../../sidecar/README.md)。
 
 ## 问题与角色
 
@@ -53,7 +53,7 @@ $$
 
 其中 $D_R(\varepsilon)$ 限制四点两两距离至少 $\varepsilon R$。结合所有截断四点项的非正性，立即得到 $B_R\ge2c_*$。这个积分型目标不要求每个四元组都有统一连通概率；宏观分离限制也避免把重复源、微观接触或纯接触项误当作连续相互作用。
 
-Binder 比值不随整体乘法归一化改变，但它有正下界并不排除压力归一化下 $v_R\to0$。因此必须使用方差归一化并另建场紧性，或从方向 2 等来源取得同尺度的正方差下界，才可把该比值转成非零极限上的四阶亏损。
+Binder 比值不随整体乘法归一化改变，但它有正下界并不排除压力归一化下 $v_R\to0$。因此必须使用方差归一化并另建场紧性，或从方向 4 等来源取得同尺度的正方差下界，才可把该比值转成非零极限上的四阶亏损。
 
 另一窗口取 $c_i=\mu(X_R\sigma_i)$。仓库 CN3 的代数分解为
 
@@ -82,7 +82,7 @@ $$
 
 ## 方向接口
 
-[方向 2](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md) 可为压力尺度提供不塌缩；[方向 3](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md) 或 [方向 6](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md) 可控制跨尺度相互作用传递。此处得到的正亏损是这些路线的非平凡性检测量。[方向 4](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md) 负责把自适应归一化变成固定纯幂；[方向 7](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/07-stress-ward.md) 负责完整共形结构。上述接口不能反过来把各自尚未证明的结论当成本方向输入。
+[方向 4](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md) 可为压力尺度提供不塌缩；[方向 5](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md) 或 [方向 8](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) 可控制跨尺度相互作用传递。此处得到的正亏损是这些路线的非平凡性检测量。[方向 6](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md) 负责把自适应归一化变成固定纯幂；[方向 9](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md) 负责完整共形结构。上述接口不能反过来把各自尚未证明的结论当成本方向输入。
 
 ## 下一会话入口
 
@@ -96,7 +96,7 @@ $$
 新提交 `c394e0d3b62d4cf01af7377e8dff2867598377a1` 在原基线之后增加了 Bałaban 路线的作者推导；本节保留其尚未经独立复核的状态，不替换本文的分析基线。
 
 - [source composition，BC9–BC22](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-source-composition.md) 已提出任意有限嵌套阶段中固定阶混合源系数的精确组合律与终端误差控制。后续若传递四阶预算，应先接入其 $N\ge4$ 版本，避免重新研究同一源截断误差；它仍使用精确保留核，未给非高斯下界。
-- [interface locality，BIL24–BIL32](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md) 已给出固定有质量隐藏网络内的完整作用量局域表示，以及强有限程核加指数小远程余项。它为方向 3 的预算传递提供更具体接口，但不能据此把保留作用量当作铁磁二体 Ising，或直接沿用其 FK/switching 公式。
+- [interface locality，BIL24–BIL32](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md) 已给出固定有质量隐藏网络内的完整作用量局域表示，以及强有限程核加指数小远程余项。它为方向 5 的预算传递提供更具体接口，但不能据此把保留作用量当作铁磁二体 Ising，或直接沿用其 FK/switching 公式。
 
 因此 RC 与正 pin 预算仍是本方向的核心未证目标。利用新的局域近似时，应明确实际测度的下界如何传递、误差相对于待保存亏损是否足够小，而不是仅凭绝对误差趋零宣布非高斯存活。新增 [status](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) 也明确保留临界非线性下界缺口。
 

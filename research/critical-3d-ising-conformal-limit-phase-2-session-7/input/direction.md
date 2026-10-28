@@ -1,6 +1,6 @@
-# 方向 5：临界 Φ⁴₃ 的红外构造与硬自旋普适性桥梁
+# 方向 7：临界 Φ⁴₃ 的红外构造与硬自旋普适性桥梁
 
-日期：2026-10-28。分析基准：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。本文是非权威研究路线图，不是已完成定理或独立复核记录；仓库已有推导、公开定理与本文建议的引理分别标明。总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。分析基准：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。本文是非权威研究路线图，不是已完成定理或独立复核记录；仓库已有推导、公开定理与本文建议的引理分别标明。总导航见 [README.md](../../../sidecar/README.md)。
 
 ## 精确目标
 
@@ -68,15 +68,15 @@ $$
    B_{R,g}=3-\frac{\mathbb E M_{R,g}^4}{(\mathbb E M_{R,g}^2)^2}.
    $$
 
-   先尝试一个跨尺度传播条件，使 $B_{R,g}\ge b_0>0$ 对 $g\ge g_0$ 保持。这是拟议引理；有限 $R$ 的正值不能代替统一下界。可由 [01-random-current.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/01-random-current.md) 和 [02-pressure-screening.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md) 提供几何或压力输入。
-3. **证明红外吸引及可求和误差。** 识别软化产生的扰动，在包含全部生成相互作用的范数中证明其随尺度衰减，且场归一化误差可求和。依赖 [03-constructive-rg.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md)；固定常数幅度与任意网格比较交给 [04-scaling-normalization.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md)。只有有效指数收敛，仍可能留下慢变因子。
-4. **将结构传回原模型。** 在同一耦合窗口传递全生成函数或充分的矩族，再处理 OS、聚类与分离点正则性。可用 [06-observable-rg.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/06-observable-rg.md) 保持源响应；完整 Ward 结构仍需 [07-stress-ward.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/07-stress-ward.md)。
+   先尝试一个跨尺度传播条件，使 $B_{R,g}\ge b_0>0$ 对 $g\ge g_0$ 保持。这是拟议引理；有限 $R$ 的正值不能代替统一下界。可由 [01-random-current.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md) 和 [02-pressure-screening.md](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md) 提供几何或压力输入。
+3. **证明红外吸引及可求和误差。** 识别软化产生的扰动，在包含全部生成相互作用的范数中证明其随尺度衰减，且场归一化误差可求和。依赖 [03-constructive-rg.md](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md)；固定常数幅度与任意网格比较交给 [04-scaling-normalization.md](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)。只有有效指数收敛，仍可能留下慢变因子。
+4. **将结构传回原模型。** 在同一耦合窗口传递全生成函数或充分的矩族，再处理 OS、聚类与分离点正则性。可用 [06-observable-rg.md](../../critical-3d-ising-conformal-limit-phase-2-session-8/input/direction.md) 保持源响应；完整 Ward 结构仍需 [07-stress-ward.md](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md)。
 
 ## 转向标准
 
 若大场估计常数在 $g\to\infty$ 或质量趋临界时无控制地发散，应先缩小到统一四阶量，而不是继续宣称普适性。若硬化误差要求 $g(a)$ 极快增长，而红外估计只容许缓慢增长，必须解决窗口冲突。若方案只有修改传播子的可控小参数，却没有通往局域模型的定量连续性，应保留为试验模型支线。
 
-本方向长期收益高，但早期验收应看原模型桥梁误差是否缩小。数值上同属一个 universality class、同一形式的 Lagrangian、或已构造某个非 Gaussian 场，都不能替代该验收。认证有限积分或误差常数可使用 [08-certified-bootstrap.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/08-certified-bootstrap.md)；有限计算仍需解析的尺度传播。
+本方向长期收益高，但早期验收应看原模型桥梁误差是否缩小。数值上同属一个 universality class、同一形式的 Lagrangian、或已构造某个非 Gaussian 场，都不能替代该验收。认证有限积分或误差常数可使用 [08-certified-bootstrap.md](../../critical-3d-ising-conformal-limit-phase-2-session-10/input/direction.md)；有限计算仍需解析的尺度传播。
 
 ## 下次会话入口
 

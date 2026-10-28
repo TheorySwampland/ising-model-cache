@@ -1,6 +1,6 @@
-# 方向 6：可观测量重整化与全律唯一性
+# 方向 8：可观测量重整化与全律唯一性
 
-日期：2026-10-28。基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。性质：非权威战略路线图，供后续会话接续；不替代研究单元原稿，不宣称新增定理已经证明。下文明确区分公开输入、仓库探索性推导与本路线待证目标。 总导航见 [README.md](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/README.md)。
+日期：2026-10-28。基线：`f3af2a10360d98855dff441eec50ba8e9c18fbc2`。性质：非权威战略路线图，供后续会话接续；不替代研究单元原稿，不宣称新增定理已经证明。下文明确区分公开输入、仓库探索性推导与本路线待证目标。 总导航见 [README.md](../../../sidecar/README.md)。
 
 ## 提交前增量
 
@@ -20,13 +20,13 @@ $$
 
 ## 为什么值得独立推进
 
-[方向 3](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md)控制完整有效作用量；这里尝试只控制平滑源生成泛函。若已有紧性、指数矩与矩确定性，这一较小对象足以识别极限场律，而无须逐项掌握所有生成相互作用。仓库已经给出精确保留核、源重构和矩确定性方面的探索性推导；尚未证明不同保留边缘律之间的收缩。[R2–R4]
+[方向 5](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md)控制完整有效作用量；这里尝试只控制平滑源生成泛函。若已有紧性、指数矩与矩确定性，这一较小对象足以识别极限场律，而无须逐项掌握所有生成相互作用。仓库已经给出精确保留核、源重构和矩确定性方面的探索性推导；尚未证明不同保留边缘律之间的收缩。[R2–R4]
 
 必须分清两种比较：同一真实保留边缘律下，原源与近似源的重构误差；两个不同边缘律在粗粒化后是否靠近。已有熵估计主要属于前者。它们不能自动推出后者，也不能用条件期望的 $L^2$ 投影性质替代严格收缩。[R2–R3]
 
 ## 技术接口
 
-以连续两层粗粒化组成一轮，$k$ 为轮编号；$\nu_k$ 是第 $k$ 轮起点的真实保留律，$\mathcal R_k$ 把它经两层积分及明确重标度送到 $\nu_{k+1}$，$X_k(f)$ 为平滑源。具体采用保留 separator 还是消去 separator 的几何必须固定，不可混用两者的条件核。归一化暂可采用 $b_a=P^{-1}(a^3)$，其中 $P(h)=p(h)-p(0)$；最终固定纯幂振幅由[方向 4](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/04-scaling-normalization.md)负责。对扰动 $d\nu_{k,t}=e^{tF}d\nu_k/\nu_k(e^{tF})$，定义响应
+以连续两层粗粒化组成一轮，$k$ 为轮编号；$\nu_k$ 是第 $k$ 轮起点的真实保留律，$\mathcal R_k$ 把它经两层积分及明确重标度送到 $\nu_{k+1}$，$X_k(f)$ 为平滑源。具体采用保留 separator 还是消去 separator 的几何必须固定，不可混用两者的条件核。归一化暂可采用 $b_a=P^{-1}(a^3)$，其中 $P(h)=p(h)-p(0)$；最终固定纯幂振幅由[方向 6](../../critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)负责。对扰动 $d\nu_{k,t}=e^{tF}d\nu_k/\nu_k(e^{tF})$，定义响应
 
 $$
 \mathcal L_{k,F}(f)
@@ -79,9 +79,9 @@ $$
 
 ## 止损判据与连接
 
-若横向范数随尺度增长、候选临界空间持续膨胀，或只得到 $\rho_k\uparrow1$ 而无可积控制，应回到[方向 3](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/03-constructive-rg.md)检查有效相互作用。若加入高斯观察噪声才有收缩，必须证明噪声消失时仍可控制或有一致去噪论证；固定噪声制造的收缩不足以识别原场。若两点函数已经一致而高阶生成泛函仍不收缩，应保留该分歧，不宣称全律唯一。
+若横向范数随尺度增长、候选临界空间持续膨胀，或只得到 $\rho_k\uparrow1$ 而无可积控制，应回到[方向 5](../../critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md)检查有效相互作用。若加入高斯观察噪声才有收缩，必须证明噪声消失时仍可控制或有一致去噪论证；固定噪声制造的收缩不足以识别原场。若两点函数已经一致而高阶生成泛函仍不收缩，应保留该分歧，不宣称全律唯一。
 
-[方向 1](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/01-random-current.md)与[方向 2](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/02-pressure-screening.md)提供非退化和非高斯幅度；方向 4 固定尺度与振幅；[方向 8](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/08-certified-bootstrap.md)可辅助验证有限尺度响应界；[方向 7](https://github.com/ACACIA0047/ising-model-cache/blob/fd62b48907fbcbc72783b9afb44e9f99c03d83a7/sidecar/07-stress-ward.md)补足完整共形性。本方向没有独立解决整条联合命题。
+[方向 3](../../critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md)与[方向 4](../../critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md)提供非退化和非高斯幅度；方向 6 固定尺度与振幅；[方向 10](../../critical-3d-ising-conformal-limit-phase-2-session-10/input/direction.md)可辅助验证有限尺度响应界；[方向 9](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/direction.md)补足完整共形性。本方向没有独立解决整条联合命题。
 
 ## 下次会话入口
 

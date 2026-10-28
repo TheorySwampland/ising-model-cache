@@ -8,7 +8,7 @@
 
 ### 研究问题
 
-Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](input/problem.md)。本单元基于 `ising-model` 仓库既有 unit 的成果继续推进，以[方向 4：标度刚性与固定纯幂归一化](input/direction.md)为主攻方向；输入的来源与读取方式见 [input/README.md](input/README.md)。
+Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](input/problem.md)。本单元基于 `ising-model` 仓库既有 unit 的成果继续推进，以[方向 6：标度刚性与固定纯幂归一化](input/direction.md)为主攻方向；输入的来源与读取方式见 [input/README.md](input/README.md)。
 
 ### 研究目标
 
@@ -20,16 +20,16 @@ Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](
 
 | Unit | 主攻方向 |
 | --- | --- |
-| `critical-3d-ising-conformal-limit-phase-2-session-1` | 未指定 |
-| `critical-3d-ising-conformal-limit-phase-2-session-2` | 未指定 |
-| `critical-3d-ising-conformal-limit-phase-2-session-3` | 方向 1：原始随机电流的宏观相互作用与非高斯下界 |
-| `critical-3d-ising-conformal-limit-phase-2-session-4` | 方向 2：磁压、有限尺度与 FK 边界屏蔽 |
-| `critical-3d-ising-conformal-limit-phase-2-session-5` | 方向 3：精确粗粒化的构造性重整化群 |
-| `critical-3d-ising-conformal-limit-phase-2-session-6`（本 unit） | 方向 4：标度刚性与固定纯幂归一化 |
-| `critical-3d-ising-conformal-limit-phase-2-session-7` | 方向 5：临界 Φ⁴₃ 的红外构造与硬自旋普适性桥梁 |
-| `critical-3d-ising-conformal-limit-phase-2-session-8` | 方向 6：可观测量重整化与全律唯一性 |
-| `critical-3d-ising-conformal-limit-phase-2-session-9` | 方向 7：格点应力张量、局域 Ward 恒等式与共形提升 |
-| `critical-3d-ising-conformal-limit-phase-2-session-10` | 方向 8：可认证格点 Bootstrap 与有限尺度归纳 |
+| `critical-3d-ising-conformal-limit-phase-2-session-1` | 方向 1：待定 |
+| `critical-3d-ising-conformal-limit-phase-2-session-2` | 方向 2：待定 |
+| `critical-3d-ising-conformal-limit-phase-2-session-3` | 方向 3：原始随机电流的宏观相互作用与非高斯下界 |
+| `critical-3d-ising-conformal-limit-phase-2-session-4` | 方向 4：磁压、有限尺度与 FK 边界屏蔽 |
+| `critical-3d-ising-conformal-limit-phase-2-session-5` | 方向 5：精确粗粒化的构造性重整化群 |
+| `critical-3d-ising-conformal-limit-phase-2-session-6`（本 unit） | 方向 6：标度刚性与固定纯幂归一化 |
+| `critical-3d-ising-conformal-limit-phase-2-session-7` | 方向 7：临界 Φ⁴₃ 的红外构造与硬自旋普适性桥梁 |
+| `critical-3d-ising-conformal-limit-phase-2-session-8` | 方向 8：可观测量重整化与全律唯一性 |
+| `critical-3d-ising-conformal-limit-phase-2-session-9` | 方向 9：格点应力张量、局域 Ward 恒等式与共形提升 |
+| `critical-3d-ising-conformal-limit-phase-2-session-10` | 方向 10：可认证格点 Bootstrap 与有限尺度归纳 |
 
 ### 资源权限
 
