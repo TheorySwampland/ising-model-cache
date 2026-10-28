@@ -2,7 +2,7 @@
 
 日期：2026-10-28（America/Los_Angeles）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第十二批完整研究稿。本批跨过此前孤立点记录的条件局部性障碍：对每个固定间距，周期性删点严格提高隐藏图的临界逆温度；原临界温度下的隐藏核因而对所有记录都有指数局部性，而实际保留点边缘律仍有发散 susceptibility。由此得到可以真正扩大删除集的嵌套消元、绝对可和局部有效作用和完整实强度的局部非线性 predictor。直接对物理 score 推导的 Fisher 缺陷比较另支付了实际 retained magnetic experiment 的整条实轴响应。一个与测试函数无关、仅支持在保留点的局部随机场在固定加权负 Sobolev 范数中逼近原场；紧性一旦成立，全部 Schwartz 混合矩同步转移。这些结果保持原纯幂归一化，采用充分缓慢增大的稀疏间距；尚未给出强局部 core 的跨尺度稳定、宏观非高斯正下界、固定振幅或完整 Möbius 协变。
+**原题仍开放。** 本单元已完成第十三批完整研究稿。隐藏图的定性质量现提升为 \(c m^3\le\chi_m\le C e^{Cm}\)，并得到非零温度余量和显式 \(m(R)=\Theta(\log R)\) 局部稀疏化。实际保留点律在增长局部窗口内趋于独立，但至少半单位条件影响必须留在 \(c m^{3/2}\) 以外；原线性点采样的误差阶也获得匹配下界，其局部高斯极限被识别为采样噪声。新的 overlap 密度展开直接支付真实 Gaussian-overlap 后验的全强度偶响应，同时证明近独立观察的原信号必然衰减。逐记录的有界差分集中和二阶重心配置把单一局部点场扩展至任意固定的有界局部复合观测族、候选维数低于 \(3/2\)；固定间距的连通隐藏图另有独立条件白噪声极限，磁场与热扰动实验也得到真实 Fisher 损失控制。这些作者层面结果均未给出原场紧性、宏观非高斯正下界、固定振幅或完整 Möbius 协变。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -29,6 +29,8 @@
 发布准备时 main 前进到并行提交 c394e0d3b62d4cf01af7377e8dff2867598377a1。团队完整读取其四份 Bałaban 新稿，明确署名其中与 EA 局部 exterior-action/pressure/law 替换重合的结论，保留自己的 intrinsic parity 与 matched-source 增量。其消去 intersecting separator network 的 massive 几何与本批的普通 separator/孤立点 record 不同，没有相互移植条件 covariance 界。发布在新的 main 树上进行，并保留并行单元的全部内容。
 
 第十一批发布为 c57b8aa9f61e0632805d176b9c71d14f48c480ec。第十二批从该 main 继续，完整重读远端入口和根指南，组织三个子智能体分别探索 exterior 集体响应、实际 retained response 和 nonradial/尺度机制。新的周期删点质量隙路线由团队讨论提出，root 返回 Aizenman–Grimmett 的局部 current 比较原文、公开 quasi-transitive sharpness 及 DSS 的任意实场范围，补出周期边族的求和和正耦合温度路径；其他路线随即接入真正局部作用、物理 score 和统一稀疏随机场。研究中 main 前进到 fd62b48907fbcbc72783b9afb44e9f99c03d83a7，新增九份非权威 sidecar 路线文档。相关入口及构造 RG、可观测 RG、归一化方向只读接入，未作为新的数学定理；发布保留其全部内容。没有组织独立复核轮次。
+
+第十二批发布为 `0ef13b7c3419f74fa6b3cfbb9fa748ffe1b8fa8f`。第十三批从该远端 main 接续，完整重读入口、根指南和两份输入文档，组织三条子路线推进定量隐藏质量、实际 overlap 偶响应和局部核心/尺度机制；root 发展局部复合场及热扰动。增长核心的行列式界、临界边界负载和观测分母在团队间交叉接合，形成同一原模型下的约束与可行范围。期间 main 前进到 `9445dbf4a3770ca71967905a4138dee24d1b91f6`，新增 session-2 的 Bałaban 批次；只读读取其入口表、相关新稿部分及既有 association-clustering、checkerboard-noise 完整原稿，区分重合机制与本批增量。发布保留全部并行内容，未组织独立数学复核或数值例子。
 
 ## 已完成的有限模型结果
 
@@ -2365,16 +2367,210 @@ root 完整读取四份新稿。PM 的局部 current 重接来自公开 AG 原�
 
 并行 sidecar 文档只提供路线建议。本批的周期 point complement 与旧 BIL/BM 的固定 separator network 不同；新的终端局部描述仍未证明 sidecar 所列的强 core 一致闭合或不同临界 retained laws 之间的收缩。发布前仅对新文件和状态做机械完整性及路径核对，没有数值拟合、未变化内容的重复复核或独立数学审查。四稿仍为作者层面的探索结果。
 
+## 第十三批：定量质量、增长局部核心与真实 overlap 响应
+
+### 隐藏质量的双侧规模与显式稀疏化
+
+完整推导：[interface-boundary-05.md](../work/interface-boundary-05.md)，HP1–HP42。此前 PM6 的局部热导数比较现在只在一个固定距离使用，再沿 \(O(m)\) 个相邻键链接。周期分配的重数为 \(O(m^3)\)，因此可明确取
+\[
+\kappa_m\le C e^{Cm},\qquad
+\varepsilon_m=\frac{\beta_c}{8(\kappa_m+1)}\ge c e^{-Cm}.
+\]
+原有限盒 plus 磁化的温度路径给出隐藏图在 \(\beta_c+\varepsilon_m\) 的 plus 磁化不超过完整齐次格图在 \(\beta_c-\varepsilon_m\) 的相同量。Aizenman–Fernández 1986 Appendix A 的公开 spherical bound 在齐次三维模型上给 \(\chi(\beta_c-\varepsilon)\le C\varepsilon^{-2}\)。有限 susceptibility 的 Simon–Lieb shell 收缩、非负边界场插值及 DLR 随后支付隐藏图的双点函数。没有新增未证明的任意磁场 current 重接或双点热导数比较。
+
+增大一次固定常数后，同一预算 \(E_m=K e^{Km}\) 满足
+\[
+\varepsilon_m\ge E_m^{-1},\qquad
+\sup_{\beta\le\beta_c+\varepsilon_m}\chi_m(\beta)\le E_m,
+\qquad
+\sup_{x,\beta}\sum_{|y-x|\ge r}G_{m,\beta}(x,y)
+\le E_m e^{-r/E_m}.
+\]
+通过 GKS 和 DSS，这也覆盖隐藏图上任意空间变化的铁磁耦合 \(0\le k_e\le\beta_c+\varepsilon_m\)、任意实外场和每个记录。
+
+反方向的真实临界约束更强。对每个有限原格点集合，Simon–Lieb 加亚临界 susceptibility 发散给临界出边负载至少 1。取隐藏图与大盒的交集，隐藏指数尾使外盒负载消失，得到
+\[
+\beta_c\sum_{q\in Q_m}\sum_{a\sim0}G_m(x,q+a)\ge1
+\quad(x\in H_m).
+\]
+在一周期内求和并交换平移，恰好成为
+\[
+\beta_c\sum_{a\sim0}\sum_{y\in H_m}G_m(a,y)\ge m^3-1.
+\]
+六个孔邻点由立方对称性等价。因此
+\[
+\boxed{\frac{m^3-1}{6\beta_c}\le\chi_m\le K e^{Km}.}
+\]
+原实空间红外界还给孔邻点半径 \(r\) 内的 susceptibility 至多 \(C(1+r)^2\)，所以其二阶矩相关半径至少 \(c m^{3/2}\)。这是零场隐藏图的下界，没有被赋给每个记录下的实际截断 covariance。
+
+选择小固定 \(\theta>0\)，取不超过 \(\theta\log(2+R)\) 的最大 dyadic 整数作为 \(m(R)\)，可使
+\[
+m(R)=\Theta(\log R),\quad E_{m(R)}\le R^\eta,
+\quad r(R)=O(R^\eta\log R)=o(R),
+\qquad 0<\eta<7/12.
+\]
+局部截断尾可取 \(O(R^{-6})\)，实际有限窗口作用误差为 \(O(R^{-3})\)。PM/QL 的整实轴压力、RF 的真实 Fisher 缺陷及 SF 的单一局部场传递均获得显式速率；例如非线性相对误差的主预算为
+\[
+C\frac{R^{\eta-7/12}\log(2+R)}{g_R}\longrightarrow0,
+\qquad g_R=\inf_c R^{3/4}\log(2+R)B_{R,c}\to\infty.
+\]
+这里保留原 Binder 输入的来源地位。新结论是明确的对数间距和热邻域，不是多项式间距的局部性定理。
+
+### 局部核心趋于独立，临界影响却必须远移
+
+同一 HP 原稿对实际保留律的 every-record conditional odds 推导
+\[
+c_{pq}^{(m)}\le\beta_c^2
+\sum_{x\sim p,y\sim q}G_m(x,y),
+\qquad
+\sum_{0<|q-p|\le mL}c_{pq}^{(m)}\le C(L+1)^2/m.
+\]
+完整行和若小于 1，Dobrushin disagreement resolvent 会给有限保留 susceptibility，与 PM33 冲突。因此完整行和至少 1，且至少半单位影响位于 \(c m^{3/2}\) 之外。固定粗尺度范围内的全部影响趋零，并不能把远处部分当作微扰余项。
+
+完整实际概率律的更强局部结论见 [symmetry-12.md](../work/symmetry-12.md)，WP1–WP35。对任何有限自旋集合，令 \(A\) 为去掉对角的原相关矩阵。Walsh 正交和普通 Wick 上界把 marginal 的 chi-square 转成两套 perfect matching 的正和；两套 matching 的并是双边或偶环。把不相交偶环和嵌入允许重访的闭路指数和，得到
+\[
+\boxed{
+1+\chi^2(\nu\Vert\pi)
+\le\det(I-A^2)^{-1/2}
+\le\exp\!\left\{\frac{\|A\|_F^2}{2(1-\|A\|_{\rm op}^2)}\right\},
+\quad\|A\|_{\rm op}<1.
+}
+\]
+\(\pi\) 为同一有限自旋集合的独立公平分布。没有把去对角矩阵当作 Gaussian covariance。
+
+对 \(Q_m\) 中粗半径 \(L\) 的窗口，原红外界支付
+\[
+\|A\|_{\rm op}\le C(L+1)^2/m,\qquad
+\|A\|_F^2\le C(L+1)^4/m^2.
+\]
+所以 \(L=o(\sqrt m)\) 时，整个增长窗口的实际 law 有
+\[
+\chi^2,\ D=O((L+1)^4/m^2),\qquad
+\mathrm{TV}=O((L+1)^2/m)\longrightarrow0.
+\]
+这是无条件实际窗口律；并非任意外部记录下的 product 近似。
+
+同稿还补出原线性点压缩的匹配下界。反向条件于全部隐藏 spins 后，保留点彼此不相邻，故条件独立且每点条件方差至少 \(\operatorname{sech}^2(6\beta_c)\)。它与旧 SP19 的 flow 上界配合，给非零正紧支撑平滑 profile、\(R/m\to\infty\) 下
+\[
+\|X_R-Z^{\rm pt}_{R,m}\|_p
+\asymp b_Rm^{3/2}R^{3/2},\qquad 0<p<\infty.
+\]
+cell 平均版及 literal raw point 版均已支付。Paley–Zygmund 还给实际概率下界，因此误差趋零当且仅当
+\[
+m^3R^{2\Delta-3}\to0.
+\]
+在 product 区 \(R=mL\)、\(L=o(\sqrt m)\) 内，以 \(s_R=b_Rm^{3/2}R^{3/2}\) 归一化，有完整联合极限
+\[
+(X_R/s_R,Z^{\rm pt}_{R,m}/s_R,(X_R-Z^{\rm pt}_{R,m})/s_R)
+\Rightarrow(0,N,-N),
+\quad N\sim N(0,\int f^2),
+\]
+并有全部固定混合矩收敛。原候选 \(\Delta>1/2\) 下 \(s_R\to\infty\)。这明确识别了局部核心的 Gaussian 为采样噪声，没有据此把原临界场 Gaussian 化。
+
+### 真实 Gaussian-overlap 的全强度偶响应与集体模必要条件
+
+完整推导：[retained-response-12.md](../work/retained-response-12.md)，WO1–WO38。对有限观察集 \(I\)，记
+\[
+\mu_S=E\sigma_S,\qquad
+\delta_z=\sum_{\varnothing\ne S\subset I}z^{|S|}\mu_S^2.
+\]
+独立原 replicas 的 overlap \(q_i=\sigma_i\tau_i\) 把 Walsh 系数平方，故
+\[
+\left|\frac{d\mathcal L(q)}{d\pi}-1\right|\le\delta_1.
+\]
+对原 Gaussian observation \(Y_i=\sqrt t\,u_iq_i+Z_i\)，令 \(P_*\) 为独立公平输入通过同一通道后的参考输出；在该参考下 \(r_i=\tanh(\sqrt t\,u_iY_i)\) 独立、对称，且 \(E_*r_i^2\le\min(tu_i^2,1)\)。实际输出分母精确为
+\[
+D(Y)=\sum_S\mu_S^2r_S(Y),\qquad 1-\delta_1\le D\le1+\delta_1.
+\]
+原源可以遍及整个格点模型。取 \(X=\sum w_x\sigma_x\)、\(w\ge0\)、\(C=EX^2\)、\(g_i=EX\sigma_i\)，真正 posterior 的偶响应满足
+\[
+m_t-1=\frac1D\sum_{S\ne\varnothing}
+\frac{\operatorname{Cov}(X^2,\sigma_S)}C\,\mu_S r_S.
+\]
+旧 CC15 支付源分子，参考输出的 Walsh 正交保留真实分母后给出
+\[
+\boxed{
+\operatorname{Var}(m_t)
+\le\frac{16\delta_1}{1-\delta_1}t^2A\quad(0\le t\le1/2),
+\qquad
+\operatorname{Var}(m_t)
+\le\frac{8\delta_2}{1-\delta_1}t^2A\quad(t\ge0),
+}
+\]
+其中 \(A=C^{-2}\sum_i u_i^2g_i^4\) 保持原定义。WP 行列式估计作用于两倍的去对角相关矩阵后，支付实际 cubic sparse window 的 \(\delta_1+\delta_2=O((L+1)^4/m^2)\)。在原 allocation operator 条件及 \(\delta_1\le1/25\) 下，已采用的 odd 下界与新 even 上界给
+\[
+\frac{-\kappa_4(X)}{2C^2}\ge A/6.
+\]
+这关闭了该实际增长观察类中的源依赖偶响应；没有把 overlap posterior 当成 pair Ising，也没有换成 RF 的磁场实验。
+
+但其宏观范围有严格上限。原 covariance 的 Schur complement 给
+\[
+A\le\|G_I\|_{\rm op}\max_i\frac{(EX\sigma_i)^2}{EX^2}.
+\]
+完整 Poisson 源的既有 envelope 和原红外界使最后单点量为 \(O(R^{-1})\)。因此近独立核心的 \(A\to0\)，而正的宏观信号至少要求 \(\|G_I\|_{\rm op}\gtrsim R\)。下一步必须容纳真正增长的 collective spin mode，同时继续控制实际归一化 posterior。
+
+### 局部复合场、条件白噪声与热扰动
+
+完整推导：[normalization-11.md](../work/normalization-11.md)，LC1–LC38。首先重用 association 的四个单调函数论证，得到任意局部 \(F,G\) 的 covariance 由其坐标振幅及 spin covariance 控制。这个基本机制明确归属 session-2 AC6。随后对 massive hidden pair model 依次暴露 spins，使用单调 coupling、DSS 及条件 Hoeffding，付出真正的逐记录非线性集中：
+\[
+E[e^{t(F-E[F\mid Q_m])}\mid\eta]
+\le\exp\!\left\{\frac{t^2K_m^2}2\sum_i\ell_i(F)^2\right\},
+\qquad K_m=1+6\beta_c\chi_m.
+\]
+这不要求 nonlinear tilt 后仍有 pair-Ising covariance 序。
+
+对任意固定有限族有界局部观测 \(\tau_x^\alpha\)，包括 bond energy 和各向异性键组合，保持 \(b_R^\alpha=c_\alpha R^{\Delta_\alpha-3}\)、\(0\le\Delta_\alpha<3/2\)。在 \(q>7/2,\rho>3\) 的固定加权负 Sobolev 空间中，条件 residual 的整个范数有指数集中，trace proxy 为
+\[
+d_{R,m}\le C K_m^2\sum_\alpha R^{2\Delta_\alpha-3}.
+\]
+为了覆盖 \(\Delta_\alpha\ge1\)，新场使用正 tensor-product tent 权重 \(\lambda_z(x)\)，满足 \(\sum_z\lambda_z(x)=1\)、\(\sum_z\lambda_z(x)z=x\)，把局部条件均值分配到八个保留角点。其单一、与测试函数无关的场为
+\[
+\Psi_R^\alpha=b_R^\alpha\sum_{z\in Q_m}
+\left(\sum_x\lambda_z(x)k_x^{\alpha,[r]}\right)\delta_{z/R}.
+\]
+一阶位移取消后，全部误差为
+\[
+\|\Phi_R-\Psi_R\|_{L^p(H_{q,\rho})}
+\le C_p\left[
+K_m\Bigl(\sum_\alpha R^{2\Delta_\alpha-3}\Bigr)^{1/2}
++\sum_\alpha R^{\Delta_\alpha}\epsilon_m(r)
++m^2\sum_\alpha R^{\Delta_\alpha-2}\right].
+\]
+取较小常数的对数间距使 \(E_m\le R^\eta\)、\(\eta<3/2-\max\Delta_\alpha\)，三项同时趋零。该结论不选出能量维数，不自行证明复合场紧性或其原高阶矩有界。
+
+在固定间距、体积平方根归一化 \(R^{-3/2}\) 下，隐藏 residual 则有一个非零的局部 Gaussian sector。任意阶条件 cumulant 通过隐藏指数关联和 minimum-spanning-tree 切分得到绝对可和直径界；二阶项由实际 record 的遍历平均收敛到确定矩阵 \(\Gamma_m\)，三阶以上统一消失。因此 residual 场条件收敛到协方差 \(\Gamma_m\delta(x-y)\) 的向量白噪声，与任意有界、允许随 \(R\) 变化的 record observable 渐近独立。spin 分量满足
+\[
+\Gamma_m^{\sigma\sigma}\ge(1-m^{-3})\operatorname{sech}^2(6\beta_c)>0.
+\]
+既有 checkerboard-noise 的条件独立白噪声机制已明确署名；本批增量是连通有相互作用的 massive hidden graph、任意固定局部复合族及场级表述。未把这份 ultraviolet Gaussian 噪声识别成未知临界场。
+
+最后，HP 给出的热邻域允许真实联合磁场/键能实验。对
+\(F_i=\sum_x v_{i,x}\sigma_x+\sum_e a_{i,e}\sigma_e\)，在所有实际键耦合保持 \([0,\beta_c+\varepsilon_m]\) 的凸参数域内，有
+\[
+0\preceq\mathcal I_F(\theta)-\mathcal I_Q(\theta)
+\preceq7\chi_m^+\|A_v+2A_e\|_{\rm op}I.
+\]
+这里 \(A_v,A_e\) 是两类系数的 Gram 矩阵。两端 entropy 和一个与参数无关的局部 decoder 同时受控。任意局部非线性 source 的全参数 entropy 定理另由基点集中和 convexity 支付；只有上述实际铁磁 pair 区间才被赋予全参数 Fisher 结论。
+
+### 来源衔接与本批边界
+
+四份新稿完整读取后统一接入。HP 返回 Aizenman–Fernández 的三维适用范围及 Duminil-Copin–Tassion 的 restricted-free edge-boundary Simon–Lieb 原文；WP 明确使用普通 Wick 上界；WO 保留冻结 GA 原稿的实际 posterior 与 operator 条件；LC 的 association 和 checkerboard 先例逐一标明。没有导入已撤回的 CJN 高阶单调性，也没有新增未核对的 diluted-graph 红外乘子。
+
+并行 `9445dbf4` 的 session-2 Bałaban 原稿独立获得与 PM/QL 重合的定性周期质量与完整有限消元，并已对 PM/QL 署名；其 period-independent susceptibility 排除是定性的。本批的显式指数上界、体积下界、影响远移、增长核心 product law、真实 overlap 偶响应和复合场扩展均保留各自增量。相关文件仅只读衔接，发布保留全部并行内容。
+
+本批首次控制的 overlap 观察类仍不能产生宏观信号，固定粗尺度的微弱核心也不能承载被迫远移的临界影响。原目标所需的非高斯正 floor、固定指数与振幅、全实格距唯一极限及完整 Möbius/SCT 条件保持开放。新稿仍属作者层面的探索推导，仅做一次新内容机械完整性及发布路径核对。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第十二批后的优先点：
+第十三批后的优先点：
 
-* **实际临界点律的强 core 与跨尺度稳定。** 固定间距的隐藏质量、逐记录局部核、指数直径可和作用和真正扩大隐藏集的嵌套消元已经支付。新的障碍是这些实际 retained laws 在重标度后的强局部相互作用：需要可追踪的跨尺度范数、稳定的临界轨道或不同临界边缘律间的横向收缩。逐个终端图的定性质量不能提供统一的 coarse-lattice 质量，慢对角也没有提供新的多项式稀疏窗口。
-* **同一局部点场的宏观非零预算与紧性。** PM/QL 已保留局部 nonlinear predictor 的完整压力，RF 已直接保留真实物理 score 的全轴 Fisher 缺陷，SF 已给单一、与测试函数无关的局部稀疏随机场。下一项应控制该实际临界对象的集体响应，取得宏观非高斯正 floor 或原纯幂场的紧性；再次压小已支付的 hidden residual 不能完成这些目标。全部 Schwartz 混合矩在紧序列上的转移已支付，但紧性及矩极限的存在本身仍开放。
+* **承载增长距离响应的集体变量与跨尺度稳定。** 现在已有显式对数间距、热邻域、\(c m^3\le\chi_m\le C e^{Cm}\) 和 \(m^{3/2}\) 的强制隐藏尺度。raw point 的固定粗范围影响趋零，增长小核心的实际 law 趋于独立，但完整临界影响不可丢弃。下一项需要保留增长距离响应的变量、可追踪的跨尺度范数或横向收缩；把局部 product 近似迭代成原场极限已被 sharp sampling 成本排除。隐藏质量的多项式上界仍未知，若能取得，将扩大显式局部稀疏窗口。
+* **含真实集体模的 overlap 偶响应。** WO 已在原 cubic weak-core 类中支付全强度、原信号 \(A\) 依赖的 even-response，且保留实际 posterior 分母。但该类的 \(A=O(R^{-1})\)，不足以给宏观缺陷。对完整 Poisson 源，正信号至少要求 \(\|G_I\|_{\rm op}\gtrsim R\)。下一项应对这样的增长协方差模控制归一化 posterior，或找到不消耗 weak-core 信号的实际集体下界。
+* **同一局部点场的宏观非零预算与紧性。** PM/QL/RF 的整实轴传递已可在显式尺度实施；LC 另把低于 \(3/2\) 维数的任意固定局部复合族接到同一个点记录，并区分了消失 residual 与固定间距的白噪声 sector。下一项应控制保留下来的实际临界集体律，取得宏观非高斯正 floor 或原纯幂场紧性。再次精化已经消失的局部噪声不能完成这些目标。spin 的全部 Schwartz 混合矩在紧序列上的转移已支付；一般复合场仍须另外取得原矩界及极限。
 * **同一实际 exterior law 的集体响应。** intrinsic 项现已支付为 \(O(P(h)/L)\)，even boundary action 与 odd source 均可在 \(O(\log(1/h))\) 范围截断，以 \(O(h^2/L)\) 误差表示整个 cutting pressure。下一步需控制 EA23 的同底层 law 压力差或其实际 collective covariance。局部 force 可和与零场 \(A\log\ell\) Fisher budget 均未支付该量，matching cross-side interaction 在固定深度还具有正下界。
 * **临界半边界的 even 反馈。** HB20–21 的 \(q_h\)、\(b_H(h)\) 混合条件仍开放。新边界作用保留了这项实际 interaction，没有把条件 film 的高温性赋给完整半空间。公共 odd 模式估计依然不等同于 even 磁化模控制。
 * **实际四点 shape 与 nonradial source。** SH 现控制 simplex faces、全部实尺度 dispersion 上尾及 record-scale 下尾，但没有控制 shape 与 radius 的共同 law。TR33 的实际累计张量纯幂增长仍开放；单靠任意多个 common-center radial amplitudes 即使全已收敛，也不能在列明 positivity class 内强迫 homogeneous tensor tangent。下一项需原 nonradial mixed-source/角模响应，或额外实际 DLR/current 恒等式。
@@ -2399,7 +2595,7 @@ root 完整读取四份新稿。PM 的局部 current 重接来自公开 AG 原�
 前批中仍有效的具体缺口如下：
 
 
-* Retained response：在原临界 grid regime，discarded even-source contribution 已有全观察强度的小预算。Gaussian overlap 实验中，同一实际输出 law 下 retained 非线性 predictor 的 even response 仍需达到 (RB31) 对信号量 \(A\) 的依赖，并仍需正 \(A\) floor。RF 的实际磁场 score 和全轴 Fisher 结论不替代这个 posterior 二阶 Hessian 预算。再次估计已小的 conditional variance 不能支付该 surviving predictor。
+* Retained response：在原临界 grid regime，discarded even-source contribution 已有全观察强度的小预算。WO 现直接关闭原 cubic weak-core Gaussian-overlap 的源依赖 even response，但一般强集体观察仍需 (RB31) 所要求的 \(A\) 依赖，并仍需正 \(A\) floor。RF/LC 的磁场或热 pair 实验 Fisher 结论不替代一般 overlap posterior 二阶 Hessian 预算。再次估计已小的 conditional variance 不能支付其 surviving collective response。
 * Signed Hessian：正实场已有完整 signed 矩阵单调性，实际 tetrahedral quartet 的 quartet-supported 方向已有全阶结果。四个基源站点而 signed 方向遍及一般 exterior 时的 parity 项仍未控制；一般宏观源的全阶 alternating Hessian 仍开放。
 * 归一化：优先估计真实 \(\Pi_{a,t}\) 中 \(\eta_a-\Delta/(s\vartheta_a)\) 的一侧符号或尺度尾积分，或者四阶 \(\eta_0-\Delta/(3s)\)。它们已通过精确原尺度方程与幅度连接，当前正性只给区间。仍未选出指数、固定振幅或唯一尺度 law。
 * 共形：在真实 integrated-deficit measure 中控制 \(\nu_t(Q)\)，并在有限 mesh 保留其第一矩所代表的尺度漂移。局部第二梯度检验即使关闭，完整高阶 spherical Ward 层次仍需证明。现有矩阵界没有把角向矩强制成圆球矩。
@@ -2428,7 +2624,9 @@ root 完整读取四份新稿。PM 的局部 current 重接来自公开 AG 原�
 
 第十一批进一步区分了几类可替代与不可替代的预算。原 fourth-root Lee–Yang 分母配合全实轴误差才支付完整强度，不能只从第四 cumulant 一项进行外推。Sparse source 的 reverse-KL 通过精确投影恒等式确实能控制真正 predictor 的整个压力，但没有顺带给出 forward entropy 或每个 record 的小条件方差；当时点记录的 backward kernel 局部性仍未支付。原 exterior action 的指数局部性不能去掉其非零 cross-side interaction，也不能替代 actual bulk-mediated response。最后，SH 的 finite-scale \(Y=0\) 原子仍须正则化；radial-blind tensor 仅是限定性质类的反例，不是原 Ising 模型的严格否定。
 
-第十二批用不同的实际几何输入关闭了上述点核局部性缺口，但保留三项边界。第一，隐藏图质量与实际保留律的临界性同时存在；PM33 明确证明保留点 susceptibility 仍发散，局部有效作用不能被改写成弱相互作用或整体混合。第二，物理 record score 随源强度改变，RF 的 Fisher 证明使用它的真实条件 cumulant，不能从局部 predictor 的压力比较求导得出。第三，SF 的整个场逼近和紧序列上的混合矩转移不产生紧性、固定振幅或共形恒等式。半空间 Dirichlet 支配、Gaussian overlap 的 RB31、矩阵 posterior 的各向异性衰减以及存在依赖缺口的 CJN 全阶捷径均未被用作已证前提。固定间距质量常数没有已知统一增长率；终端消元的闭合仍需另付强 core 的尺度稳定。
+第十二批用不同的实际几何输入关闭了上述点核局部性缺口，但保留三项边界。第一，隐藏图质量与实际保留律的临界性同时存在；PM33 明确证明保留点 susceptibility 仍发散，局部有效作用不能被改写成弱相互作用或整体混合。第二，物理 record score 随源强度改变，RF 的 Fisher 证明使用它的真实条件 cumulant，不能从局部 predictor 的压力比较求导得出。第三，SF 的整个场逼近和紧序列上的混合矩转移不产生紧性、固定振幅或共形恒等式。半空间 Dirichlet 支配、Gaussian overlap 的 RB31、矩阵 posterior 的各向异性衰减以及存在依赖缺口的 CJN 全阶捷径均未被用作已证前提。当时固定间距质量常数只有定性有限性；终端消元的闭合仍需另付强 core 的尺度稳定。
+
+第十三批没有把定量上界改称尺度稳定。HP 的孔邻点零场 susceptibility 下界不适用于每个强边界记录；其二阶矩半径也没有被等同于最优指数质量长度。WP 的 product 近似只针对实际无条件有限窗口，其高斯采样噪声在目标振幅下发散；sharp sampling 下界不排除真正非线性的局部条件预测器。WO 的全强度估计保留实际 posterior，却只在没有宏观集体信号的 weak-core 类内闭合。LC 的全参数 entropy 来自基点集中，不能因此推出一般 nonlinear tilt 的 Fisher ceiling；真实热 Fisher 只在已支付的铁磁耦合区间内使用。白噪声先例、association 原论证及并行定性质量重合均明确归属，没有把这些已有机制重新计作原始发现。
 
 接续时先完整重读 `ENTRY.md`，再读本状态文件及相关新稿，按实际需要回到固定 Phase 1 原文。不必重演已完成且未变化的检查。下一批优先推进上面列出的实际源/实际概率律估计，并保留自然批次之间新增的并行 unit 内容。
 
