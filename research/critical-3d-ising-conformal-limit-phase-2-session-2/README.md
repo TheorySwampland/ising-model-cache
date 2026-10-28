@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban separator mass](work/balaban-separator-mass.md) | A six-type exact path certificate makes the entire intersecting separator network uniformly massive at criticality, at every exterior record; the separator is eliminated and the cell interiors are retained |
+| [Bałaban local action](work/balaban-interface-locality.md) | Complete induced interaction, fixed-network iterative closure, and a strong finite-range block core with an exponentially small distant remainder; actual film exterior-law localization |
+| [Bałaban source composition](work/balaban-source-composition.md) | Exact joint source-jet semigroup, terminal-only reconstruction error, logarithmic-order endpoint accuracy, and a sharper sparse-network source corollary |
+| [Bałaban retained response](work/balaban-retained-action.md) | Cubic boundary-Hessian spectral budget and a common fixed-record strong-response subspace across arbitrarily many integration stages |
 | [Bałaban transfer](work/balaban-transfer.md) | Explain which constructive-RG ideas led to actual Ising estimates and which closures remain missing |
 | [Conditional fluctuation](work/conditional-fluctuation.md) | Exact dimer fiber, obstruction to uniform fiber mass, averaged fluctuation control, and mesoscopic replacement |
 | [Conditional locality](work/conditional-locality.md) | Exact Fourier-modulus formulation, nonlinear conditional predictor, and the limit of covariance-only bounds |

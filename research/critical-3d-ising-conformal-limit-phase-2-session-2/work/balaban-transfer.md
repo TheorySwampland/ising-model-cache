@@ -1,6 +1,6 @@
 # What the Bałaban route contributes to this Ising exploration
 
-Date: 2026-10-27. This is a synthesis of the new calculations in this unit, with explicit limits on the analogy. The exact critical nearest-neighbor Z^3 Ising proposition remains the target.
+Updated: 2026-10-28. This is a synthesis of the calculations in this unit, with explicit limits on the analogy. The exact critical nearest-neighbor Z^3 Ising proposition remains the target. Section 7 records the new uniformly massive separator integration and complete local-action result; the earlier dimer obstruction remains valid for its different block map.
 
 ## 1. The transferable proof architecture
 
@@ -16,7 +16,7 @@ For this unit the resulting concrete questions are:
 4. Does the effective measure produced by one step satisfy assumptions allowing the next step?
 5. Can a normalization be selected with tightness, nondegeneracy, a constant pure-power amplitude, and a unique limit?
 
-The calculations below pay parts of questions 1--3 and supply a new scalar interface for question 5. The repeated-step closure in question 4 is not obtained.
+The calculations in Sections 2--6 pay parts of questions 1--3 and supply a scalar interface for question 5. The new Section 7 proves a specified repeated-step closure inside a fixed massive original separator network, and an exact finite-range block core with an exponentially small distant remainder. Closure of that strong core under genuinely new coarse transformations in question 4 remains open.
 
 ## 2. An exact block calculation and a genuine worst-record obstruction
 
@@ -102,7 +102,7 @@ For an already supplied regular Ising-type hierarchy with the stated covariance/
 
 ## 6. Research decisions supported by this batch
 
-The next constructive step should target **spatial tightness and higher connected responses of averaged fibers**, followed by stability of the resulting effective class under a second integration. Uniform mass of every fiber cannot be the induction premise for this block map.
+An unresolved continuation of the dimer map is **spatial tightness and higher connected responses of averaged fibers**, followed by stability of the resulting effective class under a second integration. Uniform mass of every fiber cannot be the induction premise for that block map. The new primary constructive direction in Section 7 instead changes the eliminated geometry and obtains a uniform mass theorem before addressing the strong retained core.
 
 The pressure branch should target **same-scale nondegeneracy and boundary magnetization**, since
 
@@ -118,3 +118,55 @@ The follow-up [pressure-rotation-bridge.md](pressure-rotation-bridge.md) pays **
 The further [pressure-entropy-criterion.md](pressure-entropy-criterion.md) shows that bounded scalar block-sum boundary entropy would itself prevent collapse of pressure normalization. Combined with a two-sided pressure power, the same entropy premise gives non-Gaussian pure-power tangents with no separately assumed variance exponent. These scalar inputs are unproved; they make the next target more specific.
 
 The target theorem still additionally requires a unique nonzero pure-power limit, non-Gaussianity at that normalization, full OS including clustering, smooth separated moments, the normalized two-point function, and special conformal covariance. None is inferred merely from the existence of a block transformation or from a UV stability analogy.
+
+## 7. A massive hidden network and a complete local block density
+
+The 2026-10-28 continuation makes the Bałaban organizing principle more concrete. It eliminates the **separator network itself**,
+
+\[
+\Sigma_m=\{x:x_i\in m\mathbb Z\text{ for some }i\},\qquad m\ge3,
+\]
+
+and retains the complete spin configuration in each open cell. This differs from eliminating dimer fluctuations or the critical bulk interiors. The exact integer six-type nonbacktracking certificate in [balaban-separator-mass.md](balaban-separator-mass.md), combined with the already paid \(4\tanh\beta_c<1\) and the public Ding--Song--Sun theorem, proves
+
+\[
+\sup_x\sum_{y:d(x,y)\ge r}
+\operatorname{Cov}_{\Sigma_m,b}(\sigma_x,\sigma_y)
+\le105(2895/2956)^r,\qquad r\ge1,
+\tag{BT6}
+\]
+
+uniformly over finite subgraphs, all real fields, all weakened bonds and all exterior records. Its full covariance row is less than 104. Plane intersections are included; there is no exceptional-record exclusion.
+
+[Balaban local action](balaban-interface-locality.md) then uses the exact identity
+
+\[
+\log Z_A(b,J)
+=\sum_{x\in A}\log(2\cosh b_x)
+ +\sum_{e\subset A}J_e\int_0^1
+       \langle\sigma_{e_-}\sigma_{e_+}\rangle_{tJ,b}\,dt
+\tag{BT7}
+\]
+
+and a local-ball telescope to represent the **complete** induced interaction. The local potential has an exponentially weighted diameter norm bounded uniformly in volume and record. Exact integrations along arbitrary nested subsets of one fixed \(\Sigma_m\) stay in this represented class, without accumulating a scale-count factor: the cumulative hidden pair graph supplies the same estimate at each stage.
+
+Grouping the retained spins into entire cell configurations gives, for \(m\ge12\),
+
+\[
+H_{\rm eff,m}
+=H_{\rm core,m}+W_m+\mathrm{constant},\qquad
+\operatorname{range}_{\rm block}H_{\rm core,m}\le1,\qquad
+\|W_m\|_{a,\rm block}\le C m^3e^{-cm}.
+\tag{BT8}
+\]
+
+Every core interaction touches at most eight adjacent cells and may be strong. All induced many-spin terms are kept. The small remainder uses an exponential **diameter** norm, not a polymer-volume or Walsh-coefficient norm. This is the new quantitative density structure for the original model.
+
+Two complementary calculations make the iteration target sharper.
+
+* [Joint source composition](balaban-source-composition.md) works in the algebra of Taylor coefficients through degree \(N\). Formal exponential, conditional expectation and formal logarithm form an exact semigroup. All mixed coefficients at the terminal scale are exact, regardless of inserted intermediate scales. A degree-uniform remainder allows \(N(a)=O(\log(1/a))\) and reaches physical block side \(\ell=\eta a^{1/10}\) at pressure normalization with arbitrary prescribed power accuracy. On the new massive network, a conditional-mean source plus the exact sourced reconstruction kernel already has symmetric KL error \(O(a^3/m^2)\).
+* [Retained response](balaban-retained-action.md) proves \(\operatorname{tr}(H_m/m)^3\le C\) for the actual thick-block boundary Hessian. Its exact nested response pieces satisfy \(\sum_j\operatorname{tr}(Q_j/m)^3\le C\), so at most \(C\epsilon^{-3}\) strong modes occur across all stages at the common outer scale. One outer-record-dependent subspace controls their total response; a deterministic record-independent coarse subspace is not yet supplied.
+
+The thin-film specialization additionally replaces the **whole actual exterior marginal** on a fixed pressure-sized component by a finite-range positive density with total-variation error \(O(h^{10/9})\); the complete dyadic pressure replacement has the same relative error. Critical correlations of that finite-range density remain to be estimated.
+
+The next step is the evolution of the strong finite-range core in (BT8), together with the record dependence and nonlinear response of its retained modes. The fixed-network theorem must not be extended to an accumulating deleted union that approaches the full critical graph without a new mass estimate. Nor may the many-spin visible action be fed into a pair-Ising covariance theorem. The present batch pays actual conditional integration, full interaction locality and specified composition laws; it does not construct the critical fixed point or settle the full conformal limit.

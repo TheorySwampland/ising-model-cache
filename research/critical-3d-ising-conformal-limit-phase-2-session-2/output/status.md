@@ -1,8 +1,59 @@
 # Research status — Phase 2, session 2
 
-Updated: 2026-10-27 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
+Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-Continuation checkpoint: this batch starts from published main 6dac6b3e2dbe314e1fee6ca8ca0a2b71496d0434 and preserves the concurrent session-1 additions at 938e0e7dfd1dc2bce65dcb9296a7456289573e51. The uniform ordinary-fiber bound now gives local analytic source counterterms of every fixed order and a record-standardized scalar Gaussian innovation. Quadratic plane-offset averaging transfers the complete nonlinear source budget in both directions on an explicit window, retaining named signed-comparison and Binder-growth premises. Whole-interface summation pays full pressure-length layers along every child boundary, leaving a finite current integral with homogeneous bulk insertions. A direct public Fourier-square argument gives an odd-surface Gaussian bound; with the separately adopted PSD magnetic split, it pays a specified low-mode pressure contribution at the target scale. The weak-coupling constant mode, the higher tangential modes and the bulk-current survival bound remain unclosed. The necessary original-target range 1/2<Delta_sigma<3/4 is unchanged, and the complete proposition remains open.
+## Latest Bałaban continuation
+
+This continuation starts from main f3af2a10360d98855dff441eec50ba8e9c18fbc2 and concentrates on the Bałaban route as directed. The full original proposition remains open. The strongest new result is an actual complete block-density decomposition into a strong finite-range core and an exponentially small distant remainder, obtained by changing which geometric region is eliminated.
+
+| Result | Exact scope and source |
+|---|---|
+| Uniform mass of an intersecting separator network | Eliminate \(\Sigma_m=\{x:x_i\in m\mathbb Z\text{ for some }i\}\), \(m\ge3\), and retain the open-cell interiors. Every finite hidden subgraph, every signed real field and every exterior record have covariance row \(<104\) and radius-\(r\) row tail at most \(105(2895/2956)^r\). The six-type nonbacktracking supersolution and all integer constants are explicit: [BM1–BM20](../work/balaban-separator-mass.md). |
+| Complete local effective interaction | Coupling interpolation and local bond predictors give the whole induced log partition function as a sum of local many-spin potentials with a uniform exponential-diameter norm. A radius-\(r\) truncation has deterministic log-density error \(C|A|\rho^r\): [BIL9–BIL23](../work/balaban-interface-locality.md). |
+| A specified repeated-integration class | For arbitrary nested eliminated sets inside one fixed massive original network, recanonicalization through the cumulative hidden pair graph preserves the same complete interaction norm, with no stage-count loss: BIL24–BIL26. This is a fixed-network theorem, not unrestricted critical RG closure. |
+| Strong local block core and small distant remainder | With each entire open-cell spin configuration as one block variable and \(m\ge12\), the core has block range one and terms involving at most eight neighboring cells; the distant interaction satisfies \(\|W_m\|_{a,\mathrm{block}}\le Cm^3e^{-cm}\): BIL27–BIL32. The core may be strong; the norm is weighted by support diameter. |
+| Exact multivariate source composition | Taylor jets through degree \(N\) form an exact conditional exponential/logarithm semigroup. All mixed coefficients are exact at each level, with terminal-only finite-source and full-spin reconstruction error under any common terminal record weight: [BC9–BC22](../work/balaban-source-composition.md). |
+| Endpoint source accuracy and massive-network gain | A degree \(N(a)=O(\log(1/a))\) reaches \(\ell=\eta a^{1/10}\) at pressure normalization with arbitrary prescribed power accuracy. On the massive network, the conditional-mean source with the exact sourced kernel gives symmetric KL \(O(a^3/m^2)\), TV \(O(a^{3/2}/m)\): BC23–BC32. |
+| Finite total budget of strong boundary response modes | For the actual thick-block boundary Hessian, \(\operatorname{tr}(H_m/m)^3\le C\). Its exact positive nested response pieces satisfy \(\sum_j\operatorname{tr}(Q_j/m)^3\le C\), and their total number of eigenvalues above \(\epsilon m\) is at most \(C\epsilon^{-3}\), at the common outer scale: [BA1–BA21](../work/balaban-retained-action.md). |
+| Actual film exterior-law localization | The complete exterior marginal in a fixed pressure-sized cut component has a positive finite-range approximation with TV \(O(h^{10/9})\). The whole dyadic cut-pressure replacement has relative error \(O(h^{10/9})\), with no uniform-TV assertion on arbitrarily large dyadic components: BIL33–BIL40. |
+
+### New proof mechanism
+
+At a separator site, the number of coordinates lying on grid planes is one, two or three. The six possible oriented edge types admit the positive integer weights
+
+\[
+v=(461,661,411,611,739,579),\qquad
+Tv=4v-61\mathbf1,\qquad
+\max_\tau\frac{(Tv)_\tau}{v_\tau}=\frac{2895}{739}<4.
+\]
+
+The preceding session-1 critical-coupling estimate \(4\tanh\beta_c<1\), adopted with its existing rational Watson-integral certificate, therefore gives the uniform path ratio \(\rho=2895/2956\). Ordinary high-temperature path counting bounds the zero-field hidden graph; Ding--Song--Sun transfers this to all signed conditional fields. The new exact-arithmetic [separator certificate](../work/separator-mass-certificate.py) checks every allowed local continuation count and the rational covariance constants. It was run successfully with UV_CACHE_DIR=/tmp/ising-phase2-uv and uv run --offline --no-project python on that script.
+
+The resulting exact block density has the form
+
+\[
+H_{\mathrm{eff},m}=H_{\mathrm{core},m}+W_m+\mathrm{constant},
+\qquad
+\operatorname{range}_{\mathrm{block}}H_{\mathrm{core},m}\le1,
+\qquad
+\|W_m\|_{a,\mathrm{block}}\le Cm^3e^{-cm}.
+\]
+
+This controls all generated many-spin dependence. It does not assume a pair-only retained Hamiltonian. The eliminated network is different from the previous all-zero dimer fiber, so the new uniform mass theorem does not remove or contradict that older obstruction.
+
+### Current constructive priority and remaining limit
+
+The next central problem is to evolve the **strong finite-range core** while preserving a controlled distant remainder and a reusable set of coarse observables. The new boundary response result gives a finite strong-mode budget across all intermediate stages for each fixed outer record. It does not yet control how those modes change with the record, and its quadratic source approximation is only on a small real source ball.
+
+Keep the following boundaries explicit: the cell variable is the complete interior spin configuration; the potential norm is an exponential-diameter norm, not an exponential-volume polymer norm or the absolute sum of Walsh coefficients; a finite-range positive approximant is not proved to preserve FKG, Lee--Yang or reflection positivity; and the fixed-network composition theorem does not apply after the cumulative deleted set leaves that uniformly massive original graph. The source-jet theorem also keeps the represented microscopic linear source and the exact retained kernels. None of these upper estimates supplies the required critical nonlinear lower response.
+
+The pressure noncollapse, fixed nonzero pure-power amplitude, full-sequence uniqueness, and special conformal covariance obligations are unchanged. The strongest supported conclusion is the new exact integration and density structure, together with its response budgets, rather than a solution of the complete original target.
+
+### Continuation provenance
+
+The public covariance input is [Ding--Song--Sun, arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3), Corollary 1.3/(1.4), consulted at its arbitrary-real-field finite-pair-graph scope. The critical-coupling gap and film constants come from session 1 [interface-boundary-02.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md) at the starting main, read in full and adopted with its existing FSS/integer-certificate provenance. They were not independently re-audited. The six-type network estimate, complete potential construction, source semigroup, coarse remainder, cubic spectral allocation and cross-route consequences are derived in the four new manuscripts. The old frozen inputs, root guide and other unit remain unchanged.
+
+Previous continuation checkpoint (2026-10-27): that batch starts from published main 6dac6b3e2dbe314e1fee6ca8ca0a2b71496d0434 and preserves the concurrent session-1 additions at 938e0e7dfd1dc2bce65dcb9296a7456289573e51. The uniform ordinary-fiber bound gives local analytic source counterterms of every fixed order and a record-standardized scalar Gaussian innovation. Quadratic plane-offset averaging transfers the complete nonlinear source budget in both directions on an explicit window, retaining named signed-comparison and Binder-growth premises. Whole-interface summation pays full pressure-length layers along every child boundary, leaving a finite current integral with homogeneous bulk insertions. A direct public Fourier-square argument gives an odd-surface Gaussian bound; with the separately adopted PSD magnetic split, it pays a specified low-mode pressure contribution at the target scale. The weak-coupling constant mode, the higher tangential modes and the bulk-current survival bound remain unclosed. The necessary original-target range 1/2<Delta_sigma<3/4 is unchanged, and the complete proposition remains open.
 
 ## 1. Exact target and present verdict
 
