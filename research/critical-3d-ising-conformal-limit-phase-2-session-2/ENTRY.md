@@ -8,11 +8,28 @@
 
 ### 研究问题
 
-Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](input/problem.md)。本单元基于 `ising-model` 仓库既有 unit 的成果继续推进，Phase 1 结果的只读缓存与读取方式见 [input/README.md](input/README.md)。
+Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](input/problem.md)。本单元基于 `ising-model` 仓库既有 unit 的成果继续推进，输入的来源与读取方式见 [input/README.md](input/README.md)。
 
 ### 研究目标
 
 证明完整联合命题（见 [input/problem.md](input/problem.md)），或给出针对其确切模型与量词的严格否定。
+
+### 并行 unit
+
+本仓库 `research/` 中的 unit 并行推进同一原题，地位平等。其他 unit 只读，最新进展以研究时的仓库内容为准，按需查阅；采用其结论时依据假设、证明与来源判断。
+
+| Unit | 主攻方向 |
+| --- | --- |
+| `critical-3d-ising-conformal-limit-phase-2-session-1` | 未指定 |
+| `critical-3d-ising-conformal-limit-phase-2-session-2`（本 unit） | 未指定 |
+| `critical-3d-ising-conformal-limit-phase-2-session-3` | 方向 1：原始随机电流的宏观相互作用与非高斯下界 |
+| `critical-3d-ising-conformal-limit-phase-2-session-4` | 方向 2：磁压、有限尺度与 FK 边界屏蔽 |
+| `critical-3d-ising-conformal-limit-phase-2-session-5` | 方向 3：精确粗粒化的构造性重整化群 |
+| `critical-3d-ising-conformal-limit-phase-2-session-6` | 方向 4：标度刚性与固定纯幂归一化 |
+| `critical-3d-ising-conformal-limit-phase-2-session-7` | 方向 5：临界 Φ⁴₃ 的红外构造与硬自旋普适性桥梁 |
+| `critical-3d-ising-conformal-limit-phase-2-session-8` | 方向 6：可观测量重整化与全律唯一性 |
+| `critical-3d-ising-conformal-limit-phase-2-session-9` | 方向 7：格点应力张量、局域 Ward 恒等式与共形提升 |
+| `critical-3d-ising-conformal-limit-phase-2-session-10` | 方向 8：可认证格点 Bootstrap 与有限尺度归纳 |
 
 ### 资源权限
 
