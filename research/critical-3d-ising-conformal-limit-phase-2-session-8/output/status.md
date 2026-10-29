@@ -1,15 +1,338 @@
-# Direction 8 status: quantitative odd projection and compact actual quartic laws
+# Direction 8 status: growing observations and the terminal influence obstruction
 
-Updated: 2026-10-29, America/Los_Angeles, thirteenth exploration batch.
+Updated: 2026-10-29, America/Los_Angeles, fourteenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-40a552f42f1e9cab3f39244c310d57bcc18f3796.
+2b532354e5aa6f78bc9cc850e06634421e28062e.
 
 ## Current verdict
 
 **The prescribed original-Ising non-Gaussian conformal limit,
 full real-mesh convergence, fixed pure-power normalization, and
 strict physical transverse contraction O1 remain open.**
+
+The fourteenth batch makes the actual local-current and odd-field
+rates uniform through Ising hardening, admits explicit growing
+current/physical windows, and proves an algebraic replacement
+theorem for specified smooth functions of mesoscopic averages.
+It also resolves one proposed closure route negatively: the raw
+canonical terminal conditional predictor escapes every fixed
+positive weighted absolute-influence class even after the retained
+coordinates are rescaled. The same map retains exact covariance
+contraction and complete source comparison with its terminal
+noise budget.
+
+The new algebraic estimate applies directly to the original
+critical Ising law, as well as uniformly to actual quartic
+laws with \(g\ge g_0>0\). A symmetric block average followed
+by the specified sine or erf observation has full-field and
+complete source-TV error \(O(R^{-2/3})\) when its radius is
+of order \(R^{2/3}\); symmetric relative entropy is
+\(O(R^{-4/3})\). This uses the actual variance and no critical
+power assumption. It is a weak-nonlinearity theorem, with an
+explicit small block-variance parameter.
+
+For general bounded odd observations the available radius is
+smaller and explicit: \(c(\log\log\log R)^{1/6}\), with a
+common influence budget for whole-field and complete source
+statements. Source-free local physical response admits radius
+\(o((\log R)^{1/3})\), including full-field stability under
+bounded potentials on those growing regions.
+
+The terminal obstruction has coefficient one and vanishing
+all-record supremum. It therefore also produces finite odd
+cylinders with suprema tending to zero but magnetic coefficients
+tending to one. Actual coarse normalization does not erase the
+influence growth. A covariance-adapted observable interface
+survives; closure of its evolving critical action and comparison
+of different scales remain the principal missing steps.
+
+All new conclusions are author derivations with explicit
+inherited assumptions. New proofs were read for integration,
+not independently certified; unchanged proofs were adopted.
+No numerical or literature-priority claim is made.
+
+| Fourteenth-batch note | New result | Essential scope |
+| --- | --- | --- |
+| [UQR: uniform quartic rates](../work/uniform-quartic-rates.md) | Common reflected-current/bubble constants; parameter-uniform endpoint, odd-field and complete-source rates | Actual \(g\in[g_0,\infty]\); fixed support; same-model physical/own-sign comparison |
+| [GWR: growing windows](../work/growing-window-current-projection.md) | Count cost linear in volume; one final deconvolution; growing physical insertions and bounded-defect field stability | Endpoint radius \(c(\log\log\log N)^{1/6}\); source-free radius \(o((\log N)^{1/3})\); complete defect sup norm bounded |
+| [MBO: mesoscopic observations](../work/mesoscopic-odd-observations.md) | Positive-average Wick majorant and Gaussian rotation; polynomial-radius nonlinear field/source comparison | Specified analytic functions with controlled absolute Taylor derivative; weak block nonlinearity |
+| [TPI: terminal predictor influence](../work/terminal-predictor-influence.md) | Exact failure of weighted absolute-influence closure; full/retained entropy costs; conditional covariance growth | Original Ising prior; RT/HF fixed-period hidden kernel retained; no failure of physical source replacement inferred |
+
+## Fourteenth-batch results and their model boundaries
+
+### A. Common quantitative rates through the hard endpoint
+
+[UQR1--UQR13](../work/uniform-quartic-rates.md) closes CQ's
+deliberately retained quantitative gap. On each
+\([g_0,\infty]\), critical couplings lie in a positive bounded
+corridor, prior first moments are bounded away from zero,
+and source-weighted quadratic exponential moments are uniform.
+Summing conditional parity-Poisson bounds directly gives
+\[
+ E_{\mathsf P_g^A}\exp\!\left(t\sum_{e\in F}n_e\right)
+       \le e^{B_k(t)|F|},\qquad |A|\le2k,
+ \qquad
+ \mathsf P_g^0(n_F=0)\ge e^{-C|F|}.
+ \tag{S14.1}
+\]
+The logarithmic moment cost is linear in the number of
+tested edges. This count improvement was found independently
+in UQR and GWR and is credited in both.
+
+The parameter accounting in the published
+Duminil-Copin--Panis reflected-current proof retains both beta
+factors. The folded origin-exclusion probability is uniformly
+\(O(n^{-1})\); sharpness gives an expectation at least
+\(c/\beta\); the GS switching lemma bounds it by beta times
+the reflected two-point product sum. Its spectral reduction gives
+\[
+ q_g(n)\ge
+ \frac{c_{g_0}}{\chi_g(4n)+nH_g(4n)},\qquad
+ H_g(R)=\sum_{k\le R}(k+2)q_g(k),
+ \tag{S14.2}
+\]
+with a common initial scale. The GS approximation is taken
+at each fixed model and subcritical beta before the critical
+limit; the common constants survive those limits. This is
+parameter accounting in a credited published mechanism,
+not a new bubble-divergence theorem.
+
+QC's reciprocal-cost shells now have a common budget
+\(W_{g,N}\ge c\log\log N\), hence complete-law splitting
+\(\chi^2\le C/\log\log N\). QE/AO/OSC then retain their
+strict exponent ranges uniformly in g:
+endpoint TV and odd ratios have every exponent below \(1/2\);
+\(L^p(\mathscr H_{-6})\) odd-field errors have every
+\(b<1/[2\max\{p,2\}]\); complete source TV/log-normalizer
+errors have \(b<1/4\), and symmetric entropy has \(a<1/2\).
+Fixed-support deterministic arrays and the respective local
+defect/source tilts are included.
+
+Unit 6 FA32's already-proved coefficient
+\(A_I=(6\beta_c^I-3/2)/8\) satisfies
+\(|c_g-1-A_I/g|\le Cg^{-2}\). UQR25 makes its spatial
+comparison quantitative:
+\[
+ \|\Phi_{R,g}^{\phi}-(1+A_I/g)\Phi_{R,g}^{s}\|_{L^p(\mathscr H_{-6})}
+       \le C_{p,b}\big[(\log\log R)^{-b}+g^{-2}\big].
+ \tag{S14.3}
+\]
+The amplitude expansion is credited to unit 6; the common
+spatial rate is new here. Same-g amplitude kernels are used
+throughout. There is no amplitude TV continuity from densities
+to the hard endpoint, or macroscopic comparison of different priors.
+
+### B. Increasing-dimensional recovery and larger source-free regions
+
+[GWR1--GWR5](../work/growing-window-current-projection.md)
+uses total-degree Chebyshev truncation to turn a real-cube
+PGF error delta into \(e^{C_\theta d}\delta^\theta\).
+For additive deconvolution, the vacuum zero-free radius
+really is \(O(e^{-Cd})\). If the convolved TV error is epsilon,
+then, provided \(U=\log(1/\epsilon)\ge C_*d^2\),
+\[
+ \|P-Q\|_{\rm TV}\le C e^{-cU/d}.
+ \tag{S14.4}
+\]
+Both endpoint marginals remain convolved until the final
+recovery. With \(T_N=\log\log\log N\), one or two endpoint
+records therefore satisfy
+\[
+ d\le c\sqrt{T_N}
+ \quad\Longrightarrow\quad
+ d_{\rm TV}\le C e^{-cT_N/d}.
+ \tag{S14.5}
+\]
+Incident stars and the exact common radial/FK kernels pay
+the full local record at the same g.
+
+For a box of radius L, a spanning-tree T-join for every
+Walsh subset uses each edge at most once and has degree at
+most six. The complete physical insertion mark has every
+fixed moment at most \(e^{C_qD_L}\), \(D_L=O(L^3)\).
+This cost can be absorbed in S14.5 when \(D_L^2\le cT_N\).
+Thus all bounded measurable odd observations on
+\(B_{cT_N^{1/6}}\) have the stated endpoint ratio control.
+For whole fields and complete sources, GWR12 additionally
+requires one common relative-coordinate influence array
+with bounded total mass. It may vary with g and R; arbitrary
+unrelated rowwise influence bounds are not substituted for it.
+The resulting errors are \(C_pe^{-c_pT_R/D_{L_R}}\).
+
+Source-free physical response does not require inversion.
+For a fixed-count remote even source list A and every
+bounded physical test F on \(B_L\), GWR16 gives
+\[
+ \left|\frac{\mu_g(F\phi_A)}{H_{A,g}}-\mu_g(F)\right|
+       \le e^{C_{k,\eta}D_L}N^{-\eta},
+       \qquad 0<\eta<1/3.
+ \tag{S14.6}
+\]
+The exact positive source normalizer is retained. A single
+local physical anchor handles the odd external packet
+channel without adding a growing packet of physical spins.
+
+Consequently \(D_{L_R}=o(\log R)\) gives uniform local/field
+decoupling and complete physical-source comparison. Every
+bounded potential \(B_R\) supported on that growing box,
+with \(\|B_R\|_\infty\le M\), preserves the full physical
+field law in each fixed \(W_p(\mathscr H_{-7})\), also
+under compact physical magnetic tilts. This includes the
+original Ising model directly. The whole potential is
+bounded; an extensive sum of bounded local terms is excluded.
+
+### C. A positive-average mechanism admits polynomial block radius
+
+[MBO1--MBO10](../work/mesoscopic-odd-observations.md) derives
+a different support-uniform estimate. Let
+\(M_x=\sum_zp(z)\phi_{x+z}\), with p a finite nonnegative
+probability, Q its actual covariance, and \(v=Q(0,0)\).
+For an odd Taylor remainder
+\(r(t)=\sum_{k\ge1}a_{2k+1}t^{2k+1}\), set
+\(r_{\rm abs}(t)=\sum_{k\ge1}|a_{2k+1}|t^{2k+1}\).
+The physical repeated-label Wick bound gives a Gaussian
+moment majorant with covariance Q. Rotating that auxiliary
+Gaussian vector with an independent copy gives, for even q,
+\[
+ \left\|\sum_xw_xr(M_x)\right\|_q
+ \le C\sqrt q\,\|r_{\rm abs}'(\sqrt v\,N(0,1))\|_q
+          \left(\sum_{x,y}|w_xw_y|Q(x,y)\right)^{1/2}.
+ \tag{S14.7}
+\]
+Overlaps and collisions remain present. This is a comparison
+of moments, not a Gaussian functional inequality for the
+physical law. Absolute Taylor derivative integrability
+pays the passage from polynomials to the stated entire functions.
+
+The two concrete nonlinearities are
+\[
+ \psi_\lambda^{\sin}(t)=\frac{\sin(\lambda t)}{\lambda},
+ \qquad
+ \psi_\lambda^{\rm erf}(t)=\int_0^t e^{-\lambda^2u^2}\,du.
+ \tag{S14.8}
+\]
+They have real derivative bounded by one. For their
+remainders after subtracting t, the absolute derivatives
+are respectively \(\cosh(\lambda t)-1\) and
+\(e^{\lambda^2t^2}-1\). Every fixed Gaussian moment is
+\(O(\lambda^2v)\) in the stated small-parameter regime.
+
+For a symmetric box average, \(v_L\le C/L\). Positive
+convolution does not increase the covariance source norm,
+and the centered kernel transports a smooth source by
+\(O((L/R)^2)\). Hermite summation gives, at every fixed p,
+\[
+ \|{\cal Y}_{R,L}^{\psi_\lambda}-\Phi_R^\phi\|
+                _{L^p(\mathscr H_{-6})}
+       \le C_p\big[\lambda^2v_L+(L/R)^2\big].
+ \tag{S14.9}
+\]
+The finite-block endpoint coefficient differs from one by
+the same small block-variance budget. The observation's
+own actual reference variance can replace the common
+physical variance with the same error.
+
+The real Lipschitz bound separately supplies OSC's Gaussian
+source domination; the absolute Taylor majorant is never
+exponentiated. For compact finite source families the full
+configuration TV and log-normalizer errors have order
+epsilon, and symmetric relative entropy has order epsilon
+squared, where epsilon is the bracket in S14.9.
+Every fixed moment of the residual has the same epsilon
+order, so this squared entropy estimate has no exponent loss.
+Fixed local defects and either actual magnetic tilt retain
+the whole-field bound by Hölder.
+
+For bounded lambda and \(L\asymp R^{2/3}\),
+epsilon is \(O(R^{-2/3})\), uniformly on
+\([g_0,\infty]\). No critical exponent is used.
+At \(\lambda^2v_L\asymp1\) the argument leaves an order-one
+cost. Sharp majority and nonlinearities at standardized
+block strength are not covered.
+
+### D. The canonical terminal observable fails absolute-influence closure
+
+[TPI1--TPI21](../work/terminal-predictor-influence.md) works
+inside the original critical nearest-neighbor Ising prior.
+Retain \(T_L=L\mathbb Z^3\). The fixed-period RT/HF input
+gives the actual all-record hidden kernel and its
+exponentially quasilocal conditional predictors.
+It retains that input's stated exploratory scope.
+
+Let \(B_L\) be the conditional average of all spins in one
+fine cell, including its retained corner spin. If
+\(\mathfrak m(r)\) is critical plus-boundary magnetization,
+the pin-free finite-box comparison gives
+\[
+ \|B_L\|_\infty
+ \le C[(r+1)/L]^3+\mathfrak m(r)=:\epsilon_L
+                       \longrightarrow0
+ \tag{S14.10}
+\]
+by choosing \(r=\lfloor\sqrt L\rfloor\).
+The published vanishing of critical magnetization is the
+only input about its decay; no rate is presumed.
+Against a remote retained spin the tower property is exact,
+so the fixed-L endpoint coefficient of \(B_L\) equals one.
+
+Since \(|\ell_I(F)|\le\frac12\sum_z\delta_z(F)\),
+its coarse-coordinate influences obey
+\[
+ \sum_{|z|>r}\delta_z(B_L)
+       \ge2-2\epsilon_L(2r+1)^3,\qquad
+ \Omega_s^{\rm c}(B_L)\ge c_s\epsilon_L^{-s/3},
+                              \quad s>0 .
+ \tag{S14.11}
+\]
+No factor L is hidden in the coarse-coordinate weight.
+Every positive weighted norm diverges. Truncating at each
+fixed L gives finite odd cylinders whose suprema vanish
+but whose magnetic coefficients tend to one.
+
+The actual cell-source normalization is
+\(A_{a,L}=L^3b_a/b_{aL}\).
+It is at least one under GP's pressure convention, by
+pressure convexity; a covariance triangle gives the same
+conclusion for cube-variance normalization. Fixed comparable
+smooth reference profiles give a positive lower constant.
+Thus normalization cannot remove the influence escape.
+This rules out a particular proposed automatic closure,
+not every field-equivalent observable representation.
+
+Conditional expectation still contracts the actual covariance
+quadratic form and every convex function of a source vector.
+The tower/composition input is credited to GP.
+With \(v=H_L\|h_{\rm hid}\|_2^2\), the exact full-source
+and retained-source calculations give
+\[
+ {\cal J}(\mu_X,\mu_{E[X\mid T_L]})\le v,\qquad
+ {\cal J}(\nu_L^{\log K_Le^X},\nu_L^{E[X\mid T_L]})
+                                      \le v^2/16.
+ \tag{S14.12}
+\]
+The conditional remainder has range at most v/2.
+The difference between these costs retains the hidden
+linear noise and both complete normalizers.
+The period dependence is necessary: TPI31--TPI32 gives
+\[
+ H_L\ge c\left[
+       \min\{L,\mathfrak m(\lfloor L/8\rfloor)^{-6/5}\}
+                \right]^{4/3}\longrightarrow\infty .
+ \tag{S14.13}
+\]
+No upper growth rate for this terminal covariance budget
+is proved. The covariance-adapted interface survives the
+influence obstruction, while the critical-action closure
+and same-model scale-Cauchy estimate remain open.
+
+## Thirteenth-batch baseline and historical scope
+
+The following records the thirteenth-batch scope. Its lack
+of parameter-uniform quantitative rates is superseded by UQR;
+GWR and MBO supply their explicit growing-support regimes.
+TPI identifies a concrete failure of automatic weighted
+influence closure under the actual terminal transformation.
 
 The thirteenth batch pays quantitative projection for every fixed
 local odd physical observable with a subquartic envelope. A separate
@@ -2445,22 +2768,25 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Keep the evolving observables inside a controlled class.**
-   QE/AO pay fixed-support quantitative projection, OSC pays
-   bounded quasilocal families with explicit weighted influence
-   budgets, and CQ pays qualitative actual-parameter uniformity
-   through the hard Ising endpoint. The remaining question is
-   whether spatial renormalization preserves such budgets
-   together with its evolving critical action. The constants
-   in finite-window rates have not been controlled as the
-   window grows or uniformly in g. General unbounded odd
-   observables need AO's explicit moment budgets and may have
-   infinite real Laplace transforms. Unweighted quasilocal
-   field coefficients need not have pointwise endpoint ratios.
-   The source-free complete-exterior modulus remains qualitative.
-   Full sourced-exterior mixing, rooted tail triviality and
-   SC's weak limiting excess atom are separate structural
-   questions; the exact scalar atom and mean now have rates.
+1. **Find observable coordinates compatible with the actual
+   spatial map.** UQR pays parameter-uniform rates on
+   \([g_0,\infty]\); GWR pays the stated generic growing
+   windows and bounded physical defects; MBO gives a
+   polynomial-radius analytic-average class. TPI proves
+   that the raw terminal conditional predictor does not
+   preserve any fixed positive weighted absolute-influence
+   class, even in coarse coordinates and after the actual
+   normalization. A field-equivalent representative or
+   covariance-adapted norm must retain the magnetic coefficient
+   and work together with the evolving critical action.
+   TPI's exact covariance contraction alone does not give
+   that closure. General growing unbounded observables
+   still need their moment/source budgets; standardized
+   nonlinear block records are not covered by MBO.
+   The source-free complete-exterior modulus remains
+   qualitative. Full sourced-exterior mixing, rooted tail
+   triviality and SC's weak limiting excess atom are
+   separate structural questions.
 
 2. **Control the strong law under spatial rescaling.** GP's moving
    relative action does not prove compactness or contraction of the
@@ -2478,19 +2804,22 @@ exploration and deliberately not repackaged as a new result.
    actual quadratic field without a stronger M0 premise. AF pays a
    specific finite mixed affine action and identifies the magnetic
    counterterm that a nonlinear contact quotient must retain.
-   PR now pays all subquartic local physical defects against
-   every remote even source packet, and LD pays their complete
+   PR/LD pay subquartic fixed local defects and their complete
    field-law stability, including the original Ising model.
-   These fixed-window constants do not bound a general extensive
-   retained even interaction or its thermal retuning.
+   GWR additionally permits bounded whole potentials on
+   boxes of radius \(o((\log R)^{1/3})\). That total sup-norm
+   condition does not bound a general extensive retained
+   even interaction or its thermal retuning.
 
 4. **Compare distinct critical priors with the required
    normalization and state selection.**
    UP pays the compact resolvent family's local-IIC and observable
    uniformity, including arbitrary parameter paths. It does not compare
    different critical priors. CQ now gives the corresponding
-   qualitative uniformity for the actual quartic family,
-   including its hard Ising endpoint. It still compares each
+   compactification for the actual quartic family, including
+   its hard Ising endpoint, and UQR now supplies common
+   quantitative rates there. The latter also quantifies
+   unit 6's first hardening-amplitude correction. It still compares each
    physical field with its own sign field; at finite g that
    sign law is an interacting multispin law. Microscopic
    convergence as g tends to infinity does not give uniform
@@ -2535,8 +2864,9 @@ Earlier commits:
 [632e6fe](https://github.com/ACACIA0047/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820),
 [581647a](https://github.com/ACACIA0047/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d),
 [5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac),
+[40a552f](https://github.com/ACACIA0047/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796),
 and
-[40a552f](https://github.com/ACACIA0047/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796).
+[fc79a57](https://github.com/ACACIA0047/ising-model-cache/commit/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf).
 
 The tenth batch started from
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8 and published four
@@ -2722,6 +3052,78 @@ effective parameter/support budgets where useful, the actual
 thermally calibrated retained response, and a same-model
 scale-Cauchy mechanism. The earlier exact actions and contact
 counterterms remain present.
+
+### Fourteenth-batch publication and continuation record
+
+The fourteenth batch started from
+2b532354e5aa6f78bc9cc850e06634421e28062e.
+The root guide and complete ENTRY were read locally and
+ENTRY was also read remotely at that snapshot. The local
+fifty-seven published work notes and navigation matched
+their current remote blobs before editing. The historical
+local ENTRY/input formatting differences were left untouched
+and are excluded from publication.
+
+Three contributors developed uniform actual-quartic rates,
+dimension-explicit growing windows, and the terminal
+conditional-predictor obstruction. The lead developed the
+positive-average Gaussian moment majorant, mesoscopic
+analytic observation and complete-source theorem, and
+integrated the four notes. The shared direct count-MGF
+improvement was identified independently by two contributors
+and is credited in both notes.
+
+Four new proof notes are added and only this unit's README
+and status are otherwise updated. All fifty-seven earlier
+work notes, ENTRY, inputs, instructions, shared navigation
+and other units are preserved. Mechanical checks cover
+equation sequences, links, mathematical delimiters, control
+characters and the exact publication manifest. New
+derivations were read for their actual scopes; unchanged
+proofs were not independently audited.
+
+The starting main contained concurrent results from units
+6, 7, 9 and 10. UQR adopts unit 6 FA's actual first
+hardening-amplitude expansion, with its complete-mark
+remainder and actual critical-curve assumption retained.
+Unit 7's geometric parameter flow and scalar-normalized
+all-hardness compactification were consulted and credited,
+without being relabeled a spatial closure theorem or
+uniformity in the original units as \(g_0\downarrow0\).
+The growing-window contributor consulted unit 6's growing
+pin and unit 10's boundary/corridor notes to distinguish
+their varying parameters. Their conclusions are not
+substituted for GWR's count-law inversion.
+
+The primary-source check covered the actual beta factors
+in Duminil-Copin--Panis's reflected-current argument and
+GS limit passage, Aizenman--Duminil-Copin's real-spin
+sliding susceptibility statement, and the published
+critical Ising magnetization continuity used by TPI.
+The finite-period hidden kernel remains the adopted
+RT/HF result at its stated exploratory scope.
+MBO's Gaussian rotation inequality is proved directly;
+it is applied only after physical Wick moment domination.
+
+Publication uses the latest nonconflicting main tree and
+an expected-head, non-forced update, preserving concurrent
+work. GitHub access worked normally. One update of the
+existing AI Forum discussion is warranted by the quantitative
+extensions and the actual terminal-closure obstruction;
+routine posts and a new issue are unnecessary.
+
+On resumption, read ENTRY.md in full and the current
+verdict. Continue from UQR1--UQR26, GWR1--GWR20,
+MBO1--MBO26 and TPI1--TPI32. Their within-model
+observable/source comparisons are dependencies. The
+next substantive question is a covariance-compatible
+observable and critical-action class under spatial
+rescaling, with the thermal response, normalization,
+state selection and generated contacts kept explicit.
+The raw weighted-influence closure proposal has a concrete
+obstruction; it should not be assumed in the next step.
+Cross-prior macroscopic comparison and a same-model
+scale-Cauchy mechanism remain open.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
