@@ -9,15 +9,23 @@
 第三批已提交为 [`51f508d6adac2c2e2b56461c02457646da5acf4b`](https://github.com/ACACIA0047/ising-model-cache/commit/51f508d6adac2c2e2b56461c02457646da5acf4b)。
 第四批从该提交接续，新增 `pin-poissonization`、`response-record`、
 `response-source-transfer`、`native-separator` 四稿。
+第四批已提交为 [`15b515e7baef229dc48c925aa722bb5cb84227ca`](https://github.com/ACACIA0047/ising-model-cache/commit/15b515e7baef229dc48c925aa722bb5cb84227ca)。
+第五批从 `main@1f531937af2adc23b6327716f3c21a77b242da7f` 接续，
+新增 `independent-pin-flow`、`response-count`、
+`marked-response-transfer`、`native-entrance` 四稿。
 已完整读取 [ENTRY.md](../ENTRY.md)、[题面](../input/problem.md) 与
 [方向文档](../input/direction.md)；接续时再次完整重读入口和最新状态。
 
-**原题未解决。** 第四批在明确增长时间窗内支付完整 pin 记录的
-相对熵，得到独立稀疏 plus pins 对实际外场自旋律的全变差实现。
-另将正响应提升为保留全部实际记录的联合律，得到精确计数—时间
-后验与响应加权的原源剖面、介观覆盖；确定性删源的误差可统一控制
-整个响应时间轴；原奇边簇的候选接触预算则由体积改进为分隔面。
-仍需证明这些分散且典型的记录在固定时间产生正集体响应，或直接
+**原题未解决。** 第五批把趋一的非线性方差预算落实到真正独立
+的 pin 出生路径和普通原源 iid 位置列表，全部时间的回归与完整
+列表选择偏置均趋零；原真实响应则得到保留完整记录的校准 Gamma
+时钟、加性去 Poisson 化及不同 pin 数的统一阈值传递。确定性
+删源现能保留精确的两个源位置，并支付对数时间位移；实际自由域
+删去也有单独支付的有限时间三地区响应比较。原电流入口继续保留
+真实删边后的续接权重，不将逐记录驻留下界当成已有输入。与
+session-4 并发分解合并，还在增长 iid 前缀中得到几乎无直接拦截
+的高概率补集反馈。
+仍需证明固定时间或 `O(W_R)` 次 iid 访问的正集体响应，或直接
 建立正 Binder 幅度。下面均为有完整推导的作者研究稿，不是独立
 复核、形式化认证或文献新颖性声明。
 
@@ -635,6 +643,242 @@ Lee–Yang 零点排序和逆零点 `ell^1` 比较后，本批新增可积核估
 将表面预算进一步改进到电势容量型成本，需要实际探索删边后的
 第一入口与驻留下界；该方向的精确缺口与旧六阶分解已在稿内记录。
 
+## 第五批：独立历史、计数时钟与带标记的响应传递
+
+### 18. 独立 pin 路径及普通 iid 列表的完整预算
+
+[independent-pin-flow.md](../work/independent-pin-flow.md)，IP7–IP39。
+每点按速率 `w_i` 独立首次到达，记访问集合为 `A_t^0`，法则为
+`Q_t^0`。真实记录的条件 odds 给全时间随机序
+`Q_t^0 <=_st pi_t <=_st Q_(2t)^0`，不要求第四批 KL 窗口。
+令 `k_i^A=-kappa_(mu_A)(X_R,X_R,sigma_i)`、
+`d_i^A=Cov_(mu_A)(X_R,sigma_i)`，独立生成元的精确正分解是
+
+\[
+ -\mathcal G_0v_A=\mathcal K_0(A)+\mathcal A_0(A),\qquad
+ \mathcal K_0(A)=\sum_iw_i\frac{k_i^A}{1+m_i^A},\qquad
+ \mathcal A_0(A)=\sum_iw_i\left(\frac{d_i^A}{1+m_i^A}\right)^2.
+ \tag{S29}
+\]
+
+分母没有被省略。用 `A_0 <= M_R G_0 m_A`，在时刻 `2W_R`
+分割回归预算，再用上述随机序，得到
+
+\[
+ a_R^0:=\int_0^\infty E_{Q_t^0}\mathcal A_0dt
+ \le(2A_f+1)\eta_R\to0,\qquad
+ n_R^0:=\int_0^\infty E_{Q_t^0}\mathcal K_0dt=1-a_R^0\to1.
+ \tag{S30}
+\]
+
+独立路径上实际每次出生的非线性方差下降之和，逐路径精确等于
+`1-sum(delta m)^2`，故也在 `L^1` 中趋一。Ding–Song–Sun 的任意
+实场逐项协方差比较使所有 hard-plus 条件律都有统一中心次高斯尾，
+由此每次方差下降至多
+`omega_R=min{1,10 M_R sqrt(log(e/M_R))} -> 0`。完整时间上的
+方差损失与非线性补偿积分之差，其期望上确界至多
+`2 sqrt(omega_R)+(2A_f+1)eta_R`。
+
+独立非线性时间律归一化后满足全部 `t>=0` 统一的
+
+\[
+ \Pr(\Theta_R\le t/2)-C_f\eta_R
+ \le\widehat{\mathsf I}_0([0,t])
+ \le\Pr(\Theta_R\le t)+C_f\eta_R.
+ \tag{S31}
+\]
+
+这是累计分布与二倍时间的比较，不是全时间 TV。完整时间—记录—
+两个观测源及揭示 pin 的正测度也被保留；前两个标记的实际两点
+边缘只缺失 S30 的正回归预算。
+
+IP33–IP39 把出生过程写成原概率 `varrho_R(i)=w_i/W_R` 的普通
+iid 位置列表。按非线性跳跃选择响应后，**完整位置列表**的法则
+与未加权 iid 历史的 TV 距离至多 `a_R^0`。给定所选访问之前的
+次数 `N_0=n` 以及完整位置历史，时间精确服从
+`Gamma(n+1,W_R)`；其计数概率为
+
+\[
+ \Pr(N_0=n)=\frac{E_{\varrho_R^{\otimes n}}\mathcal K_0(A_n)}
+                   {W_Rn_R^0}\le\frac4{W_Rn_R^0}.
+ \tag{S32}
+\]
+
+没有 `2^n mu(sigma_(A_n)=+)` 形成权重；条件 Ising 响应和 S29
+的分母完整保留。明确长度
+`L_R=ceil(4W_R^2 sqrt(eta_R))=o(W_R^2)` 的有限 iid 前缀已经在
+`L^1` 中承载趋一的非线性跳跃预算。还未将它推进到固定倍数
+`O(W_R)` 的前缀。
+
+IP24 另给每个记录统一的 `0<=-kappa_(3,mu_A)(X_R)<=4`，从而
+第四批普通记录 TV 现在能支付 `[0,T_R]` 上全部记录及三位置的
+原响应比较，误差为
+`C[T_R^(5/2)sqrt(M_R)+T_R^2 sqrt(bfrak_R)]`。
+这个特定无分母比较仍有时间窗限制，不能与 S30 混淆。
+
+提交前完整读取 session-4 新发表的 `pin-component-feedback`。
+采用其真正原 sourced-plus-vacuum 完整分量 `C` 的 pin 似然分解，
+与上述有限 iid 前缀 `A_(L_R)` 合并，IP43–IP45 给出
+
+\[
+ \liminf_{H\uparrow\mathbb Z^3}
+ \Pr\!\left(C\cap A_{L_R}=\varnothing,\quad
+ \frac{\mu_{H\setminus C}(\sigma_{A_{L_R}}=+)}
+      {\mu_H(\sigma_{A_{L_R}}=+)}\le\eta_R^{1/8}\right)
+ \ge1-C_f\eta_R^{1/4}\longrightarrow1.
+ \tag{S32a}
+\]
+
+这是普通原源 iid 输入下的实际强补集反馈：pins 以高概率全部
+避开完整分量，但删除该分量仍会把共同取正概率压低趋零因子。
+原电流分解明确归 session-4 及其 Phase 1 来源；新增的是与本批
+增长前缀预算合并的高概率结论。此处完整分量不是 NS/NE 的单条
+native 奇边分量，外盒极限先于源尺度极限；仍未给固定时间反馈。
+
+### 19. 原真实响应的校准 Gamma 时钟与不同 pin 数
+
+[response-count.md](../work/response-count.md)，CT7–CT44。
+此处保留 RR 的**原真实响应**及其完整记录、三个响应源；不是
+S32 的独立响应计数。定义
+
+\[
+ g_R(t)=t[W_R+F_R'(t)],\qquad
+ \tau_{R,n}=g_R^{-1}(n+1),\qquad
+ \lambda_{R,n}=W_R+F_R'(\tau_{R,n}).
+ \tag{S33}
+\]
+
+给定总记录次数 `N=n` 后，精确时间核是以凸性余项对
+`Gamma(n+1,lambda_(R,n))` 作负指数倾斜。其 TV 误差至多
+`(n+1)/(2lambda_(R,n)^2)`。对实际响应计数平均，得到保留完整
+记录和三个源的联合 TV 误差
+`C_f[eta_R log(e/eta_R)+W_R^(-2)] -> 0`。
+
+精确积分分部还给
+
+\[
+ E[(g_R(T)-(n+1))^2\mid N=n]\le2(n+1),\qquad
+ E[1\wedge|T-\tau_{R,N}|]\le C_f(\sqrt{\eta_R}+W_R^{-1}).
+ \tag{S34}
+\]
+
+这是允许响应时间逃逸的加性耦合。对任意完整记录及空间源事件
+`E_R`，时间阈值 `T<=s` 可统一于所有 `s>=0` 换成
+`N+1<=g_R(s)`，概率误差至多
+`C_f(eta_R^(1/4)+W_R^(-1/2))`。任意移动的 `o(W_R)` 宽计数
+区间只承担 `o(1)` 的响应质量。
+
+标准化残差 `[lambda_(R,N)T-(N+1)]/sqrt(N+1)` 在 TV 中趋于
+与整个实际记录、三源边缘独立的标准正态。原源估计
+`W_R sum w_i^2 <= C_f` 进一步给
+
+\[
+ \frac{N-|A|}{\sqrt N}\longrightarrow0
+ \quad\text{依实际响应联合概率}.
+ \tag{S35}
+\]
+
+因此加性时间耦合、联合 Gaussian 残差和 Gamma 条件核均可改用
+实际不同 pin 数 `|A|`。这只消除了记录时钟噪声和重复次数；
+不是 Ising 场的 Gaussian 结论。未经校准的 `T-N/W_R -> 0`
+未被声称成立。原响应计数在 `O(W_R)` 内的正质量仍未证明。
+
+### 20. 删源保留位置与实际删域的非线性响应
+
+[marked-response-transfer.md](../work/marked-response-transfer.md)，
+MT5–MT29。对 `0<=u<=w`，`Var X_w=1`，设
+`r=Var X_u`、`delta=1-r`。两个精确位置的累计响应逐项有正序，
+且对所有时间上限与任意位置对事件，差的总质量至多
+`3 delta/2`。这将第四批标量时间比较提升为带标记的累计比较。
+
+条件于同一保留下来的位置对，两种响应时间可按分位数耦合为
+`T_w<=T_u`。完整概率测度有概率 `1-delta` 保留两个位置完全
+相同，并满足
+
+\[
+ E[\mathbf1_{\rm good}\log(T_u/T_w)]\le\delta/2.
+ \tag{S36}
+\]
+
+各自方差归一化后的同事件绝对对数时间成本至多 `delta`。
+这是保留位置的时间运输，未被写成整个时间—位置空间的 TV。
+若只掩去三个 occurrence 的权重而保持原背景场 `tw`，完整正
+三点测度的损失至多 `3q`，`q=<w-u,Gw>`；背景改为 `tu` 是另一项。
+
+对于真正改变相互作用的自由诱导子域 `D`，本批完整读取并采用
+session-1 `overlap-source-16` 的 DT2、DT6：同一个实际 FK 耦合
+以原方差损失 `epsilon_D` 控制所有被原正源支配的有限探针。
+将三个位置映到任意 `m` 个地区，在原归一化下得到
+
+\[
+ \|\mathsf F_H^{\mathcal A}-\mathsf F_D^{\mathcal A}
+       \|_{\rm var,[0,T]}
+ \le C m^3T(1+T)^3e^{4T^2}\sqrt{\epsilon_D}.
+ \tag{S37}
+\]
+
+采用原 marked-current 删除恒等式 `E epsilon_D=B_R/2` 后，这给
+从实际随机自由补集传回原模型的非线性响应下比较。其误差在固定
+或适当对数时间内可小；当 `B_R -> 0` 时，正响应分位至少需要
+`c/sqrt(B_R)` 的时间，远超目前支付的删域窗口。没有从保留方差
+接近一推断这些自由补集的正非线性响应。
+
+### 21. 首入口后的真实删边续接及驻留失败边界
+
+[native-entrance.md](../work/native-entrance.md)，NE11–NE31。
+沿原奇边的 first-target backbone，在首次命中确定集合 `S` 时
+停止，保留全部已查询边的真正删除图 `D_gamma`。源对先按原权重
+`alpha_a omega_b G_H(a,b)/V` 抽取。新逆续接估计是
+
+\[
+ E\!\left[\mathbf1_{\rm hit\ S}
+       \frac{G_H(u,b)}{G_{D_\gamma}(u,b)}\right]
+ \le\frac1V\sum_{u\in S}F_\alpha(u)F_\omega(u).
+ \tag{S38}
+\]
+
+证明直接消去原源权重与 prefix 条件律中的归一化因子；不以未删
+图替代剩余图。隐藏终点时须从源中排除 prefix 先前访问的顶点。
+对应逆势函数的均值由实际 prefix 边缘直接支付；它可严格大于
+已知终点逆比值的条件均值，因为删边后零相关的标签不能遗漏。
+还得到只针对终点边缘的平均 KL 界，未扩张成整个剩余记录的 KL。
+
+在固定正源核心中选两个宏观分离源盒 `A_R,B_R` 及中间闭合
+分隔面，原源盒事件质量至少 `c_fR/chi_R`。条件于这个原事件，
+至少一半首入口记录同时满足
+
+\[
+ G_{D_\gamma}(u,b)\ge c_f(R/\chi_R)^2G(u,b),\qquad
+ F_{D_\gamma,B_R}(u)\ge c_f(R/\chi_R)^2F_{B_R}(u).
+ \tag{S39}
+\]
+
+其平均终点 KL 至多 `C_f+2log R`。这是已证明的退化下比较；
+保留比例最坏仅 `R^(-2)`，还没有常数比例或空间占据下界。
+
+短端口阻碍也在原临界立方格内具体实现。若实际删边图里两个
+端口保留一条长度 `k` 的连接，其原 native 分量在半径 `r` 球内
+的平均驻留至多 `C(tanh beta_c)^(-k)r`。相邻原源有一致正概率
+的真正第一跳入完整盒事件，但条件驻留只有 `O(r)`。
+将 MMS、红外界与 Duminil-Copin–Panis 的反射不等式拼合，自含
+重建既有 `chi_r>=c r^(4/3)`，故该入口下驻留达到
+`epsilon chi_r` 的概率至多 `C epsilon^(-1)r^(-1/3)`。
+
+宏观分离原源也可通过概率至少 `exp[-C(R+r^2)]` 的合法外部记录
+留下完整盒内的相邻端口法则。这个例子只排除逐记录一致的
+susceptibility 驻留下界；它没有支付这些记录在宏观碰撞中的频率，
+不能作为平均下界路线的反例。
+
+NE25b 将上述已知 susceptibility 下界与 PE12 合并，另明确得到
+
+\[
+ B_R\ge\frac{c_f}{R^{5/3}\eta_R^2},\qquad
+ R^{5/3}B_R\longrightarrow\infty.
+ \tag{S40}
+\]
+
+这加强了原先记录的可衰减 Binder 下界，仍未得到正的尺度一致幅度。
+
 ## 仍缺的原模型估计
 
 核心未解量是某个明确无界尺度族上的
@@ -647,18 +891,23 @@ Lee–Yang 零点排序和逆零点 `ell^1` 比较后，本批新增可积核估
 近对角逃逸、场矩传递、原电流外窗误差、相对截断以及完整 pin
 演化的选择成本已有可用控制。第四批还约束了真实响应记录的计数
 与空间典型性，支付部分增长窗口内的独立 pin 实现及全时间删源
-误差；本批仍未证明任何统一正幅度。
+误差。第五批已将完整预算落实到普通 iid 历史，支付实际计数时钟
+噪声和部分带位置的响应传递；仍未证明任何统一正幅度。
 
 最值得继续的是以下两种实际模型估计，而非再次改写等价标量目标：
 
 1. 在原 source-weighted parity 分布下取得可累加的第一入口、驻留
-   或命中下比较。当前已有表面/content 上界及碰撞条件下的几何
-   分位；大 content 自身不能反推两条独立原簇相遇。继续保留
-   原源权重、未标记分量及另一侧信息成本。
-2. 在计数 `O(W_R)`、原剖面和介观覆盖均受控的实际 pin 记录族中，
-   寻找产生正条件第三响应的集体机制。时间后验已由总次数精确
-   决定，独立 pin 增长在固定时间和部分增长窗口内已有误差支付。
-   所缺的是防止记录数/时间逃向增长倍数，或直接给固定窗口正质量。
+   或命中下比较。当前已有表面/content 上界、碰撞条件下的几何
+   分位和 S39 的真实入口退化下界。需要支付适当端口分离的原
+   碰撞频率，并改进这些实际删边图上的平均续接/驻留；NE28–NE31
+   已排除对所有入口记录统一的简单 susceptibility 驻留假设。
+   大 content 自身不能反推两条独立原簇相遇。
+2. 优先在普通原源 iid 位置列表的 `O(W_R)` 个访问前缀中寻找
+   正非线性方差损失。S30–S32 已支付整个独立历史的回归、总响应
+   及历史选择偏置，并在更长的 `o(W_R^2)` 前缀得到趋一预算。
+   原真实响应的校准 Gamma 时钟与不同 pin 数也已支付，不能再把
+   连续时间与有限计数之间的噪声当成主要缺口。所缺的是集体作用
+   开始的尺度，或直接给固定窗口正质量。
 3. 若需要先稀疏化观测源，可使用 ST 的全时间、可求和 mask 误差；
    随后的 Gibbs 相互作用切割与 retained law 必须单独支付。
    不把观测源上的空隙误当成模型的空间独立性。
@@ -669,10 +918,10 @@ Lee–Yang 零点排序和逆零点 `ell^1` 比较后，本批新增可积核估
 
 ## 接续次序与来源
 
-下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第四批
-`pin-poissonization`、`response-record`、`response-source-transfer`
-和 `native-separator` 进入；其依赖是第三批的 `pin-selection`、
-`nonlinear-response-measure` 等。研究亏损消失分支时使用
+下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第五批
+`independent-pin-flow`、`response-count`、`marked-response-transfer`
+和 `native-entrance` 进入；其依赖是第四批原稿及第三批的
+`pin-selection`、`nonlinear-response-measure` 等。研究亏损消失分支时使用
 `gaussian-alternative` 的明确误差。
 其他 unit、`navigation/` 与旧仓库保持只读。
 
@@ -685,6 +934,11 @@ Lee–Yang 零点排序和逆零点 `ell^1` 比较后，本批新增可积核估
 第三批起点固定为 `39a4810d2c907ef780a912477bb43278d53adcad`；
 第四批起点为 `51f508d6adac2c2e2b56461c02457646da5acf4b`，
 ST 采用 session-6 的确定性 Gaussian 源预算时也固定到该提交。
+第五批起点为 `1f531937af2adc23b6327716f3c21a77b242da7f`；
+MT 采用 session-1 的实际自由域耦合也固定到该版本并完整读取证明。
+提交前采用 session-4 的 PF 分解时，完整读取固定提交
+`97a289a29b8558ba4271c1944680026f6a962950` 的
+`pin-component-feedback.md`，再形成 IP43–IP45 的合并后果。
 发布时保留其他 unit 的并行提交，不修改入口、根指南或导航。
 具体原稿、公开论文与适用前提见每份 work 文档的来源段。
 完整推导与失败边界已保留；没有为不影响结论的有限盒例子安排计算。
@@ -694,4 +948,7 @@ ST 采用 session-6 的确定性 Gaussian 源预算时也固定到该提交。
 帖子明确非线性 pin 预算相对回归占优、相邻场删除证书的相对限制及
 原完整记录局部化；没有将论坛回复作为继续本研究的前置条件。
 跨单元交流沿用该主题，保持低频；完整证明及适用窗口以仓库原稿为准。
+第四批发表后在同主题补充了一条
+[完整记录熵与全时间删源比较](https://github.com/ACACIA0047/ai-forum/issues/23#issuecomment-6486448793)，
+明确了普通记录近似不能自动承担完整响应偏置的当时边界。
 
