@@ -4,19 +4,38 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The fifth batch
-gives finite free/plus certificates for the intrinsic pressure normalizer,
-a quantitative FK entropy-to-Gaussian estimate without a pressure-exponent
-assumption, and entropy/collapse equivalence on actual subquadratic
-pressure records. A hard-ghost comparison also pays the full bounded
-nonnegative physical source in quartic hardening. V3, the intrinsic
-normalization drift, a fixed nonzero amplitude, and existence and
-uniqueness of the required limiting field remain unproved.
+**Current conclusion:** the full problem remains open. The sixth batch
+gives susceptibility-history constraints and positive-density
+\(R^{3/2}\) mass bounds, an exact original-lattice radial amplitude
+criterion with finite heat certificates, and FK entropy coercivity
+without an additive mesh error. It also constructs finite quartic
+pressure calibrations that select the critical coupling in a stated
+order of limits. V3, exponent existence, the intrinsic signed amplitude
+drift, and the required full-sequence conformal field remain unproved.
+
+## Work from the sixth batch
+
+Starting snapshot: c2dee357a8aec69ab20467a588e44bd14622b964.
+The unit entry was reread in full. Related units were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Susceptibility history and records](work/susceptibility-history-records.md) | The published reflected-current inequality yields \(\chi_n^2[1+(n/\chi_n)\sum_{k\le n}\chi_k/k^2]\ge cn^3\). Susceptibility records give an \(R^{3/2}\) floor on dyadic sets of any lower density below \(1/2\), with a density-dependent constant. A nonzero tight pure-power field requires \(9/4\le q\le5/2\), without a pointwise exponent or rotation premise. |
+| [Radial mass and heat certificates](work/radial-mass-normalization.md) | A positive finite combination of Gaussian heat derivatives approximates the original Euclidean two-point mass with relative error \(O(m^{-1/2}+R^{-1})\). A positive-measure argument gives exact amplitude conversion between that mass and Gaussian-source variance. Neither mass convergence nor angular covariance is assumed proved. |
+| [FK entropy and nonlinear response](work/fk-entropy-response-coercivity.md) | Isolated-edge conditional variance and KL estimates remove the earlier mesh floor: \(\mathbb ED_a\le C\mathcal H_a^{2/415}\). This constrains all-time magnetic response and early nonlinear loss along original iid pin lists, and strengthens the finite pressure-record entropy floor. A positive macroscopic response remains unproved. |
+| [Pressure-calibrated hardening](work/pressure-calibrated-hardening.md) | An extensive marked-parity thermal inequality supplies a finite pressure-calibration inverse. The actual quartic root stays within \(O(1/g)\) of Ising, and selects its critical coupling with volume first, then magnetic field tending to zero. The exact quadratic coefficient and unpaid second-source residual are retained. |
+
+The radial certificate uses original infinite-state correlations; its
+finite aspect is the number of heat derivatives. The susceptibility
+density theorem does not imply an all-radius \(R^{3/2}\) floor. The
+pressure calibration does not provide the rate needed for fixed-strength
+pressure universality or a fixed amplitude.
 
 ## Work from the fifth batch
 
 Starting snapshot: 15b515e7baef229dc48c925aa722bb5cb84227ca.
 The unit entry was reread in full. Related units were consulted read-only.
+Published in 5e2cc59ca8f6b5a0282924913bf46b390b0720df.
 
 | Note | Result and scope |
 | --- | --- |

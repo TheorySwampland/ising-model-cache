@@ -6,6 +6,14 @@ root guide and direction were read. Other units are read-only.
 These are author derivations, without independent review or a
 literature-priority claim.
 
+**Sixth-batch continuation.** [fk-entropy-response-coercivity.md](fk-entropy-response-coercivity.md),
+EC40--EC44, pays the additive mesh floor using actual microscopic
+finite energy. On the same fixed-\(p\) records it gives
+\(v_a\le C H_a^{2(2-p)/[415(4-p)]}\) and the corresponding
+boundary entropy floor without positive-part subtraction.
+The earlier bounds below remain useful in their different rate
+regime; neither theorem proves pressure noncollapse.
+
 ## 1. A finite entropy certificate for pressure-field collapse
 
 Use the prescribed critical nearest-neighbor Ising free state, its

@@ -5,6 +5,15 @@ Date: 2026-10-29 UTC. Continuation from main
 root guide were read. Other units are read-only. These are author
 derivations, without independent review or a literature-novelty claim.
 
+**Sixth-batch continuation.** [fk-entropy-response-coercivity.md](fk-entropy-response-coercivity.md)
+uses an isolated-edge conditional variance/KL lower bound to pay the
+mesh-resolution regime in this note. It gives
+\(\mathbb ED_a\le C(\operatorname{Var}B_a)^{2/413}\) and
+\(\mathbb ED_a\le C\mathcal H_a^{2/415}\) without an additive
+mesh term, and connects the result to actual magnetic and iid-pin
+response clocks. The spatial proof and original bounds below
+remain inputs with their stated scope.
+
 ## 1. Main result and normalization scope
 
 All spins and ordinary FK clusters in this note belong to the specified

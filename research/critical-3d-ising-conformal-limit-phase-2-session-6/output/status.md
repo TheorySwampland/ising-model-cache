@@ -1,8 +1,8 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **finite-volume normalization certificates, quantitative
-FK entropy on pressure records, and full physical-source hardening**.
+interface: **susceptibility-history records, radial amplitude
+certificates, FK entropy coercivity, and finite pressure calibration**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -20,6 +20,9 @@ The fourth batch started at
 It was committed as 756b8757d63a79329b7747cb19a0de676afe130b.
 The fifth batch started at
 15b515e7baef229dc48c925aa722bb5cb84227ca.
+It was committed as 5e2cc59ca8f6b5a0282924913bf46b390b0720df.
+The sixth batch started at
+c2dee357a8aec69ab20467a588e44bd14622b964.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -37,6 +40,11 @@ bound and its canonical radial comparison, together with session 4's
 finite pressure--Binder theorem and discrete record counts. The prior
 session-2 pressure and magnetization surface bounds are credited when
 deriving the finite-normalizer and slope certificates.
+The sixth batch rereads the published reflected-current inequality,
+uses the latest session-3 original pin-response clocks and session-7
+quadratic hardening identities, and retains the earlier spatial FK
+theorem as an input. Its new radial argument does not adopt a rotation
+bridge or a pointwise correlation exponent.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -44,13 +52,14 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch gives finite free/plus certificates for the actual
-normalizer and its logarithmic derivative; a quantitative spatial FK
-entropy-to-Gaussian theorem with no pressure-exponent premise; an
-entropy/collapse equivalence on actual subquadratic pressure records;
-and a bounded nonnegative physical-source comparison for the complete
-quartic family. Section 9 records these results. They do not supply
-a selected non-Gaussian full-sequence field law or fix its amplitude.
+The latest batch gives an actual susceptibility-history inequality,
+positive-density \(R^{3/2}\) mass bounds, and restrictions on tight
+pure-power normalizations without a pointwise exponent premise.
+It supplies a finite-order radial heat certificate, removes the
+mesh floor from FK entropy coercivity, and constructs finite
+pressure-calibrated quartic paths with a precise critical-selection
+limit. Section 10 records these results. They do not supply a
+selected non-Gaussian full-sequence field law or fix its amplitude.
 
 The common quantity is
 
@@ -63,17 +72,17 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--9 extend their scope and specify the remaining
+conclusions; Sections 7--10 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
 
 | Gate | Current state | Available estimates and remaining requirement |
 | --- | --- | --- |
-| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Integer inverse meshes suffice, with nearby-scale errors O(1/n). Sparse Gaussian-source omissions have relative variance errors controlled without a variance floor. Neither reference-sequence convergence nor the required positive lower bound is proved. |
-| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | Actual elasticity derivative bounds and finite phase-net estimates quantify the two-ratio route; they do not prove the ratios converge. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | Exact criteria use either a signed dyadic series plus a scale-3 ratio, or a susceptibility primitive. A nested finite free-volume schedule now replaces the actual pressure with an absolutely summable correction, including volume-change jumps. The remaining finite-pressure signed drift and scale-3 phase are uncontrolled. |
-| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh interpolation and complete homogeneous soft/hard comparison are available under their explicit conditions. At every bounded variance normalization, vanishing one-source FK entropy forces Gaussian approximation of the whole field. On fixed-\(p\) subquadratic pressure records it forces collapse, quantitatively and without pressure regular variation. |
+| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Integer inverse meshes suffice, and original radial mass has a finite-order heat certificate. Susceptibility records supply a positive-density \(R^{3/2}\) mass floor; they do not pay the pressure/variance ratio or the required full-mesh convergence. |
+| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | Actual phase estimates quantify the two-ratio route. Regular variation of original radial mass is equivalent to a Gamma heat-posterior limit, but neither is proved. A nonzero tight pure-power field must have \(9/4\le q\le5/2\), without a pointwise exponent or rotation premise. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | Signed pressure and radial-heat primitives are explicit. Finite free-volume and finite-order heat replacements can have summable errors, but their intrinsic drift is uncontrolled. Under pressure regular variation and a positive Gaussian-variance limit, fixed amplitude is equivalent to a fixed original radial-mass amplitude. |
+| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh and hardening comparisons retain their explicit conditions. FK entropy now controls Gaussian approximation and the actual magnetic/pin response without an additive mesh error. Fixed-\(p\) pressure records have \(v_a\le C H_a^{2(2-p)/[415(4-p)]}\). A positive macroscopic response or noncollapsed pressure field remains unproved. |
 
 Nonzero pressure tangents, the target two-point normalization and special
 conformal covariance retain their separate obligations. Session 7's
@@ -1121,7 +1130,231 @@ temperatures still straddle criticality, so this does not pay the
 projected compensated response HF54, fixed-\(g\) universality, or
 the intrinsic signed normalization drift.
 
-## 10. Best next research targets
+## 10. Sixth batch: actual mass records and response coercivity
+
+### 10.1 Reflected currents constrain the complete susceptibility history
+
+[Susceptibility history and records](../work/susceptibility-history-records.md)
+starts with the published Duminil-Copin--Panis bound
+\(\gamma(n)\ge c/[\chi_{4n}+n\sum_{k\le4n}(k+2)\gamma(k)]\).
+MMS and fixed-factor spatial comparison give the actual finite inequality
+
+\[
+ \chi_n^2J_n\ge cn^3,\qquad
+ J_n=1+\frac n{\chi_n}\sum_{k=1}^n\frac{\chi_k}{k^2}.
+\]
+
+At a strict record of \(\chi_{\lambda^j}/\lambda^{sj}\),
+\(s>1\), the history factor is bounded, hence
+\(\chi_{\lambda^j}\ge c_{s,\lambda}\lambda^{3j/2}\).
+More strongly, for \(1<s<3/2\), the running maximum itself must
+grow at least as \(\lambda^{(3/2-s)j}\), by the same history
+inequality. Sliding infrared comparison bounds each logarithmic
+record increment. Thus the finite record count through \(N\) is
+at least
+
+\[
+ \frac{(3/2-s)N-D_{s,\lambda}}
+      {2-s+\log_\lambda C_{\rm IR}}.
+\]
+
+Choose \(\lambda=2^m\) and extend each record over its following
+\(m\) dyadic indices by monotonicity. For every \(\delta<1/2\),
+there is a fixed \(c_\delta>0\) such that the set
+
+\[
+ \{j:\chi_{2^j}\ge c_\delta 2^{3j/2}\}
+\]
+
+has lower index density at least \(\delta\). The constant depends
+on the chosen density; no common-constant endpoint assertion or
+all-radius \(R^{3/2}\) lower bound is made. The earlier
+\(R^{4/3}\) all-radius result and the deterministic pressure-record
+counting mechanism retain their existing attribution.
+
+Since Gaussian-source variance is comparable to \(R^3\chi_R\),
+this rules out tight pure-power fields with \(q<9/4\) by GHS
+and Paley--Zygmund. Infrared control makes \(q>5/2\) collapse.
+Hence a nonzero tight pure-power field requires
+\(9/4\le q\le5/2\), or \(1/2\le\Delta\le3/4\), without assuming
+a pointwise exponent or continuum rotations. If the endpoint
+\(q=9/4\) family were tight, its upper mass bound inserted back
+into the reflected-current theorem would force
+\(G(x)\asymp(1+|x|)^{-3/2}\) and an all-mesh Gaussian variance
+floor. Endpoint tightness and exact amplitude are not established.
+
+There is also a direct consequence for session 3's existing original
+iid pin-flow theorem. Its prefix
+\(L_R=\lceil4W_R^2\sqrt{\eta_R}\rceil\) carries nonlinear budget
+tending to one. Since \(W_R^2\asymp R^3/\chi_R\), the new good
+scales give \(L_R/\chi_R\le C_\delta\sqrt{\eta_R}+1/\chi_R\to0\).
+Thus almost the full inherited response is carried by
+\(o(\chi_R)\) visits on these scales. The normalized time
+\(L_R/W_R\) need not be bounded; this does not pay the
+fixed-time response premise.
+
+### 10.2 Original radial mass has a finite heat certificate
+
+[Radial mass and heat certificates](../work/radial-mass-normalization.md)
+keeps the original Euclidean cumulative mass and heat sum
+
+\[
+ C(R)=\sum_{|z|_2\le R}G(z),\qquad
+ F(R)=\sum_zG(z)e^{-|z|^2/(4R^2)}.
+\]
+
+MMS/sliding infrared estimates bound the mass of a thin Euclidean
+shell by \(C(R)\,O(|v-1|+R^{-1})\). If
+\(T_m\sim\operatorname{Gamma}(m,1)\), its survival function makes
+\(A_m(R)=E C(R\sqrt{T_m/m})\) a positive combination of the first
+\(m\) Gaussian heat derivatives. The explicit estimate is
+
+\[
+ |A_m(R)/C(R)-1|\le K(m^{-1/2}+R^{-1}).
+\]
+
+The correlations are still those of the original infinite state;
+only the derivative order is finite. The certificate does not
+replace them by finite free-box correlations.
+
+A positive-measure argument gives the exact all-real-scale criterion
+
+\[
+ \operatorname{Var}\!\left(a^q\sum_xe^{-|ax|^2/2}\sigma_x\right)
+       \to V_*>0
+ \quad\Longleftrightarrow\quad
+ \frac{C(R)}{R^{2q-3}}
+       \to\frac{V_*}
+       {\pi^{3/2}2^{2q-3}\Gamma(1+(2q-3)/2)}.
+\]
+
+Radial regular variation, a Gamma limit for the positive heat
+posterior, and convergence of its first moment are equivalent.
+The signed logarithmic primitive of that mean still determines
+the fixed amplitude. The note supplies a positive-definite
+oscillating covariance example, explicitly outside the Ising model,
+to keep the distinction clear.
+
+Combining radial regular variation with Section 10.1 bounds its
+index in \([3/2,2]\) and forces \(C(R)\ge cR^{3/2}\).
+Thus at index \(3/2\) its slowly varying multiplier cannot vanish.
+No cube-mass regular variation or angular covariance is assumed
+in that deduction. A pressure-amplitude conclusion still needs
+the separate running-normalizer and positive-variance premises.
+
+### 10.3 Microscopic finite energy pays the FK mesh floor
+
+[FK entropy response coercivity](../work/fk-entropy-response-coercivity.md)
+conditions on all bonds except a separated matching inside a
+positive source plateau. Each matching edge whose other incident
+bonds are closed is an isolated two-vertex component. Conditional
+variance adds its contribution to \(B_a\); conditional KL adds its
+source-dependent bond-entropy cost. Uniform finite energy pays
+the probability of each isolation event, under both relevant FK laws.
+Consequently, for every bounded variance normalization,
+
+\[
+ \operatorname{Var}B_a\ge c c_a^4a^{-3},\qquad
+ H_a\ge c c_a^4a^{-3}.
+\]
+
+Infrared source variance and the preceding spatial theorem then give
+
+\[
+ \mathbb ED_a\le C(\operatorname{Var}B_a)^{2/413},\qquad
+ \mathbb ED_a\le C H_a^{2/415},
+\]
+
+with no additive mesh term. The second exponent is obtained
+directly from the entropy floor. Exact all-source propagation gives
+the corresponding whole-field characteristic-function bound.
+
+At original variance normalization, session 3's actual magnetic
+clock and all-time Lee--Yang inequality now imply
+
+\[
+ \Pr(\Theta_a\le t)\le Ct^2 H_a^{2/415}\qquad(t\ge0).
+\]
+
+The already established independent-pin comparison transfers this
+to the original iid source-location experiment. For its first
+\(n\) visits and cumulative nonlinear loss \(\mathcal K_n\),
+
+\[
+ E\mathcal K_n\le
+ C\left(\frac{n+1}{W_a}\right)^2H_a^{2/415}
+       +C\eta_a+e^{-c(n+1)},\qquad \eta_a\to0.
+\]
+
+Thus any fixed positive response mass by \(O(W_a)\) visits would
+force a fixed FK entropy cost. Entropy vanishing forces response
+escape beyond every \(o(H_a^{-1/415})\) multiple of the normalized
+time or count. Neither an early response nor an entropy limit is
+proved. Gaussian convergence and response escape are not used
+as converses.
+
+On fixed-\(p\) pressure records, the earlier finite Binder bridge gives
+\[
+ v_a\le C H_a^{2(2-p)/[415(4-p)]}.
+\]
+The ordinary-plus entropy floor becomes
+\(H_a(\psi)\ge c(1+u_r)^{-415(4-p)/(2-p)}\), with no mesh
+subtraction. The actual boundary load remains uncontrolled.
+
+### 10.4 Finite physical-pressure calibration and its residual
+
+[Pressure-calibrated hardening](../work/pressure-calibrated-hardening.md)
+extends the earlier two-point pivotal argument to every nonempty
+even marked set on a bounded-degree ferromagnetic graph:
+
+\[
+ \partial_\beta\langle\sigma_A\rangle_\beta
+       \ge c|A|\langle\sigma_A\rangle_\beta.
+\]
+
+The proof conditions outside each marked vertex's star, connects
+its odd marked outside components, and charges each pivotal edge
+at most twice. A positive-source expansion gives the finite
+magnetic-pressure lower response
+
+\[
+ \partial_\beta F_{I,G}(\beta,h)\ge c[F_{I,G}(\beta,h)-h^2].
+\]
+
+Together with the complete physical-source sandwich, this
+constructs a unique finite quartic root
+
+\[
+ F_G(\beta_{G,h}(\tau),\tau,h)
+     =F_{I,G}(\beta_I,h),\qquad
+ |\beta_{G,h}(\tau)-\beta_I|\le K\tau,\qquad\tau=1/g,
+\]
+
+whenever the directly checkable finite Ising pressure is at least
+\(4h^2\). Its constants are uniform in volume and small \(h\).
+For each fixed positive \(\tau\), these roots approach the actual
+soft critical coupling with volume first, then \(h\downarrow0\).
+The proof uses divergence of the critical Ising susceptibility
+and vanishing spontaneous magnetization, not a pressure exponent
+or a derivative of the infinite critical curve.
+
+Specializing session 7's exact quadratic Ward transport gives the
+calibration coefficient
+
+\[
+ \tau^2\beta'_{G,h}(\tau)+\frac{\tau\beta_{G,h}(\tau)}2
+ =\frac{B_h-\tau h m_h/4}{A_h},
+\]
+
+where \(A_h=n^{-1}\Delta_h E\), \(B_h=n^{-1}\Delta_h\sum_x\phi_x^2\)
+are finite physical field increments. The physical-source term
+is retained. At a second field, an explicit mass/energy residual
+remains. Qualitative critical selection does not pay the sufficient
+relative-tube rate
+\(|\delta\beta_h|P_I(h)/h^2\to0\). This route therefore leaves
+fixed-strength universality and the intrinsic amplitude integral open.
+
+## 11. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -1143,8 +1376,11 @@ of the following substantive missing estimates:
    the complete phase interpolation; no all-phase dyadic premise is needed.
 3. **Actual Gaussian variance convergence.** Prove Cauchy control for
    v_(1/n)(1), v_(1/n)(2), v_(1/n)(3), including positive radius-1 mass,
-   or control the magnetic/radial mismatch in GP29. Integer-mesh
-   convergence now suffices for the full-real-mesh quantifier.
+   or control the magnetic/radial mismatch in GP29. The radial
+   certificate and heat-posterior primitive in Section 10.2 now
+   supply original-lattice observables with explicit smoothing
+   costs. The record floor in Section 10.1 does not pay full-mesh
+   convergence or the pressure/variance ratio.
 4. **Use the complete comparisons to obtain intrinsic critical control.**
    Section 8.1 pays finite even-action perturbations in its explicit
    norm class, and Section 8.2 pays homogeneous critical spatial
@@ -1161,18 +1397,23 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
-6. **Obtain actual entropy or cluster-mass control.** Section 9.2 pays
-   the spatial part of the FK rigidity argument without an exponent.
-   Prove an actual lower bound on its source entropy or a non-Gaussian
-   witness, or use Section 9.3's finite record tradeoff to constrain
-   the ordinary-plus load. Another scalar entropy expansion alone
-   will not establish any of these currently unpaid bounds.
+6. **Obtain actual entropy or cluster-mass control.** Section 10.3
+   removes the finite mesh floor and connects FK entropy directly
+   to original magnetic and iid-pin response. A positive response
+   by bounded normalized time would now give a macroscopic entropy
+   floor. That response localization, the entropy floor, and the
+   ordinary-plus load are still estimates to prove.
+7. **Control the calibrated second-source residual.** Section 10.4
+   constructs legitimate finite pressure-matched paths and an exact
+   quadratic coefficient. Estimate the remaining response at another
+   magnetic source, including the necessary relative critical-tube
+   rate, before using it for a scalar amplitude or universality claim.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 11. Source ledger and continuation notes
+## 12. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -1253,6 +1494,26 @@ unit. Session 4's current status was read: its ordinary boundary variance
 deficit and independent-pin results still leave bounded normalized
 source-time response and the ordinary boundary mean unpaid. They do not
 silently supply the boundary premise in Section 9.3.
+
+The sixth batch's dependencies are pinned in its four notes. They include
+the primary reflected-current Theorem 1.3 of Duminil-Copin--Panis;
+session 3's nonlinear-response-measure.md and independent-pin-flow.md;
+session 7's current critical-hardening-flow.md and
+score-transport-identities.md; and the actual quartic phase/GHS framework
+of Gunaratnam--Panagiotis--Panis--Severo. The classical positive
+Laplace--Stieltjes principle is credited and proved in the form needed
+for the radial mass. Existing microscopic, spectral and record-counting
+inputs are distinguished from the new finite deductions. Other units
+remain read-only.
+
+The publication refresh also read session 4's status at
+63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d. Its averaged FK energy
+sign is now paid by the physical connection projection and FKG,
+and its internal cooling estimate is restricted to a thermal
+interval of order \(1/\chi_{4R}\). Those results still leave
+fixed-time magnetic response, useful thermal localization and
+the ordinary boundary mean open. They are not imported as
+missing premises for the present unit.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and
