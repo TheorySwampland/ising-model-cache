@@ -1,19 +1,22 @@
 # 方向 3 研究状态
 
-更新日期：2026-10-28（America/Los_Angeles）。
+更新日期：2026-10-29（UTC）。
 首批研究基线：`main@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`。
 首批已提交为 [`c8e02bdec28fc3c0a28e93a297e6a25a897f552f`](https://github.com/ACACIA0047/ising-model-cache/commit/c8e02bdec28fc3c0a28e93a297e6a25a897f552f)。
 第二批从 `main@56d8b6748f6528c962bb6f63b45124b61c485f04` 接续。
+第二批已提交为 [`39a4810d2c907ef780a912477bb43278d53adcad`](https://github.com/ACACIA0047/ising-model-cache/commit/39a4810d2c907ef780a912477bb43278d53adcad)。
+第三批从该提交接续；本批新增四份研究稿并更新本状态。
 已完整读取 [ENTRY.md](../ENTRY.md)、[题面](../input/problem.md) 与
 [方向文档](../input/direction.md)；接续时再次完整重读入口和最新状态。
 
-**原题未解决。** 第二批证明原 Binder 亏损严格大于回归量级：
-`B_R/(chi_R/R^3) -> infinity`，因而单 pin 非线性预算渐近承担全部
-亏损。完整源分量记录在自由盒限制下的全变差可精确识别为逃逸概率。
-两项合成后，明确的有限原 parity 实验以相对 `o(1)` 误差保留整个
-`B_R`，即使它趋零也成立。正 Binder 幅度与正宏观原电流连通质量
-仍未证明。下面结果均为有完整推导的作者研究稿，不是独立复核、
-形式化认证或文献新颖性声明。
+**原题未解决。** 第三批支付了真实随机 plus-pin 演化的记录选择项：
+完整方差预算渐近全部由条件第三累积量承担。进一步证明，保留响应
+时间与三个源位置的纯 pin 正测度，在全变差中逼近实际外场响应；
+其双源边缘与原两点源律匹配。另得到正响应时间与 Lee–Yang 零谱
+之间的精确对数运输，以及原奇边接触的自适应候选预算和条件熵下界。
+尚缺的关键输入是固定时间内保留正响应质量，或等价的正 Binder
+幅度。下面均为有完整推导的作者研究稿，不是独立复核、形式化认证
+或文献新颖性声明。
 
 ## 固定对象
 
@@ -278,6 +281,163 @@ RC9–RC26，明确给出有限实验的完整概率权重。可以同时选择
 bubble 发散与反射正性为何不能单独排除广义自由场；没有声称这些
 Gaussian 场来自原 Ising 模型。
 
+## 第三批：完整非线性响应、时间谱与原接触信息
+
+### 10. 记录选择项有可消失的全程预算
+
+[pin-selection.md](../work/pin-selection.md)，PS9–PS46。
+对每个固定终点 `t`，从真实 `mu_t` 自旋出发逐步揭示 plus Poisson
+记录，后验是 `mu_(A_s,(t-s)w)`；中间记录律不能替换成 `pi_s`。
+后验均值是鞅，其正跳跃至多 `M_R`。GHS 使二次变差速率随记录
+减少，FKG 给单侧三阶界
+
+\[
+ \kappa_{3,\pi_t}(m_A)\le M_Rr_t,\qquad
+ r_t=\operatorname{Var}_{\pi_t}(m_A).
+ \tag{S9}
+\]
+
+这不是偏度符号断言，也不是绝对值界。和精确记录演化合并后，
+`J_t=-Cov_(pi_t)(m_A,v_A)>=0` 满足
+
+\[
+ r_T+2\int_0^TJ_tdt\le M_RF_R'(T),\qquad
+ \left|\mathcal N_R(T)-(1-F_R''(T))\right|
+ \le\frac32M_RF_R'(T),
+ \tag{S10}
+\]
+
+其中 `N_R(T)=integral_0^T E_(pi_t)[-kappa_(3,mu_A)(X_R)] dt`。
+记 `eta_R=m_c(H_R)`、`H_R=W_R||w_R||_infinity`，在明确时刻
+`T=W_R` 上有 `F_R''(T)<=eta_R`、`M_RF_R'(T)<=A_f eta_R`。
+逐个固定源将完整演化积分到无穷，得到
+
+\[
+ \mathcal N_R(\infty)+\mathcal A_R(\infty)+\mathcal J_R(\infty)=1,
+ \qquad
+ \mathcal A_R(\infty)+\mathcal J_R(\infty)
+ \le(1+\tfrac32A_f)\eta_R\to0.
+ \tag{S11}
+\]
+
+所有项非负；没有交换无限时间和尺度极限。因而上一批 PE46 的
+选择成本不再是未知主要预算。取更早的 `W_R eta_R^alpha`，任意
+固定 `0<alpha<1`，也能捕获 `1-o(1)` 的纯响应。
+
+同一鞅给 `Var_(pi_t) mu_A L(X_R)<=Lip(L)^2 M_RF_R'(t)`，将
+真实条件律、固定阶中心矩和累积量的 quenched 集中扩大到整个
+`t_R||w_R||_infinity -> 0` 窗口。时刻 `W_R` 的 pin 密度趋零，
+条件方差也以高概率趋零；这些增长时刻仍不等于固定强度响应。
+
+### 11. 保留时间和三个源位置的全变差转移
+
+[nonlinear-response-measure.md](../work/nonlinear-response-measure.md)，
+NM5–NM28。在 `[0,infinity) times S_R^3` 上定义两个正测度
+
+\[
+ \begin{aligned}
+ \mathsf F_R(dt,i,j,k)&=w_iw_jw_k[-\kappa_{3,\mu_t}(\sigma_i,\sigma_j,\sigma_k)]dt,\\
+ \mathsf N_R(dt,i,j,k)&=w_iw_jw_k\mathbb E_{\pi_t}
+ [-\kappa_{3,\mu_A}(\sigma_i,\sigma_j,\sigma_k)]dt.
+ \end{aligned}
+ \tag{S12}
+\]
+
+外场测度的总质量精确为一。混合坐标后验鞅控制记录第三累积量
+张量的正部，再用精确选择演化支付其负部，得到全时间轴上的
+
+\[
+ \boxed{\quad
+ \|\mathsf F_R-\mathsf N_R\|_{\rm var}
+ \le(2+\tfrac52A_f)\eta_R\to0.
+ \quad}
+ \tag{S13}
+\]
+
+这里是密度绝对差积分的范数。归一化 `N_R` 后，usual TV distance
+也由同一右侧控制。每个有界的时间—三源观测、包括随尺度改变的
+事件，均可转移；没有转移完整 pin 记录或无界时间矩。
+
+协方差的双线性正演化还给逐点恒等式
+
+\[
+ \nu_R(i,j)=\sum_k\int\mathsf N_R(dt,i,j,k)
+                +\mathsf A_R(i,j)+\mathsf J_R(i,j),
+ \qquad \mathsf A_R,\mathsf J_R\ge0.
+ \tag{S14}
+\]
+
+三种双源边缘都如此，缺失量就是 S11 的预算。因此它们支配于
+实际原两点源律，归一化后 TV 误差为 `O_f(eta_R)`。单源边缘有
+`C_f R^-3` 的格点密度界；三源中存在间距不超过 `r` 的一对，其
+完整积分响应至多 `C_f(r+1)^2/chi_R`。这允许去掉
+`r_R=o(sqrt(chi_R))` 的增长近源窗口，但未支付固定宏观间距。
+
+### 12. 正响应时间与零谱的精确关系
+
+[crossover-response.md](../work/crossover-response.md)，CR3–CR25。
+实际外场时间律 `P(Theta_R in dt)=-F_R'''(t)dt` 为概率律。若
+`alpha_(R,j)` 是实际 Lee–Yang 正零点高度，按方差权重
+`P(A_R=alpha_(R,j))=2/alpha_(R,j)^2` 取零点，则
+
+\[
+ \Theta_R\le_{\rm st}A_R,\qquad
+ W_1(\mathcal L(\log\Theta_R),\mathcal L(\log A_R))=1.
+ \tag{S15}
+\]
+
+完整零谱以精确常数控制对数时间运输；没有误称每个零点的第三
+响应都非负。正中间时间律还给 `-2<q<1` 的确切 Mellin 恒等式。
+原模型中的几乎全质量时间窗为
+
+\[
+ \Pr\left\{
+ \eta_R^{1/4}/\sqrt{B_R}\le\Theta_R\le W_R\sqrt{\eta_R}
+ \right\}\ge1-\tfrac32\sqrt{\eta_R}.
+ \tag{S16}
+\]
+
+S13 将它以额外 `O_f(eta_R)` 误差转给归一化纯 pin 响应，且整个
+上端以内满足 `tM_R -> 0`。窗口仍可逃向无穷时间。
+
+另有 `E Theta_R=W_R`，但 `Theta_R/W_R -> 0` 依概率：
+`P(Theta_R>W_R)<=eta_R`，而这些晚时间携带至少
+`W_R(1-2 sqrt(eta_R))` 的一阶矩。故这个时间族不一致可积；
+不能由 S13 推断 pin 响应平均时间也等于 `W_R`。固定时间正质量
+与正 `liminf B_R` 的等价在 NM34–NM36 明确记录，并未转成下界。
+
+### 13. 原奇边接触的自适应删去与信息下界
+
+[native-response.md](../work/native-response.md)，NR10–NR23。
+先明确采用而不重记旧 Phase 1 pairing 定理：两条原带源电流各自
+marked 奇边分量直接相交的概率 `theta_R` 满足
+`B_R/3<=theta_R<=B_R/2`。所以直接奇边交叠本来就承担至少三分之二
+的原物理碰撞，不能继续将这个比较列为缺口。
+
+全空间占据界为 `P(u in C_i)<=C_f s_R`，`s_R=chi_R/R^3`。
+令 `rho_R=eta_R^2`。每侧完整读取自己的原记录后，自适应选择任意
+候选集 `S_i`；只要其总期望顶点预算 `m_R` 满足 `m_R rho_R -> 0`，
+从接触证书中去掉这些候选点，仍保留 `1-o(1)` 的直接奇边交叠，
+以及至少 `2/3-o(1)` 的原物理碰撞条件质量。该条件允许预算增长。
+取四端点周围半径 `rho_R^(-1/6)` 的球，亦获得增长格点距离之外
+的真实交点，但没有得到固定宏观距离。
+
+更内在地，任意从直接交叠中选出的真实交点 `Z`，即使选择读取
+双方记录，仍满足
+
+\[
+ H(Z\mid\mathcal R_1,C_1\cap C_2\ne\varnothing)
+ \ge\log(c_f/\rho_R)\longrightarrow\infty.
+ \tag{S17}
+\]
+
+这是揭示第一条完整源记录之后的条件熵；不是同时固定全部四源的
+结论，也不推出物理尺度上的空间分散。若读取双方记录、输出期望
+`m_R` 个候选点并捕获至少 `gamma B_R` 碰撞质量，相应条件互信息
+每单位 `B_R` 至少增长为
+`gamma[log(c_f gamma/(m_R rho_R))-1]`。原模型中的“输出首个真实
+交点”规则说明，单记录可测性条件确实不可删去。
+
 ## 仍缺的原模型估计
 
 核心未解量是某个明确无界尺度族上的
@@ -287,18 +447,20 @@ Gaussian 场来自原 Ising 模型。
 \]
 
 等价地，该尺度族上某个固定 `epsilon > 0` 的 `Q_R(epsilon)` 正下界。
-近对角逃逸、场矩传递、原电流外窗误差及增长窗口内的相对截断已有
-可用控制；本批仍未证明任何统一正幅度。
+近对角逃逸、场矩传递、原电流外窗误差、相对截断以及完整 pin
+演化的选择成本已有可用控制；本批仍未证明任何统一正幅度。
 
 最值得继续的是以下两种实际模型估计，而非再次改写等价标量目标：
 
-1. 在原 source-weighted parity 分布下，寻找正概率的可连接几何。
-   第二批的有限证书及碰撞条件律已可相对精确替代完整实验；接下来
-   需要估计其中的原奇分量几何，保留未标记分量和原源权重。
-2. 利用双 pin 的精确损失项，直接估计宏观分离、按原 source
-   marginal 配对的条件第三累积量。非线性预算已知占整个亏损的
-   `1-o(1)`；随机 pin 浓度和增长强度的方差抑制也已支付。所缺的是
-   原响应的固定强度或尺度一致下界，不能把增长交叉强度直接降为常数。
+1. 在原 source-weighted parity 分布下估计真正的集体接触几何。
+   已有三配对比较将直接奇边接触与原碰撞匹配，有限证书也已相对
+   精确保留质量。第三批进一步证明少量单侧候选点不能承担主要
+   接触；后续应利用多尺度集体结构，保持原源权重与另一侧信息成本。
+2. 对新构造的正响应测度证明固定时间捕获。它的完整质量趋一，
+   双源边缘正确，且与实际外场在整个时间—源空间中 TV 接近；
+   剩下的实质问题是阻止响应全部逃向增长时间。可以尝试由原空间
+   几何或宏观分离的条件第三累积量获得同尺度响应，但不能由完整
+   时间积分、平均时间或低密度 pin 本身推出固定时间正下界。
 
 固定纯幂归一化、全序列场律唯一性、全部 OS 公理及 Möbius 协变
 仍是完整原题的独立义务。不能把本批任一条件性后果升级为这些
@@ -306,9 +468,10 @@ Gaussian 场来自原 Ising 模型。
 
 ## 接续次序与来源
 
-下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。按需要从
-第二批的 `pin-evolution`、`native-window` 和综合稿进入，再追溯首批
-输入；研究亏损消失分支时使用 `gaussian-alternative` 的明确误差。
+下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第三批
+`pin-selection`、`nonlinear-response-measure`、`crossover-response`
+和 `native-response` 进入，再按需追溯第二批与首批。研究亏损消失
+分支时使用 `gaussian-alternative` 的明确误差。
 其他 unit、`navigation/` 与旧仓库保持只读。
 
 采用的原稿均在固定版本阅读：首批仓库基线
@@ -317,6 +480,13 @@ Gaussian 场来自原 Ising 模型。
 `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`。
 第二批期间远端新增的并行单元内容保留；采用 session-10 相邻场删除
 证书时固定读取 `bd2d5fc05459b567c170fc01b952ba95698f5e70` 并明确归属。
+第三批起点固定为 `39a4810d2c907ef780a912477bb43278d53adcad`；
+发布时保留其他 unit 的并行提交，不修改入口、根指南或导航。
 具体原稿、公开论文与适用前提见每份 work 文档的来源段。
 完整推导与失败边界已保留；没有为不影响结论的有限盒例子安排计算。
+
+本批仅就已发表第二批中影响其他方向的主要结果，在 AI Forum 建立
+一次汇总：[issue #23](https://github.com/ACACIA0047/ai-forum/issues/23)。
+帖子明确非线性 pin 预算相对回归占优、相邻场删除证书的相对限制及
+原完整记录局部化；没有将论坛回复作为继续本研究的前置条件。
 
