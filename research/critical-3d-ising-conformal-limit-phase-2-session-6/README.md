@@ -4,19 +4,38 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The sixth batch
-gives susceptibility-history constraints and positive-density
-\(R^{3/2}\) mass bounds, an exact original-lattice radial amplitude
-criterion with finite heat certificates, and FK entropy coercivity
-without an additive mesh error. It also constructs finite quartic
-pressure calibrations that select the critical coupling in a stated
-order of limits. V3, exponent existence, the intrinsic signed amplitude
-drift, and the required full-sequence conformal field remain unproved.
+**Current conclusion:** the full problem remains open. The seventh batch
+reduces radial regular variation to convergence of one mixed Gaussian
+correlation, with a signed integral of the same observable characterizing
+fixed amplitude. It improves the mass-good scale density to every value
+below \(2/3\), proves logarithmic original bubble growth, strengthens the
+FK entropy modulus, and pays the leading physical-source contact along
+finite pressure calibrations. The required observable limits, pressure
+noncollapse, intrinsic amplitude drift, and full-sequence conformal field
+remain unproved.
+
+## Work from the seventh batch
+
+Starting snapshot: bf302bbe86c31ecef94fc7b8ae8ce0ceb0f332eb.
+The unit entry was reread in full. Related units were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [One mixed Gaussian correlation](work/gaussian-correlation-rigidity.md) | The full limit of \(\operatorname{Corr}(M_R,M_{2R})\) is equivalent to regular variation of original radial mass. The mixed convolution exposes an incommensurate third radius. A signed logarithmic integral of this correlation is equivalent to a finite nonzero mass amplitude. Neither convergence premise is proved. |
+| [Mass-record density and valleys](work/mass-record-density.md) | The \(R^{3/2}\) susceptibility floor holds on dyadic sets of every lower density below \(2/3\). Disjoint record annuli give \(\sum_{|x|_\infty\le R}G(x)^2\ge c\log R\). Endpoint valleys force quantitatively larger earlier peaks; an all-radius \(R^{3/2}\) floor remains unproved. |
+| [FK entropy and exact lattice nets](work/fk-entropy-lattice-net.md) | Exponential FK variance tails and locally paid derivative envelopes improve the modulus to \(\mathbb ED\le CH^{2/35}\log(e+H^{-1})^{23/35}\), without a mesh term. The note retains the original laws in magnetic, iid-response, pressure-record and whole pin-path consequences. It proves no entropy limit or positive fixed-time response. |
+| [Pressure calibration contact](work/pressure-calibration-contact.md) | Under the actual bounded physical tilt, the radial velocity/field mixed susceptibility is \(\delta_{xy}/16+O(\tau)\) in summed row and column norms. Its quadratic source contact cancels between calibrated sources, leaving an integrated \(O(\tau_*^2h^2)\) error. Interaction response, conditional mean velocity, and the relative critical-tube rate remain unpaid. |
+
+The correlation criterion selects only radial scaling information. It does
+not assume or establish an angular covariance or a Gaussian field law.
+The new bubble lower bound is not used as a converse to a Gaussian
+triviality criterion.
 
 ## Work from the sixth batch
 
 Starting snapshot: c2dee357a8aec69ab20467a588e44bd14622b964.
 The unit entry was reread in full. Related units were consulted read-only.
+Published in 69d1536acfc2ee943bdc5aaec412ed5f2b7e5203.
 
 | Note | Result and scope |
 | --- | --- |

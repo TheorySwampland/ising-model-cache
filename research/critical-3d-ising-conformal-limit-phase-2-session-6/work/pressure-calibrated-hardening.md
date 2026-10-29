@@ -5,6 +5,13 @@ c2dee357a8aec69ab20467a588e44bd14622b964. The unit ENTRY.md was read
 in full. Other units are read-only. These are author derivations,
 without independent review or a literature-priority claim.
 
+Seventh-batch continuation:
+[pressure-calibration-contact.md](pressure-calibration-contact.md)
+pays the full physical-source radial fluctuation and cancels its
+leading quadratic contact between the calibrated source and a
+second source. The remaining interaction/conditional-mean response
+and relative critical-tube requirements below are still unproved.
+
 ## 1. Result and purpose
 
 There is a finite pressure calibration of the actual quartic model

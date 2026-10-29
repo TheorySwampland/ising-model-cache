@@ -5,6 +5,15 @@ c2dee357a8aec69ab20467a588e44bd14622b964. The unit ENTRY.md was
 read in full. Other units were consulted read-only. These are author
 derivations, without independent review or a literature-priority claim.
 
+Seventh-batch continuation:
+[fk-entropy-lattice-net.md](fk-entropy-lattice-net.md) retains the
+microscopic matching floor proved here and uses exact lattice
+translation nets with exponential local-envelope tails to improve
+the modulus to
+\(\mathbb ED\le CH^{2/35}\log(e+H^{-1})^{23/35}\).
+It also sharpens the magnetic, iid-prefix and pressure-record
+consequences. No entropy limit or positive fixed-time response is proved.
+
 ## 1. Result: the additive mesh error can be removed
 
 Use the original critical nearest-neighbor Ising free state and its

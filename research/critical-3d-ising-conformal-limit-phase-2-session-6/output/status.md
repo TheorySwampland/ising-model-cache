@@ -1,8 +1,9 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **susceptibility-history records, radial amplitude
-certificates, FK entropy coercivity, and finite pressure calibration**.
+interface: **one mixed correlation for radial scaling, mass-record
+density and bubble growth, exact lattice FK nets, and calibrated
+physical-source contact control**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -23,6 +24,9 @@ The fifth batch started at
 It was committed as 5e2cc59ca8f6b5a0282924913bf46b390b0720df.
 The sixth batch started at
 c2dee357a8aec69ab20467a588e44bd14622b964.
+It was committed as 69d1536acfc2ee943bdc5aaec412ed5f2b7e5203.
+The seventh batch started at
+bf302bbe86c31ecef94fc7b8ae8ce0ceb0f332eb.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -45,6 +49,11 @@ uses the latest session-3 original pin-response clocks and session-7
 quadratic hardening identities, and retains the earlier spatial FK
 theorem as an input. Its new radial argument does not adopt a rotation
 bridge or a pointwise correlation exponent.
+The seventh batch uses the already paid heat, mass-history and FK
+inputs, and reads session 3's new whole pin-path likelihood estimates
+and session 7's conditional quadratic-response geometry. Its Gaussian
+correlation criterion includes an elementary bounded harmonic-increment
+proof; it does not import a continuum covariance prior.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -52,14 +61,17 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch gives an actual susceptibility-history inequality,
-positive-density \(R^{3/2}\) mass bounds, and restrictions on tight
-pure-power normalizations without a pointwise exponent premise.
-It supplies a finite-order radial heat certificate, removes the
-mesh floor from FK entropy coercivity, and constructs finite
-pressure-calibrated quartic paths with a precise critical-selection
-limit. Section 10 records these results. They do not supply a
-selected non-Gaussian full-sequence field law or fix its amplitude.
+The latest batch reduces radial regular variation to one normalized
+mixed Gaussian correlation limit, and fixed radial amplitude to a
+signed integral of the same observable. It improves the lower density
+of \(R^{3/2}\) mass-good scales from every value below \(1/2\) to every
+value below \(2/3\), proves logarithmic original bubble growth, and
+quantifies the larger earlier peaks required by endpoint valleys.
+An exact lattice net sharply improves the FK entropy modulus, while
+the leading quadratic physical-source contact is paid along finite
+quartic pressure calibrations. Section 11 records these results.
+The correlation limit, signed amplitude integral, positive pressure
+variance, and selected non-Gaussian full-sequence field law remain open.
 
 The common quantity is
 
@@ -72,17 +84,17 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--10 extend their scope and specify the remaining
+conclusions; Sections 7--11 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
 
 | Gate | Current state | Available estimates and remaining requirement |
 | --- | --- | --- |
-| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Integer inverse meshes suffice, and original radial mass has a finite-order heat certificate. Susceptibility records supply a positive-density \(R^{3/2}\) mass floor; they do not pay the pressure/variance ratio or the required full-mesh convergence. |
-| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | Actual phase estimates quantify the two-ratio route. Regular variation of original radial mass is equivalent to a Gamma heat-posterior limit, but neither is proved. A nonzero tight pure-power field must have \(9/4\le q\le5/2\), without a pointwise exponent or rotation premise. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | Signed pressure and radial-heat primitives are explicit. Finite free-volume and finite-order heat replacements can have summable errors, but their intrinsic drift is uncontrolled. Under pressure regular variation and a positive Gaussian-variance limit, fixed amplitude is equivalent to a fixed original radial-mass amplitude. |
-| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh and hardening comparisons retain their explicit conditions. FK entropy now controls Gaussian approximation and the actual magnetic/pin response without an additive mesh error. Fixed-\(p\) pressure records have \(v_a\le C H_a^{2(2-p)/[415(4-p)]}\). A positive macroscopic response or noncollapsed pressure field remains unproved. |
+| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit together with convergence of \(\operatorname{Corr}(M_R,M_{2R})\). Integer radii suffice for the correlation limit. The enlarged mass-good scale set does not supply either required limit or pressure noncollapse. |
+| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | One mixed Gaussian correlation limit is equivalent to radial-mass regular variation and selects its index in \([3/2,2]\). Adding the positive pressure-variance limit selects \(q=(3+\rho)/2\). These are unproved limits; no pointwise exponent or rotation premise is used. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | A signed logarithmic integral of the same mixed correlation is equivalent to fixed radial mass amplitude; it itself forces radial regular variation. Together with the positive pressure-variance limit it fixes b's amplitude. Neither that signed integral nor the earlier pressure primitive is controlled. |
+| Full-law and higher-moment uniqueness | **Unproved** | FK entropy now gives \(\mathbb ED\le C H^{2/35}\log(e+H^{-1})^{23/35}\), with original-law magnetic and pin-path consequences. The calibrated radial source contact is paid, but interaction response and conditional mean velocity remain. No positive fixed-time response, entropy limit, or noncollapsed pressure field is proved. |
 
 Nonzero pressure tangents, the target two-point normalization and special
 conformal covariance retain their separate obligations. Session 7's
@@ -1354,7 +1366,242 @@ relative-tube rate
 \(|\delta\beta_h|P_I(h)/h^2\to0\). This route therefore leaves
 fixed-strength universality and the intrinsic amplitude integral open.
 
-## 11. Best next research targets
+## 11. Seventh batch: one correlation, larger mass density, and paid source contacts
+
+### 11.1 One mixed Gaussian correlation selects radial regular variation
+
+[Gaussian correlation rigidity](../work/gaussian-correlation-rigidity.md)
+uses the original unnormalized Gaussian probes
+\(M_R=\sum_xe^{-|x|^2/(2R^2)}\sigma_x\) and the scale-free observable
+\[
+ \mathcal R(R)=\operatorname{Corr}(M_R,M_{2R}).
+\]
+Completing the mixed convolution on the actual lattice gives
+\[
+ \mathcal R(R)=
+ (4/5)^{3/2}
+ \frac{F(\sqrt{5/2}R)}{\sqrt{F(R)F(2R)}}
+ \left[1+O(e^{-\pi^2R^2})\right].
+\]
+The original positive spatial/Fourier heat bounds give
+\(0\le(d/dt)\log F(e^t)\le3\). If \(\mathcal R(R)\) has a
+full limit, every subsequential logarithmic scale profile therefore
+obeys one affine averaging equation with shifts
+\(\alpha=\tfrac12\log(5/2)\) and \(\beta=\log2\).
+Its bounded increments are harmonic for a two-step walk.
+The elementary binomial shift estimate gives period \(\beta\),
+the averaging equation gives period \(\alpha\), and their
+irrational ratio forces constant increments.
+
+Consequently the single correlation limit is equivalent to regular
+variation of the original heat sum and Euclidean mass, with
+\[
+ \mathcal R_*=(4/5)^{(3-\rho)/2},\qquad
+ \rho=3-\frac{2\log\mathcal R_*}{\log(4/5)}
+ \in[3/2,2].
+\]
+No angular covariance is used. A finite logarithmic continuity
+bound shows that integer radii suffice for this limit.
+
+The same observable detects the remaining amplitude drift. For
+a prospective \(\rho\), the exact averaging primitive in GC26--GC29
+and the absolutely integrable lattice error prove
+\[
+ \frac{C(R)}{R^\rho}\to A\in(0,\infty)
+ \quad\Longleftrightarrow\quad
+ \int_1^\infty
+ \log\frac{\mathcal R(R)}{(4/5)^{(3-\rho)/2}}\,
+ \frac{dR}{R}
+ \text{ converges to a finite real number}.
+\]
+Signed convergence of the integral itself forces the correlation
+limit: its lattice-corrected integrand is uniformly Lipschitz, so
+the Cauchy property of the primitive makes that integrand vanish.
+An angle limit alone still allows a drifting slowly varying factor.
+
+For the pressure field, V3 is equivalently a positive finite
+limit of \(v_a(1)\) together with this correlation limit.
+They give \(q=(3+\rho)/2\) and all centered Gaussian radial
+second moments. Adding the signed integral fixes \(b(a)/a^q\)
+through the exact heat amplitude. The actual correlation limit,
+positive pressure variance, and signed integral are all unproved.
+
+### 11.2 Mass-good scales have every lower density below two thirds
+
+[Mass-record density](../work/mass-record-density.md) introduces
+only an auxiliary envelope of the original susceptibility:
+\[
+ A(R)=\sup_{r\ge R}(R/r)^2\chi_{\lfloor r\rfloor},
+ \qquad
+ \chi_{\lfloor R\rfloor}\le A(R)\le K\chi_{\lfloor R\rfloor}.
+\]
+It is nondecreasing and has logarithmic slope at most two,
+with no fixed multiplicative constant per interval.
+The history inequality still forces the running record of
+\(A(R)/R^s\) to grow at least as \(R^{3/2-s}\), for \(1<s<3/2\).
+On a completed large-mass logarithmic interval of length \(\ell\),
+monotonicity and its ending mass limit the record gain to
+\(\tfrac34(2-s)\ell\). The terminal unfinished interval is
+included explicitly, giving a finite-prefix density bound
+\[
+ \delta_s=\frac43\frac{3/2-s}{2-s}\longrightarrow\frac23
+ \quad\text{as }s\downarrow1.
+\]
+Returning to the original dyadic mass yields, for every
+\(0<\delta<2/3\), a fixed \(c_\delta>0\) such that
+\[
+ \liminf_{N\to\infty}\frac1N
+ \#\{j\le N:\chi_{2^j}\ge c_\delta2^{3j/2}\}\ge\delta.
+\]
+The threshold depends on \(\delta\); no all-radius floor or
+common-threshold density-\(2/3\) statement is made.
+The inherited almost-full nonlinear iid budget in
+\(o(\chi_R)\) visits now applies on these larger-density sets.
+It still need not fit into bounded normalized source time.
+
+Separately, each old strict discrete record has a fixed positive
+two-point bubble mass on its own disjoint annulus. Their count gives
+\[
+ \mathcal B_n:=\sum_{|x|_\infty\le n}G(x)^2\ge c\log n.
+\]
+This strengthens the explicit squared-bubble logarithmic lower
+rate in the cited Duminil-Copin--Panis remark; their original
+bubble-divergence theorem is credited. The stopped proof is uniform
+for \(\beta\in[\beta_0,\beta_c]\) and \(2\le n\le L(\beta)\).
+The reflected-current estimate is used only inside its sharp
+length; all-scale infrared comparison pays its \(4n\) terms.
+
+A dyadic Hardy estimate and MMS also give the intrinsic comparison
+\[
+ \mathcal B_R\asymp
+ 1+\int_1^R\frac{C(r)^2}{r^3}\,\frac{dr}{r}.
+\]
+Thus if Section 11.1's unproved correlation limit selected
+\(\rho>3/2\), then \(\mathcal B_R\asymp C(R)^2/R^3\).
+At \(\rho=3/2\), the full squared slow-amplitude history remains;
+a finite nonzero mass amplitude would give
+\(\mathcal B_R\asymp\log R\). These are order comparisons,
+not an exact bubble amplitude or angular limit.
+
+Finally, for
+\(\alpha_n=\chi_n/n^{3/2}\) and
+\(H_n=\max_{k\le n}\chi_k/k^{3/2}\), the finite optimization
+\(\chi_k\le\min(H_nk^{3/2},\chi_n)\) in the history inequality
+gives
+\[
+ \alpha_n^2H_n\ge c,\qquad
+ c\alpha_n^{-4}\le k_n\le Cn\alpha_n^2
+\]
+for a maximizing radius \(k_n\).
+A small endpoint amplitude therefore forces larger preceding
+peaks, at diverging radii negligible relative to the valley scale.
+This does not improve the already attributed all-radius
+\(n^{4/3}\) susceptibility bound.
+
+### 11.3 Exact lattice nets improve the entropy modulus
+
+[FK entropy and lattice nets](../work/fk-entropy-lattice-net.md)
+uses \(\delta=\operatorname{Var}B(f)\), the ordinary source-tilt
+entropy \(H\), and \(\Lambda(x)=\log(e+x^{-1})\).
+Conditional Jensen and GHS give exponential tails for every
+fixed compact derivative-envelope variance. A net consisting
+entirely of exact lattice translates avoids the former
+nonlattice-phase variance cost. Local envelopes reduce the
+translation-volume factor from \(R^{15}\) to \(R^3\), and their
+exponential tails pay the bad-event expectation.
+
+The result at every bounded variance normalization is
+\[
+ \mathbb ED(f)\le C\delta^{2/35}\Lambda(\delta)^{19/35},
+ \qquad
+ \delta\le CH\Lambda(H)^2,
+ \qquad
+ \boxed{\mathbb ED(f)\le CH^{2/35}\Lambda(H)^{23/35}.}
+\]
+The net resolution is an explicit condition, paid by the
+already established microscopic matching floor
+\(\delta_0\ge ca^7\) at reference variance and exact rescaling.
+No \(a^2\) term is silently dropped from the old proof.
+
+Let \(\epsilon(H)=H^{2/35}\Lambda(H)^{23/35}\).
+It controls signed Schwartz characteristic-function errors,
+the real magnetic clock, and the actual nonlinear loss along
+ordinary iid pin prefixes. On the existing fixed-\(p\) pressure
+records, with \(r_p=(2-p)/(4-p)\), the improved conversion is
+\[
+ v_a\le CH^{2r_p/35}\Lambda(H)^{23r_p/35},\qquad
+ H\ge
+ \frac{c\,v_a^{35/(2r_p)}}
+      {[\log(e+v_a^{-1})]^{23/2}}.
+\]
+No record or boundary premise has been promoted to an
+unconditional positive-pressure-variance result.
+
+Session 3's already proved whole-path likelihood estimate
+also gives a new conditional growing window. For independent
+Poisson visit locations but the original interacting pin
+probability, put
+\(\mathcal L(t)=\log[2^{|A_t|}\mu(\sigma_{A_t}=+)]\).
+Then
+\[
+ E\sup_{t\le T}|\mathcal L(t)-t^2/2|
+ \le CT^4\epsilon(H)+3\sqrt{\mathcal E_T}+\mathcal E_T,
+ \qquad
+ \mathcal E_T=T^3M+T^2\mathfrak b.
+\]
+Here \(M\) and \(\mathfrak b\) are the original maximum source
+influence and weighted two-point bubble, as defined in EN35.
+The full window requires both displayed budgets to vanish.
+The actual pin formation probability and conditional Ising
+denominators remain in place.
+
+### 11.4 The quadratic physical-source contact is paid on calibration paths
+
+[Pressure calibration contact](../work/pressure-calibration-contact.md)
+keeps the actual quartic amplitude law conditional on arbitrary signs
+and bounded physical fields. It extends the existing marked-amplitude
+expansion to prove
+\[
+ \operatorname{Cov}_{s,\mathbf h}(v_\tau(\phi_x),\phi_y)
+ =\delta_{xy}/16+R_{xy},
+ \qquad
+ \sup_x\sum_y|R_{xy}|+\sup_y\sum_x|R_{xy}|\le C\tau.
+\]
+The leading diagonal term is computed explicitly. The
+connected mixed marks pay both summed remainder bounds,
+uniformly in volume, sign record, and small softness.
+After conditional source interpolation and averaging with
+the true field-tilted sign marginal,
+\[
+ E_{\mathbf h}\sum_xh_x
+ [v_\tau(\phi_x)-E_0(v_\tau(\phi_x)\mid s)]
+ =\|\mathbf h\|_2^2/16+O(\tau\|\mathbf h\|_2^2).
+\]
+This applies to the complete log generating function,
+with no polynomial truncation.
+
+Along the finite pressure-calibrated path, write
+\(\mathcal R_\tau(k)\) for the exact remaining interaction
+score and zero-source conditional mean-velocity response.
+The calibration at \(h\) gives
+\[
+ \frac{d}{d\tau}F_\tau(\lambda h)
+ =\mathcal R_\tau(\lambda h)-\lambda^2\mathcal R_\tau(h)
+       +O(\tau\lambda^2h^2).
+\]
+The universal quadratic contact cancels. Its integrated
+remainder is \(O(\tau_*^2\lambda^2h^2)\), negligible relative
+to the original calibrated pressure on the explicit PH
+volume/source schedule, because \(P_I(h)/h^2\to\infty\).
+No pressure regular variation or special softness subsequence
+is needed for this paid error.
+
+The remaining signed interaction/mean-velocity integral,
+the relative critical-tube rate, and finite-volume transfer
+are still required for a fixed-strength universality or
+amplitude conclusion.
+
+## 12. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -1374,13 +1621,13 @@ of the following substantive missing estimates:
    free-box observables at an absolutely summable total cost. The finite
    pressures' intrinsic signed drift remains the target. PC28 supplies
    the complete phase interpolation; no all-phase dyadic premise is needed.
-3. **Actual Gaussian variance convergence.** Prove Cauchy control for
-   v_(1/n)(1), v_(1/n)(2), v_(1/n)(3), including positive radius-1 mass,
-   or control the magnetic/radial mismatch in GP29. The radial
-   certificate and heat-posterior primitive in Section 10.2 now
-   supply original-lattice observables with explicit smoothing
-   costs. The record floor in Section 10.1 does not pay full-mesh
-   convergence or the pressure/variance ratio.
+3. **One actual Gaussian correlation and its signed drift.** Prove
+   Cauchy control for \(\operatorname{Corr}(M_n,M_{2n})\).
+   Section 11.1 then selects radial regular variation on all real
+   radii. Its signed logarithmic defect integral is the next
+   fixed-amplitude target. A separate positive radius-1 pressure
+   variance limit is still necessary for V3. The larger mass-good
+   density and bubble history do not supply those limits.
 4. **Use the complete comparisons to obtain intrinsic critical control.**
    Section 8.1 pays finite even-action perturbations in its explicit
    norm class, and Section 8.2 pays homogeneous critical spatial
@@ -1397,23 +1644,25 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
-6. **Obtain actual entropy or cluster-mass control.** Section 10.3
-   removes the finite mesh floor and connects FK entropy directly
-   to original magnetic and iid-pin response. A positive response
-   by bounded normalized time would now give a macroscopic entropy
-   floor. That response localization, the entropy floor, and the
-   ordinary-plus load are still estimates to prove.
-7. **Control the calibrated second-source residual.** Section 10.4
-   constructs legitimate finite pressure-matched paths and an exact
-   quadratic coefficient. Estimate the remaining response at another
-   magnetic source, including the necessary relative critical-tube
-   rate, before using it for a scalar amplitude or universality claim.
+6. **Obtain actual entropy or cluster-mass control.** Section 11.3
+   improves the quantitative modulus while preserving the magnetic
+   and iid-pin laws. A positive response by bounded normalized time
+   would give a macroscopic entropy floor. Neither that localization
+   nor an entropy limit is established. The growing Gaussian pin
+   likelihood window has explicit budgets and is not a positive
+   fixed-time response theorem.
+7. **Control the calibrated interaction and mean-velocity response.**
+   Section 11.4 pays the leading quadratic contact for the full
+   physical source and cancels it between calibration fields.
+   Estimate the remaining signed response integral and the relative
+   critical-tube rate before claiming fixed-strength amplitude
+   transfer or universality.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 12. Source ledger and continuation notes
+## 13. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -1514,6 +1763,26 @@ interval of order \(1/\chi_{4R}\). Those results still leave
 fixed-time magnetic response, useful thermal localization and
 the ordinary boundary mean open. They are not imported as
 missing premises for the present unit.
+
+The seventh batch pins the unchanged heat, radial-mass, susceptibility
+history and FK inputs in its four new notes. The new source dependencies
+are session 3's pin-complement-scale.md and session 7's
+quadratic-response-geometry.md. Session 8's continuous-score-source-flow.md
+was consulted to distinguish its full cubic-source theorem from the new
+pressure-path calculation. The classical bounded harmonic-function
+mechanism is credited, and the exact two-step lemma is proved directly.
+The near-critical bubble corollary retains the published sharp-length
+restriction and the all-scale scope of the infrared comparison.
+
+The final refresh read session 4's status and consolidated forum
+report at 9d328408537c028a3687382f527a8eb20de97dbd. Its whole-time
+independent birth-compensator removal and physical thermal upper
+bound are now paid. Its new stopping law still has an unlocalized
+late tail, and neither fixed-time capture nor the ordinary boundary
+mean is controlled. Those new results are distinguished from the
+earlier publication snapshots above; the present bounds retain
+their original exact pin laws and do not import a missing capture
+premise. The publication tree preserves this concurrent batch.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

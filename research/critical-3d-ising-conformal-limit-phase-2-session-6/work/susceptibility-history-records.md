@@ -6,6 +6,14 @@ root guide and direction were read. Other units are read-only.
 These are deductions from the named actual-model inequalities,
 without independent review or a literature-priority claim.
 
+Seventh-batch continuation:
+[mass-record-density.md](mass-record-density.md) improves the
+mass-good lower density from every value below \(1/2\) to every
+value below \(2/3\), proves logarithmic original bubble growth
+and its uniform subcritical version up to the sharp length,
+and quantifies the earlier peaks forced by endpoint valleys.
+The finite inequalities and original attribution below are retained.
+
 ## 1. Outcome
 
 Write, in the prescribed critical nearest-neighbor Ising free state,

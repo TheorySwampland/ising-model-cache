@@ -5,6 +5,14 @@ c2dee357a8aec69ab20467a588e44bd14622b964. The complete unit entry
 was read. Other units are read-only. These are author derivations,
 without independent review or a literature-priority claim.
 
+Seventh-batch continuation:
+[gaussian-correlation-rigidity.md](gaussian-correlation-rigidity.md)
+shows that one full mixed Gaussian correlation limit is equivalent
+to the radial regular variation considered here. A signed integral
+of the same correlation is equivalent to a fixed nonzero radial
+amplitude. These limits remain unproved; the finite certificates
+and positive-measure arguments below are retained.
+
 ## 1. Outcome: an intrinsic radial observable with a finite heat certificate
 
 All actual-model quantities below use the prescribed critical
