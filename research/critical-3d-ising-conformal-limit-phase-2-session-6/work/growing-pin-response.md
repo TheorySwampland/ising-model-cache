@@ -811,3 +811,18 @@ UV_CACHE_DIR=/tmp/unit6-uv-cache uv run --no-project python.
 [FP]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
 [PM]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
 [TG]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/three-source-response-geometry.md
+
+## Thirteenth-batch continuation
+
+[Natural pin time comparison](natural-pin-time-comparison.md),
+NP8--NP11, integrates the shifted positive balance before bounding
+the regression rate. Its finite error is
+\(E(t)\le2M[F'(t)-tF''(t)]+vM^2t^2\le(2/3)KMt^3+vM^2t^2\).
+Together with HR11's sharper weighted bubble, this improves the
+three ordinary-law conclusions here to
+\(MT^3\log(e+W)=O(1)\), \((M^2/K)T^4\to0\).
+NP24--NP27 uses count-dependent windows and already-paid Poisson
+rates for the response tails. NP28 records the strictly weaker
+first requirement at the natural root clock; the remaining
+original-parameter relation and Binder floor are still open.
+The earlier proof and conditions above remain valid at their scope.

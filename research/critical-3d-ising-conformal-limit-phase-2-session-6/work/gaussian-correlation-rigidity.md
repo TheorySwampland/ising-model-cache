@@ -527,3 +527,19 @@ total replacement error. The signed amplitude integral is therefore
 equivalent to a signed series of those finite observables.
 The series' convergence and a positive pressure-variance limit remain
 unproved; no numerical or polynomial-complexity certificate is claimed.
+
+## Thirteenth-batch continuation
+
+[Gaussian renewal and drift](gaussian-renewal-drift.md) quantifies
+the stronger absolute-error branch. If the actual logarithmic
+mixed-correlation error is in \(L^1(d\log R)\), an explicit
+nonvanishing Fourier multiplier pays absolutely integrable drift
+after every fixed Gaussian smoothing in log radius, and GD20
+gives a modulus for the actual unsmoothed amplitude. GD23--GD27
+give an equivalent absolute finite-certificate series on
+\(t_k=k^{1/3}\). The original-model premise is not proved.
+GD28--GD53 also construct a fixed positive, coordinate covariance
+reflection-positive Gaussian example with fixed amplitude and
+integrable error and error derivative, but infinite unsmoothed
+absolute drift. This is a different model and only blocks that
+structural shortcut; the signed criterion above is unchanged.

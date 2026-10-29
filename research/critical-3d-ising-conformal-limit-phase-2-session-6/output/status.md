@@ -1,9 +1,10 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-29 (America/Los_Angeles). Task: exploration. Current
-interface: **unconditional higher-replica white limits, algebraic ordinary
-pin windows, fixed cluster-mark means and hard-endpoint scalar transport,
-and sparse-defect field stability with summable fixed-defect drift**.
+interface: **strict critical first-shift bounds, cubic-time ordinary pin
+windows, weighted sparse-bond field and amplitude stability, and
+conditional quantitative Gaussian amplitude control with a precise
+unsmoothed-drift obstruction**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -42,6 +43,9 @@ The eleventh batch started at
 It was committed as d114c32127d690f96d907e514caf86b5c4925922.
 The twelfth batch started at
 40a552f42f1e9cab3f39244c310d57bcc18f3796.
+It was committed as 11381b1dbab079d31d8b6a3763e32bbbd6c277a1.
+The thirteenth batch started at
+2b532354e5aa6f78bc9cc850e06634421e28062e.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -107,7 +111,17 @@ pin windows. A cubic Hardy estimate pays unconditional higher-replica
 white limits, including independence from actual lower-field limits.
 Monotone sparse-defect coupling and a quadratic Walsh response bound
 give whole-field stability and absolutely summable fixed-local drift.
-Section 16 records the new conclusions and their explicit limitations.
+Section 16 records those conclusions and their explicit limitations.
+The thirteenth batch combines the complete first-order pair reduction
+with a published strict enhancement comparison to narrow the actual
+critical-shift interval. It integrates the ordinary pin regression
+before estimating it, and uses weighted pair response plus the existing
+FK coloring coupling to handle infinite sparse bond perturbations.
+A quantitative inverse of the Gaussian correlation operator after
+fixed smoothing gives an amplitude modulus, while a fixed positive
+Gaussian covariance construction shows the limit of an unsmoothed
+absolute-drift inference. Section 17 records the new conclusions.
+The concurrent session-8 quantitative own-model rate is credited there.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -115,7 +129,18 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch establishes unconditional joint white-noise limits
+The latest batch narrows the actual critical-curve first-shift interval
+to less than half its previous width and identifies the exact remaining
+ordinary pair-response limit. Ordinary pin response now has a cubic-time
+budget with a logarithmic cost. A weighted bond criterion preserves
+actual field limits, complete finite sources and normalization under
+arbitrary sparse weakening, including fixed infinite defect sets with
+growth exponent below one. Conditional absolute correlation-error
+control pays smoothed drift and a quantitative amplitude modulus;
+a non-Ising positive Gaussian example blocks the proposed automatic
+unsmoothed absolute-drift inference. Section 17 gives precise scopes.
+
+Earlier batches establish unconditional joint white-noise limits
 for every finite array of products of at least three original replicas.
 For four or more replicas, the pure-power amplitude is the finite
 original sum \(\sum G^k\); cubic summability remains undecided.
@@ -145,7 +170,7 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--16 extend their scope and specify the remaining
+conclusions; Sections 7--17 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
@@ -154,7 +179,7 @@ Keep the following statements separate:
 | --- | --- | --- |
 | V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit and convergence of one mixed Gaussian correlation. Finite free-box windows now bound the running heat exponent quantitatively; no increasingly accurate windows or pressure noncollapse are proved. |
 | Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | The same correlation limit selects radial index \(\rho\in[3/2,2]\); a positive pressure-variance limit then selects \(q=(3+\rho)/2\). Explicit finite phase bounds do not establish these limits. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | The finite signed mixed-correlation series still retains the intrinsic drift. Fixed local defects change the Gaussian inverse normalizer by \(1+O(R^{-1})\) with absolutely summable drift. The quartic/own-sign scalar is now fixed at every fixed hardness by the adopted session-8 endpoint theorem; its first hardening coefficient does not select the original Ising magnetic amplitude. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | The finite signed mixed-correlation series still retains the intrinsic drift. GD gives a quantitative modulus under the stronger absolute-error premise and shows why heat structure alone does not pay unsmoothed absolute drift. SB extends unchanged amplitude and summable drift to fixed infinite sparse bond defects. The quartic/own-sign scalar is now fixed at every fixed hardness by the adopted session-8 endpoint theorem; its first hardening coefficient does not select the original Ising magnetic amplitude. |
 | Full-law and higher-moment uniqueness | **Unproved** | The complete fixed-hardness cluster-selection contrast is now selected by the endpoint product theorem and FA. Every higher-replica array of ranks at least three is unconditionally white and independent of actual lower-field limits. The pair-overlap branch still retains \(Q_R\), and magnetic-product identification assumes radial regular variation. Sparse-defect stability preserves actual limits without selecting them. Growing ordinary pin windows still allow the Binder amplitude to vanish. |
 
 Nonzero pressure tangents, the target two-point normalization and special
@@ -3080,7 +3105,259 @@ Its new completion and critical-geometry work is preserved,
 without importing additional macroscopic universality claims.
 Unchanged source proofs were not independently re-audited.
 
-## 17. Best next research targets
+## 17. Thirteenth batch: critical shift, pin time, sparse bonds and renewal drift
+
+Starting main: `2b532354e5aa6f78bc9cc850e06634421e28062e`.
+The root guide and complete unit entry were reread. The four new
+manuscripts contain their full derivations and source scopes.
+No independent review round was commissioned.
+
+### 17.1 A strict interval for the actual critical first shift
+
+[critical-curve-first-shift.md](../work/critical-curve-first-shift.md)
+sets \(\tau=g^{-1}\), \(b(\tau)=\beta_c(1/\tau)\), and keeps the
+entire first-order pair interaction. Its positive log weight is
+\(aE_1+qP_2\), where \(E_1\) is the nearest-neighbor edge sum and
+\(P_2\) counts each axial distance-two pair once and each face
+diagonal twice. Denote its critical nearest-neighbor threshold by
+\(a_c(q)\). The already paid WE35 comparison and the new Lipschitz
+pair response give the error-accounted identity
+\[
+ b(\tau)-\beta_I
+ =\frac{3\beta_I}{8}\tau+
+   a_c(\beta_I^2\tau/8)-\beta_I+O(\tau^2).
+\]
+
+In finite plus boxes, the two complete parameter responses satisfy
+\[
+ c_*\partial_a\langle\sigma_0\rangle^+
+ \le\partial_q\langle\sigma_0\rangle^+
+ \le5(1+\coth a)\partial_a\langle\sigma_0\rangle^+,
+ \qquad c_*>0.
+\]
+The lower bound adopts Aizenman--Grimmett's published finite-range
+comparison. Its positive nearest-neighbor spanning backbone permits
+the additional range-two couplings to vanish. The upper bound sums
+the exact edge-removal inequality with the full cubic multiplicities,
+including the plus-boundary terms. Passing along monotone parameter
+paths gives CF2:
+\[
+ \frac{3\beta_I}{8}-\frac{5\beta_I^2}{8}(1+\coth\beta_I)-C\tau
+ \le\frac{b(\tau)-\beta_I}{\tau}
+ \le\frac{3\beta_I}{8}-\frac{c_*\beta_I^2}{8}+C\tau.
+\]
+Both endpoints improve the preceding BP20 interval; the limiting
+width is strictly less than half its former width. No numerical
+critical coupling or numerical value of \(c_*\) is assumed.
+
+The exact outstanding scalar is
+\(r(q)=[\beta_I-a_c(q)]/q\). CF19--CF20 prove that the first
+hardening-shift limit exists exactly when \(r(q)\) has a limit as
+\(q\downarrow0\). CF22--CF28 recover it from finite plus-magnetization
+level curves \(\langle\sigma_0\rangle^+_{L,a,q}=\epsilon\) and
+averaged ordinary covariance ratios, in the order
+\(L\to\infty\), then \(\epsilon\downarrow0\), then \(q\downarrow0\).
+There is no exchange of a thermodynamic limit and a derivative.
+If that last limit is \(\rho_*\), FA's full second scalar coefficient
+is \(B_\infty/64+9\beta_I/32-3\beta_I^2\rho_*/32\).
+Convergence of the response ratio remains unproved; local endpoint
+continuity and two-sided slope bounds alone do not give it.
+
+### 17.2 A cubic-time ordinary pin window
+
+[natural-pin-time-comparison.md](../work/natural-pin-time-comparison.md)
+keeps OA/GP's original variance-one compact nonnegative source,
+ordinary Poisson rates and iid law. Write \(K_R=\mathfrak B_R\),
+\(M_R=\max_i\mu(X_R\sigma_i)\), and \(W_R=\sum_iw_i\).
+The regression error is estimated by integrating the shifted
+positive balance before applying a pointwise rate upper:
+\[
+ E(t)\le2M[F'(t)-tF''(t)]+vM^2t^2
+       \le\tfrac23 KMt^3+vM^2t^2.
+\]
+This removes GP's \(KMt^5\) loss. The existing HR11 inequality
+\(B_{2,R}^2\le C\chi_R\) also improves the weighted bubble to
+\(\omega_R\le C\chi_R^{-1/2}\le CM_R^{4/5}\).
+
+NP3--NP4 give all three original-law comparisons on any
+\(T_R\to\infty\) satisfying
+\[
+ M_RT_R^3\log(e+W_R)=O(1),\qquad
+             (M_R^2/K_R)T_R^4\longrightarrow0:
+\]
+\[
+ \sup_{0<t\le T_R}
+ \frac{|\mathscr I_R^0(t)-[1-F_R''(t)]|}{K_Rt^2}\to0,
+ \qquad
+ \sup_{0<t\le T_R}
+ \frac{|r_R(t)+F_R^{(3)}(t)|}{K_Rt}\to0,
+\]
+\[
+ \sup_{1\le n\le T_RW_R}
+ \frac{|E\mathcal K_R(A_n)+F_R^{(3)}(n/W_R)|}{K_Rn/W_R}\to0.
+\]
+The count passage uses an \(n\)-dependent window and the already
+proved Poisson comparison to pay response-weighted tails. It
+preserves every count and does not divide an unweighted rare-event
+probability by an uncontrolled Binder mass. NP20 retains a more
+general budget using the actual weighted bubble.
+
+At a Lee--Yang root clock \(T_R=c/\sqrt{b_R}\), the new sufficient
+requirements are
+\[
+ M_Rb_R^{-3/2}\log(e+W_R)=O(1),\qquad
+          (M_R^2/K_R)b_R^{-2}\to0.
+\]
+Here \(b_R\) is the largest inverse squared Lee--Yang zero parameter,
+not an inverse variance normalizer. These requirements are not
+proved. For \(0<c<\sqrt3\), NP29--NP30 give relative actual response
+under them; its total mass can still vanish. The retained denominator
+term \(M_R^2F_R'(t)^2\) and persistence cost identify the remaining
+obstruction. No positive Binder floor is obtained.
+
+### 17.3 A weighted bond criterion and infinite sparse defects
+
+[sparse-bond-normalization.md](../work/sparse-bond-normalization.md)
+returns to the original Gaussian source \(g(u)=e^{-|u|^2/2}\) and
+\(V_R=\mu M_R(g)^2\asymp R^3\chi_R\). For a nonnegative bond
+interaction \(J\), let \(D_x^-\) and \(D_x^+\) be the sums of
+weakening and enhancement strengths incident to \(x\). Set
+\[
+ u(v)=\langle v\rangle^{-4},\qquad
+ c_R(x)=\sum_yu(y/R)G(y-x),\qquad
+ \alpha=\sup_x\sum_yG(x-y)D_y^+<1,
+\]
+\[
+ E_R^\pm=\sum_xD_x^\pm c_R(x)^2,\qquad
+ \varepsilon_R=V_R^{-1}[E_R^-+E_R^+/(1-\alpha)].
+\]
+For weakening alone \(\alpha=0\), with no smallness condition.
+The two-leg pair response bounds the positive-envelope variance
+loss. For enhancements, the entrywise Riccati comparison
+\(\dot G_t\le G_tKG_t\) and its convergent original-Green resolvent
+pay the factor \((1-\alpha)^{-1}\). The existing MT16--MT20
+coloring coupling then gives
+\[
+ W_2^{H_{-6}}(\Phi_R^J,\Phi_R)\le C\sqrt{\varepsilon_R}.
+\]
+All fixed mixed moments and finite entire source functions have
+error \(O(\varepsilon_R)\), by coefficientwise GKS and the adopted
+LE pair-response bound. Every fixed Wasserstein order converges
+when \(\varepsilon_R\to0\). Both fields use the original \(V_R\).
+
+For \(N_R\) arbitrarily weakened bonds,
+\(\varepsilon_R\le CN_R\chi_R/R^3\le CN_R/R\); hence
+\(N_R=o(R)\) preserves every actual magnetic limit. This is a
+pair-interaction improvement over ND's arbitrary-likelihood support
+bound, not a conclusion for all priors on that many sites.
+
+The sharper row tail is
+\(c_R(x)\le C\chi_R\min\{1,R/(1+|x|)\}\).
+If a fixed weighted defect set has
+\(\sum_{|x|\le L}(D_x^-+D_x^+)\le C(1+L)^d\), \(d<2\), then
+\[
+                 \varepsilon_R\le C_\alpha\chi_RR^{d-3}
+                                      \le C_\alpha R^{d-1}.
+\]
+Thus fixed infinite weakening sets with \(d<1\) preserve the
+Gaussian normalization amplitude with multiplier exactly one,
+and have absolutely integrable normalizer-drift difference.
+Small enhancements on a uniformly locally sparse set satisfy the
+Green criterion by infrared summation. At \(d=1\), the additional
+unproved premise \(\sum G^3<\infty\) would pay disappearance of
+the field/amplitude error via HR8; the resulting logarithmic bound
+does not pay absolute drift. General order-\(R^2\) boundaries and
+extensive critical prior changes remain outside this theorem.
+
+For every fixed interaction with \(\varepsilon_R\to0\), SB30--SB34
+also bound every fixed logarithmic derivative of the variance
+ratio and the mixed Gaussian correlation replacement by
+\(O(\varepsilon_R)\). An integrable budget pays absolute drift;
+a power budget pays the FG sampled replacement as well. The
+inhomogeneous model is not assigned translation-invariant radial
+identities, and any finite series correction is retained.
+
+### 17.4 Quantitative amplitude control after an absolute-error premise
+
+[gaussian-renewal-drift.md](../work/gaussian-renewal-drift.md)
+uses \(g(t)=\log F(e^t)\) and the actual correlation error
+\(e_\rho(t)=\log[\mathcal R(e^t)/(4/5)^{(3-\rho)/2}]\).
+The exact GC identity is a two-step difference equation for
+\(u=g-\rho t\), with shifts
+\(\alpha=\tfrac12\log(5/2)\), \(\beta=\log2\).
+The derivative-integral operator has multiplier
+\[
+ m(\xi)=
+ \frac{e^{i\alpha\xi}-1/2-e^{i\beta\xi}/2}{i\xi},
+ \qquad m(0)=\tfrac12\log(5/4)>0.
+\]
+It has no real zeros. Elementary integer separation gives a
+lower bound \(c(1+|\xi|)^{-1}e^{-C|\xi|}\), sufficient to
+invert after every fixed Gaussian smoothing.
+
+Under the additional original-model premise
+\(\int_0^\infty|e_\rho(t)|dt<\infty\), GD15--GD17 prove
+absolute integrability of every fixed Gaussian smoothing
+\(P_\sigma[\chi(g'-\rho)]\), with a full tail bound.
+If \(E(T)\) is the tail of the absolute error plus its summable
+theta correction, the actual unsmoothed heat amplitude obeys
+\[
+ |g(T)-\rho T-u_\infty|
+ \le C\sigma^2+C_\sigma E(T/2)
+             +C D_{\sigma,N}(1+T)^{-N}(1+\|e_\rho\|_1).
+\]
+The constants retain their small-denominator cost, bounded by
+a polynomial in \(\sigma^{-1}\) times \(e^{C_N/\sigma^2}\).
+An effective bound on the absolute-error tail therefore gives
+an effective Gaussian-normalizer amplitude modulus. The
+original absolute-error hypothesis itself remains unproved.
+
+GD23--GD27 express that hypothesis equivalently as an absolute
+weighted series of the already terminating FG finite-box
+certificates on \(t_k=k^{1/3}\). Its tail quadrature/replacement
+cost is \(O(K^{-1/3})\); there are \(O((\log R)^3)\) sampled
+radii up to \(R\). No numerical certificate or box-size bound
+is supplied.
+
+The unsmoothed absolute-drift inference is genuinely stronger.
+GD28--GD53 construct a fixed positive mixture of massive lattice
+Green kernels with radial heat index \(7/4\). Its covariance is
+nonnegative, positive definite and coordinate covariance
+reflection positive; it has the positive spatial and Fourier
+heat representations and uniform heat analyticity. Nevertheless
+it has a fixed amplitude, \(e_\rho,e_\rho'\in L^1\), and
+\(\int|g'-\rho|=\infty\). Long nearly resonant packets provide
+the explicit obstruction, with all envelope and lattice errors
+summable. This is a stationary Gaussian covariance model. It
+does not refute an Ising theorem or the original goal; it rules
+out the stated shortcut from heat structure alone.
+
+### 17.5 Concurrent quantitative own-model hardening input
+
+At publication refresh, session 8's
+`uniform-quartic-rates.md`, blob
+`5001b874462b8182ef12fff8ac77803ac94587b7`, at
+`1b06ccbc400418ef9e568767ae95ea48c3e18d9f`, supplies UQR23--UQR25.
+It tracks common reflected-current and moment constants through
+the hard endpoint and quantifies its own CQ comparison. For every
+finite \(p\ge1\) and \(0<b<1/[2\max\{p,2\}]\), the resulting
+FA43 replacement is
+\[
+ \|\Phi_{R,g}^{\phi}-(1+A/g)\Phi_{R,g}^{s}\|
+     _{L^p(\widehat\mu_g;\mathscr H_{-6})}
+ \le C[(\log\log R)^{-b}+g^{-2}],
+ \qquad A=(6\beta_I-3/2)/8.
+\]
+This is credited to session 8's rate theorem combined there with
+the prior FA expansion. Each pair retains the same own-model
+physical reference variance, based on the fixed compact source
+of CQ. Every path \(g_R\to\infty\) is allowed. There is still
+no comparison with the original Ising field at growing radius.
+The source-free local-defect and endpoint growing-window results
+in its companion GWR were inspected for scope; they are not
+needed for the new sparse-bond proof above.
+
+## 18. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -3110,9 +3387,13 @@ of the following substantive missing estimates:
    positive radius-1 pressure variance limit remain the targets.
    An effective outer-box rate would make the certificates more
    usable, but would not by itself control the signed series.
-   Section 16.4 now pays fixed local-defect correlation replacement
-   at an absolutely summable cost; it leaves the original signed
-   series as the same intrinsic target.
+   Sections 16.4 and 17.3 now pay fixed local and infinite sparse-bond
+   correlation replacement at an absolutely summable cost. Section
+   17.4 supplies a quantitative modulus under the stronger absolute
+   correlation-error premise, while its positive Gaussian example
+   blocks an automatic unsmoothed absolute-drift conclusion from
+   heat structure. The original signed series remains sufficient
+   for amplitude selection and is still the intrinsic target.
 4. **Use the complete comparisons to obtain intrinsic critical control.**
    Section 8.1 pays finite even-action perturbations in its explicit
    norm class, and Section 8.2 pays homogeneous critical spatial
@@ -3130,29 +3411,32 @@ of the following substantive missing estimates:
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
 6. **Obtain a scale-uniform Binder mass or reach the natural
-   nonlinear clock.** Sections 15.1 and 16.1 now pay the ordinary
-   first-order profile on fixed and explicit algebraic growing
-   windows. Do not re-open those completed comparisons without
-   a concrete new issue. The amplitude \(\mathfrak B_R\) can still
-   vanish. Seek a positive floor, or prove GP44's original-source
-   estimates at the Lee--Yang root clock. GP34 provides a larger
-   cumulative-only window when the actual weighted bubble is
-   favorable. Relative finite Binder certificates already pay
-   approximation costs; the intrinsic sequence remains uncontrolled.
-   Changed adaptive histories retain their information costs.
+   nonlinear clock.** Sections 15.1, 16.1 and 17.2 now pay fixed
+   windows and the stronger cubic-time/logarithmic budget for ordinary
+   cumulative response, Poisson rates and every iid count. Do not
+   repeat those completed comparisons without a concrete new issue.
+   Seek a positive Binder floor or prove NP28's actual-source
+   relations at the Lee--Yang root clock. NP13 retains the precise
+   denominator term involving \(M_R^2F_R'(t)^2\), and NP20 gives a
+   more general budget using the actual weighted bubble. Relative
+   finite certificates already pay approximation; the intrinsic
+   sequence remains uncontrolled. Changed adaptive histories retain
+   their information costs.
 7. **Control the calibrated critical interaction, using the
    completed compact endpoint input.** Section 16.3 selects
    complete cluster means, the hard-limit degree law and the
    second amplitude coefficient centered at the actual critical
    coupling. Session 8's CQ supplies compact-uniform endpoint
    convergence and same-model physical/own-sign matching
-   through \(g=\infty\). The next missing coefficient is the
-   first hardening slope of the actual critical curve.
-   An effective compact-uniform endpoint rate may be useful,
-   but the main remaining comparison is macroscopic and
-   cross-prior: the evolving sign law versus the original
-   Ising field. Uniform local continuity does not pay that
-   comparison. Retain the complete Ward remainder, calibrated
+   through \(g=\infty\); the concurrent UQR theorem now pays its
+   quantitative uniform rate. Section 17.1 narrows the actual
+   first-shift interval and identifies CF27's finite ordinary
+   range-two response limit as exactly the remaining derivative
+   question. Prove stabilization of that response, not just its
+   existing upper and lower bounds. The other main comparison is
+   macroscopic and cross-prior: the evolving sign law versus the
+   original Ising field. The paid uniform own-model rate does not
+   supply that comparison. Retain the complete Ward remainder, calibrated
    interaction/mean-velocity response and relative critical-tube
    cost until they are separately controlled.
 8. **Use the replica hierarchy to obtain original covariance
@@ -3166,21 +3450,23 @@ of the following substantive missing estimates:
    coefficient still retain actual covariance premises.
    Seek a proof of such a premise or useful original \(Q_R\)
    control, rather than another conditional white-noise theorem.
-9. **Extend local drift control only where the support cost can
-   be paid.** Section 16.4 now handles arbitrary sparse local
-   likelihoods and absolutely summable fixed-defect normalization.
-   It does not handle an order-\(R^2\) boundary or an extensive
-   critical prior. For a varying fixed local prior, the explicit
-   weighted speed condition suffices and the oscillatory
-   counterexample rules out boundedness alone. A useful next
-   step must control the actual extensive response or improve
-   its spatial support cost, not repeat fixed-local invisibility.
+9. **Use the improved spatial cost where it reaches a real
+   obstruction.** Section 17.3 now handles arbitrary weakening of
+   \(o(R)\) bonds, fixed infinite defect sets of growth below one,
+   and enhancements satisfying the explicit Green criterion.
+   Their field and drift comparisons are complete at that scope.
+   A line-type weakening needs additional original covariance
+   decay, and an order-\(R^2\) boundary or extensive critical
+   prior remains unpaid. For a varying local prior, ND's weighted
+   speed condition and counterexample still apply. New work should
+   control the actual larger spatial response, rather than repeat
+   fixed-defect invisibility.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 18. Source ledger and continuation notes
+## 19. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -3512,6 +3798,39 @@ the actual critical-curve slope and intrinsic magnetic
 normalization as distinct open requirements. Earlier batch sections
 describe their historical frontiers. The root entry
 and direction were not modified.
+
+The thirteenth batch's four new notes are based at
+2b532354e5aa6f78bc9cc850e06634421e28062e. CF adopts WE30--WE35,
+session 7's CQ edge-removal identity and BP first interval, and
+checks the zero-added-coupling scope directly in the primary
+Aizenman--Grimmett paper, Theorem 2 and equation (1.8), pp. 821--824.
+NP adopts the unchanged OA/GP ordinary generator and persistence
+identities and HR11's bubble bound; its new integrated estimate
+and count windows are analytic. SB adopts ND's spatial/Hermite
+envelopes, MT16--MT20's existing coloring coupling, and LE's
+pair response; it derives the new weighted resolvent and infinite
+sparse-support bounds in full. GD derives its inverse multiplier,
+finite absolute quadrature and fixed Gaussian covariance example;
+the beta/gamma identities are checked in the primary NIST DLMF.
+
+The publication refresh at 1b06ccbc400418ef9e568767ae95ea48c3e18d9f
+finds no own-unit changes and preserves concurrent session-8 and
+session-10 work. Session 8's UQR, blob
+5001b874462b8182ef12fff8ac77803ac94587b7, is adopted at the precise
+own-model variance/envelope scope of UQR18 and UQR23--UQR25.
+Its GWR introductory statements and linear count budgets, blob
+91f0253db453246f05d0278bad2f19cdb0781778, were inspected for scope;
+no extra growing-window theorem is assumed in SB. Session 4's
+thermal-source-comparison.md, blob
+93a3e4288461074a02456928e7649cf52ec72b08, TU1--TU5, was read to
+distinguish ordinary wired screening from the zero-field pair
+comparison. New proofs received focused author integration and
+artifact checks, without a new audit of unchanged inputs.
+
+The final branch refresh at 5431d0ad06f87f111db8ef7a9f3381bb0330ce57
+also preserves the concurrent session-9 contact and reflected-response
+work. All 55 original own-unit blobs still matched the starting
+snapshot; the publication changes only this unit's ten listed files.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

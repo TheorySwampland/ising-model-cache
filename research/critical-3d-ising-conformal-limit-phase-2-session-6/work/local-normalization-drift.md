@@ -712,3 +712,18 @@ calculation does not remove an extensive critical
 interaction response.
 
 [LD]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-defect-field-decoupling.md
+
+## Thirteenth-batch continuation
+
+[Sparse bond normalization](sparse-bond-normalization.md) improves
+the support cost within ferromagnetic pair interactions. A weighted
+two-leg budget gives whole-field \(W_2\) error \(C\sqrt{\varepsilon_R}\)
+and finite entire-source/moment error \(C\varepsilon_R\).
+For arbitrary weakening of \(N_R\) bonds,
+\(\varepsilon_R\le CN_R\chi_R/R^3\le CN_R/R\), so \(N_R=o(R)\)
+is sufficient. Fixed infinite weighted defect sets with growth
+exponent \(d<1\) have the same Gaussian amplitude and absolutely
+summable drift. Enhancements need the explicit original-Green
+condition in SB3. This is a pair-model theorem and does not extend
+the arbitrary-likelihood statement above to the same larger size.
+The original varying-prior speed requirement remains in force.

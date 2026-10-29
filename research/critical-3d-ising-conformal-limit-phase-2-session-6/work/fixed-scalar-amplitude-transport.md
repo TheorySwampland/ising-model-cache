@@ -887,3 +887,36 @@ have not been independently audited.
 [BP]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-parameter-comparison.md
 [IM]: https://github.com/ACACIA0047/ising-model-cache/blob/32a5e3ad757b3f2c81a0ae6167d41b1ad91a4268/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-iic-scalar-identification.md
 [CQ]: https://github.com/ACACIA0047/ising-model-cache/blob/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/compact-quartic-projection.md
+
+## Thirteenth-batch continuation: critical response and a paid spatial rate
+
+[Critical curve first shift](critical-curve-first-shift.md),
+CF2 and CF19--CF28, narrows the interval for
+\(g(\beta_c(g)-\beta_I)\) to less than half the width of the
+earlier BP bound, while retaining the entire \(O(g^{-2})\)
+effective-action remainder. Existence of its limit is equivalent
+to the right secant limit of the ordinary weighted range-two
+Ising critical function. Its finite plus-magnetization response
+criterion is explicit, with all limit orders retained. A limit
+\(\rho_*\) for that enhancement secant would give the full
+second coefficient
+\(B_\infty/64+9\beta_I/32-3\beta_I^2\rho_*/32\).
+The secant convergence remains unproved.
+
+Session 8's concurrent
+[UQR23--UQR25](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md),
+blob `5001b874462b8182ef12fff8ac77803ac94587b7`, at commit
+`1b06ccbc400418ef9e568767ae95ea48c3e18d9f`, now pays the
+previously qualitative spatial modulus in FA42--FA43. For every
+finite \(p\ge1\) and \(0<b<1/[2\max\{p,2\}]\), it gives
+\[
+ \|\Phi_{R,g}^{\phi}-(1+A/g)\Phi_{R,g}^{s}\|
+       _{L^p(\widehat\mu_g;\mathscr H_{-6})}
+ \le C_{g_0,p,b}[(\log\log R)^{-b}+g^{-2}].
+\]
+This quantitative completion is credited to UQR. Both fields
+retain the same own-model physical reference variance, using
+CQ's fixed compact nonnegative source; every path \(g_R\to\infty\)
+is allowed. The single-site sign satisfies its fixed-support
+envelope hypothesis. It supplies no comparison with the original
+Ising field at growing radius and no cross-prior uniqueness.

@@ -4,18 +4,41 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The twelfth batch
-gives unconditional white-noise limits for products of three or more
-original replicas, algebraic growing windows for ordinary pin response,
-and quantitative stability under arbitrary sparse local defects.
-Adopting session 8's new endpoint theorem, it also selects every bounded
-quasilocal cluster-mark mean and the first hard-endpoint scalar coefficient.
-Its concurrent compact theorem also selects the hard-limit degree law
-and a second coefficient after retaining the actual critical coupling.
-Fixed local defects have an absolutely summable normalization drift;
-rapidly changing bounded defects need an explicit speed payment.
-The original magnetic correlation limit, fixed magnetic amplitude,
-positive Binder floor, and full non-Gaussian conformal field remain unproved.
+**Current conclusion:** the full problem remains open. The thirteenth
+batch narrows the actual critical hardening first-shift interval to less
+than half its previous width, extends ordinary pin comparison to a
+cubic-time budget with a logarithmic cost, and proves stability under
+spatially weighted sparse bond changes, including fixed infinite sets.
+It also gives a conditional quantitative Gaussian-amplitude modulus and
+a positive Gaussian covariance obstruction to unsmoothed absolute drift.
+The critical derivative, intrinsic magnetic correlation/amplitude,
+positive Binder floor, and full non-Gaussian conformal law remain unproved.
+
+## Work from the thirteenth batch
+
+Starting snapshot: 2b532354e5aa6f78bc9cc850e06634421e28062e.
+The root guide and complete unit entry were read. Existing inputs are
+adopted at their stated scopes; other units remain read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Critical curve first shift](work/critical-curve-first-shift.md) | The complete soft critical curve is reduced, with an \(O(g^{-2})\) error, to the weighted range-two Ising critical function. Aizenman--Grimmett's strict response comparison and explicit length-two GKS transport improve both endpoints of the former interval; the new width is less than half as large. Finite plus-magnetization calibrations specify the exact response-limit criterion for a derivative, which remains open. |
+| [Pin comparison toward the natural clock](work/natural-pin-time-comparison.md) | An integrated regression identity improves the ordinary cumulative, Poisson-rate and every-iid-count theorem to \(M_RT_R^3\log(e+W_R)=O(1)\), \((M_R^2/K_R)T_R^4\to0\), at relative Binder precision. Adaptive count windows retain the ordinary input law. The natural Lee--Yang clock still needs the explicit additional relations in NP28. |
+| [Sparse bond normalization](work/sparse-bond-normalization.md) | A weighted two-leg response controls whole-field \(W_2\) error by \(C\sqrt{\varepsilon_R}\) and all fixed complex-source/moment errors by \(C\varepsilon_R\). Arbitrary weakening of \(N_R=o(R)\) bonds preserves every actual magnetic limit. Fixed infinite weighted defect sets with growth exponent \(d<1\) preserve the amplitude and have absolutely summable drift. Enhancements need the explicit original-Green condition \(\sup_x\sum_yG(x-y)D_y^+<1\). |
+| [Gaussian renewal and drift](work/gaussian-renewal-drift.md) | Absolute integrability of the actual mixed-correlation defect pays every fixed logarithmic Gaussian smoothing of exponent drift and an explicit modulus for the actual amplitude. An equivalent absolute finite-certificate series uses \(t_k=k^{1/3}\). A fixed positive, coordinate covariance reflection-positive Gaussian example has integrable defect and defect derivative but infinite unsmoothed absolute drift. It is expressly a different model. |
+
+The publication refresh adopts session 8's concurrent UQR23--UQR25
+at 1b06ccbc400418ef9e568767ae95ea48c3e18d9f. Its own-model physical/sign
+rate now makes FA43 quantitative:
+\(C[(\log\log R)^{-b}+g^{-2}]\) for every finite \(p\ge1\) and
+\(0<b<1/[2\max\{p,2\}]\), with the common actual physical reference
+variance retained. This result is credited to that unit and still does
+not compare different macroscopic critical priors.
+
+The four new notes are exploratory author derivations, without formal
+certification or a literature-priority claim. They retain the open
+original-model hypotheses and distinguish the positive Gaussian
+obstruction from the requested Ising problem.
 
 ## Work from the twelfth batch
 
