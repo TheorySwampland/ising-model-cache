@@ -6,42 +6,56 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** Six exploration batches now
-distinguish the original-law odd projection, a new fixed-strength
-projection for the resolvent reference, and the still-open actual
-fixed-g quartic projection. They also compare complete actual laws
-under explicit magnetic or thermal conditions.
+**The complete target remains open.** Seven exploration batches now
+distinguish original-law projection, uniform projection throughout
+the compact resolvent reference family, and the still-open actual
+fixed-g quartic projection.
 
-The sixth batch extends the needed single-current local mixing
-argument to session 7's reflection-positive resolvent pair family,
-paying its long edges. In that fixed model, its latent labels,
-Gaussian physical field, and actual sitewise signs have the same
-variance-normalized field up to positive constants. The physical
-sign/label coefficient is \(1+O(e^{-cg})\). This does not establish
-fixed-g quartic/Ising universality.
+The seventh batch makes the resolvent current-IIC and odd-projection
+arguments uniform, including the NN endpoint. It proves a Lipschitz
+critical curve, continuous projection coefficients, and matching of
+the proxy's labels, normalized physical field, and true signs along
+arbitrary parameter paths. Every model uses its own critical law and
+reference variance; different models' continuum laws are not identified.
 
-A nonlinear block-contact theorem gives whole-source symmetric-KL
-cost \(O(|B_r|\|h\|_2^2)\), including overlapping blocks and every
-generated interaction. It upgrades session 7's actual-law scalar
-certificate to bounded source experiments; convergence of the
-certificate remains unproved. Separately, the original quasilocal
-odd projection now survives actual changes of the full law in the
-paid conditional-defect window, including the entire scaled
-hardening mean remainder.
+For the actual quartic current, endpoint degree bounds now give
+subsequential IIC laws and strictly positive sign/physical correlation
+comparisons. An annealed FK coupling rules out infinite sourceless
+current clusters at criticality. Two obstructions remain explicit:
+splitting a source adds two moment marks, and revealing a path biases
+an untouched branch. Full endpoint mixing is still unproved.
 
-Complete even perturbations admit a free-state field comparison
-with thermal cost \(d_a(\epsilon/a^2)^{1/6}\) and the explicit
-upper-envelope phase cost \(c_a a^{-3}m_+\). A true even temperature
-shift proves that the latter cannot generally be omitted. The
-theorem covers selected free limits, not arbitrary Gibbs phases.
+The actual fixed-g sign susceptibility is at least \(c_gR^{4/3}\).
+A statically null sign gradient nevertheless has specific heatbath
+Poisson energy at least \(c_gR^{2/3}\), so static nullity does not
+guarantee an exact corrector with finite summed oscillation. This
+does not refute the conditional-mean scalar certificate. It improves
+the already-paid block-contact budget to \(r^3=o(R^{4/3})\).
 
-The earlier growing-depth actual retained-law comparison, nonlinear
-heatbath quotient, and microscopic-information/source separation
-remain available. Scale-uniform strong-law evolution, the actual
-fixed-g physical projection, and strict spatial contraction O1
-remain unresolved. Read [output/status.md](output/status.md) for
-the model-specific assumptions, proof map, and next gates. All new
-results are author derivations without independent review.
+The continuous equation-of-motion score has a fixed-g Gaussian
+white-noise limit with explicit positive intensity, independent of
+every joint subsequential physical/own-sign field limit. Complete
+cubic-source experiments match their exact filtered-linear sources
+with symmetric-KL cost \(O_g(\rho_a)\), where
+\(\rho_a=c_a^2a^{-3}\). The proof pays the sign-source faces and
+unbounded polynomial exponentials. It does not make the magnetic
+field Gaussian or solve physical/sign scalar matching.
+
+Earlier actual-law transport, nonlinear block contacts, and even
+free-state stability remain available with their magnetic, thermal,
+and phase costs. Scale-uniform strong-law evolution and strict
+spatial contraction O1 remain unresolved. Read
+[output/status.md](output/status.md) for the proof map and next
+gates. All new results are author derivations without independent review.
+
+## Seventh-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Uniform resolvent projection](work/uniform-resolvent-projection.md) | Compact-family critical continuity, uniform current IIC/mixing, continuous coefficients, and full physical/sign/label projection | Own-model variance; arbitrary parameter paths; no comparison of different critical priors |
+| [Actual quartic currents](work/quartic-current-projection.md) | Local compactness and subsequential IIC, positive endpoint marks, sourceless cluster control, and exact splitting/path-bias obstructions | Full local-IIC uniqueness and separated-end mixing remain open |
+| [Static nullity and Poisson cost](work/block-projection-closure.md) | Actual-sign \(R^{4/3}\) susceptibility bound and a null gradient with divergent specific Poisson energy | Obstruction to uniformly cheap exact correctors; no obstruction proved for the scalar nonlinear mean remainder |
+| [Continuous score and cubic sources](work/continuous-score-source-flow.md) | Entire score integrability, complete cubic-source experiments, fixed-g white noise with positive intensity, and paid physical-sign faces | A contact sector of the actual quartic law; no magnetic Gaussianity or full infrared uniqueness |
 
 ## Sixth-batch proof notes
 
@@ -116,7 +130,10 @@ The fifth started at
 1f531937af2adc23b6327716f3c21a77b242da7f and is committed at
 [3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
 The sixth started at
-c2dee357a8aec69ab20467a588e44bd14622b964.
+c2dee357a8aec69ab20467a588e44bd14622b964 and is committed at
+[2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549).
+The seventh started at
+2b4400ed76ca5dc281ce0b6d05c7d4be92691549.
 Dates use 2026-10-28 (America/Los_Angeles).
 
 The complete unit entry was read at the start of each batch.
@@ -129,8 +146,9 @@ unperturbed growing-period diagonal, are credited.
 The projections on boundary-source coefficients remain distinct from
 the critical projections required by O1. The original fixed-local
 and compact quasilocal odd projection is now an adopted theorem;
-SO extends it to the particular fixed resolvent law, and CP pays
-a shrinking change of actual law. These facts do not construct
+SO extends it to the resolvent law and UP makes that extension
+uniform over its compact parameter interval. CP pays a shrinking
+change of actual law. These facts do not construct
 the fixed-g quartic projection or a compact invariant family of
 growing observables under rescaling.
 
@@ -141,17 +159,21 @@ norm do not remove the actual thermal zero mode; EC pays it and
 gives a necessity example.
 
 On resumption, reread ENTRY.md in full, then the current status.
-Continue from SO Sections 3--6 and 8--9, BC11--BC30,
-CP20--CP36, and EC9--EC26. The earlier GP/HO/CR/MD and
+Continue from QCP25--QCP32, PC24--PC32 and its concurrent
+second-order continuation, UP13--UP40, and CS15--CS37.
+SO, BC11--BC30, CP20--CP36, EC9--EC26, and the earlier GP/HO/CR/MD and
 QF/TE/RA/RT conclusions remain active dependencies. NF32 remains
 paid in the explicit hardening band, and GP supplies the admitted
 growing-depth retained comparison.
 
-The next work is a fixed-g quartic current-mixing or block-certificate
-proof, a paid thermally projected retained response, strong-law
-evolution under spatial rescaling, or a same-model scale-Cauchy
-estimate. Keep the exact retained \(Q_R\) response, nonlinear
-observable, normalization ratio, and state selection explicit.
+The next work is a common augmented quartic splitting construction
+with a covariance bound and controlled residual moment bias, an
+actual scalar block certificate, a paid thermally projected retained
+response, strong-law evolution under spatial rescaling, or a
+same-model scale-Cauchy estimate. Keep the exact retained \(Q_R\)
+response, nonlinear observable, normalization ratio, and state
+selection explicit. The uniform proxy theorem and the fixed-g
+score-noise theorem are now completed dependencies, not new gates.
 Do not repeat completed source-jet composition, anchor-flow,
 trace, conditional-noise, or generic observation calculations
 without a new mathematical reason.

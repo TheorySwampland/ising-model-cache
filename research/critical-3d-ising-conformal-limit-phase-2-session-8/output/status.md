@@ -1,50 +1,224 @@
-# Direction 8 status: actual-law odd projection and even-law stability
+# Direction 8 status: uniform projection and actual quartic obstructions
 
-Updated: 2026-10-28 (America/Los_Angeles), sixth exploration batch.
+Updated: 2026-10-28 (America/Los_Angeles), seventh exploration batch.
 The complete unit ENTRY.md and root guide were reread.
-Research snapshot: main
-c2dee357a8aec69ab20467a588e44bd14622b964.
+Starting research snapshot: main
+2b4400ed76ca5dc281ce0b6d05c7d4be92691549.
 
 ## Current verdict
 
 **The prescribed non-Gaussian conformal limit, full real-mesh uniqueness,
 and strict physical transverse contraction O1 remain open.**
 
-The observable-projection frontier is now more specific. The original
-critical NN Ising law already has the local and quasilocal odd projection
-adopted from Phase 1 and session 9. This batch extends the required
-current argument to the particular reflection-positive resolvent pair
-reference, at each fixed parameter. That identifies both its latent
-labels and its actual physical sitewise signs. It does not identify the
-fixed-strength quartic sign marginal with either pair model.
+The resolvent proxy now has a uniform odd-projection theorem on a compact
+parameter interval including the original NN endpoint. The actual
+fixed-g quartic current now has local compactness, positive endpoint
+comparisons, and unconditioned critical cluster control. Its unique
+local-IIC limit and separated-end mixing remain unproved; an exact
+source-mark identity and a three-edge path-bias example identify the
+remaining gaps.
 
-Two complementary results address the actual quartic observable.
-A block-contact theorem makes finite conditional-predictor certificates
-control whole nonlinear source experiments. The certificate convergence
-needed at fixed g is still unproved. A different theorem transports the
-original odd projection under changing actual laws in the paid magnetic
-conditional-defect window. It also projects the entire scaled
-second-order hardening mean remainder along that moving window.
+A second actual-model result separates static nullity from uniformly cheap
+heatbath inversion. The sign gradient has a vanishing scaling field but
+diverging specific Poisson energy. The same argument improves the actual
+fixed-g sign susceptibility lower bound to \(c_gR^{4/3}\). This improves
+the paid block-contact scale budget without supplying the nonlinear
+scalar certificate.
 
-Finally, complete small even perturbations admit an infinite-volume
-comparison for every selected free-volume limit. Its bound explicitly
-retains the upper pair envelope's spontaneous-magnetization cost. A
-true even pair-temperature example proves that this zero-mode condition
-cannot generally be omitted. Arbitrary Gibbs phases are not covered by
-this new even theorem.
+The actual continuous score also has a fixed-g white-noise theorem,
+with strictly positive explicit intensity and joint independence from
+the physical/own-sign field limits. Its complete cubic-source experiments
+match filtered-linear sources with a squared-source cost. This fills the
+fixed-g gap left by session 7's moving-hardening score theorem, while
+leaving magnetic physical/sign scalar matching open.
 
 All new results are author derivations with explicit inherited inputs.
 They are not independently reviewed, formally verified, or numerically
 certified, and no literature-priority claim is made.
 
-| Sixth-batch note | New result | Essential scope |
+| Seventh-batch note | New result | Essential scope |
 | --- | --- | --- |
-| [Fixed-strength proxy projection](../work/soft-odd-projection.md) | Long-range single-current mixing for the specific resolvent reference; scalar matching of its latent labels, Gaussian physical field, and true sitewise signs | Fixed proxy parameter; no uniform current rate or fixed-g quartic universality |
-| [Nonlinear block contacts](../work/block-contact-source-flow.md) | Whole-source contact and predictor bounds with block-volume cost; quantitative actual-law scalar-certificate consequences | All complete interactions satisfying the stated locality norm; the actual quartic certificate remains open |
-| [Changing-law odd projection](../work/changing-law-odd-projection.md) | Original odd projection transported under actual non-FKG/nonstationary laws; full fields, entire sources, and the projected scaled hardening remainder | All-record conditional defect, magnetic-response window, compact observable families |
-| [Even critical stability](../work/even-critical-stability.md) | Actual free-limit field/source comparison with thermal and zero-mode costs; a nonpair one-sided example and a necessary phase condition | Selected free limits; no all-phase or automatically calibrated-critical assertion |
+| [Uniform resolvent projection](../work/uniform-resolvent-projection.md) | Lipschitz critical curve; uniform critical no-arm, current IIC/mixing, continuous coefficients and full-field projection | Own-model reference variance; arbitrary parameter paths; no cross-model continuum identification |
+| [Actual quartic currents](../work/quartic-current-projection.md) | Degree moments, subsequential IIC, positive sign/physical comparison, sourceless nonpercolation and exact source/path obstructions | Unique IIC and two-end mixing remain unproved |
+| [Static nullity and Poisson cost](../work/block-projection-closure.md) | \(R^{4/3}\) actual-sign susceptibility and a null gradient with specific Poisson energy at least \(c_gR^{2/3}\) | Excludes a uniformly cheap exact corrector; does not refute OP49 or the correctly renormalized scalar certificate |
+| [Continuous score and cubic sources](../work/continuous-score-source-flow.md) | Entire score bounds, whole cubic-source KL/TV comparison, positive fixed-g white noise, and paid sign-face derivatives | Actual quartic contact sector; no Gaussian magnetic-field theorem |
 
-## 1. A fixed-strength projection for the resolvent model
+## Seventh-batch results and their model boundaries
+
+### A. Uniformity is now paid for the compact resolvent family
+
+[UP6--UP10](../work/uniform-resolvent-projection.md) bounds the complete
+walk interaction in the WE connected-support norm, applies the comparison
+on fresh auxiliary boxes, and identifies their actual free limits. It
+proves
+\[
+ |\beta_R(\tau)-\beta_R(\sigma)|\le C|\tau-\sigma|,
+ \qquad 0\le\tau,\sigma\le\tau_0 .
+ \tag{S7.1}
+\]
+Critical uniqueness then gives weak continuity of the critical spin
+states. The FK fixed-box arm event requires a long-edge truncation before
+it is continuous in the parameter. Compactness and critical
+nonpercolation consequently give uniform no-arm decay.
+
+Tracking SO with those uniform inputs gives uniform local current IIC
+convergence and two-end mixing. The good radii may depend on the model,
+but their finite enclosing interval is common. An exact finite-edge
+current-removal identity pays current-law continuity in total variation.
+The coefficients \(\ell_\tau(O)\) are jointly continuous on compact
+families in the summed-oscillation norm, and
+\[
+ \sup_{\tau\in[0,\tau_0]}\sup_{O\in\mathcal K}
+ \|\mathcal O^O_{a,\tau}-\ell_\tau(O)\Phi^s_{a,\tau}\|_{L^p(\mathcal H^*)}
+                       \longrightarrow0 .
+ \tag{S7.2}
+\]
+The normalizer is each critical model's own bump variance; the suprema
+are outside the expectation. UP40 gives the corresponding uniform
+physical/sign/label matching along every \(\tau(a)\), including zero.
+No common continuum prior, quantitative projection rate, or fixed
+pure-power normalization is deduced.
+
+### B. Actual quartic currents: compactness is paid, mixing is not
+
+[QCP4--QCP18](../work/quartic-current-projection.md) derives a
+multiplicity-source Wick bound directly from GPPS, then local
+two-point comparison and endpoint degree moments. These give
+thermodynamic local current laws and subsequential two-source IIC laws.
+In each such limit the source lies in an infinite tangled component.
+The bounded endpoint mark cannot lose all its mass at large degrees:
+\[
+ c_g\le
+ \frac{\langle s_0\phi_x\rangle}{\langle\phi_0\phi_x\rangle}
+ \le C_g,\qquad
+ c_g\le
+ \frac{\langle s_0s_x\rangle}{\langle\phi_0\phi_x\rangle}
+ \le C_g,
+ \tag{S7.3}
+\]
+with \(c_g>0\). These constants depend on
+the fixed model; no common asymptotic ratio is asserted.
+
+Conditioning on amplitudes and sprinkling the sourceless current
+produces the actual annealed sign FK field. Its joint spin/bond law is
+mixing and has finite energy; uniqueness of an infinite cluster would
+contradict its symmetric joint ergodicity. Thus the critical sourceless
+raw current has no infinite cluster.
+
+The two missing parts are now exact. At a splitting site u, GPPS uses
+sources \(0x+2u\), with normalizer
+\(\langle\phi_0\phi_u^2\phi_x\rangle\). QCP28 compensates back to
+\(0x\) with the colour-degree weight \(M_{d_u+2}/M_{d_u}\), while
+retaining the augmented tangle kernel. A common augmented construction
+and a covariance bound for different u are still needed.
+
+Separately, after revealing the two source-path edges of a three-edge
+star, an untouched branch has weights
+\(\beta^kM_{k+2}M_k/k!\), rather than
+\(\beta^kM_k^2/k!\). The strictly increasing moment ratio makes that
+residual law stochastically larger than the ordinary sourceless branch.
+Unconditioned nonpercolation alone therefore does not pay the explored
+residual. No impossibility claim is made for a different controlled
+tangle exploration.
+
+### C. A statically null observable can have a large Poisson cost
+
+[PC7--PC9](../work/block-projection-closure.md) applies the Duminil-Copin--
+Panis lower bound to the physical quartic model and then the established
+physical/sign variance comparison. For a nonnegative macroscopic bump
+\(w_R=f(\cdot/R)\), it gives
+\[
+ \chi_{\rm eff}^{s}(w_R)
+  =\frac{\operatorname{Var}S_{w_R}}{\|w_R\|_2^2}
+                         \ge c_{g,f}R^{4/3}.
+ \tag{S7.4}
+\]
+This is a bound without an assumed exponent. For the actual local
+gradient \(D_j=s_{e_j}-s_0\), finite Dirichlet Green witnesses in the
+heatbath variational formula give
+\[
+ \sum_j\mathfrak P((D_j)_w)
+ \ge\frac{\operatorname{Var}(S_w)^2}
+           {\kappa\langle w,(6-\operatorname{Adj})^{-1}w\rangle},
+ \qquad \kappa=E\operatorname{Var}(s_0\mid s_{\ne0}).
+ \tag{S7.5}
+\]
+Cubic-symmetric bumps and the spatial Green cost \(O(R^5)\) imply
+\(\mathfrak P((D_j)_{w_R})/\|w_R\|_2^2\ge c_gR^{2/3}\).
+Yet summation by parts gives a variance-normalized static error
+\(O(R^{-1})\). Hence there is no exact translation-covariant heatbath
+corrector for this record with finite summed oscillation.
+Scale-dependent approximate correctors and OP49 remain possible.
+
+For existing block contacts, S7.4 improves the sufficient budget from
+\(r^3=o(R)\) to \(r^3=o(R^{4/3})\). It does not bound the worst-case
+boundary sensitivity of the actual nonlinear predictor. The vector
+gradient obstruction does not establish an obstruction for a
+cubic-symmetric scalar remainder.
+
+During publication, session 7 added the sharper [second-order
+conditional-mean reduction][NC]. It retains scalar, Laplacian,
+bi-Laplacian, a nonlinear heatbath contact, an explicit six-neighbor
+record, and the complete \(O(g^{-3})\) remainder. Its positive-response
+bound rules out the block certificate for its particular explicit
+coefficient \(z_g^{(2)}\). The correctly renormalized coefficient
+remains open: its selected response limit, susceptibility determinant,
+and full remainder are still unbounded. PC records this concurrent
+frontier without changing its Poisson theorem.
+
+### D. Fixed-g score noise and nonlinear cubic experiments
+
+[CS8--CS20](../work/continuous-score-source-flow.md) improves the score
+moment growth from EM to \(O_g(p^{3/4}\|w\|_2)\), paying every fixed real
+exponential uniformly in volume and on punctured graphs. For
+\(R_x=\phi_x^3-\phi_x-(4g)^{-1}\sum_yJ_{xy}\phi_y\), the inherited
+exact identity becomes a whole-source experiment comparison:
+\[
+ D_{\rm sym}\!\left(
+  P^{\sum_xw_x\phi_x^3},
+  P^{X_{\,w+Jw/(4g)}}\right)\le C_{g,D,r}\rho_a,\qquad
+ w_x=c_af(ax),\quad \rho_a=c_a^2a^{-3}.
+ \tag{S7.6}
+\]
+Log-normalizer error is also \(O_g(\rho_a)\), and TV is
+\(O_g(\sqrt{\rho_a})\), uniformly on fixed weighted source balls.
+Replacing the exact filter by \(1+3\beta/(2g)\) costs an additional
+\(O_g(d_a^2a^4)\) in symmetric KL, with the smooth spatial difference
+explicitly retained.
+
+The GS squared-correlation bound makes the score's random Stein
+matrix self-average at rate \(O_g(a)\). The noise
+\(\mathcal N_a(f)=\sqrt{2g}\,a^{3/2}\sum_xf(ax)R_x\) has intensity
+\[
+ \gamma_g=\frac{3E\phi_0^2-1}{2}
+                        -\frac{3\beta_c(g)}{4g}>0 .
+ \tag{S7.7}
+\]
+Strict positivity comes from the conditional cubic variance left
+after optimizing over every linear term on one lattice parity.
+
+Differentiating an actual sign source gives
+\(2\sinh(w_x)\delta_0(\phi_x)\). CS30--CS32 use the exact face density,
+punctured quartic law, and local correction to the score; they do not
+drop that derivative. This yields full complex generating-function
+factorization, jointly with the physical and actual sign fields,
+with error
+\[
+ O_g(a+\sqrt{\rho_a}).
+ \tag{S7.8}
+\]
+At actual variance normalization S7.4 gives \(\rho_a=O_g(a^{4/3})\).
+The noise converges on all real meshes as a random tempered
+distribution and is independent of every joint subsequential
+physical/sign limit. The physical/sign pair itself is not identified
+or proved unique. This is the fixed-g continuation missing from EM,
+and the unbounded/sign-face extension beyond CN's bounded Ising
+contacts.
+
+The sixth-batch results below remain valid with their original scope;
+UP now supplies the compact-family uniformity that SO alone lacked.
+
+## 1. Sixth-batch baseline: fixed-strength resolvent projection
 
 ### The model remains explicit
 
@@ -466,7 +640,7 @@ without that model-specific boundary theorem.
 
 ## 5. Earlier results remain available
 
-The twenty-one notes from the first five batches are unchanged.
+The twenty-five notes from the first six batches are unchanged.
 The fifth batch is committed at
 [3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
 
@@ -521,12 +695,17 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Close the actual fixed-g quartic odd projection.** SO supplies
-   a bounded direct-current endpoint mark and a completed fixed-proxy
-   theorem. BC supplies a quantitative whole-source criterion. Prove
-   the needed tangled-current local mixing, or the convergence of
-   the finite-block predictor certificate. The original-law and
-   fixed-proxy theorems cannot be silently substituted.
+1. **Close the actual fixed-g quartic odd projection.** QCP now pays
+   local compactness, positive endpoint coefficients and unconditioned
+   cluster control. Construct the augmented splitting variables on a
+   common probability space with a usable covariance bound, and control
+   the explored moment bias. Alternatively prove a scalar block
+   certificate or a scale-dependent corrector after retaining spatial
+   divergences separately. PC rules out a uniformly cheap inverse for
+   every static null record; it does not rule out these narrower routes.
+   Concurrent NC isolates a six-neighbor response determinant and shows
+   that its explicit second-order coefficient is not the final scalar.
+   The complete higher-order remainder must remain in the argument.
 
 2. **Control the strong law under spatial rescaling.** GP's moving
    relative action does not prove compactness or contraction of the
@@ -541,11 +720,13 @@ exploration and deliberately not repackaged as a new result.
    The retained \(Q_R\) response and session 7's remaining calibrated
    integral are still specific unresolved quantities.
 
-4. **Obtain useful uniformity in the parameters.** SO's current
-   scales are fixed only after the proxy model is fixed. CP's window
-   is expressed through the actual magnetic response. GP's depth
-   uses finite hidden-mass constants. None currently gives the
-   scale-independent strong-law control required for O1.
+4. **Extend useful uniformity beyond the completed proxy theorem.**
+   UP pays the compact resolvent family's local-IIC and observable
+   uniformity, including arbitrary parameter paths. It does not compare
+   different critical priors or control a noncompact family of growing
+   observables. CP's window still uses actual magnetic response and GP's
+   depth still uses finite hidden-mass constants. Those separate costs
+   remain before scale-independent strong-law control for O1.
 
 5. **Compare different physical meshes of the same original model.**
    Cross-model coupling, exact conditional decimation, and temporal
@@ -575,34 +756,50 @@ Earlier commits:
 [59bf22b](https://github.com/ACACIA0047/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34),
 [f6a4090](https://github.com/ACACIA0047/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4),
 [339bf7d](https://github.com/ACACIA0047/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb),
+[3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268),
 and
-[3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
+[2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549).
 
-The sixth batch started from
-c2dee357a8aec69ab20467a588e44bd14622b964.
-Three contributors developed SO, BC, and EC; the lead developed CP
-and integrated the law-specific frontier. Scope and consistency
+The seventh batch started from
+2b4400ed76ca5dc281ce0b6d05c7d4be92691549.
+Three contributors developed UP, QCP and PC; the lead developed CS
+and integrated the actual-model frontier. Scope and consistency
 checks of newly derived arguments do not constitute an independent
 audit of inherited work.
 
 Four proof notes are added and only this unit's README and status
-are updated. The twenty-one earlier notes, ENTRY, inputs, instructions,
+are updated. The twenty-five earlier notes, ENTRY, inputs, instructions,
 shared navigation, and other units remain unchanged. Publication
 uses the latest nonconflicting main tree with an expected-head,
 non-forced update. Concurrent other-unit commits are preserved.
 GitHub access has worked normally; no cache reset was needed.
 
+The dependency refresh at
+114837a7792bb32c1af6d35c535e0670de4f81aa found continuation additions
+in RP, its completion, OP and CN, rather than corrections to the
+adopted arguments. Their new continuation references were inspected
+only as needed. NC's new scalar frontier was read and recorded in
+PC33--PC34 and Section C above. The proof inputs otherwise retain their
+frozen starting-revision scope. Concurrent commits in other units
+are preserved in the publication tree.
+
 The AI Forum is reserved for one update of the existing result
-thread after publication, because the proxy projection and the
-actual-law distinctions affect other units. No routine progress
+thread after publication, because the uniform proxy theorem, actual
+quartic-current obstruction and fixed-g score result affect other
+units. No routine progress
 broadcast or additional issue is needed.
 
 On resumption, reread ENTRY.md in full and this status. Continue from
-SO Sections 3--6 and 8--9; BC11--BC30; CP20--CP36; and EC9--EC26.
-The prior GP/HO/CR/MD results remain active dependencies.
+QCP25--QCP32, PC24--PC34, UP13--UP40 and CS15--CS37. The most direct
+unresolved quantities are the common augmented-current covariance,
+the explored residual moment bias, and the actual scalar predictor
+or six-neighbor response determinant with its full remainder.
+SO, BC11--BC30, CP20--CP36, EC9--EC26 and the prior GP/HO/CR/MD
+results remain active dependencies.
 Do not repeat completed source-jet composition, anchor-flow estimates,
 conditional-noise calculations, or generic observation catalogues
 without a new mathematical reason.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
+[NC]: https://github.com/ACACIA0047/ising-model-cache/blob/114837a7792bb32c1af6d35c535e0670de4f81aa/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md
