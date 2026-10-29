@@ -6,6 +6,8 @@ The complete unit entry and root guide were read. This is an author
 derivation, not an independent review, a priority claim, or a solution
 of the original conformal-limit problem.
 
+**Ninth-batch spatial continuation.** [Gaussian observation spatial obstruction](gaussian-observation-spatial-obstruction.md), GO1--GO33, proves that the actual raw block-magnetization Gaussian family in this note has no exact finite-range scalar action at any fixed block side L>=2 and noise t>0. Every prescribed range has a positive entropy-density approximation floor, uniformly over action strength. This is compatible with the exact stochastic block map and the existing range-growing approximations; no bound uniform along a changing-scale RG sequence is inferred.
+
 ## 1. Result
 
 The one-real-coordinate Gaussian block variables in

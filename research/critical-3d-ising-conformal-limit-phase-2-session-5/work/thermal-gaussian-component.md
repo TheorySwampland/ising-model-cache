@@ -5,6 +5,8 @@ acebc241cb3cc1fc21336081b420549786dfc6c3. The complete unit ENTRY.md and
 the repository guide were reread. These are forward author derivations;
 no additional independent review or numerical test is claimed.
 
+**Ninth-batch continuation.** [Weak-source local concentration](weak-source-local-concentration.md) proves source-uniform conditional-covariance self-averaging for the actual regular magnetic/thermal profile family from original critical uniqueness and small local perturbations. It requires no full-energy Laplace envelope. [The independent Gaussian source experiment](independent-gaussian-source-experiment.md) uses the relative covariance estimate to retain six independent local energy marks and compare the complete experiments. This pays the real-source replacement left conditional in Section 7 below, with a qualitative boundary-magnetization modulus; it does not improve the original zero-source rate or establish uniform unbounded energy moments.
+
 ## 1. Result and inherited scope
 
 The preceding [thermal conditional reconstruction](thermal-conditional-reconstruction.md),

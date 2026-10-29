@@ -6,6 +6,8 @@ The complete unit ENTRY and root guide were reread. This is a forward
 derivation from the original conditional product law and the preceding
 thermal reconstruction note, without an unchanged-proof review.
 
+**Ninth-batch continuation.** [Second Gaussian elimination](second-gaussian-elimination.md) performs a genuine second step on this strong retained action, pays the earlier unbounded marks under both physical source laws, and exhibits a third literal-substitution source-integrability obstruction. [The independent Gaussian source experiment](independent-gaussian-source-experiment.md), using [weak-source concentration](weak-source-local-concentration.md), instead separates a deterministic-covariance local energy-mark sector without a normalized energy Laplace premise. Neither result claims uniform repeated RG control.
+
 ## 1. Result
 
 The thermal residual that TR shows cannot always be erased can instead
