@@ -4,6 +4,16 @@ Date: 2026-10-29 (UTC). Continuation baseline: main 9d328408.
 The complete ENTRY.md was reread. These are exploratory author
 derivations, not an independent verification or a claim of priority.
 
+**Continuation, 2026-10-28 (America/Los_Angeles), baseline 532eb5b8.**
+[screening-concentration-and-cancellation.md](screening-concentration-and-cancellation.md),
+CC11--CC24, strengthens the physical comparison to centered convex
+order and transfers fluctuations with the logarithmic formation cost.
+The resulting conditional and stopped-posterior costs are polynomial
+in the normalized horizon. CC4--CC9 also pay a positive adjacent
+complementary-energy fraction, including after screening and hard
+avoidance. Scale-improving cancellation and an ordinary wired-mean
+bound remain open.
+
 ## 1. Outcome and original-law scope
 
 The origin displacement bound in

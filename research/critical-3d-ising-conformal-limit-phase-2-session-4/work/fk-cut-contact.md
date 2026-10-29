@@ -672,6 +672,22 @@ original-row deficit decomposition. No fixed-time response floor,
 positive Binder amplitude, or full conformal-limit claim is made
 without the displayed geometric premises.
 
+### Continuation — 2026-10-28 (America/Los_Angeles)
+
+[Current exposure budget](current-exposure-budget.md), CE19--CE28,
+now pays the missing-neighbor exposure loss for one component of
+the unchanged original current law. It retains a fixed fraction of
+the original-row reference at every sufficiently large scale and,
+on a positive source core, gives a fixed probability of exposed
+reference at least `c_f chi_R^2/R^3`, in the ordered free exhaustion.
+Together with KC35, this supplies a fixed positive exposed-reference
+threshold on dyadic sets of every prescribed lower density below
+`2/3`. CE14 also charges induced-row loss to an original adjacent
+mixed fourth budget; the needed smallness of that budget remains
+unpaid. Distinct free-FK-cluster separation and quadratic contact
+overlap likewise remain unpaid, so no fixed-time response floor
+is concluded.
+
 ### Sources and reading scope
 
 - [Edwards--Sokal][ES], the original joint spin/bond representation:

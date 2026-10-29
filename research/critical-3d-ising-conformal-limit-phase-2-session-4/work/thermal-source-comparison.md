@@ -18,6 +18,16 @@ These results do not bound the ordinary wired mean or provide a
 positive fractional saving in the complementary-energy subtraction
 TU27.
 
+**Further continuation, 2026-10-28 (America/Los_Angeles), baseline
+532eb5b8.**
+[screening-concentration-and-cancellation.md](screening-concentration-and-cancellation.md),
+CC4--CC10, now pays a positive adjacent complementary-energy fraction
+in TU27, with exact conditional-vacancy constants and a stronger
+critical-bulk consequence. CC11--CC24 also give logarithmic formation
+costs and polynomial conditional-fluctuation bounds. The thermal
+estimate still has its spatial volume cost; scale-improving
+cancellation and the ordinary wired-mean bound remain open.
+
 ## 1. Result and exact scope
 
 The nonnegative remainder in

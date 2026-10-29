@@ -51,6 +51,21 @@ comparison. No moment is transferred through total variation alone.
 A fixed positive response fraction, uniformly in \(R\), within
 \(O(W_R)\) visits remains open.
 
+### Continuation — 2026-10-28 (America/Los_Angeles)
+
+[early-marked-current.md](early-marked-current.md) extends the
+concurrent first-hit regression identity to each observed pair and
+constructs an exact marked nonlinear lift which rejects regression
+only at direct hits. Its early selected law is relatively close in
+TV to terminal-avoiding complement feedback, retaining the original
+current, full visit history and selected index. The comparison is
+paid through the nearest-zero window \(b_RT_R^2\le c^2\): the pure
+nonlinear mass has order \(B_RT_R^2\), and the selected component's
+source occupation is tight at scale \(M_R\). This uses the concurrent
+Binder-relative lower bound and does not prove a positive Binder
+floor or a fixed positive response fraction at bounded normalized
+time uniformly in \(R\).
+
 ## 2. Finite original experiment
 
 Let \(H\) be a finite free zero-field ferromagnetic Ising graph, with

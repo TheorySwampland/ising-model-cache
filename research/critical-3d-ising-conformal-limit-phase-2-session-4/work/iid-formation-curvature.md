@@ -64,6 +64,46 @@ multi-site FK avoidance and its conditional fluctuation cost through
 a fixed-horizon posterior supermartingale. The count functional here
 retains its repeated-visit contribution \((n-|A_n|)\log2\).
 
+### Continuation — 2026-10-28 (America/Los_Angeles), baseline 532eb5b8
+
+[Initial response clocks](initial-response-clocks.md), IC7--IC20,
+computes the exact first-visit formation decrement. For every critical
+microscopic window \(W_Rt_R\to0\), its early probability is asymptotic
+to three times the total covariance-drop probability; pure nonlinear
+and magnetic response are smaller at that order. The nonlinear initial
+curvature is nevertheless asymptotic to \(B_R\), and IC12a--IC12b
+recovers the complete original four-mark fourth-deficit tensor at the
+second visit. The newly adopted UP upper now gives IC23--IC25's
+relative remainder throughout every microscopic window with
+\(W_Rt_R\to0\). The full four-mark/time law tends in TV to the
+fourth-deficit tensor times \(2u\,du\); pure nonlinear mass is
+asymptotic to \(B_Rt_R^2/2\). Repeated positions are retained. This
+payment uses the exact one-prior-arrival contribution and the new
+upper rate, not division of the whole-time TV error by a small mass.
+
+[Early marked current](early-marked-current.md) gives the distinct
+relative comparison for pure nonlinear response on fixed and
+nearest-zero time windows. It adopts the concurrent Binder-proportional
+lower bound, so FC36 also retains a \(cB_R\) early formation probability.
+The independently shared direct-hit current lift retains the full
+original current and input record; it does not identify the FC and
+covariance-drop clocks at microscopic times. A uniform positive
+Binder amplitude remains open.
+
+Session 6's [formation-clock entropy][FE] proves an exact reverse-entropy
+bridge from this formation clock to the magnetic clock. IC21 uses that
+identity to identify its initial derivatives. The subsequently adopted
+RC lower-rate theorem gives IC22's one-sided domination of magnetic
+response by pure nonlinear and formation response on every fixed
+bounded window. The subsequent UP theorem gives the matching upper
+for ordinary pure nonlinear response; FC itself retains its extra
+initial linear contribution, so an analogous magnetic-density upper
+for FC near zero would be false. No growing-window equivalence follows.
+The magnetic source-record law and the ordinary FK terminal-avoidance
+posterior remain distinct experiments.
+
+[FE]: https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/formation-clock-entropy.md
+
 ## 2. Fixed source and the ordinary iid experiment
 
 Initially let \(\mu\) be a zero-field free ferromagnetic Ising law on
