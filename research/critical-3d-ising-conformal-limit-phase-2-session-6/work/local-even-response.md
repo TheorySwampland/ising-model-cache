@@ -8,6 +8,13 @@ a claim of literature priority.
 
 ## 1. Outcome and the important quantifier
 
+**Fourth-batch continuation.** The finite comparison for sufficiently
+small exponentially local even actions is now proved in
+[weak-even-fk-comparison.md](weak-even-fk-comparison.md). It constructs
+a positive bond density and ordered pair envelopes, rather than assuming
+GHS along a multispin interpolation. The tangent proof and its constants
+below retain their original scope.
+
 This note gives an actual-model response estimate for every fixed local
 spin-flip-even observable. The observable may contain arbitrary signed
 multispin terms; the reference measure is the original ferromagnetic

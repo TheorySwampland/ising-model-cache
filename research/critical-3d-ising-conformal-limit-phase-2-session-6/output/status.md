@@ -1,8 +1,8 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **local interaction response, scalar hardening, and relative
-source-normalization errors**.
+interface: **finite even-interaction comparisons, homogeneous critical
+hardening, and spatial FK entropy rigidity**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -13,6 +13,11 @@ and was committed as
 The third batch started at
 `019237b81ace44cb09e2da689831736680094289`.
 
+The third batch was committed as
+ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c.
+The fourth batch started at
+82d9df67e7ada7d8c56190158f78e12aea6f51d0.
+
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
 continuation. The first batch used the related session-1 and session-2 work
@@ -20,6 +25,10 @@ as named inputs. The continuation also read new session-4 boundary/thermal,
 session-5 scalar-decimation, and session-7 hardening results. The third
 batch also used the latest complete local hardening and critical-shift
 estimates, and session-8/session-10 information and boundary-code inputs.
+The fourth batch uses session 7's newer canonical FK sandwich and
+critical shift, the complete local remainder, and the existing
+actual-model source bounds. It also reads current boundary and
+information results to keep their distinct scopes clear.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -27,13 +36,13 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch adds four concrete results to the earlier estimates:
-a complete homogeneous soft/hard scalar-pressure window; an all-source-order
-tangent bound for arbitrary even local interactions at the actual pair
-reference; an equivalence between vanishing FK source entropy and conditional
-covariance concentration; and sparse-source comparisons relative to the
-actual Gaussian variance. Section 7 records these results. They do not
-supply a selected non-Gaussian full-sequence field law or fix its amplitude.
+The latest batch adds a finite FK comparison for small complete even
+actions; a pressure-controlled comparison of the actual homogeneous
+infinite-volume critical soft/hard fields; a spatial rigidity theorem
+for vanishing FK source entropy; and an exact endpoint information
+formulation of the ordinary-plus boundary load. Section 8 records these
+results. They do not supply a selected non-Gaussian full-sequence field
+law or fix its amplitude.
 
 The common quantity is
 
@@ -46,8 +55,8 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions, while Section 7 extends their scope and specifies the new
-remaining estimates.
+conclusions; Sections 7 and 8 extend their scope and specify the remaining
+estimates.
 
 Keep the following statements separate:
 
@@ -56,7 +65,7 @@ Keep the following statements separate:
 | V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Integer inverse meshes suffice, with nearby-scale errors O(1/n). Sparse Gaussian-source omissions have relative variance errors controlled without a variance floor. Neither reference-sequence convergence nor the required positive lower bound is proved. |
 | Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | Actual elasticity derivative bounds and finite phase-net estimates quantify the two-ratio route; they do not prove the ratios converge. |
 | A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | Exact criteria use either a signed dyadic series plus a scale-3 ratio, or a susceptibility primitive. Exact-decimation, sparse-mask and suitable hardening errors can be paid; intrinsic critical drift is still uncontrolled. |
-| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh interpolation, local even-score tangents and sparse-source moment comparisons are available. FK entropy detects conditional covariance fluctuations, but covariance concentration alone does not identify a non-Gaussian field law. |
+| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh interpolation and complete homogeneous soft/hard comparison are available under their explicit conditions. Small even interactions admit finite pair envelopes. Under pressure regular variation \(1<p<2\), vanishing one-source FK entropy forces variance collapse; it cannot produce a noncollapsed frozen-geometry limit. |
 
 Nonzero pressure tangents, the target two-point normalization, the required
 OS/clustering conclusions and special conformal covariance retain their
@@ -695,7 +704,221 @@ does not delete interactions, control order-one plus-boundary
 fields, or assert that the physical nonlinear RG error is a
 code-measurable sparse mask.
 
-## 8. Best next research targets
+## 8. Fourth batch: nonlinear comparison and a spatial entropy constraint
+
+### 8.1 A positive FK representation for complete weak even interactions
+
+[Weak even-interaction comparison](../work/weak-even-fk-comparison.md)
+extends the previous tangent estimate to a finite perturbation. On a
+positive pair backbone with couplings at least \(j>0\), put
+\(c_j=2/(1-e^{-2j})-1\) and
+
+\[
+ \epsilon=\sup_x\sum_{S\ni x}
+ e^{[\log(2c_j)+3]|S|}\|\Phi_S\|_\infty\le1/16.
+\]
+
+Each real even \(\Phi_S\) has a connected backbone support; signs
+and spin degrees are unrestricted. The proof groups overlapping
+factors of \(e^{\sum\Phi_S}\) into polymers before applying the finite
+tree inverse of the spin-to-bond channel. A uniform cluster expansion
+then makes the complete bond density positive and its local log-odds
+change \(O(\epsilon)\).
+
+This gives ordered ferromagnetic pair envelopes for the perturbed
+bond representation, all spin monomials at every nonnegative field,
+and normalized source generating functions. Neither attractiveness
+of the middle bond law nor GHS of the multispin law is assumed.
+For a nearest-neighbor reference in three dimensions,
+
+\[
+ \left|\frac{h^2}{P_\Phi(h)}-\frac{h^2}{P(h)}\right|
+ \le24\epsilon.
+\]
+
+This pays the nonlinear action comparison in this explicit small
+norm class. It does not imply a Lee--Yang hierarchy for arbitrary
+perturbed models.
+
+For session 7's complete zero-source hardening remainder, the norm
+is \(O(g^{-2})\) around its entire first-order pair action. Consequently
+the actual sign law is bracketed by that pair model with only
+\(O(g^{-2})\) nearest-neighbor changes. If \(\beta_c^{(1)}(g)\) is the
+critical parameter of the pair family
+
+\[
+ J_{\rm nn}=\beta(1-3/(8g)),\quad
+ J_{\rm axis\,2}=\beta^2/(8g),\quad
+ J_{\rm face\,diag}=\beta^2/(4g),
+\]
+
+then
+
+\[
+ |\beta_c(g)-\beta_c^{(1)}(g)|\le Cg^{-2}.
+\]
+
+The canonical radial FK comparison supplies physical/sign
+susceptibility equivalence. No leading coefficient for
+\(\beta_c(g)-\beta_I\) is computed: the range-two terms remain part
+of the pair critical surface.
+
+### 8.2 Magnetic regularization compares the full critical states
+
+[Magnetic thermal modulus](../work/magnetic-thermal-modulus.md) proves,
+with \(Q(t)=t/P^{-1}(t)\), the actual uniform estimate
+
+\[
+ 0\le G_{\beta_I+\delta}(x,y)-G_{\beta_I-\delta}(x,y)
+ \le100Q(\delta)^2
+\]
+
+for every \(x,y\) and sufficiently small \(\delta>0\). These are
+untruncated zero-field free correlations; the upper state may be
+ordered. The proof retains a positive homogeneous field while
+integrating the thermal response, and pays its removal at the lower
+temperature. It does not differentiate the divergent zero-field
+susceptibility sum.
+
+A new explicit coloring construction converts the variance difference
+of ordered FK partitions into the squared distance of a Hilbert-valued
+spin sum. Combining it with session 7's exact \(O(g^{-1})\) FK
+hardening sandwich yields
+
+\[
+ \left\|b(a)\sum_x(\phi_x-\sigma_x)\delta_{ax}\right\|_{L^2(\mathcal E)}
+ \le C\,\mathcal R(a,g),\qquad
+ \mathcal R(a,g)=\frac{Q(C_0/g)}{Q(a^3)},
+\]
+
+where \(\mathcal E=\{T:(1+|z|^2)^{-3}T\in H^{-2}(\mathbb R^3)\}\).
+Both marginals are the prescribed homogeneous infinite-volume free
+states at their own critical parameters. The physical radial error
+is included. If \(\mathcal R\) stays bounded, every fixed mixed
+Schwartz moment difference is \(O(\mathcal R)\).
+
+Thus \(\mathcal R\to0\) transfers existing full or subsequential
+field limits and moments. If the actual pressure is regularly
+varying with index \(p>1\), the sufficient condition simplifies to
+
+\[
+ g(a)a^3\to\infty.
+\]
+
+No fixed amplitude is required for this conditional window.
+Unconditionally, MT32--MT35 specify one scalar pressure-quantile
+band giving superalgebraic agreement under every trial pure-power
+normalization in the problem, on all real meshes and at every fixed
+moment order. Its growth rate has not been matched to a soft
+infrared construction. A comparison theorem does not supply a
+limit for either field.
+
+Session 7's \(O(g^{-1})\) critical shift also removes the logarithm
+from the older scalar hardening window in Section 7.1.
+
+**Publication-time synchronization.** At main
+25ae21286e9a5065ea943f6226ae63ccbe300daf, session 7 added the separate
+[homogeneous hardening window](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/homogeneous-hardening-window.md).
+Using its new uniform quartic free-box capture, it obtains the stronger
+unconditional condition \(a^2g(a)\to\infty\) at common Ising variance
+normalization, fixed-power transfer when either family already has
+the required law and moment convergence, and an explicit faster
+superalgebraic band without a variance premise. Its thermal-modulus
+note also independently proves a constant-one partition-color
+coupling by a different choice of child cluster.
+
+These concurrent proof sections were read for scope and are preserved
+unchanged. They are not dependencies of MT2--MT35. The pressure-based
+window above is therefore not presented as the strongest global
+hardening result. Its distinct output is the uniform cross-critical
+thermal modulus and the route using only scalar pressure, which can
+be considered separately from the new reflected boundary estimates.
+
+### 8.3 Vanishing one-source entropy imposes a spatial rigidity
+
+[FK entropy spatial rigidity](../work/fk-entropy-spatial-rigidity.md)
+starts from the preceding entropy/concentration equivalence for one
+fixed nonnegative compact smooth source \(f\). A finite capped-power
+FKG bound proves that concentration of \(B_a(f)\) forces
+concentration of every higher cluster power.
+
+After extraction of positive cluster measures, their higher power
+sums determine one countable deterministic mass spectrum for all
+translates of \(f\). Every surviving cluster's convolution against
+those translates is continuous and takes values in that spectrum,
+so it is constant. The proof retains the separate quadratic mass
+of infinitesimal clusters; it does not silently discard a possible
+Gaussian contribution.
+
+Precisely, if \(\mathcal H_{a_n,f}(t_*)\to0\) at one fixed \(t_*>0\),
+
+\[
+ \limsup_n\mathbb E D_{a_n}(f)
+ \le\left[
+ \inf_{\rho\ge0,\ \int\rho=1}
+      \limsup_n\operatorname{Var}\Psi_{a_n}(f*\rho)
+ \right]^2,
+\]
+
+where the infimum uses compact smooth probability densities.
+There is no assumed continuum clustering or normalization lower
+bound. If actual pressure regular variation holds with \(1<p<2\),
+the original source bound makes large spatial-average variances
+vanish. The remaining Gaussian approximation is then incompatible
+with a nonzero variance under the subquadratic Laplace bound.
+Consequently, along every mesh sequence,
+
+\[
+ \mathcal H_{a_n,f}(t_*)\to0
+ \quad\Longleftrightarrow\quad
+ \operatorname{Var}\Psi_{a_n}(f)\to0.
+\]
+
+In particular, noncollapse in this regularly varying regime forces
+a positive entropy liminf at every fixed positive source amplitude.
+This is a necessary property of the prospective regime, not a proof
+of regular variation, noncollapse, or the required entropy lower
+bound without those assumptions.
+
+### 8.4 Coherent boundary load is an endpoint information cost
+
+[Coherent boundary information](../work/coherent-boundary-information.md)
+keeps the same ordinary-plus source and original free variance as
+Section 6.4. Add independent Gaussian noise of variance \(\gamma>0\)
+to its variance-normalized block sum. If \(P_R^\gamma\) and
+\(Q_R^\gamma\) are its free and plus scalar laws, each relative
+entropy orientation obeys
+
+\[
+ \frac{u_R^2}{2(1+\gamma)}
+ \le D(Q_R^\gamma\Vert P_R^\gamma),\
+       D(P_R^\gamma\Vert Q_R^\gamma)
+ \le\frac{u_R^2+2}{2\gamma}.
+\]
+
+An exact Bayes formula expresses the forward entropy as the full
+all-plus event surprisal minus the posterior surprisal left after
+observing the noisy source. This is the precise source-relevant
+portion of the area-sized boundary cost.
+
+The actual conditional source mean has a fixed-accuracy quantizer
+whose Shannon entropy is bounded uniformly in scale, including
+under bounded full-law entropy tilts. Nevertheless the plus endpoint
+can select a rare code atom. If its surprisal is \(s^+_{R,\varepsilon}\),
+
+\[
+ u_R\le\varepsilon+\sqrt{2s^+_{R,\varepsilon}},\qquad
+ D(Q_R^\gamma\Vert P_R^\gamma)
+ \le s^+_{R,\varepsilon}+\frac{\varepsilon^2+2}{2\gamma}.
+\]
+
+The note gives a bounded-degree ferromagnetic dimer example showing
+why average code entropy cannot supply this endpoint cost; the
+example is explicitly outside the target model. CI29 puts the true
+endpoint entropies into the earlier finite-prefix normalization
+bound. No actual uniform or averaged bound on them is proved.
+
+## 9. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -717,25 +940,28 @@ of the following substantive missing estimates:
    v_(1/n)(1), v_(1/n)(2), v_(1/n)(3), including positive radius-1 mass,
    or control the magnetic/radial mismatch in GP29. Integer-mesh
    convergence now suffices for the full-real-mesh quantifier.
-4. **Integrate the actual local-score response.** Section 7.1 pays
-   homogeneous scalar hardening, and Section 7.2 pays the initial
-   complete even-score tangent on spatial source balls. Prove a
-   uniform estimate along the specified full critical interpolation,
-   including its source-dependent insertions, or directly compare
-   successive actual spatial source laws with a summable error.
-   The scalar comparison alone does not do this.
+4. **Use the complete comparisons to obtain intrinsic critical control.**
+   Section 8.1 pays finite even-action perturbations in its explicit
+   norm class, and Section 8.2 pays homogeneous critical spatial
+   hardening under the scalar pressure-ratio condition. Match that
+   hardening band to an actual soft infrared construction, or derive
+   summable successive critical-source errors that select the original
+   orbit. Critical-surface matching to the whole first-order pair
+   model does not determine its intrinsic thermal direction.
 5. **Pay the coherent boundary response.** Section 7.4 controls sparse
    source omissions, even relative to the actual Gaussian variance.
    Derive a bound on the ordinary plus-boundary averages in Section
-   6.4, or an actual-law comparison for the remaining coarse boundary
-   means. Information-limited sparse masks do not represent an
-   arbitrary order-one plus boundary.
+   6.4, or control the true noisy-source endpoint entropy or rare
+   plus-code surprisal in Section 8.4. Average code entropy already
+   has a uniform bound and does not pay that endpoint. Information-
+   limited sparse masks do not represent an arbitrary order-one plus
+   boundary.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 9. Source ledger and continuation notes
+## 10. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -784,6 +1010,21 @@ identified in pair-interaction-pressure.md. The finite-graph
 Edwards--Sokal field coupling is checked in the general appendix of
 Camia--Jiang--Newman, arXiv:1709.00582v2. The sources are used at
 their stated model and source scopes.
+
+The fourth batch's additional dependencies are pinned in its four
+new notes: session 7's critical-boundary-comparison.md,
+infinite-volume-diagonal.md, and the unchanged complete local action;
+session 2's source-growth.md and pressure-scaling.md; and session 4's
+boundary-response.md. The positive bond construction uses Ueltschi's
+abstract polymer theorem, with its hypotheses and rooted estimates
+checked explicitly. No theorem about continuum cluster measures or
+an unproved thermal response exponent is imported.
+
+Publication was prepared on top of concurrent session-7 and session-8
+changes, with no conflicting changes inside this unit. The newer
+session-7 hardening and boundary-capture results are distinguished
+above from the starting-snapshot inputs. The AI Forum is used only
+for a consolidated cross-unit result, after publication of the proofs.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

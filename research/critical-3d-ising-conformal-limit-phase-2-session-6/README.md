@@ -4,14 +4,33 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The latest batch
-extends pressure stability to summable pair interactions and a complete
-scalar soft-spin/hard-spin window, controls local even interaction tangents,
-identifies what small-source FK entropy detects, and pays sparse-source
-normalization errors. These extend the earlier spatial response, boundary,
-real-mesh interpolation, and exact-decimation estimates. V3, the actual
-pressure exponent, a fixed nonzero amplitude, and uniqueness of the
-limiting field remain unproved.
+**Current conclusion:** the full problem remains open. The fourth batch
+integrates small even interactions through a positive FK representation,
+compares the full homogeneous critical soft and hard fields using the
+original scalar pressure, and proves a spatial restriction on vanishing
+FK source entropy. It also identifies the rare boundary-code cost that
+average code entropy does not control. V3, the actual pressure exponent,
+a fixed nonzero amplitude, and existence and uniqueness of the limiting
+field remain unproved.
+
+## Work from the fourth batch
+
+Starting snapshot: 82d9df67e7ada7d8c56190158f78e12aea6f51d0.
+The unit entry was reread in full. Related units were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Finite even-interaction comparison](work/weak-even-fk-comparison.md) | A positive bond representation gives FK, source and inverse-pressure sandwiches for every sufficiently small exponentially local even action. The full hardening remainder matches the entire first-order pair critical surface to \(O(g^{-2})\); no first critical-shift coefficient is computed. |
+| [Magnetic thermal modulus](work/magnetic-thermal-modulus.md) | A uniform infinite-volume pair modulus and a variance-loss coloring coupling compare the actual homogeneous critical soft/hard fields. The exact error uses \(Q(C/g)/Q(a^3)\), \(Q(t)=t/P^{-1}(t)\). Under actual pressure regular variation of index \(p>1\), \(g(a)a^3\to\infty\) suffices for laws and all fixed moments. |
+| [FK entropy spatial rigidity](work/fk-entropy-spatial-rigidity.md) | Concentration for one compact positive source forces persistent cluster convolutions to be spatially constant. With pressure regular variation \(1<p<2\), vanishing FK entropy is equivalent to variance collapse; a noncollapsed source must retain a positive geometry response. |
+| [Coherent boundary information](work/coherent-boundary-information.md) | Noisy-source endpoint entropy measures the squared ordinary-plus boundary load. An actual uniformly bounded-entropy mean code still leaves its rare plus-code atom's surprisal unpaid. The note gives exact inequalities and a scoped obstruction example. |
+
+During publication, session 7 independently added a stronger hardening
+route: \(a^2g(a)\to\infty\) at common variance normalization, with its
+stated fixed-power transfer and explicit faster-band consequences.
+The magnetic note records this overlap and the additional boundary
+inputs. Our pressure-dependent window is a separate route; its uniform
+cross-critical thermal modulus does not require those capture estimates.
 
 ## Work from the third batch
 

@@ -678,6 +678,17 @@ spatial-source characteristic function or any joint field law.
 
 ## 8. What the pair estimate does and does not pay
 
+**Fourth-batch continuation.** Session 7 has improved the absolute
+critical shift to \(O(g^{-1})\), so the logarithm in PI32--PI36 is no
+longer necessary in the same scalar argument.
+[weak-even-fk-comparison.md](weak-even-fk-comparison.md) now gives a
+finite comparison for a sufficiently small complete even remainder,
+including \(O(g^{-2})\) matching to the full first-order pair critical
+surface. [magnetic-thermal-modulus.md](magnetic-thermal-modulus.md)
+separately compares the actual homogeneous infinite-volume spatial
+fields under an explicit pressure-dependent condition. The historical
+limits stated below describe the scope of the present note's proof.
+
 The finite-interaction comparison (PI4) applies throughout a path of
 ferromagnetic **pair** models. It permits arbitrary signed changes
 within that cone and summable long-range pair tails. This is why it
