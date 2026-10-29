@@ -312,3 +312,22 @@ The result is an algebraic finite-volume obstruction and a precise
 limit on transferring an exact structural property through a
 truncated effective action. It supplies no new critical exponent,
 non-Gaussian lower bound, or conformal-limit construction.
+
+## Sixth-batch continuation: exact positive completions
+
+[reflection-positive-completion.md](reflection-positive-completion.md)
+constructs positive finite-amplitude models that preserve exact bond RP
+and match the complete action and bounded physical sources to arbitrary
+fixed order \(O(g^{-N})\). RC23–RC31 identify the full second-order
+action and the distance-three term that repairs this note's negative
+four-spin direction.
+
+[reflection-positive-pair-family.md](reflection-positive-pair-family.md)
+gives the sharp four-spin condition
+\(\sinh(2A)\sinh(2C)\ge\sinh^2(2B)\), extends the obstruction to every
+nontrivial finite axial pair range, and supplies an exact infinite-tail
+resolvent pair completion. Its local Gaussian representation pays
+critical uniqueness, uniform boundary capture and an \(ag\to\infty\)
+comparison with the actual critical quartic family. The comparison
+target is that new pair family; the direct original-Ising window is
+unchanged.

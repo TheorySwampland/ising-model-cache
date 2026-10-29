@@ -652,3 +652,20 @@ critical spin projection of the actual nonlinear conditional mean
 modulo the exact null fields, or construct its infrared limit directly.
 Neither even covariance mixing nor the Gaussian residual theorem
 supplies that odd critical response.
+
+## Sixth-batch continuation: finite conditional-predictor certificates
+
+[observable-projection-energy.md](observable-projection-energy.md)
+turns the remaining actual-law observable problem into finite block
+predictor and Poisson-energy tests. A radius-\(r\) block heatbath score
+has an \(O(r^3)\) covariance-row cost without a critical mixing
+assumption. Vanishing conditional-predictor certificates select their
+scalar coefficient and imply full-field/all-moment equivalence; their
+convergence for the nonlinear quartic mean remains unproved.
+
+The new
+[reflection-positive-pair-family.md](reflection-positive-pair-family.md)
+has an exact fixed-strength physical/latent-Ising conversion through a
+linear resolvent and independent Gaussian noise. Its latent label is
+not the sitewise sign of the auxiliary Gaussian field, and that proxy
+identity does not settle the actual quartic odd-observable problem.

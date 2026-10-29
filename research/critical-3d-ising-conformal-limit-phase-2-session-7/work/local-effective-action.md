@@ -353,3 +353,16 @@ The existing session-2 scalar decimation results concern a different integration
 - [infrared-frontier.md](infrared-frontier.md): primary-source scope of the continuum critical and ultraviolet constructions.
 
 The historical existence of strong-coupling expansions about the Ising limit is not a novelty claim here. The deliverable is the stated proof and its exact parameter/volume/source scope for this research unit.
+
+## Sixth-batch continuation: second order and positive completion
+
+[reflection-positive-completion.md](reflection-positive-completion.md),
+RC23–RC27, gives the complete second-order action, physical mean and
+covariance, with a connected-norm \(O(g^{-3})\) remainder. Its positive
+\(N\)-amplitude quadrature matches the entire bounded-source action to
+\(O(g^{-N})\) at each fixed \(N\), while retaining exact bond RP.
+This does not by itself imply a critical-temperature error of the same
+order. The separate
+[reflection-positive-pair-family.md](reflection-positive-pair-family.md)
+constructs an exactly RP ferromagnetic pair reference and proves
+\(O(g^{-2})\) critical matching through one legitimate weak-even envelope.

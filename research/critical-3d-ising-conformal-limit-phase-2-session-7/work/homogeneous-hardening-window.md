@@ -386,3 +386,18 @@ The source-weighted thermal and inhomogeneous comparisons remain useful independ
 
 These results provide an explicit bridge. They do not establish the full original conformal-limit proposition or a literature novelty claim.
 
+## Sixth-batch continuation: a distinct RP reference and a shorter response integral
+
+[reflection-positive-pair-family.md](reflection-positive-pair-family.md),
+RP27–RP34, proves full-field comparison of the actual critical quartic
+family with a new exactly reflection-positive resolvent pair family when
+\(ag(a)\to\infty\), with weighted-Hilbert \(L^2\) error \(C(ag)^{-1/3}\)
+at its reference variance normalization. This is a different comparison
+target; HW's direct original-Ising requirement \(a^2g\to\infty\) remains.
+
+[score-transport-identities.md](score-transport-identities.md),
+ST53–ST57, uses HW to pay the initial endpoint of a fixed-strength
+comparison at any \(g_R\gg R^2\). The remaining integral is an exact
+quadratic projected response, and the scalar amplitude integral is
+recorded separately.
+

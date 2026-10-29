@@ -672,3 +672,15 @@ The companion [pair-truncation-reflection.md](pair-truncation-reflection.md) rec
 - **[GPPS]** T. S. Gunaratnam, C. Panagiotis, R. Panis and F. Severo, *Random tangled currents for \(\varphi^4\): translation invariant Gibbs measures and continuity of the phase transition*, [arXiv:2211.00319v2, primary HTML](https://arxiv.org/html/2211.00319v2), 23 March 2025. Theorem 1.2 supplies the translation-invariant Gibbs-state classification used above criticality in HF37; Theorems 1.2–1.3 give the critical uniqueness already used by this unit. Proposition 3.24 and Appendix B supply finite GS moment passage and the correlation inequalities used above.
 - **[DP]** H. Duminil-Copin and R. Panis, *New lower bounds for the (near) critical Ising and phi4 models' two-point functions*, [arXiv:2404.05700v2](https://arxiv.org/html/2404.05700v2), critical susceptibility convention (1.3) and the sharpness framework already documented in [subcritical-stability.md](subcritical-stability.md). Used for subcritical finite susceptibility and critical divergence in HF38.
 - The finite FK covariance/pivotal proof HF18–HF23, the uniform calibration theorem, the iterated critical selection, and the exact compensated-response ledger are derived here. No independent re-audit of the unchanged comparison and boundary proofs was undertaken.
+
+## Sixth-batch continuation: exact quadratic score and paid initial layer
+
+[score-transport-identities.md](score-transport-identities.md), ST12–ST20,
+replaces the quartic insertion in HF45–HF46 by an exact quadratic
+mass/energy score after variance normalization. Its global dilation
+term cancels identically. ST53–ST55 use this note's critical selection
+at two prescribed endpoints, paying the initial comparison with any
+moving family \(g_R\gg R^2\) and leaving only a shortened positive-softness
+response integral. ST56–ST57 separately retain the scalar amplitude
+integral. The remaining homogeneous quadratic response and that
+amplitude convergence are unproved.
