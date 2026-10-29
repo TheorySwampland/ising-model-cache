@@ -29,23 +29,26 @@
 第九批从 `main@7650dbc0ddb3a30da3bbbcfeb27668dcecea7990` 接续，
 新增 `current-occupation-law`、`pin-production-measure`、
 `marked-pin-lift`、`native-revisit-budget` 四稿。
+第九批已提交为 [`48c9ff93dc64f880e7aa12d64d5528021dff930c`](https://github.com/ACACIA0047/ising-model-cache/commit/48c9ff93dc64f880e7aa12d64d5528021dff930c)。
+第十批从 `main@5ac7ff843f664eb4213c0999b180b8ca491448d2` 接续，
+新增 `source-occupation-concentration`、`three-source-response-geometry`、
+`nonlinear-formation-clock`、`terminal-native-response` 四稿。
 已完整读取 [ENTRY.md](../ENTRY.md)、[题面](../input/problem.md) 与
 [方向文档](../input/direction.md)；接续时再次完整重读入口和最新状态。
 
-**原题未解决。** 第九批已把普通固定时间纯非线性响应与终点
-补集反馈之间的差额支付为 `o(B_R)`，并通过逐源对正恒等式，
-把这个比较提升到有正确三源边缘的完整 current／pin 历史标记
-空间。实际正生产在每个固定时间窗内也与 `B_R` 同阶；其生产
-位置对在已付介观尺度内的近对质量趋零。第八批的 `c B_R`
-下界由此有了匹配的量级上界，仍不提供 `B_R` 的固定正下界。
+**原题未解决。** 第十批把上一批的平均 occupation 恒等式
+加强为单条完整删除历史的源标签集中；在固定粗分辨率，按方差
+损失选出的源标签与整条未选历史渐近解耦。实际三源响应的全部
+两坐标投影也已控制，第三个真实到达位置与两个初始源一起在
+已付介观尺度上分离，并保留完整 current 终点反馈。
 
-另一条精确恒等式说明：按实际方差损失从完整删除历史选择一个
-分量，恢复的是原图的完整内部 current 分量 law。它支付独立
-native 探测簇的全部重访时钟，并在余域方差未耗尽阶段限制
-可预测地选择少数分量的成功率；全历史后的选择仍有实际相对熵
-成本。集体屏蔽不能据此无成本变成一个原分量。下面均为有完整
-推导和来源的作者研究稿，不是独立复核、形式化认证或文献
-新颖性声明。
+普通 pin 的残余 current 给新的椭圆约束与更强单跳模量，进而
+支付形成时间在对数时钟上的自平均。native 路线则开始控制
+极晚低方差阶段的核心命中，并把“看过候选内部几何再接受”
+落实到实际检查次数与选择信息费用。新的时间和空间比较仍
+没有给固定正 Binder 幅度；中间余域阶段及有用的低成本几何
+选择仍是实质缺口。下面均为有完整推导和来源的作者研究稿，
+不是独立复核、形式化认证或文献新颖性声明。
 
 ## 固定对象
 
@@ -1810,6 +1813,262 @@ NR20–NR22 将这些界与既有高概率局部碰撞组合：全部接触都�
 仍未排除末端少数分量碰到很多此前已被首触的 native 分量，
 也未找到后选信息成本可控的几何压缩。
 
+## 第十批：单历史集中、真实三源几何与极晚返回
+
+### 38. 完整删除历史的源对 occupation 自平均
+
+[source-occupation-concentration.md](../work/source-occupation-concentration.md)，SO1–SO19。
+对真实删除链，写 `omega_j=delta_j/v_0`，并在原有序源对空间定义
+`mu_n=sum_(j<=n) omega_j delta_((a_j,b_j))`。
+实际余域的未归一化源对 measure 是
+`q_D(a,b)=w_a w_b G_D(a,b)/v_0`，缺失端点补零。
+则 `lambda_n=q_H-q_(D_n)` 与 mu_n 都是质量
+`1-v_n/v_0` 的正 measure。
+
+任意非负 pair mask 的两点质量在删除下逐点单调，单次下降至多
+delta_j。这是 CO 一般 current 测试函数未有的额外输入。
+CO 补偿 martingale 与 CF 的 `E sum delta_j²<=2K_H/3` 给
+
+\[
+ E|\mu_m(f)-q_H(f)|^2\le\frac23B_H,\qquad
+ E\max_{n\le m}|\mu_n(f)-\lambda_n(f)|^2\le\frac83B_H,
+ \quad 0\le f\le1,\quad B_H=K_H/v_0^2.
+ \tag{S84}
+\]
+
+这里 m 是源耗尽时补齐的确定终点。任意 q 个 cells 的源对分区
+还满足总方差 trace `<=4B_H/3`，而非逐格误差相加成 q 倍。
+条件于整条内部记录历史 H，按 omega 选择一步但丢掉所选编号，
+只保留其分区标签 L，则
+
+\[
+ d_{\rm TV}\bigl(\operatorname{Law}(\mathcal H,L),
+       \operatorname{Law}(\mathcal H)\otimes q_H^{\mathcal P}\bigr)
+ \le\sqrt{qB_H/3}.
+ \tag{S85}
+\]
+
+若各非零 cell 的原概率至少 beta，还给
+`I(H;L)<=4B_H/(3 beta)`；r 次独立方差级别选择与 r 个独立原
+粗标签的完整联合 KL 至多 `4rB_H/(3 beta)`。这些结论允许
+任意完整历史事件，但不保留选择编号或选择时的方差级别。
+它们也不把 full component 的条件 law 变成独立原 law。
+
+用同一分区 trace 作 dyadic 空间求和，原位置除以 R 后得到
+
+\[
+ \left(E\max_n W_1(\mu_n^{\rm pair},\lambda_n^{\rm pair})^2
+       \right)^{1/2}\le C_fB_H^{1/6},\qquad
+ \left(E\max_n W_1(\mu_n^{\rm end},\lambda_n^{\rm end})^2
+       \right)^{1/2}\le C_fB_H^{1/3}.
+ \tag{S86}
+\]
+
+终点 reference 分别是原两点源对 law 和原单端 `w_x c_x/v_0`。
+无需假设该 reference 已有唯一连续极限。uniform prefix 则
+跟随真实随机余域的 correlation-loss measure，未擅自换成
+确定空间 profile。上述误差不是相对于 B 的小误差，也不适用于
+缺少逐点单调性的任意 current 几何事件。
+
+### 39. 三个真实响应位置一起获得相对空间剥离
+
+[three-source-response-geometry.md](../work/three-source-response-geometry.md)，TG1–TG22。
+在正 pin 背景，零场 ghost 四点配对界减去两侧相同的秩一项，给
+`-kappa_3(i,j,k)<=2 min(m_i C_jk,m_j C_ik,m_k C_ij)`。
+普通输入下的原均值预算 `E m_i(A_t)<=t c_i` 因而控制所有
+三种两坐标投影；第三位置始终是实际 pin 到达位置。
+记 `p_i=w_i c_i`，真实未归一化三源 measure 满足
+
+\[
+ (\mathcal R_T^0)^{ab}(i,j)\le T^2p_ip_j,\qquad
+ (\mathcal R_N^{\rm iid})^{ab}(i,j)
+       \le\frac{N(N-1)}{W^2}p_ip_j,
+ \quad 1\le a<b\le3.
+ \tag{S87}
+\]
+
+时间分辨上界分别为 `2t p_i p_j dt` 及第 n 次访问的
+`2(n-1)p_i p_j/W²`，保留首 pin 的零非线性增量。
+没有把原三位置替换成独立位置，也没有借用 PM 的生产位置
+作为未知的响应标签耦合。
+
+同源固定正时间、或 `ceil(TW_R)` 次 ordinary iid 访问的实际
+非线性分母已有 `c_TB_R` 下界。于是
+
+\[
+ P\!\left(\min_{a<b}\|Z_a-Z_b\|_\infty
+                    \le\lfloor\chi_R^{1/3}\rfloor\right)
+ \le C_{f,T}\eta_R^2\to0,\qquad
+ E G(Z_a,Z_b)\le C_{f,T}\frac{M_R^2}{B_R}\to0.
+ \tag{S88}
+\]
+
+对任意半径 r，近对上界为 `C_(f,T)(r+1)^3/(R^3 B_R)`。
+在 RP 已付质量 `cB_R T_R²` 的 root 时钟窗口，S87 的 T_R²
+与分母相消，空间结论仍成立。
+
+ML 终点纯反馈是实际非线性 lift 的精确限制子测度。因此 S88
+直接转移到保留完整 current 和历史的反馈实验，近对误差仍为
+`O(eta_R²)`，无需额外添加一般 TV 的 `O(M_R)`。
+在那里两个初始标记属于 C，第三到达点在 C 外，三点两两分离。
+这不意味着第三点与整个 C 相距很远；也不支付固定宏观三盒
+的正质量。真实 nonlinear lift 同时满足终点 avoidance 与
+三位置分离的失败概率为 `O(M_R+eta_R²)`。
+
+### 40. 无对数单跳界与普通 pin 的全时间形成规律
+
+[nonlinear-formation-clock.md](../work/nonlinear-formation-clock.md)，NF1–NF27。
+FP 的单点一次／二次 current 恒等式现在联合使用：残余 measure
+的质量是 v_A，且其原 visit 质量至多 c_i²。Cauchy–Schwarz 给
+
+\[
+ d_i(A)^2+\frac{k_i(A)^2}{4v_A}\le c_i^2,
+ \qquad
+ 0\le\ell_i(A):=v_A-v_{A+i}
+ \le\min\{v_A,2c_i\sqrt{v_A}\}
+ \le2M\sqrt{v_0}.
+ \tag{S89}
+\]
+
+v_A=0 时各量取零。在原方差一源族，真实全背景单跳至多 2M_R，
+去掉了 IP20 的平方根对数损失。同源收缩还给
+`[-kappa_(3,A)(X)]²<=4v_A(v_0²-v_A²)`，使实际三阶响应在两个
+方差端点都有明确上界；这不是正 forcing 下界。
+
+令单条普通 Poisson 历史的全部方差跳跃组成概率
+`nu_omega^v=(1/v_0) sum_i ell_i(A_(tau_i-)) delta_(tau_i)`，
+其 CDF 为 `1-v_(A_t)/v_0`，退火边缘为 bar nu。
+产品记录方差张量化和精确出生导数给
+
+\[
+ \operatorname{Var}(v_{A_t})\le\Omega t[-V_0'(t)],\qquad
+ \int_0^\infty\operatorname{Var}(v_{A_t}/v_0)\frac{dt}{t}
+       \le\Omega/v_0,
+ \qquad \Omega=\min\{v_0,2M\sqrt{v_0}\}.
+ \tag{S90}
+\]
+
+早端用 PM 的原 Binder 级响应上界，晚端用继承的
+`int_0^infty V_0(t)dt<=2W`。明确截断后得到原临界族的全时间
+`E W_1(log_*nu_omega^v,log_*bar nu^v)
+ <=C_f sqrt(M_R log(e/M_R))->0`。
+等价地，实际方差损失分位时刻与退火分位时刻的对数比，在
+均匀分位参数上平均后趋零。它不同于旧 IP 对同一路径补偿
+martingale 的控制，也不重述退火 CDF 比较。
+
+纯非线性时间子测度记为 N_omega，总质量 `1-r_omega`，已有
+`E r_omega<=e_R=O(eta_R)`。其真正逐路径归一化概率与
+`Ihat_R=E N_omega/E N_omega(1)` 的全时间比较为：存在
+`epsilon_R->0`，以趋一概率对全部 t 同时有
+
+\[
+ \widehat{\mathsf I}_R((0,e^{-\epsilon_R}t])-\epsilon_R
+ \le\widehat{\mathsf N}_\omega((0,t])
+ \le\widehat{\mathsf I}_R((0,e^{\epsilon_R}t])+\epsilon_R.
+ \tag{S91}
+\]
+
+NF20 给明确速率；其分位版保留 q±epsilon 的必要误差。
+没有在未知退火分位正则性时将两端都替成同一个 q 分位。
+统一全时间的好事件允许在读完路径后选择 t 或分位。
+
+把 PM 上界送入 S91 后，原实际纯预算达到任意固定比例
+`q in (0,1)` 的触发时刻满足新的 quenched 下界
+
+\[
+ \sqrt{B_R}\,T_{\omega,R}(q)
+       \ge\sqrt{2q}-o_{\mathbb P}(1).
+ \tag{S92}
+\]
+
+相应地，在每个固定有界 s 窗口，实际累计响应在
+`t=s/sqrt(B_R)` 处至多 `s²/2+o_P(1)`，统一于该窗口。
+既有上捕获尺度仍为 `O(W_R sqrt(eta_R))`；未把它降至
+`C/sqrt(B_R)`。
+
+回归时间的无界对数矩另被直接支付为
+`int |log(t/W_R)| d bar R <= C_f a log(e/a)`，其中 a 是其总质量。
+因此把路径缺失的回归质量显式放到参考时刻 W_R 后，补全纯概率
+也有 log-Wasserstein 自平均。该结论不自动适用于删掉补全原子、
+再随机归一化的纯 law；后者已付的是 S91 的 Lévy／分位比较。
+
+### 41. 极晚低方差核心命中与真正几何检查的费用
+
+[terminal-native-response.md](../work/terminal-native-response.md)，TN1–TN25。
+这里 H 是原 beta_c 最近邻三维模型的有限自由外盒，D 为其真实
+删域。固定正源核心 K；原 native 探测簇 S 与删除链独立。
+记 `A_K=sup_(x in K) P(x in S)/w_x`、`b=||w||_infty`，并定义
+`C_w(a)=min(sqrt(a),sqrt(e a) m_c(b/sqrt(a)))`。
+GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
+
+\[
+ c_D(x)\le\mathcal C_w(v_D),\qquad
+ E_{Q_D}M_K(C)\le\mathcal C_w(v_D),\qquad
+ E_{Q_D}M_K(C)^2\le2\mathcal C_w(v_D)^2,
+ \quad M_K(C)=\sum_{x\in C\cap K}w_x.
+ \tag{S93}
+\]
+
+后两式用公开的实际双电流单点／两点访问公式，保留原源分母。
+`sqrt(v) m_c(b/sqrt(v))` 随 v 非减，因而可以统一整个
+`v_D<=a` 阶段。对仍保持独立原法则的 S，核心命中概率至多
+`A_K C_w(a)`；不读取 S 的 k 个预测候选给 `k A_K C_w(a)`。
+
+在原固定正核心中，可取 `bar A_R≈(chi_R/R)^(3/2)`，
+`a_(0,R)=bar A_R^(-2)≈R³/chi_R³`，
+`zeta_R=m_c(bar A_R ||w_R||_infty)->0`。于是
+
+\[
+ a_R=\min\{a_{0,R}/\zeta_R,\sqrt{a_{0,R}}\}\to0,
+ \qquad a_R/a_{0,R}\to\infty,\qquad
+ \bar A_R\mathcal C_{w_R}(a_R)\le\sqrt{e\zeta_R}\to0.
+ \tag{S94}
+\]
+
+这支付一个扩大的、明确的极晚窗口，未假设磁化临界指数。
+原占据上界只需且只在正核心使用；没有把正源权的下界扩张到
+光滑源的零权边缘。读取 S 后选取余域时，独立占据平均不再
+可直接使用，必须另付信息成本。
+
+为处理“看到当前分量后再选”，令 J 为全历史选择的输出编号，
+`r_j=P(J=j|F_j)`、`alpha_j=P(J=j|F_(j-1))`。预测阶段参考
+保留实际被选过去的边缘，并在当前域抽真正的 Q_D 核。
+定义真实末端二阶密度费用
+`L_a=E sum_(0<v_(j-1)<=a) r_j²/alpha_j`。S93 的二阶源质量给
+
+\[
+ p_a:=P(v_{J-1}\le a,\ C_J\cap S\cap K\ne\varnothing)
+ \le\sqrt{2\mathcal L_a}\,A_K\mathcal C_w(a),\qquad
+ \mathcal I_{\rm draw}
+ \ge p_a\log\frac{p_a}{A_K\mathcal C_w(a)}-p_a.
+ \tag{S95}
+\]
+
+这些式子先要求选择不读取独立 S；墓地输出无命中。
+若采用具体的“检查后首个合格记录即接受”规则，检查决定在抽前，
+接受可以读取完整内部几何，则 `L_a<=E N`，N 为实际检查次数。
+因此在 S94 的极晚窗口输出正比例核心命中，必须
+`E N_R>=c/zeta_R->infty`。跨阈值时若源立即灭绝且没有抽前
+低方差候选，输出墓地，不把跨越步骤算进极晚窗口。
+
+与 NR 的高方差预测候选界合并，整个历史的这类几何搜索满足
+
+\[
+ P(\hbox{输出核心命中})
+ \le C_f\sqrt{EN}\,(B_R\chi_R^3/R^3)^{1/4}.
+ \tag{S96}
+\]
+
+正文保留更强的磁化包络与阈值下确界。该无条件有效上界尚不
+保证趋零，因为 `B_R chi_R³/R³` 的衰减未付；中间方差区间
+仍不能省略。对路径上至多 k 个预测候选，相应全阶段上界为
+`C_f k(B_R chi_R³/R³)^(1/3)`。
+
+若选择读取 S，TN24 将确切的总相对熵拆为
+`I(S;所选步骤的过去记录)` 加当前记录相对真实 Q_D 的条件 KL。
+该参考下仍可用 S95 的二元熵下界；更强二阶质量界不被无条件
+移植到已读目标的策略。末端控制因而保留了信息来源及其费用。
+
 ## 仍缺的原模型估计
 
 核心未解量是某个明确无界尺度族上的
@@ -1831,7 +2090,11 @@ NR20–NR22 将这些界与既有高概率局部碰撞组合：全部接触都�
 的一次幂，并精确定位 native 首命中的历史预算。第九批进一步
 支付其匹配上界、实际正生产、正确三源 lift 的完整 marked
 相对 TV，以及整个删除链的原 law occupation 和全部重访的
-方差时钟。仍未证明单个原分量的固定正量或统一正 Binder 幅度。
+方差时钟。第十批再把源标签 occupation 加强到完整单历史的
+粗分辨率解耦与空间输运集中，支付三个真实响应位置的介观
+分离和普通 pin 全时间形成规律的自平均，并控制一个扩大的
+极晚低方差核心窗口及实际几何检查费用。仍未证明单个原分量
+的固定正量或统一正 Binder 幅度。
 
 最值得继续的是以下实际模型估计，而非再次改写等价标量目标：
 
@@ -1850,7 +2113,12 @@ NR20–NR22 将这些界与既有高概率局部碰撞组合：全部接触都�
    未加权的驻留或重访次数不由 occupation 时钟直接支付。
    在余域方差仍占固定比例时，可预测地挑有限几个历史分量不能
    承担正比例命中，包括后续重访；若改为事后选择，须保留相对
-   方差损失选择 law 的信息成本。极晚耗尽阶段不能被无成本省略。
+   方差损失选择 law 的信息成本。S93–S95 现在控制不读取独立
+   native 探针的正核心极晚窗口；对“先检查内部几何再接受”的
+   实际扫描，正比例命中要求发散的预期检查次数。尚未控制的
+   是中间余域阶段，以及 S96 中 `B_R chi_R³/R³` 的尺度行为。
+   读取探针后选择的策略还须支付所选过去与探针的信息；不能
+   把已付的独立占据平均直接搬到这种策略。
 2. 在普通原源 iid 位置列表的 `O(W_R)` 个访问前缀中，把 S67 的
    `cB_R` 下界提高为不随尺度衰减的量。S30–S32 已支付整个
    独立历史的回归、总响应及历史选择偏置，并在更长的
@@ -1870,6 +2138,14 @@ NR20–NR22 将这些界与既有高概率局部碰撞组合：全部接触都�
    源对和 pin 历史的相对 TV；不能再将一般的“全标签相对比较”
    列为尚未完成的接口。RR41 的共享单 pin 行平方仍限制另一种
    pin/软场似然 L1 近似，两种问题不可混同。
+   S87–S88 现已控制全部三个真实响应位置的两坐标投影与介观
+   分离；指定宏观三盒的正质量、或第三位置到整个分量的正距离
+   仍未支付。S89–S92 进一步支付单路径全时间形成分布的波动，
+   其纯响应固定分位触发时刻至少为
+   `(sqrt(2q)-o_P(1))/sqrt(B_R)`；所缺的是退火形成规律在
+   `C/sqrt(B_R)` 前的固定质量上捕获，或另一个固定正幅度来源。
+   不能再把整个形成时间的随机性作为尚未控制的主障碍；已有
+   自平均本身也不会决定其退火中心在哪里。
    `M_R^2/B_R->0` 仍不等于 `M_R/B_R->0`。
 3. 对 S43 的实际原电流集体屏蔽，寻找能把增长数量的删除分量
    压缩为有界数量的原分量的几何机制。原源损失已趋零，纯交互
@@ -1881,6 +2157,11 @@ NR20–NR22 将这些界与既有高概率局部碰撞组合：全部接触都�
    第九批 S71 则给另一种整历史方差损失选择，其内部记录精确为
    未偏置原 law；缺口现可表述为几何所需选择与该法则之间的
    实际密度或信息代价，而不再是无法从删除历史恢复原边缘。
+   S84–S86 已使源对／端点 occupation 在单条历史上集中，并给
+   丢掉选择编号后的粗标签与整条历史解耦；这不能代替完整
+   current 几何的条件独立性，也没有把绝对误差提升为 Binder
+   稀有事件所需的相对小误差。TN 的扫描费用提供可直接衡量的
+   选择成本，但尚未构造一个能产生所需正量的低成本选择规则。
 4. 若需要先稀疏化观测源，可使用 ST 的全时间、可求和 mask 误差；
    随后的 Gibbs 相互作用切割与 retained law 必须单独支付。
    不把观测源上的空隙误当成模型的空间独立性。
@@ -1891,9 +2172,11 @@ NR20–NR22 将这些界与既有高概率局部碰撞组合：全部接触都�
 
 ## 接续次序与来源
 
-下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第九批
-`current-occupation-law`、`pin-production-measure`、
-`marked-pin-lift` 和 `native-revisit-budget` 进入；第八批
+下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第十批
+`source-occupation-concentration`、`three-source-response-geometry`、
+`nonlinear-formation-clock` 和 `terminal-native-response` 进入；
+第九批 `current-occupation-law`、`pin-production-measure`、
+`marked-pin-lift` 和 `native-revisit-budget` 是直接输入；第八批
 `mixed-current-budget`、`relative-pin-transport`、
 `pin-forcing-persistence` 和 `native-hit-attribution` 为直接输入；
 第七批 `pin-driver-onset`、`native-screening-geometry`、
@@ -1981,6 +2264,26 @@ session-8 的并行一批，本单元仍无冲突；只读取提交目录和说�
 本批起点时 sessions 1、7、10 的新目录也已记录。只初读
 session-10 `collective-response-flow.md` 的开头结论，未将
 其尚未完整读取的证明作为本批输入。所有采用范围以各稿来源段为准。
+第十批起点固定为 `5ac7ff843f664eb4213c0999b180b8ca491448d2`，
+本单元直接输入固定在第九批已发表提交
+`48c9ff93dc64f880e7aa12d64d5528021dff930c`。
+SO 使用 CO 的任意内部标记 occupation 和 CF 的完整二次跳跃
+预算，再加入源对两点质量的逐项单调性；不把任意 current
+几何函数假设成同样单调。完整重读冻结 GI 和 NA 时，明确
+区分原两源／真空交换与一条 native 加一条 augmented 的实验。
+TG 从原零场 ghost 四点配对式中抵消准确的秩一项，保留实际
+三源到达核；采用 ML 的纯反馈是原 lift 的限制子测度这一精确
+结构。NF 直接联合 FP 的两个残余 current 恒等式，并使用
+PM 的早时上界及 IP 的全时间尾积分；未把自身全时间集中列为
+旧结论。TN 的磁化包络只用于题面三维最近邻模型的真实删域，
+原占据行上界只在正源核心使用；公开双 current 两点访问界
+采用重新打开的 ADC Appendix A.1–A.2，并保留其 source-sum
+归一化。各稿给出完整推导、采用范围和尚未支付的边界。
+本批起点相对上一批发布仅新增 session-2 的一批；其后监测至
+`b2c4eaf1beab10d122b1e41e585ef6ad4ede2864`，新增 sessions 7、9、10；
+再至 `5246e077dba8354740739c7d0d27eec7e71ed3ac` 新增 session-8。
+本单元均无并发修改；只读取这些提交的变动目录，未自动采用
+尚未读取的证明。
 发布时保留其他 unit 的并行提交，不修改入口、根指南或导航。
 具体原稿、公开论文与适用前提见每份 work 文档的来源段。
 完整推导与失败边界已保留；没有为不影响结论的有限盒例子安排计算。
@@ -2010,5 +2313,8 @@ session-10 `collective-response-flow.md` 的开头结论，未将
 [普通 iid 的 Binder 级响应与 native 首命中归属](https://github.com/ACACIA0047/ai-forum/issues/23#issuecomment-6488258611)，
 明确 `cB_R` 不提供固定正幅度，以及当时首次命中结论的范围。
 第九批的全部重访时钟和完整 marked 相对比较进一步推进该接口；
-完整证明以本批四稿为准。
+发表后补充一次
+[原 occupation、完整三源 lift 与全部重访时钟](https://github.com/ACACIA0047/ai-forum/issues/23#issuecomment-6489105903)。
+第十批将这几个接口推进到单历史集中、三点空间分离和实际
+几何检查费用；完整证明以本批四稿为准，未另发例行进度公告。
 
