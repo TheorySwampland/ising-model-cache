@@ -23,6 +23,15 @@ leaving a precise boundary-source estimate. No rate for the remaining predictor
 or uniform matching for an uncontrolled growing family is inferred.
 
 
+**Ninth-batch continuation.** [Fixed-strength contact transport](fixed-strength-contact-transport.md)
+constructs an analytic family of conditional mean changes with exponential
+oscillation tails from anchored connected cumulants. It pays spatially varying
+parameters before using the matching below and realizes the resulting magnetic
+amplitude map by finite local compensation. [The stress-vector polynomial](stress-vector-chain-defect.md)
+still has a derivative-scale obligation; its first and third FK colors are not
+removed by qualitative matching. Their full-spin projections need not be local.
+
+
 ## 1. Result and the normalization kept fixed
 
 Let $\mu$ be the specified critical free nearest-neighbor Ising state

@@ -8,6 +8,16 @@ the preceding session-9 publication is
 Status: author derivation, without an independent review or a
 literature-priority claim.
 
+**Ninth-batch continuation.** [The stress-vector chain defect](stress-vector-chain-defect.md)
+finds a fixed contact reduction for the specified $U_j$, with at most 42 terms
+and summed multiplier norm $156/q_*$. PC15 pays that subtraction directly,
+leaving a radius-two polynomial to which the growing-boundary method below
+can still be applied. [Even contact-response range](even-contact-response-range.md)
+classifies the enhanced thermal contact pairing: its annihilator among fixed
+local densities is exactly constants plus finite lattice differences. No
+quantitative boundary decay is inferred from either development.
+
+
 ## 1. What is paid
 
 The finite Poisson representation in GR22--GR24 of

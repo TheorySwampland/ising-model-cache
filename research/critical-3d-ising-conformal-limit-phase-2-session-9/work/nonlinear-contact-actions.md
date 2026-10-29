@@ -17,6 +17,14 @@ bond-energy translations. These statements concern the specified compensated
 action; the uncompensated action below still has its retained field.
 
 
+**Ninth-batch continuation.** [Fixed-strength contact transport](fixed-strength-contact-transport.md)
+pays a small fixed microscopic strength using growing conditional cumulant
+compensation, and records the resulting generally nontrivial magnetic amplitude
+for even contacts. A separate odd-contact scale $a^3/b_a$ produces a finite
+magnetic-field translation. These explicit normalized-kernel constructions do
+not justify discarding the uncompensated retained action analyzed below.
+
+
 ## 1. Result and its relation to the preceding batch
 
 The preceding [moderate contact experiment][moderate] treated the

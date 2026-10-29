@@ -2,6 +2,18 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Eighth exploration batch, starting from main 534333a2609094e7afb9df3a50a9d7817a4a6dd9. The unit entry and root guide were read in full. These are author-level exploratory derivations, without independent review or a claim of literature priority.
 
+**Ninth-batch continuation.** [The Boolean chain-defect reduction](stress-vector-chain-defect.md)
+replaces the enhanced $U_j$ by a paid spin derivative and one explicit
+radius-two cubic/quintic polynomial, modulo 42 fixed original contacts.
+[The FK-color estimate](stress-vector-color-reduction.md) removes its fifth
+color in original linear magnetic-source pairings, leaving colors one and three;
+the third has the separate susceptibility-deficit bound. [Retained-source
+linearization](retained-source-linearization.md) instead pays the complete
+induced-source replacement against the large tensor and score after retaining
+the scalar pressure. These are distinct source interfaces, and neither proves
+the remaining signed stress response.
+
+
 ## 1. Advance and remaining obligation
 
 The [preceding stress projection][stress] removed only the degree-five conditional chaos from the original divergence residual. Here the complete conditional decomposition is carried down to degree one. Every degree at least two has magnetic-source response bounded by

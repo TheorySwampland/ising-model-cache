@@ -8,6 +8,17 @@ The complete [ENTRY.md](../ENTRY.md) and repository guide were read.
 These are author-level exploratory derivations, without independent
 review, formal certification, or a literature-priority claim.
 
+**Ninth-batch continuation.** [Fixed-strength contact transport](fixed-strength-contact-transport.md)
+allows a small fixed microscopic strength by taking compensation degree
+$O(\log(1/a))$, with a uniform exponential interaction norm and any prescribed
+polynomial full-law accuracy. Even contacts then have a paid analytic magnetic
+amplitude map, which can be nontrivial. This extends the vanishing-strength
+construction below without claiming fixed-strength magnetic invisibility.
+[Even contact-response range](even-contact-response-range.md) determines the
+complete fixed-local range of the coefficient-$a$ scalar translations by an
+explicit positive Gram matrix modulo constants and lattice differences.
+
+
 ## 1. What the compensation changes
 
 The preceding [nonlinear contact note][nonlinear] identified an actual

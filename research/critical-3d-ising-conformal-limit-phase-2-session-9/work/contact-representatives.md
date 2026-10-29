@@ -29,6 +29,16 @@ couplings except a finite determinantal exceptional set. Its exact
 coefficient calculation does not determine whether the critical parameter
 is exceptional, so no obstruction at $\beta_c$ is claimed.
 
+**Ninth-batch continuation.** [Even contact-response range](even-contact-response-range.md)
+uses the finite translation derivative $J_F=\sum_y\partial_0\tau_yF$ to
+classify a different pairing: $\sum_y\mu[N_F\tau_yH]=\mu[J_FJ_H]$ for
+$N_F=\xi_0J_F/q_0$. Its exact null space consists of constants and finite
+lattice differences. Contacts are test directions in that pairing, not records
+declared zero in the conditional quotient below. [The stress-vector reduction](stress-vector-chain-defect.md)
+also gives an explicit all-positive-coupling pure-difference obstruction,
+without asserting a contact-plus-difference obstruction.
+
+
 ## 1. Inherited facts and the distinction being studied
 
 Write
