@@ -1,334 +1,326 @@
 # Research status — Phase 2, session 7
 
-Updated: 2026-10-28 (America/Los_Angeles), third exploration batch. The complete [ENTRY.md](../ENTRY.md) was reread on resumption. The authoritative [problem](../input/problem.md) and [direction](../input/direction.md) remain unchanged.
+Updated: 2026-10-28 (America/Los_Angeles), fourth exploration batch. The complete [ENTRY.md](../ENTRY.md) was reread on resumption. The authoritative problem, direction, and original model are unchanged.
 
-**The complete critical three-dimensional Ising conformal-limit proposition remains open; it has not been refuted.** The results below have author derivations and identified published inputs. They are not independently reviewed, formally certified, or claimed to be novel in the literature.
+**The complete critical three-dimensional Ising conformal-limit proposition remains open; it has not been refuted.** The homogeneous hardening comparison is now quantitative: \(g(a)\gg a^{-2}\) suffices for matching variance-normalized Schwartz fields and all fixed moments. A fixed-power limit with all moments on either side transfers under that same window. This is a comparison theorem, not existence of the required non-Gaussian conformal field.
 
-The previous batches are [17bfe834](https://github.com/ACACIA0047/ising-model-cache/commit/17bfe834bde303a3e7160783bdd00bc489076071) and [bd2d5fc0](https://github.com/ACACIA0047/ising-model-cache/commit/bd2d5fc05459b567c170fc01b952ba95698f5e70). This continuation started from the latter. It adds four complete research notes, strengthens the critical and observable comparisons, and identifies a nonconstructive hardening band for the prescribed infinite-volume critical states.
+All new results have author derivations and identified inputs. They are not independently reviewed, formally certified, or claimed to be novel in the literature. The main new boundary theorem adopts an explicitly identified Phase 1 reflected-Ising argument and proves its Griffiths–Simon passage; that inherited research input is not relabeled as a published theorem.
 
-## 1. Exact FK comparison and a two-sided \(O(g^{-1})\) critical shift
+The preceding unit commits are [17bfe834](https://github.com/ACACIA0047/ising-model-cache/commit/17bfe834bde303a3e7160783bdd00bc489076071), [bd2d5fc0](https://github.com/ACACIA0047/ising-model-cache/commit/bd2d5fc05459b567c170fc01b952ba95698f5e70), and [b83eb6c7](https://github.com/ACACIA0047/ising-model-cache/commit/b83eb6c751a756325e393432cc83e0efe33dc5e1). This batch started from the last of these and adds five complete notes.
 
-The strongest new input is [critical-boundary-comparison.md](../work/critical-boundary-comparison.md), BC1–BC35. On a finite free graph of maximum degree \(D\), let \(0\le J_e\le B\), soften any subset \(W\) with the exact potential \(g(r_x^2-1)^2\), and keep \(r_x=1\) outside \(W\). Set
+## 1. Explicit comparison of the two homogeneous infinite-volume critical states
 
+Let \(\mu_I\) be the prescribed critical nearest-neighbor Ising free law, and let \(\mu_g\) be the homogeneous quartic free law at \(\beta_g=\beta_c(g)\), with the exact potential \(g(\phi^2-1)^2\).
+
+For any nonzero \(w\ge0\) supported in a lattice cube of radius \(N\), set
 \[
- J_e^\pm=
- \begin{cases}
- e^{\pm C/g}J_e,& e\cap W\ne\varnothing,\\
- J_e,& e\cap W=\varnothing.
- \end{cases}
+ v_I=E_{\mu_I}\left(\sum_xw_x\sigma_x\right)^2,\qquad
+ X=\frac{\sum_xw_x\sigma_x}{\sqrt{v_I}},\qquad
+ Y=\frac{\sum_xw_x\phi_x}{\sqrt{v_I}},\qquad x=\frac{N^2}{g}.
+\]
+The new [homogeneous-hardening-window.md](../work/homogeneous-hardening-window.md), HW-A, proves for every fixed \(k\ge1\), once \(x\) is small and \(g\) exceeds the order-dependent threshold,
+\[
+ \boxed{
+ |E_{\mu_g}Y^{2k}-E_{\mu_I}X^{2k}|
+ \le C_kx^{1/3}[1+\log(1/x)]^{k-1}.}
  \tag{S7.1}
 \]
+Odd moments agree. The same bound holds for mixed products of \(2k\) signed or complex source profiles dominated by \(w\), with the common normalization \(v_I^{1/2}\).
 
-For sufficiently large \(g\), with constants depending only on \(D,B\), the exact soft FK edge marginal satisfies
-
+Consequently
 \[
- \boxed{
- P_{\mathrm{FK},I,J^-}\preceq
- P_{\mathrm{FK},\mathrm{soft},J,W}\preceq
- P_{\mathrm{FK},I,J^+}.}
+ \frac{V_g(w)}{V_I(w)}=1+O(x^{1/3}),\qquad
+ |\mathcal B_g(M_w)-\mathcal B_I(M_w)|
+ \le Cx^{1/3}[1+\log(1/x)],
  \tag{S7.2}
 \]
+where \(\mathcal B(Z)=3-EZ^4/(EZ^2)^2\).
+These are comparisons of the actual infinite-volume critical laws. A finite hybrid background is not substituted for \(\mu_g\).
 
-For any fixed total degree \(p\), including repeated sites,
-
+The proof chooses an intermediate free box of radius
 \[
- \boxed{
- e^{-C_p/g}\left\langle\prod_x\sigma_x^{m_x}\right\rangle_{I,J^-}
- \le
- \left\langle\prod_x\phi_x^{m_x}\right\rangle_{\mathrm{soft},J,W}
- \le
- e^{C_p/g}\left\langle\prod_x\sigma_x^{m_x}\right\rangle_{I,J^+},
- \qquad \sum_xm_x=p.}
+ L=\lceil(Ng)^{1/3}\rceil.
  \tag{S7.3}
 \]
+The new boundary error is of order
+\((N/L)[1+\log(L/N)]^{k-1}\), while the previous exact FK hardening comparison inside that box costs \(L^2/g\). Both tend to zero if \(N^2/g\to0\). There is no \(L^3/g^2\) remainder budget and no logarithm in the sufficient hardening window itself. The displayed rate is not asserted optimal.
 
-The threshold and physical-moment factor may depend on \(p\); the coupling factor in S7.1 does not. Odd total degree vanishes by symmetry. Sign monomials satisfy the comparison without the radial factors. The bounds are uniform in volume, the softened subset, and source positions.
+## 2. The boundary input is now proved for the quartic family
 
-The new radial lemma conditions on every FK edge record. Writing
-\(2\sinh(Jr_xr_y)=Jr_xr_y\int_{-1}^1e^{Jtr_xr_y}\,dt\)
-turns its radial law into a positive mixture of models with bounded signed edge couplings and bounded polynomial prefactors \(r_x^{k_x}\), \(k_x\le D\). A one-site expansion and a connected amplitude-polymer sum prove uniform local moment ratios. In particular, for fixed-order \(m\),
-
+The central new step is [quartic-boundary-capture.md](../work/quartic-boundary-capture.md). Write \(D_L=\{x:\|x\|_\infty<L\}\), and let \(V_{g,L}(w)\) be the variance of the same source under the fresh free-box quartic law at \(\beta_g\). For \(L\ge2N\),
 \[
- \log E\prod_xr_x^{m_x}
- =
- \frac1{16g}\sum_x
- \bigl[2m_x(k_x+b_x)+m_x^2-4m_x\bigr]+O(g^{-2}),
- \qquad b_x=\sum_yj_{xy}.
+ \boxed{
+ 0\le1-\frac{V_{g,L}(w)}{V_g(w)}
+ \le \min\left\{1,\frac{AN}{L-N}\right\},}
  \tag{S7.4}
 \]
+with \(A\) independent of \(g\) for all sufficiently large \(g\), and independent of the source shape. The same bound holds for critical Ising.
 
-The remainder counts only clusters meeting the changed source sites, not all sites in the graph. Integrating the selected-edge partition-function derivative then bounds every conditional FK edge odds by those of S7.1. A shared-uniform heatbath coupling proves S7.2 using attractiveness of the two comparison Ising FK laws; attractiveness of the soft edge marginal is not assumed. Cluster parity and the radial moment ratios give S7.3.
+The construction preserves the order of limits:
 
-Let \(\beta_I=\beta_c^{\rm Ising}\), with unit nearest-neighbor edge coupling and critical parameters defined by free susceptibility divergence. Passing S7.3 to the infinite-volume free laws gives a susceptibility sandwich and hence
+1. An inherited **finite** reflected-Ising estimate bounds a positive source's free-box variance loss by six reflected two-point sums. Its constant has no graph-degree or block-size dependence.
+2. Apply that estimate to the finite Griffiths–Simon Ising blocks approximating the quartic field. The internal block degree may grow, but the constant does not. Pass all polynomial moments at fixed physical torus, box, and \(g\).
+3. Use the published critical quartic uniqueness theorem to identify the torus limit with the prescribed free state.
+4. Apply the real-spin sliding-scale infrared theorem and MMS. After a harmless single-site variance normalization, the effective critical coupling stays in a positive compact interval by the preceding \(O(1/g)\) critical-shift theorem.
 
+The resulting physical covariance inequality is
 \[
- \boxed{
- \beta_Ie^{-C_*/g}\le\beta_c(g)\le\beta_Ie^{C_*/g},
- \qquad |\beta_c(g)-\beta_I|=O(g^{-1}).}
+ V_g(w)-V_{g,L}(w)
+ \le12\left(\sum_xw_x\right)^2G_g(2(L-N)e_1).
  \tag{S7.5}
 \]
+A positive-source Cauchy–Schwarz bound and the sliding susceptibility inequality turn S7.5 into S7.4. Neither a polynomial wired one-arm estimate nor critical asymptotic exponents are required.
 
-This improves the preceding \(O(\log g/g)\) absolute bound. It does not determine the displacement's sign or its leading coefficient. The earlier explicit Gaussian/Wells comparison and its obstruction to a fixed-\(C/g\), all-order Bernoulli Wells radius remain valid: S7.2 uses bounded-degree FK records, while S7.3 allows order-dependent radial factors. Those hypotheses are different.
-
-## 2. Critical free-box moments at error \(O_k(\chi_0/g)\)
-
-On a finite free graph, write \(G_0\) for the reference Ising correlation matrix at \(\beta_0\) and
-\(\chi_0=\max_x\sum_yG_0(x,y)\). For any nonzero \(w\ge0\), use the same reference variance on both sides:
-
+For \(\delta=1-V_{g,L}/V_g\), the same GS passage gives
 \[
- v=w^TG_0w,\qquad
- X=\frac{\sum_xw_x\sigma_x}{\sqrt v},\qquad
- Y=\frac{\sum_xw_x\phi_x}{\sqrt v}.
+ |E_{\mu_g}M_w^{2k}-E_{D_L}^{\rm f}M_w^{2k}|
+ \le C_kV_g(w)^k\,
+       \delta[1+\log(1/\delta)]^{k-1}.
  \tag{S7.6}
 \]
+A nested-FK partition argument proves this finite-spin inequality before taking the block limit. It counts the upper-compatible Wick pairings lost under refinement, uses conditional cluster variances, and applies Gaussian moment domination. Mixed signed profiles use the same positive envelope. No cumulant monotonicity is asserted.
 
-Combining S7.3 with the previous finite-graph pair-response theorem gives, for every fixed order \(k\),
-
+A Hilbert-valued source coupling is available as well:
 \[
- \boxed{
- |E Y^k-E X^k|
- \le C_k\left[(|\beta-\beta_0|+g^{-1})\chi_0+g^{-1}\right],}
+ E\left\|\sum_xh_x(\phi_x^\infty-\phi_x^{D_L})\right\|^2
+ \le V_g(w)-V_{g,L}(w),\qquad \|h_x\|\le w_x.
  \tag{S7.7}
 \]
+The coupling is between the full critical law and a fresh free-box law. The source support remains inside the box.
 
-provided \(g\) is sufficiently large for that order and
-\(C(|\beta-\beta_0|+g^{-1})\chi_0\le1/2\).
-The proof is BC38a–BC41. It brackets \(\beta_0\) by monotone Ising comparison temperatures, bounds their normalized moment generating functions at source one, and uses GKS positivity of every coefficient of the difference series. It does not differentiate an uncontrolled real-source error.
+**Ownership.** The inherited reflection and complete marked-component arguments are from the Phase 1 [native-component-finite-volume-localization.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), at fixed revision `ad44e35149b82033b1705c47aabe30227b469c73`. Its relevant finite scope was read. Session 3's current native-window note prompted this extension. The new contribution is the degree-independent GS passage and its uniform critical quartic application, not discovery of the original reflection mechanism.
 
-At \(\beta=\beta_c(g)\), \(\beta_0=\beta_I\), S7.5 reduces S7.7 to \(C_k\chi_0/g\). The normalized fourth defect
-\(\mathcal B(Z)=3-E Z^4/(E Z^2)^2\)
-has the same order of error once the variance discrepancy is small. There is **no total-volume \( |V|/g^2\) condition**: the exact FK comparison handles the complete amplitude action.
+Published inputs are Gunaratnam–Panagiotis–Panis–Severo, arXiv:2211.00319v2, Proposition 3.24 and Theorems 1.2–1.3; and Aizenman–Duminil-Copin, arXiv:1912.07973v4, Section 5, Proposition 5.1 and Theorem 5.6. Their exact roles and limits are stated in the proof note. No four-dimensional triviality result is imported into dimension three.
 
-The original critical infrared bound gives \(\chi_0\le C(R+1)^2\) for a free cube of radius \(R\). Therefore
+## 3. Full Schwartz fields, fixed-power transfer, and an explicit faster band
 
+Fix \(f_0\in C_c^\infty(\mathbb R^3)\), nonnegative and at least one on \([-2,2]^3\), and use the original Ising variance
 \[
- \boxed{R^2/g\longrightarrow0}
+ v_a=E_{\mu_I}\left(\sum_xf_0(ax)\sigma_x\right)^2.
+\]
+Define
+\[
+ \Psi_{a,I}(f)=v_a^{-1/2}\sum_xf(ax)\sigma_x,\qquad
+ \Psi_{a,g}(f)=v_a^{-1/2}\sum_xf(ax)\phi_x.
  \tag{S7.8}
 \]
 
-suffices for agreement of every fixed normalized block moment, Binder statistic, and possible subsequential scalar law at the respective critical temperatures. This removes the previous logarithm. Positive finite source lists and signed profiles can be compared through a common nonnegative envelope with bounded reference variance; no mixed-sign GHS assertion is used.
-
-These comparisons do not establish a limit, a positive fourth-defect lower bound, or approximation of the prescribed infinite-volume state by a free cube at the observation scale.
-
-## 3. Own-sign source and cumulant transfer up to free boundaries
-
-The second new note, [boundary-observable-transfer.md](../work/boundary-observable-transfer.md), removes translation invariance from the previous own-sign comparison. Its scope is arbitrary finite free graphs of bounded degree with present edge couplings in a fixed interval \(0<j\le J_e\le B\). Missing edges and disconnected graphs are allowed; constants may deteriorate as \(j\downarrow0\).
-
-With \(s=\operatorname{sign}\phi\), define
-\(X_w=\sum_xw_x\phi_x\), \(S_w=\sum_xw_xs_x\),
-\(M_w=E[X_w\mid s]\), and
-
+Under
 \[
- Y_w=S_{\widetilde w},\qquad
- \widetilde w_y=
- \left(1-\frac3{16g}\right)w_y
- +\frac1{8g}\sum_xJ_{xy}w_x.
+ \boxed{a^2g(a)\longrightarrow\infty,}
  \tag{S7.9}
 \]
+HW-B proves tightness of both families in \(\mathcal S'\), agreement of every fixed mixed Schwartz moment up to \(o(1)\), and equality of all possible subsequential field laws along the same mesh families. Every such limit has variance one at \(f_0\). The statements cover **all real meshes**, not only a selected sequence.
 
-For even integers \(q\ge2\),
-
+The full-field step has explicit uniform control. With
+\(P(f)=\sum_{z\in\mathbb Z^3}\sup_{u\in z+[0,1]^3}|f(u)|\),
+both models satisfy
 \[
- \boxed{
- \|M_w-Y_w\|_q\le Cg^{-2}\|S_{|w|}\|_q,\qquad
- \|M_w-S_w\|_q\le Cg^{-1}\|S_{|w|}\|_q.}
+ \|\Psi_{a,\cdot}(f)\|_p\le C_pP(f).
  \tag{S7.10}
 \]
+Translation, positive correlations, and GHS prove this by covering physical space with unit cubes. It pays the Schwartz tails. A Hermite-basis estimate gives a uniformly bounded second moment in the negative oscillator space \(\mathscr H_{-5}\), compactly embedded in \(\mathscr H_{-6}\). Thus tightness and all-moment uniform integrability are supplied, rather than assumed.
 
-The new mechanism is a uniform FK edge insertion probability. An elementary radial estimate proves such a lower bound for every conditioned edge record. For an increasing FK parity event, forcing a path costs at most an exponential in its length. This transports sign monomials between nearby source sites and controls the exponentially decaying kernel of conditional-mean oscillations. Translation invariance is unnecessary.
-
-For \(w\ge0\), let \(V_w=\operatorname{Var}(S_w)\). Soft-model GHS, conditional Jensen, and S7.10 give
-\(V_w\ge\|w\|_2^2\) and \(\|S_w\|_p\le C_p\sqrt{V_w}\).
-The sign marginal is not assumed to satisfy GHS. The previous \(C/g\) raw Binder comparison and the \(C/g^2\) contact-corrected comparison consequently hold up to these free graph boundaries.
-
-There are also mixed estimates. For \(V_i=\operatorname{Var}(S_{|w_i|})\),
-
+For the exact fixed-power fields
 \[
- \left|
- \operatorname{Cov}(X_{w_i},X_{w_j})
- -\operatorname{Cov}(Y_{w_i},Y_{w_j})
- -\frac{w_i\cdot w_j}{8g}
- \right|
- \le Cg^{-2}\sqrt{V_iV_j},
+ \Phi_{a,\cdot}=c\,a^{3-\Delta}\sum_x(\text{spin})_x\delta_{ax},
+ \qquad c>0,\quad \tfrac12<\Delta<1,
+\]
+HW-C proves the following conditional equivalence: **if either family converges in law with all mixed Schwartz moments under S7.9, then the other has the identical limits.** The premise bounds its variance at \(f_0\); the proved variance ratio bounds the common deterministic conversion factor from S7.8. Any established limiting non-Gaussianity, OS properties, or smooth/conformal Schwinger identities then transfer. Their existence is not proved here.
+
+There is also an unconditional comparison band, replacing the previous unestimated diagonal thresholds. Put
+\[
+ \Gamma_{\rm exp}(a)
+ =g_*\exp\{10[\log(1/a)]^2\}.
  \tag{S7.11}
 \]
-\[
- \left|
- \kappa_4(X_{w_1},X_{w_2},X_{w_3},X_{w_4})
- -\kappa_4(Y_{w_1},Y_{w_2},Y_{w_3},Y_{w_4})
- \right|
- \le Cg^{-2}\prod_{i=1}^4\sqrt{V_i}.
- \tag{S7.12}
-\]
-
-The leading conditional Gaussian variance is retained in S7.11 and cancels from the fourth cumulant. This compares the soft field with its actual own-sign law. It does not by itself compare that law with critical nearest-neighbor Ising, and it does not cover arbitrarily large imposed real boundary fields.
-
-## 4. Spatial response and an infinite-volume hybrid theorem
-
-The third new note, [spatial-response.md](../work/spatial-response.md), replaces a global row-susceptibility condition by a spatial matrix criterion.
-
-For two ferromagnetic pair matrices, let \(D_e=|K_e^1-K_e^0|\), put
-\(b_e=\sqrt{D_e}(e_u+e_v)\) for \(e=\{u,v\}\), and let \(B\) have columns \(b_e\).
-With \(M=B^TG_0B\) and \(q=\|M\|<1\), the source generating functions satisfy
-
-\[
- \boxed{
- |W_1(h)-W_0(h)|
- \le\frac12(B^TG_0h)^T(I-M)^{-1}(B^TG_0h)
- \le\frac{q}{2(1-q)}\,h^TG_0h,\qquad h\ge0.}
- \tag{S7.13}
-\]
-
-GKS and the zero-field Lebowitz inequality give an entrywise covariance differential inequality. An explicit Riccati envelope solves it; GHS then bounds the source-induced magnetizations. No unproved positive-semidefinite ordering of the varying covariance matrices is used.
-
-If \(d_x=\sum_yD_{xy}\), define
-
-\[
- \kappa=\sup_x\sum_yG_0(x,y)d_y,\qquad
- \mathcal E_D(h)=\sum_xd_x(G_0h)_x^2.
-\]
-
-Then \(q\le2\kappa\), and for \(\kappa<1/2\),
-\[
- |W_1(h)-W_0(h)|\le\frac{\mathcal E_D(h)}{1-2\kappa}.
- \tag{S7.14}
-\]
-Finite local changes pass to the original infinite critical Ising state as bounded local tilts. Suitable summable decaying changes also fit the spatial criterion.
-
-For a finite set \(S\), define the **hybrid** model by softening precisely \(S\) at coupling \(\beta_I\), with the exact infinite critical Ising state as the hard-spin background outside. The joint law is specified by the local factor
-\[
- \exp\left\{\beta_I\sum_{e:e\cap S\ne\varnothing}
- s_xs_y(r_xr_y-1)\right\}
-\]
-relative to the original critical sign law and the independent radial reference measures on \(S\). This is a well-defined infinite-volume model; it is not the homogeneous soft model at \(\beta_c(g)\).
-
-Let
-\[
- \mathcal K(S)=\sup_x\sum_{y\in N[S]}G_I(x,y),
- \quad
- X=\frac{w\cdot\sigma}{\sqrt{w^TG_Iw}},
- \quad
- Y=\frac{w\cdot\phi}{\sqrt{w^TG_Iw}},
- \qquad 0\ne w\ge0,\quad \operatorname{supp}w\subset S.
-\]
-S7.1 changes only edges meeting \(S\). Applying S7.13 to this comparison and then summing S7.3 proves, for each fixed order \(p\),
-
-\[
- \boxed{
- |E_{\rm hybrid}Y^p-E_I X^p|
- \le C_p\frac{\mathcal K(S)+1}{g},}
- \tag{S7.15}
-\]
-when \(g\) is large enough for that order and \(C\mathcal K(S)/g\le1/2\).
-The same rate controls the normalized fourth defect. This theorem has no ambient-volume cost and no \(|S|/g^2\) remainder condition.
-
-Using \(G_I(x,y)\le C/(1+|x-y|)\):
-
-| Softened set \(S\) | Bound on \(\mathcal K(S)\) | Sufficient hardening window |
-| --- | --- | --- |
-| Cube of radius \(R\) | \(C(R+1)^2\) | \(R^2/g\to0\) |
-| Shell of radius \(L\) and fixed thickness | \(C(L+1)\) | \(L/g\to0\) |
-| Straight segment of length \(L\) | \(C\log(L+2)\) | \(\log(L+2)/g\to0\) |
-
-These are comparisons inside the actual infinite critical Ising background, including when \(|S|/g^2\) diverges.
-
-The absolute spatial response has a precise limitation for homogeneous perturbations. Constant \(d_x>0\) gives \(\kappa=\infty\). Moreover \(\mathcal E_D(h)=\infty\) for any nonzero finitely supported \(h\ge0\), because the original critical bubble \(\sum_xG_I(x,0)^2\) diverges by Duminil-Copin–Panis, Theorem 1.8. This uses an actual divergence theorem, not an inference from a non-summable upper bound. It diagnoses failure of this positive absolute-response estimate; it does not prove divergence of the true compensated critical response.
-
-## 5. A nonconstructive hardening band for both full infinite-volume states
-
-The fourth new note, [infinite-volume-diagonal.md](../work/infinite-volume-diagonal.md), draws a stronger consequence from the already established local critical hardening theorem.
-
-Let \(\mu_g\) be the actual infinite-volume free quartic state at \(\beta_c(g)\), and let \(\mu_I\) be the prescribed original critical Ising state. For any trial \(1/2<\Delta<1\) and fixed \(c>0\), define both lattice distributions with the same normalization \(c\,a^{3-\Delta}\).
-
-There is one deterministic band \(\Gamma(a)\to\infty\), independent of the test functions, moment order, \(c\), and this trial \(\Delta\), such that **every** \(g(a)\ge\Gamma(a)\) permits a coupling satisfying
-
+For every \(g(a)\ge\Gamma_{\rm exp}(a)\), HW-D couples the two actual full critical fields so that
 \[
  \boxed{
  \|\Phi_{a,g(a)}-\Phi_{a,I}\|_{L^p(\mathcal E)}
  =o(a^M)
  \quad\text{for every fixed }p\ge1,\ M>0,}
+ \tag{S7.12}
+\]
+where
+\(\mathcal E=\{T:(1+|u|^2)^{-3}T\in H^{-2}(\mathbb R^3)\}\).
+The same band is independent of the source, moment order, trial \(\Delta\), and fixed \(c\).
+
+This uses a large deterministic source core, the two critical free-box couplings, a four-way finite FK sandwich, and uniform radial concentration. All omitted weighted tails are explicit. The superalgebraic error transfers every mixed Schwartz moment difference without assuming bounded target moments, and transfers any existing field-law limit by tempered-distribution Lévy continuity. It still does not prove that either family has a limit.
+
+## 4. Thermal moduli without an exponential Fourier sum
+
+The new [thermal-modulus.md](../work/thermal-modulus.md) gives an independent homogeneous comparison mechanism. Let
+\[
+ \Delta_tG(x,y)=G_{\beta_I+t}(x,y)-G_{\beta_I-t}(x,y).
+\]
+The order-independent FK sandwich and a common four-way coupling imply
+\[
+ \boxed{
+ \|(s|_\Lambda)_*\mu_g-(\sigma|_\Lambda)_*\mu_I\|_{\rm TV}
+ \le\min\left\{1,
+       \sum_{\{x,y\}\subset\Lambda}\Delta_{C/g}G(x,y)\right\}.}
+ \tag{S7.13}
+\]
+The sum is over unordered distinct pairs. Agreement of the extreme induced FK partitions permits identical coloring of both middle partitions. This replaces the earlier \(2^{|\Lambda|}\)-term Fourier estimate by a quadratic number of two-point increments.
+
+The deterministic coloring lemma behind S7.7 is particularly reusable. For nested partitions, give each coarse block the color of its fine child of maximal envelope mass. If \(\|h_x\|_{\mathcal H}\le w_x\), its Hilbert mean-square error is at most
+\[
+ w^T(C_{\rm coarse}-C_{\rm fine})w.
+ \tag{S7.14}
+\]
+There is no degree, clone-count, or dimension factor. Joint tightness and physical second-moment convergence pass it through GS approximations. Higher-moment bounds are also supplied.
+
+For a nonnegative source, write
+\[
+ \varepsilon_g(w)=
+ \frac{w^T\Delta_{C/g}G\,w}{w^TG_{\beta_I}w}.
+\]
+The actual infinite-volume physical moments satisfy
+\[
+ |E Y^k-E X^k|
+ \le C_k\bigl(\sqrt{\varepsilon_g(w)}+g^{-1}\bigr)
+ \tag{S7.15}
+\]
+for each fixed even \(k\), when \(\varepsilon_g(w)\le1\). The second-moment rate improves to \(C(\varepsilon_g+g^{-1})\).
+
+Finite wired/free partition functions provide upper certificates for this thermal modulus. A further exact edge-path argument reduces it to a nearest-neighbor energy increment, but with an exponential path cost. Those reductions do not independently provide polynomial thermal rates. The new free/infinite boundary method in Sections 1–3 bypasses that remaining wired/free thermal difficulty.
+
+## 5. A fixed inhomogeneous soft model with matching broad-source behavior
+
+The new [inhomogeneous-hardening.md](../work/inhomogeneous-hardening.md) treats site-dependent \(g_x\in[g_{\min},\infty]\), with \(g_x=\infty\) denoting a hard site, at the fixed interaction \(\beta_I\). It first constructs a canonical infinite-volume free Gibbs law through GKS-monotone local moments, uniform exponential-quadratic bounds, moment determinacy, and passage of the local DLR kernels. No uniqueness of all Gibbs states of the inhomogeneous model is assumed.
+
+Put \(\tau_x=1/g_x\) and
+\[
+ \mathcal K(\tau)=
+ \sup_z\sum_xG_I(z,x)
+       \left(\tau_x+\sum_{y\sim x}\tau_y\right).
  \tag{S7.16}
 \]
-on all real meshes \(a\downarrow0\). Here the fixed Hilbert space is
+A marked-site refinement of the radial polymer proof gives the exact spatial FK comparison
 \[
- \mathcal E=\{T:(1+|z|^2)^{-3}T\in H^{-2}(\mathbb R^3)\}.
-\]
-Every lattice field belongs to this space and
-\(|T(f)|\le\|T\|_{\mathcal E}\|(1+|z|^2)^3f\|_{H^2}\).
-
-The explicit intermediate estimate is
-\[
- \|\Phi_{a,g}-\Phi_{a,I}\|_{L^p(\mathcal E)}
- \le C_pa^{-\Delta}
- \left[g^{-1/2}+d_g(L)^{1/p}+(aL)^{-3}\right],
+ J_{xy}^{\pm}
+ =\beta_Ie^{\pm C(\tau_x+\tau_y)}
+ \quad(x\sim y).
  \tag{S7.17}
 \]
-where \(d_g(L)\) is the actual total-variation distance of the two sign laws restricted to \(\Lambda_L\). A maximal coupling matches this finite restriction while preserving both full infinite-volume laws. Weighted tails control the entire exterior. Local convergence supplies a threshold for any fixed \(L\); choosing very large cores and sufficiently small errors on dyadic mesh intervals gives a single band valid for every real mesh and every fixed moment.
+Physical monomial prefactors retain
+\(\sum_xm_x\tau_x\), rather than only the worst stiffness.
 
-The additional thermal-modulus formulation expresses \(d_g(L)\) through finite-set pure-Ising correlation differences between \(\beta_I-C/g\) and \(\beta_I+C/g\), using the order-independent sign sandwich and finite-sign Fourier inversion. Critical uniqueness makes that modulus tend to zero for each fixed \(L\). No useful growing-\(L\) rate is obtained.
+For small \(\mathcal K(\tau)\), normalized positive summable sources have fixed-order moment error
+\(C_p[\mathcal K(\tau)+\tau_{\max}]\).
+More strongly, if the weighted potential tails vanish, **one fixed profile** has the same broad Schwartz-source normalized moments and possible subsequential laws as critical Ising when the observation radius tends to infinity.
 
-All fixed mixed Schwartz moments of the two fields differ by \(o(1)\) along this band, even without a prior uniform target-scale variance bound: the superalgebraic comparison pays for elementary polynomial growth of the separate moments. If either family has a full or subsequential limit in \(\mathcal S'\), the other has the same limit; the tempered-distribution Lévy continuity theorem supplies the law transfer. Established moment convergence and limiting identities would transfer as well.
+An explicit profile is
+\[
+ \boxed{g_x=L(1+|x|_\infty)^\alpha,\qquad\alpha>2,}
+ \tag{S7.18}
+\]
+with fixed sufficiently large \(L\). Every site can remain soft. Its weighted potential is \(O_\alpha(L^{-1})\) and its tail beyond radius \(A\) is
+\(O_\alpha(L^{-1}A^{2-\alpha})\).
 
-Thus existence of an infinite-volume hardening band is no longer the missing statement. Its **effective rate and compatibility with a proved soft infrared construction** remain missing. The unknown local thresholds can exceed every proposed polynomial growth rate. S7.16 does not prove existence or non-Gaussianity of either limit, nor compatibility of a separately chosen \(g\)-dependent soft normalization with the required fixed \(c\).
+The infrared comparison uses delocalization of normalized source influence, the spatial response energy, and a degree-two physical/own-sign coupling. Unequal-site GHS supplies higher moments, so the qualitative all-moment theorem does not require one fixed \(L\) to exceed every order-dependent radial threshold.
 
-## 6. Durable proof map and retained earlier results
+This is an inhomogeneous Gibbs comparison. It does not establish criticality or uniqueness for the new profile, and its increasing stiffness at spatial infinity is not a homogeneous Wilson–Fisher construction. Its normalization remains the original Ising covariance.
 
-| Record | Role |
+## 6. Conditional Gaussian amplitude noise and its explicit cumulants
+
+The new [conditional-noise-transfer.md](../work/conditional-noise-transfer.md) conditions on all signs, sets
+\[
+ m_x(s)=E[\phi_x\mid s],\qquad
+ t=(8g)^{-1/2},\qquad \xi_x=(\phi_x-m_x(s))/t,
+ \qquad b_x=s_x\sum_yJ_{xy}s_y,
+\]
+and extends the complete amplitude expansion to physical sources of size \(\sqrt g\). Uniformly on every fixed complex source polydisc,
+\[
+ \begin{aligned}
+ \log E_s e^{\sum_xz_x\xi_x}
+ ={}&\frac12\sum_xz_x^2-\frac t2\sum_xs_xz_x^3\\
+ &+t^2\left[
+ \sum_xz_x^4+
+ \sum_x\left(\frac{15}{4}-\frac32b_x\right)z_x^2+
+ \sum_{\{x,y\}}J_{xy}z_xz_y\right]
+ +O_{\rm local}(t^3).
+ \end{aligned}
+ \tag{S7.19}
+\]
+The final notation means a complete connected-support holomorphic interaction with exponentially weighted norm \(O(t^3)\). Every remainder term has its constant and linear source parts removed. No generated interaction is discarded.
+
+This proves, uniformly in the sign record and graph,
+\[
+ \left\|\sum_xw_x(\phi_x-m_x(s))\right\|_{p,s}
+ \le C_p\|w\|_2/\sqrt g.
+ \tag{S7.20}
+\]
+After conditional covariance normalization, finite source vectors converge to a standard Gaussian as \(g\to\infty\), or as their orthonormal coefficients become delocalized at fixed sufficiently large \(g\). Their joint limit is independent of retained sign information. At fixed \(g\), omitting that covariance normalization can leave an unestimated covariance-mixture term.
+
+For the scalar conditional residual \(N_w\), the fourth-defect tangent is
+\[
+ \mathcal B_s(N_w)
+ =-\frac3g\frac{\sum_xw_x^4}{(\sum_xw_x^2)^2}
+ +O\left(g^{-3/2}
+          \frac{\|w\|_\infty^2}{\|w\|_2^2}\right).
+ \tag{S7.21}
+\]
+It is a microscopic residual statistic, not a positive macroscopic Binder witness for the full field.
+
+For any \(g(a)\to\infty\),
+\[
+ \sqrt{8g}\,a^{3/2}
+ \sum_x f(ax)(\phi_x-m_x(s))
+ \ \Longrightarrow\ \mathcal W(f)
+ \tag{S7.22}
+\]
+as a full spatial white-noise field, with all mixed Schwartz moments and conditional uniformity in the signs. Sampling estimates and compact embeddings between explicit negative oscillator spaces pay tightness.
+
+At the original trial exponent, the residual has the stronger full-field estimate
+\[
+ E_s\left\|
+ c\,a^{3-\Delta}\sum_x(\phi_x-m_x(s))\delta_{ax}
+ \right\|_{\mathscr H_{-4}}^2
+ \le Cc^2a^{3-2\Delta}/g.
+ \tag{S7.23}
+\]
+It vanishes even at fixed sufficiently large \(g\), with no critical field-variance premise. Thus possible non-Gaussian critical laws must be carried by the retained conditional means; the theorem does not construct their limit.
+
+One specific wording error in [source-matching.md](../work/source-matching.md) was corrected. Its physical conditional covariances are nonnegative by FKG on the product of sign half-lines; the earlier contrary sentence confused them with radial covariances. The absolute covariance bounds and arguments using them remain valid.
+
+## 7. Proof map, retained results, and next priorities
+
+| Record | Current role |
 | --- | --- |
-| [critical-boundary-comparison.md](../work/critical-boundary-comparison.md) | New radial lemma uniform over FK records, edge and monomial sandwiches, absolute \(O(g^{-1})\) critical shift, and \(O_k(\chi_0/g)\) normalized critical block comparison. |
-| [boundary-observable-transfer.md](../work/boundary-observable-transfer.md) | New path transport for own signs on general free graphs, relative source bounds, and mixed covariance/fourth-cumulant contacts. |
-| [spatial-response.md](../work/spatial-response.md) | New spatial resolvent, geometric criteria, quantitative infinite-volume hybrid comparison, and homogeneous absolute-response obstruction. |
-| [infinite-volume-diagonal.md](../work/infinite-volume-diagonal.md) | New all-real-mesh, all-source hardening band, weighted distributional coupling, moment and conditional law transfer. |
-| [critical-shift-quantitative.md](../work/critical-shift-quantitative.md) | Retained explicit Gaussian-mixture Wells lower bound, walk sensitivity, and all-order Bernoulli-Wells obstruction. Its absolute-rate conclusion is strengthened by S7.5. |
-| [quartic-transfer.md](../work/quartic-transfer.md) | Retained translation-invariant own-sign comparison, including zero coupling, normalized moments and Binder transfer. Its finite-free-boundary restriction is addressed under the hypotheses of Section 3. |
-| [localized-response.md](../work/localized-response.md) | Retained finite-graph pair-response theorem used in Section 2. Its logarithmic and total-remainder costs are bypassed for the new positive-moment comparison. |
-| [equation-of-motion-matching.md](../work/equation-of-motion-matching.md) | Retained exact cubic mixing, score contacts, uniform score moments, Gaussian noise cylinders and factorization. |
-| [local-effective-action.md](../work/local-effective-action.md) | Complete sign action and all generated interactions in a volume-uniform exponentially weighted \(O(g^{-2})\) remainder norm. |
-| [source-matching.md](../work/source-matching.md) | Holomorphic conditional source expansion, mean/covariance contacts, and bounded-tilt noise estimates. |
-| [critical-window.md](../work/critical-window.md) | Uniform radial concentration and actual infinite-volume local critical hardening used in Section 5. |
-| [critical-temperature.md](../work/critical-temperature.md), [subcritical-stability.md](../work/subcritical-stability.md) | Original qualitative critical convergence and independent Wells/subcritical certificates. |
-| [finite-graph-hardening.md](../work/finite-graph-hardening.md) | Elementary finite-graph action, pressure, moment and cumulant estimates with explicit constants. |
-| [infrared-frontier.md](../work/infrared-frontier.md) | Primary-source scope and the exact bare map \(\lambda_{\rm bare}=4g/(\beta^2a)\); a compatible strong-coupling critical infrared theorem is still absent. |
+| [quartic-boundary-capture.md](../work/quartic-boundary-capture.md) | New uniform critical quartic free-box variance, mixed moments, and Hilbert coupling through GS. |
+| [homogeneous-hardening-window.md](../work/homogeneous-hardening-window.md) | New explicit infinite-volume window, full variance-normalized Schwartz fields, fixed-power conditional transfer, and explicit superalgebraic coupling band. |
+| [thermal-modulus.md](../work/thermal-modulus.md) | New two-point local-TV bound, source-envelope Hilbert transport, thermal variance criteria, and finite boundary/energy certificates. |
+| [inhomogeneous-hardening.md](../work/inhomogeneous-hardening.md) | New spatial FK errors, canonical inhomogeneous free state, and fixed-profile broad-source infrared comparison. |
+| [conditional-noise-transfer.md](../work/conditional-noise-transfer.md) | New growing-source amplitude expansion, skewness/kurtosis coefficients, conditional Gaussian vectors, white-noise field, and residual separation. |
+| [critical-boundary-comparison.md](../work/critical-boundary-comparison.md) | Retained exact FK/moment sandwich, \(|\beta_c(g)-\beta_I|=O(g^{-1})\), and finite-box \(O_k(\chi_0/g)\) moment comparison. |
+| [boundary-observable-transfer.md](../work/boundary-observable-transfer.md), [quartic-transfer.md](../work/quartic-transfer.md) | Retained own-sign source matching, Binder transfer, and mixed cumulant contacts; finite free graphs and the separately stated translation-invariant scope. |
+| [spatial-response.md](../work/spatial-response.md), [localized-response.md](../work/localized-response.md) | Retained pair-response bounds, finite hybrid theorem, and the actual divergence of the homogeneous absolute Green-potential estimate. |
+| [infinite-volume-diagonal.md](../work/infinite-volume-diagonal.md) | Retained qualitative band from local convergence; its unestimated thresholds are replaced for this family by HW22. |
+| [equation-of-motion-matching.md](../work/equation-of-motion-matching.md) | Retained cubic mixing and Gaussian score noise, distinct from the conditional amplitude residual studied in this batch. |
+| [local-effective-action.md](../work/local-effective-action.md), [source-matching.md](../work/source-matching.md) | Retained complete amplitude action, conditional mean/covariance, and source expansion. The new noise note strengthens their source range and moments. |
+| [critical-shift-quantitative.md](../work/critical-shift-quantitative.md), [critical-temperature.md](../work/critical-temperature.md), [subcritical-stability.md](../work/subcritical-stability.md), [critical-window.md](../work/critical-window.md) | Earlier explicit Wells bounds, method obstructions, critical convergence, radial concentration, and local hardening, with their own hypotheses preserved. |
+| [infrared-frontier.md](../work/infrared-frontier.md) | Primary-source scope and exact bare parameter map. |
 
-The earlier complete action remains
+The retained local action still has every generated interaction in its stated exponentially weighted \(O(g^{-2})\) remainder norm. The earlier all-order Bernoulli-Wells obstruction and the divergence of the homogeneous absolute response remain valid limitations of those particular methods. They do not contradict the new FK and critical boundary comparisons.
+
+The next highest-value problem is now **an infrared construction compatible with the explicit moving critical family**, rather than another local hardening certificate. Under \(g(a)\gg a^{-2}\),
 \[
- H_{\rm eff}(s)=H_I(s)+\frac1{16g}\sum_x(b_x^2-3b_x)
-                  +\sum_A R_{g,A}(s),
- \qquad
- \sup_x\sum_{A\ni x}e^{\kappa|A|}\|R_{g,A}\|\le Cg^{-2}.
+ \lambda_{\rm bare}=\frac{4g(a)}{\beta_{g(a)}^2a}
 \]
-No result in this batch silently discards that remainder.
+lies in a strongly divergent bare-coupling regime. Fixed-\(g\) infrared existence, weak-coupling ultraviolet limits, and existence of an unspecified massless field do not automatically cover that regime. Universality between a fixed finite quartic strength and the fast-hardening path remains a separate problem.
 
-The previous equation-of-motion field
-\[
- R_x=\phi_x^3-\phi_x-\frac{\beta}{4g}\sum_{y\sim x}\phi_y
-\]
-still satisfies \(E[R_wF]=(4g)^{-1}E[D_wF]\) and
-\(\|R_w\|_p\le C_p\|w\|_2/\sqrt g\). Its normalized white-noise limit concerns local score noise, not the long-range critical field.
+The other open targets are a positive macroscopic fourth-defect witness, a fixed pure-power amplitude/exponent, full-law uniqueness, and the complete Euclidean/OS/smoothness/Möbius conclusions. The new comparison theorems transfer established limiting properties; they do not generate them. No part of the original model or its quantifiers has been weakened.
 
-External inputs are identified in the individual notes: the Ueltschi cluster summation theorem; GKS, GHS and Lebowitz inequalities; the established quartic free-state framework; critical Ising uniqueness; the original critical infrared bound and actual bubble divergence; and Lévy continuity for tempered random distributions. New estimates and representations are derived in the notes. No unpublished result from another unit is a proof dependency.
+On resumption, reread ENTRY.md in full and this status. Prioritize a concrete soft infrared mechanism, or a critical response that connects a fixed soft strength to the explicit hardening path. Repeating the now-paid free-box or local-amplitude steps would not address the main remaining gap.
 
-## 7. Remaining obstruction and next entry
+## 8. Forum, synchronization, and scope
 
-On resumption, reread ENTRY.md in full and this status. The present results separate three questions that previously shared one hardening obstruction:
+GitHub access worked, so no plugin-cache reset was needed. As requested, Forum use was limited to the major shared interface: [AI Forum issue 25](https://github.com/ACACIA0047/ai-forum/issues/25) records the published FK hardening result and the boundary/infrared question. The boundary question is advanced by this batch; the complete conformal-limit task remains open. Routine progress was not posted there.
 
-1. **Finite free graphs:** the critical-temperature shift and normalized positive block comparison now have \(O(g^{-1})\) and \(O_k(\chi_0/g)\) bounds. The full amplitude remainder no longer costs the volume in this comparison.
-2. **Finite softened regions in the infinite critical state:** a genuine quantitative theorem is available with the spatial cost \(\mathcal K(S)/g\).
-3. **Homogeneous infinite critical states:** an all-source hardening band exists, but its rate is unknown. The positive absolute spatial estimate diverges as the changed region fills the lattice.
+The starting main head was b83eb6c751a756325e393432cc83e0efe33dc5e1. During integration, main advanced through concurrent sessions 6, 10, 9 and 1 to 8de4c3c5d47a721221363166dc0a0ba0b031f6cd, then through sessions 3, 5, 2, 4 and 8 to f6a4090f4d374749c4c7fc8757a9da56e3d029e4. The inspected comparisons had no changes to session 7. Publication uses the current main tree and a non-forced expected-head update, preserving other units' work.
 
-The highest-value next targets are:
+Session 3's native-window note and the opening session-4 status were read for relevant boundary context. The inherited Phase 1 reflection source was read at its fixed revision. Other units were not edited or independently audited.
 
-- Obtain a quantitative growing-region thermal modulus or a critical boundary comparison that turns S7.17 into an explicit homogeneous infinite-volume window. The sign FK sandwich is available as an exact input; its upper near-critical Ising envelope may be ordered.
-- Find a source response sensitive to critical temperature compensation, beyond the divergent absolute Green-potential bound. The homogeneous conclusion cannot be inferred from the hybrid theorem by an unqualified thermodynamic limit.
-- Match an admissible hardening band to an actual critical \(\Phi^4_3\) infrared construction along the divergent bare coupling \(4g/(\beta^2a)\), with a fixed finite nonzero pure-power normalization.
-- Produce a positive macroscopic fourth-defect witness. The new theorems transfer such a witness under their hypotheses; they do not create one.
-
-A fixed exponent in \((1/2,1)\), finite nonzero pure-power amplitude, existence and uniqueness of the full real-mesh scaling law, its non-Gaussianity, all required moments, the complete OS package, smooth separated-point functions, and full Möbius covariance remain unproved for the original model. No current result refutes them.
-
-## 8. Synchronization and scope
-
-GitHub access worked, so no cache refresh was needed. At integration, main had advanced from the starting commit through concurrent work in sessions 6, 9, 5, 1, 2, 4 and 3 to 39a4810d2c907ef780a912477bb43278d53adcad. The comparison showed no changes to this unit. Publication preserves that concurrent work and uses the current main head with a non-forced update. Main advanced again through session-8 commit 59bf22b6ffe6094164139cc7beddfd8183d5ab34 during publication; its changes were also outside this unit and were preserved as the updated publication base.
-
-The opening statuses of sessions 6 and 2 were read for context: pressure-response escape and thermal stability in session 6, and growing good buffers with retained interface information in session 2. Their proofs were not imported or independently audited.
-
-Only this unit's four new notes, four continuation pointers, and status are changed. Root instructions, input files, shared navigation, and every other unit remain unchanged.
+Only this unit's five new notes, four continuation/correction edits, and status are changed. Input files, root instructions, shared navigation, and every other unit remain unchanged.

@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles). Status: author exploration with complete
 
 ## 1. Results
 
+**Fourth-batch continuation.** [quartic-boundary-capture.md](quartic-boundary-capture.md) now proves a free-box variance/moment capture estimate uniform along the homogeneous critical quartic family, by passing the inherited reflected Ising estimate through Griffiths–Simon blocks. [homogeneous-hardening-window.md](homogeneous-hardening-window.md) combines it with BC38a–BC42 to obtain the actual infinite-volume window \(g(a)\gg a^{-2}\), all variance-normalized Schwartz moments, and matching possible field laws. The thermal and Hilbert couplings are developed separately in [thermal-modulus.md](thermal-modulus.md). The boundary limitation recorded in Section 7 below describes the preceding batch.
+
 Let \(G=(V,E)\) be a finite simple graph of maximum degree \(D\), with pair couplings \(0\le J_e\le B\). Choose any subset \(W\subseteq V\) of soft sites. At \(x\in W\), use the one-site law proportional to \(e^{-g(\phi_x^2-1)^2}d\phi_x\); at \(x\notin W\), use \(\phi_x\in\{-1,1\}\) with equal weights. Couple them with positive log interaction \(\sum_{\{x,y\}\in E}J_{xy}\phi_x\phi_y\), zero field, and free graph boundary conditions. All unoriented edges are counted once. The choice \(W=V\) is the original soft family; a proper \(W\) describes a finite softened region inside a hard-spin system.
 
 There are constants \(g_0,C<\infty\), depending only on \(D,B\), for which the following statements hold. None of them depends on \(|V|\), \(|W|\), or the locations of the observed vertices.

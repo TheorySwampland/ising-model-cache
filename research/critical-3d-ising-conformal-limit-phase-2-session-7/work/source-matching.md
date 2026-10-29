@@ -19,6 +19,8 @@ windows below remain valid with their original, weaker assumptions.
 
 ## 1. Result
 
+**Fourth-batch continuation.** [conditional-noise-transfer.md](conditional-noise-transfer.md) extends the conditional source expansion to sources of size \(\sqrt g\), removes the additional \(\|w\|_\infty\) term from SM4, and identifies explicit conditional skewness and fourth-cumulant coefficients. It proves a full white-noise limit for the normalized residual under any \(g(a)\to\infty\), independent of retained sign information, and a target-scale residual bound in one Hilbert norm without a critical variance hypothesis.
+
 Use the finite-graph model and notation of LE1–LE4, with maximum degree $D$,
 $0\le J_{xy}\le B$, and zero background source. There are $g_0,C<\infty$,
 depending only on $D,B$, such that for $g\ge g_0$, every graph volume, and
@@ -194,10 +196,16 @@ $$
 $$
 
 The error in SM11 is uniform at all sign records; the error in SM12 has the
-absolute row bound SM10. Taking $h=0$ proves SM1–SM2. Notice that the
-off-diagonal conditional covariances are $O(g^{-2})$ in absolute row sum.
-They need not be nonnegative, because a fixed sign record can make the
-radial quadratic interactions negative.
+absolute row bound SM10. Taking $h=0$ proves SM1–SM2. The off-diagonal
+conditional covariances of the physical variables $\phi$ are nonnegative
+at real sources: the conditional density lives on a product of sign
+half-lines and has mixed log-density derivative $J_{xy}\ge0$, so the
+FKG lattice condition applies. They are $O(g^{-2})$ in absolute row sum.
+Radial covariances can instead have either sign, since
+$\operatorname{Cov}(\phi_x,\phi_y\mid s)=s_xs_y
+\operatorname{Cov}(r_x,r_y\mid s)$. This corrects the earlier wording
+which conflated physical and radial covariances; the absolute estimates
+and all arguments using them are unchanged.
 
 ## 4. Bounded-tilt concentration of the conditional noise
 

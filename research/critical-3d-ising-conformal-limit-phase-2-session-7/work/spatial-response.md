@@ -20,6 +20,8 @@ shells and lines.
 
 ## 1. A spatial response theorem
 
+**Fourth-batch continuation.** [inhomogeneous-hardening.md](inhomogeneous-hardening.md) extends the spatial FK errors to site-dependent \(g_x\) and constructs an infinite-volume free Gibbs law. Profiles \(g_x=L(1+|x|)^\alpha\), \(\alpha>2\), with fixed sufficiently large \(L\), have the same broad-source normalized infrared moments and possible laws as critical Ising. Separately, [homogeneous-hardening-window.md](homogeneous-hardening-window.md) bypasses the homogeneous absolute-response obstruction through critical free-box capture and proves \(g(a)\gg a^{-2}\) sufficient for full variance-normalized Schwartz-field comparison. The divergence in Section 5 below remains a limitation of its particular absolute spatial bound.
+
 On a finite vertex set $V$, let $K^0,K^1$ be symmetric nonnegative
 pair-coupling matrices with zero diagonal, and use the zero-field Ising
 convention LR1. Put

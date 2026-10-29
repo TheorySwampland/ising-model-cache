@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles), third exploration batch. Status: author 
 
 ## 1. Statement: what the local theorem already permits
 
+**Fourth-batch continuation.** [homogeneous-hardening-window.md](homogeneous-hardening-window.md), HW-A–HW-D, now gives the quantitative homogeneous infinite-volume window \(g(a)\gg a^{-2}\) at variance normalization and the explicit faster band \(g(a)\ge g_*\exp(10[\log(1/a)]^2)\) for this note's superalgebraic norm coupling without a target-variance premise. [thermal-modulus.md](thermal-modulus.md), TM4, also replaces the local Fourier sum in ID15d by a sum over two-point thermal increments. The qualitative construction below is retained as an independent consequence of local convergence.
+
 Let \(\mu_I=\mu_{\beta_I}^{\mathrm f}\) be the exact critical Ising state from the problem. For every sufficiently large \(g\), let \(\mu_g\) be the infinite-volume free soft state at its own critical parameter \(\beta_c(g)\), or any choice of free-box limit with the same parameters. Use the established local critical hardening theorem and radial moments:
 
 \[
