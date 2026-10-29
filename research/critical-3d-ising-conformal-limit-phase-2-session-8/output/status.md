@@ -1,521 +1,531 @@
-# Direction 8 status: physical score transport and the remaining retained-law dynamics
+# Direction 8 status: nonlinear conditional comparison and the true retained-law gap
 
-Updated: 2026-10-28 (America/Los_Angeles), second exploration batch.
-The complete root ENTRY.md was reread on resumption.
-This continuation started from main
-b5775d1ec486153a2fba37a7ec23cbb7b6e922b5.
-The first batch is committed at
-[05897c0494ea356df13b8359859bce37649d4ac5](https://github.com/ACACIA0047/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5).
+Updated: 2026-10-28 (America/Los_Angeles), third exploration batch.
+The complete unit ENTRY.md and root guide were reread on resumption.
+This batch started from main
+b83eb6c751a756325e393432cc83e0efe33dc5e1.
+
+Previous batches are committed at
+[05897c0](https://github.com/ACACIA0047/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5)
+and
+[59bf22b](https://github.com/ACACIA0047/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34).
+Their complete derivations remain in the nine earlier work notes.
 
 ## Current verdict
 
 **The complete joint scaling-limit proposition remains open. Full-law
 uniqueness and the strict transverse contraction O1 are not established.**
 
-The new batch moves from generic density perturbations to actual
-extensive physical scores. It pays their changing conditional-source
-term at one exact decimation, including a genuine physical mesh change.
-It also constructs two different zero-source models with equivalent
-smooth-source experiments despite extensive microscopic relative
-entropy, and proves a necessary sampling window for scalar anchors.
+The third batch pays a gap left by the second: the changing conditional
+kernel is now controlled along a finite nonlinear path containing the
+complete hardening sign action. Its generated odd source observable is
+controlled under the actual original critical law. For a law with the
+original retained marginal and the new conditional kernel, this gives
+source-experiment comparison and a full-field coupling, uniformly in
+the physical observation scale.
 
-The retained critical law and its nonlinear conditional-mean field
-remain substantive, unsuppressed objects. None of the new estimates
-declares those objects fixed critical coordinates or deletes their
-response.
+The actual hardening law has its own retained marginal. The entire
+unpaid comparison is displayed as a difference between those two true
+retained laws. The new estimate does not replace that difference by a
+conditional mixing bound.
 
-All new claims below have written derivations in the linked notes.
-They are exploratory proofs, not independently reviewed or formally
-verified results, and no literature-novelty claim is made. No numerical
-certificate is used as a substitute for a scale-uniform theorem.
+A second construction gives subarea positional records sufficient for
+the bounded smooth-source experiment. Its exact two-law transform is
+nearly an isometry, and unrestricted critical scores retain almost all
+their Fisher norm. A surface-fiber comparison pays source variation
+under weak-tail changes, while an actual ferromagnetic example shows
+that an untuned small-tail class is not a critical invariant class.
 
-| Second-batch result | What is now controlled | What remains |
+All new results are author derivations with explicit hypotheses. They
+are exploratory, not independently reviewed or formally verified; no
+literature-priority claim or numerical certificate is asserted.
+
+| Third-batch note | New result | Essential boundary |
 | --- | --- | --- |
-| [Physical hardening tangent](../work/physical-score-transport.md) | Explicit retained score and a source-local bound for the changing kernel of an extensive physical score | The retained even score, including its actual thermal calibration |
-| [Fixed-period source/density transformation](../work/rescaled-source-flow.md) | A bounded quasilocal odd source density plus a summable source-square and mesh-change error | Its magnetic identification, critical projections, and period-uniform dynamics |
-| [Different microscopic laws](../work/local-information-flow.md) | Two-way source-independent experiment reconstruction and a coupled field bound despite microscopic KL of order volume | The common exact separator/conditional-mean law |
-| [Sharp anchor window](../work/anchor-noise-threshold.md) | Necessary and sufficient coupled source window, positive marginal variance defect at its boundary, and conditional Gaussian noise | Convergence of the faithfully represented retained law |
+| [Finite nonlinear conditional neighborhood](../work/compensated-thermal-score.md) | Complete small connected interactions give all-record hidden mixing, a small odd quasilocal mean change, and a source-square remainder; exact hardening enters the class | One original checkerboard elimination; the strong retained law is not in a proved iterative class |
+| [Nonlinear full-field comparison](../work/nonlinear-fiber-comparison.md) | Actual-law control of the odd observable, two-way source-experiment reconstruction, and a fixed-space field coupling | The retained marginal is shared; the true hardening retained-law difference is left explicit |
+| [Surface-fiber source transport](../work/surface-source-transport.md) | Finite weak-tail comparison gains within-block source variation, with exact moment neutrality; a small positive tail gives a concrete untuned phase obstruction | Same core and fibers for the comparison; thermal matching and true retained-law evolution remain |
+| [Sparse positional observation](../work/observable-channel-flow.md) | A subarea capped record reconstructs the whole bounded source experiment; exact near-isometry and actual-model Fisher obstructions quantify the missing gain | Decoder depends on the original prior; no random-pinned mass, local-action closure, or critical exponent is proved |
 
-## 1. A physical extensive score after exact checkerboard elimination
+## 1. A finite nonlinear neighborhood of the actual hardening kernel
 
-The first-order hardening action from session 7 supplies the actual
-local score
+The [conditional note](../work/compensated-thermal-score.md), CT4--CT25,
+uses complete labelled even interactions on connected original-lattice
+supports, with
 \[
- F=\frac1{16}\sum_x(H_x^2-3\sigma_xH_x),
- \qquad H_x=\beta\sum_{y\sim x}\sigma_y.
- \tag{S2.1}
+ \|\Phi\|_\kappa
+ =\sup_x\sum_{S\ni x}e^{\kappa|S|}\|\Phi_S\|_\infty.
+ \tag{S3.1}
 \]
-It is extensive; replacing it by its global oscillation would introduce
-an unnecessary ambient-volume cost.
+Consider
+\(H_t=\beta_t T+t\sum_S\Phi_S\), \(0\le t\le1\), with
+\(\beta_t=(1-t)\beta_0+t\beta_1\) bounded and
+\(\|\Phi\|_\kappa\) sufficiently small. Retain one original
+checkerboard parity R and hide I. All original nearest-neighbor
+terms become one-site hidden fields. Only the small perturbation
+contributes to the off-diagonal hidden influence matrix.
 
-Retain one checkerboard parity R and integrate the independent parity I.
-Write \(K_\eta\) for the exact product conditional law,
-\(m_x=\tanh H_x\), \(\xi_x=\sigma_x-m_x\), and
-\(\Gamma_h=\log K_\eta(e^{h\cdot\sigma})\). The
-[physical-score note](../work/physical-score-transport.md), PS16--PS19,
-calculates the complete retained score \(KF\) and the exact expansion
+A symmetric exponentially weighted majorant has norm at most
+\(C_\kappa\|\Phi\|_\kappa<1/2\). This controls all records and all
+additional real linear source backgrounds throughout the path.
+A maximal-coupling argument gives uniform hidden uniqueness and
+exponential local-function mixing. The same comparison bounds
+conditional Hessians and the summed third cumulant of any extensive
+score with the declared connected interaction norm.
+
+Let \(K_0,K_1\) be the endpoint hidden kernels and put
 \[
- F-KF=\sum_{x\in I}A_x(\eta)\xi_x
-       +\sum_{\{x,z\}\subset I}B_{xz}\xi_x\xi_z,
- \tag{S2.2}
+ \epsilon=|\beta_1-\beta_0|+\|\Phi\|_\kappa,\qquad
+ d_x(\eta)=K_{1,\eta}\sigma_x-K_{0,\eta}\sigma_x.
 \]
+The complete finite difference obeys
 \[
- A_x=\frac1{16}\left[-6H_x+
-     2\beta^2\sum_{y\sim x}\sum_{\substack{z\sim y\\z\ne x}}m_z\right],
+ \begin{aligned}
+ d_x(-\eta)&=-d_x(\eta),&
+ \|d_x\|_\infty&\le C\epsilon,\\
+ \operatorname{osc}_y d_x&\le
+       C\epsilon e^{-\alpha|x-y|_1},&
+ \Gamma_{1,h}-\Gamma_{0,h}
+   &=\sum_{x\in I}h_xd_x+E_h,\qquad
+     \|E_h\|_\infty\le C\epsilon\|h_I\|_2^2 .
+ \end{aligned}
+ \tag{S3.2}
+\]
+Here \(\Gamma_{j,h}=h_R\cdot\eta+\log K_{j,\eta}e^{h_I\cdot\sigma_I}\).
+Sources may have arbitrary real signs. The constants do not grow
+with the ambient volume or depend on the retained record.
+
+The complete hardening sign action from session 7 has the form
+\[
+ H_g=\beta_gT+g^{-1}F_{\beta_g}+\mathcal R_g+\mathrm{constant},
  \qquad
- B_{xz}=\frac{\beta^2}{8}|N(x)\cap N(z)|.
+ F_\beta=\frac1{16}\sum_x(H_x^2-3\sigma_xH_x),\quad
+ H_x=\beta\sum_{y\sim x}\sigma_y,
+ \tag{S3.3}
 \]
-The coefficients A are odd local functions of the retained record.
+with \(\|\mathcal R_g\|_\kappa=O(g^{-2})\) in its complete
+connected-support representation. Assigning each leading local term
+to its nearest-neighbor star gives perturbation norm \(O(g^{-1})\).
+Thus S3.2 applies to the exact sign kernel, including the full
+multispin remainder, with
+\[
+ \epsilon_g=|\beta_g-\beta_I|+g^{-1}.
+ \tag{S3.4}
+\]
+At the actual critical soft endpoint, session 7's current
+\(O(g^{-1})\) critical-shift estimate makes \(\epsilon_g=O(g^{-1})\).
 
-For any density perturbation, the conditional kernel changes as well as
-the retained law. Here that derivative is explicit at every real source:
-\[
- \dot\Gamma_{F,h}=K_hF-KF
- =\sum_xA_xd_x+\sum_{\{x,z\}}B_{xz}d_xd_z,
- \qquad d_x=\tanh(H_x+h_x)-m_x.
- \tag{S2.3}
-\]
-The exact full response remains
-\[
- \mathcal L_{\mu,F}(h)
- =\mathcal L^\Gamma_{\nu,KF}(h)
-       +\nu_h^\Gamma(\dot\Gamma_{F,h}).
- \tag{S2.4}
-\]
+This removes the finite-interpolation limitation of the preceding
+checkerboard tangent calculation. It does not assume FKG for the
+perturbed sign law and does not use the separate fixed-period hidden
+mass premise HF13. Its hardening-action and critical-shift inputs
+remain adopted exploratory repository results. Radial physical
+soft-field matching is a separate session-7 step.
 
-The new degree-one estimate uses an odd local coefficient q:
+## 2. Paying the odd observable under the actual critical law
+
+Let \(\mu_I=\nu_IK_0\) be the prescribed infinite critical Ising state.
+Use the true endpoint kernel from §1 but keep the original retained
+law:
 \[
- E_h[q_x(\sigma_x-\tanh H_x)]
- =E_h[q_x\{\tanh(H_x+h_x)-\tanh H_x\}].
+ \widehat\mu=\nu_IK_1.
+ \tag{S3.5}
 \]
-It is exactly zero when \(h_x=0\). A monotone pin coupling and the
-entrywise DSS comparison imply a local-function covariance bound.
-Oddness then pays the remaining expectation by \(G_0|h|\).
-Together with the quadratic innovation term this gives
+The [nonlinear comparison note](../work/nonlinear-fiber-comparison.md)
+applies the convex comparison already proved in session 7's
+quartic-transfer note. For an odd function A whose half-oscillations
+are bounded by positive coefficients c, association and spin flip
+give \(E\varphi(A)\le E\varphi(\sum c_y\sigma_y)\) for every convex
+\(\varphi\). This inherited method is credited, not claimed again.
+
+Apply it to \(A_h=\sum h_xd_x\), use the exponential envelope in
+S3.2, and average positive translates by convexity. The resulting
+actual-law estimate is
+\[
+ E_{\nu_I}\varphi(A_h)
+ \le E_{\mu_I}\varphi(C_\alpha\epsilon\,\sigma(|h|)).
+ \tag{S3.6}
+\]
+There is no extensive \(\ell^1\) source cost. Only the original law
+needs association and stationarity.
+
+At the established pressure normalization
+\(b_a=P^{-1}(a^3)\), \(b_a\le Ca^{9/4}\), the original pressure
+and GHS bounds give a uniform Gaussian envelope on the fixed source
+space
+\[
+ \mathcal H_0=\{f:\langle z\rangle^4f\in H^2(\mathbb R^3)\}.
+\]
+In particular, \(\|\sigma(|b_af(a\cdot)|)\|_p\le
+C_p\|f\|_{\mathcal H_0}\). NF9--NF16 supply a weighted dyadic proof
+so the source norm, rather than an unspecified Schwartz constant,
+is explicit.
+
+Combining this envelope with S3.2, conditional Jensen, and the exact
+sourced retained densities gives, uniformly on
+\(\|f\|_{\mathcal H_0}\le r\),
+\[
+ \begin{aligned}
+ |\log\widehat\mu e^{\Phi_a(f)}
+       -\log\mu_I e^{\Phi_a(f)}|&\le C_r\epsilon,\\
+ D_{\mathrm{sym}}(\widehat\nu^{\,f},\nu_I^{\,f})
+       &\le C_r\epsilon^2,\\
+ D_{\mathrm{sym}}(\mu_I^f T_1,\widehat\mu^f)
+ +D_{\mathrm{sym}}(\widehat\mu^f T_0,\mu_I^f)
+       &\le C_r(\epsilon^2+b_a^2a^{-3}).
+ \end{aligned}
+ \tag{S3.7}
+\]
+Here \(T_j\) keeps R and resamples I from the zero-source kernel
+\(K_j\); it is selected before f. Each conditional divergence is
+averaged against the appropriate sourced marginal. These are
+comparisons of entire source experiments, not only covariances.
+
+A common-record coupling, with independent hidden samples given the
+record, also obeys
+\[
+ \left\|\|\widehat\Phi_a-\Phi_{a,I}\|_{\mathcal H_1^*}\right\|_{L^p}
+ \le C_p(\epsilon+b_a a^{-3/2}),\qquad
+ \mathcal H_1=\{f:\langle z\rangle^8f\in H^6(\mathbb R^3)\}.
+ \tag{S3.8}
+\]
+The explicit inclusion \(\mathcal H_1\hookrightarrow\mathcal H_0\)
+is Hilbert--Schmidt. This gives a whole-distribution coupling in
+one fixed space, and transfers all subsequential laws and fixed
+mixed Schwartz moments when \(\epsilon(a)\to0\). It does not
+identify a nonzero or unique limit.
+
+For \(\widehat\mu_g=\nu_IK_g\), any \(g(a)\to\infty\) gives
+source error \(O_r(g^{-1})\) and field error
+\(O_p(g^{-1}+a^{3/4})\). **This is a conditional-sector theorem,
+not homogeneous hardening universality.** The actual soft sign
+state is \(\mu_g^{\mathrm{sign}}=\nu_gK_g\), so NF32 gives precisely
 \[
  \boxed{
- \left|\mathcal L_{\mu,F}(h)
-       -\mathcal L^\Gamma_{\nu,KF}(h)\right|
- \le C_\beta |h|^TG_0|h|.
+ \log\mu_g^{\mathrm{sign}}e^{\Phi_a(f)}
+   -\log\mu_Ie^{\Phi_a(f)}
+ =
+ \bigl[\log\nu_g e^{\Gamma_{g,h}}
+       -\log\nu_I e^{\Gamma_{g,h}}\bigr]+O_r(g^{-1}).
  }
- \tag{S2.5}
+ \tag{S3.9}
 \]
-The source may have arbitrary signs. The constant is independent of the
-surrounding free box; the right side depends on the actual source.
-Conditional degree at least two has the stronger
-\(C\|h\|_2^2\) bound. PS24--PS26 extend the mechanism to a declared
-fixed-range even Walsh interaction class.
+No estimate of the bracket is supplied.
 
-There is an exact algebraic thermal component:
+The same convex comparison improves the **actual-law averaged**
+mesh cost for the prior odd density \(a_{F,x}\) in
+[rescaled-source-flow.md](../work/rescaled-source-flow.md):
 \[
- KF=-\frac{3\beta}{8}\,\partial_\beta V_R
-                +\frac{\beta^2}{16}Q_R,
- \tag{S2.6}
+ O_{L,R,f}\bigl(M[b_a^2a^{-3}+aL]\bigr)
+ =O_{L,R,f}\bigl(M[a^{3/2}+aL]\bigr).
+ \tag{S3.10}
 \]
-where \(V_R=\sum_{x\in I}\log(2\cosh H_x)\) and the additional local
-even \(Q_R\) is displayed completely in PS23. This does not make
-\(Q_R\) thermally orthogonal or irrelevant.
+This replaces the earlier averaged use of the all-record
+\(O(M Lb_a a^{-2})\) mesh bound. The improved rate is not uniform
+over records; its actual source-tilted averaging is essential.
+Constants still depend on the terminal period L.
 
-**Scope.** S2.5 is a tangent estimate at the original pair law. The
-two responses on its left may separately grow with volume. It does
-not establish their infinite-volume coupling derivatives or justify
-integrating through the complete multispin hardening perturbation.
-For \(h_x=ca^{3-\Delta}f(ax)\), the available original infrared
-envelope gives only \(C_fa^{1-2\Delta}\); only the higher conditional
-degrees have an automatically vanishing \(C_fa^{3-2\Delta}\) cost.
-The unresolved response has been located in an explicit retained score.
+## 3. Surface-fiber comparison and why weak-tail smallness is insufficient
 
-The checkerboard innovation method itself was already used in session
-9's quadratic-anisotropy work and in earlier session-2 noise notes.
-Those inputs are credited. The new increment is the odd local
-coefficient estimate and the complete hardening tangent.
+The [surface-fiber note](../work/surface-source-transport.md)
+adopts session 5's declared product-core fiber representation.
+The core, collar, retained additive marks, and boundary prescription
+are shared. Two sufficiently small complete weak tails
+\(W^{(0)},W^{(1)}\) may differ.
 
-## 2. A paid source-and-density tangent with a genuine mesh change
-
-The [rescaled-source note](../work/rescaled-source-flow.md) adopts the
-fixed-period hidden-mass statement HF13 from session 2, including its
-stated local-current-surgery and periodic-sharpness dependencies.
-The constants \(\chi_L,\xi_L\) are finite at each fixed period L,
-but are not bounded uniformly as L grows.
-
-Let \(F=\sum_u f_u\), with at most one density per original site,
-support radius at most R, and \(\|f_u\|_\infty\le M\). The score may
-be a signed even multispin function; the reference conditional law
-remains the original hidden pair Ising law. The new connected bound is
+Let b be the block side, \(|m_x|\le N\), let the retained record
+include \(M_z=\sum_{x\in B_z}m_x\), and let
+\(\delta=\|W^{(1)}-W^{(0)}\|_\alpha\).
+With the stated fiber Dobrushin constant \(\theta<1\),
+ST9--ST10 prove
 \[
- \sup_x\sum_y|\kappa_K(F,\sigma_x,\sigma_y)|
- \le C_{L,R}M.
- \tag{S2.7}
+ \begin{aligned}
+ |\Gamma_1(h;\eta)-\Gamma_0(h;\eta)|
+   &\le \tfrac14 q^{\mathsf T}\overline D r,\\
+ \sup_\eta|\Gamma_1-\Gamma_0|
+   &\le \frac{b^3N\delta}{1-\theta}
+              \sum_x|h_x-c_{\pi(x)}|.
+ \end{aligned}
+ \tag{S3.11}
 \]
-Its proof sums a three-point diameter-decay estimate derived from
-actual pin influence. There is no factor equal to the number of
-local densities. It holds uniformly over finite hidden volumes,
-retained records, and real source backgrounds.
+Here q measures the block oscillations of the complete difference
+score, r those of the residual source, and \(c_z\) is any
+block-constant approximation. The estimate holds at every record
+and every common real block-local source background. No
+ferromagnetism of constrained fibers or small global score
+oscillation is needed. Spatial separation adds an exponential gain.
 
-Consequently the changing source kernel has the form
+Retained exact moments force exact cancellation:
 \[
- \boxed{
- \dot\Gamma_F(w;\eta)
- =\sum_xw_xa_{F,x}(\eta)+\mathcal E_F(w;\eta),\quad
- a_{F,x}=\operatorname{Cov}_{K_\eta}(F,\sigma_x),\quad
- |\mathcal E_F|\le\tfrac12 C_{L,R}M\|w\|_2^2.
- }
- \tag{S2.8}
+ \sum_{x\in B_z}\operatorname{Cov}_{K_\eta^h}(F,m_x)=0.
+ \tag{S3.12}
 \]
-The coefficients a are uniformly bounded exponentially quasilocal
-functions of the retained record. At zero field, an even F produces
-an odd a and an even retained action score \(KF\).
+The corresponding polynomial moment identities hold when those
+marks are retained. Block-constant sources are therefore unchanged
+by every conditional decoder on the same fibers. This identifies
+a genuine source-gradient gain, without assigning a hypothetical
+scaling dimension.
 
-For \(w_x=b(a)f(ax)\), group a into the actual L-cells and define
+The terminal polynomial-moment interface gives the pointwise bound
 \[
- \bar a_{F,z}=L^{-3}\sum_{x\in B_z\cap\Omega_L}a_{F,x},\qquad
- C_{F,a,L}(f)=L^3b(a)\sum_zf(aLz)\bar a_{F,z}.
- \tag{S2.9}
+ |X_a(f)-Y_{a,L}^{(p)}(f)|
+ \le C_{p,r}b_a a^{-3}(aL)^{p+1}\mathcal N_{p+1,r}(f),
+ \qquad r>3.
+ \tag{S3.13}
 \]
-This explicitly changes the physical mesh from a to La. The coarse
-observable is the quasilocal density \(\bar a\), not an assumed
-scalar multiple of the anchor spin. For a bounded weighted
-\(C^1\) source ball and \(aL\le1\), RS18 proves
-\[
- \sup_\eta|\dot\Gamma_F-C_{F,a,L}(f)|
- \le C M\{C_{L,R}b(a)^2a^{-3}
-                  +A_{L,R}L b(a)a^{-2}\}.
- \tag{S2.10}
-\]
-At pressure normalization, \(b(a)\le Ca^{9/4}\), the paid error is
-\[
- O_{L,R,f}\bigl(M[a^{3/2}+L a^{1/4}]\bigr).
-\]
-At a candidate \(b(a)=ca^{3-\Delta}\), \(\Delta<1\), it is
-\[
- O_{L,R,f,c}\bigl(M[a^{3-2\Delta}+L a^{1-\Delta}]\bigr).
-\]
-Both are summable along geometric meshes for **fixed L**. This does
-not mean the constants can be reused through unbounded accumulated
-periods.
+It has no factor for the number of stages. Session 5 already allows
+fixed lists of these additive marks; their alphabet cost and the
+basic moment-retention idea are credited. This interface pays source
+approximation only. It does not compare two different terminal
+retained laws or their strong cores.
 
-RS21 inserts S2.10 into the exact full response and keeps both
+There is also an actual-model obstruction to an untuned
+small-tail critical-stability claim. At the old critical inverse
+temperature, add
 \[
- \mathcal L^\Gamma_{\nu,KF}(w)
- \quad\hbox{and}\quad
- \nu^{\Gamma_w}(C_{F,a,L}(f)).
- \tag{S2.11}
+ t\sum_x\sigma_x\sigma_{x+2e_1},\qquad t>0.
+ \tag{S3.14}
 \]
-These are the two unsuppressed output objects: an even action
-response and an odd observable response. Neither has been shown to
-contract or to lie in a finite-dimensional critical space.
+The original nearest-neighbor core is unchanged and the tail norm
+is \(2e^{2\alpha}t\), as small as desired. Aizenman--Grimmett's
+strict monotonicity theorem, including previously zero couplings,
+places this finite-range ferromagnet strictly in its ordered phase.
+Bodineau's finite-range result identifies its translation-invariant
+symmetric free state as the equal plus/minus mixture.
 
-RS22 integrates the identity along genuine pair-Ising paths whose
-hidden couplings remain in \([0,\beta_c]\). The path need not remain
-critical. Arbitrary multispin perturbations are covered only at the
-original-law tangent, because the hidden-mass premise has not been
-proved along their finite interpolation.
+For every nonnegative nonzero smooth compactly supported f and every
+normalization with \(b_a a^{-3}\to\infty\), its absolute field
+therefore diverges in probability at fixed t. A diagonal choice
+\(t_n\downarrow0,\ a_n\downarrow0\) still gives nontight fields.
+The source note cites the exact primary theorems and proves the
+spatial averaging and diagonal step.
 
-## 3. Full laws can be macroscopically equivalent at extensive microscopic KL
+This changes the model and does not refute the input target.
+It shows why a contracting distant tail cannot replace thermal
+matching and control of the true strong retained law. The
+conditional comparison S3.11 is consistent: the changed phase is
+carried by the retained-law term displayed exactly in ST20.
 
-The [local-information note](../work/local-information-flow.md)
-constructs a concrete nonlinear class of different zero-source laws.
+## 4. A subarea source experiment with an asymptotically identity transform
 
-For the ordinary separator of period m, let \(\eta\) be its actual
-marginal and \(K_z^s\) the true conditional law in an interior cube.
-Replace each \(K_z^s\) by the product of its exact one-spin marginals:
+The [observation-channel note](../work/observable-channel-flow.md)
+independently reveals each original spin with probability p and
+keeps both its position and value. Its estimator is
 \[
- Q_z^s=\bigotimes_{x\in I_z}
-   \operatorname{Bernoulli}_{\{-1,1\}}
-       (K_z^s(\sigma_x=1)),\qquad
- \widetilde\mu_m=\eta(ds)\prod_zQ_z^s.
- \tag{S2.12}
-\]
-The separator law and every conditional linear mean are unchanged.
-The interior joint laws and pair correlations are changed.
-
-For an absolutely summable signed source u, the inherited all-record
-fiber estimates and product Hoeffding bounds give
-\[
- D_P(u)\le Cm^2\sum u_x^2,\qquad D_Q(u)\le\sum u_x^2,
-\]
-and
-\[
- -D_Q/2\le
- \log\mu(e^{X_u})-\log\widetilde\mu_m(e^{X_u})
- \le D_P/2.
- \tag{S2.13}
-\]
-This compares different zero-source full laws, not just two source
-representations under one law.
-
-There are source-independent channels in both directions: keep the
-separator and resample interiors from either K or Q. For the sourced
-experiments their symmetric-KL errors are at most
-\[
- D_Q+\frac{(D_P+D_Q)^2}{16},
+ Y_{a,p}(f)=\frac{b_a}{p}\sum_x\delta_x\sigma_x f(ax),
  \qquad
- D_P+\frac{(D_P+D_Q)^2}{16},
- \tag{S2.14}
+ q_a=(p^{-1}-1)b_a^2a^{-3}.
+ \tag{S3.15}
 \]
-respectively. The sourced separator marginals alone have symmetric
-KL at most \((D_P+D_Q)^2/16\). Every conditional divergence is
-averaged against its correct sourced marginal.
+Conditional on the full input configuration, \(Y-X\) is centered
+with deterministic variance
+\((p^{-1}-1)b_a^2\sum_x f(ax)^2\). Bernstein bounds hold for every
+input law. The posterior on a successful positional record is the
+original Ising law with actual pins; its pair specification remains
+ferromagnetic. No uniform mass for random hidden graphs is assumed.
 
-For a finite family containing V replaced interior spins, both
-microscopic zero-source divergences are nevertheless at least
-\(c_\beta V\). The exact conditional identity is
+Let \(K_0\) be the exact zero-source Bayes decoder, fixed before f,
+and \(\nu_X\) the true sourced record marginal. OC10--OC11 prove
 \[
- D(K_z^s\|Q_z^s)+D(Q_z^s\|K_z^s)
- =\beta_c\sum_{\{x,y\}\subset I_z,\ x\sim y}
-       \operatorname{Cov}_{K_z^s}(\sigma_x,\sigma_y).
- \tag{S2.15}
+ D(P_X\|\nu_XK_0)\le
+ \frac{v_*}{2(1-m_*/3)},\qquad
+ v_*=\sup_f(p^{-1}-1)b_a^2\sum_x f(ax)^2,\quad
+ m_*=\sup_f\frac{b_a\|f\|_\infty}{p}.
+ \tag{S3.16}
 \]
-Uniform finite energy gives a strictly positive covariance floor
-on every internal edge, even after other spins are pinned.
-Disjoint matchings and the entropy chain rule give the lower
-bound in each direction. The symmetric divergence is also at
-most \(3\beta_c V\). The all-cell infinite-volume laws have infinite
-relative entropy in both directions.
+The corresponding TV reconstruction error is \(O(\sqrt{v_*})\).
+This bound needs no original source-moment envelope or posterior
+mixing; it holds for arbitrary input laws with finite source
+partition functions. The decoder still depends on that input law.
 
-A common separator coupling additionally gives, in a fixed
-weighted negative Sobolev norm,
+At pressure normalization, choose
 \[
- \left\|\|\Phi_a^\sigma-\Phi_a^\tau\|_{\mathcal H^*}\right\|_{L^p}
- \le C_p\sqrt{v_{a,m}},\qquad
- v_{a,m}=b_a^2a^{-3}m^2,\qquad
- \|f\|_{\mathcal H}=\|\langle x\rangle^4f\|_{H^2}.
- \tag{S2.16}
+ p_a=a^{3/2-\varepsilon},\qquad 0<\varepsilon<1/2.
 \]
-Thus tightness and subsequential laws transfer whenever \(v_{a,m}\to0\);
-mixed moments transfer with the original moment envelope. At pressure
-normalization, any \(m\asymp a^{-\gamma}\), \(0<\gamma<3/4\), works.
-At \(m\asymp a^{-1/2}\), the log-source error is \(O(a^{1/2})\) and
-the coupled field error is \(O(a^{1/4})\).
-
-**Interpretation.** Small global microscopic KL is not a necessary
-condition for a useful actual-model observable comparison. The
-source-local conditional budgets can be small while that KL is
-extensive. The common exact conditional-mean field still contains
-the critical problem:
+Then \(q_a=O(a^\varepsilon)\) and \(b_a/p_a\to0\).
+In a fixed bounded physical window with \(N_a=O(a^{-3})\) sites,
+the full positional record has entropy
 \[
- b_a\left[
- \sum_{x\in\Sigma_m}f(ax)S_x+
- \sum_{x\notin\Sigma_m}f(ax)E[\sigma_x\mid S]\right].
- \tag{S2.17}
+ H(\mathcal R)\le N_a[h_2(p_a)+p_a\log2]
+ =O(a^{-3/2-\varepsilon}\log(1/a))=o(a^{-2}).
+ \tag{S3.17}
 \]
-The two laws use the same retained marginal. This result does not
-compare different such marginals or prove O1.
+Capping the number of reveals at \(\lceil2p_aN_a\rceil\)
+gives an explicit finite alphabet with the same log-size order.
+The exponentially rare failure adds an exponentially small TV error.
+Thus positions and the rare failure have both been charged. A finite
+total code for the whole infinite spatial domain is not claimed.
 
-## 4. The scalar-anchor source window is necessary, with a real variance defect
+The uncapped whole-lattice field also satisfies
+\(E\|Y_{a,p}-X_a\|_{\mathcal H_0^*}^2\le Cq_a\).
+Source-experiment TV and the coupled field error are
+\(O(a^{\varepsilon/2})\); mixed-moment transfer additionally uses
+the original pressure moment envelope. The explicit candidate
+pure-power schedule is recorded in OC15 without asserting existence
+of its exponent.
 
-Session 2 already proves that the exact cell-integrated anchor
-source has discrepancy proxy \(CL^3\sum_xw_x^2\). The
-[anchor-noise note](../work/anchor-noise-threshold.md) proves that
-this factor is not merely an upper-bound artifact.
-
-For odd L, use cells centered on the anchor \(Lz\), and put
+The exact all-law source transform explains the limitation:
 \[
- X_a(f)=b_a\sum_xf(ax)\sigma_x,\qquad
- Y_{a,L}(f)=b_a\sum_z
-       \left[\sum_{x\in B_z}f(ax)\right]\sigma_{Lz},\qquad
- \delta_a=b_a^2a^{-3}L^3.
- \tag{S2.18}
+ B_p(u)=\frac12\log
+       \frac{1-p+pe^{u/p}}{1-p+pe^{-u/p}},\qquad
+ B_p(u)-u=O((1-p)u^3/p^2).
 \]
-Assume \(b_a^2a^{-3}\to0\) and \(aL\to0\). For every nonzero real
-Schwartz f,
+A common even contact term cancels between any two input laws, so
 \[
- \boxed{
- Y_{a,L}(f)-X_a(f)\to0\text{ in probability}
- \quad\Longleftrightarrow\quad\delta_a\to0.
- }
- \tag{S2.19}
+ |d_{\mathrm{obs}}(\mu Q_p,\mu'Q_p)
+             -d_{\mathrm{obs}}(\mu,\mu')|
+ \le Cq_a\,b_a/p_a .
+ \tag{S3.18}
 \]
-The affirmative case gives convergence in every fixed \(L^p\).
-The sufficient half is inherited from the existing source flow.
-For necessity, condition on all nonanchor spins. Anchors are
-independent with variance at least
-\(\operatorname{sech}^2(6\beta_c)>0\). Their characteristic-function
-product rules out a vanishing discrepancy at any nonvanishing budget,
-without requiring uniform integrability or a mixing rate.
+This is an additive near-isometry on the same physical source
+family. It prevents a fixed contraction of a nonvanishing contrast
+by this observation channel alone. No relative estimate below the
+displayed error is asserted.
 
-A further centered-cell cancellation uses the genuine zero-field
-signed infrared bound:
+For actual block magnetizations,
 \[
- |\operatorname{Cov}(X_a,Y_{a,L}-X_a)|\le C_f\delta_a/L.
- \tag{S2.20}
+ \|E[M_R/\sqrt{\operatorname{Var}M_R}\mid\mathcal R]\|_2^2
+ \ge [1+8(p^{-1}-1)/\chi_R]^{-1}.
+ \tag{S3.19}
 \]
-Together with the exact conditional noise variance, it proves,
-as \(L\to\infty\), \(aL\to0\),
+Critical susceptibility divergence makes this tend to one for fixed
+p, or whenever \((p^{-1}-1)/\chi_R\to0\). Qualitative critical mixing
+also allows arbitrarily large finite spaces of separated even
+magnetization-product scores, so arbitrary fixed-rank projections
+cannot give a strict Fisher margin on unrestricted such scores.
+These are not bounded-range local-action tangents; no comparison
+between Fisher norm and the O1 observable norm is assumed.
+
+At a finite nonzero noise budget \(q_a\to\kappa\), the reveal noise
+has a conditionally uniform independent white-Gaussian cylinder
+limit, with contact \(\frac12\kappa\int f^2\). This contact changes
+each law but cancels in two-law contrasts. The reveal device,
+earlier noise prototypes, and session 5's distinct magnetization-only
+channel obstruction are explicitly credited.
+
+## 5. Earlier results retained, with their original quantifiers
+
+| Earlier note | Result still available | Boundary retained |
+| --- | --- | --- |
+| [Physical score transport](../work/physical-score-transport.md) | Exact extensive hardening tangent; full minus retained response bounded by \(C|h|^TG_0|h|\); higher conditional degrees by \(C\|h\|_2^2\) | The true retained response was never deleted; §1 now pays a finite first-parity interpolation |
+| [Rescaled source flow](../work/rescaled-source-flow.md) | At fixed period L, an extensive even score generates an even retained action and an odd quasilocal source density, with paid physical mesh change | Adopts HF13 and its stated dependencies; growing-period and generated-action closure are not proved; §2 improves only the actual-law averaged mesh error |
+| [Local information flow](../work/local-information-flow.md) | Replace interior kernels by products of their exact conditional means; two-way source reconstruction and a field coupling despite microscopic KL of order volume | Same true separator law; the conditional-mean field remains substantive |
+| [Anchor noise threshold](../work/anchor-noise-threshold.md) | Under \(b_a^2a^{-3}\to0,\ aL\to0\), the coupled scalar-anchor discrepancy vanishes iff \(b_a^2a^{-3}L^3\to0\); centered cells give a positive variance defect at the boundary | A representation constraint, not a counterexample to the fixed-model target |
+| [Record transport](../work/record-transport.md) | Uniform real-field derivative of \(H_m/m\) of order \(\log m/\sqrt m\); amplitude-independent changes on N record sites; local-bond and small-support bounds | Local changes, not an extensive thermal theorem |
+| [Adaptive mode budget](../work/adaptive-mode-budget.md) | One reference projection under a full-law \(L^2\) likelihood budget; conditional kernels may change | The information budget is an explicit hypothesis |
+| [Entropy mode transport](../work/entropy-mode-transport.md) | Common projection for a record-law entropy ball; optimal generic Bernoulli modulus | Conditional kernels at each record held fixed |
+| [Infrared average coordinates](../work/infrared-average-coordinates.md) | Existing geometric chart credited; alternative Fourier proof; full-law entropy-ball stability and weak-source compression | Original critical free law; averaged response with outer normalization m |
+| [Observable quotient](../work/observable-quotient.md) | Exact source-preserving isometry, changing-kernel term, quotient compatibility, and unrestricted finite-rank obstruction | Genuine rescaling and a justified physical class remain separate requirements |
+
+The explicit retained hardening score still contains
 \[
- \liminf
- \frac{\operatorname{Var}Y_{a,L}(f)-\operatorname{Var}X_a(f)}
-      {\delta_a}
- \ge\bar v\int f^2>0,\quad
- \bar v=E_\mu\operatorname{sech}^2
-          \left(\beta_c\sum_{y\sim0}\sigma_y\right).
- \tag{S2.21}
+ K F=-\frac{3\beta}{8}\partial_\beta V_R
+                 +\frac{\beta^2}{16}Q_R
 \]
-Hence at \(\delta_a\to\kappa\in(0,\infty)\), these two pressure-source
-marginals cannot have the same limit along a common subsequence:
-their uniform exponential moments would force matching variances.
+with the full \(Q_R\) in PS23. Displaying a thermal component does
+not make the remaining local even score thermally orthogonal.
+The new finite-kernel theorem does not supply that calibration.
 
-The conditional centered anchor noise, divided by \(\sqrt{\delta_a}\),
-has white-Gaussian cylinder limits of covariance \(\bar v\int fg\),
-independent of bounded observables of the complementary spins.
-The increasing-spacing variance self-averages by even-local mixing
-of the original free state. This extends the preexisting session-2
-checkerboard noise argument; that prototype is credited. The
-conditional predictor is not identified with the original limiting
-field and is not a scalar coordinate available from the anchors alone.
-
-At pressure normalization the sharp source criterion is
-\[
- L^3\,\frac{b_a^2}{P(b_a)}\to0,\qquad P(b_a)=a^3.
- \tag{S2.22}
-\]
-The existing explicit \(L=o(a^{-1/2})\) condition is still sufficient,
-not asserted to be the optimal power without knowing b.
-At a candidate \(b_a=ca^{3-\Delta}\), the exact criterion reads
-\(L=o(a^{-1+2\Delta/3})\). No exponent is constructed.
-
-This sampling obstruction is not a counterexample to the original
-scaling-limit proposition. It tells a future RG proof how much
-source information its chosen scalar representation may discard.
-
-## 5. First-batch results retained as inputs
-
-The complete first-batch status is available at commit 05897c0;
-its five proof notes remain unchanged.
-
-| Note | Retained result and scope |
-| --- | --- |
-| [Record transport](../work/record-transport.md) | Uniform real-field derivative of \(H_m/m\) of order \(\log m/\sqrt m\); amplitude-independent cost for changes at N record sites; local bond and arbitrary small-support weight bounds. These are local changes, not global thermal closure. |
-| [Adaptive mode budget](../work/adaptive-mode-budget.md) | One reference response projection works under a full-law \(L^2\) likelihood budget, allowing both records and conditional kernels to change; nonlinear conditional weak-source compression. |
-| [Entropy mode transport](../work/entropy-mode-transport.md) | One projection for an entire record-law entropy ball with fixed conditional kernels; explicit optimal Bernoulli modulus under those generic hypotheses. |
-| [Infrared average coordinates](../work/infrared-average-coordinates.md) | The existing session-2 geometric chart, an alternative Fourier proof, full-law entropy-ball stability using its small Gaussian proxy, and global weak-source compression. |
-| [Observable quotient](../work/observable-quotient.md) | Exact source-preserving isometry, the required changing-kernel term, quotient compatibility, and a finite-rank obstruction to strict contraction on unrestricted visible scores. |
-
-The geometric patch construction, total-covariance implication,
-multiresolution charts, and bounded-source-tilt extensions were
-already in session 2 at the first snapshot. They were independently
-rederived before the newer manuscript was read and are explicitly
-credited as prior work. Their construction is not claimed as a
-direction-8 contribution.
-
-The first batch's key obstruction remains:
-\[
- d_X(\nu K,\nu'K)=d_\Gamma(\nu,\nu').
- \tag{S2.23}
-\]
-Exact source preservation alone does not contract two retained laws.
-Removing finite-rank critical directions cannot fix this on an
-unrestricted visible tangent space of greater dimension than the
-combined projection ranks. A genuine rescaling and a justified
-closed physical class are still necessary.
-
-Boundary-source projections \(P_{m,\ell},P_k\) and density-tangent
-critical projections \(\Pi_k\) are different objects. None of the
-second-batch constructions identifies them.
+The source-preserving identity
+\(d_X(\nu K,\nu'K)=d_\Gamma(\nu,\nu')\) remains decisive.
+Boundary-source projections \(P_{m,\ell},P_k\) and critical
+density-tangent projections \(\Pi_k\) are different objects.
+No new construction identifies them.
 
 ## 6. The next actual-model gate
 
-The handoff is now more concrete than an unspecified fixed-point
-stability problem.
+1. **Estimate the true retained difference in S3.9.** The complete
+   changing-kernel sector is paid at the first original parity.
+   A useful next theorem must compare \(\nu_g\) and \(\nu_I\)
+   under the common exact sources, along correctly calibrated
+   critical trajectories. The known order of the critical shift
+   is not a computation of the retained thermal coefficient.
 
-1. **Control the explicit retained hardening score.** Start with
-   \(Q_R\) in PS23 and its exact source response after the thermal
-   component in S2.6 is displayed. Construct an actual thermal
-   calibration; do not assume the remaining local even score is
-   irrelevant merely because it is not the displayed thermal term.
-2. **Transport the pair of output objects.** RS21 produces an even
-   quasilocal action density and an odd quasilocal observable
-   density. Determine their behavior under a second true rescaled
-   step. Their parity and locality are proved, but magnetic
-   identification, critical projection, and uniform norm closure
-   are not.
-3. **Prove the admissible perturbation class stays valid.** The
-   original fixed-period hidden graph supports all-record mixing.
-   A finite multispin deformation or a newly generated coarse
-   action does not automatically inherit that premise. Pullback
-   to the original terminal-period conditional problem is available,
-   with its actual period-dependent constants; it does not make
-   those constants uniform.
-4. **Compare actual predictor/retained laws.** LI28/S2.17 isolates a
-   field whose conditional microscopic shapes can be changed at
-   paid cost. A summable comparison of this field at two true
-   physical scales, or under a physical coupling perturbation,
-   would address the remaining problem. Reusing its exact law on
-   both sides does not.
-5. **Keep scalar sampling within its paid window.** S2.19--S2.22
-   constrain a growing anchor schedule. Vanishing physical cell
-   size alone is insufficient. Noise removal or a different
-   representation must be justified if the budget does not vanish.
+2. **Follow the strong action and odd observable through a second
+   actual rescaled step.** The first hidden parity has a small
+   influence matrix because the original nearest-neighbor graph
+   is bipartite. The generated strong multispin retained action
+   does not automatically share that property. Identify a closed
+   complete interaction/source class and pay its actual constants.
 
-The desired O1 still asks for an actual construction and closure of
-\(\Pi_k\), a strict \(\rho<1\), nonlinear remainder control, and entry
-of the original trajectory into the proposed invariant class.
-The new summable errors pay parts of a transformation; they do not
-compare the two unsuppressed retained terms at successive scales.
+3. **Restrict and justify the physical tangent class for O1.**
+   Construct the critical projections, nonlinear remainders,
+   invariant neighborhood, and entry of the original trajectory.
+   Unrestricted visible or Fisher tangent spaces cannot acquire
+   the required gain from finite-rank removal alone.
+
+4. **Use source sufficiency as an interface, not a law comparison.**
+   The sparse reveal record, surface moments, and conditional-mean
+   field all retain the original long-distance prior. A theorem
+   for their true rescaled laws is still required. Exact Bayes
+   reconstruction does not compute or contract that prior.
+
+5. **Keep thermal matching explicit.** The positive-tail example
+   already rules out replacing critical calibration by smallness
+   or contraction of the distant remainder. A correctly tuned
+   critical class must control its generated strong core.
+
+These are remaining research tasks, not assumed axioms. There is
+no declared strict \(\rho<1\), no proved attraction theorem, and no
+full-law Cauchy argument.
 
 ## 7. Full target ledger
 
 | Required part of input/problem.md | Current status |
 | --- | --- |
 | A fixed \(\Delta_\sigma\in(1/2,1)\) and fixed nonzero pure-power amplitude | No existence or amplitude theorem |
-| Full real-mesh convergence in \(\mathcal S'\), without extraction | No retained-law Cauchy or uniqueness mechanism |
+| Full real-mesh convergence in \(\mathcal S'\), without extraction | No retained-law uniqueness or Cauchy mechanism |
 | All mixed Schwartz moments at that normalization | Transfer estimates for declared comparisons; no target convergence |
 | Non-Gaussian limiting law | No new positive macroscopic fourth-defect lower bound |
 | Full scalar OS axioms including clustering | No completion of the joint requirements |
 | Smooth separated-point correlations and exact normalized two-point power | Not identified |
 | Full Möbius covariance including special conformal maps | No conformal lifting theorem |
 
-The actual-law noise and information results give neither a rigorous
-negative answer to the stated target nor a reason to change its model
-or quantifiers.
+The conditional comparison, sparse source experiment, and untuned
+phase example neither prove nor refute the stated fixed-model joint
+proposition.
 
-## 8. Sources, synchronization, and resumption
+## 8. Provenance, synchronization, and resumption
 
-The research baseline is b5775d1ec486153a2fba37a7ec23cbb7b6e922b5.
-GitHub access worked on this continuation; no cache clearing was
-needed. Publication is built on the latest nonconflicting main
-tree, preserving work in every other unit.
+The third-batch research snapshot is
+b83eb6c751a756325e393432cc83e0efe33dc5e1.
+Publication uses the latest nonconflicting main tree and preserves
+concurrent work in other units. GitHub access worked normally; no
+cache reset was needed. Only the four new work notes, this status,
+and this unit's README are changed.
 
-Primary inputs are cited at their exact use in the notes:
+Primary external inputs are cited at their exact use in the notes.
+For the new work these include Rebeschini--van Handel's Dobrushin
+comparison framework, Aizenman--Grimmett's strict finite-range
+critical monotonicity including zero couplings, Bodineau's
+finite-range translation-invariant-state theorem, and
+Aizenman--Duminil-Copin--Sidoravicius for critical continuity and
+mixing. The finite conditional comparison arguments and source
+channel bounds are written out rather than delegated to unnamed
+general principles.
 
-- Ding--Song--Sun, [arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3):
-  pin influence and entrywise covariance comparison for arbitrary
-  real fields on the same pair graph.
-- Aizenman--Duminil-Copin--Sidoravicius,
-  [arXiv:1311.1937v3](https://arxiv.org/html/1311.1937v3),
-  (3.14)--(3.19), Proposition A.1(2), Appendix B: critical signed
-  infrared passage, even-local mixing, and critical continuity.
-- The original Gaussian domination and magnetic-pressure lower
-  bound remain the inherited FSS and Duminil-Copin--Tassion inputs
-  identified in the source-flow and pressure manuscripts.
+Adopted repository dependencies keep their original hypotheses and
+exploratory status:
 
-Repository dependencies read or adopted for the new proofs:
-
-- Session 2: scalar decimation SD1--SD18; fixed-period hidden mass
-  HF13 with its stated dependencies; uniform fiber bounds UF4--UF9;
-  checkerboard noise CB17--CB27; decimation pressure BDP15--BDP18.
-- Session 7: the actual leading local hardening action and source
-  term; its latest localized pair-response result provides the
-  comparison and the unresolved finite-interpolation scope.
-- Session 9: its prior quadratic conditional-innovation method is
-  credited in the physical-score note.
-- Session 6: inverse-pressure and physical-mesh transfer DT14--DT23
-  are existing interfaces, not new conclusions here.
-
-The latest session-2 status also records complete anomalous-component
-weights and a retained raw collar. That progress was read as context;
-it is not a hidden proof dependency and no removal of that collar is
-claimed. Session-7's updated critical-shift, Binder-transfer, and
-equation-of-motion progress is likewise kept within its stated scope.
+- Session 7: the complete connected-support sign action, the current
+  \(O(g^{-1})\) critical shift, and the existing convex comparison.
+  Its newer true-law comparison bands and unknown rate are separate
+  from the same-retained-law theorem S3.8--S3.9.
+- Session 5: the exact constrained product-core representation and
+  declared small weak-tail Dobrushin ball. No closure of two different
+  strong cores is imported.
+- Session 2: original pressure-source envelopes, source conventions,
+  previous moment/noise interfaces, and the HF13 input used only
+  by the earlier fixed-period source-density theorem.
+- Session 1: independent reveals and overlap-channel methods are prior
+  work; the new one-replica physical source experiment is distinguished.
+- Session 9's conditional-innovation method and session 6's existing
+  inverse-pressure/mesh interfaces remain credited in the earlier notes.
 
 On resumption, reread ENTRY.md in full and this status. Then read
-PS16--PS29, RS18--RS22, LI28, and AS17/AS23/AS33. These locate the
-explicit next retained response and the paid source windows.
-Do not repeat the completed fixed-record trace bound, source-jet
-composition, generic entropy sharpness examples, or the microscopic
-noise calculation without a new reason. The remaining work is the
-strong retained-law evolution.
-
-Only this unit's new work notes, README, and current status are
-modified by the second batch. Root instructions, entry documents,
-inputs, shared navigation, and other units remain unchanged.
+CT17--CT29, NF21--NF35, ST9--ST20/ST30--ST35, and OC10--OC24.
+The central remaining formula is NF32/S3.9. Continue with a genuine
+retained-law estimate or a second rescaled strong-law transformation.
+Do not repeat the completed trace bounds, source-jet composition,
+generic entropy sharpness examples, conditional noise calculations,
+or a catalogue of alternate observation channels without a new reason.

@@ -6,23 +6,34 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** Two exploration batches now provide
-local and averaged response-coordinate transport, exact observable
-quotient obstructions, and actual extensive-score transformations with
-explicit source errors. The second batch identifies the retained even
-action score and odd source density that remain to be controlled.
+**The complete target remains open.** Three exploration batches now
+control local response coordinates, actual extensive-score transformations,
+and a finite nonlinear neighborhood containing the complete hardening
+sign kernel. The third batch pays that kernel change under the original
+critical law, including source-experiment reconstruction and a
+whole-field coupling with a shared retained marginal.
 
-A separate comparison changes an extensive number of microscopic
-interactions while preserving the smooth-source experiment, and a
-sharp scalar-anchor window shows when sampling introduces a real
-variance defect. Neither result supplies contraction of the retained
-critical law.
+The remaining hardening comparison is displayed exactly as a difference
+between the two true retained marginals. A sparse positional reveal
+channel also gives a subarea record sufficient for the bounded smooth-source
+experiment, while its exact transform quantifies the missing contraction
+gain. A surface-fiber comparison controls source variation, and an actual
+small-tail phase example makes the need for thermal matching explicit.
 
 Read [output/status.md](output/status.md) for the strongest conclusions,
 their assumptions, and the next actual-model estimate. All new proofs
 are exploratory and have not received independent review.
 
-## Latest proof notes
+## Third-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Finite nonlinear conditional neighborhood](work/compensated-thermal-score.md) | Complete small interactions give all-record hidden mixing, a small odd quasilocal mean change, and a source-square remainder; the exact hardening sign action enters this class | One original checkerboard elimination; no iterative strong-action closure |
+| [Nonlinear full-field comparison](work/nonlinear-fiber-comparison.md) | Actual-law odd-observable control, two-way source-experiment bounds, fixed-space field coupling, and an improved averaged mesh cost | Same retained marginal; the true hardening retained-law difference remains explicit |
+| [Surface-fiber source transport](work/surface-source-transport.md) | Finite weak-tail comparison with a source-gradient gain and exact moment neutrality; a concrete untuned phase obstruction | Shared strong core and fibers; no comparison of different critical retained laws |
+| [Sparse positional reveals](work/observable-channel-flow.md) | Subarea capped records reconstruct bounded source experiments; exact two-law near-isometry and critical Fisher obstructions | Bayes decoder depends on the original prior; no random-pinned mass or O1 closure |
+
+## Second-batch proof notes
 
 | Note | Main contribution | Essential scope |
 | --- | --- | --- |
@@ -47,7 +58,10 @@ The first batch started at main
 9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5 and is committed at
 [05897c0](https://github.com/ACACIA0047/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5).
 The second started at
-b5775d1ec486153a2fba37a7ec23cbb7b6e922b5.
+b5775d1ec486153a2fba37a7ec23cbb7b6e922b5 and is committed at
+[59bf22b](https://github.com/ACACIA0047/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34).
+The third started at
+b83eb6c751a756325e393432cc83e0efe33dc5e1.
 Dates use 2026-10-28 (America/Los_Angeles).
 
 The complete unit entry was read at the start of each batch.
@@ -58,13 +72,18 @@ and prior conditional-noise/source-reconstruction arguments are
 credited, not counted again as new results.
 
 The projections on boundary-source coefficients are not the critical
-projections on density perturbations required by O1. The new retained
+projections on density perturbations required by O1. The retained
 action and source densities are not identified with a finite critical
 basis merely because they are local and have a specified parity.
+Smallness of the conditional perturbation or of a distant tail does
+not control the true retained marginal.
 
 On resumption, reread ENTRY.md in full, then the current status.
-The next concrete objects are the retained \(Q_R\) in PS23 and the
-even action/odd observable pair in RS21. A summable comparison of
-their true rescaled laws is still missing. Do not repeat the
-completed source-jet composition, fixed-record cubic trace bound,
-generic entropy examples, or noise calculation without a new reason.
+The next concrete formula is NF32: the true retained hardening
+comparison after paying the complete conditional sector. The
+retained \(Q_R\) in PS23 and the even action/odd observable pair in
+RS21 remain explicit inputs to a second actual rescaled step.
+A critical calibration and a summable comparison of their true laws
+are still missing. Do not repeat completed source-jet composition,
+trace bounds, generic entropy examples, conditional noise calculations,
+or a catalogue of observation channels without a new reason.
