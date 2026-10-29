@@ -6,39 +6,39 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** Eight exploration batches now
+**The complete target remains open.** Nine exploration batches now
 distinguish the completed original/proxy odd projections from the
-still-open actual fixed-g quartic projection and full infrared uniqueness.
+still-open actual fixed-g quartic scalar matching and full infrared
+uniqueness.
 
-For the actual quartic current, splitting variables now live on one
-common raw-current space. Switching with a total-degree envelope gives
-uniform moments at every vertex and an infinite-volume total-current
-density formula. An exact two-mark calculation rules out the natural
-simultaneous-augmentation identity. Spatial covariance decay remains
-the missing input for local-IIC uniqueness and endpoint mixing.
+The complete physical conditional mean now has exact first-color
+representatives with every hardening order retained. Their normalized
+fixed-moment error is \(O(g^{-1/2}R^{-2/3})\), with no logarithmic loss
+or unexpanded hardening remainder. Scalar matching reduces to one
+exact conditional-amplitude cluster-mark determinant and a common
+response coefficient.
 
-A defined count-path exploration has an exact moment-biased residual
-law and a finite-defect arm bound. Remote high-count histories can
-nevertheless force an untouched branch to connect with probability
-arbitrarily close to one. Thus no fixed nonpercolating envelope can
-dominate every such history; the remaining estimate must average or
-avoid the revealed moment cost.
+For actual quartic currents, the corrected two-mark covariance has an
+explicit positive replica representation. It factorizes across
+unit-current bridges, contracts through bounded-degree bridge chains,
+and has the desired sign on forest supports. Critical control of the
+remaining cyclic or bridge-scarcity geometry is still needed.
 
-For the actual six-neighbor remainder, complete-cluster FK exploration
-gives a distinct-cluster connection product bound. The degree-three
-and degree-five color parts have a vanishing normalized variance
-\(O_g(R^{-4/3}\log R)\). This supplies a nonzero, bounded, odd
-actual-sign correction. The random first-color marks and the full
-higher-order hardening remainder still require scalar matching.
+Parity-only exploration pays uniform conditional degree tails and an
+arm bound averaged over hidden counts. Revealing the entire FK source
+cluster leaves an exactly suppressed sourceless complement, whose
+local current law recovers the critical one uniformly when the cluster
+stays far away. Endpoint-uniform source-cluster intrusion is the
+remaining gap in that route.
 
-The continuous cubic score has an exact additive physical transport.
-For displacements \(a^\kappa h(a\cdot)\), \(1<\kappa<3/2\), its tilted
-microscopic laws separate in total variation while their complete
-variance-normalized physical/own-sign source experiments agree after
-the explicit translation. At coefficient a, the actual centered
-\(a^2\phi^2\) field remains unless an additional target-power M0
-premise removes it. The score's noise-only generating-function error
-also improves to \(O(a^2)\).
+At the scale selected by the actual field variance, an additive score
+and a dilation score each preserve the slow physical/own-sign source
+experiments, but their sum generates the finite magnetic source
+\((8g+12\beta_c) pq\,\Phi^\phi(hk)\). An exact affine map and explicit
+linear counterterm prove this for complete finite actions, with source
+error \(O(a^{1/6})\) and transported symmetric KL \(O(a^{1/3})\).
+The mixed fourth score cumulant remains positive; this does not prove
+magnetic non-Gaussianity.
 
 The seventh-batch uniform resolvent theorem, actual
 \(R^{4/3}\) susceptibility, static-null/Poisson-cost distinction,
@@ -48,13 +48,22 @@ spatial contraction O1. Read [output/status.md](output/status.md)
 for the proof map and next gates. All new results are author derivations
 without independent review or a literature-priority claim.
 
+## Ninth-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Complete mean color projection](work/full-mean-color-projection.md) | Exact orthogonal noise budget; all-order first-color representatives; full-field and bounded-source comparison without a logarithmic loss | Deterministic test weights; the complete amplitude-mark determinant still needs scalar matching |
+| [Quartic splitting covariance](work/quartic-splitting-covariance.md) | Positive replica covariance, unit-bridge factorization, bridge-chain contraction, and forest association | Finite-volume identities; critical double connections or bridge scarcity remain uncontrolled |
+| [Compressed quartic exploration](work/quartic-exploration-compression.md) | Parity-history degree tails, averaged arm cost, exact suppressed FK-cluster complement, and uniform local-current recovery | Full source-cluster avoidance is required; endpoint-uniform intrusion is not paid |
+| [Mixed affine score crossover](work/affine-score-magnetic-crossover.md) | Exact finite affine action, variance-selected magnetic crossover, complete physical/sign experiments, mixed cumulants, and a compensating counterterm | Actual fixed-g law; no magnetic uniqueness, non-Gaussianity, or general even-response theorem |
+
 ## Eighth-batch proof notes
 
 | Note | Main contribution | Essential scope |
 | --- | --- | --- |
 | [Common quartic splitting variables](work/augmented-quartic-splitting.md) | Mean-proportional moments, globally uniform degree bounds, total-current density formula, and an exact two-mark obstruction | No spatial covariance decay or local-IIC uniqueness |
 | [Quartic path-bias control](work/quartic-path-bias-control.md) | Admissible count exploration, explicit finite-defect arm cost, and remote histories forcing an untouched branch | Rules out history-uniform domination; averaged or less revealing explorations remain possible |
-| [Six-neighbor color correction](work/six-neighbor-projection.md) | Annealed distinct-cluster product bound and a quantitatively vanishing higher-color correction on the actual sign space | Random first-color marks and complete higher hardening orders remain |
+| [Six-neighbor color correction](work/six-neighbor-projection.md) | Annealed distinct-cluster product bound and a quantitatively vanishing higher-color correction on the actual sign space | Finite-record baseline; FC now retains all hardening orders |
 | [Moderate quartic score transport](work/moderate-quartic-score-transport.md) | Exact translation, two-sided quadratic Laplace control, complete source transport despite microscopic separation, and an \(O(a^2)\) noise remainder | Actual fixed-g contact sector; the boundary even field and magnetic scalar projection are explicit |
 
 ## Seventh-batch proof notes
@@ -145,7 +154,10 @@ The seventh started at
 2b4400ed76ca5dc281ce0b6d05c7d4be92691549 and is committed at
 [50b67e3](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c).
 The eighth started at
-d544628bd040d602f735c20fbd9ace3ccf9d4d3a.
+d544628bd040d602f735c20fbd9ace3ccf9d4d3a and is committed at
+[ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52).
+The ninth started at
+534333a2609094e7afb9df3a50a9d7817a4a6dd9.
 Dates use 2026-10-28 (America/Los_Angeles).
 
 The complete unit entry was read at the start of each batch.
@@ -171,23 +183,25 @@ norm do not remove the actual thermal zero mode; EC pays it and
 gives a necessity example.
 
 On resumption, reread ENTRY.md in full, then the current status.
-Continue from AQS12--AQS35, PB21--PB34, SN27--SN42 and MS17--MS40.
+Continue from FC17--FC47, QSC12--QSC29, QEC13--QEC34,
+and AF20--AF51. AQS, PB, SN, and MS remain paid dependencies.
 QCP, PC, UP13--UP40, and CS15--CS37 remain paid dependencies.
 SO, BC11--BC30, CP20--CP36, EC9--EC26, and the earlier GP/HO/CR/MD and
 QF/TE/RA/RT conclusions remain active dependencies. NF32 remains
 paid in the explicit hardening band, and GP supplies the admitted
 growing-depth retained comparison.
 
-The next work is spatial covariance decay for the common raw/total
-current variables, an averaged residual moment budget or a different
-exploration, and scalar matching of the surviving first-color marks
-with the complete higher-order remainder. The thermally projected
-retained response, strong-law evolution under spatial rescaling, and
-same-model scale-Cauchy estimate remain separate gates. Keep the
-exact retained \(Q_R\) response, nonlinear observable, normalization
-ratio, and state selection explicit. The common probability space,
-finite-defect law, higher-color correction, uniform proxy theorem,
-and fixed-g score-noise theorem are completed dependencies.
+The next work is critical control of the cyclic/bridge error in the
+corrected current covariance, endpoint-uniform source-FK-cluster
+intrusion, and scalar matching of the complete conditional-amplitude
+marks. There is no separate omitted hardening-order floor in FC.
+The thermally projected retained response, strong-law evolution under
+spatial rescaling, and same-model scale-Cauchy estimate remain separate
+gates. Any finite contact-action quotient must retain AF's mixed
+magnetic counterterm. Keep the exact retained \(Q_R\) response,
+nonlinear observable, normalization ratio, and state selection explicit.
+The conditional-noise budget, compressed residual laws, uniform proxy
+theorem, and fixed-g score-noise theorem are completed dependencies.
 Do not repeat completed source-jet composition, anchor-flow,
 trace, conditional-noise, or generic observation calculations
 without a new mathematical reason.
