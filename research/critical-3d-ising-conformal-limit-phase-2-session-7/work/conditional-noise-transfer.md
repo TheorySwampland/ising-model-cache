@@ -13,6 +13,8 @@ The retained conditional-mean field is not constructed here. In
 particular, a Gaussian microscopic residual neither makes the original
 critical field Gaussian nor proves its non-Gaussian conformal limit.
 
+**Fifth-batch continuation.** [fixed-hardening-observables.md](fixed-hardening-observables.md) removes the random covariance-mixture obstruction at fixed sufficiently large \(g\) in the actual homogeneous free state, using published even-observable mixing. It proves a deterministic-intensity white-noise field limit and exact heatbath null observables, and shows why higher odd Walsh degree alone does not remove a critical spin component. Its fixed-parameter conditional convergence is averaged over the actual signs; the uniform-over-sign-record statement for moving \(g(a)\to\infty\) below retains its distinct scope.
+
 ## 1. Conditional variables and the new expansion
 
 Use the zero-field finite-graph soft measure of LE1, with maximum degree

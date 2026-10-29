@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles).
 
 Status: source-backed exploration memorandum. The algebraic matching result and the probability example below have complete derivations. Published results are imported with their stated scope; this note is not an independent review of their proofs. No critical Ising scaling-limit theorem is claimed.
 
+**Fifth-batch continuation.** The exact hardening comparison is now available on \(a^2g(a)\to\infty\), including the complete source functions in [nonlinear-hardening-transfer.md](nonlinear-hardening-transfer.md). [infrared-overlap-criterion.md](infrared-overlap-criterion.md) gives a conditional all-mesh bridge from a uniform soft infrared onset \(L_{\rm IR}(g)=o(\sqrt g)\), a polynomial sufficient window \(\omega>2\kappa\), and the invariant cutoff parameter \(\lambda a=4g/\beta_c(g)^2\). The needed homogeneous infrared input remains unproved; the older scope discussion below is retained.
+
 ## 1. Findings that change the next research step
 
 Three questions must be separated:

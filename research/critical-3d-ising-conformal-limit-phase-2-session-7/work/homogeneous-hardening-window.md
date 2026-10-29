@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (America/Los_Angeles), fourth exploration batch. Status: complete author derivations with the dependencies identified below; not independently reviewed, formally certified, or a novelty claim.
 
+**Fifth-batch continuation.** [nonlinear-hardening-transfer.md](nonlinear-hardening-transfer.md) upgrades this window to entire source functions, all tilted response derivatives and fixed nonlinear coarse potentials. [fixed-profile-field-limit.md](fixed-profile-field-limit.md) proves a law-only normalization lemma that removes the moment premise from HW-C, and proves translation invariance and clustering of the common subsequential limits. The quantitative infrared input still needed is stated in [infrared-overlap-criterion.md](infrared-overlap-criterion.md).
+
 The previous unit batch had a quantitative free-box comparison and only a nonconstructive band for the two full homogeneous critical fields. The uniform quartic free-box capture proved in [quartic-boundary-capture.md](quartic-boundary-capture.md) now joins those limits. The main sufficient window is \(N^2/g\to0\) for observations on lattice scale \(N\). At variance normalization it covers all Schwartz sources and all possible field limits. A faster explicit band also replaces the earlier unknown diagonal thresholds without assuming a bounded target variance.
 
 ## 1. Infinite-volume block theorem

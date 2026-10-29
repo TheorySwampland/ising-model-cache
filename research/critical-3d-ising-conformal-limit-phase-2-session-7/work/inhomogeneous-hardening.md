@@ -6,6 +6,8 @@ reviewed. The model in this note has site-dependent quartic strengths.
 It is not the homogeneous critical soft-spin model, and the original
 conformal-limit problem is not solved.
 
+**Fifth-batch continuation.** [fixed-profile-field-limit.md](fixed-profile-field-limit.md) extends the broad-source comparison here to full Schwartz fields and all moments, proves uniqueness for the explicit profile within a stated polynomial-growth Gibbs class, and identifies inherited translation symmetry, reflection positivity and clustering of common subsequential limits. The profile is still spatially inhomogeneous; these results do not identify a homogeneous fixed-strength Wilson–Fisher field.
+
 The new conclusions are:
 
 1. A canonical free infinite-volume Gibbs law exists, with all local
