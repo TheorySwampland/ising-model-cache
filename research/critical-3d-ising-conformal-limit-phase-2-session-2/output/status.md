@@ -1,8 +1,280 @@
 # Research status — Phase 2, session 2
 
-Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
+Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: relative exceptional weights and complete marked locality
+## Latest direction-2 continuation: posterior charts, predictable covers and local decoders
+
+This batch starts from main
+82d9df67e7ada7d8c56190158f78e12aea6f51d0, continuing the published
+84df59bbd19ba312d29ce69038e565e91b070050 batch. The complete unit
+ENTRY was reread. The previous unit manuscripts and root
+instructions were unchanged; concurrent work in other units is
+preserved. The original non-Gaussian conformal-limit proposition
+remains open.
+
+The new progress addresses three concrete conditional-integration
+obligations. Actual-law averaged rarity can be lifted to uniform
+small activity on a locally selected good retained record. A
+predictable raw-spin reveal procedure can select an exceptional
+cover while preserving ordinary hidden pair kernels. The exact
+remaining-separator decoder can then be replaced, for finite
+outputs, by normalized finite-patch transitions with a quadratic
+entropy budget. Separately, positive insertion families admit a
+controlled local polymer reference with a convergent connected
+logarithm.
+
+| New result | Exact scope and manuscript |
+|---|---|
+| Local retained posterior chart | Threshold the free-patch probability of the unchanged old bad flag. Eight-color massive-separator factorization makes the new retained flags jointly rare; on every new-good interior record, the old hidden bad flags have a uniform joint bound: [BPC1–BPC12](../work/balaban-posterior-chart.md). |
+| Uniform complete good-record activity | All positive marked old-bad subkernels, including unnormalized exact halo selections, have record-wise mass bounds. They pay connected activity sums and complete nonlinear partition/entropy changes. The union of new and old flags has rate Q(2−Q), without independent-layer assumptions: BPC13–BPC22. |
+| Predictable exceptional cover | Certify a target when its cut-buffer risk reaches a threshold, then freeze its unseen buffer. Each finite transcript imposes only its raw-spin pins. Frozen-risk lower bounds and simultaneous marked factorization prove joint certificate rarity without a reveal-step penalty: [BAR6–BAR13](../work/balaban-adaptive-reveal.md). |
+| Pathwise coverage and complete component integration | After exhausting all unfrozen spins and making a final threshold scan, every actual old bad target lies within r+1 of a certificate. Separated covered domains carry exact ordinary pair kernels; unseen good-halo constraints are absent. Their full marked activities are paid under the single actual transcript marginal: BAR14–BAR21. |
+| Normalized local finite-window decoder | Every one-spin transition is a finite free-patch conditional. Uniform log-odds localization under every raw prefix gives two directed KL bounds proportional to the sum of squared local errors, plus deterministic relative comparisons for rare positive marks: [BLD1–BLD22](../work/balaban-local-decoder.md). |
+| Rarity-weighted reconstruction | The adaptive cover and local decoder compose using the same exact transcript marginal. The expected number of frozen spins, rather than the total reveal depth, pays the full-law KL bound. Complete restricted activity errors have the explicit difference F_v(t exp(c_R))−F_v(t): BLD23 and BAR22–BAR25. |
+| Controlled connected-log reference | On each good retained region, expand nonnegative bad insertions by connected insertion sets. A uniform single-polymer insertion ratio pays occupancy and large-polymer tails. Local BCL core weights define a hard-core reference with a convergent connected logarithm and quantitative pressure/full-law comparison: [conditional polymers](../work/balaban-conditional-polymers.md). The exact correlated gas is not assigned complex analyticity. |
+
+### From averaged rarity to a uniformly good retained region
+
+Let q be the old BE joint bad-event rate, and keep the exact
+disintegration into all original interior spins tau and the
+massive separator kernel K^tau. For each cell, the new local
+retained flag is
+
+\[
+ c_z(\tau)=\mathbf1\{\ell_z(\tau)>\delta\},
+ \qquad
+ \ell_z(\tau)=K_{N_r(z)}^{\tau,\mathrm{free}}(b_z=1).
+\]
+
+The patch keeps the actual interior fields. Its response chart
+and the old flags b_z stay fixed at zero source. With
+
+\[
+ \epsilon_n=432\beta_c^2\chi n^2\rho^{m-2},\qquad
+ \eta_{n,r}=432\beta_c^2\chi n^2\rho^{mr-2},
+ \qquad m=n+1,
+\]
+
+the balanced threshold delta=sqrt(q) gives
+
+\[
+ Q=(\sqrt q\,e^{\epsilon_n+\eta_{n,r}})^{1/8}.
+\]
+
+The actual interior marginal has
+nu_int(all c_z=1 on I)<=Q^abs(I). On every fixed tau good on I,
+the conditional old-bad probability is at most Q^abs(I).
+The latter is a uniform kernel bound on selected parameters;
+the kernel is not conditioned on hidden hard labels.
+
+For \(d_z=c_z\vee b_z\), the same original joint law satisfies
+
+\[
+ \mu(d_z=1\ \forall z\in I)\le[Q(2-Q)]^{|I|}.
+\]
+
+This follows by applying the uniform hidden bound on the
+tau-dependent subset where c_z=0, then the positive
+factorial-moment bound for c. No product law is introduced.
+Complete positive bad activities and nonlinear weight budgets
+inherit these estimates at the stated unnormalized scope.
+
+### Predictable geometry preserves an ordinary posterior
+
+A static new-good flag need not stay good after later raw pins.
+The adaptive construction deals with this directly. Initially
+retain all raw spins outside a finite separator query region.
+When a local old-bad risk reaches delta, certify its cell and
+freeze every still-unrevealed separator spin in its radius-r
+buffer. The risk kernel always omits every separator edge
+crossing the buffer, even one whose outside endpoint has
+already been revealed. Thus a certified risk cannot change
+when future observations occur outside its buffer.
+
+Every query, skip, certificate and stopping decision is a
+function of already retained spins. Given a feasible transcript,
+all completions of its unrevealed spins produce the same
+transcript. Its posterior is therefore exactly the original
+pair model with the listed raw spins pinned. At any common
+later history, certified local risks give actual posterior
+lower bounds, and ML factors same-parity supports
+multiplicatively. Integrating this lower bound proves
+
+\[
+ \mu(I\subset C_{\rm cert})\le Q^{|I|},
+ \qquad
+ \mu(z\in C_{\rm cert})
+ \le \pi:=\min\{1,\sqrt q\,e^{\eta_{n,r}}\}.
+\]
+
+There is no union bound over observation times. Exhausting
+unfrozen sites and performing the mandatory final scan,
+including certificates with an empty remaining buffer, gives
+the pathwise statement
+
+\[
+ \{z\in\Lambda:b_z=1\}
+ \subset N_{r+1}^{\infty}(C_{\rm cert}).
+\]
+
+Outside this cover the good flags are already determined by
+raw retained spins. Grouping certificate centers with connection
+radius 2r+4 gives covered domains D=N_(r+1)(A) separated by at
+least three coarse cells. Conditional on the complete record,
+their hidden pair kernels factor exactly. The certificate
+witness count pays their joint domain activities with
+
+\[
+ \vartheta_{r+1}
+ \ge\frac{-\log Q-\log v-1}{v},\qquad
+ v=(2r+3)^3,
+ \qquad
+ F_v(t)=\frac{t(124^2t)^{v-1}}{1-124^2t}.
+\]
+
+The record itself remains strong and correlated. It includes
+the original interiors and all separator spins actually
+revealed; this is an integration representation with a
+paid exceptional cover, not a low-information retained law.
+
+### Local causal decoding and its complete-law error
+
+For any finite requested hidden set H, put
+
+\[
+ e_R=2\Delta^2\beta_c^2\chi\rho^{R-1}.
+\]
+
+The new local sequential decoder Q_(H,R) and the exact
+ordinary hidden marginal P_H satisfy
+
+\[
+ D(P_H\Vert Q_{H,R}),\ D(Q_{H,R}\Vert P_H)
+       \le |H|e_R^2/8,
+ \qquad
+ \left|\log\frac{dP_H}{dQ_{H,R}}\right|\le |H|e_R.
+\]
+
+Each transition reads only its radius-(R+1) retained inputs
+and earlier raw outputs. The estimate holds under every
+prefix and arbitrary real fields, so both entropy orientations
+are valid. It also covers raw-pinned/deleted graphs and the
+ordinary soft Gaussian posterior class.
+
+Apply it to the final hidden set of the predictable cover
+and retain the same exact transcript marginal. Since
+w_n=abs(S_z)<=3m^2, both full-law KL divergences are at most
+
+\[
+ \frac{e_R^2}{8}\,
+ w_n(2r+1)^3|\Lambda|\pi.
+\]
+
+Every generated completion remains consistent with its
+transcript. Complete output marks inherit the error by
+data processing. Rare additional output restrictions use
+the deterministic relative estimate; arbitrary normalization
+of a rare selection is not assigned the same quadratic KL
+bound.
+
+At K_n=kappa log n+O(1), Q=n^(-kappa/8192+o(1)).
+One may take r^3 proportional to log n with a paid activity
+gap, dyadic n comparable to log(1/a), and microscopic
+decoder radius R=c log(1/a) with
+c>3/(2 abs(log rho)). Both physical ranges vanish, the
+full-law entropy error tends to zero, and the complete
+relative activity error tends to zero. Under an original
+linear source, the certificate map stays fixed and the
+global source ratio A_X pays an explicit square-root loss;
+the sourced pair decoder uses the actual source fields.
+
+### What the connected expansion does and does not supply
+
+The polymer construction expands a positive insertion
+product over old bad flags on the retained-good region.
+Its polymers are connected insertion sets, not the maximal
+actual bad components. This distinction avoids hidden
+absent-polymer and good-halo constraints in the weight.
+An arbitrary family retains its true complete correlated
+weight. A new uniform insertion-ratio bound pays its
+occupation moments without a volume-sized normalization
+factor.
+
+Replacing these weights by local free-patch core activities
+gives a genuine hard-core gas with a convergent connected
+logarithm. The true and reference real partition functions
+and positive lifted laws have explicit errors proportional
+to the small localization/factorization budget and the
+expected insertion volume. The construction does not infer
+complex zero-freeness of the exact correlated gas merely
+from small joint bad-event probabilities.
+
+More explicitly, with V=abs(Lambda), fugacity cap Z_*,
+alpha=epsilon_n+eta_(n,r), and
+
+\[
+ t=Z_*Qe^{2\epsilon_n},\qquad
+ B(t)=\frac{t}{1-676t},
+\]
+
+the exact-reference interpolation has EN<=VB(t). The local
+reference's complete connected expansion converges under
+
+\[
+ e^{h+1}Z_*Qe^{\eta_{n,r}}\le1/730,\qquad h>0,
+\]
+
+with an explicit exponential-diameter interaction norm.
+The real pressure error is at most alpha VB(t); the symmetric
+family-law KL bound is at most twice that quantity.
+
+The initially exact coupled decoder can also be removed from
+this finite-window construction. Sample the reference
+insertion family, then its independent locally conditioned
+raw cores. Once those raw spins are fixed, the inserted bad
+flags are determined and the residual posterior is an
+ordinary pair model, so BLD applies. For a requested separator
+window H_0 containing all candidate raw supports, put
+
+\[
+ M_2=\frac{Vt}{(1-676t)^2}+V^2B(t)^2.
+\]
+
+The resulting completely normalized finite conditional
+reconstruction has symmetric KL error at most
+
+\[
+ 2\alpha VB(t)+\alpha^2M_2+\frac{|H_0|e_R^2}{4}.
+\]
+
+This includes the family, raw-core and remaining-spin errors
+under their correct respective averaging laws. The strong
+interior marginal remains the exact common reference.
+Cutting insertion polymers at size L adds at most
+VB(t)(676t)^L to the TV error. The cutoff concerns insertion
+components, not components of the actual old bad set.
+
+The remaining central obligation is to propagate the
+strong retained law through a change of scale while keeping
+these conditional charts and complete activity bounds.
+Finite-window decoder locality does not make the retained
+record independent, nor establish projective consistency
+of separately constructed causal approximations.
+Positive macroscopic nonlinear amplitude, fixed pure-power
+normalization, full-sequence uniqueness and complete
+conformal covariance remain unresolved.
+
+Three contributors developed the posterior chart, local
+decoder and polymer construction. The lead derived their
+predictable-cover interface. A contributor performed a
+targeted check of the new adaptive-posterior, certificate,
+coverage and decoder-composition steps; no concrete error
+was found in those steps under the named inherited inputs.
+No old proof audit or numerical certificate was rerun, and
+no formal verification or independent full-proof audit is
+claimed.
+
+## Previous direction-2 continuation: relative exceptional weights and complete marked locality
 
 This batch starts from main
 53cf77c3a579a643986171e287003d2462717fa8, continuing the published

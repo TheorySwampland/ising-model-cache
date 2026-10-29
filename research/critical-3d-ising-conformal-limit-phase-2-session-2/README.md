@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban adaptive reveal](work/balaban-adaptive-reveal.md) | Predictable freeze certificates have joint tails without a reveal-depth loss, cover every actual bad cell, and leave ordinary conditional component kernels with rarity-weighted local-decoder entropy bounds |
+| [Bałaban posterior chart](work/balaban-posterior-chart.md) | A local rare flag on the original interior record makes old bad activities uniformly small on every new-good record; the composite exceptional set has a paid joint tail |
+| [Bałaban local decoder](work/balaban-local-decoder.md) | Normalized finite-patch sequential kernels replace the exact finite-window separator decoder, with uniform log-odds localization, two directed quadratic entropy bounds and complete positive-mark comparisons |
+| [Bałaban conditional polymers](work/balaban-conditional-polymers.md) | Exact insertion-family ratios pay a convergent local hard-core connected-log approximation, full finite-patch reconstruction, pressure/entropy errors and a large-polymer cutoff; exact-gas analyticity remains open |
 | [Bałaban marked locality](work/balaban-marked-locality.md) | Rare-label-free relative factorization and a complete small many-mark action for sufficiently separated bounded cores, conditional on the exact original interiors |
 | [Bałaban interior activity](work/balaban-interior-activity.md) | Simultaneous local core factors and exact sector assembly; original bad-cell moments pay the full-law normalizer and a quadratic entropy error |
 | [Bałaban core localization](work/balaban-core-localization.md) | Multiplicative localization of complete core outputs in a good buffer, with an exact bridge to the previous component kernel and its coupled halo decoder |
@@ -78,5 +82,5 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Pressure rotation bridge](work/pressure-rotation-bridge.md) | Exact one-bump reduction and actual tangent rotations, adopting the named frozen covariance and hierarchy statements |
 | [Association and clustering](work/association-clustering.md) | Full-law mixing, all-order OS clustering, and a unique OS vacuum from actual association and the adopted covariance decay |
 
-Written proofs distinguish original-model conclusions from conditional analytic statements. No Lean formalization or independent review is asserted.
+Written proofs distinguish original-model conclusions from conditional analytic statements. No Lean formalization or independent full-proof audit is asserted.
 
