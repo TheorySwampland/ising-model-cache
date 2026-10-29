@@ -33,6 +33,18 @@ alternative for the seven-site example: interval-valid affine cuts and
 an explicit positive lower certificate over its entire stated family.
 The present construction is a general architecture, not a large LP solve.
 
+Fourth-batch continuations separate two remaining errors:
+[replica-factorization.md](replica-factorization.md) bounds dependence
+relative to the common one-copy marginal quadratically in conditional
+moment oscillations, while
+[collar-moment-stability.md](collar-moment-stability.md) gives linear
+source-moment convergence to the finite-free reference without a
+logarithmic loss. [replica-extendibility.md](replica-extendibility.md)
+identifies the mixture left by arbitrarily many exchangeable copies
+and gives a witness using genuine cubic-lattice volumes with all seven
+star sites interior. More replicas alone do not select the physical
+boundary law.
+
 ## 2. Degree cancellation and three-copy observables
 
 Use the original zero-field free state. For four distinct sites put

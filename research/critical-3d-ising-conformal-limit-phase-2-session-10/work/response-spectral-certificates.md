@@ -44,6 +44,19 @@ bounds alone do not control source norms. The star is not the cubic
 model. A useful weighted or discarded moment bound for the original
 critical cube-interior kernel remains unproved.
 
+Fourth-batch continuation:
+[response-spectral-shell.md](response-spectral-shell.md) applies the
+inherited conditional-film mechanism to the actual cube's one-layer
+vertex shell. It approximates the full boundary covariance by that of
+local nonlinear core predictors with `O(1/n)` operator error and
+transfers strong spectral source norms with a vanishing weighted
+error for `1/2<s<1`. The core predictor law is retained; the source
+regularity target remains an estimate to prove on that law. The new
+[collar-moment-stability.md](collar-moment-stability.md) also removes
+the logarithm for each fixed polynomial cycle with its signed-probe
+envelope costs retained, without paying the sum over a growing face
+space automatically.
+
 ## 2. Finite covariance and the spectral bridge
 
 Use the CH convention: `n=2^N`, `I_n={1,...,n}^3`, and the six outward

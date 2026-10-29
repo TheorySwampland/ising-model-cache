@@ -1,4 +1,4 @@
-# Session 10: replica cuts, source collars, and nonlinear transport
+# Session 10: actual nonlinear transport and quantitative replica certificates
 
 Updated: 2026-10-28 (America/Los_Angeles).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
@@ -9,13 +9,257 @@ Final scope synchronization: `ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c`.
 Second-batch commit: [`3b39cb87e927a6b3dc4da19363117d7bc59de365`](https://github.com/ACACIA0047/ising-model-cache/commit/3b39cb87e927a6b3dc4da19363117d7bc59de365).
 Third-batch baseline: `f6a4090f4d374749c4c7fc8757a9da56e3d029e4`.
 Third-batch source synchronization: `7300a134db0c6fc3c7d7b07a017978fdd36007eb`.
+Third-batch commit: [`04eefb254068a393efea18badf1f41e3590d267e`](https://github.com/ACACIA0047/ising-model-cache/commit/04eefb254068a393efea18badf1f41e3590d267e).
+Fourth-batch baseline: `15b515e7baef229dc48c925aa722bb5cb84227ca`.
+Fourth-batch publication-scope synchronization:
+`0576d407b26890734014f58d8faff8e5e15fffc7`.
+Cross-unit discussion: [AI Forum issue 29](https://github.com/ACACIA0047/ai-forum/issues/29).
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
 repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: third exploration batch
+## Latest results: fourth exploration batch
+
+**The original full conformal-limit proposition remains open.**
+The strongest new result is on the actual critical cubic model:
+an explicit combination of its six-neighbor nonlinear heat-bath
+channels retains a fixed positive fraction of the complete fourth
+defect for the original fixed diffuse sources. The other routes
+sharpen the finite replica hierarchy and reduce the actual boundary
+spectral target to local nonlinear core observables. None proves
+that the retained deficit has a positive absolute macroscopic limit.
+
+### Actual six-neighbor nonlinear response retention
+
+[six-neighbor-appell.md](../work/six-neighbor-appell.md), SN17--SN54,
+keeps all six actual neighbors. Its heat bath has degrees one, three
+and five. Rewriting in the actual-law Appell basis gives positive
+linear coefficients, negative cubic coefficients and a positive
+quintic coefficient. The signs hold on `0<tanh(beta)<=1/4`; the
+rigorous critical inclusion is inherited from session 1's exact
+Watson-integral certificate, rather than a fitted temperature.
+
+The new mixed-sixth-cumulant bound is
+`u_6(A,X,X)<=(7/3) S(A;X,X)<=28 max_r c_r(X)^2` for four local
+occurrences and a nonnegative source. Combining it with the
+eight-cumulant sign gives the one-sided fifth-by-third estimate
+
+\[
+ E[V_TW_X]\le42\sum_{Q\subset T,\ |Q|=3}
+ G_{T\setminus Q}\prod_{r\in Q}c_r(X)
+ \le420\max_{r\in T}c_r(X)^3.
+ \tag{B4.1}
+\]
+
+Here `V_T` is the fifth Appell polynomial, including the fourth-
+cumulant correction. No sign of this cross expectation is assumed.
+Together with the preceding cubic estimate, B4.1 pays **both**
+adverse channels of the actual site map by `C_beta R(w)=o(D(w))`.
+The source removes the eliminated root only; its neighbors and
+repeated source occurrences remain allowed.
+
+Let `b_1` be the common linear coefficient and `lambda=6b_1`.
+Inherited one-leg transport and pinned GHS give the strict bound
+`0<lambda<1`. With `m_i=tanh(beta_c sum_(s~i) sigma_s)`, define
+
+\[
+ \mathcal Q_R=-\sum_iw_i
+ E\!\left[\left(m_i-b_1\sum_{s\sim i}\sigma_s\right)
+                   W_{X_R-w_i\sigma_i}\right].
+ \tag{B4.2}
+\]
+
+For the original nonzero nonnegative compact smooth profile with
+actual variance normalization, the note proves
+
+\[
+ \boxed{\mathcal Q_R/\mathsf D_R\longrightarrow1-\lambda>0,
+ \qquad \mathsf D_R=-\kappa_4(X_R).}
+ \tag{B4.3}
+\]
+
+The favorable channel sum has the same ratio; the adverse sum is
+`o(D_R)`. The proof uses the discrete Laplacian of the diffuse
+source: cubic symmetry cancels the first derivative, leaving an
+`O(R^(-2))` linear-transport error. Root contacts cost `O(R^(-3))`.
+The credited session-3 lower bound `D_R>=c chi_R/(R^3 eta_R^2)`
+with `chi_R>=cR` and `eta_R->0` makes these errors relative.
+
+The complete signed `Q` has a **three-replica affine lift** despite
+using ordinary moments through order eight. Certifying individual
+quintic channels uses up to four replicas. The positive-part budgets
+and the ratio `Q/D` are not themselves affine observables.
+The remaining task is an absolute or cross-scale lower bound on `Q`;
+B4.3 allows `D_R` and `Q_R` to tend to zero together.
+The parallel session-8 observable quotient further clarifies why:
+SN57--SN58 identify the summed nonlinear density, up to vanishing
+heat-bath and discrete-Laplacian terms, with `(1-lambda)X_R`.
+Microscopic Appell degree alone therefore does not identify a
+separate non-Gaussian macroscopic field.
+
+### Linear collar stability and a physical factorization repair
+
+[collar-moment-stability.md](../work/collar-moment-stability.md),
+CM3--CM18, removes the previous logarithm for every fixed-degree
+source polynomial over the **whole** full mixed-DLR relaxation:
+
+\[
+ \operatorname{diam}(\text{degree-}p\text{ normalized source moments})
+ \le C_{p,k}u(1+u^2)^{(p-1)/2},\qquad
+ u=E_+[X]/\sqrt{\operatorname{Var}_{\rm free}(X)}.
+ \tag{B4.4}
+\]
+
+The new ingredient is the classical Gaussian pairing inequality
+with a distinguished plus ghost, which keeps a factor `u` in every
+odd plus moment. Monotone odd polynomial envelopes then replace
+tail clipping. Fixed signed and mixed probes follow by polarization,
+with their positive-envelope normalization and constants retained.
+The exact finite Binder rule improves to
+`m^2<=v_0/1600^2` and `B_free>=1/8`, which imply every feasible
+replica Binder exceeds `1/10`. The growing critical collar premise
+still has to be supplied.
+
+[replica-factorization.md](../work/replica-factorization.md)
+separates the dependence error from the error in the one-copy
+marginal. Full mixed DLR alone gives quadratic factorization bounds
+in the oscillations of the boundary-conditioned moments. In
+particular, without any extension in the number of replicas,
+
+\[
+ |E Y_1^2Y_2^2-(EY^2)^2|\le4u^2(1+u^2)
+ \tag{B4.5}
+\]
+
+when the copies have the same marginal.
+
+There is also a more useful **additional physical LP restriction**.
+CW7 encloses the actual normalized free-state variance in
+`[1,1+zeta]` for any certified `zeta>=u^2`. Write
+`a=EY^2`, `d=EY_1^2Y_2^2`. Besides that mean interval and the
+target-valid floor `d>=1`, impose the two known-coefficient affine rows
+
+\[
+ (2+\zeta)a-(1+\zeta/2)^2\le d
+ \le(2+\zeta)a-(1+\zeta).
+ \tag{B4.6}
+\]
+
+They are valid for the actual product target and force
+`|d-a^2|<=zeta^2/4` throughout the strengthened relaxation.
+Together with the lifted Lebowitz row they bound the replica-versus-
+own-marginal Binder discrepancy by `3 zeta^2/4`, quartic in `u`
+when `zeta=u^2`. These rows use a certified physical enclosure;
+they are not automatic properties of arbitrary boundary mixtures.
+
+### What arbitrarily many replicas still cannot select
+
+[replica-extendibility.md](../work/replica-extendibility.md)
+constructs the Gibbs-preserving finite empirical completion of an
+exchangeable `N`-replica law. Its `k`-copy TV error is at most
+`1-(N)_k/N^k`. Explicit localized positivity and moment-interval
+rows bound the directing law's violations or variance. Increasing
+`N` alone leaves a mixture of products, not one physical product.
+
+A new exact witness uses two genuine induced cubic-lattice volumes:
+the 25-site radius-two `ell^1` ball and that ball plus eight cube
+corners. All seven central-star sites have their six actual neighbors,
+so the missing leaf equations of the preceding toy are now present.
+Mixing the two finite-free product laws gives extensions for every
+`N` and satisfies complete mixed DLR on those seven sites. The
+single-edge correlations differ strictly at every positive finite
+coupling, including the exact critical coupling; a positive shared-
+boundary factorization defect therefore persists. Rational values
+at `t=1/5` provide a separate exact finite numerical certificate.
+
+The witness also obeys full joint GKS1/GKS2, but violates genuine
+joint one-pin GHS and MTP2. A nonlinear inequality on the joint
+law must not be confused with an affine replica lift of a one-copy
+inequality. The latter and its nonnegative localizers do not remove
+this shared-volume mixture. Physical interval anchors supply
+information that generic replica exchangeability cannot replace.
+
+### The actual boundary spectrum through local nonlinear core coordinates
+
+[response-spectral-shell.md](../work/response-spectral-shell.md),
+SH7--SH18, applies the inherited conditional-film mechanism to the
+actual cube's outer vertex shell, whose hidden degree is at most
+four. For its normalized boundary vector `Z`, condition on the
+same original exterior record `G`, and let `M_G=E[Z|core,G]`.
+The exact decomposition is
+
+\[
+ C_G=\operatorname{Cov}_{\rho_G}(M_G)+R_G,
+ \qquad 0\preceq R_G\prec I/n,
+ \tag{B4.7}
+\]
+
+with the **true** core marginal `rho_G` retained. Whole Euclidean
+source log-MGFs differ by at most `||a||^2/(2n)`. Local shell-patch
+predictors at the explicit radius
+`1+ceil(log(4n^2)/log(4/3))` approximate the full covariance within
+`4/n` in operator norm. Both conclusions survive arbitrary nonlinear
+core/exterior reweightings that leave the shell conditional kernel
+unchanged.
+
+At a fixed threshold gap `tau>g>0`, this transfers the weighted
+strong-projector target with error
+`(4 sqrt(2)/g)n^(s-1)`, which vanishes for `1/2<s<1`.
+The core predictors are local and nonlinear; their number, table
+complexity and strong covariance remain to be controlled. No bound
+on their source norm is assumed or proved by this comparison alone.
+
+The original-kernel heat-bath specialization gives local predictors
+with `O(log n/n)` spectral error at logarithmic time. The general
+Dirichlet and finite-propagation mechanisms are also developed in
+session 8's [heatbath-observable-quotient.md](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md),
+HO26--HO28 and HO34--HO35, and are explicitly credited there in
+the new note. Its HO29--HO33 additionally supplies the complete
+source log-MGF and directed-KL estimate, specialized as SH26--SH27
+with its actual likelihood factor retained. On fixed Euclidean
+source balls the error is `O(t/n)` under the original conditional
+pair kernel. The same Dirichlet estimate shows that strong modes
+retain all but that small fraction of their variance; no contraction
+of those modes follows. Literal inward shell integration creates
+multispin terms and does not automatically preserve the pair-kernel
+hypothesis.
+
+A bounded publication-time reading of sessions 1, 4, 5 and 8 found
+no missing amplitude estimate to import. In particular, session 4's
+[ordinary-boundary-variance.md](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/ordinary-boundary-variance.md)
+proves a genuine variance loss on a positive density of geometric
+radii, but its realized normalized source times diverge and the
+loss remains compatible with Gaussian regression. It does not
+bound the collar mean `u` or establish an absolute lower bound for
+`Q`. Its [pin-component-feedback.md](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md)
+isolates complement pin-likelihood feedback as a possible fixed-time
+mechanism without proving an order-one response. The other source
+interfaces and their limitations are recorded in the spectral note.
+
+### New finite evidence and continuation gate
+
+Three new exact calculations passed once:
+
+| New calculation | Saved evidence | Certified scope |
+|---|---|---|
+| [Collar moment certificate](../work/collar-moment-certificate.py) | [Exact output](../work/collar-moment-certificate.json) | Rational Binder acceptance margins and polynomial envelope/polarization identities |
+| [Six-neighbor Appell certificate](../work/six-neighbor-appell.py) | [Exact output](../work/six-neighbor-appell.json) | All 64 Walsh configurations, coefficient signs, mixed-cumulant identities and 106 fifth-by-third cross partitions |
+| [Physical replica certificate](../work/replica-extendibility-certificate.py) | [Exact output](../work/replica-extendibility-certificate.json) | The actual 25/33-site cubic graphs, exact finite marginals and factorization defects, and the quadratic collar arithmetic |
+
+Their analytic premises and asymptotic source estimates are stated separately.
+No old checker was rerun, and no enlarged critical-scale LP solve
+or independent mathematical review is claimed.
+
+The next target is now a concrete retained nonlinear observable or
+the covariance of concrete local core predictors under the actual
+record law. The critical missing input is a bound that propagates
+a nonzero normalized amplitude across source scales. Further local
+constant improvements or additional unanchored replicas do not
+supply that input.
+
+## Previous results: third exploration batch
 
 **The complete non-Gaussian conformal-limit proposition remains open.**
 This continuation executes the finite replica experiment, sharpens its
@@ -711,42 +955,43 @@ The optional [discovery LP](../work/star_pinned_lp.py) requires SciPy;
 its floating-point output is explicitly exploratory and is not an input
 to the exact claims.
 
-## 8. Continuation priorities (updated after the third batch)
+## 8. Continuation priorities (updated after the fourth batch)
 
-1. **Certify a physical two-scale weighted spectral bound.**
-   The target SP34 in
-   [response-spectral-certificates.md](../work/response-spectral-certificates.md)
-   now has a common physical law, the correct common exterior record,
-   and explicit replica observables. Start with the fourth weighted
-   moment for the original cube interiors. The massive separator
-   calibration conditions on the opposite side of the interface and
-   cannot supply this input. A useful certificate must control the
-   actual retained law, its source tilts, and errors uniformly in scale.
-2. **Add the new sign rows on a physically complete support.**
-   The directional rows CS9 fit the three-replica lift. The executed
-   56-mass experiment shows exactly how much the present cuts leave
-   to factorization, even when the whole marginal is fixed. Extending
-   all six leaf neighborhoods requires the twenty-five-site support
-   and its joint variables. State the mixed DLR equations and certified
-   critical-parameter interval before solving; a better local constant
-   alone cannot overcome the previously established scale ceilings.
-3. **Pay the source collar at growing critical scales.**
-   The source-weighted theorem CW10 controls the entire mixed-DLR
-   feasible set, and CW16--CW19 give an explicit Binder acceptance
-   rule. Its small standardized plus response is still an input.
-   Use session 3's sharper current comparison for actual finite-free
-   Binder experiments, and the collar theorem when the whole replica
-   relaxation must be controlled. Keep signed-probe envelope
-   normalization separate from an uncertified own-variance ratio.
-4. **Retain a positive nonlinear or collective terminal channel.**
-   The possible negative cubic channel is now paid by the inherited
-   relative regression budget for eligible source-avoiding maps with
-   uniform terminal constants. Their positive linear coefficients
-   still satisfy `B_is<=G_is` and retain the bounded-terminal loss.
-   Construct a map for the actual six-neighbor cubic lattice that
-   retains additional collective data or useful positive nonlinear
-   response, then state how it propagates a deficit across scales.
-   A fixed-scale positive certificate is not an all-scale induction.
+1. **Propagate the actual retained nonlinear observable.**
+   SN3/SN56 now give a concrete three-replica signed observable `Q_R`,
+   and SN54 proves that it retains the fraction `1-6b_1>0` of the
+   original deficit. Its absolute normalized amplitude is still
+   unknown. Seek a cross-scale comparison or another amplitude
+   mechanism for this actual observable. Keep the source law and
+   the root-exclusion corrections explicit; the degree-five Appell
+   family is not proved closed under repeated block integration.
+2. **Certify strong source regularity for the local core predictors.**
+   SH18 transfers such a certificate to the original cube boundary
+   Hessian with a vanishing weighted error. Retain the common exterior
+   record, the true core marginal, and the local tables' growing
+   complexity. The SP34 two-scale target remains available, but
+   operator approximation alone does not control a growing weighted
+   trace. The shell's small conditional noise and logarithmic-time
+   local heat-bath replacement do not contract its retained strong
+   modes.
+3. **Use physical interval information in the replica relaxation.**
+   Apply the variance tangent/secant rows and, where available,
+   moment-interval localization before increasing the copy count.
+   Combine the actual three-copy `Q` with the four-copy quintic paid
+   cut on complete mixed-DLR supports. The genuine lattice-volume
+   witness shows that all seven star equations and arbitrary replica
+   extendibility still leave a shared-boundary mixture. State each
+   target-valid physical enclosure and its certified coupling range;
+   nonlinear joint GHS is not an affine cut for free.
+4. **Pay the collar for the chosen growing source and objective.**
+   CM3 removes the logarithmic loss, and CM23 supplies a wider finite
+   Binder acceptance rule. The standardized plus response remains
+   an input. Use session 3's native-current comparison when only the
+   actual finite-free Binder is needed, and the full collar theorem
+   for the entire relaxation. Keep signed-probe envelopes, adaptive
+   nonlinear table costs, and errors relative to a possibly vanishing
+   deficit explicit. A positive fixed-scale certificate is still
+   different from an all-scale amplitude bound.
 
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may

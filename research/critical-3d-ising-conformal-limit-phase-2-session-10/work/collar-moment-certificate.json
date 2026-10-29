@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "scope": "Exact acceptance constants and polynomial identities only",
+  "u_upper": {
+    "numerator": "1",
+    "denominator": "1600"
+  },
+  "standardized_mean_squared_upper": {
+    "numerator": "1",
+    "denominator": "2560000"
+  },
+  "z_upper": {
+    "numerator": "6553605120001",
+    "denominator": "10485760000000000"
+  },
+  "epsilon_A_upper": {
+    "numerator": "6553605120001",
+    "denominator": "1310720000000000"
+  },
+  "epsilon_B_upper": {
+    "numerator": "45875235840007",
+    "denominator": "5242880000000000"
+  },
+  "denominator_floor": {
+    "numerator": "1304166394879999",
+    "denominator": "1310720000000000"
+  },
+  "acceptance_margin": {
+    "numerator": "58981422079809",
+    "denominator": "1310720000000000"
+  },
+  "binder_error_upper": {
+    "numerator": "124518497280019",
+    "denominator": "5216665579519996"
+  },
+  "binder_floor_from_free_one_eighth": {
+    "numerator": "1055129400319961",
+    "denominator": "10433331159039992"
+  },
+  "binder_floor_margin_over_one_tenth": {
+    "numerator": "58981422079809",
+    "denominator": "52166655795199960"
+  },
+  "binder_diameter_upper": {
+    "numerator": "40802221188716625920000000000",
+    "denominator": "1700849985534293481881610240001"
+  },
+  "envelope_identities": [
+    {
+      "degree": 2,
+      "cleared_square_identity": true
+    },
+    {
+      "degree": 4,
+      "cleared_square_identity": true
+    },
+    {
+      "degree": 6,
+      "cleared_square_identity": true
+    },
+    {
+      "degree": 8,
+      "cleared_square_identity": true
+    }
+  ],
+  "signed_interpolation": [
+    {
+      "degree": 1,
+      "coefficients": [
+        2,
+        -1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 2,
+      "coefficients": [
+        3,
+        -3,
+        1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 3,
+      "coefficients": [
+        4,
+        -6,
+        4,
+        -1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 4,
+      "coefficients": [
+        5,
+        -10,
+        10,
+        -5,
+        1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 5,
+      "coefficients": [
+        6,
+        -15,
+        20,
+        -15,
+        6,
+        -1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 6,
+      "coefficients": [
+        7,
+        -21,
+        35,
+        -35,
+        21,
+        -7,
+        1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 7,
+      "coefficients": [
+        8,
+        -28,
+        56,
+        -70,
+        56,
+        -28,
+        8,
+        -1
+      ],
+      "coefficient_identity": true
+    },
+    {
+      "degree": 8,
+      "coefficients": [
+        9,
+        -36,
+        84,
+        -126,
+        126,
+        -84,
+        36,
+        -9,
+        1
+      ],
+      "coefficient_identity": true
+    }
+  ],
+  "assumptions_not_checked": [
+    "Complete mixed-DLR equations and conditional-product representation",
+    "DSS arbitrary-field covariance comparison",
+    "Random-current Gaussian pairing and monotone coupling",
+    "m_plus(X)^2 <= Var_free(X)/1600^2 for the chosen graph and source",
+    "Finite-free Binder >= 1/8 on a certified parameter interval",
+    "Any growing critical-source bound or conformal-limit assertion"
+  ]
+}

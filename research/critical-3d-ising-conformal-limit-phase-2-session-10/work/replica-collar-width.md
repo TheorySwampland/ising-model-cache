@@ -7,6 +7,16 @@ replica relaxation**, including its correlated boundary records. It
 does not assert a uniform critical collar estimate or a positive
 macroscopic Binder ratio.
 
+Fourth-batch continuation:
+[collar-moment-stability.md](collar-moment-stability.md), CM3--CM25,
+removes the logarithmic loss for fixed-degree source polynomials by
+using plus-law odd Gaussian pairing bounds and monotone polynomial
+envelopes. Its sufficient Binder rule is `m^2<=v_0/1600^2`, with the
+same full mixed-DLR and finite-free Binder premises. The bounds below
+remain valid. [replica-factorization.md](replica-factorization.md)
+separately bounds replica dependence relative to the law's own common
+marginal, rather than its distance to the finite-free reference.
+
 ## 1. The quantity that replaces a microscopic occurrence count
 
 Let `Lambda` be a finite induced subgraph of the original lattice, with

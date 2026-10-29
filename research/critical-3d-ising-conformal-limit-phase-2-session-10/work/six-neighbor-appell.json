@@ -1,0 +1,29 @@
+{
+  "scope": "Exact new algebra/occurrence checks only; no audit of inherited Ising inequalities",
+  "walsh_configurations_checked_symbolically": 64,
+  "coefficient_endpoint_t": "1/4",
+  "tanh_6beta_at_endpoint": "7448/8177",
+  "b1_numerator_lower": "471/1024",
+  "b3_adverse_ratio_upper": "2860032/2886481",
+  "b3_relative_gap_lower": "26449/2886481",
+  "appell_five_inverse": "exact",
+  "mixed_pairing_terms": 12,
+  "mixed_pairing_occurrence_multiplicity": "four copies times 1/4",
+  "mixed_sixth_cumulant_identity": "exact",
+  "appell_5_by_3_cross_partitions": {
+    "4+2+2": 60,
+    "4+4": 30,
+    "6+2": 15,
+    "8": 1
+  },
+  "appell_5_by_3_moment_and_cumulant_forms": "exact equality",
+  "contracted_cross_partition_coefficients": [
+    1,
+    3,
+    3,
+    6
+  ],
+  "analytic_mixed_sixth_cumulant_bound_constant": 28,
+  "analytic_quintic_paid_bound_constant": 420,
+  "all_assertions_passed": true
+}

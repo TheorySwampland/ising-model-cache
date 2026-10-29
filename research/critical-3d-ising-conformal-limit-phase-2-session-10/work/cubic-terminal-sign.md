@@ -67,6 +67,14 @@ relative to the complete fourth defect for the fixed diffuse source
 families covered by session 3. A three-terminal map is not automatically
 available for elimination of a site with six cubic-lattice neighbors.
 
+The fourth-batch [six-neighbor-appell.md](six-neighbor-appell.md)
+addresses that actual geometry. It keeps the cubic and fifth Appell
+channels in the six-neighbor heat bath, pays their adverse parts with
+the regression budget, and derives a relative nonlinear-channel
+balance for the original diffuse critical sources. That result does
+not assume the unrestricted sign of either cross channel and does
+not prove a positive absolute Binder amplitude.
+
 ## 2. A four-replica sign with an elementary support proof
 
 Take four independent copies of a finite zero-field pair-Ising model.
