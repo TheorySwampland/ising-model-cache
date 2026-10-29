@@ -6,6 +6,15 @@ and complete unit `ENTRY.md` were reread; other units remain read-only.
 This is a constructive derivation, not an independent audit or a
 literature-priority claim.
 
+**Fifth-batch continuation.**
+[response-core-tilt-obstruction.md](response-core-tilt-obstruction.md)
+constructs actual cubic core reweightings preserving this shell
+kernel and the original exterior marginal, with a uniform scalar
+covariance bound but diverging weighted strong norms. Their exact
+local predictors inherit the obstruction; their information cost
+is `Theta(n)`. This leaves the present transfer estimates intact
+and identifies a physical-core-law constraint needed to use them.
+
 ## 1. Result, ancestry and the remaining source-space problem
 
 For the original cube-interior kernel conditional on its actual

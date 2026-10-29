@@ -15,6 +15,18 @@ The unsuccessful switching attempt in Section 5 is retained as history,
 not as a current obstruction to the inequality. The new application and
 its scale limitation are in [collective-transport.md](collective-transport.md).
 
+**Fifth-batch continuation.**
+[physical-defect-anchors.md](physical-defect-anchors.md) now proves
+`B>51/500` for an eight-spin source in the original critical state,
+using a continuous parameter enclosure and a finite 32-site collar.
+[replica-scale-gate.md](replica-scale-gate.md) supplies the finite-cell
+three-replica gate and its exact microscopic execution.
+[nonlinear-scale-transfer.md](nonlinear-scale-transfer.md) records
+constructive interface gains and quantitative variance/clock losses.
+These provide a physical base and concrete propagation interfaces;
+they do not remove the all-scale and exact-criticality requirements
+explained below.
+
 ## 1. Outcome and reason for the finite-scale target choice
 
 Three rigorous deductions constrain the proposed finite-certificate programme.

@@ -6,6 +6,16 @@ The complete unit `ENTRY.md` was reread. This note concerns a new
 factorization estimate for the actual mixed-DLR architecture; it does not
 rerun the preceding finite LP or certify a growing critical collar.
 
+**Fifth-batch continuation.**
+[physical-defect-anchors.md](physical-defect-anchors.md) adds
+finite free/wired fourth-defect anchors valid for the actual target
+and an exact critical eight-spin Binder base.
+[replica-scale-gate.md](replica-scale-gate.md) extends the affine
+repair to covered moment cells and common-law cubic scale gates,
+with a 13-cell original-model certificate and an explicit
+fixed-replica-degree completion theorem. The global mixture of
+cells is not assumed to factor at its averaged marginal.
+
 ## 1. Result: dependence costs a product of boundary oscillations
 
 Let `Lambda` be a finite induced subgraph of the original nearest-neighbor

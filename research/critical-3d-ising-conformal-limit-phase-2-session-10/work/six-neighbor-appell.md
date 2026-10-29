@@ -7,6 +7,17 @@ were read only. This note contains new exploratory derivations and exact
 algebra checks; it is not an independent review or a claim of literature
 novelty.
 
+**Fifth-batch continuation.**
+[nonlinear-scale-transfer.md](nonlinear-scale-transfer.md) gives
+exact bridge amplitude/response recursions and a locally critical
+tensorization example preserving this note's positive `Q/B` ratio
+while its Binder and short-prefix response vanish. It keeps the
+spin-field mixing in SN57--SN58 explicit. The new original-model
+microscopic Binder base and common-law finite scale-gate compiler
+are in [physical-defect-anchors.md](physical-defect-anchors.md) and
+[replica-scale-gate.md](replica-scale-gate.md); all-scale propagation
+remains open.
+
 ## 1. Result and scope
 
 The three-terminal calculation in [cubic-terminal-sign.md](cubic-terminal-sign.md)

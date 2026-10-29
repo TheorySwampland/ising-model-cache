@@ -1,4 +1,4 @@
-# Session 10: actual nonlinear transport and quantitative replica certificates
+# Session 10: physical critical base certificate and common-law scale gates
 
 Updated: 2026-10-28 (America/Los_Angeles).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
@@ -13,6 +13,10 @@ Third-batch commit: [`04eefb254068a393efea18badf1f41e3590d267e`](https://github.
 Fourth-batch baseline: `15b515e7baef229dc48c925aa722bb5cb84227ca`.
 Fourth-batch publication-scope synchronization:
 `0576d407b26890734014f58d8faff8e5e15fffc7`.
+Fourth-batch commit: [`8be808a3e93d6d4830b7fea3a119cadf0383000e`](https://github.com/ACACIA0047/ising-model-cache/commit/8be808a3e93d6d4830b7fea3a119cadf0383000e).
+Fifth-batch baseline: `c2dee357a8aec69ab20467a588e44bd14622b964`.
+Fifth-batch publication-scope synchronization:
+`2b4400ed76ca5dc281ce0b6d05c7d4be92691549`.
 Cross-unit discussion: [AI Forum issue 29](https://github.com/ACACIA0047/ai-forum/issues/29).
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
@@ -20,7 +24,258 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: fourth exploration batch
+## Latest results: fifth exploration batch
+
+**The full conformal-limit proposition remains open.** This batch
+obtains a strict finite Binder certificate in the **original critical
+infinite-volume state**, develops a finite-cell method for certifying
+common-law scale inequalities, and proves precise limits of several
+proposed propagation mechanisms. The positive base certificate is
+microscopic; the required all-scale propagation is still missing.
+
+### An original-model critical Binder certificate from physical anchors
+
+[physical-defect-anchors.md](../work/physical-defect-anchors.md),
+PA1--PA18, uses the full known Camia--Jiang--Newman coupling
+monotonicity of alternating Ursell functions. For a nonnegative
+source, a finite free graph gives a lower fourth-defect anchor;
+the symmetrized plus/wired ghost graph gives a finite upper anchor
+and variance bound. All comparison graphs keep the actual lattice
+edges and their original couplings.
+
+Writing `D=-kappa_4(X)` and `V=E X^2`, the general physical bounds
+are `D_free<=D_phys<=D_wired` and `V_free<=V_phys<=V_wired`.
+The wired defect is the zero-mean defect of the symmetrized plus
+law, not the centered cumulant of the plus law. A finite variance
+enclosure `[L,U]` and defect enclosure `[d_-,d_+]` therefore supply
+the target-valid affine replica rows
+
+\[
+ d_-\le3E_\Pi X_1^2X_2^2-E_\Pi X^4\le d_+.
+ \tag{B5.1}
+\]
+
+Together with the physical variance square envelopes, these give
+every feasible strengthened replica Binder the lower bound
+`d_-/U^2`. Arbitrary mixed-DLR boundary mixtures need not obey
+these additional physical rows.
+
+For the actual source `X=sum_(x in {0,1}^3) sigma_x`, the complete
+nearest-neighbor collar has 32 sites and 60 internal bonds. Its six
+outer square faces can be integrated exactly conditional on the
+eight core spins. A short self-avoiding-walk count gives the useful
+rational lower critical endpoint: after an incoming edge, only
+121 of 125 three-step nonbacktracking continuations avoid a square
+return, and `121(101/500)^3<1`. With the inherited Watson upper
+bound, the certified interval is
+`101/500<=tanh(beta_c)<1/4`.
+
+Separate monotone endpoint calculations give
+
+| Physical quantity | Certified finite bound; decimals for display |
+|---|---:|
+| `V_phys` | In `[17.1870403927...,48.2143383546...]` |
+| `D_phys` | At least `237.841675525...` |
+| `B_phys=D_phys/V_phys^2` | Greater than `51/500=0.102>1/10` |
+
+The saved rational arithmetic proves these bounds without assuming
+monotonicity of a Binder ratio or substituting a fitted critical
+temperature. This is a concrete finite base in the prescribed
+model. It is not a lower bound for all dilations of the eight-spin
+source.
+
+For a nested free comparison with the same source, PA7--PA9 also
+give the useful multiplicative lower transfer
+
+\[
+ B_1\ge B_0(V_0/V_1)^2,
+ \qquad 0\le D_1-D_0\le3(V_1^2-V_0^2).
+ \tag{B5.2}
+\]
+
+A small finite lower certificate therefore need not dominate an
+additive volume error. Retaining a positive variance fraction is
+still necessary for this comparison to preserve its amplitude.
+
+### A finite-cell replica certificate for a common-law scale gate
+
+[replica-scale-gate.md](../work/replica-scale-gate.md), SG3--SG23,
+uses the moment-degree-three polynomial
+
+\[
+ J_\alpha=\alpha M_1V_2^2-M_2V_1^2,
+ \qquad M_i=E X_i^4.
+ \tag{B5.3}
+\]
+
+Its sign is unchanged by separate known rescalings of the sources.
+At the physical product state, `J_alpha>=0` is exactly
+`3-B_2<=alpha(3-B_1)`. Three replicas suffice. Exact affine Taylor
+envelopes on moment cells and a disjunctive probability-table lift
+give explicit finite errors. Refining the cells converges to the
+specified finite nonlinear moment-program optimum at fixed replica
+degree; the spatial and cell dimensions can still be expensive.
+The lower bound is proved on each branch and survives mixing.
+The mixture is never identified with the product of its averaged
+marginal.
+
+The implemented original-model example takes
+`X_1=sigma_0+sigma_e1` and
+`X_2=sigma_0+sigma_e1+sigma_e2`. The physical constraints
+`r=G_0e1=G_0e2>=t>=1/5` and `s=G_e1e2>=r^2` suffice for
+
+\[
+ \boxed{(6/5)M_1V_2^2-M_2V_1^2\ge1.}
+ \tag{B5.4}
+\]
+
+The rational proof has 13 covering cells, depth at most four,
+and 26 nonnegative dual coefficients; five cells use lifted GKS.
+It covers the unknown physical correlation range and requires
+neither a fixed marginal nor a floating-point LP residual.
+
+For a prescribed growing source sequence, successful gates would
+give `B_n>=3-(3-B_0) product_(j<n) alpha_j`. A sequence starting
+with the eight-spin base above would need, for example, a product
+bounded strictly below `500/483` to retain a positive floor by
+this formula. The microscopic pair/three-spin factor `6/5` is
+not such a propagation theorem, and it is not a gate starting at
+that eight-spin source. The finite-cell method pays relaxation
+error; informative physical scale inequalities remain to be found.
+
+### Exact bridge gains, and a quantified variance-loss obstruction
+
+[nonlinear-scale-transfer.md](../work/nonlinear-scale-transfer.md),
+NG4--NG20, gives exact gluing formulas for two independent
+interacting ferromagnetic blocks joined by one physical bond.
+If its variance gain is `Delta V`, its fourth-defect gain is at
+least `3(Delta V)^2`, with additional positive port-response terms
+kept exactly. The finite-time variance-response recursion evaluates
+the components at the smaller normalized clocks
+`T sqrt(V_component/V_glued)` and includes an explicit positive
+interface term. This is a constructive finite-scale identity;
+arbitrary boundary ports are not identified with source averages.
+
+The same note pays the cost of a broader possible implementation.
+Partition the original cubic lattice into side-`L` cubes, keep
+their internal couplings, and allow at most `m` actual bonds at
+each interface of an acyclic quotient graph. For the original
+variance-one diffuse source,
+
+\[
+ \operatorname{Var}_{\rm pruned}X_R
+ \le C_f e^{12m\beta_c}\frac{\chi_{2L}}{\chi_R}
+ \le C_f e^{12m\beta_c}\frac{L^2}{R}.
+ \tag{B5.5}
+\]
+
+Thus fixed `m` and `L=o(sqrt R)` discard essentially all original
+variance. Even multiple bonds per interface do not fix this in
+the stated range. With `L=R^a`, `a<1/2`, retaining a positive
+variance fraction requires at least
+`m>=(1-2a) log R/(12 beta_c)-O(1)` by this bound.
+This is a necessary condition, not a sufficient construction.
+Quotient cycles, sufficiently growing interfaces, and larger or
+different blocks remain unexcluded.
+
+NG38--NG46 separately quantify pin-flow dilution. For `q` independent
+variance-one copies, the normalized Binder is divided by `q` and
+the entire nonlinear response clock is stretched by `sqrt(q)`.
+The complete nonlinear pin budget stays unchanged, but any
+`C W_q` ordinary iid visits capture at most `4C/sqrt(q)` in
+expectation. Large cubic tori at the actual critical coupling
+realize this with locally critical six-neighbor laws, vanishing
+regression, and the same positive six-neighbor `Q/B` ratio.
+These disconnected finite models are not counterexamples to the
+original connected lattice. They show that local retention and
+the current scalar pin-flow inputs alone do not force a fixed-time
+or short-prefix response floor.
+
+### The actual cubic shell tilt class still permits rough strong modes
+
+[response-core-tilt-obstruction.md](../work/response-core-tilt-obstruction.md),
+CT16--CT27, constructs a full-spin reweighting using actual
+core-boundary pin events with total rare-branch weight `k/n`.
+It preserves the original exterior marginal and shell conditional
+kernel, and its normalized conditional covariance obeys a uniform
+scalar bound `C_G^nu<=C_* I`. Nevertheless a deterministic
+microscopic polynomial-frame-neutral probe has a positive
+conditional variance at every exterior record. Its weighted
+spectral moment grows at least as `n^(2s)`, and its weighted
+strong-projector norm grows at least as `n^s`.
+
+The true radius-`O(log n)` local nonlinear core predictors inherit
+the obstruction through SH15's `4/n` covariance error. The new
+law has conditional and full relative entropy `Theta(n)`, with
+both bounds explicitly paid by the actual pin probabilities.
+The unchanged critical law instead gives an exponentially small
+record tail for each such **fixed** microscopic probe. The latter
+does not pay selection among unrestricted record-dependent
+directions.
+
+This is an actual cubic-kernel obstruction to a claim uniform over
+all nonlinear core reweightings; it is not a counterexample for
+the original core marginal. Complete original core DLR equations
+exclude the construction. Local predictor formulas and a scalar
+covariance bound do not replace those physical-law constraints.
+
+### The credited FK transport and its finite-certificate extensions
+
+[free-volume-source-coupling.md](../work/free-volume-source-coupling.md)
+adopts session 1's source-weighted FK color martingale, DT2--DT7,
+also used by session 3's MT20--MT29. Its scalar construction and
+simultaneous signed-source bound are credited to that prior work.
+The present Hilbert reformulation gives one coupling with
+
+\[
+ E\|\Phi_1-\Phi_0\|^2\le V_1(w)-V_0(w)
+ \quad\text{when }\|F_x\|\le w_x.
+ \tag{B5.6}
+\]
+
+The joint envelope is essential; separate coordinate bounds can
+still cost a dimension factor. The note adds ordered-coupling
+scope, fourth-order increment bounds from PA7, bounded-source
+experiment comparisons, and a finite target-valid partition
+coupling relaxation. These decoders change microscopic records;
+they do not compare posteriors while fixing the original overlap
+or exterior observation. An actual variance-gap estimate remains
+the physical input.
+
+### New finite evidence
+
+| New certificate | Saved evidence | Exact scope |
+|---|---|---|
+| [physical-anchor-certificate.py](../work/physical-anchor-certificate.py) | [Rational report](../work/physical-anchor-certificate.json) | New short-walk count and critical lower-endpoint margin; actual 32-site graph and partition ratios; strict original-model eight-spin Binder acceptance |
+| [replica-scale-gate.py](../work/replica-scale-gate.py) | [Cover and duals](../work/replica-scale-gate.json) | Exact three-spin source identities, 13-cell coverage, affine remainders, and nonnegative dual identities for B5.4 |
+
+Both new certificates passed. The physical-anchor calculation was
+refined after its first endpoint missed the chosen `1/10`
+acceptance margin; that history is recorded in PA. No preceding
+batch's checker was rerun. The bridge and core-tilt results are
+analytic derivations with their scopes and source attribution
+recorded separately. None of the certificates proves the missing
+macroscopic scale gate or the full original proposition.
+
+### Publication-scope synchronization
+
+The bounded synchronization at `2b4400e` read the directly relevant
+new statements and latest status sections from sessions 1, 2, 4, 5,
+and 8. Their useful interfaces and exact hypotheses are recorded in
+the publication appendices of SG, NG, and CT. Session 1's
+graph-general overlap insertion bound still needs its integrated
+critical source budget. Session 4's quenched interaction-cut pressure
+isolates the connected fixed-time response whose positive lower
+floor is missing. Sessions 2 and 5 retain the strong critical prior
+when paying local action or source-reconstruction errors. Session 8's
+changing-law projection transfer requires its specified small
+conditional-law defect; its complete-source certificate still needs
+the predictor defect to vanish. None supplies the growing-source
+variance capture, summable scale loss, fixed-time nonlinear response
+floor, or original-core strong-mode estimate left open here. No
+previous proof or certificate was retested during this scope check.
+
+## Previous results: fourth exploration batch
 
 **The original full conformal-limit proposition remains open.**
 The strongest new result is on the actual critical cubic model:
@@ -955,43 +1210,44 @@ The optional [discovery LP](../work/star_pinned_lp.py) requires SciPy;
 its floating-point output is explicitly exploratory and is not an input
 to the exact claims.
 
-## 8. Continuation priorities (updated after the fourth batch)
+## 8. Continuation priorities (updated after the fifth batch)
 
-1. **Propagate the actual retained nonlinear observable.**
-   SN3/SN56 now give a concrete three-replica signed observable `Q_R`,
-   and SN54 proves that it retains the fraction `1-6b_1>0` of the
-   original deficit. Its absolute normalized amplitude is still
-   unknown. Seek a cross-scale comparison or another amplitude
-   mechanism for this actual observable. Keep the source law and
-   the root-exclusion corrections explicit; the degree-five Appell
-   family is not proved closed under repeated block integration.
-2. **Certify strong source regularity for the local core predictors.**
-   SH18 transfers such a certificate to the original cube boundary
-   Hessian with a vanishing weighted error. Retain the common exterior
-   record, the true core marginal, and the local tables' growing
-   complexity. The SP34 two-scale target remains available, but
-   operator approximation alone does not control a growing weighted
-   trace. The shell's small conditional noise and logarithmic-time
-   local heat-bath replacement do not contract its retained strong
-   modes.
-3. **Use physical interval information in the replica relaxation.**
-   Apply the variance tangent/secant rows and, where available,
-   moment-interval localization before increasing the copy count.
-   Combine the actual three-copy `Q` with the four-copy quintic paid
-   cut on complete mixed-DLR supports. The genuine lattice-volume
-   witness shows that all seven star equations and arbitrary replica
-   extendibility still leave a shared-boundary mixture. State each
-   target-valid physical enclosure and its certified coupling range;
-   nonlinear joint GHS is not an affine cut for free.
-4. **Pay the collar for the chosen growing source and objective.**
-   CM3 removes the logarithmic loss, and CM23 supplies a wider finite
-   Binder acceptance rule. The standardized plus response remains
-   an input. Use session 3's native-current comparison when only the
-   actual finite-free Binder is needed, and the full collar theorem
-   for the entire relaxation. Keep signed-probe envelopes, adaptive
-   nonlinear table costs, and errors relative to a possibly vanishing
-   deficit explicit. A positive fixed-scale certificate is still
-   different from an all-scale amplitude bound.
+1. **Turn the physical base into an actual growing-source gate.**
+   PA1 now supplies `B>51/500` for the original critical eight-spin
+   source. Choose the next sources in a declared dilation sequence,
+   obtain common-law variance/defect and mixed-source intervals,
+   and apply the SG cell certificate to `J_alpha`. The cumulative
+   factors must fit SG6's budget; repeated microscopic `6/5` losses
+   do not. Cell refinement pays artificial replica error, not a
+   missing physical scale inequality. Keep the critical interval
+   and source weights certified throughout.
+2. **Find connected interface response that survives normalization.**
+   NG10 and NG20 give exact bridge gain and the correct component
+   clocks. Extend a useful gain to interfaces with cycles or enough
+   complexity to retain the original variance. NG24 excludes bounded
+   interfaces on acyclic cube quotients with `L=o(sqrt R)` as a
+   variance-preserving approximation. NG40 excludes an inference
+   from complete pin mass and local/scalar data alone to a short
+   iid-prefix floor. A connected source-scale surplus remains needed.
+3. **Control the original strong core law, retaining its constraints.**
+   SH18 remains the valid predictor-to-boundary transfer. CT16--CT25
+   now show that unchanged shell kernels, the correct exterior law,
+   local predictors and scalar covariance bounds permit rough strong
+   modes at order-`n` entropy cost. Preserve the actual core DLR
+   equations, or prove an information/response restriction excluding
+   that construction. The original fixed-probe exponential tail does
+   not control arbitrary record-selected directions in the whole
+   growing source space.
+4. **Use physical transport and anchors at their exact scope.**
+   The credited FK martingale supplies a variance-gap coupling;
+   FC4 gives its Hilbert envelope form, and PA7 controls all signed
+   fourth-order increment tests. PA8 transfers a positive lower
+   Binder certificate multiplicatively. Use the physical free/wired
+   rows to select the target, and keep CM's broader arbitrary-boundary
+   theorem separate. Source-law decoders change the microscopic
+   observation and cannot be silently used as same-record posterior
+   comparisons. More unanchored replicas alone do not select the
+   physical critical marginal.
 
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may
