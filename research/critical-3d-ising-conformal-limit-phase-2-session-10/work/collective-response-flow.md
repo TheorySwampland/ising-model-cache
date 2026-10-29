@@ -1,5 +1,14 @@
 # Collective response along a physical reflection cut
 
+Eighth-batch continuation:
+[collective-response-certificate.md](collective-response-certificate.md)
+uses CJN's coefficient theorem to prove a normalized signed response
+balance, pays a many-bond gain and a source-free return certificate,
+and bounds the full cut response in the original current experiment.
+The negative channel and microscopic curvature ceilings below remain
+valid. The new original response lower bound is of order \(B_R^2\);
+the geometric premise needed for a Binder floor remains open.
+
 ## Outcome and scope
 
 This note continues the interface response calculation in

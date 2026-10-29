@@ -1,5 +1,15 @@
 # Covariance compression after source averaging, and an orientation-information barrier
 
+Eighth-batch continuation:
+[original-covariance-localization.md](original-covariance-localization.md)
+keeps the full original orientation and source-dependent Hessian in
+an explicit smooth-source trace norm, with an \(o(n)\) information
+schedule. It also derives the actual one-pin covariance decoder and
+an original-model information lower bound for the full raw mean
+vector. Its Euclidean norm conversion remains unpaid; the comparison
+family below is still not a counterexample in the original cubic
+model.
+
 Date: 2026-10-29 (UTC). Seventh exploration batch, initially frozen at
 main 32083393201365103a4f30769edec0cf21c25e83. AGENTS.md and the
 complete unit ENTRY.md were reread. Other units are read-only.

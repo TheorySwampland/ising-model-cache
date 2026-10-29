@@ -1,4 +1,4 @@
-# Session 10: mixed-source gates, collective curvature and covariance compression
+# Session 10: certified rectangle merges, original cut response and smooth covariance codes
 
 Updated: 2026-10-28 (America/Los_Angeles).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
@@ -25,6 +25,11 @@ Sixth-batch commit: [`534333a2609094e7afb9df3a50a9d7817a4a6dd9`](https://github.
 Seventh-batch baseline: `32083393201365103a4f30769edec0cf21c25e83`.
 Seventh-batch bounded source synchronization:
 `150eea200aa9a1db5d78485121f9ad0b0a77b930`.
+Seventh-batch commit: [b4d5d246](https://github.com/ACACIA0047/ising-model-cache/commit/b4d5d246b5f4f49279c4a17101e602c0760a811a).
+Eighth-batch read baseline:
+`cda7b232ea2e2dd6aaf430f2127e4e5f292209d8`.
+Eighth-batch bounded publication-scope synchronization:
+`48c9ff93dc64f880e7aa12d64d5528021dff930c`.
 Cross-unit discussion: [AI Forum issue 29](https://github.com/ACACIA0047/ai-forum/issues/29).
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
@@ -32,7 +37,286 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: seventh exploration batch
+## Latest results: eighth exploration batch
+
+**The complete conformal-limit proposition and an all-scale Binder
+floor remain open.** This batch executes a finite homogeneous
+rectangle-merge gate over the entire rigorous coupling interval,
+strengthens the original 32/64-spin Binder bases, and pays the
+variance error needed to transfer a free gate. It also develops
+collective cut-response estimates and covariance codes for the
+unchanged conditional model, with their remaining scale and norm
+requirements retained.
+
+### Stronger Binder bounds in the original critical state
+
+[finite-volume-aggregation-transfer.md](../work/finite-volume-aggregation-transfer.md),
+AT20--AT22, uses the new exact free 32-spin defect and the
+already established SA variance-elimination inequality. The strongest
+executed original-model bounds in this unit are now:
+
+| Original source support | Spins | Strict Binder lower bound |
+|---|---:|---:|
+| \(2\times2\times2\) cube | 8 | \(307/500=0.614\), unchanged |
+| \(4\times2\times2\) rectangle | 16 | \(2/5=0.4\), unchanged |
+| \(4\times4\times2\) rectangle | 32 | **\(123/500=0.246\)** |
+| \(4\times4\times4\) cube | 64 | **\(123/1000=0.123\)** |
+
+All refer to the equal-spin source in the stipulated infinite-volume
+critical free state, with \(B=D/V^2\).
+The new free lower-endpoint anchor is
+\(d_{32}=3937.007284807647\ldots\). Its exact margin above the
+32-spin acceptance threshold is \(34.486334023647\ldots>0\).
+The 64-spin result uses two translated anchors in the same state,
+drops only nonnegative mixed defects, and has twice that margin.
+These conclusions do not require the unexecuted wired-variance
+condition below. The old 8/16-spin partition sums were not rerun.
+
+### A certified homogeneous free merge, with a retained child slack
+
+[disagreement-aggregation-gate.md](../work/disagreement-aggregation-gate.md)
+uses all 32 spins and 64 bonds of the free \(4\times4\times2\)
+prism. Its two reflected sources \(X,Y\) each contain 16 spins.
+With the SC notation, \(s=E(X+Y)^2\), the exact computation proves
+\[
+ d-\frac15v^2>0,\qquad
+ \boxed{G_{1/5,1}>\frac{s^2}{20}}
+ \quad\text{for all}\quad
+ 101/500\le\tanh\beta\le1/4 .
+ \tag{B8.1}
+\]
+This preserves one copy of the child slack in the actual finite
+common-law merge. Every nonzero positive combination of the two
+half sources also has Binder \(>1/5\) throughout this interval.
+
+A single packed-integer transfer supplies the joint moment
+polynomials, and four degree-128 numerator polynomials each have
+129 strictly positive Bernstein coefficients on the full parameter
+interval. The sign is therefore certified between the endpoints.
+At the lower endpoint, \(G_{1/5,1}=500.5701654557\ldots>0\),
+whereas \(T_{1/5}=G_{1/5,2}=-34.9389401629\ldots<0\).
+The latter rules out that more restrictive gate on the whole
+adopted enclosure; it does not determine its sign at the exact
+critical coupling.
+
+The folded-domain calculation also retains the actual
+random-domain variance fluctuations. For disagreement/agreement
+conditional variances \(F,G\), put
+\(N=E_\nu(G-F)^2\) and
+\(\widehat N=N-\operatorname{Cov}(X^2,Y^2)/2\).
+DG6--DG9 prove the joined-half correction
+\[
+ \widehat N-d/2=\operatorname{Var}_\nu(F+G),\qquad
+ 3\widehat N=d/2+E_\nu(\Delta_-+\Delta_+).
+\]
+It gives the appropriate conditional-domain fourth-moment bounds
+and a convex quartic source functional. The internal doubled
+couplings and joining tilt remain explicit. This does not transfer
+an independent-replica observation experiment to joined halves.
+
+### Physical transfer with a finite boundary-variance budget
+
+The new AT note keeps the source coefficients fixed between a
+finite free reference and the original state. For
+\(0\le b\le2\), \(\lambda\ge0\), its paid comparison is
+\[
+ \boxed{
+ G_{b,\lambda}^{\rm original}
+ \ge G_{b,\lambda}^{\rm free}
+ -\left(b+\frac{[\lambda(3-b)-6]_+}{4}\right)
+       \left(s_{\rm wired}^2-s_{\rm free}^2\right).}
+ \tag{B8.2}
+\]
+The same comparison holds for the full \(K_{b,\lambda}\).
+For \(\lambda\le2\), the cumulant combination is increasing;
+for larger multipliers, the adverse child-defect increment is
+bounded using the already adopted fourth-moment increment
+comparison. No monotonicity of \(e-f\) is assumed.
+
+Applied to B8.1, a wired/free parent-variance ratio at most
+\(11/10\) would preserve the original threshold \(1/5\), with
+strict gate margin \(s_{\rm free}^2/125\). A ratio at most \(3/2\)
+would preserve threshold \(1/10\). The standardized plus-boundary
+mean can pay this ratio through
+\(s_{\rm wired}-s_{\rm free}\le(E^+S)^2\).
+**Those variance bounds have not been computed or proved here.**
+
+AT7 extends the globally affine tangent construction to
+\(0\le\lambda\le6\), since its quadratic determinant has the
+positive decomposition
+\[
+ 56+24b(2-b)+(6-\lambda)(3-b)(28-4b)\ge56.
+\]
+AT16--AT18 also give the normalized physical slack recursion.
+For multipliers bounded strictly below four, its child-deficit
+factor is at most \(\lambda/4<1\). Bounded signed-gate errors
+can therefore preserve a slightly lower positive threshold
+without a summability assumption. The required physical
+gate and boundary estimates must still hold at every scale.
+
+### A positive collective certificate with its original-current budget
+
+[collective-response-certificate.md](../work/collective-response-certificate.md),
+RC12--RC15, extracts the coefficient statement in CJN's primary
+proof and extends it to repeated marks through finite private
+leaves. For a fixed positive source and physical edge response
+\(\ell_e=\partial_eD\),
+\[
+ \mathcal Z^3\ell_e
+ \text{ has nonnegative coupling coefficients},\qquad
+ \partial_f\ell_e+3G_f\ell_e\ge0.
+ \tag{B8.3}
+\]
+It supplies an explicit signed balance for the negative four-spin
+channel from the previous batch. Its ordinary-moment form is a
+valid four-replica inequality and passes to the original critical
+state at fixed source support. It does not assert that the cross
+channel itself is nonnegative.
+
+For independent free blocks joined by an arbitrary physical cut
+matrix \(\mathsf K\), define
+\[
+ Q=\operatorname{Tr}(G_A\mathsf K G_B\mathsf K^T),\qquad
+ a_0=4\sum_{uv}K_{uv}(c_u^Ad_v^B+d_u^Ac_v^B).
+\]
+RC18--RC22 pay the cut partition function by a Gaussian pairing
+comparison and prove
+\[
+ D_{\rm joined}-D_{\rm cut}
+ \ge\frac{3\pi}{16}\frac{a_0}{\max(1,\sqrt Q)}.
+ \tag{B8.4}
+\]
+There is no tree, one-bond, or small-interface hypothesis.
+Choosing a smaller actual cut with \(Q\le1\) gives a finite
+convex certificate with rational constant \(8/15\).
+If the source lies only in \(A\), the initial response is zero,
+but the second coefficient is
+\(a_1=2\sum_{u<x}(\mathsf K G_B\mathsf K^T)_{ux}
+\ell_{ux}^{A}\ge0\), and the gain is at least
+\(a_1/[5\max(1,Q)]\). These are physical cut responses with
+their normalizers paid, not the old sums of variance-square gains.
+
+For a component \(C\) drawn from the unchanged original
+sourced-plus-vacuum current law, let \(D=H\setminus C\) and keep
+the restricted source \(X_D\) fixed while restoring the cut.
+RC3--RC10 prove, for the prescribed variance-one critical source,
+\[
+ \boxed{
+ B_R^2/4\le\liminf_{H\uparrow\mathbb Z^3}E I_C
+ \le\limsup_{H\uparrow\mathbb Z^3}E I_C
+ \le(5/\sqrt3)B_R^{3/2},\qquad
+ I_C=D_H(X_D)-D_D(X_D),}
+ \tag{B8.5}
+\]
+eventually in \(R\). The lower coefficient comes from the
+inherited positive six-leg identity, with the discarded-source
+fourth loss bounded separately by \(4M^2K_H/v\).
+The outer free exhaustion precedes the scale limit.
+
+RC26 supplies a concrete nonnegative cut-return certificate
+\(\gamma_C\le I_C\) in that same original experiment.
+Proving \(E\gamma_C\ge\theta K_H\) would force
+\(B_H\ge3\theta^2/25\), but this geometric premise remains
+unpaid. The proven \(B_R^2\) response lower bound can vanish;
+it is not a scale-uniform Binder floor. RC29--RC30 also quantify
+why bounded interfaces or boundedly many return ports cannot
+supply the missing original-scale amplitude.
+
+### The full original Hessian chart in a smooth-source trace norm
+
+[original-covariance-localization.md](../work/original-covariance-localization.md)
+keeps the actual exterior record, conditional kernel, source
+dependence, and covariance orientation. Write
+\(C_S(h)=\operatorname{Cov}_{K_S^h}(Z)\), and let \(W_s\)
+weight dyadic source level \(j\) by \(2^{sj}\).
+For \(s>1/2\), \(t>0\), bounded driving-source radius \(R\)
+and record relative entropy \(\Delta\), OL20 gives a finite code
+with
+\[
+ \sup_{\rho:D(\rho\Vert\mu_S)\le\Delta}
+ E_\rho\sup_{\|W_t h\|\le R}
+ \left\|W_s^{-1}[C_S(h)-\widehat C_T(h)]W_s^{-1}\right\|_1
+ \le\epsilon .
+ \tag{B8.6}
+\]
+The original neutral-source Laplace estimate pays a weighted
+quadratic exponential envelope, the trace tails, and a
+dimension-free expected derivative bound. It gives the threshold
+\(s>1/2\); the covariance operator bound alone would give the
+direct trace threshold \(s>1\).
+
+OL21--OL23 count both the matrix alphabet and the driving-source
+net. For \(\epsilon_n=[\log(e+n)]^{-b}\), \(0<b<t/2\),
+the logarithmic alphabet is \(n^{o(1)}=o(n)\) and the expected
+uniform trace error vanishes. This controls growing orthonormal
+families of smooth responses, including their actual orientation.
+It is an information bound, not a runtime claim or a Gaussian
+replacement of the critical cube. OL26--OL28 separately pay
+physical deterministic and record-adaptive source truncation.
+
+The actual cubic DLR structure supplies another exact interface.
+If \(a,b\) are the raw conditional mean vectors before and after
+flipping one adjacent exterior pin, then OL30 proves
+\[
+ (C_S(0))_{uv}
+ =\frac{\beta_c^2}{n}(1-a_v^2)
+                  \frac{b_u-a_u}{b_v-a_v},
+ \tag{B8.7}
+\]
+with denominator uniformly separated from zero by finite energy.
+The full neighborhood-code and mean-error costs are explicit.
+OL34--OL36 show that recovering the entire raw boundary mean
+vector with vanishing per-coordinate error requires
+\(\Omega(n^2)\) information in the actual original model.
+This obstructs that mean-first route; it is not a covariance-code
+lower bound. The direct smooth-source code avoids that task.
+Converting B8.6 to the full Euclidean operator norm still costs
+\(n^{2s}\), so the original unsmoothed strong-mode target remains
+open.
+
+### New evidence and bounded source synchronization
+
+| New computation | Result | Scope |
+|---|---|---|
+| [disagreement-aggregation-gate.py](../work/disagreement-aggregation-gate.py) / [report](../work/disagreement-aggregation-gate.json) | PASS | One new 32-spin exact transfer; four full-interval certificates with 516 strictly positive integer Bernstein coefficients |
+| [finite-volume-aggregation-transfer.py](../work/finite-volume-aggregation-transfer.py) / [report](../work/finite-volume-aggregation-transfer.json) | PASS | Saved-fraction acceptance for the original 32/64-spin bounds, multiplier identities, and two conditional variance-transfer budgets |
+
+The transfer was compiled once, and the interval stage used its
+saved joint moment polynomials. The acceptance arithmetic used
+that saved report. No old partition sum or unchanged checker was
+rerun. The response and covariance notes are analytic derivations;
+their assertions are not described as computational validation.
+
+The frozen current sources include session 1's actual-domain
+moment closure and its forest/leaf/carrier restrictions, session
+2's arbitrary-boundary local corrections and retained-locality
+results, and session 5's complete conditional Gaussian experiment
+and mean-action obstructions. Their stronger conclusions are
+credited at their actual scope. The original-current calculation
+also retains session 3's original visits and positive six-leg
+identity; session 4's contact theorem still needs its contact
+retention and repeated-contact costs. None of these sources is
+silently converted into an unpaid cubic gate or Hessian premise.
+
+The bounded publication update at 48c9ff93 reads the directly
+relevant new scope/proof sections from sessions 1, 3, 6 and 8.
+Session 1 now gives this fixed prism an independent-overlap
+Gaussian window through a finite deformation of total coupling
+\(33\beta\); that extensive growing-box cost and its observation
+law do not pay DG's physical variance capture. Session 3 now
+recovers original records by variance-loss occupation, controls
+all native revisits, and pays the marked pin/feedback comparison
+at Binder scale, with its stated record and selection conditions.
+Those pin budgets do not replace RC's zero-field cut response.
+Sessions 6 and 8 give stronger scalar matching, fixed-probe
+conditional covariance concentration, and fixed-window source
+decoupling; their conditioning, windows and remaining common-mean
+criterion do not remove OL37's Euclidean conversion. The three
+new route manuscripts give immutable references and exact scope.
+This was one bounded publication synchronization, not a full
+current-source survey.
+
+## Previous results: seventh exploration batch
 
 **The full conformal-limit proposition and scale-uniform Binder floor
 remain open.** The original finite bounds of the sixth batch are
@@ -1696,55 +1980,52 @@ The optional [discovery LP](../work/star_pinned_lp.py) requires SciPy;
 its floating-point output is explicitly exploratory and is not an input
 to the exact claims.
 
-## 8. Continuation priorities (updated after the seventh batch)
+## 8. Continuation priorities (updated after the eighth batch)
 
 1. **Preserve a threshold on the actual growing rectangle sequence.**
-   SA1 now establishes the original `2^3 -> 4^3` microscopic
-   doubling, with `B_64>1/10`. The new sufficient `T_b` gate needs
-   only the mixed `2+2` fourth moment and a positive-definite
-   covariance quadratic. Its one-copy tangents and paid moment-cell
-   error give a more focused optimization than separate free/wired
-   anchors. Equivalently, bound the square-correlation loss `J`
-   relative to the physical variance contrast and child slack.
-   The source-cone theorem supplies its sign, not the upper bound
-   needed for propagation. Do not enlarge collars merely to feed
-   SA4: SA20 proves that scalar engine cannot retain an all-scale
-   floor. Keep exact criticality and the actual growing geometry.
-2. **Certify collective interaction response, beyond square gains.**
-   CI11 and CI19 give positive cyclic identities. CI36--CI39 show
-   that their microscopic square terms and boundedly many individual
-   responses are negligible relative to the original `B_R`.
-   Obtain a lower estimate for `sum alpha_e ell_e` in its correct
-   intermediate laws. The new reflection-cut convexity and `J`
-   concavity can organize a single-edge calculation; simultaneous
-   edges require their four-spin channels. The homogeneous critical
-   cycle gives a strict negative example for the latter. Session 4's
-   new normalized singleton-contact certificate removes the old
-   internal-susceptibility premise, but still needs contact retention
-   and quadratic-overlap control under the original component law.
-3. **Construct or rule out a cheap actual high-band covariance code.**
-   OM12 supplies a gap-free spectral consequence from mean operator
-   error tending to zero and information `o(2^J)`. OM22 is a concrete
-   four-common-record-replica residual target for a fixed decoder.
-   The new permutation-averaged target has a constructive uniform
-   code and higher weighted spectral budgets. Prove a paid original
-   comparison that preserves the lost orientation, or directly
-   certify OM22. The hard-spin comparison shows that all currently
-   listed envelopes can coexist with surface-order coding cost.
-   Original cubic core DLR must enter a new argument; averaging the
-   source or reconstructing weak macroscopic experiments does not
-   by itself supply the unsymmetrized Hessian.
-4. **Use a positive-gap diagnostic when a source-sign test stalls.**
-   LS1 needs only one-copy moments through degree eight and proves
-   `B>1/2`. LS18--LS21 give threshold-specific variants complete
-   after relative variance resolution is paid. LS21b transfers the
-   finite free objective using the actual wired variance gap.
-   The connected path obstruction defeats a fixed degree-24 sign
-   test at every frequency despite `B>2/3`, so further frequency
-   searches alone need not help. A next original-cube calculation
-   must still pay the physical variance, boundary, coupling and
-   spatial-relaxation errors; no such new growing-source acceptance
-   test has been executed.
+   DG now pays `G_(1/5,1)>s^2/20` on the homogeneous free 32-spin
+   prism throughout the full critical enclosure, and AT strengthens
+   the original bases to `B_32>0.246`, `B_64>0.123`. The immediate
+   physical target is the explicit wired/free variance capture in
+   AT19, or a growing family of gates with that capture. Retain
+   child slack: the stricter `T_(1/5)` fails at the enclosure's lower
+   endpoint. AT16--AT18 allow bounded signed-gate errors when the
+   multiplier stays below four. Neither this stable recursion nor
+   the finite certificate supplies its own all-scale estimates.
+   SA20 still rules out using scalar anchors alone for that purpose.
+2. **Lower-bound the normalized collective cut return in its own law.**
+   RC21--RC26 now give positive many-bond and source-free relay
+   certificates with a paid polynomial partition cost. The next
+   target is a geometric lower bound on `E_Q gamma_C/K_H`, or a
+   fixed positive loss-selected probability in RC28. RC10 proves
+   an original full-response range of order `B_R^2` to `B_R^(3/2)`;
+   it does not reverse `gamma_C<=I_C` or pay an order-`B_R` lower
+   bound. RC29--RC30 exclude bounded interfaces as the source of
+   that missing amplitude. The signed four-replica cut RC15 is
+   available without discarding the earlier negative channel.
+   Session 4's variance-contact bounds still need their actual
+   contact retention and repeated-contact control, and cannot
+   replace the relay's nonlinear response factor.
+3. **Connect the original smooth Hessian chart to strong modes.**
+   OL20 now encodes the complete unsymmetrized original conditional
+   Hessian profile in a weighted trace norm at information `o(n)`.
+   The remaining conversion is the explicit `n^(2s)` factor in
+   OL37, or a different argument paying OM22/SP34. The exact
+   one-pin identity OL30 suggests encoding normalized mean
+   differences directly. Do not assume that the full raw mean
+   vector is a cheap intermediate record: OL36 proves its actual
+   `Omega(n^2)` information cost. That result is not a Hessian
+   obstruction, and the earlier random-edge comparison remains
+   outside the original cubic DLR model.
+4. **Choose new finite calculations to pay a physical gap.**
+   Reuse DG's saved polynomials and AT's exact acceptance margins;
+   do not rerun unchanged computations. A larger rectangle,
+   an explicit variance upper bound, or a certified moment cell
+   for RC22 would add missing physical input. The LS positive-gap
+   diagnostics remain available when source-sign tests stall,
+   but their variance, coupling, boundary and spatial errors must
+   be paid. Further frequency sweeps alone do not remove the
+   connected-path obstruction or an all-scale normalization gap.
 
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may

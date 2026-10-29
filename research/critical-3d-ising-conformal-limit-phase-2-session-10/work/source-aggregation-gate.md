@@ -11,16 +11,26 @@ independent review. No unchanged checker was rerun.
 the adopted fixed-pair cumulant positivity to the complete two-source
 cone. It isolates a positive square-correlation loss and derives a
 sufficient mixed `2+2` moment gate with a positive-definite quadratic
-part, hence globally valid one-copy affine tangents. The original
-finite bounds below remain the strongest executed cube certificates;
-the new growing-source gate has not been certified.
+part, hence globally valid one-copy affine tangents. The finite
+bounds below were the strongest executed cube certificates at the
+end of that batch; the growing-source gate was not certified.
+
+**Eighth-batch continuation.**
+[disagreement-aggregation-gate.md](disagreement-aggregation-gate.md)
+certifies a homogeneous free 32-spin merge throughout the rigorous
+coupling interval, with a strict normalized mixed-gate margin.
+[finite-volume-aggregation-transfer.md](finite-volume-aggregation-transfer.md)
+transfers its new defect anchor to the original state, strengthening
+the 32/64-spin bounds to \(123/500\) and \(123/1000\).
+It separately pays the boundary-variance conditions needed to transfer
+the mixed gate; those variance conditions remain unexecuted.
 
 ## 1. What is proved in the original critical state
 
 For the prescribed infinite-volume zero-field critical free state, let
 `X_Q=sum_{x in Q} sigma_x`, `V_Q=E X_Q^2`, and
 `D_Q=3 V_Q^2-E X_Q^4`. The following **physical**, unnormalized-source
-Binder certificates now hold:
+Binder certificates were obtained in this sixth batch:
 
 | Source support `Q` | Number of spins | Proved `D_Q/V_Q^2` lower bound |
 | --- | ---: | ---: |

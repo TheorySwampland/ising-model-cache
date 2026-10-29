@@ -7,6 +7,16 @@ complete current unit ENTRY were reread before this work. These are new
 author derivations and an exact algebraic/analytic certificate, not an
 independent review. No older checker or partition enumeration was run.
 
+**Eighth-batch continuation.**
+[disagreement-aggregation-gate.md](disagreement-aggregation-gate.md)
+executes the reduced gate on a homogeneous free 32-spin prism and
+pays its curvature budget throughout the rigorous coupling interval.
+[finite-volume-aggregation-transfer.md](finite-volume-aggregation-transfer.md)
+extends the convex multiplier range to \([0,6]\), supplies physical
+boundary-error and robust-threshold formulas, and strengthens the
+original finite Binder base. A uniform growing-source mixed gate
+and compatible boundary-variance control are still required.
+
 ## 1. What the new mechanism provides
 
 The connected-gain condition in
