@@ -1,5 +1,7 @@
 # Removing the conditional amplitude response from the bulk ledger
 
+**Tenth-batch continuation.** [low-color-transport.md](low-color-transport.md), LT9–LT23 and LT39–LT42, retains raw physical source observables and pays their complete conditional-kernel derivative using [calibration-variation.md](calibration-variation.md)'s weighted temperature variation. The kernel shape cost is \(O(T^2)+o_R(1)\), with leading scalar variance contribution \(T[12\beta_c(1/T)-3]/8\). LT24–LT31 also pay the integrated high-color score for raw physical sources. BR's endpoint equivalence below is retained; no color orthogonality is asserted for the nonlinear \(M_w^2\).
+
 **Ninth-batch continuation.** [sign-score-response.md](sign-score-response.md) controls the complete even score's color sectors of degree at least eight by \(C_p(\tau^2+\tau^3|\beta'|)/R\) at actual critical parameters, using a magnetic cluster-deletion theorem and a pointwise sign response bound. It gives exact color-zero/two/four formulas and the leading four-cluster star response. The orthogonality to variance is for raw linear sign or physical sources; it is not silently applied to the nonlinear \(M_w^2\) below. Path applications retain their actual diagram and variation integrals.
 
 Date: 2026-10-28 (America/Los_Angeles), eighth exploration batch.

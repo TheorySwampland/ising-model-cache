@@ -1,5 +1,7 @@
 # Conditional radii, bond response, and the cluster coefficient
 
+**Tenth-batch continuation.** [bond-observable-response.md](bond-observable-response.md), BD1–BD47, gives an exact reduction of every ordinary-Ising FK degree mark to one nonlinear channel. Six independent degree combinations have explicit scalar limits under the actual squared-mass bias; the quadratic degree average remains. It also computes the full \(v^2\) bond polynomial in the coefficient below, with a complete \(O_\kappa(v^3)\) remainder, and identifies its precise NC nonlinear response without substituting the Ising conditional law at fixed quartic hardness. The exact Ward correction in BD38–BD47 gives a complete actual-quartic representative whose only explicit second-order geometric mark is the squared degree. Its all-moment physical replacement is paid at fixed hardness, while its complete higher-order remainder and concentration question remain.
+
 **Date:** 2026-10-29, UTC. Ninth exploration batch. **Status:** author derivation,
 not independently reviewed or formally certified. The complete
 [ENTRY.md](../ENTRY.md) and the latest unit handoff were read on

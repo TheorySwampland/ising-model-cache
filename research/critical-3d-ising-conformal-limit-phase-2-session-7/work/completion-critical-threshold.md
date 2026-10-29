@@ -1,5 +1,7 @@
 # A one-sided infinite critical threshold for positive completions
 
+**Tenth-batch continuation.** [completion-subcritical-stability.md](completion-subcritical-stability.md), CS1–CS55, pays the missing lower bound: \(\beta_c^{[N]}(g)\to\beta_c(g)\) for every fixed \(g>0\), uniformly on compact positive hardness intervals. It also proves subcritical susceptibility and \(\ell^1\) two-point-kernel convergence. The mechanism transfers the actual quartic mixed-field covariance bound on every allowed completion block boundary, then uses overlapping-block contraction; it assumes no quadrature GHS or DSS property. CS40–CS55 additionally prove local convergence at the completions' own infinite critical points and a qualitative all-real-mesh full-field diagonal with all mixed Schwartz moments. The one-sided theorem and finite upper witnesses below remain inputs.
+
 Date: 2026-10-29, UTC. Ninth exploration batch.
 Starting revision: `acebc241cb3cc1fc21336081b420549786dfc6c3`.
 Status: author derivations using the explicitly scoped published inputs

@@ -1,523 +1,581 @@
 # Research status — Phase 2, session 7
 
-Updated: 2026-10-29, UTC. Ninth exploration batch.
-The complete [ENTRY.md](../ENTRY.md) was reread on resumption,
-including its remote copy, and main was refreshed. The original
-nearest-neighbor model, critical free-state prescription, all-real-mesh
-quantifiers, Schwartz tests and fixed pure-power target are unchanged.
+Updated: 2026-10-29, UTC. Tenth exploration batch.
+The complete [ENTRY.md](../ENTRY.md), including its remote copy, was
+reread on resumption. The original nearest-neighbor Ising model,
+critical free-state prescription, all-real-mesh quantifiers, Schwartz
+tests, and fixed pure-power target are unchanged.
 
 **The full non-Gaussian conformal-limit proposition remains open and
 has not been refuted.** This batch adds four manuscripts:
 
-- A complete physical-field representative with a bounded,
-  exponentially bond-local coefficient of width \(O(g^{-2})\),
-  after paying conditional radial noise and an exact degree response.
-- A decaying bound for the complete even score's color sectors of
-  degree at least eight, with the remaining low-color response explicit.
-- Physical completion transport at the sharper susceptibility-entropy
-  window, including fixed hardness and improved shrinking-source
-  pressure calibrations.
-- A genuine one-sided theorem for the completions' own infinite
-  susceptibility thresholds, at every fixed \(g>0\).
+- Positive quadrature completions converge to the correct **own
+  critical temperature**, at every fixed hardness, with subcritical
+  susceptibility and summable two-point convergence.
+- The actual finite calibration curves can be selected uniformly
+  along softness, with the weighted temperature variation needed
+  for complete response estimates.
+- The integrated complete color-at-least-eight response is now paid;
+  the conditional physical kernel and the remaining low colors
+  have explicit response formulas.
+- Six independent ordinary-Ising FK degree marks have explicit
+  scalar limits under the actual squared-source-mass bias; all
+  remaining degree marks reduce to one quadratic statistic.
+
+The critical-completion note also proves local convergence at the
+completions' own critical points and a qualitative, sufficiently
+large-order diagonal comparison of their infinite physical fields.
+This is distinct from the earlier explicit logarithmic-alphabet
+comparison of finite calibrated boxes.
 
 These are author derivations with identified inherited and published
-inputs, not independent review, formal certification or priority claims.
-The inherited Phase-1 reflected-current input retains its previously
+inputs, not independent review, formal certification or priority
+claims. The inherited Phase-1 reflected-current input retains its
 recorded status. Unchanged proofs were not re-audited.
 
 The preceding unit commit is
-[03e10567](https://github.com/ACACIA0047/ising-model-cache/commit/03e10567ccb588b53f9ae0b194d86b0ae994b16a).
-Its eighth-batch handoff and proofs remain available there. Earlier
+[d6015542](https://github.com/ACACIA0047/ising-model-cache/commit/d601554297f34444d3c2b0f9488324681412e501).
+Its ninth-batch handoff and proofs remain available there. Earlier
 unit commits include
-[dfdf11df](https://github.com/ACACIA0047/ising-model-cache/commit/dfdf11dfcdcd4cdb95b8234ee7bff6d70e52a0fc),
-[d9dd2eee](https://github.com/ACACIA0047/ising-model-cache/commit/d9dd2eee910681a7718927fe10ebfd9f68554f35)
+[03e10567](https://github.com/ACACIA0047/ising-model-cache/commit/03e10567ccb588b53f9ae0b194d86b0ae994b16a),
+[dfdf11df](https://github.com/ACACIA0047/ising-model-cache/commit/dfdf11dfcdcd4cdb95b8234ee7bff6d70e52a0fc)
 and
-[f8102f0](https://github.com/ACACIA0047/ising-model-cache/commit/f8102f02981797fdbdfc5f18def78cb9b39d9a94).
+[d9dd2eee](https://github.com/ACACIA0047/ising-model-cache/commit/d9dd2eee910681a7718927fe10ebfd9f68554f35).
 
-## 1. The surviving cluster coefficient is now fully bond-local
+## 1. The completion's missing subcritical direction is closed
 
 The new
-[cluster-coefficient-response.md](../work/cluster-coefficient-response.md)
-(CC1–CC49) works in the actual quartic/FK joint law. Let
-\(v=(8g)^{-1}\), \(W_C=\sum_{x\in C}w_x\), \(V_w=ES_w^2\),
-and bias the geometry and a selected cluster by \(W_C^2/V_w\).
+[completion-subcritical-stability.md](../work/completion-subcritical-stability.md)
+(CS) keeps exactly the positive radial Gaussian quadrature and its
+symmetrized physical prior. Its interaction is the original physical
+nearest-neighbor \(\beta\phi_x\phi_y\), with every edge counted once.
 
-### Conditional radii at every bond record
-
-For an open edge the radial factor is \(2\sinh(\beta r_xr_y)\);
-for a closed edge it is \(e^{-\beta r_xr_y}\). Factoring each edge
-at radius one cancels its one-variable singularities at zero. The
-mixed logarithmic derivatives are globally bounded in absolute value
-by \(\beta\). The remaining edge factor is controlled by
-\(C|r_x-1||r_y-1|e^{C|r_x-1||r_y-1|}\).
-
-The one-site wells, a signed single-edge cancellation, and the
-inherited rooted expansion give a complete \(O(v^2)\) source
-remainder, uniformly over all bond records. Consequently, on the
-cubic lattice,
+For every fixed \(g>0\) and \(\beta<\beta_c(g)\),
 \[
- \rho_x(\omega):=E[r_x\mid\omega]
- =1+v\left[\beta(1+\coth\beta)k_x(\omega)
-                   -6\beta-\tfrac32\right]+O_\kappa(v^2),
- \tag{S9.1}
+ \chi_{g,N}(\beta)\longrightarrow\chi_g(\beta),\qquad
+ \sum_x|G_{g,N,\beta}(0,x)-G_{g,\beta}(0,x)|\longrightarrow0.
+ \tag{S10.1}
 \]
-where \(k_x\) is the local open degree. The full remainder is bounded
-in an exponential bond-oscillation norm. The conditional covariance
-satisfies
+Together with CT's retained finite supercritical witnesses, this gives
 \[
- \sup_{\omega,x}\sum_y
-   |\operatorname{Cov}(r_x,r_y\mid\omega)-v\delta_{xy}|
-       \le Cv^2.
- \tag{S9.2}
+ \boxed{\ \beta_c^{[N]}(g)\longrightarrow\beta_c(g)
+                         \quad\text{for every }g>0.\ }
+ \tag{S10.2}
 \]
-The corresponding fixed conditional moments are bounded by
-\(C_p\sqrt v\,\|b\|_2\). No quenched FKG or global convexity at
-arbitrary unbounded radius boundary data is asserted.
+The threshold is the completion's own infinite free-state physical
+susceptibility threshold. The actual quartic critical curve is
+continuous on \((0,\infty)\), and S10.2 is uniform on each compact
+positive hardness interval. No convergence rate near criticality
+or over an unbounded hardness range is inferred.
 
-For the selected cluster,
+### The finite block mechanism
+
+The continuous quartic reference satisfies mixed-field covariance
+domination:
 \[
- R_{C,w}=\frac{\sum_Cw_xr_x}{W_C},\qquad
- A_{C,w}=\frac{\sum_Cw_x\rho_x(\omega)}{W_C},
+ 0\le \operatorname{Cov}^{h}_{g,S,\beta}(\phi_x,\phi_y)
+       \le G^0_{g,S,\beta}(x,y)\qquad(h\in\mathbb R^S).
+ \tag{S10.3}
 \]
-the exact physical/sign regression determinant decomposes as
+The new primary input is the DSS potential formulation in
+Abdelghani–Bauerschmidt–Bodineau–Dagallier,
+[arXiv:2609.08980v1, Theorem 1.1](https://arxiv.org/html/2609.08980v1).
+CS checks the double-well assumptions explicitly by taking
+\(A=aI-\beta\operatorname{Adj}>0\) and subtracting \(a\phi^2/2\)
+from the one-site potential; its third derivative is still
+\(24g\phi\ge0\) on the positive half-line. DSS is applied only to
+this reference, not to the completion.
+
+An elementary polynomial argument gives
 \[
- \operatorname{Var}_{\mathbb Q_w}(R_{C,w})
- =\frac{v+O(v^2)}{\chi_w}
-       +\operatorname{Var}_{\mathbb Q_w}(A_{C,w}),
- \qquad \chi_w=V_w/\|w\|_2^2.
- \tag{S9.3}
+ M_{g,N}:=\max_j r_{j,N}
+          \le C_g[N\log(N+1)]^{1/4}.
+ \tag{S10.4}
 \]
-The conditional radial average really concentrates under the biased
-law. Its effective weighted size obeys
-\(E_{\mathbb Q_w}n_{\rm eff}^{-1}=\chi_w^{-1}\).
-The uniform conditional bounds justify the random cluster-dependent
-weights; an annealed deterministic-weight covariance bound alone
-would not justify that substitution.
+This bounds every physical boundary field of a completion block by
+\(6BM_{g,N}+1\), including a small probing field. On any fixed block,
+the complete integrand at complex dilation \(\lambda\) has
+moment-matched coefficients through order \(2N-1\).
+The circle \(|\lambda|=N^{1/4}\), together with the uniform prior
+\(e^{c\phi^4}\) bound, gives covariance error
+\[
+ \delta_N\le C e^{CN}N^{-N/2+1/2}
+ \tag{S10.5}
+\]
+uniformly over **all allowed boundary records**. Jensen gives a
+partition denominator at least one, and the growing mean factors
+in normalized covariances are paid explicitly.
 
-### An exact degree response removes the first geometric fluctuation
+Let
+\[
+ K_\ell(g,\beta)=\max_{u\in B_\ell}
+       \sum_{x\in B_\ell}G^0_{g,B_\ell,\beta}(x,u).
+\]
+Overlapping blocks of side \(\ell\), updated at rate \(\ell^{-3}\),
+erase every coordinate discrepancy at rate one. A discrepancy enters
+at most \(6\ell^2\) neighboring block faces. The transferred
+covariance bound therefore gives contraction margin
+\[
+ \kappa_{\ell,N}
+  =1-\frac{6\beta(K_\ell+\ell^3\delta_N)}{\ell}.
+\]
+Whenever it is positive,
+\[
+ \chi_{g,N}(\beta)
+ \le\frac{K_\ell+\ell^3\delta_N}{\kappa_{\ell,N}}.
+ \tag{S10.6}
+\]
+Clipped blocks at an arbitrary ambient free boundary are included.
+A stationary one-site-field perturbation turns the finite-state
+Wasserstein contraction into this uniform susceptibility bound.
 
-Given the physical spins, FK bonds are independent Bernoulli variables
-with opening probabilities
-\(p_{xy}(r)=1-e^{-2\beta r_xr_y}\) on equal-sign edges. Their centered
-degree source has \(L^p\) norm at most \(C\sqrt p\,\|w\|_2\).
-Conditioning this identity onto bonds and signs retains this contact
-bound and replaces \(p_{xy}\) by its exact conditional mean
-\(\bar p_{xy}(\omega)\).
+Every subcritical quartic reference admits such a block because
+\(K_\ell\le\chi_g(\beta)<\infty\). First fix the block, then take
+\(N\to\infty\), and finally let the block grow. GKS and fixed-graph
+convergence provide the opposite susceptibility inequality.
+This proves S10.1 and excludes the persistent negative threshold
+shift left in CT30. No completion GHS, DSS, Lee–Yang or
+Griffiths–Simon representation is assumed.
 
-With \(p=1-e^{-2\beta}\) and \(b_\beta=2\beta/p\), define
+### Local critical states and infinite own-critical field diagonals
+
+The same positive-prior exponential bound gives conditional tails
+uniform in \(N\). At a boundary field \(h\),
+\[
+ E_h|\phi|^p\le C_p(1+|h|^{p/3}).
+\]
+On a finite graph, the maximum one-site moment consequently satisfies
+\(M_p\le C_p(1+M_p^{1/3})\). This pays uniform local moments in
+arbitrary free ambient volumes and in \(N\), for bounded couplings.
+
+At \(\beta_N=\beta_c^{[N]}(g)\to\beta_c(g)\), local subsequential
+limits therefore exist. Fixed-block specification convergence,
+first on bounded boundary records and then with the paid boundary
+tails, identifies them as tempered quartic Gibbs states.
+Actual critical uniqueness identifies the limit. Thus the infinite
+free completion laws converge locally, with every local polynomial
+moment, at their own critical points.
+
+CS then selects a sufficiently large order \(N_n\), without an
+effective growth bound, using a finite-box Wasserstein coupling at
+each integer scale \(n\). Translation invariance and matched cube
+moments supply the same \(\mathcal P(f)\) source envelope as before.
+The resulting infinite own-critical completion fields and the
+critical quartic field have matching possible full
+\(\mathcal S'\) limits and all mixed Schwartz moments at the common
+quartic positive-bump variance normalization, on all real meshes.
+This is a qualitative diagonal theorem, not a claim that the earlier
+\(O(\log(1/a))\) order works at own criticality.
+
+## 2. Critical calibration is uniform in softness
+
+The new
+[calibration-variation.md](../work/calibration-variation.md)
+(CV1–CV41) works with the **actual HF finite roots**, rather than
+interpolating a new temperature function.
+
+The exact substitution \(\phi=\tau^{1/4}\psi\), \(\tau=1/g\), gives
+canonical coupling \(K=\beta\sqrt\tau\) and quadratic parameter
+\(t=2/\sqrt\tau\). For a positive-source physical variance,
+\[
+ \partial_\tau V
+  =\frac{V+\beta\partial_\beta V}{2\tau}
+      -\tau^{-2}\operatorname{Cov}(X_w^2,\sum_x\phi_x^2)
+  \le\frac{V+\beta\partial_\beta V}{2\tau}.
+ \tag{S10.7}
+\]
+GKS pays the sign of the last covariance.
+
+At a sufficiently large calibration source, TC gives
+\(\partial_\beta V\ge cV\) uniformly along every root. The prescribed
+HF target has a uniformly bounded logarithmic derivative. Hence
+\[
+ \beta'_{N,H}(\tau)\ge-C/\tau,\qquad
+ \int_0^s\tau^a|\beta'_{N,H}(\tau)|\,d\tau\le C_a s^a
+                     \quad(a>0).
+ \tag{S10.8}
+\]
+In particular the complete score factor
+\(\tau^2+\tau^3|\beta'|\) has integral \(O(s^3)\).
+This does not bound the unweighted variation at zero.
+
+For the true critical curve \(b(\tau)=\beta_c(1/\tau)\),
+\[
+ \sqrt\tau\,b(\tau)\quad\text{is nondecreasing}.
+ \tag{S10.9}
+\]
+CV proves continuity on the compact hardening interval by a fixed
+subcritical Simon–Lieb witness and a fixed ordered variance witness
+above the uniform infrared upper bound. The known \(O(\tau)\)
+hardening shift pays continuity at the Ising endpoint. CS's separate
+argument extends continuity to every positive hardness.
+
+Since \(\beta_{N,H}+C\log\tau\) is nondecreasing, a finite grid and
+the continuous limiting curve upgrade HF37 to
+\[
+ \lim_{N\to\infty}\limsup_{H\to\infty}
+   \sup_{\tau\in[0,T]}|\beta_{N,H}(\tau)-b(\tau)|=0.
+ \tag{S10.10}
+\]
+The ambient-first eventual quantifiers are retained. Observation
+graphs and desired accuracies may be fixed first; then sufficiently
+large separate calibration boxes put every finite continuous
+observation quantity in its required critical tube at every softness.
+There is no quantitative upper bound on those calibration radii.
+
+The true curve is locally of bounded variation away from zero.
+Its weighted derivative measure is well defined, and the selected
+finite derivative measures converge weakly to it:
+\[
+ \tau^a\beta'_j(\tau)\,d\tau\ \Longrightarrow\ \tau^a\,db(\tau),
+             \qquad a>0.
+ \tag{S10.11}
+\]
+Absolute continuity and pointwise convergence of the slopes are not
+proved. A possible singular continuous part is retained throughout.
+
+### Uniform susceptibility and moving-hardness pressure roots
+
+Fixed-box critical correlation sums are continuous in softness,
+increase with the box, and diverge pointwise at every softness,
+including zero. Compactness makes this divergence uniform.
+Fixed-subbox GKS then proves
+\[
+ \inf_{\tau\in[0,T]}\chi_{{\rm eff},R}(\tau)\to\infty
+ \tag{S10.12}
+\]
+for the broad critical sources, and for suitably selected finite
+calibration curves. No rate or anomalous exponent is obtained.
+
+The same compactness and fixed-box tiling give the uniform
+shrinking-source statement
+\[
+ \inf_{\tau\in[0,T]}
+   F_L(b(\tau),\tau,h_L)/h_L^2\longrightarrow\infty
+                     \qquad(h_L>0,\ h_L\to0).
+ \tag{S10.13}
+\]
+Thus CK's fixed-hardness restriction is removed. For arbitrary
+\(g_L\ge g_0>A\), take
+\[
+ h_L=L^{-1/2},\qquad
+ N_L=\max\left\{1,
+   \left\lceil\frac{(5/2+\zeta)\log L}{\log(g_L/A)}\right\rceil
+       \right\}.
+ \tag{S10.14}
+\]
+The actual completion pressure roots satisfy
+\[
+ |\widehat\beta_L-\beta_c(g_L)|\le CL^{-2-\zeta},
+\]
+and the complete normalized degree-\(p\) physical moment errors are
+\(O(L^{-\zeta}(1+\log L)^{p/2})\), uniformly in the moving hardness.
+Any outer box with \(L(a)/a^{-1}\to\infty\) then pays the actual
+boundary and yields the full-field comparison. These explicit
+finite pressure roots and CS's qualitative own-critical infinite
+models are separate constructions.
+
+## 3. The integrated high-color response is now paid
+
+The new
+[low-color-transport.md](../work/low-color-transport.md)
+(LT1–LT42) uses the complete sign action and raw linear physical or
+sign sources. CV's variation and uniform selection close SS53's
+former path obligation:
+\[
+ \int_0^T|\mathcal B_F(A_\tau^{[\ge8]})|\,d\tau
+ +\int_{(0,T]}|\mathcal B_F(A_\beta^{[\ge8]})|\,|db|
+                \le C_{p,f}T^3/R .
+ \tag{S10.15}
+\]
+The same estimate holds on the selected smooth finite HF curves,
+with their exact observation laws. All fixed mixed moments and
+compact entire-source sets are covered.
+
+A quantitative tube is available. The actual quartic Lebowitz
+inequality gives \(G'\le G\operatorname{Adj}G\). Its positive
+resolvent controls every \(\ell^q\) source-covariance norm when
+\(|\beta-b(\tau)|L_R^2\) is small. This preserves SS's eighth
+diagram \(O(R^{-1})\), captured variances and source gradients.
+Uniform finite calibration selection pays such a tube after the
+observation graph has been specified.
+
+### The full conditional physical kernel stays in the formula
+
+A raw physical observable has both a sign-score covariance and a
+conditional-kernel derivative. LT retains both. Source-dependent
+complex-softness bounds give conditional Hessian norms
+\(O(\tau)\), softness derivatives \(O(1)\), and coupling derivatives
+\(O(\tau)\), with all supports and cumulants included.
+
+The exact mean derivatives have the leading decompositions
+\[
+ \partial_\tau m-\frac{12\beta-3}{16}m
+         =-\frac\beta8\mathcal Ls+O_\kappa(\tau),\qquad
+ \partial_\beta m-\frac{3\tau}{4}m
+         =-\frac\tau8\mathcal Ls+O_\kappa(\tau^2).
+ \tag{S10.16}
+\]
+The interaction contribution missing from a quantile-only velocity
+is included. The complete physical kernel's integrated shape cost is
+\[
+ C_p\{T^2+T(R^{-2}+\underline\chi_R^{-1})\}.
+ \tag{S10.17}
+\]
+Its scalar log-variance contribution is
+\[
+ \frac{T[12b(T)-3]}8
+       +O\{T^2+T(R^{-2}+\underline\chi_R^{-1})\}.
+ \tag{S10.18}
+\]
+At fixed \(T>0\), the \(O(T^2)\) term does not vanish with the mesh.
+The full kernel remains in the exact response identity.
+
+### The leading four-star has a true critical-path sign
+
+The complete second-order four-spin star coefficient is
+\[
+ c(\tau)=\frac3{64}\tau^2b(\tau)^3
+        =\frac3{64}\sqrt\tau[\sqrt\tau\,b(\tau)]^3 .
+ \tag{S10.19}
+\]
+It is nondecreasing by S10.9. If \(\mathcal F_R^\ell\ge0\) is SS's
+four-cluster source-mass product, the leading normalized fourth
+response is
+\[
+              -24\int\mathcal F_R^\ell\,dc\le0 .
+ \tag{S10.20}
+\]
+This retains a possible singular continuous critical-temperature
+variation. The complete remainder costs
+\(\int\mathfrak D_4\,d\mu_T\), with
+\(d\mu_T=\tau^2d\tau+\tau^3|db|\); it is not bounded by the leading
+four-cluster quantity and need not vanish.
+
+Color zero and two may compensate this component. Color six still
+needs a further premise, such as
+\(\chi(R,\tau)/R^2\to0\) for \(\mu_T\)-almost every softness.
+A merely Lebesgue-almost-everywhere premise would not handle a
+singular part of \(db\). The scalar amplitude remains a color-zero/two
+response after the displayed kernel contribution.
+
+SS's quadratic orthogonality is used only for raw linear-source
+squares. It is not assigned to BR's nonlinear \(M_w^2\).
+LT40 and LT42 give the exact remaining shape and amplitude ledgers;
+their low-color terms are not presumed absolutely integrable
+separately at the hard endpoint.
+
+## 4. Six degree marks scalarize; one quadratic channel remains
+
+The new
+[bond-observable-response.md](../work/bond-observable-response.md)
+(BD1–BD47) first works in the ordinary nearest-neighbor Ising law
+with its actual Edwards–Sokal bonds.
+
+For any bounded \(f:\{0,\ldots,6\}\to\mathbb R\), set
+\(F_{f,w}=\sum_xw_xs_xf(k_x)\), where \(k_x\) is the open degree.
+Conditional bond independence and bipartite conditional spin
+independence give two source contact fields of \(L^p\) norm
+\(C\sqrt p\,\|f\|_\infty\|w\|_2\). An exact three-value calculation
+then gives
+\[
+ F_{f,w}=z_f S_w+c_fR_w-a_fS_{\mathcal Lw}
+                  +\text{the two contact fields}.
+ \tag{S10.21}
+\]
+Here \(R_x=\operatorname{sign}(N_x)\mathbf1_{\{|N_x|=2,6\}}\)
+is exactly NC's nonlinear neighbor record. Every coefficient is
+explicit in BD10. This identity has no hardening expansion or
+unbounded remainder.
+
+For the degree square,
+\[
+ c_{k^2}=\frac{p^2\rho_\beta}{4}>0,\qquad p=1-e^{-2\beta}.
+ \tag{S10.22}
+\]
+Subtracting its identity removes \(R\) from every other degree
+mark. Under the actual cluster bias \(W_C^2/V_w\),
+\[
+ \|K_f-\zeta_f-\lambda_fK_{k^2}\|_2
+ \le C_f\left[
+    \chi_w^{-1/2}
+      +\sqrt{E S_{\mathcal Lw}^2/V_w}\right].
+ \tag{S10.23}
+\]
+The right side vanishes for a critical broad source. The covariance
+matrix of any finite family of degree marks therefore has at most
+one surviving channel.
+
+The nonzero functional \(f\mapsto c_f\) has a six-dimensional kernel.
+Besides \(1\) and \(k\), four explicit nonlinear combinations of
+\(\binom{k}{j}\), \(j=3,\ldots,6\), belong to it. Their biased
+empirical means converge to known constants, with all fixed source
+moment and full weighted-field replacements. The remaining quadratic
+degree average has neither proved concentration nor a proved common
+source-independent limiting mean.
+
+### The next quartic coefficient locates the same obstruction
+
+In the actual quartic/FK law, BD27–BD31 extend CC's complete
+fixed-bond mean and corrected coefficient:
 \[
  \widehat\rho_x
-  =\rho_x+v b_\beta
-          \left[\sum_{y\sim x}\bar p_{xy}-k_x\right]
-  =z_{g,\beta}+q_x^{\rm geom},
- \quad
- z_{g,\beta}=1+v(6\beta-\tfrac32),
- \quad
- \|q^{\rm geom}\|_{\rm bond,\kappa}\le C_\kappa v^2.
- \tag{S9.4}
+  =1+v(6\beta-\tfrac32)
+       +v^2 Q_x+q_x^{(3)},\qquad
+ \|q^{(3)}\|_{{\rm bond},\kappa}\le Cv^3,\qquad v=(8g)^{-1},
+ \tag{S10.24}
 \]
-Every higher hardening order is retained in the exact definitions.
-For a smooth source at scale \(R\), CC42–CC43 give
+where
 \[
- \frac{\|X_{w_R}-(\widehat\rho s)_{w_R}\|_p}{\sqrt{V_{w_R}}}
- \le C_{g,p,f}\left[
-   \sqrt{v/\chi_R}+v/\sqrt{\chi_R}
-        +vR^{-2}+v^2R^{-1}\right]\longrightarrow0.
- \tag{S9.5}
+ Q_x=C_0+C_1k_x+C_2k_x^2+C_A(Ak)_x+C_O(A_\omega k)_x
 \]
-This holds at fixed sufficiently large \(g\), for all fixed source
-moments and the full weighted Schwartz field at a common positive
-bump normalization. There is no fixed \(O(g^{-3})\) truncation floor.
+has fully displayed coefficients. A signed two-edge cancellation,
+not the old absolute polymer bound alone, pays the next order.
 
-For constant radii, the degree mechanism is exactly solvable:
-the squared-mass-biased cluster degree concentrates at \(6p\), with
-its exact variance equal to a Bernoulli contact divided by \(V_w\)
-plus a second-source-gradient variance. The quartic correction keeps
-the random opening intensities.
-
-The complete coefficient in S9.4 is still configuration dependent.
-Its \(O(g^{-2})\) interval does not shrink as the mesh tends to zero
-at fixed \(g\). The common scalar remains unproved, consistently
-with NC's strictly nonzero second-order magnetic correction.
-
-### The nonselected-cluster locality cost is paid
-
-For NG's earlier bounded incidence mark \(h_x\in[0,3]\), retain
-the selected-cluster membership labels in a finite ball and compute
-all other cluster connections only inside radius \(\ell\).
-Conditioning on the selected cluster leaves NG's exact suppressed
-free complement: the \(W_C^2\) bias is constant under that conditioning.
-Its domination by the unweighted free law gives
+Its **ordinary-Ising** response is
 \[
- E_{\mathbb Q_w}|H_{C,w}-H_{C,w}^{(\ell)}|^2
-       \le C\theta_g(\ell-2)\longrightarrow0,
- \tag{S9.6}
+                 z_Q S_w-\tfrac32\beta^2\rho_\beta R_w
 \]
-where \(\theta_g\) is the actual critical FK one-arm probability.
-There is no source-size factor. The known absence of an infinite
-cluster pays the limit, without a rate. Selected-cluster membership
-labels remain; they are not claimed to be locally determined.
+up to the paid contact and gradient terms, exactly agreeing with NC.
+The actual fixed-\(g\) consistency statement has an \(O(v)\)
+normalized limsup after division by \(v^2\). The constant-radius
+conditional identities are not substituted in the quartic law.
+CC's exact complete representative retains \(q^{(3)}\), whose
+fixed-\(g\) norm is not a vanishing mesh error.
 
-## 2. A genuine part of the complete bulk response now decays
+### A complete actual-quartic representative isolates the degree square
 
-The new
-[sign-score-response.md](../work/sign-score-response.md)
-(SS1–SS53) retains the full sign action and decomposes an even insertion
-into actual cluster-color sectors.
-
-The zero-field cluster-deletion argument extends to nonnegative
-physical and sign fields, retaining every \(2\cosh H_C\) factor.
-For marked vertices in distinct physical clusters, the probability
-that all those clusters connect to the ghost is bounded by the
-product of the one-point ghost probabilities. Distinctness itself
-is not treated as an increasing event.
-
-Conditional physical FKG and a positive own-sign jump compare an
-actual sign field to a physical field. Actual physical GHS then yields
+The concurrent session-8 conditional Ward constraints motivate one
+further exact combination. Put
+\(\rho_j(\omega)=E[r_0^j\mid\omega]\),
+\(b_\beta=2\beta/p\), \(h_\beta=e^{-2\beta}b_\beta^2\), and
 \[
- E_{\nu^{\rm sign,t}}s_x
-     \le C\sum_yG^s(x,y)t_y
- \tag{S9.7}
+ D_1=b_\beta(24\beta+\tfrac{15}{2})+\tfrac32h_\beta,\qquad
+ q^{[2]}_x=(\tfrac32+6\beta v)\rho_{1,x}
+               -\tfrac12\rho_{3,x}
+               +v^2D_1(I_x-k_x).
+ \tag{S10.25}
 \]
-on the fixed nonnegative source domain. This is a pointwise sign
-response bound, without a sign-GHS assumption.
-
-For either raw sign or raw physical sources, put
+The Ward-score contact, conditional radial noise and the degree
+balance pay replacement of the **entire physical field** by
+\(s_xq^{[2]}_x\) at fixed hardness, for every fixed source moment.
+The exact mark retains every hardening order and has expansion
 \[
- a_x=(Gw)(x)/\sqrt V,\qquad
- \mathfrak D_q(w)=\sum_xa_x^q.
+ q^{[2]}_x
+  =1+v(6\beta-\tfrac32)
+        +v^2\{Z-\tfrac32b_\beta^2k_x^2\}
+        +O_{{\rm bond},\kappa}(v^3),\qquad
+ Z=162\beta^2+36\beta-\tfrac{87}{8}+\frac{36\beta^2}{p}.
+ \tag{S10.26}
 \]
-The resulting local insertion estimate sums over every generated
-interaction with its full support norm. At an actual critical
-parameter and a broad source of scale \(R\),
-\[
- \mathfrak D_q(w_R)
- \le C_qR^3\left(\frac{\chi(R)}{R^3}\right)^{q/2},
- \qquad
- \mathfrak D_8(w_R)\le C/R.
- \tag{S9.8}
-\]
-The far-source contribution uses the sliding susceptibility bound;
-a bare \(1/r\) upper bound alone would lose the needed normalization.
+All other explicit second-order geometry has disappeared into paid
+contacts; every remaining higher order stays in the exact mark.
+The \(O(v^3)\) term still cannot be discarded at fixed hardness.
+This refines the actual-quartic concentration target to a complete
+mark whose leading geometric term is the same quadratic degree
+statistic isolated in the ordinary-Ising theorem.
 
-For a fixed normalized mixed degree \(p\), every even color sector
-of degree at least eight therefore has bulk insertion bound
-\[
- V^{-p/2}|E[F\mathcal A^{[\ge8]}]|
-       \le C_{p,f}R^{-1}\|\mathcal A\|_{\rm col}.
- \tag{S9.9}
-\]
-There is also an entire-source version on every fixed compact source
-set. Sectors of color degree at least four contribute exactly zero
-to the variance of a raw linear sign or physical source.
-
-The color-six bound is \(C(\chi(R)/R^2)^3\), with no unconditional
-decay. A separately assumed tight positive bump at the proposed
-exponent \(\Delta>1/2\) gives \(O(R^{3-6\Delta})\), which vanishes.
-The fourth-color bound does not vanish under that premise unless
-\(\Delta>3/4\), an assumption absent from the original problem.
-
-### The remaining fourth-shape response is explicit
-
-SS38–SS39 give exact color-zero, two and four formulas, including
-every scalar-variance normalization term. Color zero remains random
-through the geometry.
-
-The complete second-order sign action has pair terms plus exactly
-\[
- -3\beta^3(\tau/8)^2
-       \sum_x\sum_{\{a,b,c\}\subset N(x)}s_xs_as_bs_c,
- \qquad \tau=1/g.
- \tag{S9.10}
-\]
-Thus its four-color score is a star supported on four distinct
-clusters. Its normalized fourth-moment insertion is
-\[
- -24\left(\frac{3\beta^3\tau}{32}
-          +\frac{9\beta^2\beta'\tau^2}{64}\right)\mathcal F_w
- +O\!\left((\tau^2+\tau^3|\beta'|)\mathfrak D_4(w)\right),
- \tag{S9.11}
-\]
-where \(\mathcal F_w\ge0\) is the explicitly defined weighted product
-of the four cluster source masses. This identifies one component's
-sign, not the sign of the total response: color-zero/two terms can
-compensate it, and no macroscopic lower bound on \(\mathcal F_w\)
-has been supplied.
-
-BR's complete derivative remainder also improves S9.9's coefficient
-for the actual score to \(\tau^2+\tau^3|\beta'|\).
-An integrated application still requires the actual finite diagram
-and variation budget
-\[
- \int(\tau^2+\tau^3|\beta'|)\mathfrak D_{8,\tau}(w_R)\,d\tau\to0.
- \tag{S9.12}
-\]
-Qualitative critical selection does not supply this estimate.
-Moreover BR's nonlinear \(M_w^2\) is not a raw linear-source square;
-the new orthogonality statement is not silently substituted there.
-
-## 3. Physical completions now use the susceptibility-entropy window
-
-The new
-[conditional-completion-transport.md](../work/conditional-completion-transport.md)
-(CK1–CK37) keeps the exact positive quadrature with
-\(\epsilon=(A/g)^N\). The key source identity is
-\[
- \log f_Q(s,h)-\log f_g(s,h)
-  =\Delta(s,h)-\Delta(s,0)
-  =\sum_xh_xd_x(s)+O(\epsilon\|h\|_2^2).
- \tag{S9.13}
-\]
-The full conditional-mean difference \(d_x\) has exponentially
-summable sign oscillations of size \(O(\epsilon)\). QT's convex
-comparison and PC's Gaussian envelopes control it in both sign laws.
-This pays the entire conditional-kernel difference at order
-\(\epsilon\), retaining every cumulant. The source-independent
-extensive action term cancels.
-
-Let \(\eta\) be the finite sign-law total variation; PC/UQ give
-\(\eta\le C\epsilon\sqrt{V_{g,D}(\mathbf1)}\).
-CK18–CK20 then prove physical characteristic error
-\(C_t(\epsilon+\eta)\), compact analytic source error
-\(C_T(\epsilon+\sqrt\eta)\), and degree-\(p\) moment error
-\[
- C_p[\epsilon+\eta\{1+\log(1/\eta)\}^{p/2}].
- \tag{S9.14}
-\]
-No physical total-variation or completion GHS statement is used.
-
-At \(n=\lceil a^{-1}\rceil\), the intrinsic full-field parameter is
-\[
- e_a=(A/g(a))^{N(a)}
-          n^{3/2}\sqrt{\chi_{g(a)}(n)}\to0,\qquad
- L(a)=\lceil n e_a^{-1/3}\rceil.
- \tag{S9.15}
-\]
-The physical completion in that fresh free box, at the actual
-quartic critical coupling and extended by zero, matches the infinite
-critical quartic physical field at its common bump variance.
-Both families are tight, have the same possible full
-\(\mathcal S'\) limits, and all mixed Schwartz-moment differences
-vanish. Compact characteristic errors are \(O(e_a^{1/6})\).
-
-The uniform upper bound \(\chi_g(n)\le Cn^2\) gives the explicit
-sufficient window
-\[
- n^{5/2}(A/g(a))^{N(a)}\to0,\qquad
- N(a)=\max\left\{1,
- \left\lceil\frac{(5/2+\zeta)\log n}{\log(g(a)/A)}\right\rceil\right\}.
- \tag{S9.16}
-\]
-Fixed \(g\) is allowed. The physical alphabet is \(O_g(\log(1/a))\),
-with the coefficient reduced from UQ's physical \(3+\zeta\).
-This neither constructs an infrared law nor proves fixed-alphabet
-universality.
-
-### A smaller alphabet also pays a shrinking pressure source
-
-At fixed \(g\), fixed-subbox tiling and physical GKS prove
-\[
- F_L(\beta_c(g),h_L)/h_L^2\to\infty
-          \quad\text{for every }h_L>0,\ h_L\to0.
- \tag{S9.17}
-\]
-First choose a fixed subbox with large averaged susceptibility, then
-use its fixed-volume Taylor coefficient and tile the growing box.
-No uncontrolled Taylor remainder on the growing volume is used.
-
-Take \(h_L=L^{-1/2}\) and
-\(N_L=\lceil(5/2+\zeta)\log L/\log(g/A)\rceil\).
-TC's actual thermal lower response gives the unique finite pressure
-root in the prescribed interval, with
-\[
- |\widehat\beta_L-\beta_c(g)|\le C_gL^{-2-\zeta}.
- \tag{S9.18}
-\]
-The complete physical comparison keeps both
-\(\epsilon_LL^{5/2}\) and
-\(\epsilon_LL^{2}/h_L\), so its fixed mixed moments have error
-\(O_{p,g}(L^{-\zeta}(1+\log L)^{p/2})\).
-Any outer scale \(L(a)/a^{-1}\to\infty\) then pays the actual quartic
-boundary and yields matching full fields. This improves the preceding
-vanishing-source alphabet coefficient \(9/2+\zeta\).
-At moving hardness the finite pressure criterion is still an explicit
-obligation. These finite roots are not identified with own infinite
-critical points.
-
-## 4. One side of the infinite critical-threshold limit is proved
-
-The new
-[completion-critical-threshold.md](../work/completion-critical-threshold.md)
-(CT1–CT30) proves
-\[
- \boxed{\limsup_{N\to\infty}\beta_c^{[N]}(g)\le\beta_c(g)
-                     \quad\text{for every fixed }g>0.}
- \tag{S9.19}
-\]
-The threshold on the left is the completion's own infinite free-state
-physical susceptibility threshold.
-
-The proof first treats any even compact scalar prior. Reflection
-positivity gives the torus Gaussian bound with constant \(1/\beta\)
-for \(\mathcal L=-\Delta\) having symbol
-\(2\sum_i(1-\cos k_i)\). The torus/free passage is paid separately:
-BLP's regular-temperature theorem identifies their two-point
-functions, finite free susceptibility removes the torus zero mode,
-and monotone finite-volume left continuity extends the bound to
-every \(\beta\le\beta_\chi\), including exceptional temperatures.
-
-Consequently the finite free physical certificate
-\[
- V_{\rho,D,\beta}(w)>
-       \beta^{-1}\langle w,\mathcal L^{-1}w\rangle,\quad w\ge0,
-       \quad\Longrightarrow\quad \beta_\chi(\rho)<\beta
- \tag{S9.20}
-\]
-holds without a compact-prior GHS or sharpness assumption.
-
-At every \(\beta>\beta_c(g)\), the actual ordered quartic free
-correlations have a positive constant lower bound. A large fixed
-source block therefore has variance of order \(L^6\), above the
-Gaussian \(O(L^5)\) bound. Choose a separate finite ambient box
-capturing a strict gap. For large \(g\), UQ's complete physical
-source comparison transfers that witness whenever
-\[
- N\ge\max\left\{1,
-  \left\lceil\frac{\log(C|D|/\eta)}{\log(g/A)}\right\rceil\right\},
- \tag{S9.21}
-\]
-where \(\eta>0\) is its explicitly specified relative margin.
-
-For arbitrary fixed \(g>0\), quadrature directly gives
-\(\sup_N Q_{g,N}e^{cr^4}\le\rho_ge^{cr^4}<\infty\) for \(0<c<g\).
-Moment matching, product weak convergence and this integrability
-give convergence of every fixed-graph physical moment. That transfers
-the same strict witness qualitatively and proves S9.19.
-
-At large hardness, the previous uniform \(O(g^{-2})\) comparison
-still gives only
-\[
- \beta_c(g)-Cg^{-2}
- \le\liminf_N\beta_c^{[N]}(g)
- \le\limsup_N\beta_c^{[N]}(g)
- \le\beta_c(g).
- \tag{S9.22}
-\]
-A persistent negative shift has not been excluded. The witness ambient
-capture scale has no quantitative bound in \(\beta-\beta_c(g)\);
-S9.21 is not an exponential infinite-threshold rate.
-
-## 5. Strong retained results and the original bridge
-
-The following earlier mechanisms remain available with their stated
-proof status and scope.
+## 5. Strong retained comparisons and the infrared interface
 
 | Record | Retained use |
 | --- | --- |
-| [bulk-response-quotient.md](../work/bulk-response-quotient.md) | All conditional amplitude cumulants in normalized moments and scalar variance ratios form endpoint corrections \(O(\tau_-/\chi_-+\tau_+/\chi_+)\). The full odd drift and genuine sign score remain. |
-| [susceptibility-adaptive-window.md](../work/susceptibility-adaptive-window.md) | Original-Ising or resolvent critical comparison with \(g^{-j}\min(\chi_{\rm ref},\chi_g)\), \(j=1,2\), and weighted full-field coupling. |
+| [cluster-coefficient-response.md](../work/cluster-coefficient-response.md) | Complete exponentially bond-local physical coefficient, uniform conditional radial noise, exact degree response, and selected-cluster radial concentration. |
+| [conditional-completion-transport.md](../work/conditional-completion-transport.md) | Explicit physical completion window \((A/g)^N n^{3/2}\sqrt{\chi_g(n)}\to0\), with sufficient \(n^{5/2}(A/g)^N\to0\). CV now pays moving-hardness pressure roots. |
+| [bulk-response-quotient.md](../work/bulk-response-quotient.md) | Every conditional amplitude cumulant is retained in the exact endpoint correction; full physical/mean differences are \(O(\tau/\chi)\) at the endpoints. |
+| [susceptibility-adaptive-window.md](../work/susceptibility-adaptive-window.md) | Original-Ising/resolvent critical comparison with \(g^{-j}\min(\chi_{\rm ref},\chi_g)\), \(j=1,2\), and full-field coupling. |
 | [homogeneous-hardening-window.md](../work/homogeneous-hardening-window.md) | Unconditional original-Ising window \(a^2g\to\infty\). |
-| [reflection-positive-pair-family.md](../work/reflection-positive-pair-family.md) | Exact Gaussian resolvent reference, \(O(g^{-2})\) critical matching and \(ag\to\infty\) full-field bridge. |
-| [quartic-boundary-capture.md](../work/quartic-boundary-capture.md) | Uniform actual-critical free-box variance, moment and physical Hilbert coupling. |
-| [nonlinear-observable-correctors.md](../work/nonlinear-observable-correctors.md) | Explicit nonzero second-order magnetic correction; higher spin degree cannot simply be dropped. |
-| [nonlinear-projection-geometry.md](../work/nonlinear-projection-geometry.md) | Paid higher odd color sectors and exact one-cluster regression determinant, now refined by CC. |
-| [fixed-profile-field-limit.md](../work/fixed-profile-field-limit.md) | Law-only transfer, retained symmetries/clustering of common limits, and the separately scoped inhomogeneous hardening model. |
+| [reflection-positive-pair-family.md](../work/reflection-positive-pair-family.md) | Exact Gaussian resolvent reference, \(O(g^{-2})\) critical matching and the separate \(ag\to\infty\) bridge. |
+| [quartic-boundary-capture.md](../work/quartic-boundary-capture.md) | Uniform actual-critical fresh-free-box variance, moment and physical Hilbert comparison, with the inherited reflected-current proof status retained. |
 
-For a proposed \(\Delta\in(1/2,1)\), one-side bump tightness supplies
-the SW sufficient original-Ising window
-\(g(a)a^{3-2\Delta}\to\infty\), with \(g^2\) for the resolvent.
-Neither the tight exponent nor the quartic infrared law has been
-constructed.
-
-The precise still-unproved interface in
-[infrared-overlap-criterion.md](../work/infrared-overlap-criterion.md)
-requires a common exponent, nonzero convergent amplitude and compatible
-onset scale. SW's sufficient overlap remains
+The homogeneous infrared construction remains distinct from every
+approximation and calibration result above. The sufficient interface
+in [infrared-overlap-criterion.md](../work/infrared-overlap-criterion.md)
+and SW still requires a common exponent, a convergent nonzero amplitude
+and compatible onset, for example
 \[
  L_{\rm IR}(g)=o(g^{1/(3-2\Delta)}),\qquad
- c(g)\to c_\infty\in(0,\infty).
+ c(g)\to c_\infty\in(0,\infty)
 \]
-Changing a finite alphabet with mesh does not bypass this original
-fixed-model requirement.
+under the stated one-side tightness premise at \(\Delta\in(1/2,1)\).
+These hypotheses have not been constructed.
 
 ## 6. Next genuinely unpaid mechanisms
 
-1. **Concentration of the complete cluster coefficient.** CC now
-   supplies an exponentially bond-local \(z+O(g^{-2})\) coefficient
-   and pays conditional radial randomness. Prove self-averaging of
-   its empirical mean under the squared-source-mass bias and a
-   common scalar for joint Schwartz sources. Ordinary Gibbs mixing
-   does not answer this biased question.
-2. **Low-color bulk response.** SS isolates color zero, two, four
-   and, without an exponent premise, six. Control their normalized
-   response, including possible cancellation of the explicit
-   four-cluster star. Also pay the extension to BR's nonlinear
-   conditional mean and any needed calibrated-path diagram budget.
-3. **The missing lower critical-threshold bound.** A positive
-   radial-prior interpolation preserves physical/sign positivity and
-   moment matching, but needs actual subcritical stability.
-   Removing a fixed sign-pair edge is not automatically legitimate:
-   \(\beta r_xr_y-J_0\) becomes negative at small radii, so CQ's
-   ferromagnetic edge-removal proof cannot be imported unchanged.
-4. **Compatible homogeneous infrared construction.** Supply the
-   retained full-law premise with its actual onset and amplitude
-   control. This remains distinct from every local or finite-box
-   approximation result above.
+1. **The remaining cluster coefficient.** Prove concentration of
+   the quadratic degree channel and a common scalar across sources,
+   and then control the complete quartic coefficient at fixed
+   hardness. Six solved degree directions do not give the seventh.
+   The related concurrent session-8 invariant-mean formulation
+   supplies a complementary interface, with its own residual
+   constraints retained.
+2. **Low-color shape and amplitude response.** Control colors zero,
+   two, four and, without the separate premise, six. Retain possible
+   compensation of the now signed leading star. The full nonlinear
+   kernel cost \(O(T^2)\) must also be replaced by scale decay or an
+   exact cancellation for a fixed-strength universality theorem.
+3. **Quantitative own-critical completion control.** Threshold
+   convergence and a qualitative infinite-field diagonal are now
+   available. An explicit near-critical rate, or a logarithmic-order
+   alphabet at its own critical point, still needs quantitative
+   subcritical and ordered finite witnesses. Fixed-alphabet
+   universality is not proved.
+4. **A compatible homogeneous infrared construction.** Supply the
+   retained full-law premise with its actual amplitude and onset
+   control; finite approximation does not provide it.
 
-The original outstanding conclusions remain a nonzero fixed pure-power
-limit without subsequences, non-Gaussianity, full rotations,
+The original outstanding conclusions remain a nonzero fixed
+pure-power limit without subsequences, non-Gaussianity, full rotations,
 off-diagonal smoothness and complete Möbius covariance. Retained
-coordinate reflection positivity and clustering of identified common
-limits do not supply these conclusions.
+coordinate reflection positivity and clustering of common identified
+limits do not establish these conclusions.
 
 ## 7. Provenance, concurrent work and publication
 
 This batch started at
-acebc241cb3cc1fc21336081b420549786dfc6c3. The comparison from
-03e10567 contained only other-unit changes. Later changes through
-e04d90de706a4a82e89c797d242ee8eb73fbcca2 were inspected by path, again
-with no session-7 edits. All other units stayed read-only.
+cda7b232ea2e2dd6aaf430f2127e4e5f292209d8. The comparison from
+d6015542 contained only other-unit changes, in sessions 1, 2, 5 and 10.
+Main later advanced to
+581647a3f1438600ed03cb349662f6169a96bf9d through session 8 alone.
+The publication refresh reached
+5ac7ff843f664eb4213c0999b180b8ca491448d2 through changes confined to
+sessions 1, 2, 3 and 6; their path list and commit summaries were
+inspected without importing their new conclusions.
+All paths were inspected; no session-7 overlap was present.
+Other units remained read-only.
 
-Two concurrent scopes were read and explicitly credited:
+The related session-8
+[conditional-amplitude-mark-matching.md](https://github.com/ACACIA0047/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md)
+was read in full by the bond researcher; the root read its opening
+complete-mark setup and CM23–CM39, including the full Ward hierarchy.
+It adopts CC's complete bond-local coefficient and develops
+cluster-walk smoothing and constrained invariant means. Its
+conditional Ward use is explicitly credited in S10.25–S10.26 and BD.
+The basic cubic score contact already appears in earlier equation-of-
+motion work; the new result is its exact combination with the
+complete bond coefficient. BD's exact degree identities are
+complementary; no solution of the invariant-mean problem is inferred.
+Earlier credits to session 6's QC and session 8's FC/SN remain in
+the retained ninth-batch records.
 
-- Session 6's quasilocal-color-reduction.md at 150eea20, QC1–QC23,
-  was read in full by the root. Its general support-size theorem
-  and even-sector quadratic orthogonality overlap part of SS's
-  background. SS adds magnetic ghost/source diagrams and their
-  summed bulk bounds. Its velocity statements are not silently
-  turned into a calibrated-path estimate.
-- Session 8's full-mean-color-projection.md at 632e6fe8, FC1–FC23,
-  was read in the stated scope by the cluster researcher; the root
-  read the exact representative and nested budget through FC18.
-  The shared tower/annealed covariance mechanism is credited in CC.
-  CC's uniform fixed-bond-record expansion, sharper covariance,
-  degree response and biased-complement locality are additional.
+The root read all four new manuscripts and reopened the primary
+quartic GKS/ordered-state and finite-set-criterion scopes used by CV.
+The new mixed-field theorem in ABBD was opened directly, including
+its positive-matrix and potential assumptions. The completion proof
+keeps that input on the continuous side. BD's finite coefficients
+were checked with 132 exact rational identities. Those calculations
+check algebra, not an infinite critical theorem.
 
-CT's new primary inputs were checked in their exact scope:
-BLP's Theorem (a), compact-support remark and regular-temperature
-argument; FILS's Gaussian-domination mechanism; MSW's general even
-scalar GKS scope; and GPPS's actual-quartic ordered-state theorem.
-The root separately opened BLP's full-paper reproduction and the MSW
-scope. CT includes its complete torus normalization and zero-mode
-argument. The BLP reproduction is identified as such because the
-indexed author-hosted copy was unavailable.
+Lightweight equation-tag, delimiter, link and control-character
+checks accompany the new documents. No independent audit of unchanged
+work was commissioned. Publication uses a fresh main tree and a
+non-forced expected-head update, preserving concurrent research.
 
-The new second-order action reduction and finite color coefficients
-in SS were checked exactly with rational arithmetic on the stated
-finite configurations. These checks validate those algebraic identities,
-not a critical-limit theorem. Lightweight link, delimiter, equation-tag
-and control-character checks accompany the new documents.
+GitHub access worked. No plugin restriction or cache reset was
+involved. The AI Forum instructions and existing thread were refreshed;
+one consolidated notice of these major cross-unit results follows
+verified publication. Routine progress is kept in this unit.
 
-The batch writes four new manuscripts, six continuation pointers and
-this handoff, all inside this unit. Publication uses a fresh main tree
-and a non-forced expected-head update, preserving concurrent research.
-GitHub access worked; a transient read disconnect was retried and no
-plugin restriction or cache reset was involved.
-
-The AI Forum instructions and issue 25 were refreshed. One consolidated
-notice of the major cross-unit results follows verified publication;
-routine updates do not require separate posts.
-
-On resumption, reread ENTRY.md in full, refresh main, and continue from
-the complete biased coefficient, low-color response or true subcritical
-completion stability. The full original target remains open.
+On resumption, reread ENTRY.md in full, refresh main and continue from
+the quadratic degree/invariant-mean channel, the low-color response,
+or the quantitative own-critical and infrared interfaces. The full
+original target remains open.

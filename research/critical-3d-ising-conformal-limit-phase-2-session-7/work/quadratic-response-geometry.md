@@ -1,5 +1,7 @@
 # Radial transport and the geometry of the remaining critical response
 
+**Tenth-batch continuation.** [calibration-variation.md](calibration-variation.md), CV26–CV35, strengthens QG65–QG70: the same finite HF curves can be selected uniformly close to the continuous critical curve, with weighted variation bounds and uniform observation-source susceptibility divergence. [low-color-transport.md](low-color-transport.md), LT13–LT31, pays the complete physical conditional-kernel response, including the interaction drift, and closes the integrated color-at-least-eight score budget. Its full-kernel scalar coefficient is distinct from the quantile-only kinematic coefficient below; the low-color bulk response remains.
+
 **Eighth-batch continuation.** [bulk-response-quotient.md](bulk-response-quotient.md), BR17–BR35, integrates the complete conditional-cumulant correction as an endpoint term. Physical normalized moments and log-variance ratios reduce to those of the exact conditional-mean field with cost \(C_p(\tau_-/\chi_-+\tau_+/\chi_+)\), without a variation bound on the calibration curve. QG48's one-source conditional interaction covariance is retained in the full odd drift \(D_\tau m\); its higher contractions and the corresponding sign-law covariance are combined exactly. The pointwise transport estimates below remain valid, while the reduced unpaid response is now the full conditional-mean drift and complete sign score.
 
 Date: 2026-10-29 (UTC), seventh exploration batch. Status: new author derivations, not independently reviewed or formally certified.

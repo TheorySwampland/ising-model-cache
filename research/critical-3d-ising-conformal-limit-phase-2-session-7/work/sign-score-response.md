@@ -1,5 +1,7 @@
 # Magnetic cluster deletion and the remaining even sign-score response
 
+**Tenth-batch continuation.** [calibration-variation.md](calibration-variation.md) proves critical continuity, uniform selection of the actual finite HF curves and weighted temperature variation. [low-color-transport.md](low-color-transport.md), LT24–LT31, therefore pays SS53's former path obligation: the complete color-at-least-eight response is \(O(T^3/R)\), including along the actual critical Stieltjes path. LT13–LT23 pay the full conditional-kernel contribution; LT32–LT42 retain the low-color response and give a nonpositive sign to its leading four-star component. The sign is not assigned to the total response.
+
 Date: 2026-10-29, UTC. Ninth exploration batch.
 Status: author derivation with identified inherited inputs; not an
 independent review or a literature-priority claim. ENTRY.md was reread
