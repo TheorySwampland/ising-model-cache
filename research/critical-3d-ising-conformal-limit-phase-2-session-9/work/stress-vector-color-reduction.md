@@ -66,8 +66,7 @@ If a bounded odd spin record $F$ has fixed support $S$, its exact
 color expansion is
 
 \[
-F=\sum_{q\ {
-m odd}}F^{[q]},\qquad
+F=\sum_{q\ \mathrm{odd}}F^{[q]},\qquad
 F^{[q]}=\sum_{\substack{B\subset\mathcal C_S(\omega)\\|B|=q}}
 a_B(\omega)\prod_{C\in B}\varepsilon_C,
 \qquad |a_B(\omega)|\le\|F\|_\infty.

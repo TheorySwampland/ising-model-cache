@@ -146,7 +146,7 @@ Taylor's integral remainder, gives
 \[
 \begin{split}
 \log K_{a,u}e^{S_z}
-&=K_{a,u}S_z+rac12
+&=K_{a,u}S_z+\frac12
        \operatorname{Var}_{K_{a,u}}(S_z)+R_{a,u}(z),\\
 |R_{a,u}(z)|&\le
 C\|z\|_\infty\sum_\ell|z_\ell|^2.
