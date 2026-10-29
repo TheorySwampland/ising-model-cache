@@ -1,5 +1,7 @@
 # Uniform positive quadrature and physical-field approximation
 
+**Ninth-batch continuation.** [conditional-completion-transport.md](conditional-completion-transport.md), CK13–CK29, transports the exact conditional amplitude kernels through the sign entropy comparison. The physical full-field window improves to \(n^{5/2}(A/g)^N\to0\), including fixed \(g\), with no scalar projection of the nonlinear mean. CK32–CK37 also construct vanishing-source finite pressure calibrations with alphabet coefficient \(5/2+\zeta\). [completion-critical-threshold.md](completion-critical-threshold.md) separately proves \(\limsup_N\beta_c^{[N]}(g)\le\beta_c(g)\) for every fixed \(g>0\), via a finite supercritical witness. Reverse threshold convergence and an exponential threshold rate remain open.
+
 Date: 2026-10-28, America/Los_Angeles. Eighth exploration batch.
 Starting revision: `9d328408537c028a3687382f527a8eb20de97dbd`.
 Status: author derivations, not independently reviewed or formally

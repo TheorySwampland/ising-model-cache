@@ -1,5 +1,7 @@
 # Annealed FK deletion and the single-cluster nonlinear projection
 
+**Ninth-batch continuation.** [cluster-coefficient-response.md](cluster-coefficient-response.md) proves uniform fixed-bond-record amplitude estimates and conditional concentration under the squared-source-mass bias. An exact independent-bond response produces a complete exponentially bond-local coefficient \(\widehat\rho_x=z_{g,\beta}+O_\kappa(g^{-2})\) whose colored field matches the entire physical field at fixed \(g\), with no fixed Taylor error floor. It also pays the locality of all nonselected clusters in the old incidence mark while retaining selected-cluster labels. The remaining empirical coefficient and common scalar are still unproved. Concurrent session-8 full-mean projection overlap is explicitly credited in that note.
+
 **Date:** 2026-10-28 (America/Los_Angeles). **Status:** author derivation,
 with inherited estimates and primary sources identified below. No
 independent review, formal certification or literature-priority claim

@@ -1,5 +1,7 @@
 # A magnetic coupling and entropy comparison for positive completions
 
+**Ninth-batch continuation.** [conditional-completion-transport.md](conditional-completion-transport.md) now carries the entropy window to the exact physical completion at fixed hardness. The conditional source identity cancels \(\Delta(s,0)\), pays the full mean displacement in its oscillation norm, and retains every conditional cumulant. Thus the physical finite comparison costs \(\epsilon\sqrt{V_{g,D}(\mathbf1)}\), with \(\epsilon=(A/g)^N\), and the full-field theorem needs \(n^{5/2}\epsilon\to0\) without an added hardening limit. The finite pressure-root improvement and the separate one-sided infinite threshold theorem are linked there.
+
 **Eighth-batch continuation.** [uniform-quadrature-completion.md](uniform-quadrature-completion.md) makes the complete-action error \(C(A/g)^N\) with constants and threshold independent of \(N\). The entropy and pressure comparisons below therefore hold uniformly in the quadrature order. Its UQ-F theorem also compares the **physical** finite-amplitude field with the actual critical quartic field at fixed hardness, using a logarithmically growing alphabet. [thermal-completion-response.md](thermal-completion-response.md) proves a direct actual-quartic pressure response and constructs finite physical-pressure calibration roots within \(C(A/g)^N/h\), with the complete thermal/source error paid. These roots are not the completion's own infinite-volume critical temperature.
 
 Date: 2026-10-29. Seventh exploration batch.

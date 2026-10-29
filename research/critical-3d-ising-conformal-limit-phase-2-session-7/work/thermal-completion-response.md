@@ -1,5 +1,7 @@
 # Actual quartic thermal response and calibrated positive completions
 
+**Ninth-batch continuation.** [conditional-completion-transport.md](conditional-completion-transport.md), CK32–CK37, proves by fixed-subbox GKS tiling that \(F_L(\beta_c(g),h_L)/h_L^2\to\infty\) for every \(h_L\to0\), at fixed \(g\). Taking \(h_L=L^{-1/2}\) and \(N_L=\lceil(5/2+\zeta)\log L/\log(g/A)\rceil\), the roots below satisfy \(|\widehat\beta_L-\beta_c(g)|\le C_gL^{-2-\zeta}\), with full physical moment errors \(O(L^{-\zeta}(1+\log L)^{p/2})\). This replaces the earlier \(9/2+\zeta\) vanishing-source alphabet coefficient. [completion-critical-threshold.md](completion-critical-threshold.md) treats the distinct infinite susceptibility threshold and proves a one-sided order limit.
+
 Date: 2026-10-28, America/Los_Angeles. Eighth exploration batch.
 The unit ENTRY was read in full. These are author derivations, without
 independent review or a claim of literature priority.
