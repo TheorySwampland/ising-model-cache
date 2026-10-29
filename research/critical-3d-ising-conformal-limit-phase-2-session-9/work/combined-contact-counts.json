@@ -1,0 +1,195 @@
+{
+  "boundary": {
+    "cubic_configuration_orbits": 6456,
+    "individual_configurations": 262144,
+    "maximum_orbit_pair_size": 96,
+    "odd_cubic_dimension": 3220,
+    "odd_walsh_cubic_orbits_by_degree": {
+      "1": 2,
+      "3": 31,
+      "5": 230,
+      "7": 770,
+      "9": 1154,
+      "11": 770,
+      "13": 230,
+      "15": 31,
+      "17": 2
+    },
+    "orbit_pair_size_histogram": {
+      "2": 2,
+      "6": 6,
+      "8": 2,
+      "12": 22,
+      "16": 8,
+      "24": 124,
+      "32": 2,
+      "48": 732,
+      "96": 2322
+    },
+    "spin_flip_fixed_cubic_orbits": 16,
+    "spin_flip_fixed_individual_configurations": 608
+  },
+  "common_interior_reduced_differences": {
+    "component_size_histogram": {
+      "1": 7,
+      "2": 110,
+      "3": 5,
+      "4": 3,
+      "5": 1
+    },
+    "cubic_difference_dimension": 133,
+    "cubic_monomial_nodes": 259,
+    "graph_components": 126,
+    "oriented_odd_monomial_generators": 10162
+  },
+  "consequences": {
+    "beta_dependency": "none; integer enumeration only, valid for every finite beta via the overlap theorem",
+    "degree_at_most_5_orbit_average_family_size": 263,
+    "degree_at_most_5_squared_distance_lower_bound": {
+      "denominator": 4208,
+      "numerator": 43
+    },
+    "dimension_lower_bound_after_removing_spin_line": 3086,
+    "hadamard_bounded_record_family_size": 4096,
+    "metric": "uniform over all individual 18-spin boundary configurations",
+    "odd_cubic_combined_quotient_dimension_lower_bound": 3087,
+    "squared_uniform_boundary_distance_lower_bound": {
+      "denominator": 8192,
+      "numerator": 7771
+    }
+  },
+  "full_differences": {
+    "component_size_histogram": {
+      "1": 47,
+      "2": 409,
+      "3": 22,
+      "4": 5,
+      "5": 2
+    },
+    "cubic_difference_dimension": 476,
+    "cubic_monomial_nodes": 961,
+    "graph_components": 485,
+    "oriented_odd_monomial_generators": 38002
+  },
+  "geometry": {
+    "K": "integer l1 ball of radius 2 in Z^3 = S plus nearest external boundary",
+    "K_size": 25,
+    "S": "integer l1 ball of radius 1 in Z^3",
+    "S_size": 7,
+    "boundary_size": 18,
+    "cubic_group_size": 48,
+    "nonzero_shifts": 128
+  },
+  "shift_types": [
+    {
+      "absolute_sorted_shift": [
+        1,
+        0,
+        0
+      ],
+      "common_interior_size": 2,
+      "multiplicity": 6,
+      "overlap_size": 12,
+      "reduced_source_size": 10
+    },
+    {
+      "absolute_sorted_shift": [
+        1,
+        1,
+        0
+      ],
+      "common_interior_size": 2,
+      "multiplicity": 12,
+      "overlap_size": 12,
+      "reduced_source_size": 10
+    },
+    {
+      "absolute_sorted_shift": [
+        2,
+        0,
+        0
+      ],
+      "common_interior_size": 1,
+      "multiplicity": 6,
+      "overlap_size": 7,
+      "reduced_source_size": 6
+    },
+    {
+      "absolute_sorted_shift": [
+        1,
+        1,
+        1
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 8,
+      "overlap_size": 6,
+      "reduced_source_size": 6
+    },
+    {
+      "absolute_sorted_shift": [
+        2,
+        1,
+        0
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 24,
+      "overlap_size": 4,
+      "reduced_source_size": 4
+    },
+    {
+      "absolute_sorted_shift": [
+        3,
+        0,
+        0
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 6,
+      "overlap_size": 2,
+      "reduced_source_size": 2
+    },
+    {
+      "absolute_sorted_shift": [
+        2,
+        1,
+        1
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 24,
+      "overlap_size": 4,
+      "reduced_source_size": 4
+    },
+    {
+      "absolute_sorted_shift": [
+        2,
+        2,
+        0
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 12,
+      "overlap_size": 3,
+      "reduced_source_size": 3
+    },
+    {
+      "absolute_sorted_shift": [
+        3,
+        1,
+        0
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 24,
+      "overlap_size": 2,
+      "reduced_source_size": 2
+    },
+    {
+      "absolute_sorted_shift": [
+        4,
+        0,
+        0
+      ],
+      "common_interior_size": 0,
+      "multiplicity": 6,
+      "overlap_size": 1,
+      "reduced_source_size": 1
+    }
+  ]
+}

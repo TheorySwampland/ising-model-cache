@@ -2,6 +2,17 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Research baseline: main at 019237b81ace44cb09e2da689831736680094289. The session-9 ENTRY.md was reread in full.
 
+**Fourth-batch continuation.** The [scalar reduction](curvature-scalar-reduction.md)
+proves the midpoint remainder is $O_{L^2}(a^2)$ as a random observable and
+removes both the actual plaquette shear and the face-diagonal orientation
+differences. The retained correction becomes
+$-\mathcal E_a^\square(\Delta w)/6+O_{L^2}(a^{1/2})$, with one cubic even
+scalar. It vanishes for every fixed compact weight exactly when that
+scalar's susceptibility is $o(R)$ on all scales. This condition is not
+proved unconditionally. A prospective target-power M0 bound with
+$\Delta_\sigma>1/2$ would imply the needed vanishing by the companion
+[even-field estimate](even-core-thermal-envelope.md).
+
 ## 0. The approximation gap closed here
 
 The preceding scalar-fusion note replaced the actual pair centers by one common source center and bounded the omitted quadratic center term by $O(\mathfrak M^2a^5/b_a^2)$. At exact variance normalization in the actual critical model, the infrared bound supplies only an $O(1)$ bound for that error.

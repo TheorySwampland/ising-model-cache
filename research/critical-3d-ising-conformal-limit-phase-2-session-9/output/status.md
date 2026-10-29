@@ -1,12 +1,12 @@
 # Session 9 research status
 
-Date: **2026-10-28 (America/Los_Angeles)**. Third exploration batch for `critical-3d-ising-conformal-limit-phase-2-session-9`.
+Date: **2026-10-28 (America/Los_Angeles)**. Fourth exploration batch for `critical-3d-ising-conformal-limit-phase-2-session-9`.
 
-**The original problem remains open.** The third batch closes the fixed-odd matching obligation left in the second status by applying an inherited local-odd projection theorem to the actual retained field. Its common spin-amplitude coefficient reduces to three local amplitudes. The explicit scalar response identity now holds for entire sources and every fixed mixed-moment derivative with $O(R^{-1})$ error at actual variance normalization; replacing the odd insertion by its matched spin field adds a qualitative $o(1)$ error. A radius-two representative and two precisely scoped finite-contact obstructions separate this macroscopic matching from exact local algebra. Retaining the quadratic source-center correction also reduces the remaining scalar recentering error to $O(R^{-2})$. The explicit even core and the retained curvature are not controlled well enough to yield stress/trace Ward identities or the joint conformal-limit statement.
+**The original problem remains open.** The fourth batch gives the explicit even core a coefficientwise thermal-response bound, reduces the retained curvature to one cubic scalar, and extends odd matching to quasilocal records with summable oscillations. It also supplies an elementary finite-strength FK comparison for fixed-range even perturbations, with the concurrent broader session-6 result explicitly credited. An exact combined contact-and-difference calculation and a growing-block response estimate sharpen the finite local picture. These advances control the remaining terms more precisely; they do not select the signed thermal coefficient, prove the scalar susceptibility is sublinear, or establish the stress/trace Ward identities and full conformal-limit statement.
 
 The entry [ENTRY.md](../ENTRY.md) was read in full, together with the fixed [problem](../input/problem.md), [input instructions](../input/README.md), [direction](../input/direction.md), and repository exploration guide. The starting `main` was `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Session 9 had no `work/` or `output/` records at that snapshot. Other units and the navigation were read only. Frozen Phase 1 sources remain pinned to `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`.
 
-The first batch was committed at [b931647bb9ec5a3fd8d555abcccf5ceed403e7c3](https://github.com/ACACIA0047/ising-model-cache/commit/b931647bb9ec5a3fd8d555abcccf5ceed403e7c3). The second started from `56d8b6748f6528c962bb6f63b45124b61c485f04` and was committed at [019237b81ace44cb09e2da689831736680094289](https://github.com/ACACIA0047/ising-model-cache/commit/019237b81ace44cb09e2da689831736680094289). The third started from that second commit after rereading the complete entry and refreshing `main`. GitHub access was available. Concurrent work in other units was retained; the adopted input and observed updates are recorded below. Previously stated matching gaps are preserved as historical context and explicitly advanced here.
+The first batch was committed at [b931647bb9ec5a3fd8d555abcccf5ceed403e7c3](https://github.com/ACACIA0047/ising-model-cache/commit/b931647bb9ec5a3fd8d555abcccf5ceed403e7c3), the second at [019237b81ace44cb09e2da689831736680094289](https://github.com/ACACIA0047/ising-model-cache/commit/019237b81ace44cb09e2da689831736680094289), and the third at [7d9abc150d6b2003c3879918ee6c698d67bb688b](https://github.com/ACACIA0047/ising-model-cache/commit/7d9abc150d6b2003c3879918ee6c698d67bb688b). The fourth reread the complete entry and repository guide, then started from `main@64f94979ed2fff7b8623f0e20c02447b33f4c6db`. The entry was unchanged, and the intervening three commits changed only sessions 1, 3, and 5. GitHub access was available, so no cache reset was needed. Concurrent work in other units is preserved; sources actually adopted are identified below. Earlier gaps remain as historical context with explicit continuation pointers.
 
 All new proofs are **author-level exploratory derivations**, not independently reviewed or formally verified results. The team prioritized exploration as instructed; it did not organize a separate review round or repeat unchanged historical checks. No claim of literature priority is made.
 
@@ -14,11 +14,16 @@ All new proofs are **author-level exploratory derivations**, not independently r
 
 | Record | Strongest result | Scope and remaining limit |
 | --- | --- | --- |
-| [Matched scalar response](../work/matched-scalar-response.md) | Applies the inherited fixed-local-odd theorem to $B$ and $qH$, yielding a common spin-amplitude coefficient, every finite $L^p$ matching, a finite-scale amplitude calibration, and the matched response for all fixed moments. | Original critical Ising state; M0 suffices and actual variance normalization is unconditional. Matching is qualitative. The even core remains uncontrolled; no new general operator-matching theorem is claimed. |
+| [Even-core thermal envelope](../work/even-core-thermal-envelope.md) | Every local even record has a coefficientwise positive energy-bond covariance envelope. The core has an $O(R^2)$ response bound at variance normalization, including all fixed magnetic derivatives. Its same-profile envelope has an explicit energy curvature and $O_{L^2}(a^2)$ remainder. | Also bounds all fixed local-even covariances by finitely many translates of $G^2$. Target-power M0 with $\Delta>1/2$ forces their $a^2$-normalized fields to vanish. No signed thermal matching coefficient is identified. |
+| [Finite even perturbations](../work/finite-even-perturbations.md) | An exact positive FK lift using dedicated parallel edge copies brackets weak fixed-range even perturbations by ordinary pair Ising models. It gives a pressure comparison and complete complex-source control under a localized Green-potential budget. | This elementary proof overlaps the broader concurrent session-6 theorem, which is credited. The localized sufficient budget is $\alpha_RR^2\to0$; it does not control the order-one scalar response or select the critical curve. |
+| [Curvature scalar reduction](../work/curvature-scalar-reduction.md) | Actual shear and orientation differences vanish, leaving $-\mathcal E_a^\square(\Delta w)/6+O_{L^2}(a^{1/2})$. Vanishing for every fixed weight is equivalent to $\chi_\square(R)=o(R)$. | The original bound gives only $\chi_\square(R)\le CR$. A nonvanishing random-observable subsequence would not by itself prove a nonzero mixed spin response. Expanding weights require separate bounds. |
+| [Quasilocal odd matching](../work/quasilocal-odd-matching.md) | Completes the inherited projection in the summable-oscillation norm, uniformly over precompact families and bounded site masks. A single parity has exactly one-half of the full amplitude. | Applies to session 8's changed conditional mean under the original retained law, including its explicit hybrid lift for real sources. The actual changed retained marginal remains outside the conclusion. Matching is qualitative. |
+| [Combined contact quotient](../work/combined-contact-quotient.md) | Exact common-interior reduction and integer enumeration give odd cubic quotient dimension at least $3087$, with finite-family obstruction bounds. A growing boundary predictor costs $C\chi(Cr)/\chi(R)\le Cr^2/R$ in the scalar response. | The contact block is fixed to the seven-site star; the particular $U$ is not certified outside the combined quotient. Bounded-cylinder replacement allows $r=o(\sqrt R)$, while the stated entire-source proof allows each fixed power $r\le R^\gamma$, $\gamma<1/2$. |
+| [Matched scalar response](../work/matched-scalar-response.md) | Applies the inherited fixed-local-odd theorem to $B$ and $qH$, yielding a common spin-amplitude coefficient, every finite $L^p$ matching, a finite-scale amplitude calibration, and the matched response for all fixed moments. | Original critical Ising state; M0 suffices and actual variance normalization is unconditional. Matching is qualitative. The fourth batch supplies even-core bounds and a quasilocal extension, without signed thermal matching. |
 | [Analytic scalar response](../work/analytic-scalar-response.md) | Extends the explicit retained response to entire sources, locally uniformly in complex source space, with $O(R^{-1})$ error at variance normalization and the same rate for every fixed derivative. | Uses inherited odd-observable exponential control. The response difference is controlled; the score and even core are not separately proved tight or convergent. |
-| [Contact representatives](../work/contact-representatives.md) | A radius-two representative gives the same sharp response pairing and reduces the amplitude to three local quantities. Finite-block conditional contacts have explicit concentration bounds. Fixed-star nonlinear contacts and bare contacts plus differences each fail exact spin matching. | The two obstructions concern different dictionaries. Neither covers all nonlinear contacts plus all differences. A finite certificate for the combined dictionary is defined, not evaluated. |
+| [Contact representatives](../work/contact-representatives.md) | A radius-two representative gives the same sharp response pairing and reduces the amplitude to three local quantities. Finite-block conditional contacts have explicit concentration bounds. Fixed-star nonlinear contacts and bare contacts plus differences each fail exact spin matching. | Its two obstructions concern different dictionaries. The fourth batch handles their declared finite combination for explicit families; the combined certificate for the particular $U$ remains unevaluated. |
 | [Scalar center curvature](../work/scalar-center-curvature.md) | Keeps the quadratic source-center correction explicitly, leaving $O(M^2a^7/b_a^2)=O(R^{-2})$ error at actual variance normalization. An exact midpoint-grid formula separates the correction into even-pair and plaquette-shear responses. | The retained curvature is only $O(1)$ under the unconditional bound. Relative-channel scalar fusion, stress matching, and expanding-annulus uniformity remain open. |
-| [Retained scalar response](../work/retained-scalar-response.md) | Exact full-lattice decomposition $P_w=D_w+I_w+N_w$; the linear innovation becomes an explicit odd local field, with its derivative remainder paid. At actual variance normalization the complete response reduction has $O(R^{-1})$ error on all real scales. | Original critical Ising statement. The third batch supplies qualitative matching of its fixed odd field; the even core is still not estimated. |
+| [Retained scalar response](../work/retained-scalar-response.md) | Exact full-lattice decomposition $P_w=D_w+I_w+N_w$; the linear innovation becomes an explicit odd local field, with its derivative remainder paid. At actual variance normalization the complete response reduction has $O(R^{-1})$ error on all real scales. | Original critical Ising statement. The third batch supplies qualitative odd matching; the fourth supplies a thermal envelope for the even core, whose signed cancellation remains open. |
 | [Temperature compensation](../work/scalar-response-counterterms.md) | An isotropic nearest-neighbor counterterm gives an explicit retained even scalar and an odd field-redefinition record, with the same paid error and the counterterm coefficient retained. | Its fixed-odd amplitude obligation is now supplied by the inherited theorem; thermal matching of the even core is not. |
 | [Scalar fusion response](../work/scalar-fusion-response.md) | The lifted Wick term is $O(M^2a^7/b_a^2)$ and unconditionally $O(R^{-2})$ at critical variance normalization. Repeated-label corrections and a scalar radial fusion stencil are explicit. | The connected term remains. The third batch retains the previously discarded quadratic source-center term and improves the residual error. |
 | [Filter degree and scaling profiles](../work/virial-filter-degree.md) | A degree-one filter breaks the $1/16$ ratio; any unbounded degree allowance permits ratios tending to one. Bounded degree plus a genuine homogeneous profile cannot lower the endpoint exponent. | Abstract positive-transfer result. The square-root degree scale controls unit-norm amplitude retention, not ratio stability; no Ising representation theorem is provided. |
@@ -27,9 +32,192 @@ All new proofs are **author-level exploratory derivations**, not independently r
 | [Scalar improvement flux](../work/scalar-improvement-flux.md) | A scalar improvement with noncompact profile and compact Laplacian shifts the dilation/SCT charges by its monopole/dipole moments and shifts the trace-contact evaluation by exactly the same amount. | General distributional theorem and an exact centered-difference identity. No actual Ising scalar improvement field or tail estimate is supplied. |
 | [Virial filter stability](../work/virial-filter-stability.md) | Explicit shrinking-support signed filters can destroy a uniform dyadic contraction; a quantitative coefficient budget, including an endpoint-free finite-matrix certificate, restores stability. | Abstract positive-transfer result. Neither the needed Ising matrix contraction nor approximation of the full virial sector is established. |
 
-## 2. Third-batch continuation: matching and scalar curvature
+## 2. Fourth-batch continuation: thermal bounds and scalar reduction
 
-### 2.1 The inherited odd projection pays the fixed-record matching obligation
+### 2.1 The even core has a coefficientwise thermal envelope
+
+For every fixed local spin-even record $F$, the finite-path FK inverse supplies finitely supported nonnegative edge weights $v_e(F)$ such that, for every spin monomial, including repeated labels and collisions,
+
+$$
+\left|\operatorname{Cov}(F,\sigma_A)\right|
+\le\sum_e v_e(F)\operatorname{Cov}(\sigma_e,\sigma_A).
+\tag{FC1}
+$$
+
+The external spin monomial is the increasing event that every FK cluster contains an even number of its marked vertices. Association then compares each inverse-channel Walsh monomial with its coordinatewise edge majorants. This retains every magnetic coefficient, rather than only a positive-field response. Summing absolute source coefficients gives the same comparison for signed or complex magnetic generating functions and all fixed source derivatives.
+
+For the retained core, reindex the exact temperature record as
+
+$$
+T_x=\frac14\left[m_xH_x+\sigma_x\sum_{u\sim x}m_u\right],
+\qquad F_\kappa=D+\kappa T,
+\qquad C_{w,\kappa}=\sum_xw(ax)(F_\kappa)_x.
+\tag{FC2}
+$$
+
+At the same M0 normalization as the spin field, its connected response on every fixed complex source ball is at most
+$C(1+|\kappa|)M^2a^3/b_a^2$. At actual variance normalization this is $O((1+|\kappa|)R^2)$. For nonnegative $w\in C_c^4$, cubic symmetrization centers the positive envelope at the actual anchored profile:
+
+$$
+\mathcal T_{a,w}=c_\kappa E_w+K^{\rm env}_{a,w}+R^{\rm env}_{a,w},
+\qquad
+\operatorname{Var}K^{\rm env}_{a,w}\le C(1+|\kappa|)^2,
+\qquad
+\|R^{\rm env}_{a,w}-\mu R^{\rm env}_{a,w}\|_2
+\le C(1+|\kappa|)a^2.
+\tag{FC3}
+$$
+
+Here $K^{\rm env}$ is an explicit $a^2$-weighted energy field with second derivatives of $w$. Its coefficients come from the finite edge-budget moments; no unknown thermal primary is inserted. The dominant same-profile thermal response is positive, so this is a bound, not a cancellation by a signed choice of $\kappa$.
+
+Applying (FC1) at both ends and then the repeated-label Lebowitz inequality gives, for fixed local even $F,H$,
+
+$$
+|\operatorname{Cov}(F_0,H_x)|
+\le C_{F,H}\sum_{d\in\mathcal D}G(x+d)^2.
+\tag{FC4}
+$$
+
+Let $B_L=\sum_{|x|_\infty\le L}G(x)^2$ and $\chi_L=\sum_{|x|_\infty\le L}G(x)$. The infrared bound and a split at radius $\ell$ give $B_L\le C(\ell+\chi_L/\ell)\le C\sqrt{\chi_L}$. Thus
+
+$$
+\operatorname{Var}\!\left[a^2\sum_xh(ax)(F_x-\mu F)\right]
+\le C aB_{C/a}
+\le C\sqrt M\,\frac{a^{5/2}}{|b_a|}.
+\tag{FC5}
+$$
+
+This is bounded unconditionally by the infrared estimate. Under target-power M0, $b_a=c a^{3-\Delta}$ with $\Delta>1/2$, it is $O(a^{\Delta-1/2})$ and vanishes on the same mesh set. No intermediate-mesh bound or pointwise critical power is required. The even fields are jointly tight in $\mathcal S'$ with the magnetic field under M0. The stated mixed-moment passage includes one even insertion and arbitrary fixed magnetic polynomials or entire sources; it does not assert all higher moments of the even fields themselves.
+
+### 2.2 Weak finite even actions can be compared at finite strength
+
+The [parallel-copy construction](../work/finite-even-perturbations.md) assigns a distinct copy of each required edge to each finite interaction factor. Inverting the spin-to-bond channel on those disjoint copies gives an exact product lift of $\exp(\sum_\ell\lambda_\ell F_\ell)$. For sufficiently small coefficients the lift is positive. Its conditional edge odds lie between ordinary FK odds at nearby pair couplings; the comparison uses attractiveness of the reference FK models and does not assume attractiveness of the weighted model.
+
+For a homogeneous fixed-range family of size $\alpha$, with constants depending on its support and overlap,
+
+$$
+P_{\beta-C\alpha}(h)\le P_U(h)\le P_{\beta+C\alpha}(h),
+\qquad
+\left|\frac{h^2}{P_U(h)}-\frac{h^2}{P_\beta(h)}\right|
+\le12C\alpha.
+\tag{FC6}
+$$
+
+The last step adopts session 6's already proved thermal pressure window. It also yields inverse-pressure normalization control when the corresponding relative window tends to zero. It does not use a Lee--Yang or GHS theorem for the perturbed multispin law.
+
+For localized changes in the original infinite critical state, let $\varepsilon_e$ bound each effective pair-coupling change, $d_v=\sum_{e\ni v}\varepsilon_e$, and
+
+$$
+\zeta=\sup_v\sum_uG(v-u)d_u,
+\qquad
+W_x=\sum_j|z_j|\,|b_af_j(ax)|,
+\qquad Q=\sum_{x,y}W_xG(x-y)W_y.
+$$
+
+The coefficientwise monomial bracket and session 7's spatial interpolation estimate give, if $2\zeta<1$,
+
+$$
+|Z_U(z)-Z_0(z)|
+\le\frac{2\zeta Q}{1-2\zeta}
+\exp\!\left\{\frac{Q}{2(1-2\zeta)}\right\}.
+\tag{FC7}
+$$
+
+Cauchy's formula pays every fixed magnetic derivative. At actual variance normalization $Q$ is bounded on fixed source balls, and $\alpha_RR^2\to0$ suffices for perturbations in an $R$-box. The core $F_\kappa$ is a fixed-range application, uniformly for bounded $\kappa$, with $m,q$ frozen at the original critical coupling.
+
+**Concurrent overlap is explicit.** Session 6's [weak-even-FK comparison](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md), read in full during integration, gives a broader positive lift under an exponential connected-support norm using grouped overlap polymers. It already covers the fixed-range finite-strength and pressure conclusions. Our note retains the elementary dedicated-copy proof and localized application; it makes no priority claim or claim that general weak-even integration remains wholly unpaid.
+
+### 2.3 Only one scalar remains in the actual center curvature
+
+The [curvature reduction](../work/curvature-scalar-reduction.md) first strengthens the midpoint Taylor error to $O_{L^2}(a^2)$ as a random observable. The adopted signed-$\ell^2$ shear bound removes the actual plaquette shear. A diagonal-reflection matrix argument supplies the analogous bound for the difference of any two face-diagonal orientations. Moving the remaining weights to their cube centers costs $O_{L^2}(a)$.
+
+If $E_x^\square$ is the average of the twelve face-diagonal spin products of the unit cube and $c_x=x+(1,1,1)/2$, define
+
+$$
+\mathcal E_a^\square(h)
+=a^2\sum_xh(ac_x)(E_x^\square-\mu E_x^\square).
+$$
+
+The complete centered curvature is then
+
+$$
+\mathcal K_a(w)=-\frac16\mathcal E_a^\square(\Delta w)
++O_{L^2}(a^{1/2}).
+\tag{FC8}
+$$
+
+The actual covariance $C_\square(y)=\operatorname{Cov}(E_0^\square,E_y^\square)$ is nonnegative and bounded by finitely many translates of $G^2$. Set $\chi_\square(R)=\sum_{|y|_\infty\le R}C_\square(y)$. On all real scales, the following are equivalent: $\chi_\square(R)=o(R)$; every fixed compact scalar test in $\mathcal E_a^\square$ tends to zero in $L^2$; every fixed compact $w$ has $\mathcal K_a(w)\to0$ in $L^2$. The nontrivial converse uses a nonnegative rescaled covariance limit: if all its Laplacian tests vanished, positivity would make it a decaying harmonic distribution, hence zero.
+
+The unconditional bound is only $\chi_\square(R)\le CR$. The stronger conditions $B_R=o(R)$, $\chi_R=o(R^2)$, and fixed-bump variance $V_R=o(R^5)$ are equivalent all-scale sufficient conditions, not established conclusions. Target-power M0 with $\Delta>1/2$ pays the scalar vanishing by (FC5). No anomalous exponent is inferred. If the scalar criterion fails, the resulting nonzero random-observable norm need not be detected by the particular magnetic mixed responses required in the Ward problem.
+
+### 2.4 Odd matching extends to a controlled quasilocal completion
+
+For odd continuous $O$, write $A(O)=\sum_i\delta_iO$, where $\delta_i$ is the half-oscillation in spin $i$. Fair-product averaging outside a finite box gives local odd $O_L$ with $A(O-O_L)\to0$. The inherited bound $|\lambda_O|\le A(O)$ and Gaussian moment envelope therefore extend the fixed-local projection uniquely to this completion.
+
+For every fixed Schwartz $f$ and finite $p$, under the same M0 normalization,
+
+$$
+\sup_{O\in\mathcal K}\sup_{|m_x|\le1}
+\left\|b_a\sum_xm_xf(ax)O_x
+-\lambda_Ob_a\sum_xm_xf(ax)\sigma_x\right\|_p\longrightarrow0
+\tag{FC9}
+$$
+
+for each $A$-precompact family $\mathcal K$. Uniform exponential oscillation tails are sufficient. Bounded $A$ alone is not asserted sufficient. The proof uses a finite norm net and the original local residual bound, so no new quantitative matching rate or pointwise quasilocal far-correlation ratio is claimed.
+
+For one lattice parity $I$, exact translation of the local record $\sigma_0-\sigma_{e_1}$ proves that its spin field is one-half of the full field up to a qualitative $o_{L^p}(1)$ error. Therefore the first sum in (FC9), restricted to $I$, matches $\lambda_O\Phi_a(f)/2$. Entire magnetic insertions and all fixed source derivatives follow from the same envelopes.
+
+This applies to the zero-background, translation-covariant conditional-mean changes $d_g$ in session 8's [compensated thermal score](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/compensated-thermal-score.md). Its exponential oscillation bounds give $|\lambda_{d_g}|\le C\epsilon_g$ and the required compactness. For the explicit hybrid $\widehat\mu_g=\nu_0K_g$, preserving the original retained marginal $\nu_0$, the conditional theorem then yields for real sources
+
+$$
+\log\widehat\mu_{g(a)}(e^{\Phi_a(f)})
+-\log\mu\!\left(e^{(1+\lambda_{d_{g(a)}}/2)\Phi_a(f)}\right)
+\longrightarrow0.
+\tag{FC10}
+$$
+
+Its conditional error is $O(\epsilon_g/R)$ at variance normalization; matching adds a qualitative error. The coefficient may depend on the mesh. This does not replace the actual retained marginal $\nu_g$ by $\nu_0$, and supplies no theorem under the changed law or for nonuniform score families without the stated hypotheses.
+
+The later session-8 [actual-law source comparison, TE17--TE19](https://github.com/ACACIA0047/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/true-law-source-experiments.md) pays that retained-law bracket in the homogeneous critical quartic window $a^2g\to\infty$ using session 7's critical bridge and a full-field coupling. Its stated result and retained-law section were inspected before publication. That paid specialized window is credited; it is not an additional premise of the general original-law quasilocal theorem above.
+
+### 2.5 A combined finite quotient and a growing boundary predictor
+
+For the seven-site star $S$ and radius-two neighborhood $K$, let $\mathcal N_S$ be all one-site conditional contacts with centers in $S$ and multipliers on $K$, and let $\mathcal D_K$ contain every translation difference whose two supports lie in $K$. For each shift $v$, conditional averaging on the common interior $C_v=S\cap(S-v)$ reduces the allowed source support from $I_v=K\cap(K-v)$ to $I_v\setminus C_v$, modulo $\mathcal N_S$. This handles the two dictionaries simultaneously.
+
+Exact cubic-orbit graph enumeration reduces the dimension of averaged difference generators from $476$ to $133$. The odd cubic boundary space has dimension $3220$, so the combined quotient has dimension at least $3087$, or at least $3086$ after removing the spin line, for every finite $\beta>0$. Among $263$ explicit degree-at-most-five orbit averages, one has squared uniform-boundary distance at least $43/4208$ from the projected differences plus spin. A bounded Hadamard family gives the stronger finite-family bound $7771/8192$. Finite energy transfers each bound to the actual finite-temperature norm. These are existential statements within explicit finite families, not a computed certificate for the specific $U$ in (TC7), nor an obstruction to arbitrary larger contact blocks.
+
+A separate conditional covariance argument improves the cost of replacing any fixed local odd record by its radius-$r$ boundary expectation inside a bounded smooth scalar-response cylinder:
+
+$$
+|\text{replacement error}|
+\le C b_R^2R^3\chi(Cr)
+\le C\frac{\chi(Cr)}{\chi(R)}
+\le C\frac{r^2}{R}
+\quad\text{at variance normalization}.
+\tag{FC11}
+$$
+
+Thus $U^{(r)}=\Pi_{S_r}U$ may replace the retained record with total error $O(R^{-1}+\chi(Cr)/\chi(R))$, vanishing for $r=o(\sqrt R)$. The entire-source argument proves the corresponding statement for every fixed power $r\le R^\gamma$, $\gamma<1/2$, including all fixed source derivatives. It does not claim the entire-source conclusion for every $r=o(\sqrt R)$. At prospective power $b_R=cR^{\Delta-3}$, one extra Ward factor is paid for this weak replacement if $r=o(R^{1-\Delta})$; this neither establishes that power nor constructs the Ward identity.
+
+### 2.6 Sources, reproducibility, and synchronization
+
+The session-6 [local-even response](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/local-even-response.md) and [thermal pressure window](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/thermal-pressure-window.md), and session-7 [spatial response](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/spatial-response.md), were read before using their stated interfaces. The broader session-6 comparison and session-8 conditional theorem were read during integration. The frozen local-odd, odd-oscillation, raw-shear, and diagonal-reflection sources and their exact adopted scopes are pinned in the corresponding new notes.
+
+The [enumeration script](../work/combined-contact-enumeration.py) uses only Python's standard library and outputs the [integer certificate](../work/combined-contact-counts.json). Its integrated repository-path run reproduced the draft certificate exactly. No floating-point rank or numerical critical coupling is evidence for the quotient theorem. A small exact-rational parallel-copy calculation also confirmed the finite lift and monomial bracket and exhibited the failure of naive shared-copy multiplication; the general proof is in the note and does not rely on that illustration. There was no separate independent-review round.
+
+During the fourth batch, `main` advanced from `64f94979ed2fff7b8623f0e20c02447b33f4c6db` to `756b8757d63a79329b7747cb19a0de676afe130b` through five commits in sessions 2, 4, 6, 7, and 8. The comparison showed no session-9 changes. All parallel changes are preserved; only the explicitly read results above are adopted as mathematical premises. The AI Forum is used only for a consolidated cross-unit handoff of the thermal and quasilocal interfaces.
+
+The publication base then advanced to `339bf7da1f8b61daac12acbd0fdc34834f2660bb` through one session-2 and one session-8 commit, again with no session-9 changes. The new session-8 status and actual-law source interface were inspected to avoid repeating a gap already paid in its stated hardening window. Both commits are preserved.
+
+The final prepublication refresh found `04eefb254068a393efea18badf1f41e3590d267e`, adding only session-10 files. Those changes are also preserved without adding an unexamined mathematical premise.
+
+While publication was in progress, `main` moved to `f8102f02981797fdbdfc5f18def78cb9b39d9a94`. The comparison showed only session-7 files. The batch was rebased onto that head, preserving the new parallel work without changing its adopted dependencies.
+
+## 3. Third-batch continuation: matching and scalar curvature
+
+This section records the third batch. The fourth-batch advances and updated limits are in Section 2.
+
+### 3.1 The inherited odd projection pays the fixed-record matching obligation
 
 For each fixed bounded local spin-odd observable $O$, the inherited theorem gives a coefficient $\lambda_O$ such that, in the actual critical free state,
 
@@ -86,7 +274,7 @@ $$
 
 The theorem ensures this coefficient matches every fixed test; calibration against one bump alone would not prove that assertion. The unknown response in (TC3) is now the explicit even core. Repeating fixed-odd matching as an open prerequisite would be incorrect.
 
-### 2.2 Entire sources retain the quantitative response remainder
+### 3.2 Entire sources retain the quantitative response remainder
 
 Let $X_j=\Phi_a(f_j)$ and $Y_j=\Psi_a(O_\kappa,wf_j)$. The analytic note proves
 
@@ -114,7 +302,7 @@ $$
 
 The explicit error in (TC5)--(TC6) is $O(R^{-1})$ at variance normalization. The matched formula (TC3) has only a qualitative $o(1)$ total error. Along any joint subsequence of the finitely many normalized odd fields, their entire transforms and all mixed moments transfer. The extensive score $S_{w,\kappa}$ and even core $C_{w,\kappa}$ are not included in that tight vector; the result controls their response difference, not their separate limits.
 
-### 2.3 A smaller representative and the limits of exact local contacts
+### 3.3 A smaller representative and the limits of exact local contacts
 
 Write $\mathcal C=\sum_\alpha L_\alpha^2-I$. Its only nonzero coefficients are $+1/6$ at $\pm2e_i$ and $-1/6$ at $\pm e_i\pm e_j$. The radius-two odd field
 
@@ -146,7 +334,7 @@ For any finite block $S$, the kernel of conditional expectation onto its boundar
 
 Two different exact-algebra obstructions are proved. On the seven-site nearest-neighbor star, two explicit boundary assignments show $U-\lambda\sigma_0$ is outside the full nonlinear contact span for every $\lambda$ and every $\beta>0$. Separately, a nonzero degree-seven Walsh translation-orbit coefficient excludes $U-\lambda\sigma_0$ from the space of all finite differences plus bare, constant-coefficient one-site contacts. The first permits nonlinear contacts but no arbitrary differences; the second permits differences but only bare contacts. A finite matrix certificate for the combined finite dictionary is defined but not evaluated. None of these results contradicts the macroscopic matching in (TC2).
 
-### 2.4 Retaining center curvature pays the next error
+### 3.4 Retaining center curvature pays the next error
 
 Let $B_a(z,d)$ be the exact covariance of the spin pair with relative displacement $d$ and physical midpoint $z$ against $\Phi_a(f)\Phi_a(g)$, extended off its actual midpoint grid by translating the smooth sources. With $d_{ij}^\pm=e_i\pm e_j$ and $D_{ij}^\pm=\partial_i\pm\partial_j$, define
 
@@ -174,7 +362,7 @@ The remainder is $O(R^{-2})$ at variance normalization. The retained curvature i
 
 An alternative exact identity retains the true vertex grid for the axial pairs and the common plaquette midpoint grid for each diagonal pair. Taylor expansion is then applied to the weight, with the same $O(R^{-2})$ residual. The quadratic correction splits into an even face-diagonal pair response and the actual offdiagonal plaquette shear response. This is a concrete route for the next estimate, not a stress-matching theorem. The constants are for fixed compact weights; expanding conformal annuli require additional uniform bounds.
 
-### 2.5 Sources and concurrent work
+### 3.5 Sources and concurrent work
 
 The fixed-odd theorem was read in the frozen [local-odd projection note](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md), together with the later [local-odd field projection](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md) and its recorded exponential-moment refinement. The primary [Panis paper, Theorems 2.5 and 3.1](https://arxiv.org/html/2406.15243v2), was checked directly: the adopted dimension-three input is qualitative inner/outer current mixing and the direction-independent local current limit at criticality. The bounded parity insertions used here do not require a nonlocal connectivity extension or a higher-dimensional susceptibility theorem.
 
@@ -186,11 +374,11 @@ The publication base then advanced to `ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c`
 
 While the commit was being prepared, session 10 advanced `main` to `3b39cb87e927a6b3dc4da19363117d7bc59de365`. The comparison again showed only that other unit's files. Publication was rebased onto that head without changing the mathematical dependencies.
 
-## 3. Second-batch response formulas retained
+## 4. Second-batch response formulas retained
 
-The following records the quantitative formulas established in the second batch. Its fixed-odd matching obligation is now paid in Section 2.1, and its source-center remainder is refined in Section 2.4. The even-core response is still open.
+The following records the quantitative formulas established in the second batch. Its fixed-odd matching obligation is now paid in Section 3.1, and its source-center remainder is refined in Section 3.4. The even-core response is still open.
 
-### 3.1 The retained linear innovation is identified
+### 4.1 The retained linear innovation is identified
 
 Let $m_u=\tanh(\beta_c\sum_{v\sim u}\sigma_v)$, $q_u=1-m_u^2$, and
 $L_\alpha=\sum_iq_i^\alpha(\tau_{e_i}+\tau_{-e_i})/2$, using the fixed
@@ -248,10 +436,10 @@ $$
 
 This quantitative identity alone does not prove a fixed pure-power
 normalization or operator matching. The third batch supplies the
-fixed-odd matching by an inherited theorem, as recorded in Section 2.1.
+fixed-odd matching by an inherited theorem, as recorded in Section 3.1.
 The unknown scalar response is the explicit $D_w$ core.
 
-### 3.2 Temperature and amplitude are separate concrete obligations
+### 4.2 Temperature and amplitude are separate concrete obligations
 
 For
 $E_w=\sum_{\{u,v\}}(w_u+w_v)\sigma_u\sigma_v/2$, put
@@ -272,13 +460,13 @@ $$
 Thus bounded temperature compensation preserves the $O(R^{-1})$
 variance-normalized error. A controlled scalar-core response and
 matching the odd field to one common multiple of the original
-spin field were distinct second-batch obligations. Section 2.1 now
+spin field were distinct second-batch obligations. Section 3.1 now
 pays the latter qualitatively. A first-order local observable change
 cancels the displayed derivative term; it does not justify a finite
 perturbation of the critical family or differentiation of a scaling
 limit. No differentiability of a true critical surface is assumed.
 
-### 3.3 The Wick term is paid; scalar fusion is not
+### 4.3 The Wick term is paid; scalar fusion is not
 
 The exact factorization $P_x=\sum_\alpha(L_\alpha\sigma(x))^2$
 gives a lifted fourth-cumulant decomposition. The two cross-pair
@@ -305,13 +493,13 @@ component contributes $R(0)+R(a)-2R(a/\sqrt2)$: constants and
 quadratics cancel, arbitrary scalar fusion does not. That
 recentering error vanishes under target-power M0, but the
 unconditional variance-normalized infrared bound gives only
-$O(1)$ for it. Section 2.4 now retains its quadratic center term
+$O(1)$ for it. Section 3.4 now retains its quadratic center term
 explicitly, leaving an $O(R^{-2})$ residual at variance normalization.
 The exact lifted decomposition also remains valid. An independent-spin example in the note
 also shows why a small lifted Wick term cannot prove scalar
 irrelevance or non-Gaussianity of a smooth-field limit.
 
-### 3.4 One-step filters already defeat the blanket ratio
+### 4.4 One-step filters already defeat the blanket ratio
 
 In the explicit positive-transfer channel
 $d\mu_\alpha(\lambda)=\alpha(1-\lambda)^{\alpha-1}d\lambda$,
@@ -340,7 +528,7 @@ Thus $N=o(\sqrt R)$ forces its separated amplitude to zero but
 does not preserve its ratio. These are abstract representation
 results, not a construction or exclusion of an Ising virial.
 
-### 3.5 Sources synchronized in the second batch
+### 4.5 Sources synchronized in the second batch
 
 The actual variance normalization and original-model four-point
 bound were read in parallel session 3's
@@ -367,9 +555,9 @@ The publication base subsequently advanced to
 The commit comparison showed only that other unit's files; they
 were preserved without adding new mathematical dependencies.
 
-## 4. First-batch results retained: microscopic nonclosure
+## 5. First-batch results retained: microscopic nonclosure
 
-### 4.1 An exact obstruction to nearest-neighbor compensation
+### 5.1 An exact obstruction to nearest-neighbor compensation
 
 Use the symmetrically anchored bonds
 
@@ -428,7 +616,7 @@ It holds for arbitrary real finite weights and arbitrary finite nearest-neighbor
 
 For nonnegative weights, the obstruction also survives arbitrary smooth, two-sided **ferromagnetic pair extensions** through the original nearest-neighbor model. An absent edge has zero initial coupling and a local minimum at zero source, so its Hessian is positive semidefinite. It cannot supply the negative opposite-pair coefficient needed to cancel (S1). Signed non-nearest-neighbor or composite source counterterms are outside this obstruction.
 
-### 4.2 A constructive subtraction, with a paid response error
+### 5.2 A constructive subtraction, with a paid response error
 
 The obstruction does not imply failure of a continuum response theory. Condition on the even spins and set
 
@@ -474,7 +662,7 @@ Thus one explicitly identified microscopic noise component can be removed while 
 
 The second batch advanced this first-batch boundary: it identified the linear innovation and controlled its collision errors. The third batch applies inherited fixed-odd matching to (NS2)--(NS4), leaving the explicit even-core response as the remaining scalar obligation.
 
-### 4.3 Adding the parallel hardening scalar still leaves a second channel
+### 5.3 Adding the parallel hardening scalar still leaves a second channel
 
 During integration, `main` advanced to `17bfe834bde303a3e7160783bdd00bc489076071`, containing new session-6 and session-7 batches. Their status introductions were read. The relevant session-7 local-action definition and leading correction, including LE23, were then read in the [actual source](https://github.com/ACACIA0047/ising-model-cache/blob/17bfe834bde303a3e7160783bdd00bc489076071/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/local-effective-action.md). This comparison preserves the published scope: the parallel hardening result is not a new premise about a continuum scaling limit.
 
@@ -507,7 +695,7 @@ Taking the larger parity gives (S8b). The argument is independent of the proof o
 
 This means that temperature plus this one scalar hardening direction does not represent the entire microscopic anisotropy Hessian. Enlarging the source space to include both channels, or controlling an explicit slow-source projection, remains possible. No conclusion about the number of relevant continuum operators is drawn.
 
-## 5. First-batch improvement flux and contacts
+## 6. First-batch improvement flux and contacts
 
 For a scalar mixed insertion profile \(L\), define
 
@@ -544,9 +732,9 @@ An improvement can cancel an exterior dipole charge only with its compensating t
 
 The note gives a radial scalar \(l=1\) shell projector and a centered-difference lattice analogue with exact odd-part cancellation. Its lattice convention uses a site grid and the square of centered differences. Applying it to the inherited raw tensor with plaquette-centered offdiagonal components still requires explicit matching or reanchoring. For noncompact \(\rho\), only the unrestricted compact-test identity (S9) is available without additional tail control.
 
-## 6. First-batch criterion for controlled virial mixing
+## 7. First-batch criterion for controlled virial mixing
 
-The prior route seeks a uniform separated-channel contraction below \(1/16\), which would exclude a dimension-two scaling channel when the actual virial approximation and scaling hypotheses are supplied. The first batch made the operator-mixing uniformity requirement concrete; Section 3.4 above sharpens the support-only obstruction without invalidating this controlled criterion.
+The prior route seeks a uniform separated-channel contraction below \(1/16\), which would exclude a dimension-two scaling channel when the actual virial approximation and scaling hypotheses are supplied. The first batch made the operator-mixing uniformity requirement concrete; Section 4.4 above sharpens the support-only obstruction without invalidating this controlled criterion.
 
 For a positive contraction \(0\le T\le I\) and a source spectral measure satisfying \(\mu([1-x,1])\asymp x^\alpha\), explicit Fejer-polynomial filters of degree \(O(n)\) concentrate the normalized measure at \(1-\lambda=O(n^{-2})\). With \(n=R^q\), \(1/2<q<1\), their added physical support \(n/R\) shrinks and their reflected norm is one, but
 
@@ -596,7 +784,7 @@ A base certificate \(M_{2R}\preceq\kappa_0M_R\), \(\kappa_0<1/16\), therefore ex
 
 This uses only three finite Gram matrices and the actual coefficients. **The base Ising contraction and closure of the relevant operator sector remain unproved.** The theorem controls propagation of a certificate through a specified mixing operation; it does not generate the missing certificate.
 
-## 7. Inherited results retained, without changing their scope
+## 8. Inherited results retained, without changing their scope
 
 The starting-point search found substantial prior work. The initial parallel tasks were redirected when their basic candidate results were already recorded. The following are inherited, not new accomplishments of session 9.
 
@@ -612,11 +800,11 @@ The starting-point search found substantial prior work. The initial parallel tas
 
 The fixed-spin target and all its quantifiers are unchanged. In particular, a pressure tangent is not substituted for the prescribed \(c a^{3-\Delta_\sigma}\) normalization.
 
-## 8. Concrete continuation and remaining limits
+## 9. Concrete continuation and remaining limits
 
-1. **Estimate the explicit even core.** Use (TC3) with the same normalization and declared source class. Determine whether one common bounded temperature coefficient controls $D_w+\kappa C_{E,w}$ with the required source derivatives and contacts. The fixed odd insertion already matches one common spin amplitude; this no longer needs to be posed as an unresolved qualitative assumption. Quantifying its matching modulus is a distinct optional refinement. The quadratic noise, linear innovation, derivative remainder and contact errors also need not be rederived. The two parity choices are not asserted to commute or to be jointly orthogonal.
+1. **Identify the signed thermal direction in the explicit even core.** Start from (TC3) and the now available coefficientwise bound (FC1), same-profile envelope (FC3), and finite perturbation comparison. Determine whether one common bounded coefficient makes $D_w+\kappa C_{E,w}$ obey the required small response, with all declared source derivatives and contacts. The positive $O(R^2)$ envelope alone cannot choose that coefficient. Fixed-local odd matching is paid, and (FC9) also handles precompact quasilocal families under the original law. The actual changed retained law in (FC10) remains a separate obligation. Do not rederive the quadratic noise, innovation, or already paid contact identities.
 
-2. **Control the retained relative-channel and center-curvature responses.** Start from (TC10) or the exact vertex/plaquette midpoint formula. The $O(R^{-2})$ remainder is paid, while the quadratic center correction and even pair response remain. A shear/stress estimate must use the actual plaquette anchoring, with uniform bounds for any expanding family of weights. Smallness of the lifted Wick term or of a relative-channel-independent profile does not establish scalar irrelevance.
+2. **Decide the remaining scalar curvature criterion or pay its needed mixed response.** Formula (FC8) has removed the actual shear and orientation differences for fixed weights; the remaining unconditional question is $\chi_\square(R)=o(R)$. The target-power M0 premise with $\Delta>1/2$ would already pay this vanishing through (FC5), but that premise is not established for the full target. The unscaled relative-channel fusion response is still distinct. Expanding conformal weights require uniform versions of the retained bounds. Smallness of the Wick term or a relative-channel-independent profile does not establish scalar irrelevance.
 
 3. **Obtain an actual stress insertion with its contact normalization.** For the same lattice tensor and field normalization, construct the two-spin mixed insertion as a distribution, retain the collision region, and prove a vanishing bound for its explicit translation-Ward residual against compact smooth configuration tests. The source counterterm must be recorded on both sides of the identity. A separated divergence identity or a global translation formula is insufficient.
 
@@ -626,6 +814,6 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 6. **Keep improvement contacts and flux linked.** If a scalar improvement is used, track (S9)--(S11). For a bulk trace with noncompact Laplacian, retain the complete compact-cutoff identity until the required limit is justified. Cancelling an exterior charge alone cannot establish conformal covariance.
 
-The current limit is mathematical, not a missing routine repository operation: the actual model still lacks the required uniform mixed stress/trace estimates and virial-sector control. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate parts of the joint target. The new finite-model obstruction concerns a probe/counterterm class, so it is **not** a strict negative answer to the original problem.
+The remaining limit is mathematical: the actual model still lacks the required uniform mixed stress/trace estimates and virial-sector control. The combined finite quotient does not exclude arbitrary larger local dictionaries, and its particular $U$ certificate is still open. The quantitative boundary replacement (FC11) and qualitative quasilocal matching solve different parts of that issue. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate parts of the joint target. None of the finite-dictionary obstructions is a strict negative answer to the original problem.
 
 On resumption, reread [ENTRY.md](../ENTRY.md) in full, then this status and the relevant working note. Check the current repository for new parallel-unit results before choosing the next estimate. Do not repeat the already completed finite-Hessian, local-score, or finite-Mobius derivations without a concrete new reason.

@@ -4,6 +4,17 @@ Date: 2026-10-28 (America/Los_Angeles). Session 9, third exploratory batch. Work
 
 **Status.** The finite conditional identities, concentration estimates, radius-two reduction, and finite-dictionary obstructions below are proved for the actual nearest-neighbor Ising specification. They do not obstruct the known qualitative magnetic-scale matching of a fixed odd local observable. The full local `ENTRY.md` was reread before this continuation; other units remain read-only.
 
+**Fourth-batch continuation.** The [combined quotient](combined-contact-quotient.md)
+handles the seven-site nonlinear contact dictionary and all translation
+differences with both supports in its radius-two neighborhood simultaneously.
+Exact integer enumeration gives quotient dimension at least $3087$, and
+explicit finite families contain records outside that dictionary plus the
+spin line. This does not certify the particular $U$ used below. The same
+note replaces $U$ by its conditional expectation on a radius-$r$ boundary
+inside the scalar response at cost $C\chi(Cr)/\chi(R)\le Cr^2/R$ for bounded
+smooth cylinders. The corresponding entire-source result permits every
+fixed power $r\le R^\gamma$, $\gamma<1/2$.
+
 ## 1. Inherited facts and the distinction being studied
 
 Write

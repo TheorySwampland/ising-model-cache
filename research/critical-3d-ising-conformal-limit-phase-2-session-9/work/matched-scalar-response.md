@@ -5,6 +5,17 @@ from `main@019237b81ace44cb09e2da689831736680094289`.
 Status: source adoption and author derivation, without a new independent
 review or a novelty claim.
 
+**Fourth-batch continuation.** The [even-core envelope](even-core-thermal-envelope.md)
+now controls the retained even record coefficientwise by a positive local
+thermal response, including every magnetic source derivative. The
+[finite-perturbation note](finite-even-perturbations.md) gives an elementary
+fixed-range comparison, with the concurrent broader session-6 theorem
+explicitly credited. The [quasilocal extension](quasilocal-odd-matching.md)
+completes the fixed-local matching map in the summable-oscillation norm and
+allows uniformly controlled mesh-dependent families under the original
+critical law. None of these statements identifies the one signed thermal
+coefficient required to cancel the actual even core.
+
 ## 1. Outcome and correction of the continuation boundary
 
 The second batch left matching of the fixed odd record $B$ as an
