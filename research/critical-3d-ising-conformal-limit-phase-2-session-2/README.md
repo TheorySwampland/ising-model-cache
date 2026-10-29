@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban core propagation](work/balaban-core-propagation.md) | Raw-mark every occupied shape and pay target activity in a spatial column norm; this yields an exact fixed-scale local positive insertion action without a core-size cutoff |
+| [Bałaban nonlinear kernel](work/balaban-nonlinear-kernel.md) | Transfer the uncut marked-family coupling to complete spin outputs, construct a canonical infinite positive-factor kernel, and obtain finite local computations with shrinking physical collars |
+| [Bałaban amplitude geometry](work/balaban-amplitude-geometry.md) | Ordinary-pair variance and actual separator geometry improve the rarity-free nonlinear amplitude range to order n^-1, with arbitrary-boundary hidden uniqueness and sharper pressure localization |
+| [Bałaban resampling path](work/balaban-resampling-path.md) | Complete trajectory entropy pays repeated local-reference updates, including polynomial-length paths, admissible adaptive rates and exact decoder bridges between prescribed scales |
 | [Bałaban stopping moment](work/balaban-stopping-moment.md) | Extract an exact local strong pressure reference; its signed component remainder has paid exponential moments and an exterior-preserving local-resampling entropy bound |
 | [Bałaban positive locality](work/balaban-positive-locality.md) | An explicit weak positive amplitude gives a unique nonlinear hidden kernel and an exact complete local action without any insertion-size cutoff |
 | [Bałaban uncut activity](work/balaban-uncut-activity.md) | Raw-pin decomposition of large cores yields local cutoff, pressure-increment and fugacity-response errors independent of the total candidate volume |

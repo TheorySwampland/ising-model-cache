@@ -2,7 +2,220 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: local strong reference and controlled cutoff removal
+## Latest direction-2 continuation: uncut fixed-scale action and complete trajectory control
+
+This batch starts from main
+63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d, continuing this unit's
+1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c publication. The complete
+ENTRY and root instructions were reread. The intervening commit
+changed session 1 only. No other unit is modified, and unchanged
+proofs and numerical certificates were not independently rerun.
+The original non-Gaussian conformal-limit proposition remains open.
+
+The preceding fixed-scale core-size restriction is now removed for
+the specified positive insertion model on the original retained-good
+chart. This is a full real-positive action theorem under an explicit
+small-activity condition; it permits a fixed order-one fugacity.
+The new argument also gives complete spin-output locality and a
+canonical infinite positive-factor kernel. A separate result controls
+whole trajectories of the local strong-reference updates introduced
+in the preceding batch.
+
+| New result | Scope and manuscript |
+|---|---|
+| Activity-weighted all-shape comparison | Every possible occupied shape carries its complete raw core values. Target occupation mass is paid before summing a spatial column norm, uniformly in all shape sizes: [BPG6–BPG24](../work/balaban-core-propagation.md). |
+| Exact uncut positive action | Cell-vacancy pressure increments are localized by the new coupling, then by finite pair patches. Their radius telescope gives the complete retained action with a uniform exponential-diameter norm: BPG29–BPG42. |
+| Complete nonlinear spin kernel | Ordinary raw-pin decoders transfer the marked-family bound to every separator spin. Finite factor exhaustions give one canonical infinite kernel, and complete finite outputs admit local normalized calculations: [BNK8–BNK25](../work/balaban-nonlinear-kernel.md). |
+| Rarity-free amplitude improvement | A finite ordinary-pair variance estimate and the actual separator geometry replace a volume transportation cost by a square-root cost. The uncut arbitrary-boundary theorem now allows amplitude of order n^-1: [BAG5–BAG37](../work/balaban-amplitude-geometry.md). |
+| Multistep local-reference control | Exact stationary heat baths supply the reference path for additive forward entropy. A separately paid higher moment gives reverse path entropy; polynomial-length physical trajectories have vanishing total error: [BRP4–BRP32](../work/balaban-resampling-path.md). |
+
+### Why the large-core ceiling disappears
+
+The earlier anchor coordinate could hold a core of any shape; its
+worst-case influence therefore grew with the maximum permitted size.
+The new coordinate is indexed by each possible connected shape D,
+with states vacant or occupied with the full raw separator assignment
+on Gamma_D. Its exact occupied conditional submeasure is
+
+\[
+ r_D(d\omega\mid X_{-D})
+ =z^D b_D(\omega)\,
+ K^\tau(d\omega_{\Gamma_D}\mid
+                  \hbox{all other occupied raw values}).
+\]
+
+If D conflicts with another occupied shape it is forced vacant.
+Otherwise all other raw pins are separated from its support by at
+least one cell period. Applying the existing relative comparison in
+the original pair kernel gives
+
+\[
+ \|r_D\|\le t^{|D|},\qquad
+ t=Z_*Qe^{2\epsilon_n}.
+\]
+
+This is a conditional activity bound for the actual coordinate.
+There is no hard-label posterior to which a new correlation theorem
+has been assigned. Geometric interpolation preserves the complete
+occupied mass by Holder, so the influence majorant retains the
+target activity:
+
+\[
+ C_{DE}=2t^{|D|}
+ \left[\mathbf1_{\{D\not\sim E\}}+
+       \mathbf1_{\{D\sim E\}}\min\{1,K_{DE}\}\right],\quad D\ne E.
+\]
+
+The factor two pays a compatible removal-before-addition path.
+K_DE is the original raw-core cross-ratio majorant. For spatial
+weights m_v(D)=sum_{x in D}v(x), where v is exponentially Lipschitz,
+
+\[
+ \sum_Dm_v(D)C_{DE}\le\kappa_\alpha m_v(E),\qquad
+ \kappa_\alpha
+ =2(27+H_\alpha)\frac{te^\alpha}{(1-676te^\alpha)^2}.
+\]
+
+BPG15 gives H_alpha explicitly; at fixed alpha it is
+O(n^2 rho^n). The sufficient conditions are
+rho exp(alpha/m)<1, t exp(alpha)<1/676, and kappa_alpha<1.
+The finite stationary coupling uses this column bound, with no
+ceiling on either core size. In particular fixed positive fugacity
+is permitted at sufficiently small original good-chart Q.
+
+### Complete pressure and complete spin output
+
+Let eta_x indicate membership in the auxiliary insertion union.
+It is not the original bad flag. For a fixed lexicographic prefix
+P_x of the candidate cells,
+
+\[
+ A_x^\tau=\log Z_{P_x}^\tau-\log Z_{P_x\setminus\{x\}}^\tau
+          =-\log P_{P_x}^\tau(\eta_x=0),\qquad
+ P(\eta_x=0)\ge(1+B_\infty)^{-1}.
+\]
+
+Removing shapes outside a k-neighborhood changes this vacancy
+probability by an exponentially small amount independent of the
+total candidate volume. The error pays both distant roots and
+shapes long enough to reach from the target to that boundary.
+Finite free pair patches then localize every positive family
+weight before normalization. Clipping the local increment and
+telescoping in radius gives
+
+\[
+ \log Z_\Lambda^\tau=\sum_{x\in\Lambda}\sum_{k\ge0}\Phi_{x,k}^\tau,
+ \qquad \operatorname{supp}\Phi_{x,k}
+       \subset N_{2k+r+2}(x).
+\]
+
+BPG37 supplies the complete uniform exponential-diameter norm.
+At fixed r and positive rates with b<alpha/8, it is
+O(B_infinity+eta_(r+1)) as t tends to zero. The full strong
+retained density remains H(tau) exp(sum Phi) nu_int(d tau).
+This is an exact real local representation; complex analyticity
+has not been inferred from the probability coupling.
+
+BNK then couples the ordinary pair decoders attached to two
+raw-marked families. Remove noncommon pins, then add the new ones.
+The ordinary pin-influence envelope has summable rows and an
+exponential tail. It charges a whole raw face support at once,
+without a separate n^2 factor. As a result, changing positive
+factors outside N_k(o(F)) changes a complete finite raw-spin
+output F by at most C abs(F) Q_k, where Q_k is the BPG spatial
+forcing tail.
+
+Finite factor exhaustions consequently have consistent, uniform
+finite-output limits defining one canonical nonlinear hidden kernel.
+A further relative comparison on F union Gamma_(N_k(o(F))) yields
+a fully finite free-patch output law with the original retained
+fields and all positive normalizations kept. Its error has no
+exp(U times patch-volume) loss.
+
+This identifies the state selected by activating factors on the
+original ordinary pair kernel. It does not establish uniqueness
+among every possible nonlinear DLR state with arbitrary raw
+boundary conditions. Nor does it select an infinite reweighted
+critical retained marginal. Both distinctions remain explicit.
+
+At logarithmic cell size and logarithmic radius index, the
+conditional whole-window spin error vanishes while its extra
+physical collar is O(a log(1/a)^2). A squared-logarithmic radius
+makes the error smaller than every fixed power, with collar
+O(a log(1/a)^3). The latter transfers fixed polynomially bounded
+finite spin-output moments at any prescribed normalization, under
+the same retained marginal; it does not identify the scaling exponent.
+
+### A complementary theorem without the rare chart
+
+BAG improves the direct nonlinear block comparison from n^-3
+to an explicit amplitude U_geo=Theta(n^-1). It uses the actual
+O(n^2) raw occupancy of a period-sized block and the O(1) number
+of flag supports meeting that block. An ordinary-pair Doob
+martingale gives a variance bound for every Hamming-Lipschitz
+function. Finite transportation duality then replaces the old
+block-diameter reweighting cost by its square root.
+
+This theorem needs no good-chart rarity. It retains arbitrary
+real fields, raw pins, and arbitrary-raw-boundary hidden-kernel
+uniqueness, throughout its smaller amplitude range. Its improved
+boundary-shell count gives pressure localization of order
+n^2(k+1)^2 exp(-c_*k), and a complete local action norm bounded
+by C U[p_U+p_U^(1-theta)n^(2theta)]. Thus it remains useful
+outside the chart required by BPG, rather than asserting the
+same uniqueness scope at order-one amplitude.
+
+### Complete trajectory rather than repeated use of the old law
+
+Let P_W be the exact record heat bath and Q_(W,R) its local strong
+reference replacement from BSM. Starting both experiments from the
+same true record law nu, every prescribed exact heat bath leaves
+nu invariant. Therefore the full forward path entropy is
+
+\[
+ D(\mathbf P_N\Vert\mathbf Q_N)
+ =\sum_i\nu D(P_{W_i}\Vert Q_{W_i,R_i})
+ \le\sum_i[M_i+L_i(1)].
+\]
+
+The costs are averaged under the exact path. No rarity estimate
+is reused under the approximate intermediate law. Reverse path
+entropy has a separate proof: a conditional-normalizer moment
+bound and Holder across time pay moment order proportional to N.
+For the local reference itself, BRP13 gives
+
+\[
+ D_{\rm sym}(\mathbf P_N,\mathbf Q_N)
+ \le6a_s\sum_i b_i|W_i|G_v(\zeta e^{4Nb_i}),
+ \qquad 4N\max_i b_i<\vartheta-2\log124.
+\]
+
+A logarithmic physical cell size and a patch exponent
+2 log n+(3+p+epsilon)log(1/a) pay a polynomial number
+N=O(a^-p) of updates over physical windows. The entire path has
+symmetric entropy O(a^epsilon n^-3), while the strong reference
+interaction keeps bounded coarse range and vanishing physical
+range. Common complete observation channels preserve the bound.
+
+The note also proves an admissible exterior-measurable adaptive
+schedule, countable summable paths, and zero-cost common exact
+decoder/re-encoder bridges between prescribed true record scales.
+Those bridges still retain the full original-spin decoder.
+True initialization, changed exterior laws at equilibrium, and
+critical scale closure have not disappeared.
+
+### Current boundary
+
+The fixed-scale positive insertion module no longer needs a
+maximum component size under its stated activity criterion.
+The remaining main task is propagation of the strong retained
+action and its actual law through a genuine critical scale change,
+including the exceptional retained region and any new source chart.
+The new positive action, canonical hidden kernel, and trajectory
+comparison do not by themselves prove that propagation, a fixed
+pure-power normalization, non-Gaussianity, or full conformal covariance.
+
+## Previous direction-2 continuation: local strong reference and controlled cutoff removal
 
 This batch starts from main
 `ab8d2bbfa87bde96c8da181ec60da16875abf0a5`, continuing this unit's
