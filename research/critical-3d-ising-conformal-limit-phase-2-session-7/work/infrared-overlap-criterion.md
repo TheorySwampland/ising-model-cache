@@ -2,6 +2,8 @@
 
 Date: 2026-10-29 (UTC), fifth exploration batch. Status: author derivations, not independently reviewed. The central theorem is explicitly conditional on an infrared estimate that has not been proved for the three-dimensional quartic family. The window algebra, transfer argument, counterexample to an exchange of limits, and cutoff scaling identity are complete.
 
+**Seventh-batch refinement.** [susceptibility-adaptive-window.md](susceptibility-adaptive-window.md), SW27–SW37, uses the proposed soft law's own tightness to enlarge the sufficient onset range to \(L_{\rm IR}(g)=o(g^{1/(3-2\Delta)})\), with the same exact family, fixed exponent and amplitude limit as IO1–IO4. A polynomial infrared error has an overlap window when \(\omega>(3-2\Delta)\kappa\). The required uniform infrared approximation remains unproved. The older \(o(\sqrt g)\) criterion below remains a sufficient exponent-independent statement.
+
 The new hardening estimate permits a sharper research question than separate existence at each quartic strength: how rapidly may the infrared onset length grow with \(g\)? A uniform onset \(o(\sqrt g)\) is sufficient for the currently proved bridge. A polynomial error \(g^\kappa a^\omega\) has a usable window when \(\omega>2\kappa\). These are sufficient conditions for this comparison method, not claimed necessary physical conditions.
 
 ## 1. The exact family and the genuinely additional input

@@ -1,5 +1,7 @@
 # Positive finite-amplitude completions of the quartic sign action
 
+**Seventh-batch continuation.** [positive-completion-comparison.md](positive-completion-comparison.md) uses the attractiveness of the actual spin laws to obtain a valid magnetic comparison at the full \(O(g^{-N})\) action accuracy. Its finite-box relative-entropy and whole-sign-law bounds retain the actual quartic susceptibility. These comparisons are at a common physical temperature and do not assert \(O(g^{-N})\) accuracy of the completion's own critical temperature. [nonlinear-observable-correctors.md](nonlinear-observable-correctors.md) uses RC26 to construct an optimal explicit local observable correction with a complete \(O(g^{-3})\) remainder.
+
 Date: 2026-10-29 (UTC), sixth exploration batch, continuing from
 `f8102f02981797fdbdfc5f18def78cb9b39d9a94`. Status: author derivations,
 not independently reviewed or formally certified.

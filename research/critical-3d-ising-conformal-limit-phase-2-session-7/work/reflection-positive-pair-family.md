@@ -20,6 +20,8 @@ must not be conflated. The useful fresh-box law has covariance
 \((I-qA_D)^{-1}\) for its auxiliary field; it is not obtained by restricting the
 infinite resolvent to \(D\).
 
+**Seventh-batch refinement.** [susceptibility-adaptive-window.md](susceptibility-adaptive-window.md), SW13–SW31, sharpens the moving comparison parameter to \(\min\{\chi_{R_g}(N),\chi_g(N)\}/g^2\), with weighted full-field \(L^2\) error of its one-sixth power. One-side tightness at a proposed fixed exponent \(\Delta\) makes \(g(a)^2a^{3-2\Delta}\to\infty\) sufficient. This is still a comparison with the resolvent reference; fixed-strength universality with the original Ising model remains open.
+
 ## 1. Exact four-spin positivity and the need for a tail
 
 Consider the reflection kernel
@@ -741,6 +743,15 @@ its inverse come from the explicit critical resolvent comparison
 model. No exclusivity claim is made for the Gaussian tilt identity.
 
 ## 8. Sources and scope
+
+**Concurrent continuation.** Session 8's
+[soft-odd-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/soft-odd-projection.md)
+develops a fixed-resolvent-model odd projection and a conversion for
+the actual sitewise sign of the Gaussian physical field, beyond RP's
+latent-label conversion. Its opening result and model boundary were
+read at seventh-batch publication; its proof is a separate author
+derivation and is not used in RP1–RP39 or SW. The actual fixed-strength
+quartic projection and original-model universality remain distinct.
 
 
 - **[WE]** Session 6, [weak-even-fk-comparison.md](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md),

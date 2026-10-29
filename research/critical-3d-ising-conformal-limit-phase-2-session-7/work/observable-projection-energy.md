@@ -1,5 +1,7 @@
 # Observable projection by heatbath energy and finite conditional blocks
 
+**Seventh-batch continuation.** [nonlinear-observable-correctors.md](nonlinear-observable-correctors.md) reduces the complete second-order conditional mean to an explicit scalar, spatial Laplacians, a paid heatbath contact and one bounded six-neighbor record, with an \(O(g^{-3})\) remainder. The local correction is optimal in the summed oscillation norm. The residual has strictly positive magnetic response, so the displayed second-order scalar cannot be the final field factor. Its remaining non-scalar content is isolated by one explicit susceptibility determinant; neither that determinant's decay nor the full certificate below has been proved.
+
 **Date:** 2026-10-29. **Status:** author derivations, with the inherited
 effective-action and source-moment results stated below as inputs. No
 independent audit or numerical certification is claimed.
