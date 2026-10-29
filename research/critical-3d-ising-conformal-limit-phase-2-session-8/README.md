@@ -6,36 +6,51 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** Five exploration batches now
-include a growing-depth comparison of the actual Ising and hardening
-retained laws, a finite nonlinear observable quotient, and a sharp
-full-field stability criterion for uniform conditional errors.
+**The complete target remains open.** Six exploration batches now
+distinguish the original-law odd projection, a new fixed-strength
+projection for the resolvent reference, and the still-open actual
+fixed-g quartic projection. They also compare complete actual laws
+under explicit magnetic or thermal conditions.
 
-The fifth batch reconstructs the complete relative retained action
-directly at each terminal level. Along \(g(a)=a^{-3}\), a period schedule
-chosen in the inherited hidden-mass constants admits unbounded depth,
-vanishing physical predictor range, and actual retained source TV error
-\(O(a^{1/6})\). It avoids accumulating intermediate exponent losses.
-Its locality class still depends on the mesh.
+The sixth batch extends the needed single-current local mixing
+argument to session 7's reflection-positive resolvent pair family,
+paying its long edges. In that fixed model, its latent labels,
+Gaussian physical field, and actual sitewise signs have the same
+variance-normalized field up to positive constants. The physical
+sign/label coefficient is \(1+O(e^{-cg})\). This does not establish
+fixed-g quartic/Ising universality.
 
-The actual heatbath dynamics supplies growing local representatives of
-the same possible critical field, with source entropy cost proportional
-to \(t b_a^2a^{-3}\). A separate actual-family theorem proves that the
-best parity-conditional product decoder has microscopic KL of order
-volume/\(g^2\), yet smooth-source error \(O(g^{-1}b_a^2a^{-3})\).
-The exact retained critical prior remains strong.
+A nonlinear block-contact theorem gives whole-source symmetric-KL
+cost \(O(|B_r|\|h\|_2^2)\), including overlapping blocks and every
+generated interaction. It upgrades session 7's actual-law scalar
+certificate to bounded source experiments; convergence of the
+certificate remains unproved. Separately, the original quasilocal
+odd projection now survives actual changes of the full law in the
+paid conditional-defect window, including the entire scaled
+hardening mean remainder.
 
-For all laws whose single-spin conditional half-log-odds are within
-\(\epsilon_a\) of the original critical specification, the full-field
-\(W_1\) modulus is \(O(b_a a^{-3}M(\epsilon_a))\), sharp over that
-entire class. This uses the original magnetic response M and supplies
-no assumed magnetic exponent.
+Complete even perturbations admit a free-state field comparison
+with thermal cost \(d_a(\epsilon/a^2)^{1/6}\) and the explicit
+upper-envelope phase cost \(c_a a^{-3}m_+\). A true even temperature
+shift proves that the latter cannot generally be omitted. The
+theorem covers selected free limits, not arbitrary Gibbs phases.
 
-A closed critical observable projection, scale-uniform strong-law
-evolution, and strict spatial contraction O1 remain missing. Read
-[output/status.md](output/status.md) for the assumptions, proof map,
-and next actual-model gates. All new results are exploratory and have
-not received independent review.
+The earlier growing-depth actual retained-law comparison, nonlinear
+heatbath quotient, and microscopic-information/source separation
+remain available. Scale-uniform strong-law evolution, the actual
+fixed-g physical projection, and strict spatial contraction O1
+remain unresolved. Read [output/status.md](output/status.md) for
+the model-specific assumptions, proof map, and next gates. All new
+results are author derivations without independent review.
+
+## Sixth-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Fixed-strength proxy odd projection](work/soft-odd-projection.md) | Paid long-range current mixing; projection of quasilocal odd labels and the proxy's actual physical sitewise signs; bounded direct quartic endpoint mark and explicit clone-bound obstruction | Fixed resolvent model; the required quartic tangled-current mixing remains open |
+| [Nonlinear block contacts](work/block-contact-source-flow.md) | Block-volume whole-source bounds, growing finite-halo predictors, and actual fixed-g scalar-certificate/source consequences | Complete exterior dependence retained; no block gap; actual certificate convergence still required |
+| [Odd projection under changing laws](work/changing-law-odd-projection.md) | Uniform compact-family projection under actual non-FKG/nonstationary laws; entire sources; scalar projection of the complete scaled hardening remainder | Original-IIC coefficient and magnetic conditional-defect window; no fixed-g universality |
+| [Complete even free-state stability](work/even-critical-stability.md) | Infinite-volume thermal comparison with its phase cost, an exact four-spin one-sided example, and a necessary zero-mode condition | Selected free-volume limits; all-phase and arbitrary critical-calibration extensions are not asserted |
 
 ## Fifth-batch proof notes
 
@@ -98,7 +113,10 @@ The fourth started at
 25ae21286e9a5065ea943f6226ae63ccbe300daf and is committed at
 [339bf7d](https://github.com/ACACIA0047/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb).
 The fifth started at
-1f531937af2adc23b6327716f3c21a77b242da7f.
+1f531937af2adc23b6327716f3c21a77b242da7f and is committed at
+[3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
+The sixth started at
+c2dee357a8aec69ab20467a588e44bd14622b964.
 Dates use 2026-10-28 (America/Los_Angeles).
 
 The complete unit entry was read at the start of each batch.
@@ -108,26 +126,32 @@ session 7's hardening bridge, residual/Walsh identities, and structural
 clustering of existing limits, and session 2's hidden mass and earlier
 unperturbed growing-period diagonal, are credited.
 
-The projections on boundary-source coefficients are not the critical
-projections on density perturbations required by O1. The retained
-action and source densities are not identified with a finite critical
-basis merely because they are local and have a specified parity.
-An extensive microscopic Fisher norm can coexist with a negligible
+The projections on boundary-source coefficients remain distinct from
+the critical projections required by O1. The original fixed-local
+and compact quasilocal odd projection is now an adopted theorem;
+SO extends it to the particular fixed resolvent law, and CP pays
+a shrinking change of actual law. These facts do not construct
+the fixed-g quartic projection or a compact invariant family of
+growing observables under rescaling.
+
+An extensive microscopic Fisher norm can coexist with negligible
 physical-source response; CR proves this for the complete actual
-hardening family.
+hardening family. Conversely, evenness and a small interaction
+norm do not remove the actual thermal zero mode; EC pays it and
+gives a necessity example.
 
 On resumption, reread ENTRY.md in full, then the current status.
-Use GP9--GP15/GP24--GP36 for the moving growing-depth action/source
-comparison, HO10--HO17/HO25--HO37 for the nonlinear quotient and
-dynamics, CR22--CR44 for the actual conditional information sector,
-and MD17--MD26 for the magnetic-defect window. NF32 remains paid
-within the explicit hardening band by TE, and GP extends its
-common-source bracket to the admitted growing terminal depth.
+Continue from SO Sections 3--6 and 8--9, BC11--BC30,
+CP20--CP36, and EC9--EC26. The earlier GP/HO/CR/MD and
+QF/TE/RA/RT conclusions remain active dependencies. NF32 remains
+paid in the explicit hardening band, and GP supplies the admitted
+growing-depth retained comparison.
 
-The next task is a closed physical critical projection and strong-law
+The next work is a fixed-g quartic current-mixing or block-certificate
+proof, a paid thermally projected retained response, strong-law
 evolution under spatial rescaling, or a same-model scale-Cauchy
-estimate. The retained \(Q_R\) response, the even action/odd observable
-pair, and scale-independent normalization remain explicit obligations.
-Do not repeat completed source-jet composition, trace bounds,
-conditional-noise calculations, or generic observation catalogues
+estimate. Keep the exact retained \(Q_R\) response, nonlinear
+observable, normalization ratio, and state selection explicit.
+Do not repeat completed source-jet composition, anchor-flow,
+trace, conditional-noise, or generic observation calculations
 without a new mathematical reason.
