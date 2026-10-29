@@ -723,3 +723,22 @@ proofs is used. Only this new own-unit note was written.
 [UD-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/unrestricted-source-decoupling.md
 [QMC-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
 [SC-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/cluster-mark-spectral-constraints.md
+
+## Eleventh-batch continuation: the ambient contribution is paid
+
+[Connected mark concentration](connected-mark-concentration.md)
+first sums the second endpoint and proves the smaller actual
+root-density moment/entropy cost. A two-window physical
+comparison then pays concentration of ambient averages of
+every complete quasilocal mark on mesoscopic boxes \(R^b\),
+\(b>5/12\), even under the connected-root bias.
+The complete scalar variance can therefore be reduced to
+the remaining cluster-versus-ambient selection contrast.
+
+That contrast is not an error to discard: for the actual
+degree/intensity Ward mark, its cluster mean tends to zero
+but its ordinary mean is strictly negative, so the contrast
+has a nonzero constant limit. CMC39 also gives a probability-
+weighted Poisson--Ward approximation bound with the root
+density cost explicit. The complete mark's contrast variance
+and running mean remain unpaid.

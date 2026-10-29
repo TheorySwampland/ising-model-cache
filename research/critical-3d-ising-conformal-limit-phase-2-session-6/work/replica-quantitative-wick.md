@@ -723,3 +723,19 @@ general fixed overlap characteristic sources without
 the local-source restriction. None of these quantitative
 overlap conclusions resolves magnetic noncollapse,
 rotation, or conformal invariance.
+
+## Eleventh-batch continuation: arbitrary sources and Wasserstein bounds
+
+[Replica characteristic propagation](replica-characteristic-propagation.md)
+uses these factorial moment errors in a finite Taylor expansion.
+It removes the small-source restriction, with arbitrarily small
+exponent losses: same-covariance characteristic error
+\(O(Q_R^{1/2-\eta})\), or \(O(Q_R^{1-\eta})\) for bipartite
+graphs, and four-cycle operator error \(O(Q_R^{1/4-\varepsilon})\)
+at arbitrary fixed overlap strengths.
+A growing frequency window and moment-paid Fourier smoothing
+give Wasserstein error of order
+\(\sqrt{\log\log(1/Q_R)/\log(1/Q_R)}\) for the whole finite
+overlap vector and its joint comparison with actual magnetic
+marginals. CP7 retains arbitrary one-replica \(L^2\) weights.
+The condition \(Q_R\to0\) remains unproved.

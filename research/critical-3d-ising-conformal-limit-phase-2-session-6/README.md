@@ -4,20 +4,41 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The tenth batch
-gives direct finite errors for joint replica Gaussian approximation,
-an exact posterior-response supermartingale, and matching fixed-window
-upper and lower bounds for the original pin-response rates.
-Relative finite-box Binder certificates and annular connected-endpoint
-mark certificates make two remaining approximation problems explicit.
+**Current conclusion:** the full problem remains open. The eleventh batch
+pays the ordinary-pin first-order profile, extends replica factorization
+to arbitrary fixed characteristic strengths and Wasserstein distance,
+and identifies actual replica products above the radial mass endpoint.
+It also proves ambient mark concentration under the connected-root bias,
+while retaining an explicit nonzero cluster-selection contrast.
 The original correlation convergence, fixed magnetic amplitude,
 positive Binder floor, and full conformal field remain unproved.
+
+## Work from the eleventh batch
+
+Starting snapshot: 1561a78047895d1c7b1fb505cf9f956014ef1dc8.
+The root guide and complete unit entry were read. Related units and
+primary spatial inequalities were consulted at their stated scopes.
+
+| Note | Result and scope |
+| --- | --- |
+| [Ordinary pin asymptotics](work/ordinary-pin-asymptotics.md) | An exact positive variance balance and a mixed-cumulant bridge pay both former UP35 errors. Ordinary Poisson and iid rates equal the physical magnetic third-derivative response up to relative Binder-scale error, uniformly on every fixed normalized window. On a vanishing-Binder branch their first-order profiles are linear. No positive Binder amplitude or natural growing-window capture is proved. |
+| [Arbitrary replica sources and distribution metrics](work/replica-characteristic-propagation.md) | A finite Taylor argument removes the small-source restriction, giving near-power characteristic and operator errors. The whole finite overlap array, also jointly with actual magnetic marginals, has Wasserstein error of order \(\sqrt{\log\log(1/Q_R)/\log(1/Q_R)}\). The actual \(Q_R\) remains in every bound; its decay is not proved. |
+| [Replica product identification](work/replica-product-identification.md) | Under actual radial regular variation with index \(\rho>3/2\), MMS spatial translation control identifies every overlap subsequential limit as the mollified product of its constituent magnetic limits, with all Schwartz moments. An actual unit-covariance limit additionally fixes the bubble amplitude; at \(\Delta=3/4\), it is \(4\pi c^{-4}\log R\). The required covariance premises remain unproved. |
+| [Concentration under the connected-root bias](work/connected-mark-concentration.md) | The root density has a smaller moment/entropy cost after summing the second endpoint. Two-window ordinary local mixing then pays ambient concentration of every complete quasilocal mark on boxes \(R^b\), \(b>5/12\), under that bias. An actual Ward mark has a nonzero cluster-versus-ambient contrast, so the remaining cluster-selection variance and mean cannot be discarded. |
+
+The pin argument retains ordinary input histories and credits the
+session-3 persistence and ghost-response inputs. The product theorem
+retains original replicas and does not select a magnetic law.
+The mark theorem retains the entire finite-hardness quartic correction.
+All statements are exploratory author derivations, not independently
+reviewed results or claims of literature priority.
 
 ## Work from the tenth batch
 
 Starting snapshot: 89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
 The root guide and complete unit entry were read. Related units and
 frozen Phase 1 sources were consulted read-only.
+Published in 83b55f921701dceb94bec7b2797b804cd2b8f675.
 
 | Note | Result and scope |
 | --- | --- |

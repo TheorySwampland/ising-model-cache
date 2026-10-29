@@ -600,3 +600,26 @@ limits along their actual convergent subsequences. Conditional
 convergence against complete base replicas has its precise
 additional-replica scope. None of these conclusions selects
 the magnetic field law or its fixed amplitude.
+
+## Eleventh-batch continuation: the product branch is identified
+
+[Replica product identification](replica-product-identification.md)
+extends Section 7's bounded nonzero product normalization to a
+law identification. Under actual \(C\in{\rm RV}_\rho\),
+\(\rho>3/2\), every magnetic subsequence has the actual
+overlap limit \(\Phi^a\Phi^b\), defined by \(L^2\) mollification,
+jointly with the constituent fields and all Schwartz moments.
+MMS pays a quantitative spatial translation estimate; a positive
+Fourier smoother pays the same-replica approximation.
+Strong covariance-kernel convergence also fixes the canonical
+bubble amplitude along that magnetic subsequence.
+
+Under the separate actual unit-covariance scaling premise,
+MMS upgrades weak covariance convergence to a uniform
+pointwise asymptotic. At \(\Delta=3/4\), this gives
+\(B_R\sim4\pi c^{-4}\log R\), resolving the coefficient
+under that stronger hypothesis. It is not a consequence
+of radial endpoint regular variation alone.
+The concurrent [CP note](replica-characteristic-propagation.md)
+quantifies the \(Q_R\to0\) branch at arbitrary characteristic
+strengths and in finite-array Wasserstein distance.

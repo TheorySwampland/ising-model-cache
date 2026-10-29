@@ -584,3 +584,17 @@ scaling limit has been established.
 [FP]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
 [RR]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md
 [PM]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
+
+## Eleventh-batch continuation: the ordinary profile is paid
+
+[Ordinary pin asymptotics](ordinary-pin-asymptotics.md) pays both
+weighted errors in UP35. An exact ordinary residual-field variance
+balance and a mixed-cumulant product drift give
+\(\mathscr I_R^0(t)=1-F_R''(t)+o(\mathfrak B_Rt^2)\).
+One-sided persistence and response-weighted count tails then yield
+\(r_R(t)=-F_R'''(t)+o(\mathfrak B_Rt)\) and the corresponding
+exact-count profile, uniformly on every fixed normalized window.
+On \(\mathfrak B_R\to0\), the ordinary profiles are first-order
+linear. The previous proof above is unchanged; its formerly
+unpaid ordinary-record interface is resolved by OA43--OA44.
+No positive Binder floor or natural growing-window capture follows.

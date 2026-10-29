@@ -1,9 +1,9 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **relative finite Binder certificates, an exact posterior
-response supermartingale, quantitative replica Wick/magnetic
-decoupling, and annular connected-endpoint mark certificates**.
+interface: **ordinary-pin first-order asymptotics, arbitrary replica
+source and Wasserstein estimates, conditional magnetic-product
+identification, and complete ambient concentration under root bias**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -36,6 +36,9 @@ cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 It was committed as 89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
 The tenth batch started at
 89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
+It was committed as 83b55f921701dceb94bec7b2797b804cd2b8f675.
+The eleventh batch started at
+1561a78047895d1c7b1fb505cf9f956014ef1dc8.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -84,6 +87,15 @@ mark decomposition with its intrusion-conditioning obstruction.
 The publication refresh credits concurrent session-3 production
 bounds and session-7 complete corrected-mark developments.
 Section 14 records the new statements and their remaining premises.
+The eleventh batch pays the two ordinary-record errors left in UP35,
+using an exact variance balance and a mixed third-cumulant bridge.
+Finite Taylor remainders extend the replica estimates to arbitrary
+characteristic strengths and actual distribution metrics. MMS cone
+monotonicity identifies replica products on the strictly super-endpoint
+radial branch and pays a logarithmic amplitude under an actual unit
+covariance premise. The connected-root moment bound and a two-window
+physical comparison pay ambient concentration of complete marks.
+Section 15 retains the remaining cluster-selection contrast explicitly.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -91,17 +103,18 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch gives finite quantitative Wick errors for the actual
-replica-pair array, including its covariance and magnetic factorization
-costs. An exact third-cumulant supermartingale under the actual
-terminal-field record supplies a pointwise upper response bound;
-the ordinary iid/Poisson rates are now comparable to the existing
-Binder mass times normalized time throughout every fixed window.
-Relative Gaussian Binder certificates pay finite-volume and all-radius
-interpolation errors even if that mass is small. The quartic/sign
-determinant is reduced to explicit connected-endpoint mark averages,
-with a concrete obstruction to importing remote-source local recovery.
-Section 14 records the precise new results and concurrent provenance.
+The latest batch identifies the ordinary iid/Poisson response with
+the actual magnetic third derivative at relative Binder precision,
+uniformly on fixed windows; both previously unpaid UP35 errors vanish.
+Finite replica errors now cover arbitrary characteristic strengths
+and Wasserstein distance. Under actual radial regular variation
+above index \(3/2\), replica overlaps are products of their magnetic
+limits; under an actual unit covariance premise, the endpoint
+logarithmic coefficient is also fixed. None of these premises is
+proved. Complete ambient mark averages concentrate under the actual
+connected-root bias, leaving an explicitly retained cluster-selection
+contrast; a Ward example shows that its mean need not be zero.
+Section 15 records the new results and concurrent provenance.
 Actual correlation convergence, fixed magnetic amplitude, positive
 pressure variance, and the original non-Gaussian full-sequence field
 law remain open.
@@ -117,7 +130,7 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--14 extend their scope and specify the remaining
+conclusions; Sections 7--15 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
@@ -127,7 +140,7 @@ Keep the following statements separate:
 | V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit and convergence of one mixed Gaussian correlation. Finite free-box windows now bound the running heat exponent quantitatively; no increasingly accurate windows or pressure noncollapse are proved. |
 | Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | The same correlation limit selects radial index \(\rho\in[3/2,2]\); a positive pressure-variance limit then selects \(q=(3+\rho)/2\). Explicit finite phase bounds do not establish these limits. |
 | A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | The finite signed mixed-correlation series still retains the intrinsic amplitude drift. The new quartic/sign scalar criterion separately requires convergence of its own signed regression drift; it does not identify that scalar with the original Ising amplitude. |
-| Full-law and higher-moment uniqueness | **Unproved** | One Gaussian determinant suffices for whole-source quartic/sign matching; its connected-endpoint certificate remains unpaid. Direct finite Wick and operator errors quantify replica decoupling on \(Q_R\to0\), which is not established. Relative finite Binder certificates and two-sided clock bounds do not select a positive Binder floor or the original magnetic law. |
+| Full-law and higher-moment uniqueness | **Unproved** | Ambient complete-mark fluctuations are now paid under root bias, but the remaining cluster-selection contrast needs concentration and mean convergence. Replica Wasserstein estimates retain \(Q_R\), while magnetic-product identification assumes actual radial regular variation. Neither result selects a magnetic law. Relative Binder certificates and ordinary first-order profiles still allow the Binder amplitude to vanish. |
 
 Nonzero pressure tangents, the target two-point normalization and special
 conformal covariance retain their separate obligations. Session 7's
@@ -2393,7 +2406,322 @@ concentration. Whole-field matching follows if the annular
 quantities vanish; a fixed scalar still requires convergence
 of their running mean.
 
-## 15. Best next research targets
+## 15. Eleventh batch: ordinary profiles, replica products, and paid ambient marks
+
+### 15.1 The original pin rates follow the physical magnetic response
+
+The full proof is in
+[ordinary-pin-asymptotics.md](../work/ordinary-pin-asymptotics.md),
+OA1--OA44. Use the original variance-one compact nonnegative source,
+\(F_R(t)=\log\mu e^{tX_R}\), Binder parameter
+\(\mathfrak B_R=-\kappa_4(X_R)\), and unchanged ordinary iid
+and Poisson input. Let \(r_R(t)\), \(k_{R,n}\), and
+\(\mathscr I_R^0(t)\) be the nonlinear rate, the rate after
+exactly \(n\) visits, and the integrated ordinary rate.
+For every fixed \(T<\infty\),
+\[
+ \begin{split}
+ \mathscr I_R^0(t)&=1-F_R''(t)+o(\mathfrak B_Rt^2),\\
+ r_R(t)&=-F_R'''(t)+o(\mathfrak B_Rt),\\
+ k_{R,n}&=-F_R'''(n/W_R)+o(\mathfrak B_Rn/W_R).
+ \end{split}
+\]
+The first two errors are uniform for \(0<t\le T\), including
+arbitrarily small times. The last is uniform for every
+\(1\le n\le\lfloor TW_R\rfloor\), including fixed counts.
+These are full-critical-family comparisons; no vanishing-Binder
+premise is required for them.
+
+The finite-graph balance behind the result is exact:
+\[
+ \mathscr I_H^0(t)=v-F''(t)-D(t)-E(t),\qquad D(t),E(t)\ge0 .
+\]
+Here \(D\) is the integrated difference between the negative
+third cumulant and the single-pin-denominator rate, evaluated
+under ordinary prefixes with residual field; \(E\) is the
+integrated decrease of the regression rate when that residual
+field is added. Consequently
+\[
+          0\le\mathscr I_H^0(t)\le v-F''(t)\le Kt^2/2
+                  \qquad(t\ge0)
+\]
+without a small-\(Mt\) restriction.
+
+The new payment is a mixed-cumulant version of the actual-field
+posterior supermartingale. With \(k_i=-\kappa_3(X,X,\sigma_i)\),
+\(m_i=E\sigma_i\), and the original source coefficients retained,
+the product \(\mathfrak z=\sum_iw_im_i k_i\) satisfies
+\[
+              \mathcal L_{\rm fld}\mathfrak z
+                         \le2M^2(v+2m_X^2).
+\]
+This uses session 3's ghost pairing bound and its original
+overlap contraction, not an absolute record-law distance.
+The actual posterior-mean bracket and prefix-density domination
+then pay \(D+E\) by \(Kt^2\varepsilon_H(t)\), with the
+explicit budget OA25. At variance one, on fixed windows,
+\[
+           \varepsilon_R(T)=O_T(M_R+M_R^2/\mathfrak B_R)
+                             \longrightarrow0 .
+\]
+One-sided persistence and shrinking forward/backward averages
+turn this cumulative estimate into the rate comparison.
+Positive Poisson-series coefficients handle fixed counts;
+response-weighted exponentially tilted tails handle growing
+counts. No unweighted tail is divided by the Binder mass.
+
+On a branch \(\mathfrak B_R\to0\), physical Lee--Yang control
+therefore gives the ordinary first-order profiles
+\[
+ r_R(t)\sim\mathfrak B_Rt,\qquad
+ k_{R,n}\sim\mathfrak B_Rn/W_R,\qquad
+ \mathscr I_R(N)\sim
+      \frac{\mathfrak B_RN(N-1)}{2W_R^2},
+\]
+with the precise fixed-window ranges of OA5.
+OA43--OA44 separately pay both former UP35 errors, including
+the signed response-weighted density correction.
+The natural growing-time budget and a positive Binder floor
+remain open.
+
+The publication refresh read session 4's
+initial-response-clocks.md opening statements at
+0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12, blob
+bc66502308ed2e17df9e221a6c7f584b46122054.
+Its microscopic \(W_Rt_R\to0\) scalar onset and complete
+four-mark/time law are concurrent credited results.
+OA extends the scalar response identification to fixed
+normalized windows; it does not import or claim that
+complete marked-law extension.
+
+### 15.2 Arbitrary overlap sources and actual finite-array metrics
+
+The proof is in
+[replica-characteristic-propagation.md](../work/replica-characteristic-propagation.md),
+CP1--CP53. Retain
+\[
+       Q_R=\frac{\chi_R^2}{R^3B_R},\qquad
+       \mathcal O_R^{ab}(f)
+         =\frac{\sum_xf(x/R)\sigma_x^a\sigma_x^b}
+                   {\sqrt{R^3B_R}} .
+\]
+QW's factorial moment error and the actual even moment
+bound a finite characteristic Taylor remainder. For a
+real scalar source with fixed seminorm \(A\), and every
+integer \(n\ge2\),
+\[
+ \left|Ee^{itY_R}-e^{-t^2EY_R^2/2}\right|
+ \le2Q_R^\nu(1+C A|t|)^{2n}
+        +2(C A^2t^2/n)^n ,
+\]
+where \(\nu=1/2\) generally and \(\nu=1\) on a bipartite
+observed replica graph. This has no small-source restriction.
+On each fixed frequency box, the same-covariance error is
+\(O(Q_R^{1/2-\eta})\), or \(O(Q_R^{1-\eta})\) in the
+bipartite case, for the stated positive exponent losses.
+
+Four-cycle traces only use bipartite graphs. Their fourth
+root gives \(O(Q_R^{1/4-\varepsilon})\) operator and magnetic
+factorization errors at arbitrary fixed overlap strengths.
+Only bounded characteristic edge kernels are telescoped.
+The one-replica vertex observables may be arbitrary
+individually \(L^2\)-bounded functions of their full configurations.
+
+A growing frequency window of order
+\(\sqrt{\log(1/Q_R)/\log\log(1/Q_R)}\), together with an
+explicit positive Fourier smoother, gives
+\[
+ W_1(\mathcal L(X_R),\Gamma_0)
+       \le C\rho(Q_R),\qquad
+ \rho(q)\asymp
+       \sqrt{\frac{\log\log(1/q)}{\log(1/q)}}\quad(q\downarrow0),
+\]
+for every fixed finite overlap vector \(X_R\).
+The formula CP5 defines \(\rho\) harmlessly over all \(q>0\).
+The stronger CP7 controls every globally Lipschitz function
+of that whole vector, weighted by a product of arbitrary
+one-replica \(L^2\) observables, with the same rate.
+The unbounded test is introduced only after the bounded
+kernel step; the fourth-moment tail is explicit.
+
+For fixed finite magnetic vectors with uniformly bounded
+second moments, CP51 also gives the same \(W_1\) bound for
+the joint magnetic/overlap law against the product of its
+actual magnetic marginal law and independent white-noise
+probes. No magnetic limit or covariance invertibility is
+assumed. The estimates retain the actual \(Q_R\); they
+do not prove its decay or constrain a positive-\(Q_R\) branch
+to be white noise.
+
+### 15.3 Replica products and their exact conditional normalization
+
+The proof is in
+[replica-product-identification.md](../work/replica-product-identification.md),
+PI1--PI53. Assume actual Euclidean mass regular variation
+\[
+ C(R)=\sum_{|z|_2\le R}G(z)\in{\rm RV}_\rho,\qquad
+                               3/2<\rho\le2 .
+\]
+For \(\Psi_R^a=(R^3C(R))^{-1/2}\sum\sigma^a\) and
+\(Y_R^{ab}=C(R)^{-1}\sum\sigma^a\sigma^b\), every actual
+magnetic subsequence has the joint overlap limit
+\[
+                 (\Psi_R^a,Y_R^{ab})
+                         \Rightarrow(\Phi^a,\Phi^a\Phi^b)
+\]
+in tempered distributions with all fixed Schwartz mixed
+moments. The product is the mollified \(L^2\) product of
+distinct independent limiting replicas.
+No angular limit, rotation invariance, pointwise correlation
+asymptotic, or magnetic uniqueness is an extra premise.
+
+The new spatial input is derived from MMS cone monotonicity.
+For \(k_R(z)=R^3G(z)/C(R)\), every
+\(0<\kappa<\rho-3/2\) gives the weighted estimate
+\[
+ R^{-3}\sum_z(1+|z|/R)^{-N}
+      |k_R(z+a)-k_R(z)|^2
+                 \le C(|a|/R+R^{-1})^{2\kappa}.
+\]
+Cone comparison sandwiches the difference by a coordinate
+telescoping sum on each annulus. Potter and sliding
+infrared bounds pay the inner singularity and outer tail.
+A positive autocorrelation smoother has multiplier in
+\([0,1]\), so an exact spectral identity bounds the
+same-replica-coupling smoothing error by a variance gap.
+The translation estimate makes that error
+\(O((\epsilon+R^{-1})^\kappa)\).
+
+Along the same magnetic subsequence the step kernels
+converge strongly in weighted \(L^2\) to its covariance
+kernel \(K\). Thus
+\[
+ \frac{R^3B_R}{C(R)^2}\to b(K)=\int_{[-1,1]^3}K^2>0,\qquad
+ Q_R\to
+   \frac{\left(\int_{[-1,1]^3}K\right)^2}{\int_{[-1,1]^3}K^2}>0 .
+\]
+The canonical overlap is the product divided by
+\(\sqrt{b(K)}\). A positive mixed moment with the two
+magnetic fields proves that this product is not independent
+of the constituent magnetic collection.
+
+A separate stronger hypothesis, actual all-real-scale
+magnetic covariance convergence to the unit kernel
+\(|x-y|^{-2\Delta}\), with normalization
+\(cR^{-(3-\Delta)}\), determines more.
+Positivity first recovers the displacement measure.
+Forward/backward MMS boxes then give
+\[
+            G(z)\sim c^{-2}|z|_2^{-2\Delta}
+                         \quad\hbox{uniformly in direction}.
+\]
+For \(\Delta<3/4\), this fixes the ordinary product
+normalizer and the power bubble amplitude.
+At \(\Delta=3/4\),
+\[
+ B_R\sim4\pi c^{-4}\log R,\qquad
+ Q_R\sim\frac{J_{3/2}^2}{4\pi\log R},\qquad
+ J_\alpha=\int_{[-1,1]^3}|u|_2^{-\alpha}\,du .
+\]
+RO/RJ therefore identify
+\[
+ \frac{c^2R^{-3/2}}{\sqrt{4\pi\log R}}
+             \sum_xf(x/R)\sigma_x^a\sigma_x^b
+                          \Rightarrow W^{ab}(f),
+\]
+with the complete pair-array independence and magnetic
+decoupling scopes already proved there.
+This pays the exact logarithmic coefficient under the
+actual unit-covariance premise. Radial endpoint regular
+variation alone still does not supply that coefficient.
+Neither covariance premise is proved in this batch.
+
+### 15.4 Complete ambient marks concentrate under the actual root bias
+
+The proof is in
+[connected-mark-concentration.md](../work/connected-mark-concentration.md),
+CMC1--CMC41. Keep the actual fixed finite-hardness critical
+quartic/FK law and its own signs, with the complete quasilocal
+mark \(q\). Put \(V_R=E S_{w_R}^2\),
+\(W_R=\sum_xw_R(x)\), and
+\(\mathfrak a_R=W_R/\sqrt{V_R}\le C_gR^{5/6}\).
+
+After summing the second endpoint of the exact connection
+bias, the density of the sampled cluster root relative to
+ordinary FK and an independent \(w_R/W_R\) root is
+\[
+                   D_R(\omega,x)=W_RM_{C(x)}/V_R .
+\]
+Physical/sign moment bounds imply
+\[
+ \|D_R\|_p\le C_g\sqrt p\,\mathfrak a_R^{1-1/p},\qquad
+ D_{\rm KL}\le\log\mathfrak a_R+O_g(1).
+\]
+The unrooted environment marginal has uniformly bounded
+moments of every fixed order and uniformly bounded entropy.
+An observable still retaining both endpoints is not covered
+by the cheaper rooted density.
+
+A double coupling integral for two ordinary current-count
+generating functions uses the physical four-point bound to
+give \(O(d^{-2})\) generating-function error. The existing
+coefficient extraction and product local kernels convert
+this to pair-TV error \(O(d^{-\eta})\), every \(\eta<2\),
+for fixed current/amplitude/FK windows. No growing-window
+uniformity or spin-color mixing is asserted.
+
+The moment bound transfers ordinary ambient variance through
+the actual root density. In particular, every complete
+bounded quasilocal mark has
+\[
+  \|\overline q_{R^b}(\tau_x\omega)-E_{\mathbb P}q\|
+                  _{L^2(\mathbb P_R)}\longrightarrow0,
+                             \qquad b>5/12 .
+\]
+For a genuinely local mark there is a power rate; the
+complete mark is handled by first fixing its cylinder
+approximation, then taking the scale limit, and finally
+removing that approximation. All hardening orders remain.
+
+Conditioning on the chosen cluster then pays the ambient
+part of the scalar determinant. Write
+\[
+        \Gamma_{R,C}(q)
+             =\eta_{C,R}(q-\overline q_{R^b}),\qquad 5/12<b<1 .
+\]
+Up to the existing physical-replacement error and the new
+vanishing ambient error, the scalar variance is
+\(\operatorname{Var}_{\mathbb Q_R}\Gamma_{R,C}(q)\);
+the scalar mean is \(E_{\mathbb P}q+
+E_{\mathbb Q_R}\Gamma_{R,C}(q)\).
+The remaining contrast still needs concentration and
+convergence of its mean.
+
+This contrast cannot be set to zero. For the actual Ward
+mark \(B=k-I\), its cluster projection tends to zero, while
+\[
+ E_{\mathbb P}B
+   =-\sum_{e\sim0}E[(1-e^{-2\beta r_0r_e})
+                              {\bf1}_{\{s_0\ne s_e\}}]
+   =-\mathfrak b_g<0 .
+\]
+Thus its cluster-versus-ambient contrast tends to
+\(\mathfrak b_g>0\) in the actual biased \(L^2\) law.
+This is compatible with scalar matching but excludes
+identifying its scalar with the ordinary ambient mean.
+CMC39 also adds an ordinary \(L^{2r}\) Poisson--Ward
+approximation bound with explicit amplification
+\(R^{5/(12r)}\), retaining the separate corrector and
+Ward budgets.
+
+The primary AD-C discussion after Theorem 6.4 states a
+qualitative three-dimensional Ising mixing/IIC extension.
+It is relevant to ordinary-Ising endpoints, but supplies no
+uniform transfer for the complete finite-\(g\) quartic mark.
+That scope check is recorded in CMC and does not close
+the remaining contrast.
+
+## 16. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -2439,13 +2767,14 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
-6. **Obtain a scale-uniform Binder mass or a sharper ordinary profile.**
-   Sections 13.3 and 14.2 now give matching upper and lower
-   ordinary rate orders on every fixed normalized iid/Poisson
-   interval. The amplitude \(\mathfrak B_R\) can still vanish.
-   Seek a positive floor, a useful growing-window bound, or
-   the response-weighted law/denominator cancellation UP35
-   that transfers the actual-field-record first-order profile.
+6. **Obtain a scale-uniform Binder mass or useful growing-time control.**
+   Section 15.1 now pays the ordinary first-order profile
+   and both UP35 errors, uniformly over every fixed
+   normalized iid/Poisson window. Do not re-open that
+   completed comparison without a concrete new issue.
+   The amplitude \(\mathfrak B_R\) can still vanish.
+   Seek a positive floor or improve the explicit OA25
+   budget toward a natural growing nonlinear time.
    Section 14.1 already pays relative finite-box and all-radius
    approximation costs for the Gaussian Binder family; the
    intrinsic finite sequence remains uncontrolled. Changed
@@ -2455,30 +2784,36 @@ of the following substantive missing estimates:
    physical source and cancels it between calibration fields.
    Section 12.3 additionally pays the complete higher-color
    conditional-mean sector at actual critical states. Control the
-   surviving first-color geometric marks through the annular
-   connected-endpoint certificate in Section 14.4, then its
-   signed scalar drift. Ordinary remote-source local recovery
+   surviving cluster-selection contrast in Section 15.4,
+   then its signed scalar drift. The full ambient fluctuation
+   is already paid under the actual root bias. The Ward
+   contact has a nonzero contrast, so its mean cannot be
+   discarded. The annular endpoint and probability-weighted
+   Poisson--Ward bounds are available alternative interfaces.
+   Ordinary remote-source local recovery
    cannot be used at connected roots without paying the
    explicit intrusion-conditioning cost. The complete
    quadratic Ward mark supplies an alternative representative,
    not permission to drop its fixed-\(g\) remainder.
    Interaction response and the relative critical-tube rate remain
    separate before fixed-strength amplitude transfer or universality.
-8. **Use the quantitative replica estimates to obtain new original
-   information.** Section 14.3 pays finite even/odd Wick errors,
-   smooth covariance replacement, and small-characteristic
-   magnetic factorization in terms of the actual \(Q_R\).
-   Prove useful control of that original signal, improve a
-   concrete covariance/conditioning bound, or extend the
-   quantitative characteristic estimate beyond its small-source
-   interval. Do not restate the qualitative white-noise theorem
-   as an unconditional magnetic limit.
+8. **Use the identified replica branches to obtain new original
+   covariance information.** Section 15.2 already covers
+   arbitrary characteristic strengths and actual finite-array
+   Wasserstein distance. Section 15.3 identifies the magnetic
+   product branch above radial index \(3/2\) and its
+   conditional bubble amplitude. Prove a covariance premise,
+   useful control of the original \(Q_R\), or an estimate
+   that distinguishes actual radial/angle subsequences.
+   The exact logarithmic coefficient at \(\Delta=3/4\)
+   still assumes actual unit-covariance convergence.
+   Neither branch theorem is an unconditional magnetic limit.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 16. Source ledger and continuation notes
+## 17. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -2720,6 +3055,39 @@ still has no proved decay or running-mean limit. AM Section 8
 records these precise scopes without repeating their proofs.
 Other-unit advances are read-only and preserved at publication.
 No separate independent review round was commissioned.
+
+The eleventh batch uses session 3's PM25--PM29 ghost-response
+calculation, PM21 persistence, and the original RP/FP field-record
+and pin conventions, with their blob identities in OA.
+The refreshed three-source-response-geometry.md was read through
+TG13; the other new session-3 clock, occupation and native-return
+statements were inspected only for their relevant scope.
+Session 8's complete QMC and SC notes supply the actual local
+kernels, root law and Ward/corrector interface for CMC.
+The coefficient-extraction and physical four-point inputs
+are adopted from QSI at their stated source-free scope.
+
+The replica product note checks MMS cone monotonicity directly
+in the primary Aizenman--Duminil-Copin arXiv:1912.07973v4,
+Section 5.1 and footnote 6. The new translation estimate,
+spectral smoothing comparison and weak-to-pointwise bridge
+are derived in PI. The same paper's discussion-level
+three-dimensional Ising mixing/IIC assertion was checked
+for its limited applicability to the quartic mark problem.
+No unpublished quartic transfer is presumed.
+
+The publication refresh at
+0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12 found no changes
+inside this unit. It preserves concurrent session-1,
+session-4 and session-5 work. Session 4's new microscopic
+onset statements, blob bc66502308ed2e17df9e221a6c7f584b46122054,
+were read for the precise overlap with OA, and its consolidated
+Forum report was consulted. Its complete four-mark/time
+law and original-component exposure result are not
+assumed in the scalar fixed-window proof.
+Only the new algebra, source scope and artifact consistency
+were checked; no independent review round of unchanged
+proofs was commissioned.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and
