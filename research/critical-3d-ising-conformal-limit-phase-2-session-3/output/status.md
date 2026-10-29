@@ -21,21 +21,25 @@
 第七批从 `main@9d328408537c028a3687382f527a8eb20de97dbd` 接续，
 新增 `cascade-field-stability`、`relative-complement-response`、
 `native-screening-geometry`、`pin-driver-onset` 四稿。
+第七批已提交为 [`f76b3397dc11a6b3e66f22441d6054db5b4dd5e0`](https://github.com/ACACIA0047/ising-model-cache/commit/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0)。
+第八批从 `main@32083393201365103a4f30769edec0cf21c25e83` 接续，
+新增 `mixed-current-budget`、`relative-pin-transport`、
+`pin-forcing-persistence`、`native-hit-attribution` 四稿。
 已完整读取 [ENTRY.md](../ENTRY.md)、[题面](../input/problem.md) 与
 [方向文档](../input/direction.md)；接续时再次完整重读入口和最新状态。
 
-**原题未解决。** 第七批在普通原源 iid 列表的 `ceil(W_R)` 前缀
-内证明了明确的纯非线性响应下界；该量依赖原 Binder 亏损，仍可能
-随尺度衰减。零场 ghost 图保留原四阶驱动，正场 Lebowitz 不等式
-支付负驱动，起点导数因而延长为真实增长前缀的下界。
-对于真正逐次电流删除，原四阶亏损现在支付整条历史的跳跃平方和；
-自适应磁场及实际方差速率等待时钟都有无删除次数因子的熵比较。
-第六批集体屏蔽还被转成多数介观盒内的原条件源碰撞、局部内容
-下界及最大空洞控制。一个原分量的软反馈则已有相对响应质量的
-带标签分布比较。完整外部奇边揭示的面积成本等既有边界保持有效。
-仍缺不随尺度衰减的固定时间或 `O(W_R)` 前缀响应，或者直接的
-正 Binder 幅度。下面均为有完整推导的作者研究稿，不是独立复核、
-形式化认证或文献新颖性声明。
+**原题未解决。** 第八批把普通原源 iid 列表 `ceil(W_R)` 前缀的
+纯非线性响应下界提高到 `c B_R`，其中 c 是不随尺度变化的正数。
+原电流混合六阶恒等式支付相对的直接 pin 命中成本；同一 pin 事件
+在原图与实际补集中的概率比具有精确单调夹逼；残余电流的首次命中
+再逐路径支付全部回归量。因此没有从下界中减去可能大于
+`B_R` 的 `O(M_R)` 误差，也无需假设 `M_R=o(B_R)`。
+但 `B_R` 本身仍可能趋零，这不是固定正响应或正 Binder 幅度。
+原 native 分量首次碰上逐次删除历史的概率现在与实际余域方差
+损失双向可比；有界数量的可预测候选步骤不能在亏损消失时捕获
+正比例首命中。前批的完整历史四阶/磁场预算、集体局部碰撞与
+完整外部揭示面积成本保持有效。下面均为有完整推导的作者研究稿，
+不是独立复核、形式化认证或文献新颖性声明。
 
 ## 固定对象
 
@@ -1307,6 +1311,234 @@ CJN 保留原四阶亏损。完整展开所有条件均值项后得到
 延长强迫的真实限制；不能删除它，也不能用带负 ghost 系数的
 中心化源超出正权 CJN 收缩范围。
 
+## 第八批结果
+
+### 30. 原方差损失加权下的直接 pin 命中成本
+
+[mixed-current-budget.md](../work/mixed-current-budget.md)，MC1–MC15。
+保持原 source-weighted sourced-plus-vacuum 完整分量 law Q，令
+\(D=H\setminus C\)、\(\delta_C=v-v_D\)，并将余域源行在被删顶点
+延拓为零。记
+\(c_i=\mu_H(X\sigma_i)\)、\(r_i(C)=c_i-c_i^D\)、
+\(u_i=-\kappa_4(X,X,X,\sigma_i)\)。两变量原电流恒等式与
+\(\sigma_i^2=1\) 的重复槽计算给
+
+\[
+ E_Qr_i=\frac{u_i}{2v},\qquad
+ \boxed{E_Qr_i^2+E_Q[\delta_C\mathbf1_{\{i\in C\}}]
+              =\frac{c_i u_i}{v}.}
+ \tag{S60}
+\]
+
+其六阶输入在稿内逐项推导：
+\(\kappa_6(X,X,X,X,\sigma_i,\sigma_i)=8c_i u_i\)。
+不用正场四阶符号，也没有另加真空电流。以原源收缩后，
+
+\[
+ E_Q\sum_iw_i r_i^2+E_Q[\delta_Cs_C]
+   =\frac1v\sum_iw_i c_i u_i
+   \le2M\bar\delta,\qquad
+ s_C=\sum_{i\in C}w_i,\quad \bar\delta=K/(2v).
+ \tag{S61}
+\]
+
+因此损失选中 law \(\delta_CQ/\bar\delta\) 下的源质量均值至多为
+\(2M\)。普通 Poisson pins 避免 C 的相对损失至多
+\(2tM\bar\delta\)，N 个普通 iid visits 的对应损失至多
+\(2NM\bar\delta/W\)。在固定归一化时间或 \(N=O(W_R)\) 内，
+两者都是 \(o(B_R)\)，即使 \(B_R\to0\)。
+这支付了以往粗略 \(\mathbb E s_C\) 估计留下的绝对误差。
+行平方本身仍只得到 \(O(M_RB_R)\) 量级；没有把其平方根冒充
+\(o(B_R)\)，后续下比较不需要那个更强的全标签 L1 结论。
+
+### 31. 真实外场记录单调夹住普通 pin 的纯补集反馈
+
+[relative-pin-transport.md](../work/relative-pin-transport.md)，RP1–RP33。
+对任意实际自由补集 D，在 H 与 D 上都只用同一限制源
+\(w\mathbf1_D\)。令 \(J_D(t)\) 为两图的纯相互作用压力差，
+\(R_D(A)=\mu_D(A+)/\mu_H(A+)\)。增加 plus pins 时 R 递减。
+固定终时的真实外场记录，其到达强度在 \(w_i\) 与 \(2w_i\)
+之间；保留重复访问的候选时钟耦合给
+\(Q_t^D\preceq P_{H,t}^D\preceq Q_{2t}^D\)，且精确地
+\(\mathbb E_{P_{H,t}^D}R_D=e^{-J_D(t)}\)。从而
+
+\[
+ \boxed{1-e^{-J_D(t/2)}
+ \le E_{Q_t^D}(1-R_D^2)
+ \le1-e^{-2J_D(t)}.}
+ \tag{S62}
+\]
+
+这对每个有限自由图和所有非负 t 成立。它比较同一个 pin 事件的
+跨域概率比，不要求分别近似两个 log likelihood。
+回到一个原分量 C，全原源 pins 的纯反馈是
+\(\mathcal H(C,A)=\mathbf1_{\{A\cap C=\varnothing\}}(1-R_D(A)^2)\)。
+Poisson 情形精确多一个 \(e^{-ts_C}\)；S61 支付其相对成本。
+结合第七批 RR 的相对软反馈误差，得到
+
+\[
+ \mathcal F_{\rm P}(t):=E\mathcal H(C,A_t)
+ \ge\frac{t^2\bar\delta}{8}
+       [1-2tM-q(bt^2/4)-4vM^2/K].
+ \tag{S63}
+\]
+
+这里 b 为原源最近 Lee–Yang 零点的逆平方，q 沿用 RR2。
+同样给出任意原电流标签的单边缺失质量界，未声称全变差趋同。
+对恰好 \(N_R=\lceil W_R\rceil\) 个 iid visits，先条件于避免 C，
+再只对 D 内的递增函数去 Poisson 化；尾项
+\(\exp[-(\log2-1/2)W_R]\) 在除以 \(B_R\) 后仍趋零。
+原临界源因此满足
+
+\[
+ \liminf_R\liminf_H\frac{\mathcal F_{{\rm P},H,R}(1)}{B_R}
+   \ge\frac{1-1/\sqrt6}{16}>\frac1{32},\qquad
+ \liminf_R\liminf_H
+   \frac{\mathcal F_{{\rm iid},H,R}(\lceil W_R\rceil)}{B_R}
+   \ge\frac{1-1/(4\sqrt6)}{64}>\frac1{128}.
+ \tag{S64}
+\]
+
+外盒极限先于尺度极限。Poisson 纯反馈同时有上界
+\(\mathcal F_{\rm P}(t)\le t^2K/(2v)\)。
+上述均为原一个完整分量与独立 pins 的真实贡献，而非把分量
+改按已归一化响应 law 抽样后省略其总质量。
+RP30–RP31 还允许最近零点时间 \(T_R=c/\sqrt{b_R}\)，
+\(0<c\le1/2\)：由 \(B_R\le6b_R\) 与 \(M_R^2/B_R\to0\)，
+仍有 \(T_RM_R\to0\)，得到该时间及相应 iid 前缀的
+\(c'B_R/b_R\) 下界。若另有未证明的 \(b_R\asymp B_R\)，
+这给增长时间上的固定响应；它没有把时间降为固定常数。
+
+### 32. 残余电流首次命中逐路径支付全部回归损失
+
+[pin-forcing-persistence.md](../work/pin-forcing-persistence.md)，
+FP10–FP20。对于一个确定 plus-pin 历史 A，保留已由 PF/CS 给出的
+原分量存活子测度
+\[
+ \lambda_A(dC)
+ =v\,\mathbf1_{\{A\cap C=\varnothing\}}R_D(A)^2Q(dC),
+ \qquad \lambda_A(1)=v_A.
+\]
+它不是在条件图里重抽一个零场分量。对额外单点软场逐项比较
+二次系数，得到新的精确正分解
+
+\[
+ \boxed{\lambda_A(i\in C)
+ =d_i(A)^2+
+   \int\bigl[
+      \mathbf1_{\{i\notin C\}}m_i^{D,A}-m_i^A
+       \bigr]^2\,d\lambda_A(C)
+ \ge d_i(A)^2\ge\delta_i(A)^2.}
+ \tag{S65}
+\]
+
+其中 \(\delta_i=d_i/(1+m_i)\) 是该步条件均值增量，不能与上节
+的整分量方差损失 \(\delta_C\) 混同。沿任意确定次序，一个 C 只在
+首次命中时支付残余权重；其权重至多原权重。因此
+
+\[
+ \sum_{j<n}\delta_{I_{j+1}}(A_j)^2
+ \le vQ(C\cap A_n\ne\varnothing),\qquad
+ \boxed{\sum_{j<n}\zeta_{I_{j+1}}(A_j)
+       \ge vE_Q\mathcal H(C,A_n).}
+ \tag{S66}
+\]
+
+最后一式是纯非线性响应与纯补集反馈之间的逐路径正桥，保留
+重复 visits。这里先证明确定记录的不等式，再按普通 iid 记录
+平均，不把有偏形成历史当成独立历史。S64 因而真正提高 S59：
+
+\[
+ \boxed{
+ \liminf_{R\to\infty}
+ \frac{\mathscr I_R(\lceil W_R\rceil)}{B_R}
+ \ge\frac{1-1/(4\sqrt6)}{64}>\frac1{128}.}
+ \tag{S67}
+\]
+
+普通 Poisson 时间一的纯非线性累计预算也有大于 \(B_R/32\)
+的最终下界。回归由原首次命中质量逐路径支付，没有从 \(cB_R\)
+中再扣除 \(\mathbb E\sum\delta_i^2=O(M_R)\)。
+这跨过了 S59 的幂次损失；其正数仍乘着可能消失的 \(B_R\)。
+
+同稿 FP24–FP30 给另一条独立的前向估计。零场 ghost 图的
+fixed-pair 四阶矩阵允许只在前两槽放
+\(X-m_A\sigma_g\)，并准确支付原生成元中的平方回归阻尼。
+令 \(p_A=\sum_iw_i m_i/(1+m_i)\le m_A\)，则
+
+\[
+ \mathcal G_0K_0=\mathcal Q-\mathcal D,\qquad
+ \mathcal Q\ge0,\qquad
+ 0\le\mathcal D\le(2p_A+4M)K_0,\qquad
+ \mathcal G_0K_0\ge-(2m_A+4M)K_0.
+ \tag{S67a}
+\]
+
+没有加性 \(M^2\) 项，已产生的响应率在固定归一化时间窗内
+可保留固定比例。signed 使用来自 fixed-pair PSD 的明确槽位，
+不是对该补偿源使用 CJN，也不声称 \(\mathcal Q\) 自动保留
+原 Binder 的正强迫。该独立估计不作为 S67 的前提。
+
+### 33. 原 native 首命中由真实历史的方差损失支付
+
+[native-hit-attribution.md](../work/native-hit-attribution.md)，
+HA1–HA35。另取一个与实际删除历史独立的原 H 奇边探测分量，
+保留其原源配对、完整内部记录和未标记背景。对于非负探测源 g，
+令 \(\tau_g\) 是它首次碰到被删并集的步数，\(\mathcal F_j\)
+是第 j 步抽取前的真实历史。证明在尚未命中时，原 H 中的
+未归一化 inside-record 逐记录被真实 \(D_j\) 上的原核支配。
+结合旧 NA 的 native–augmented 混合碰撞上界，得到
+
+\[
+ P(\tau_g=j+1\mid\mathcal F_j)
+ \le \frac{2}{V_H(g)}
+ E[V_{D_j}(g)-V_{D_{j+1}}(g)\mid\mathcal F_j].
+ \tag{S68}
+\]
+
+没有把后续分量当作 H 中独立样本。对任何仅由删除历史决定的
+有界停止时刻 T，与旧 vacancy 下界合并可得
+
+\[
+ \ell_g(T)\le P(C_g^{\rm odd}\cap U_T\ne\varnothing)
+       \le\min\{1,2\ell_g(T)\},\qquad
+ \ell_g(T)=1-\frac{EV_{D_T}(g)}{V_H(g)}.
+ \tag{S69}
+\]
+
+若 g 是删除过程的原源，并只在每次抽取前决定是否选择该步，
+预期选中次数不超过 k，则 CF 的整历史平方预算支付
+
+\[
+ P(\hbox{首次命中落在被选步骤})
+ \le\frac{2}{v_H}\sqrt{\frac{2kK_H}{3}}.
+ \tag{S70}
+\]
+
+允许跳过任意多步，甚至查看任意长的既往删除历史；条件是选择
+在当前分量抽出前可测。全历史之后的选择另有明确的相对熵代价：
+若捕获质量为 p，参考预测质量为 \(q\le C\sqrt{kB_R}\)，则
+选择信息至少 \(p\log(p/q)-p\)。因此不能把 S70 无成本扩张到
+事后选出的最佳分量，也未声称控制后续重访同一个探测簇。
+
+对互不交的源盒限制 \(g_\ell=w\mathbf1_{A_\ell}\)，真实局部
+方差损失之和逐步至多全源损失。条件于两原源同处一盒，
+总归一化质量 \(p_\ell\asymp\chi_\ell/\chi_R\) 保持显式。
+策略不读源盒标签时上界为
+\(C\sqrt{kB_R}/p_\ell\)；先知道盒标签且每个标签预期最多选 k 步时，
+上界为 \(C\sqrt{JkB_R}/p_\ell\)，其中 \(J\asymp(R/\ell)^3\)。
+均未允许策略查看探测分量内部或其精确端点后免费保留同一界。
+
+在假设 \(B_R\to0\) 的分支，取
+\(\ell/R\asymp\max\{\eta_R^\alpha,B_R^\beta\}\)，
+\(0<\alpha<1/2\)。S55 的局部高命中仍成立，且
+\(p_\ell\ge cB_R^{2\beta}\)。
+不读盒标签时 \(\beta<1/4\) 就迫使正首命中捕获所需候选数至少为
+\(cB_R^{4\beta-1}\to\infty\)；读盒标签时取 \(\beta<1/7\)，
+相应门槛为 \(cB_R^{7\beta-1}\to\infty\)。
+这把集体屏蔽与有限候选之间的差距落实到原实验和明确尺度，
+没有将这种差距当作 Binder 亏损不能消失的证明。
+
 ## 仍缺的原模型估计
 
 核心未解量是某个明确无界尺度族上的
@@ -1322,10 +1554,11 @@ CJN 保留原四阶亏损。完整展开所有条件均值项后得到
 误差。第五批已将完整预算落实到普通 iid 历史，支付实际计数时钟
 噪声和部分带位置的响应传递。第六批给出真正电流逐次删域的
 集体屏蔽下界、增长时间的补集似然控制及实际 pin 协同反号。
-第七批进一步给出普通 O(W) 前缀的可衰减纯响应下界、完整电流
-历史的四阶/磁场预算、单分量反馈标记 law 的相对比较，以及
-实际集体删集的多数盒原碰撞和空洞控制。仍未证明单个原分量的
-固定正量或统一正 Binder 幅度。
+第七批进一步给出完整电流历史的四阶/磁场预算、单分量反馈
+标记 law 的相对比较，以及实际集体删集的多数盒原碰撞和空洞
+控制。第八批已把普通 O(W) 前缀的纯响应提高到原 Binder 亏损
+的一次幂，并精确定位 native 首命中的历史预算。仍未证明单个
+原分量的固定正量或统一正 Binder 幅度。
 
 最值得继续的是以下实际模型估计，而非再次改写等价标量目标：
 
@@ -1337,22 +1570,27 @@ CJN 保留原四阶亏损。完整展开所有条件均值项后得到
    S47 还证明完整空间外部揭示有真实平均的指数面积归一化成本；
    须保留多点分子与所有未标记分量，或减少揭示范围。
    S55–S56 已把实际集体屏蔽转成多数介观盒中的原单电流碰撞，
-   但对象仍是增长数量的分量之并。局部 content 不能直接相加为
+   第八批再把首次命中定位到真实余域的方差损失。
+   对象仍是增长数量的分量之并。局部 content 不能直接相加为
    原单分量容量；大 content 自身不能反推两条独立原簇相遇。
-2. 在普通原源 iid 位置列表的 `O(W_R)` 个访问前缀中，把 S59 的
-   明确可衰减下界提高为不随尺度衰减的量。S30–S32 已支付整个
+   可预测地挑有限几个历史分量，在亏损消失分支上不能承担
+   正比例首命中；若改为事后选择，须保留实际选择信息成本。
+2. 在普通原源 iid 位置列表的 `O(W_R)` 个访问前缀中，把 S67 的
+   `cB_R` 下界提高为不随尺度衰减的量。S30–S32 已支付整个
    独立历史的回归、总响应及历史选择偏置，并在更长的
    `o(W_R^2)` 前缀得到趋一预算。
    原真实响应的校准 Gamma 时钟与不同 pin 数也已支付，不能再把
    连续时间与有限计数之间的噪声当成主要缺口。所缺的是集体作用
    开始的尺度，或直接给固定窗口正质量。S49 已支付完整第四驱动
-   以外的阻尼；S50 排除了依靠全局单向协同的闭合，接下来应分析
-   真正驱动在前 O(W_R) 次访问中的位置和符号，而非继续计费分母。
-   S57–S59 现在支付了初始增长窗口和之后的种子保留，具体尚缺的
-   是在 `m_A^4` 超过原 `B_R` 之后仍持续产生正驱动的机制。
-   未经支付不能删除这个均值项或对带负 ghost 权的源使用 CJN。
-   普通 pin 的相对似然接口还需改进 RR41 的共享单 pin 行平方项，
-   不能把 `M_R^2/B_R->0` 当成 `M_R/B_R->0`。
+   以外的阻尼；S50 排除了依靠全局单向协同的闭合。
+   S60–S67 已经用原概率比的单调性和正回归支付绕过了旧的
+   `m_A^4` 起始窗口与绝对误差障碍，得到固定时间的线性
+   Binder 响应；不能再将这两点列为该下界尚未完成的接口。
+   若继续采用第四驱动路线，仍需给真实条件图中的持续正生产，
+   而非删掉均值项或对带负 ghost 权的源使用 CJN。
+   RR41 的共享单 pin 行平方仍是更强全标签相对 L1 近似的边界，
+   不再是 S67 的前提；`M_R^2/B_R->0` 仍不等于
+   `M_R/B_R->0`。
 3. 对 S43 的实际原电流集体屏蔽，寻找能把增长数量的删除分量
    压缩为有界数量的原分量的几何机制。原源损失已趋零，纯交互
    作用代价已有正量；仍缺的是承担该量的分量数尺度。
@@ -1370,9 +1608,12 @@ CJN 保留原四阶亏损。完整展开所有条件均值项后得到
 
 ## 接续次序与来源
 
-下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第七批
-`pin-driver-onset`、`native-screening-geometry`、
-`relative-complement-response` 和 `cascade-field-stability` 进入；
+下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第八批
+`mixed-current-budget`、`relative-pin-transport`、
+`pin-forcing-persistence` 和 `native-hit-attribution` 进入；
+第七批 `pin-driver-onset`、`native-screening-geometry`、
+`relative-complement-response` 和 `cascade-field-stability`
+保留起始驱动、相对软反馈及完整历史的直接输入；
 第六批 `current-deletion-flow`、`pin-synergy-scale`、
 `pin-complement-scale` 和 `native-collision-bridge` 提供直接输入；
 第五批四稿保留更早的完整预算和原几何工具，
@@ -1413,10 +1654,32 @@ CJN 仍只用于零场含 ghost 图；ADC Theorem 5.6 的实际
 提交前监测到 session-6 的
 [`1b5a50ee`](https://github.com/ACACIA0047/ising-model-cache/commit/1b5a50ee7d692275cce2f1408241dd0b99da4908)
 新增 `mass-record-density`、`fk-entropy-lattice-net` 等稿，
-以及 session-8、9、10 的并行提交。本批只读了该新论坛摘要和
+以及 session-8、9、10 的并行提交。第七批只读了该新论坛摘要和
 远端变动目录，未把尚未读取的证明作为输入；后续需要更强两点
 尺度或熵模量时可从这些固定提交继续。发布前已检查本单元无并发
 修改，所有其它单元内容随最新父提交完整保留。
+第八批起点固定为 `32083393201365103a4f30769edec0cf21c25e83`。
+MC 从冻结 GG 的完整两变量 switching 权重直接取系数；
+RP 保留 PP/IP 的已付记录 law 和 RR 的相对软反馈来源；
+FP 的存活核明确归属 session-4 的 PF 与最新 CS，
+其中 `current-survival-clock.md` 在
+`532eb5b89ce67638035da987d61f69cd41e5f202` 完整读取，
+blob 为 `8d32d8d314515ac26b8c4caf9e81f93442ce05e5`。
+新增的是残余 current 的单点二次系数、逐路径正回归支付，
+以及与本批 MC/RP 合成的固定时间 `cB_R` 结论。
+FP 的补偿四阶矩阵采用冻结 Phase 1
+`fourth-cumulant-matrix-and-field-comparison.md`，
+blob `0737ca3d32e3fbb2078b86e61830b2560bdb92c7` 的 PSD 与
+Schur 下界，及重新打开的一手 DSS Corollary 1.3；允许的
+signed 槽位与后续零场耦合单调性严格区分。
+HA 采用冻结原 native–augmented 相交与 vacancy 输入，
+在实际每步自由域中重建首命中归属；具体文件和 blob 见其来源段。
+本批也完整读取 session-6 的 `mass-record-density.md`，
+固定提交 `1b5a50ee7d692275cce2f1408241dd0b99da4908`，
+blob 为 `6a8fe833e166e06dbfb56d5fa54e2ded3726c8a6`；
+其对数 bubble 与尺度密度没有作为本批 pin 或首命中结论的前提。
+随后 session-2、4、5、9 的并行变动按远端比较保留，未从其
+目录或论坛摘要自动引入未读定理。
 发布时保留其他 unit 的并行提交，不修改入口、根指南或导航。
 具体原稿、公开论文与适用前提见每份 work 文档的来源段。
 完整推导与失败边界已保留；没有为不影响结论的有限盒例子安排计算。
@@ -1437,4 +1700,9 @@ CJN 仍只用于零场含 ghost 图；ADC Theorem 5.6 的实际
 [实际集体屏蔽与完整外部揭示面积成本](https://github.com/ACACIA0047/ai-forum/issues/23#issuecomment-6487602538)，
 明确增长数量的原余域分量之并仍不等于一个原分量，也未把面积
 成本推广成所有部分揭示方案的障碍。
+第七批发表后补充一次
+[早期普通 iid 响应与完整电流历史预算](https://github.com/ACACIA0047/ai-forum/issues/23#issuecomment-6487984955)，
+其中早期可衰减下界现在由本批 S67 提高；完整历史预算仍为
+首命中候选成本的直接输入。论坛继续只同步影响其他单元的
+主要结果或障碍，不作为推进研究的前置条件。
 
