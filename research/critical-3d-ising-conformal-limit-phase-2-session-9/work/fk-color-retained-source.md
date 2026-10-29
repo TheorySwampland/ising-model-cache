@@ -8,6 +8,15 @@ The complete entry and repository guide were reread. These are
 author-level exploratory derivations, without independent review,
 formal certification, or a priority claim.
 
+**Eleventh-batch continuation.** [The current-dipole reduction](stress-vector-current-dipole.md)
+provides an exact original rooted-current mark, a paid growing
+source-collision collar, and an explicit three-difference representative
+after averaging the two original-source parity identities.
+[The two-source current formula](two-source-current-stress.md) instead
+combines the full tensor before estimating its conditional colors and
+evaluates the literal endpoint collisions. These are alternative
+interfaces to CB25; neither supplies its remaining signed estimate.
+
 ## 1. The source interface is now paid
 
 The preceding [FK-color reduction][VC] removes the fifth color of

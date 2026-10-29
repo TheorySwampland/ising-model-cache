@@ -6,6 +6,15 @@ The complete [ENTRY.md](../ENTRY.md) and repository guide were read.
 These are exploratory author derivations, without independent
 certification, formal verification, or a literature-priority claim.
 
+**Eleventh-batch continuation.** [The retained tensor hierarchy](retained-stress-hierarchy.md)
+pays every fixed number of actual tensor insertions, with complete
+conditional covariance/collision terms and \(O(a^2)\) source errors.
+[Trace current avoidance](trace-current-avoidance.md) converts JW30a's
+scalar deficit into an exact original-current weighted avoidance
+criterion, and gives a two-root local-limit sufficient condition.
+That collision condition remains unproved; the quadratic formula here
+does not require it.
+
 ## 1. What is now controlled
 
 The preceding [retained-source theorem][source] treated magnetic

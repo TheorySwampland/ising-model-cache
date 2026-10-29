@@ -16,6 +16,14 @@ colors. [The color-charge calculation](stress-vector-color-charge.md)
 rules out universal spatial-divergence identities for those sectors;
 it does not exclude signed cancellation after critical averaging.
 
+**Eleventh-batch continuation.** [The current-dipole and chain-rule note](stress-vector-current-dipole.md)
+represents the actual polynomial by a local current count mark and
+removes its enhanced source-collision collar at \(O(R^{-1/6})\).
+It also decomposes the Boolean derivative into a lattice divergence
+and explicit three/five-difference products. The divergence is matched
+only after averaging the two original parity formulas and summing by
+parts; the remaining signed critical response is still open.
+
 ## 1. Reduction of the specified vector
 
 The vector $U_j$ in [the linear stress reduction][linear], SL21,

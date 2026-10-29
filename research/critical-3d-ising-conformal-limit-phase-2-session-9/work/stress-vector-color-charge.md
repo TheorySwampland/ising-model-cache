@@ -7,6 +7,13 @@ derivations, without independent certification or a literature-priority
 claim. The inherited original critical law and magnetic normalization
 are unchanged.
 
+**Eleventh-batch continuation.** [Local current dipoles](stress-vector-current-dipole.md)
+give a different signed original-law representation, with uniform
+count-mark moments and a paid source-collision collar. Its exact
+divergence-plus-three-difference decomposition retains a nonzero
+algebraic defect and is compatible with the witnesses here. It does
+not infer cancellation from spatial or color symmetry.
+
 ## 1. What the spatial antisymmetry does and does not cancel
 
 The explicit vector in [the chain-defect reduction][vd] is

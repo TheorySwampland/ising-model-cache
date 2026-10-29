@@ -32,6 +32,14 @@ a $G$ envelope, without claiming a projected $G^2$ bound. Separately,
 scalar centerings can acquire finite shifts under an actual contact tilt.
 Neither result selects the signed thermal coefficient.
 
+**Eleventh-batch continuation.** [Trace current avoidance](trace-current-avoidance.md)
+uses this coefficientwise envelope to show that a specified
+nearest-neighbor two-root current collision condition would make
+every fixed centered local-even \(a^2\) field vanish, with all fixed
+moments and joint sources. The original-current condition remains
+unproved. Its axial version separately suffices for the actual
+one-tensor linear mean-source comparison.
+
 ## 1. Outcome and exact scope
 
 The remaining scalar core has an actual-model estimate. Every fixed

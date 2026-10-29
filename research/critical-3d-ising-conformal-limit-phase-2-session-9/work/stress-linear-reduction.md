@@ -22,6 +22,16 @@ the additional conditional covariance and scalar response needed with
 local-even sources. The signed tensor/low-color cancellation remains
 the next estimate.
 
+**Eleventh-batch continuation.** [The two-source current gate](two-source-current-stress.md),
+CW32, expresses the full original two-magnetic-source residual through
+signed current avoidance and an explicitly evaluated endpoint contact.
+[The current-dipole note](stress-vector-current-dipole.md), CD32,
+gives a separate averaged-parity tensor/three-difference formulation.
+[The retained hierarchy](retained-stress-hierarchy.md) pays the finite
+conditional source formulas at every fixed tensor multiplicity.
+The new formulas preserve, rather than assume, the missing signed
+cancellation.
+
 ## 1. Advance and remaining obligation
 
 The [preceding stress projection][stress] removed only the degree-five conditional chaos from the original divergence residual. Here the complete conditional decomposition is carried down to degree one. Every degree at least two has magnetic-source response bounded by

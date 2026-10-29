@@ -16,6 +16,14 @@ the potentially nonlocal color projections in the same mean source.
 Its magnetic fifth-color deletion and its joint-source transfer have
 different stated scopes.
 
+**Eleventh-batch continuation.** [The retained hierarchy](retained-stress-hierarchy.md)
+adds normalized auxiliary tensor sources and differentiates a
+centered conditional-cumulant approximation. Source degree \(N+1\)
+pays \(N\) actual raw tensor insertions at \(O(a^2)\), and degree
+\(N+2\) pays one original residual with \(N\) tensors, retaining
+the next scalar degree and every conditional collision. The tensor
+count and tests are fixed, and the signed Ward estimate remains open.
+
 ## 1. The source approximation now has a paid stress weight
 
 The [linear stress reduction][linear] retained the complete induced
