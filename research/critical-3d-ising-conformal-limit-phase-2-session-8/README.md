@@ -6,23 +6,33 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** Three exploration batches now
-control local response coordinates, actual extensive-score transformations,
-and a finite nonlinear neighborhood containing the complete hardening
-sign kernel. The third batch pays that kernel change under the original
-critical law, including source-experiment reconstruction and a
-whole-field coupling with a shared retained marginal.
+**The complete target remains open.** Four exploration batches now
+include a quantitative coupling of the actual critical Ising, physical
+quartic, and quartic own-sign fields, with fixed-space error
+\(O((a^2g)^{-1/6})\) at pressure or original-variance normalization.
+This strengthens the interface to session 7's existing homogeneous
+hardening window; the bridge and its boundary/FK inputs are credited.
 
-The remaining hardening comparison is displayed exactly as a difference
-between the two true retained marginals. A sparse positional reveal
-channel also gives a subarea record sufficient for the bounded smooth-source
-experiment, while its exact transform quantifies the missing contraction
-gain. A surface-fiber comparison controls source variation, and an actual
-small-tail phase example makes the need for thermal matching explicit.
+The fourth batch pays the previously isolated true retained-law source
+difference whenever \(a^2g\to\infty\), and compares entire bounded
+source experiments in both directions. It also gives a complete
+retained-action expansion with an \(O(g^{-2})\) local-norm remainder,
+plus a finite nonlinear neighborhood for an actual second conditional
+blocking step. Period-uniform strong-law evolution, thermal calibration,
+and the strict contraction O1 remain missing.
 
 Read [output/status.md](output/status.md) for the strongest conclusions,
 their assumptions, and the next actual-model estimate. All new proofs
 are exploratory and have not received independent review.
+
+## Fourth-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Quantitative full-law coupling](work/quantitative-full-law-coupling.md) | Source-independent coupling of actual physical/sign/Ising fields in a fixed Hilbert space at rate \(C d_a(a^2g)^{-1/6}\); moment and fixed-power consequences | Adopts session 7's actual homogeneous bridge; no comparison of different Ising meshes |
+| [True-law source experiments](work/true-law-source-experiments.md) | Uniform log-MGF/TV comparison, transported symmetric KL, actual tilted-field \(W_1\), and a bound for the true NF32 retained bracket | Pressure-normalized bounded source balls; \(a^2g\to\infty\); Bayes kernels retain the full priors |
+| [Complete retained action](work/complete-retained-action.md) | Convergent complete parity map with quadratic remainder; explicit thermal/\(Q_R\) hardening expansion with \(O(g^{-2})\) remainder | Local interaction norm, not a critical response norm or a thermal projection |
+| [Robust terminal kernels](work/robust-terminal-kernels.md) | All-record complete multispin neighborhoods, finite source transport, and exact lifting of the generated action into a second step | Fixed terminal period; HF13 dependencies and nonuniform constants remain explicit |
 
 ## Third-batch proof notes
 
@@ -61,7 +71,10 @@ The second started at
 b5775d1ec486153a2fba37a7ec23cbb7b6e922b5 and is committed at
 [59bf22b](https://github.com/ACACIA0047/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34).
 The third started at
-b83eb6c751a756325e393432cc83e0efe33dc5e1.
+b83eb6c751a756325e393432cc83e0efe33dc5e1 and is committed at
+[f6a4090](https://github.com/ACACIA0047/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4).
+The fourth started at
+25ae21286e9a5065ea943f6226ae63ccbe300daf.
 Dates use 2026-10-28 (America/Los_Angeles).
 
 The complete unit entry was read at the start of each batch.
@@ -79,11 +92,12 @@ Smallness of the conditional perturbation or of a distant tail does
 not control the true retained marginal.
 
 On resumption, reread ENTRY.md in full, then the current status.
-The next concrete formula is NF32: the true retained hardening
-comparison after paying the complete conditional sector. The
-retained \(Q_R\) in PS23 and the even action/odd observable pair in
-RS21 remain explicit inputs to a second actual rescaled step.
-A critical calibration and a summable comparison of their true laws
-are still missing. Do not repeat completed source-jet composition,
-trace bounds, generic entropy examples, conditional noise calculations,
-or a catalogue of observation channels without a new reason.
+NF32 is now paid within the explicit hardening band by TE18--TE19.
+Read QF22--QF36, TE12/TE18--TE20, RA16/RA21--RA23, and the
+terminal contraction/lift in RT. The next task is a growing-period
+strong-law estimate and a comparison of successive physical Ising
+scales. The retained \(Q_R\) and the even action/odd observable pair
+remain explicit objects whose critical calibration is unknown.
+Do not repeat completed source-jet composition, trace bounds,
+generic entropy examples, conditional-noise calculations, or
+observation catalogues without a new mathematical reason.
