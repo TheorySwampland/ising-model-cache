@@ -37,7 +37,58 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: eighth exploration batch
+## Latest results: ninth batch, physical pin-response reduction
+
+The complete conformal-limit proposition and all-scale Binder floor
+remain open. This first ninth-batch commit records the completed
+physical covariance reduction; the parallel cubic and collective-return
+work is being restored after an interrupted publication.
+
+[pin-response-compression.md](../work/pin-response-compression.md),
+PR1--PR32, defines the actual endpoint-balanced pin parameter
+\[
+ \theta_{xy}=\tanh\!\left(\frac14\log
+ \frac{p_{++}p_{--}}{p_{+-}p_{-+}}\right).
+\]
+It is exactly invariant under the two endpoint fields. Balancing
+those fields and applying Ding--Song--Sun gives
+\(0\le\theta_{xy}\le G(x-y)\), pointwise in every exterior record
+and every finite real one-spin field. The exact two-spin calculation
+proves
+\[
+ \left|c_{xy}-(1-m_x^2)(1-m_y^2)
+       (\theta_{xy}+2m_xm_y\theta_{xy}^2)\right|
+ \le40\theta_{xy}^3.
+\]
+The third power of the inherited inverse-distance bound is summable
+on the face frame. Thus the corresponding normalized physical matrix
+\(K_2\) approximates the original conditional covariance \(C\) with
+uniform operator error \(B_\beta/n\), including repeated edge and
+corner occurrences. For \(1/2<s<1\),
+\[
+ \left|\sqrt{\operatorname{tr}(W_s^2C^4)}
+       -\sqrt{\operatorname{tr}(W_s^2K_2^4)}\right|
+ \le C n^{s-1}\sqrt{\log(2n)}\longrightarrow0.
+\]
+This transfers the actual common-record \(L^p\) fourth-moment target
+without a spectral-gap assumption. Arbitrary nonlinear core tilts
+are outside the pair-Ising premise. The actual variance factors
+remain part of the matrix and have not been shown cheap or smooth.
+PR27--PR30 pay a direct code of logarithmic size
+\(O(n^4\log(1/\delta))\), and separate sufficient kernel/variance
+accuracy conditions. An \(o(n)\)-information Euclidean decoder and
+the uniform weighted fourth-moment bound remain open.
+
+The new finite coefficient calculation, including the exact
+constant \(1945/54<40\), is preserved in full in PR Section 10.
+Its proof and record were recovered without rerunning the calculation.
+The manuscript credits session 2's paid smooth-source response code
+and session 5's fixed-dimensional covariance concentration at immutable
+main e452aaf074acf517e4fafc26c3fc84aec0c2c291, with their norms and laws
+kept explicit. The complete ENTRY was reread after the interruption.
+No independent mathematical review is claimed.
+
+## Previous results: eighth exploration batch
 
 **The complete conformal-limit proposition and an all-scale Binder
 floor remain open.** This batch executes a finite homogeneous
@@ -2030,3 +2081,4 @@ to the exact claims.
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may
 have advanced since the read baseline above.
+

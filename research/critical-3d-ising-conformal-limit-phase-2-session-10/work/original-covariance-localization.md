@@ -1,5 +1,13 @@
 # Original covariance localization in a source norm, and the boundary-mean information cost
 
+**Ninth-batch continuation.** [pin-response-compression.md](pin-response-compression.md)
+reduces the original unsmoothed covariance to a variance-dressed,
+endpoint-balanced pin kernel with uniform \(O(1/n)\) operator error.
+Its weighted fourth-moment transfer is gap-free for \(1/2<s<1\).
+The actual contact factors and information cost remain explicit;
+the cheap Euclidean code is still open.
+
+
 Date: 2026-10-29 (UTC). Eighth exploration batch, frozen at main
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 The repository guide and complete unit ENTRY.md were reread.
@@ -901,3 +909,4 @@ the growing boundary-Hessian code. These advances sharpen the
 neighboring source and conditional-covariance interfaces without
 being substituted for OL37's missing Euclidean payment. This is
 a bounded publication update, not a full current-source survey.
+
