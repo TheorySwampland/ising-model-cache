@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban stopping Gibbs](work/balaban-stopping-gibbs.md) | An exact global action gives an original/record Gibbs correspondence; at fixed geometry, every radius-truncation Gibbs state converges locally to the unique critical record |
+| [Bałaban signed canonical](work/balaban-signed-canonical.md) | Complementary marks give a fixed signed-amplitude window and a rarity-small complete action; the small absolute-cap regime also has arbitrary-boundary strong spatial mixing |
+| [Bałaban exceptional experiment](work/balaban-exceptional-experiment.md) | Actual masked-source interpolation pays growing-source two-sided entropy and zero-source reconstruction; dense-block deletion preserves all fixed Schwartz source jets |
+| [Bałaban thin region](work/balaban-thin-region.md) | Boundary information forces an area cost for every common complete reference; explicit rough-score records isolate the missing target-specific thin-path estimate |
 | [Bałaban retained locality](work/balaban-retained-locality.md) | An exact raw geometric cut gives a dense-block chart conditional on every exterior, removing the total far-volume restriction from actual-law exceptional-field deletion |
 | [Bałaban dense activity](work/balaban-dense-activity.md) | Complete conditional component kernels pay surface-order weights under bounded signed local energies and physical real sources, with one actual common denominator |
 | [Bałaban local correction](work/balaban-local-correction.md) | Sparse Poisson tests and finite-patch refinement give exact original block updates; uniform two-sided path entropy permits arbitrary initialization and common predictable policies |

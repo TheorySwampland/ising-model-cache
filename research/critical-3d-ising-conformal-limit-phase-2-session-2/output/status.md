@@ -2,7 +2,398 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: local actual-law charts, complete dense activities and exact correction
+## Latest direction-2 continuation: exact global record action, signed locality and source experiments
+
+This batch starts from main
+cda7b232ea2e2dd6aaf430f2127e4e5f292209d8, the preceding
+publication of this unit. The complete ENTRY and root guide
+were reread; main agreed with that publication at intake.
+Other units remain read only. The batch develops new
+arguments and checks their added steps without repeating
+old mass certificates or unchanged proofs. The original
+non-Gaussian conformal-limit proposition remains open.
+
+The largest representation gap closed here is the global
+stopping-record law. It now has an explicit summable Gibbs
+action on every admissible transcript, including records
+with infinite hidden components. The physical decoder gives
+an exact correspondence with original Ising Gibbs states,
+and finite-range truncations define coherent global
+references. A separate complementary-mark construction
+closes signed locality in a fixed negative-amplitude
+window. Actual masked-source interpolation pays complete
+normalized exceptional-deletion experiments. A new
+information lower bound explains why the old complete
+raw-cut strategy cannot settle thin exceptional paths.
+
+| New result | Scope and manuscript |
+|---|---|
+| Exact global stopping Gibbs action | Changing masks admit a uniform summable pressure telescope. Boundary cancellation identifies the action, and physical reconstruction gives an affine original/record Gibbs correspondence: [BSG1–BSG52](../work/balaban-stopping-gibbs.md). |
+| Fixed signed locality window | A positive complementary lift treats finite negative factors; exact cancellation and BSI clipping give a rarity-small complete signed action. The small-absolute-amplitude site regime also has disagreement-set strong spatial mixing: [BSN1–BSN45](../work/balaban-signed-canonical.md). |
+| Complete exceptional source experiments | The raw chart survives the actual masked-source interpolation. Weighted Schwartz envelopes pay growing-source normalizers, both entropy directions, zero-added-source decoding and dense-block source jets: [BEX1–BEX28](../work/balaban-exceptional-experiment.md). |
+| Thin-region reference obstruction | Independent boundary bits force area-order information in every complete raw reference. Actual face strings and explicit high-detail separator records quantify the obstruction and isolate an unproved score-specific alternative: [BTR1–BTR23](../work/balaban-thin-region.md). |
+
+### The stopping law has one exact global action
+
+Fix the public color phase and the global finite-round BSC
+map T. Its timed admissibility equations define a compact
+finite-alphabet constraint space Omega. Finite-round replay
+shows pointwise that every admissible record has a rectangular
+raw fiber: its visible spins are fixed and every hidden
+separator assignment is allowed, including infinite changes.
+No finite-component hypothesis is used in this identity.
+
+At a hidden site x, pin all earlier hidden sites in the
+global lexicographic order to plus. Let q_(x,L)^+ be the
+ordinary finite-patch plus probability, retaining actual
+visible pins and linear fields. The inherited raw-prefix
+bound gives the uniform limit p_x^+ and
+
+\[
+ |\log p_x^+-\log q_{x,L}^+|\le
+ e_L=2\Delta_{\rm graph}^2\beta_c^2\chi\rho^{L-1}.
+\]
+
+The local pressure function is
+g_(x,L)=-1_(x hidden) log q_(x,L)^+. Its radius differences
+have norm at most e_L+e_(L-1), uniformly even when the
+hidden mask changes. Add their telescope to the original
+bond and field energy evaluated at the canonical all-plus
+hidden completion. This defines a soft record interaction
+Phi with
+
+\[
+ \|\Phi\|_a\le C m^3,\qquad
+ t_R:=\|\Phi-\Phi^{(R)}\|_a
+       \le Cw_n(1+R/m)^3\rho^{R/2}.
+\]
+
+Here the norm is an exponential-diameter norm on the coarse
+lattice, a=|log rho|/4, and w_n=m^3-(m-1)^3. Hard timed
+constraints are specified separately. At R0=floor(m/4),
+the soft core has coarse diameter at most six and the
+remaining norm is at most C w_n exp(-|log rho|m/8).
+The core itself is strong.
+
+The exact DLR identification needs a boundary argument.
+For records differing only in finite W, an individual
+finite canonical pressure can have a large raw-boundary
+term. Its difference has two independent localization
+bounds: one from distance to W, the other from distance
+to the enclosing raw boundary. Splitting the anchor sum
+at half the separation makes its boundary error tend to
+zero uniformly in every compatible raw exterior.
+
+The original finite DLR equation can therefore first be
+conditioned on an outside timed record and a far raw
+exterior, then averaged over that actual exterior. Its
+finite-modification ratios converge to the ratios of Phi.
+Every original Gibbs pushforward is Gibbs for the action.
+All crossing soft interactions and affected hard
+constraints are included in its conditional kernels.
+
+The converse is also proved. For a raw update U, choose a
+record window W containing its entire coding cone. An
+original finite-volume law conditioned on the record
+outside W still has the original U heat bath, since that
+constraint is measurable outside U. Its record weights
+converge by the pressure-ratio result, and its hidden
+kernels converge by uniform separator mass. Passing the
+unchanged U heat bath to that limit proves
+
+\[
+ \mathcal G_{\rm Ising}(\beta_c,h)
+ \underset{K}{\stackrel{T_*}{\rightleftarrows}}
+ \mathcal G(\Phi,\Omega).
+\]
+
+This is an affine bijection for the specified bounded
+real field. The exact record action introduces no extra
+Gibbs phases beyond those of the original model.
+
+### Autonomous references and the fixed-geometry limit
+
+The independent fair-hidden lift has an ordinary
+unconstrained raw-spin interaction Xi: compose every
+soft term with T and subtract w_n log 2 on each erased
+ownership block. The exact fiber multiplicity cancels
+this entropy term. Gibbs states of Xi and of
+(Phi,Omega) correspond exactly by fair completion and
+pushforward. This fair lift is distinct from physical
+Ising reconstruction through K.
+
+The same construction works for every radius truncation.
+It defines one global finite-range reference interaction,
+with all crossing terms in every finite conditional.
+For a finite record window W and every extendible record
+exterior, each directed conditional entropy obeys
+
+\[
+ D(\gamma_W^\Phi\Vert\gamma_W^{(R)}),\quad
+ D(\gamma_W^{(R)}\Vert\gamma_W^\Phi)
+       \le\tfrac12 |W|^2t_R^2.
+\]
+
+These pointwise bounds add along common predictable
+update policies from any common initial law. They do
+not assert rapid mixing of the strong reference.
+
+At fixed n, stopping radius, chart and color phase,
+every cluster point of arbitrary truncation Gibbs
+states is an exact record Gibbs state. The physical
+decoder is Feller, so its reconstructed cluster points
+are original Gibbs states.
+
+For the actual zero-field nearest-neighbor Z^3 model,
+the known critical uniqueness theorem of
+Aizenman--Duminil-Copin--Sidoravicius applies
+([arXiv:1311.1937v3](https://arxiv.org/abs/1311.1937v3),
+Theorem 1.2 and Corollaries 1.4--1.5).
+The new correspondence therefore makes the exact
+critical record and fair lift unique. Every choice
+of truncation Gibbs states converges locally to the
+corresponding exact state as R tends to infinity.
+This imports original-model uniqueness; it is not
+a new proof of that public theorem.
+
+There is no rate for this equilibrium convergence,
+no claim that any fixed finite-R truncation is unique,
+and no uniformity when the retained geometry grows.
+Critical cross-scale stability remains a distinct gap.
+
+### A complete signed action at a nonvanishing negative cap
+
+For a negative flag exponent use the exact identity
+
+\[
+ e^{-v_xb_x}=e^{-v_x}
+       [1+(e^{v_x}-1)(1-b_x)].
+\]
+
+The lifted good mark is frequent. Its fugacity is paid
+directly, while positive bad marks retain the original
+rare chart. A full raw-marked connected shape with
+k_+ positive and k_- negative centers has occupied
+submass at most
+
+\[
+ t_+^{k_+}t_-^{k_-},\qquad
+ t_+=(e^U-1)Qe^{2\epsilon},\qquad t_-=e^V-1.
+\]
+
+With t=max(t_+,t_-), the existing all-shape column
+geometry gives the explicit sufficient condition
+2(27+H_alpha) A1(t exp(alpha))<1. It yields canonical
+factor locality, complete-spin output locality and
+finite local computations for the actual signed law.
+It allows any fixed finite positive U and a fixed
+sufficiently small negative cap V as n grows.
+
+The lifted pressure constant is canceled exactly
+before localization. Each true signed prefix
+increment belongs to the BSI interval
+
+\[
+ [0,pa_x]\quad(a_x\ge0),\qquad
+ [\log(1-p+pe^{a_x}),0]\quad(a_x<0).
+\]
+
+Clipping the local pressure computation to that
+interval preserves locality and decreases its error.
+Its radius telescope is an exact complete signed
+action. Its norm is bounded by
+C[c_s+c_s^(1-theta)(B_infinity+eta)^\theta],
+with c_s=max(pU,-log(1-p+p exp(-V))). It vanishes
+with the original chart even at fixed V>0.
+One conservative explicit cap is
+V<=log(1+1/(1352e)).
+
+For pure suppression, overlapping full raw marks
+can instead be kept one per cell. The conditional
+occupation probability is at most q=1-exp(-V),
+including under arbitrary nearby raw pins. This
+removes the animal count and gives
+
+\[
+ \kappa_{\rm site}=2q e^\alpha(26+H_\alpha)<1.
+\]
+
+Every fixed V<log(52/51) is then permitted for
+sufficiently large n. The same criterion works for
+both signs with a common small absolute cap.
+Inside-only raw marks and a legitimate extension
+at zero-weight marked records give a boundary
+forcing estimate depending only on changed pins.
+The resulting complete-output strong spatial
+mixing holds on every induced separator domain,
+including holes and common pins, and implies
+unique hidden DLR kernels at each fixed tau.
+
+The mixed order-one-positive theorem retains its
+canonical scope unless the site criterion also
+holds. Hard suppression is still outside these
+contraction windows; its earlier surface-pressure
+theorem remains available.
+
+### Exceptional deletion preserves normalized source experiments
+
+Keep the zero-source flags fixed. For a finite
+Schwartz test vector, let X_s be its full physical
+source and Y_s the source removed by either the
+old composite-cell mask or the dense-block mask.
+Let G be the corresponding nonnegative absolute
+source envelope. The actual interpolation is
+
+\[
+ P_{s,t,u}\ \propto\
+       e^{X_s-tY_s+uG}P_a,\qquad 0\le t\le1.
+\]
+
+The signed background P_a is any allowed actual
+Gibbs state. Every new mask energy remains local.
+In a buffered L-block, the full linear source
+and the two possible mask terms have total
+oscillation at most
+124 H_f R a^(3-Delta)m^3 L^3 for
+||s||_infinity,|u|<=R.
+
+On the previous power schedule, write
+d=Delta+theta and gamma_src=3-Delta-3zeta-d.
+For R=a^(-gamma), gamma<gamma_src, the source cost
+is negligible compared with L^3 b log(1/a).
+Thus the conditional dense-block tail
+
+\[
+ p_a=\exp[-c a^{-(3\lambda-d)}\log(1/a)]
+\]
+
+holds uniformly along the entire interpolation.
+This pays the changed laws rather than assigning
+the zero-source count estimate to them.
+
+A positive weighted sum over all macroblocks
+treats Schwartz support directly. For a
+deterministic A_a<=C_f a^(-Delta), the envelope
+satisfies G_cell<=A_a[b+(1-b)T] and
+G_block<=A_a T, with 0<=T<=1 and E T<=p_a.
+Consequently, for every fixed j>=1,
+
+\[
+ E G^j\le A_a^j[\beta^j+(1-\beta^j)p_a],
+ \qquad \beta=b\ \hbox{or}\ 0.
+\]
+
+Integrating the actual u tilt also gives
+log E exp(vG)<=v A_a[beta+(1-beta)p_a].
+This provides a normalized-experiment statement
+without moment bounds on the full critical field:
+
+\[
+ \begin{split}
+ |\log Z(s)-\log Z^\eta(s)|
+ &\le\|s\|_\infty A_a[\beta+(1-\beta)p_a],\\
+ D(P^s\Vert\widetilde P^{\eta,s}),\quad
+ D(\widetilde P^{\eta,s}\Vert P^s)
+ &\le\tfrac12\|s\|_\infty^2 A_a^2
+                    [\beta^2+(1-\beta^2)p_a].
+ \end{split}
+\]
+
+For cell deletion, gamma<theta gives pressure
+error O(a^(theta-gamma)) and each entropy
+O(a^(2(theta-gamma))). For dense-block deletion,
+all these errors are smaller than every power
+for every gamma<gamma_src.
+
+Retain the deletion mask and all unmasked raw
+spins. The deleted experiment is exactly its
+one true baseline record law, tilted by the
+visible source, followed by the same normalized
+zero-added-source decoder for every s. The
+actual full-source retained marginal can also
+be kept: replacing only its sourced decoder
+by that baseline decoder has the same
+two-sided entropy bound. Hard compatibility
+and possible infinite components remain in
+the exact common kernel.
+
+For dense-block deletion, deterministic field
+bounds combined with the faster-than-any-power
+tail also compare every fixed Schwartz mixed
+moment and every fixed real-source derivative
+of the log generating function. Full-field
+moment convergence is not presumed. A complex
+numerator comparison uses the positive real
+majorant Z(Re z); no complex zero-free claim
+is made. Deleting all old exceptional cells
+still requires additional information for
+unconditional transfer of every full moment.
+
+### A precise obstruction redirects the thin-path task
+
+For any finite original raw region Omega,
+randomize its exterior nearest-neighbor
+boundary spins independently. Finite energy
+and ferromagnetic monotonicity give a uniform
+nonzero response to each input bit. Independence
+of those inputs and entropy subadditivity imply
+
+\[
+ I(\hbox{boundary};\sigma_\Omega)
+ \ge a_\beta|\partial^{\rm out}\Omega|,
+ \qquad
+ a_\beta=\tfrac12\beta^2\operatorname{sech}^4(6\beta).
+\]
+
+Every boundary-independent complete reference
+must pay at least this much average conditional
+relative entropy. A uniformly dominating
+reference therefore needs log cost at least
+that area. A label-dependent reference can
+reduce the lower bound only by the label's
+entropy under this boundary experiment.
+
+The actual six-face support of k collinear
+cells has a projection of size kn^2. Any
+enclosing raw region, of any shape or width,
+has at least 2kn^2 exterior boundary sites.
+Thus every such complete-reference method
+pays exp(c_beta n^2 k). The inherited thin
+event tails provide only exp(-c K k).
+
+An explicit Thue--Morse stripe assignment
+shows that the deterministic raw-score cap
+of order n 2^(-J) is attained in order.
+Compatible rough records make arbitrarily
+long straight strings bad when
+K/(n 2^(-J)) tends to zero, including the
+current logarithmic threshold and
+J=O(log log n) source-code regime.
+Raising K to n^2 makes the chart identically
+good and loses that existing low-mode source
+budget on these records.
+
+This proves a limitation of uniform complete
+raw references, not failure of the desired
+actual-law thin-path tail. The next concrete
+target is an exponential moment for the
+high-detail scores themselves, conditional
+on a fixed-width tube's far raw boundary.
+Such a restricted estimate could coexist
+with area-order information in the complete
+raw law. BTR21 states the required estimate
+and derives its thin-path payoff; it remains
+unproved.
+
+The critical retained strong core, quantitative
+cross-scale stability, hard signed connected
+action, and a nonzero macroscopic nonlinear
+amplitude remain unresolved. None of the new
+representation or source-experiment results
+establishes the original conformal limit.
+
+
+## Previous direction-2 continuation: local actual-law charts, complete dense activities and exact correction
 
 This batch starts from main
 acebc241cb3cc1fc21336081b420549786dfc6c3, continuing this unit's
