@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban component weight](work/balaban-component-weight.md) | Exact complete marked zero-source integration on a raw separator collar, compatible-fiber weight, simultaneous-component factorization, and source restoration |
+| [Bałaban weighted activity](work/balaban-weighted-activity.md) | Actual-law joint norms and summation of complete exceptional-component kernels; nonlinear free-energy/entropy budget and positive finite-window truncation |
+| [Bałaban local fiber](work/balaban-local-fiber.md) | Actual hard support of the response law, a matching surface-order lower bound on the full cell action, and a deterministic score cap exposing a vacuous threshold scheme |
+| [Bałaban response code](work/balaban-response-code.md) | Finite mean/shape labels with vanishing local source error and subarea actual information cost, including the full raw boundary on rare cells |
 | [Bałaban hidden flow](work/balaban-hidden-flow.md) | Every fixed-period one-spin decimation has a uniformly massive hidden graph and a complete local effective action; a separate 32,010-state integer certificate pays an explicit four-spin second integration |
 | [Bałaban scalar decimation](work/balaban-scalar-decimation.md) | One original spin per coarse site, exact repeated composition, cell-flow source error and zero-source reconstruction; a slow full-mesh diagonal has vanishing physical action range |
 | [Bałaban decimation pressure](work/balaban-decimation-pressure.md) | Exact scalar decimation preserves leading magnetic pressure at each fixed period, with an explicit two-sided comparison and growing-period window |
@@ -68,3 +72,4 @@ Start with [current research status](output/status.md). The full proposition rem
 | [Association and clustering](work/association-clustering.md) | Full-law mixing, all-order OS clustering, and a unique OS vacuum from actual association and the adopted covariance decay |
 
 Written proofs distinguish original-model conclusions from conditional analytic statements. No Lean formalization or independent review is asserted.
+

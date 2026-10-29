@@ -2,7 +2,119 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-## Latest Bałaban continuation: scalar locality and retained critical response
+## Latest direction-2 continuation: complete anomalous-component weight
+
+This batch starts from main
+`9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. The complete unit ENTRY,
+the newly specified direction-2 roadmap, and the current BM/BE
+frontier were read. Three research contributors developed the local
+component weight, its actual-law activity norm, and the actual-model
+support/surface obstruction; the lead added a finite response-code
+and integrated the results. The work concentrates on fixed common
+scale and the same true zero-source separator marginal. The original
+non-Gaussian conformal-limit proposition remains open.
+
+The preceding gap was that a rare bad-cell event and a finite source
+chart did not specify or control a complete zero-source integration
+weight. This batch now constructs that weight **with a raw separator
+collar retained**, pays its actual-law activity norm, and identifies
+precisely why the collar cannot simply be discarded.
+
+| New result | Exact scope and manuscript |
+|---|---|
+| Complete local marked weight | Integrating separator blocks in a finite region C produces an exact positive kernel on every affected response label. It keeps all interior partition functions, all generated multispin dependence, and the full bad-branch boundary mark. Its raw exterior dependence lies at coarse radius two: [CW1–CW17](../work/balaban-component-weight.md). |
+| Explicit strong reference and boundary cost | Relative to the exact combinatorial fiber measure, the full local log density has surface cost O(n² abs(C)). Absorbing the complete internal strong action into the reference bounds the remaining normalized log density by 18 beta_c n² b(C), where b(C) counts exposed coarse nearest-neighbor edges. The raw collar has at most 8n² b(C) spins; hard compatibility remains part of the reference: CW27–CW33. |
+| Simultaneous complete integration | Distinct bad components in the degree-24 radius-two graph factor only conditional on their common raw exterior. Shared good halos and all output constraints are assigned exactly, while the exterior retains its true critical law: CW20–CW23. |
+| Actual-law activity norm and sum | For the complete bad subkernels, the integral of the product of their total masses is at most q to the total component size, q=(sqrt(2) exp(-K/8))^(1/64). Finite Lp norms, fractional moments, connected-set sums and compatible-family sums follow without multiplying marginal probabilities: [WA7–WA15](../work/balaban-weighted-activity.md). |
+| Nonlinear zero-source free-energy budget | Every complete real modification U satisfying abs(U)<=b N_bad obeys the explicit two-sided normalized partition bound below and a symmetric-KL bound. No pair-only or finite-degree truncation is used: WA16–WA19. |
+| Positive truncation with source restoration | Deleting sectors containing a bad component larger than L has exact TV cost p_X, at most A_X abs(Lambda) exp(-kappa(L+1)); normalized truncated-to-original KL is -log(1-p_X). For a normalized all-bad component, the source error is at most min(3 abs(C), b(C)/2) times the local error. The exact sourced interior decoder is retained: CW34 and WA20–WA28. |
+| Actual response-support and surface obstruction | Opposite extremal labels on adjacent cells each have positive marginal probability but zero joint probability. The full one-cell log partition factor has oscillation between (n²/2) log(1+tanh³ beta_c) and 12 beta_c n². A threshold K of order n² makes the exceptional set empty, rather than controlling the remaining strong law: [LF9–LF28](../work/balaban-local-fiber.md). |
+| Finite code with subarea actual information | Quantizing the mean without a new exceptional event, taking K=O(log n) and J=O(log log n), gives local source error O((log n)^(-gamma)) and response-record entropy n^(o(1)), including the exact full boundary on bad cells. The true pushforward and decoder remain: [BRQ1–BRQ26](../work/balaban-response-code.md). |
+
+### Exact activity and the first paid summation
+
+Let nu be the actual zero-source separator law. For a component C,
+write U_C for its integrated separator sites and xi for the raw
+exterior. Its complete positive bad marked kernel has total mass
+
+\[
+ p_C(\xi)=\frac{\mathcal Z_C^{\rm bad}(\xi)}{\mathcal Z_C(\xi)}
+ \in[0,1].
+\]
+
+Both finite sums use the same complete original separator weight.
+For pairwise radius-two separated components, conditioning on the
+same raw exterior gives the exact identity and bound
+
+\[
+ \int\prod_i p_{C_i}(\xi)\,
+       d\nu_{(\cup_iU_{C_i})^c}(\xi)
+ =\nu\{C_i\text{ all bad for every }i\}
+ \le q^{\sum_i|C_i|}.
+\]
+
+The analogous sourced bound has a single factor A_X and uses the
+sourced conditional kernels and sourced exterior marginal, while
+keeping the zero-source bad labels fixed. Conditional factorization
+is used only for local sources that preserve it. The event bound
+itself also holds for any fixed source with the stated Laplace
+budget. A raw bad mark is still output by the kernel; replacing the
+kernel by only its scalar mass would lose prescribed information.
+
+For a complete local reweighting of magnitude at most b abs(C), the
+rooted exponentially weighted Lp activity sum is bounded by
+
+\[
+ \frac{t}{1-24^2t},\qquad
+ t=e^{a+b}q^{1/p},\qquad 24^2t<1.
+\]
+
+The measure in each norm is its true exterior marginal, not a product
+reference. The fixed K threshold is independent of n because the
+strong local action has remained exactly inside the normalizer.
+It does not make that strong action small. For an arbitrary complete
+real interaction change with abs(U)<=b N_bad in a finite cell window,
+
+\[
+ -bq|\Lambda|\le\log\nu(e^U)
+ \le|\Lambda|\log\{1+q(e^b-1)\}.
+\]
+
+These are actual-law positive/absolute-mass estimates. They are not
+a spatially summable expansion of the connected logarithm. WA29–WA32
+give a logical counterexample to deriving such a logarithm from joint
+rarity alone; that example is not a counterexample to the Ising model.
+
+### What remains and the next useful target
+
+The first fixed-scale zero-source integration module requested by
+direction 2 is now explicit. Its retained raw collar, exact compatible
+fiber reference, and true exterior law are substantive parts of the
+result. The all-record local potential is strong and its microscopic
+boundary cost grows with n. An exact marked-kernel representation and
+its small integrated exceptional mass do not prove locality of the
+response record after that raw collar is removed.
+
+The next target is a controlled propagation or elimination of the
+exposed raw separator boundary while retaining the complete strong
+reference and a norm for its connected exterior interactions. A
+proof that the current positive kernel norm survives a new coarse
+scale would then be a concrete interface for directions 5 and 8.
+The present result does not establish that stability or a contraction
+between different retained laws. The source error on a growing
+family must still be allocated summably; the finite-code result is
+not by itself a growing-volume reconstruction theorem.
+
+No positive macroscopic non-Gaussian lower response, fixed pure-power
+amplitude, full-sequence uniqueness, or special conformal covariance
+is supplied by this batch. The manuscripts contain the complete
+finite conditional derivation, the explicit actual-model failure
+mechanism and the new source/entropy scope. No new numerical test or
+independent audit was performed; earlier certificates were not rerun.
+Other units, root instructions, ENTRY and the input direction are
+unchanged.
+
+## Previous Bałaban continuation: scalar locality and retained critical response
 
 This batch continues from main c394e0d3b62d4cf01af7377e8dff2867598377a1,
 with the available research team concentrated on the Bałaban route.
@@ -2131,3 +2243,4 @@ The reflection route supplies a second concrete constructive separation. An elem
 5. **Complete the original conjunction.** Transfer the established tangent-level OS and regularity package to the required unique nonzero fixed-power limit, establish its exact two-point normalization, and prove special conformal covariance.
 
 The work above consists of exploratory calculations, not independent audits. This batch adds fiber-counterterm.md, plane-defect-transfer.md, interface-depth.md and surface-mode-response.md. The local analytic source expansion, conditional scalar innovation, whole-boundary layer estimate and odd-source Gaussian theorem use public scalar inputs and finite calculations. The plane-source nonlinear comparison retains its named signed and Binder-growth premises; the positive spectral allocation retains the named signed magnetic split. Concurrent whole-strength predictor, field-clock and even-boundary results are credited and preserved. The full new manuscripts and the added attribution were read during integration; source scope, cross-links, displayed labels and publication boundaries are checked as part of that integration. Fixed-support pressure noncollapse, the required normalization, full-mesh uniqueness and special conformal covariance remain unpaid. No independent or proof-assistant certification is asserted.
+
