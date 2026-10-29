@@ -2,7 +2,163 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: growing buffers and stochastic source records
+## Latest direction-2 continuation: relative exceptional weights and complete marked locality
+
+This batch starts from main
+53cf77c3a579a643986171e287003d2462717fa8, continuing the published
+27f53a44528fa7f1f8a1b84f47a8d1e35bcf6bca batch. The unit ENTRY
+was read in full again; the unit's manuscripts were unchanged.
+Three contributors developed the core localization, complete
+marked action and soft observation class. The lead assembled
+their relative estimates into an actual exceptional-sector
+replacement with a full-law entropy bound. The original
+non-Gaussian conformal-limit proposition remains open.
+
+The new advance is in the complete zero-source weights.
+Conditioning on all original interior spins exposes the already
+massive separator pair graph. A double boundary-field
+interpolation now controls likelihood ratios without dividing
+by a rare mark's probability. This permits complete positive
+local core factors and a small many-mark interaction at a
+specified separated-core scope.
+
+| New result | Exact scope and manuscript |
+|---|---|
+| Multiplicative core localization | A core A buffered by r coarse cells has a free-patch raw-core law depending only on nearby original interior spins. Its ratio to the true core law is between exp(plus/minus epsilon_(n,r) abs(A)), with epsilon_(n,r)=432 beta_c^2 chi n^2 rho^((n+1)r-2). Every complete positive core output inherits the estimate: [BCL1–BCL18](../work/balaban-core-localization.md). |
+| Complete simultaneous factorization | Double field interpolation bounds raw four-weight cross-ratios. Arbitrary nonnegative local mark likelihoods, hard labels and complete source factors inherit an exp(plus/minus sum K_ij) comparison. The pair sum costs only total microscopic support, with no component-count or inverse-probability factor: [ML4–ML13](../work/balaban-marked-locality.md). |
+| Small complete marked action | For a small weighted interdependence row, finite heat-bath comparison survives arbitrary local hard marks. A relative mark bound followed by ordered conditional-density telescopes yields an exact many-mark action with a small exponential-diameter norm, independent of output alphabet size. For separated individual coarse cells its size is O(n^2 rho^n): ML14–ML29. |
+| Exact CW and halo interface | The original CW kernel is recovered through its unchanged conditional interior posterior. Replacing its core factor while retaining the exact remaining-spin decoder controls every complete halo-mark sector. Buffered activity errors are bounded by F_v(t exp(epsilon))-F_v(t), with no extra witness count: BCL19–BCL28. |
+| Positive assembly of actual sectors | For the actual maximal core family, replace its joint raw-core marginal by local product factors, retain the exact joint decoder, and impose the exact sector indicator. The resulting full-spin density R satisfies abs(log R)<=b_(n,r) N_bad. It charges original bad-cell count, without a buffered-volume factor: [BIA12–BIA20](../work/balaban-interior-activity.md). |
+| Rarity-weighted full-law entropy | The same original joint bad-event estimate pays the replacement normalizer and the quadratic symmetric-KL bound below, including a common source with bounded A_X. On n comparable to log(1/a) and r^3 comparable to log n, the complete-law error vanishes in every fixed physical chart window: BIA21–BIA28. |
+| Soft marks with a uniform complete action | Individual Gaussian spin observations add only real fields. An explicit product Gaussian-mixture reference absorbs the unbounded observations; every generated mixed interaction has the old uniform diameter norm and local decoder. Independent stages add their precisions: [BSO1–BSO16](../work/balaban-soft-channel.md). |
+| Actual information price | Spinwise Gaussian information is bounded above by half the total precision and below by a positive finite-energy constant times sum min(t_i,1). On the separator, t_i=gamma/m^2 costs O(1) added information per cell and has a vanishing physical-source noise budget. Coarse Gaussian averages alone leave this pair-posterior class: BSO20–BSO33. |
+
+### A relative estimate for rare complete weights
+
+Let tau denote all original open-cell interior spins, nu_I their
+true critical marginal, and K^tau the unique massive separator
+conditional law. Keep
+
+\[
+ \mu(d\tau,dS)=\nu_I(d\tau)K^\tau(dS),\qquad
+ \chi=105,\quad \rho=2895/2956.
+\]
+
+For separated raw supports A and B, the complete four-weight
+cross-ratio is a mixed difference of the deleted-graph log
+partition function. Its absolute value is at most
+
+\[
+ K(A,B)=4\sum_{\partial_E A}\sum_{\partial_E B}
+           J_{xu}J_{yv}\,\mathcal G(u,v).
+\]
+
+Every correlation comparison in this calculation is on an
+ordinary pair graph with raw spins pinned. Positive marking
+is performed afterward. For disjoint supports separated by
+microscopic distance R,
+
+\[
+ \sum_{i<j}K(A_i,A_j)
+ \le2\beta_c^2\Delta^2\chi\rho^{R-2}\sum_i|A_i|.
+\]
+
+This bound allows arbitrarily large cores. A small weighted
+row is additionally needed for ML's complete conditional
+marked-action theorem. Its proof retains the raw-core
+comparison resolvent before passing to output marks; it does
+not assign the raw influence matrix directly to a hard-label
+marginal. Overlapping supports still have their actual hard
+compatibility and must be merged or treated explicitly.
+
+### Full-sector replacement with a paid normalizer
+
+For the actual core family in a finite chart window Lambda,
+let R replace only the simultaneous core factor. The exact
+remaining-separator decoder and the indicator identifying
+that same maximal family stay in every sector. With
+
+\[
+ b=b_{n,r}=864\beta_c^2\chi n^2\rho^{(n+1)r-2},
+ \qquad |\log R|\le bN_{\rm bad},
+ \qquad
+ \widehat\mu=\frac{R\mu}{\mu(R)},
+\]
+
+all original output and good-halo constraints are preserved.
+The exact nu_I remains the reference measure in the assembly.
+After state-dependent sector selection, the replacement's
+normalized interior marginal can change; the full-law bounds
+control that change as well.
+
+Set N=abs(Lambda), x=Nq, B=1+q(exp(b)-1), with the original BE
+parameter q. For any common original source X with its stated
+Laplace ratio A_X, positive factorial-moment expansions give
+
+\[
+ -bA_Xx
+ \le\log\mu_X(R)
+ \le\log\{1+A_X(B^N-1)\},
+\]
+\[
+ \boxed{
+ D(\widehat\mu_X\Vert\mu_X)+D(\mu_X\Vert\widehat\mu_X)
+ \le b^2 A_Xe^{2b+bA_Xx}B^N(x+x^2).
+ }
+\]
+
+In particular the complete-law TV error is
+O_(A_*)(b(sqrt(x)+x)) when that expression vanishes. No
+hard-sector probability appears in a denominator. The source
+comparison is a change of measure using the already
+constructed zero-source density R, so it does not assume
+pair-model covariance control under a nonlinear source.
+
+For a fixed physical window, N=O(a^(-3)m^(-3)). A dyadic
+n(a) comparable to log(1/a), together with the existing
+r_n^3 comparable to log n schedule, gives
+b=O(n^2 exp(-c n(log n)^(1/3))). It decays faster than every
+fixed power of a, and the physical buffer thickness a(n+1)r
+vanishes. BRR's pointwise source channel can be attached to
+both laws using each law's own zero-source decoder. The
+logarithmic schedule is inside its previously paid pressure
+source window.
+
+### Two controlled marked classes, and the remaining strong law
+
+ML controls hard local output marks on disjoint sufficiently
+separated cores. Its strong one-core references are the exact
+one-mark marginals; the small object is the complete
+conditional interaction between those marks.
+
+BSO gives a different all-record class: Gaussian observations
+of individual hidden spins. Their posterior has exactly the
+original hidden pair graph, with changed site fields. The
+complete joint marked law has a bounded induced interaction
+relative to its explicit Gaussian-mixture reference, uniformly
+in unbounded observations and in observation precision.
+The precision/information calculation explains a concrete
+cost of keeping this posterior structure; it is not an
+impossibility theorem for general stochastic encoders.
+
+Neither construction replaces the true critical interior law
+by independent cells. The exact decoder in the assembled
+exceptional sectors retains the strong halo/collar dependence.
+The small marked-action norm applies at its stated bounded,
+separated-core scope, not to every overlapping response label
+or every arbitrarily large core. These are complete local
+zero-source weight improvements, not a critical RG contraction.
+
+The next substantial obligation is to propagate this strong
+interior law and exact decoder through a change of scale while
+retaining the paid exceptional norm. Positive macroscopic
+non-Gaussian amplitude, fixed pure-power normalization,
+full-sequence uniqueness and special conformal covariance
+remain unresolved. The batch contains written derivations;
+no old numerical certificate was rerun and no independent
+audit was commissioned.
+
+## Previous direction-2 continuation: growing buffers and stochastic source records
 
 This batch starts from main
 `56d8b6748f6528c962bb6f63b45124b61c485f04` and continues the complete

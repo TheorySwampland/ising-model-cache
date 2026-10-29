@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban marked locality](work/balaban-marked-locality.md) | Rare-label-free relative factorization and a complete small many-mark action for sufficiently separated bounded cores, conditional on the exact original interiors |
+| [Bałaban interior activity](work/balaban-interior-activity.md) | Simultaneous local core factors and exact sector assembly; original bad-cell moments pay the full-law normalizer and a quadratic entropy error |
+| [Bałaban core localization](work/balaban-core-localization.md) | Multiplicative localization of complete core outputs in a good buffer, with an exact bridge to the previous component kernel and its coupled halo decoder |
+| [Bałaban soft channel](work/balaban-soft-channel.md) | Gaussian spin marks preserve the massive pair posterior and a complete uniformly local marked action; their information price and source budget are explicit |
 | [Bałaban buffered component](work/balaban-buffered-component.md) | Growing good buffers retain exact marked integration and a summable actual-law activity norm; the complete strong collar action remains explicit |
 | [Bałaban randomized record](work/balaban-randomized-record.md) | A public dither, one bit and an adaptive amplitude grade give exact block-source reconstruction with bounded record information and a sharper joint-entropy scale window |
 | [Bałaban interface information](work/balaban-interface-information.md) | Original-spin interfaces retain surface-order mutual information after low-information coding, including public randomization; product decoders and finite cross-face actions have quantitative costs |
