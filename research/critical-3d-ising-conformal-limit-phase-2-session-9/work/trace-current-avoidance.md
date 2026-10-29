@@ -16,6 +16,15 @@ probability is proved zero. [Growing stress collars](current-stress-local-transp
 CT24b--CT24c, links this collision question to the growth of the
 separate scalar source-contact coefficient.
 
+**Thirteenth-batch continuation.** [Collision geometry](rooted-collision-geometry.md),
+RG1, now proves that either the axial or the face-diagonal
+zero-avoidance condition alone is equivalent to the
+nearest-neighbor condition, hence to every fixed pair.
+Either one would activate both the trace and all fixed local-even
+field consequences below. The weighted trace condition remains a
+separate, potentially weaker sufficient target, and no rooted
+collision probability has been proved zero.
+
 ## 1. Outcome and inputs
 
 The actual axial trace in [JW](joint-retained-stress-source.md), JW25,

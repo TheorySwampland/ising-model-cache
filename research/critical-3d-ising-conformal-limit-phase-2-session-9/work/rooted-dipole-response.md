@@ -6,6 +6,17 @@ The complete unit entry and problem were read. These are author-level
 exploratory derivations, not independently reviewed or formally certified
 results. No literature-priority claim is made.
 
+**Thirteenth-batch continuation.** [Reflected boundary estimates](reflected-current-boundary.md),
+RB1--RB21, show that the positive dipole kernel has uniformly
+bounded mass on every parallel plane. The entire slab of normal
+height at most L costs \(CL^2/\chi(R)\), with no transverse cutoff.
+Consequently the all-direction hypothesis DP27 can be weakened
+to convergence as normal height tends to infinity, uniform in
+transverse position. This relative limit is still open.
+[Folded source hierarchy](folded-source-hierarchy.md) records the
+separate restricted-source extension and the higher antisymmetric
+source terms that it leaves unresolved.
+
 ## 1. Advance and precise scope
 
 This note pays a bound that the ordinary-current mark representation

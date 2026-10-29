@@ -7,6 +7,17 @@ author-level exploratory derivations, without independent review,
 formal verification, or a claim of literature priority. The original
 conformal-limit problem remains open.
 
+**Thirteenth-batch continuation.** [Collision geometry](rooted-collision-geometry.md),
+RG1--RG16, strengthens RT19: either the axial condition or the
+face-diagonal condition alone is equivalent to nearest-neighbor
+zero avoidance and then to zero avoidance for every fixed pair.
+A failed one-edge source extension forces alternating components
+along a deterministic line or staircase, which the independent
+completion excludes. No vanishing condition itself is proved.
+[Contact growth](current-contact-growth.md), CG20--CG24, also
+extends the finite parity-deletion mechanism to positive magnetic
+contact densities; this is distinct from a collision estimate.
+
 ## 1. Advance and boundary
 
 The original-current trace note [TC](trace-current-avoidance.md) left
@@ -25,7 +36,9 @@ precise without assuming either probability vanishes.
 * If two nearest-neighbor rooted currents connect almost surely, then
   the same holds for every pair of fixed roots. Conversely, it suffices
   that both axial-distance-two and face-diagonal root pairs connect
-  almost surely. The axial condition alone is not shown equivalent.
+  almost surely. RG1 in the continuation above now proves that
+  either condition alone suffices; the original RT19 proof below
+  records the earlier joint condition.
 * An edge incident to a rooted current has exactly a
   \(\operatorname{Poisson}(\beta_c)\) count marginal. This gives stronger
   constant upper bounds for avoidance, but no vanishing factor.

@@ -6,6 +6,25 @@ The complete `ENTRY.md` and fixed problem were read. These are
 author-level exploratory derivations, not independently reviewed or
 formally certified results. No priority claim is made.
 
+**Thirteenth-batch continuation.** [Contact growth](current-contact-growth.md),
+CG1--CG32, proves nearest-neighbor contact nonsummability and
+transfers it to the sum of the axial and face-diagonal masses.
+The absolute contact mass of the complete actual tensor pair
+array therefore diverges. The axial coefficient \(\Theta_L\)
+alone remains undecided because the two diagonal scalar contacts
+cancel. The signed compensation CT35 is retained throughout.
+[Collision geometry](rooted-collision-geometry.md), RG1, shows
+that either axial or diagonal zero avoidance alone would imply
+all fixed-root collision conditions; none is established.
+
+[Quantified stress collars](quantified-stress-collars.md), QSC1--QSC11,
+adopts the concurrent session-8 original-Ising GWR11 at its pinned
+commit. The full collar below then admits the explicit radius
+\(L(R)=\lfloor\kappa(\log\log\log R)^{1/6}\rfloor\), complete error
+\(Ce^{-c\sqrt{\log\log\log R}}\), and a finite source-separation
+calibration of \(\Theta_L\). Section 7 below records the earlier
+qualitative construction; QSC retains every part of its error.
+
 ## 1. Advance and boundary
 
 The literal endpoint coefficient in CW26 is only the first member of

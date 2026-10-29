@@ -15,6 +15,18 @@ compensated exterior response is asymptotically independent of
 the collar; convergence of the coefficient or signed exterior
 response separately is not asserted.
 
+**Thirteenth-batch continuation.** [Contact growth](current-contact-growth.md),
+CG23--CG28, rules out absolute summability of the complete actual
+pair-contact array. This does not show divergence of the axial
+scalar coefficient alone or of the signed tensor response.
+The growing-collar compensation above remains the applicable
+quantity, with its signed exterior term kept explicit.
+
+[Quantified stress collars](quantified-stress-collars.md), QSC7--QSC11,
+now supplies an explicit triple-log growing radius and a finite
+source-separation calibration of its contact, with the full collar
+error paid using the pinned session-8 original-Ising endpoint bound.
+
 ## 1. Advance and scope
 
 The retained source formulation CB25 keeps a large tensor and two low

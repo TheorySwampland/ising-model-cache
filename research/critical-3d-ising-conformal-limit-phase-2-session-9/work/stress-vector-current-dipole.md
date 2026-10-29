@@ -18,6 +18,14 @@ all-packet current remainder below retain their separate scope.
 identifies the exact Poisson marginal and zero mean of the
 rooted count dipole, without a quantitative descendant estimate.
 
+**Thirteenth-batch continuation.** [Reflected boundary estimates](reflected-current-boundary.md)
+pay the entire near-plane slab and reduce the one-spin descendant
+hypothesis to a normal-height relative dipole limit. [Folded source
+hierarchy](folded-source-hierarchy.md) adds a restricted magnetic
+source sector. The arbitrary-source current marks and collision
+budget in this note retain their broader source scope; the full
+nonlinear enhanced dipole estimate remains unresolved.
+
 ## 1. What is newly paid
 
 There are two complementary original-law representations of the
