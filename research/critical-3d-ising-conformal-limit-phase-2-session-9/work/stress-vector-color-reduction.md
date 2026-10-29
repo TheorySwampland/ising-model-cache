@@ -6,6 +6,15 @@ The complete unit entry and repository guide were read. These are
 exploratory author derivations, without independent certification or
 a literature-priority claim.
 
+**Tenth-batch continuation.** [FK colors in the retained source](fk-color-retained-source.md)
+pays the nonlinear mean-source transfer at the enhanced scale, using
+distinct-cluster covariance bounds and the actual vector's exact contact
+identity. Its retained projections can remain nonlocal. The fifth-color
+removal below now applies in the same retained magnetic-source gate;
+joint local-even sources have a separate pressure-corrected transfer,
+without a claimed fifth-color deletion. [Signed color charges](stress-vector-color-charge.md)
+exhibits the precise obstruction to automatic per-bond gradient cancellation.
+
 ## 1. The additional reduction and its scope
 
 The fixed cubic/quintic vector $\mathcal A_j$ in
@@ -57,7 +66,8 @@ If a bounded odd spin record $F$ has fixed support $S$, its exact
 color expansion is
 
 \[
-F=\sum_{q\ {m odd}}F^{[q]},\qquad
+F=\sum_{q\ {
+m odd}}F^{[q]},\qquad
 F^{[q]}=\sum_{\substack{B\subset\mathcal C_S(\omega)\\|B|=q}}
 a_B(\omega)\prod_{C\in B}\varepsilon_C,
 \qquad |a_B(\omega)|\le\|F\|_\infty.

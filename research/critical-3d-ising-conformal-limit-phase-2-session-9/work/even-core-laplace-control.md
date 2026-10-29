@@ -14,6 +14,14 @@ $a^2q$ field. Its vanishing under target-power M0 preserves all fixed
 slow-field source experiments even while the full spin laws separate
 in total variation.
 
+**Tenth-batch continuation.** [The connected-carrier extension](fixed-strength-joint-sources.md),
+FJ4--FJ13, pays the inverse FK cost for complete conditional cumulant
+expansions: the carrier has only linearly many edges at each order,
+and a smaller fixed action box absorbs its exponential cost. This
+extends the present original-state bound to a specified quasilocal
+even class and spatially varying families. Radius locality alone is
+not substituted for that carrier budget.
+
 ## 1. Outcome and why this is a different remaining estimate
 
 The earlier [even-core comparison][core] controls covariances and

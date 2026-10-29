@@ -14,6 +14,15 @@ have separate strong and nonlinear-source budgets in
 extension is inferred merely by evaluating this fixed-source Gaussian
 theorem at a diverging source parameter.
 
+**Tenth-batch continuation.** [Fixed-strength conditional noise](fixed-strength-contact-noise.md)
+allows weak interactions among the integrated spins. With their exact
+inhomogeneous conditional means subtracted, the noise has an explicit
+spatially varying Gaussian intensity, a conditional-transform error
+$O(a)$, and joint slow-source factorization. The complete conditional
+covariance sum replaces the finite-range coefficient used here.
+Its intensity can vary even when the slow magnetic amplitude is
+separately calibrated.
+
 ## 1. Inherited result and the extension made here
 
 The frozen [dynamic-locality note][dynamic], read in full, already proves

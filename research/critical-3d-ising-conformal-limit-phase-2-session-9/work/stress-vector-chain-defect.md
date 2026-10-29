@@ -8,6 +8,14 @@ The complete unit entry and repository guide were read. These are
 exploratory author derivations, without independent certification or
 a literature-priority claim.
 
+**Tenth-batch continuation.** [The retained color bridge](fk-color-retained-source.md)
+uses the exact identity below to pay the actual first-color source
+transfer, after controlling the higher-color covariances. The resulting
+magnetic stress gate has one retained mean source and two remaining
+colors. [The color-charge calculation](stress-vector-color-charge.md)
+rules out universal spatial-divergence identities for those sectors;
+it does not exclude signed cancellation after critical averaging.
+
 ## 1. Reduction of the specified vector
 
 The vector $U_j$ in [the linear stress reduction][linear], SL21,

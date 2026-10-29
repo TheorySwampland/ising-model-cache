@@ -1,8 +1,8 @@
 # Session 9 research status
 
-Date: **2026-10-28 (America/Los_Angeles)**. Ninth exploration batch for `critical-3d-ising-conformal-limit-phase-2-session-9`.
+Date: **2026-10-28 (America/Los_Angeles)**. Tenth exploration batch for `critical-3d-ising-conformal-limit-phase-2-session-9`.
 
-**The original problem remains open.** The ninth batch reduces the enhanced stress vector to a paid spin derivative and one explicit radius-two cubic/quintic polynomial, modulo 42 bounded local contacts. Its fifth FK-color sector has vanishing entire magnetic response; the third is controlled by the still-unproved susceptibility deficit. A separate pressure-corrected theorem pays induced-source linearization against one large retained tensor or score, including its cutoff cost. Small fixed microscopic contact strengths now admit finite local compensation with growing degree and a controlled magnetic amplitude map, which can be nontrivial. An intermediate odd-contact scale produces a magnetic translation and an explicit triangular joint-source transformation. Finally, a finite Gram criterion classifies all fixed-local even contact translations modulo constants and lattice differences. The remaining low-color signed stress response, continuum tensor construction, fixed normalization and full conformal-limit quantifiers are not resolved.
+**The original problem remains open.** The tenth batch pays enhanced FK-color transfer into the nonlinear retained source, including the actual first color, and places the remaining magnetic stress terms in one equation. Exact cluster-charge witnesses delimit universal gradient-cancellation attempts. Joint thermal sources now have a complete quadratic retained-source formulation with $O(a^2)$ tensor/score errors; replacing it by the linear mean source is equivalent to a specified unpaid trace susceptibility deficit. Fixed-strength contact transport has complete retained even representatives and divergent/finite mean terms, with an explicit amplitude-one anisotropic curve. Its interacting conditional noise has a full Gaussian limit with changing intensity. The signed stress response, thermal identification, fixed-power normalization and full conformal-limit quantifiers remain unresolved.
 
 The entry [ENTRY.md](../ENTRY.md) was read in full, together with the fixed [problem](../input/problem.md), [input instructions](../input/README.md), [direction](../input/direction.md), and repository exploration guide. The starting `main` was `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Session 9 had no `work/` or `output/` records at that snapshot. Other units and the navigation were read only. Frozen Phase 1 sources remain pinned to `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`.
 
@@ -18,12 +18,19 @@ The seventh batch was committed at [d2b01c344bc5b29269ca702f402468db5e27ae32](ht
 
 The eighth batch was committed at [408db7da56a9264e8730ca37e3ccd45bbb1349ca](https://github.com/ACACIA0047/ising-model-cache/commit/408db7da56a9264e8730ca37e3ccd45bbb1349ca). The ninth reread the complete entry and root guide and started from `main@cda7b232ea2e2dd6aaf430f2127e4e5f292209d8`. Their blobs were unchanged; the intervening eight commits changed only sessions 1, 2, 3, 5, 6, 7, 8, and 10. GitHub access remained available. Current parallel work was consulted selectively, and only this unit is edited.
 
+The ninth batch was committed at [b2c4eaf1beab10d122b1e41e585ef6ad4ede2864](https://github.com/ACACIA0047/ising-model-cache/commit/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864). The tenth reread the complete entry and root guide and started from `main@0b0279a3e709174b94e363dde490f7096df736fb`. Their blobs were unchanged; the intervening four commits changed only sessions 1, 3, 6, and 8. A later refresh at `e452aaf074acf517e4fafc26c3fc84aec0c2c291` added changes only in sessions 2, 4, and 5. GitHub access remained available, concurrent work is preserved, and only this unit is edited.
+
 All new proofs are **author-level exploratory derivations**, not independently reviewed or formally verified results. The team prioritized exploration as instructed; it did not organize a separate review round or repeat unchanged historical checks. No claim of literature priority is made.
 
 ## 1. Results and their evidence level
 
 | Record | Strongest result | Scope and remaining limit |
 | --- | --- | --- |
+| [FK colors in the retained source](../work/fk-color-retained-source.md) | Distinct-cluster covariance bounds and the exact full-vector identity pay enhanced source transfer for every actual color sector. The magnetic gate CB25 now has one retained mean source and only colors one and three. | Magnetic transfer costs $O(a^{1/3}\sqrt{\log(2+a^{-1})})$; joint thermal transfer has its scalar pressure and costs $O(a^{1/6}\sqrt{\log(2+a^{-1})})$. Fifth-color deletion is asserted only for the magnetic experiment. |
+| [Signed FK color charges](../work/stress-vector-color-charge.md) | Exact color-charge transfer, local and torus witnesses, and an entire signed attachment kernel identify why per-bond neutrality or universal spatial-divergence cancellation fails. | The witnesses do not give a nonzero scaling response or exclude signed critical averaging, contacts or probabilistic correctors. |
+| [Joint retained stress sources](../work/joint-retained-stress-source.md) | A signed tracefree $L^2$ estimate pays joint mean-source replacement. For the full tensor, that replacement is equivalent to the actual trace susceptibility deficit; retaining the quadratic source instead pays the tensor, score and original residual at $O(a^2)$. | One insertion, the original even-source neighborhood, explicit pressure and Boolean/cumulant contacts. The scalar deficit and the remaining signed response are open. |
+| [Fixed-strength joint sources](../work/fixed-strength-joint-sources.md) | A connected-carrier FK norm pays complete retained even representatives, their $a^{-1}$ mean and finite profile-gradient term, and an explicit amplitude-one anisotropic curve with positive even response. | Fixed small one-parity actions retaining the original marginal. This describes the transformed fields and their scalar terms without assuming thermal closure or stress identification. |
+| [Fixed-strength conditional noise](../work/fixed-strength-contact-noise.md) | The interacting conditional noise converges in $\mathcal S'$ to white noise with explicit spatial intensity. Its conditional transform has $O(a)$ error; joint actual slow-source factorization has error $O(a^{1/2})$. | Exact inhomogeneous conditional centering and a smaller real strength box. The noise intensity can change independently of magnetic amplitude calibration; no retained stress tightness follows. |
 | [Stress-vector chain defect](../work/stress-vector-chain-defect.md) | An exact 42-contact reduction replaces the rational enhanced vector by a paid spin derivative and one radius-two cubic/quintic polynomial. A unique cubic orbit obstructs a pure lattice-divergence representation at every positive coupling. | The contact error is $O(a^{1/3})$ for magnetic sources. The obstruction does not exclude contact-plus-divergence cancellation or determine the nonlinear descendant response. |
 | [Stress-vector FK colors](../work/stress-vector-color-reduction.md) | The complete color sector of degree at least five has enhanced original magnetic-source response $O(R^{-1})$. The actual vector's third color has bound $C\chi(R)/R^2$, with exact lower-moment orthogonality. | All fixed signed/complex magnetic sources and derivatives. Spin projections may be nonlocal. Third-color vanishing needs an additional susceptibility deficit; nonlinear retained sources are not substituted. |
 | [Retained-source linearization](../work/retained-source-linearization.md) | A scalar-pressure-corrected source replacement against the actual retained tensor and canonical score costs $O(a^{1/3})$ under M0, giving a wholly retained local mean-source formulation of the residual. | One large insertion, magnetic sources, and an explicit $L^{m+1}$ tensor cutoff cost. It does not exponentiate raw stress or establish the remaining signed estimate. |
@@ -61,6 +68,230 @@ All new proofs are **author-level exploratory derivations**, not independently r
 | [Two scalar channels](../work/scalar-channel-nonclosure.md) | The contact still has a uniform positive variance after arbitrary nearest-neighbor compensation and arbitrary spatial multiples of the leading hardening scalar. A local score annihilates both compensation classes. | An actual-model algebraic extension prompted by session 7. It does not assert that two independent microscopic scalar channels produce two relevant continuum scalars. |
 | [Scalar improvement flux](../work/scalar-improvement-flux.md) | A scalar improvement with noncompact profile and compact Laplacian shifts the dilation/SCT charges by its monopole/dipole moments and shifts the trace-contact evaluation by exactly the same amount. | General distributional theorem and an exact centered-difference identity. The fifth-batch annulus note constructs an actual-grid scalar improvement and its conditional tail bound, without identifying the Ising stress. |
 | [Virial filter stability](../work/virial-filter-stability.md) | Explicit shrinking-support signed filters can destroy a uniform dyadic contraction; a quantitative coefficient budget, including an endpoint-free finite-matrix certificate, restores stability. | Abstract positive-transfer result. Neither the needed Ising matrix contraction nor approximation of the full virial sector is established. |
+
+## Tenth batch: one retained color equation and complete conditional source geometry
+
+### A. The potentially nonlocal FK projections now have a paid source bridge
+
+[FK colors in the retained source](../work/fk-color-retained-source.md) joins the two response formulations left separate in the ninth batch. If fixed local color-$q$ records at $x,y$ have a nonzero covariance, $q$ distinct physical clusters must meet both supports. Revealing one complete cluster at a time leaves the free FK law on the complement, giving a product of $q$ original two-point functions. The distinctness event is enforced before domain monotonicity; no FK BK inequality is used. Consequently
+
+\[
+|\mathbb E_0[F_x^{[q]}H_y^{[q]}]|
+\le C(1+|x-y|)^{-q}.
+\tag{F10.1}
+\]
+
+For an enhanced field $\mathcal Y_a^{[q]}=(b_a/a)\sum_x\eta_xg(ax)F_x^{[q]}$, with an arbitrary bounded mask and a fixed Schwartz profile,
+
+\[
+\|\mathcal Y_a^{[3]}\|_2\le C|b_a|a^{-5/2}\sqrt{\log(2+a^{-1})},
+\qquad
+\|\mathcal Y_a^{[q]}\|_2\le C_q|b_a|a^{-5/2}\quad(q\ge5).
+\tag{F10.2}
+\]
+
+For the original magnetic source $X_a$ and $Y_a=K_IX_a$, conditional product centering gives $\|e^{X_a}-e^{Y_a}\|_2\le C|b_a|a^{-3/2}$. Thus projection onto the **entire retained configuration**,
+$\overline F_x^{[q]}=\mathbb E_0[F_x^{[q]}\mid\sigma_J]$, transfers the enhanced third color at cost $O(a^{1/3}\sqrt{\log(2+a^{-1})})$ and all higher colors at cost $O(a^{1/3})$. The projection need not be local. Its nonlocality has been paid by the covariance estimate, not put into an unproved oscillation norm.
+
+The actual first color has a separate structural bridge. The identity
+
+\[
+\mathcal A_j=c_{\beta_c}^{-1}(U_j+a_1V_{j,1}-\mathcal C_j)
+\tag{F10.3}
+\]
+
+has a retained $U_j$, an exactly reindexed ordinary magnetic field from the enhanced $V_{j,1}$, and the already paid finite contacts $\mathcal C_j$. It transfers the full enhanced $\mathcal A_j$ at cost $O(a^{1/3})$. Subtracting its transferred third and fifth colors gives the same $O(a^{1/3}\sqrt{\log(2+a^{-1})})$ bridge for its first color. This is specific to the actual vector; no generic first-color estimate or descendant identification is asserted.
+
+With $J_{v,H}$ as in CB23, the remaining magnetic stress condition is now the single retained-source equation
+
+\[
+\begin{split}
+&\nu[(C_a^I+c_{\beta_c}
+  (\overline{\mathcal Y}_a^{I,[1]}+
+   \overline{\mathcal Y}_a^{I,[3]}))e^{Y_a}]\\
+&\qquad-\nu[(Y_a(J_{v,H_z})+c_{a,J_{v,H_z}})e^{Y_a}]
+\longrightarrow0.
+\end{split}
+\tag{F10.4}
+\]
+
+The fifth color is removed here in the same source used for the tensor. Both trace amplitudes $\omega$ and $\beta_c\alpha_{\rm ax}$, the explicit $3a_1$ contribution, and the small scalar-pressure derivative are retained. The third-color bound is still $C\chi(R)/R^2+o(1)$. The first color and signed tensor response are not estimated by the transfer theorem.
+
+There is also a joint magnetic/local-even source bridge. The centered conditional logarithm from the next subsection has size $O(a^2)$, and its scalar pressure has size $O(a)$. Keeping that pressure gives the actual color-one and color-three transfer error $O(a^{1/6}\sqrt{\log(2+a^{-1})})$, with $O(a^{1/6})$ for color five. **This joint transfer does not remove the fifth color:** the earlier color deletion concerns linear magnetic sources, and local-even sources can themselves carry several cluster colors. All fixed source derivatives are included in their respective domains.
+
+### B. Exact color charges explain why spatial symmetry is not enough
+
+[Signed FK color charges](../work/stress-vector-color-charge.md) writes each vector term as a difference of cluster-label toggles. When one moved cluster already occurs in the even multiplier and the other does not, the field response contains $1-\tanh T_a\tanh T_b$, rather than a difference of local source values. The net color coefficients satisfy exactly
+
+\[
+s_1=Q_2,\qquad s_3=-Q_2+Q_4,\qquad s_5=-Q_4.
+\tag{F10.5}
+\]
+
+Their sum is zero, but each lower sector can carry a nonzero charge. A one-edge bond record gives the parity-summed vector $(2,-2(1+\kappa),2\kappa)$. An isolated three-site L-shaped cluster on an even torus gives the all-center vector
+
+\[
+(S_1,S_3,S_5)=(-1,1+3\kappa,-3\kappa).
+\tag{F10.6}
+\]
+
+Complete hand counts establish these identities. They exclude universal finite spatial-divergence representations of the first, third, and combined low-color sectors on the joint spin/bond space. They do not exclude contacts, probabilistic infinite-volume correctors, or signed cancellation after the actual critical bond average. The fifth sector itself has a nonzero torus charge and a vanishing enhanced magnetic response, so no nonzero scaling response follows from these witnesses.
+
+VQ15--VQ17 also give exact entire signed attachment kernels for the first and third colors, keeping every cluster-source cosh factor and avoiding complex tanh denominators. VQ18 pays the unamplified first-color response inheritance by $O(\chi(R)/R^3)$. Its qualitative matching error is not multiplied by an inverse mesh.
+
+### C. Joint thermal sources retain a conditional covariance and a trace response
+
+[Joint retained stress sources](../work/joint-retained-stress-source.md) first proves a signed-array variance bound for the actual tracefree tensor: $\operatorname{Var}\mathcal T_a^0(h)\le C\sum|h|^2$ for pointwise tracefree diagonal arrays and the actual plaquette offdiagonal grid. The inherited reflection-positive slicing method is applied to the axial orientation differences, with their algebra and summable diagonal-line covariance checked explicitly; the actual shear bound supplies the other components. Only an $L^2$ statement is needed. Conditional expectation preserves the resulting norm $\|K\mathcal T_a^0(h)\|_2\le C_h a^{-3/2}$.
+
+For a joint magnetic/local-even source, put $Y_a=KX_a$, $c_a=\nu(\log Ke^{X_a}-Y_a)$, and $W_a=\log Ke^{X_a}-Y_a-c_a$. The finite conditional cumulant expansion and the original odd/even envelopes give
+
+\[
+c_a=O(a),\qquad W_a=O_{\rm exp\text{-}L^p}(a^2),\qquad
+e^{-c_a}\mu[(K\mathcal T_a^0(h))e^{X_a}]
+-\nu[(K\mathcal T_a^0(h))e^{Y_a}]=O_h(a^{1/2})
+\quad(\operatorname{tr}h=0).
+\tag{F10.7}
+\]
+
+The weighted notation means every fixed original-state moment with the stated exponential weights, within the fixed even-source neighborhood. It is not a new inequality under a tilted retained law.
+
+The trace has a sharp additional condition. An explicit even contact
+$N_u=\xi_u\sigma_{u+e_1}\sqrt{(c+F_u)/q_u}$, with $F_u$ retained and $c>\|F\|_\infty$, has conditional variance $c+F_u$. Its second source derivative tests exactly $\operatorname{Cov}(\mathcal E_a^F(h),\mathcal E_a^F(w^2))$. Choosing $F_u=\tau_u+K\tau_{u+e_1}$ with the actual axial trace $\tau_x=\sum_iQ_{ii}^0(ax)$ identifies that test with the original $a^2$ trace variance up to $O(a)$. GKS makes its covariance nonnegative, and the existing infrared bound gives $\chi_\tau(R)\le CR$. The exact criterion is
+
+\[
+\chi_\tau(R):=\sum_{|y|_\infty\le R}
+                    \operatorname{Cov}(\tau_0,\tau_y)=o(R)
+\quad\Longleftrightarrow\quad
+\text{the full one-tensor joint mean-source replacement vanishes}.
+\tag{F10.8}
+\]
+
+The right side has the exact scalar-pressure correction, every fixed tensor/source family, local uniformity and all fixed source derivatives of JW30a. Sufficiency follows from the tracefree bound and the vanishing trace-field norm; necessity is the realized second-source test. This is an unpaid scalar susceptibility criterion, not a proof of its vanishing.
+
+Keeping the conditional covariance instead gives an unconditional source replacement under the recorded M0 package. Define the complete finite-range quadratic source and scalar cubic pressure
+
+\[
+Z_a=Y_a+A_{a,2},\qquad A_{a,2}=\tfrac12\kappa_2^K(X_a),
+\qquad P_{a,3}=\tfrac16\nu\kappa_3^K(X_a).
+\tag{F10.9}
+\]
+
+The centered remainder of $\log Ke^{X_a}-Z_a-P_{a,3}$ has weighted size $O(a^4)$ and one-site derivative $O(a^6)$. This pays the full centered tensor and canonical retained score at error $O(a^2)$. The complete original stress residual has the explicit form
+
+\[
+\begin{split}
+e^{-P_{a,3}}\mu[\mathcal R_a^0(v)e^{X_a}]
+={}&\nu[(\mathcal J_a^{[2]}(v;X_a)
+-K\mathcal T_a^0(\mathcal S_a(v))
++B_{a,1}(v;X_a)+B_{a,2}(v;X_a))e^{Z_a}]
++O_v(a^2).
+\end{split}
+\tag{F10.10}
+\]
+
+Here $B_{a,1}=\kappa_2^K(\mathcal R_a^0,X_a)$ and $B_{a,2}=\kappa_3^K(\mathcal R_a^0,X_a,X_a)/2$ are the fully signed overlapping-pair and connected-triple responses. The explicit score $\mathcal J_a^{[2]}$ retains both $\partial_xA_{a,2}$ and the Boolean collision $-\sigma_x(\partial_xY_a)^2$. These quadratic terms can be order one with thermal sources. The omitted conditional response tail is $O(a^2)$, so the remaining expectation is a finite local object, not an unspecified infinite source hierarchy. CB30 places the actual FK-color projections into this quadratic source as well; it does not delete the thermal experiment's fifth color.
+
+The new quadratic-source SCT window is $L=o(a^{-2/3})$, from the full tensor cost $L^3a^2$; the tracefree mean-source window is $L=o(a^{-1/5})$. These are source-replacement windows for different specified actions, not estimates of the remaining signed Ward response. JW41--JW43 also record the exact two-magnetic-source tensor formula, including its same-site third centered moment and degree-two conditional contact. The retained tensor covariance and linear contacts remain explicit and unestimated.
+
+### D. Fixed-strength joint fields have explicit representatives and scalar centering
+
+[Fixed-strength joint sources](../work/fixed-strength-joint-sources.md) completes the even-source part of the preceding small fixed-strength construction. Its key bound uses the actual connected carrier of a conditional cumulant: an order-$k$ term is supported on a tree with $O(k)$ edges. The exact even Walsh/FK inverse therefore costs $C^k$, which a smaller fixed strength box absorbs. This supplies an original-law even Laplace bound for the complete analytic retained records and their spatially varying families. Mere exponential locality in radius is not substituted for that carrier cost.
+
+For each fixed local even $F$, the note specifies the two anchor-phase conditional records $P_{F,p}(c)$, their changes $R_{F,p}(c)$, and their first spatial-moment covariances with the contact dictionary. The exact mean shift has the full expansion
+
+\[
+D_{a,u}^F(h)=a^{-1}\int h\,m_F(u)
+ +\int h\sum_{\alpha,i}
+       \mathfrak b_{F;\alpha i}(u)\,\partial_i u^\alpha+O(a).
+\tag{F10.11}
+\]
+
+The second term is finite and cannot in general be discarded. After this exact centering, the joint experiment is
+
+\[
+\begin{split}
+&\Lambda_{a,u}\exp\{\Phi_a(H)+\sum_\beta s_\beta
+                 (\mathcal E_a^{F_\beta}(h_\beta)-D_{a,u}^{F_\beta})\}\\
+&\quad=\mu\exp\{\Phi_a(Z_uH)+\sum_\beta s_\beta
+      (\mathcal E_a^{F_\beta}(h_\beta)+\mathcal R_a^{F_\beta}(u,h_\beta))\}
+       +\rho_a+O(a),\qquad \rho_a\to0.
+\end{split}
+\tag{F10.12}
+\]
+
+Here $\mathcal R_a^F$ is the explicitly centered retained even record, kept as an observable rather than replaced by an unknown thermal coefficient. Magnetic parameters range over fixed complex compacts; even parameters remain in the proved neighborhood. Every fixed source derivative is included, as are fixed action derivatives on smaller boxes. The finite logarithmic-degree compensation adds its already specified uniform density error. The magnetic profile-freezing error improves to $O(a)$ by the odd source norm; the final matching modulus remains qualitative.
+
+The same-parity density ratio is an exact conditional-pressure cocycle. The corresponding source maps compose with magnetic ratio $Z_v/Z_u$ and additive retained-record differences. All stages use the original retained marginal; no alternating-parity equilibrium flow is inferred.
+
+An explicit two-contact family makes the geometric issue concrete. Set
+
+\[
+S=\sum_{|e|=1}\sigma_e,\qquad
+J=\sigma_{e_1}+\sigma_{-e_1}-\sigma_{e_2}-\sigma_{-e_2},
+\quad N^{\rm amp}=\xi_0S/(6q_0),\quad N^{\rm aniso}=\xi_0J/q_0.
+\tag{F10.13}
+\]
+
+Its conditional kernel remains a product with an explicit shifted tanh mean. Symmetry and the analytic implicit-function theorem give an even curve $r=r_*(s)=O(s^2)$ with $Z(r_*(s),s)=1$. For $G=\sigma_0\sigma_{e_1}-\sigma_0\sigma_{e_2}$,
+
+\[
+m_G(r_*(s),s)=\Gamma s+O(s^3),\qquad
+\Gamma=\tfrac12\mu J^2\ge8(1+e^{12\beta_c})^{-4}>0.
+\tag{F10.14}
+\]
+
+Thus the complete magnetic experiment can be preserved at a nonvanishing microscopic strength while an anisotropic even mean changes at order $a^{-1}$. For $F=\tau_vG-G$, the homogeneous mean cancels but the finite gradient survives:
+
+\[
+D_{a,u}^{\tau_vG-G}(h)=\int h\,v\cdot\nabla[m_G(u)]+O(a).
+\tag{F10.15}
+\]
+
+Its centered field is $O(a)$ in every fixed moment. Choosing a compact profile and its derivative as the test gives a strictly nonzero limiting deterministic shift even on the amplitude-one curve. The earlier coefficient-$a$ constants/divergences quotient remains valid; using a fixed-strength inhomogeneous representative requires this additional scalar term.
+
+### E. Interacting conditional noise has a complete Gaussian limit
+
+[Fixed-strength contact noise](../work/fixed-strength-contact-noise.md) keeps the exact inhomogeneous conditional mean and defines
+
+\[
+\Psi_a^u(f)=a^{3/2}\sum_{x\in I}f(ax)(\sigma_x-m_x^{a,u}),
+\qquad
+\gamma(c)=\tfrac12\nu\sum_{y\in I}
+                   \operatorname{Cov}_{K_c}(\sigma_0,\sigma_y).
+\tag{F10.16}
+\]
+
+The conditional covariance has an exponential row budget, and its summed density belongs to the preceding even carrier class. Its macroscopic covariance differs from $\int\gamma(u)fg$ by $O(a)$ in every fixed $L^p(\nu)$. A conditional cubic source estimate then proves
+
+\[
+\left\|K_{a,u}e^{\Psi_a^u(f)}-
+        \exp\{\tfrac12\int\gamma(u)f^2\}\right\|_{L^p(\nu)}
+\le C_p a.
+\tag{F10.17}
+\]
+
+This conditional-transform statement needs no M0 premise and pays arbitrary retained tests with a bounded conjugate moment. With M0 it gives joint factorization against the actual centered magnetic/local-even experiment at error $O(a^{1/2})$, or $O(a^{2/3})$ for magnetic sources alone. These are quantitative comparisons before the qualitative magnetic amplitude matching. The growing finite compensation adds its uniform density error.
+
+The noise converges on the full real-mesh family in $\mathcal S'$ to white noise of intensity $\gamma(u(r))$, and is independent of every joint subsequential slow-field limit, with all fixed mixed moments. The intensity is analytic and bounded away from zero in the smaller real box. In the explicit one-sided amplitude contact of FS,
+
+\[
+\gamma'(0)=-\mu(\sigma_0\sigma_{e_1})<0,
+\qquad Z'(0)=\tfrac12.
+\tag{F10.18}
+\]
+
+Freezing the conditional mean inside the noise definition is deliberately avoided: its pointwise $O(a)$ error would not be summable at the $a^{3/2}$ normalization. The new theorem controls interacting one-parity noise; it does not bound the retained stress or turn microscopic variance removal into stress tightness.
+
+### F. Source scope and the next research target
+
+The complete entry and root guide were reread; the original fixed model, state prescription and all conformal-limit quantifiers are unchanged. The actual input to the new arguments is the already recorded original infrared/M0/odd-matching/even-Laplace package and the explicit preceding conditional cumulant expansion. No new critical exponent, correlation inequality under a changed retained law, or qualitative matching rate is assumed. The cluster-charge counts, source bridges, carrier budgets, covariance limits and field-geometry examples are author derivations. The team did not organize an independent-review round or rerun unchanged certificates.
+
+At the starting revision, current session-6 [relative fourth-deficit certificates](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-fourth-deficit-certificates.md) and session-8 [local physical response](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/local-physical-response.md) were consulted at their stated interfaces. The former certifies finite relative Gaussian Binder quantities without a macroscopic Binder floor; the latter treats the actual quartic local marginal against a distant pair. Neither supplies the enhanced signed hard-spin stress estimate. At `e452aaf074acf517e4fafc26c3fc84aec0c2c291`, session-5 [block Gaussian source experiments](../../critical-3d-ising-conformal-limit-phase-2-session-5/work/block-gaussian-source-experiment.md), BG1--BG8, was checked for scope: it keeps exact block means and pays a real experiment at running thermal variance normalization. The new noise note records that related work and its distinct kernel, source and normalization domains.
+
+The final source refresh at `2ae319ca889d8d4f64a4018440ce21c58a08e345` added only sessions 6 and 7. Session-7 [complete high-color response](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/six-color-response.md), SX1--SX9, cancels high sectors by pairing the quartic sign score with its complete radial-kernel score; its remaining bond geometry and coefficient drift are still present. Session-6 [connected-mark concentration](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md) pays ambient averages under connected-root bias while retaining the cluster-selection contrast. These are useful interfaces for future combined-response work, not an enhanced estimate for the hard-spin vector here. No conclusion is imported outside those stated laws and scopes.
+
+The next concrete magnetic task is now (F10.4), equivalently CB25, entirely in the retained mean source. Source transfer and the fifth-color removal are paid; the remaining signed tensor/low-color combination is not. Its components need not vanish separately: an exact combined response or another paid cancellation could avoid an isolated third-color estimate. The attachment kernels VQ15--VQ17 identify an alternative signed original-source interface, while the torus examples delimit pointwise cancellation strategies. The joint thermal-source problem additionally retains the conditional covariance and trace criterion above. Fixed-strength amplitude calibration and independent Gaussian noise do not settle any of those signed estimates or the full fixed-power, non-Gaussian conformal limit.
+
 
 ## Ninth batch: polynomial stress vectors, retained sources, and contact strength
 
@@ -1722,14 +1953,14 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 2. **Decide the remaining scalar curvature criterion or pay its needed mixed response.** Formula (FC8) has removed the actual shear and orientation differences for fixed weights; the remaining unconditional question is $\chi_\square(R)=o(R)$. The target-power M0 premise with $\Delta>1/2$ would already pay this vanishing through (FC5), but that premise is not established for the full target. The unscaled relative-channel fusion response is still distinct. Section 3.2 now pays a uniform scalar-improvement response on expanding conformal annuli under that same target-power premise, with a separate whole-observable radius window. The raw signed stress still requires its own estimate. Smallness of the Wick term or a relative-channel-independent profile does not establish scalar irrelevance.
 
-3. **Estimate the retained stress and the remaining low-color vector response.** Start from (F9.4), equivalently VD28, with the explicit radius-two polynomial $\mathcal A_j$. Its fixed contact reduction and linear spin derivative are paid, and its fifth FK color can be removed in original linear magnetic-source pairings. The third has budget $\chi(R)/R^2$; the first still needs a signed descendant estimate. Preserve both $\omega$ and $\beta_c\alpha_{\rm ax}$, the additional explicit $3a_1$ contribution, and every source derivative. DS30 gives a separate fully retained mean-source formulation after the scalar pressure is kept, with the SCT cutoff window $L=o(a^{-1/9})$; do not insert a nonlocal FK projection into that source without another comparison. The growing-boundary target (F8.4) and pairwise-mean identity (F7.4) remain valid alternative interfaces. Neither the all-positive-coupling pure-difference obstruction nor zero magnetic amplitude decides contact-plus-difference cancellation. Small fixed-strength conditional compensation can change magnetic amplitude and is not a construction of the physical raw stress action.
+3. **Estimate the retained tensor and the remaining low-color response in one source.** Start from (F10.4), equivalently CB25, with the explicitly defined retained projections of the radius-two polynomial $\mathcal A_j$. Its source transfer, contact reduction, linear spin derivative and magnetic fifth-color removal are paid. The third still has budget $\chi(R)/R^2$, and the first still needs a signed descendant estimate. Preserve $\omega$, $\beta_c\alpha_{\rm ax}$, the explicit $3a_1$ contribution and the scalar pressure derivative. VQ15--VQ17 give the exact alternative signed attachment kernel; the torus charge witnesses exclude universal finite-divergence cancellation but not critical bond-averaged or contact cancellation. For joint local-even sources use JW40's finite quadratic source and retain every conditional covariance, second response and Boolean collision. CB30 pays the actual color transfer to that source, without a thermal-source fifth-color deletion. The full mean-source shortcut is equivalent to $\chi_\tau(R)=o(R)$ by JW30a. Keep the respective cutoff costs: the quadratic-source SCT window $L=o(a^{-2/3})$ is a source-approximation result, not the missing signed Ward bound.
 
 4. **Pay the remaining signed stress amplitude.** The original-source SF16 route asks for an actual selected-source stress quantity $\mathcal L_{a,R,K(a)}$ satisfying $\limsup_{a\to0}\mathcal L_{a,R,K(a)}\le C R^\kappa$, with $\kappa<2\Delta$, for every sufficiently large fixed radius. Preserve $\lim_{R\to\infty}\limsup_{a\to0}$, all source derivatives, the full recentered profile, and uniform-family quantifiers where required. This batch supplies no such bound.
 
-5. **Use a controlled operator space for virial exclusion.** A finite contraction certificate must be accompanied by coefficient/mixing control such as (S14)--(S16) and approximation in the same actual OS norm. Even bounded microscopic support does not preserve a blanket ratio; a full homogeneous limit can restore a conclusion only within a justified representation such as the bounded-degree theorem. Neither that representation nor coefficient control for every admissible Ising approximant has been proved. A CFT unitarity bound does not replace these inputs. The new exponential interaction norm controls one specified conditional compensation family, not approximation of every admissible operator in the OS norm.
+5. **Use a controlled operator space for virial exclusion.** A finite contraction certificate must be accompanied by coefficient/mixing control such as (S14)--(S16) and approximation in the same actual OS norm. Even bounded microscopic support does not preserve a blanket ratio; a full homogeneous limit can restore a conclusion only within a justified representation such as the bounded-degree theorem. Neither that representation nor coefficient control for every admissible Ising approximant has been proved. A CFT unitarity bound does not replace these inputs. The exponential interaction norm, connected-carrier even norm and conditional-noise separation control specified families; they do not approximate every admissible operator in the OS norm.
 
 6. **Keep improvement contacts and flux linked.** The actual-grid scalar improvement in (F5.4) retains the same linked-contact rule as (S9)--(S11). If it is used in a stress construction, preserve that complete identity. The translation residual is invariant under those exact staggered improvements. For a bulk trace with noncompact Laplacian, retain the complete compact-cutoff identity until the required limit is justified. Cancelling an exterior charge alone cannot establish conformal covariance.
 
-The remaining limit is mathematical: the original model still lacks the signed stress/trace estimates and virial-sector control required for the joint target. The earlier all-finite contact-plus-difference obstruction for the scalar-redefinition record $U$ retains its unresolved exact-critical exceptional set. The new all-positive-coupling pure-difference obstruction concerns the different polynomial vector $\mathcal A_j$ and does not remove that exception or exclude further contact subtraction. Uniform local contact closure and the constructive surface coefficient bounds remain compatible with both statements. The ninth batch removes the vector's fifth color, pays the tensor-weighted source linearization, and exposes a common susceptibility-deficit budget for its third color and the odd-crossover thermal mixing. Even if that deficit were proved, the first-color descendant and retained signed tensor response would remain. Fixed-strength compensated laws, vanishing-strength source translations and the original fixed model have their distinct parameter and source scopes. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate obligations. None of the microscopic or algebraic obstructions here is a strict negative answer to the original proposition.
+The remaining limit is mathematical: the original model still lacks the signed stress/trace estimates and virial-sector control required for the joint target. The earlier all-finite contact-plus-difference obstruction for the scalar-redefinition record $U$ retains its unresolved exact-critical exceptional set. The polynomial-vector and FK-color torus obstructions concern different observables and only the explicitly stated universal divergence identities; they do not remove that exception or decide signed critical cancellation. The tenth batch closes the source-transfer gap and gives the single retained magnetic gate (F10.4). Its first/third-color response and tensor cancellation remain open. Joint thermal sources have a paid quadratic-source formulation, while the linear-mean shortcut has the precise actual trace criterion $\chi_\tau(R)=o(R)$. A fixed-strength contact deformation can preserve magnetic amplitude and still change anisotropic and divergence means; its independent Gaussian noise does not identify the retained stress. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate obligations. None of the microscopic or algebraic obstructions here is a strict negative answer to the original proposition.
 
 On resumption, reread [ENTRY.md](../ENTRY.md) in full, then this status and the relevant working note. Check the current repository for new parallel-unit results before choosing the next estimate. Do not repeat the already completed finite-Hessian, local-score, or finite-Mobius derivations without a concrete new reason.

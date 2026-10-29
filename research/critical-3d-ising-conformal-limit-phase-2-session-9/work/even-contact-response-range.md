@@ -8,6 +8,14 @@ The complete unit entry and repository guide were reread. These are
 author-level exploratory derivations, without independent certification
 or a literature-priority claim.
 
+**Tenth-batch continuation.** [Fixed-strength joint sources](fixed-strength-joint-sources.md),
+FJ28--FJ38, records the scalar profile-gradient term attached to a
+lattice-divergence representative at nonvanishing contact strength.
+An explicit amplitude-one anisotropic curve has a positive even
+response and a finite deterministic divergence shift. The coefficient-$a$
+translation quotient proved here remains unchanged; its fixed-strength
+use must keep that additional centering term.
+
 ## 1. Result and its limited implication for stress
 
 The preceding [compensated-action construction][compensation] can

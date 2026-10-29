@@ -8,6 +8,14 @@ The complete [ENTRY.md](../ENTRY.md) and root repository guide were read.
 These are exploratory author derivations, without independent review,
 formal certification, or a literature-priority claim.
 
+**Tenth-batch continuation.** [Joint retained stress sources](joint-retained-stress-source.md)
+extends the source analysis to the fixed local-even Laplace neighborhood,
+with explicit conditional covariance terms and the trace response kept.
+[FK colors in the retained source](fk-color-retained-source.md) now pays
+the potentially nonlocal color projections in the same mean source.
+Its magnetic fifth-color deletion and its joint-source transfer have
+different stated scopes.
+
 ## 1. The source approximation now has a paid stress weight
 
 The [linear stress reduction][linear] retained the complete induced

@@ -14,6 +14,14 @@ the scalar pressure. These are distinct source interfaces, and neither proves
 the remaining signed stress response.
 
 
+**Tenth-batch continuation.** [The retained FK-color gate](fk-color-retained-source.md),
+CB25, joins the exact polynomial vector reduction to the pressure-corrected
+retained source and removes its fifth color in the magnetic experiment.
+[Joint retained stress sources](joint-retained-stress-source.md) keeps
+the additional conditional covariance and scalar response needed with
+local-even sources. The signed tensor/low-color cancellation remains
+the next estimate.
+
 ## 1. Advance and remaining obligation
 
 The [preceding stress projection][stress] removed only the degree-five conditional chaos from the original divergence residual. Here the complete conditional decomposition is carried down to degree one. Every degree at least two has magnetic-source response bounded by

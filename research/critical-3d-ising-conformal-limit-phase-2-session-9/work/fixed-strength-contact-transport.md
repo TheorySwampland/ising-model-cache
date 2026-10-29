@@ -8,6 +8,14 @@ The complete unit entry and repository guide were read. These are
 author-level exploratory derivations, without independent review,
 formal certification, or a literature-priority claim.
 
+**Tenth-batch continuation.** [Fixed-strength joint sources](fixed-strength-joint-sources.md)
+supplies the actual retained even representatives, the divergent mean
+and finite profile-gradient centering, and an explicit amplitude-one
+anisotropic curve. It does not assert thermal preservation.
+[Conditional contact noise](fixed-strength-contact-noise.md) gives the
+interacting conditional white-noise limit and its changing intensity
+under these same fixed-strength kernels and finite compensations.
+
 ## 1. What changes at fixed microscopic strength
 
 The [preceding compensation theorem][compensation] uses contact
