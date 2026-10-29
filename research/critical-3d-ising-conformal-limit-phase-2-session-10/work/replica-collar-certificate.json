@@ -1,0 +1,59 @@
+{
+  "assumptions_not_checked": [
+    "Full mixed-DLR equations and conditional-product representation",
+    "Ding--Song--Sun covariance inequality and monotone coupling",
+    "m_plus(X)^2 <= 2^(-40) Var_free(X) for the chosen finite graph",
+    "Finite-free Binder >= 1/8 on a certified parameter interval",
+    "Any uniform critical-scale estimate or conformal-limit assertion"
+  ],
+  "binder_diameter_upper": {
+    "denominator": 417957768849826348577740812501779261391181786476108308332986531841,
+    "numerator": 6595704671407704185902210666060597636959008675760169770427613184
+  },
+  "binder_error_upper": {
+    "denominator": 646496534290653679276539826913279,
+    "numerator": 10162292104799097159088856956932
+  },
+  "binder_floor_from_free_1_8": {
+    "denominator": 1992,
+    "numerator": 217
+  },
+  "binder_floor_margin_over_1_10": {
+    "denominator": 9960,
+    "numerator": 89
+  },
+  "coupling_contribution": {
+    "denominator": 151115727451828646838272,
+    "numerator": 590296021464963350529
+  },
+  "epsilon_margin": {
+    "denominator": 81129638414606681695789005144064000,
+    "numerator": 6946925383454940561629240672131
+  },
+  "epsilon_target": {
+    "denominator": 250,
+    "numerator": 1
+  },
+  "epsilon_upper": {
+    "denominator": 649037107316853453566312041152512,
+    "numerator": 2540573026199774289772214239233
+  },
+  "exponential_upper": {
+    "denominator": 4294967296,
+    "numerator": 1
+  },
+  "q": {
+    "denominator": 1,
+    "numerator": 8
+  },
+  "scope": "Exact rational acceptance constants CW13--CW19 only",
+  "status": "PASS",
+  "tail_contribution": {
+    "denominator": 649037107316853453566312041152512,
+    "numerator": 5270919048842689411574939649
+  },
+  "u_upper": {
+    "denominator": 1048576,
+    "numerator": 1
+  }
+}

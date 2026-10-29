@@ -646,6 +646,19 @@ The already proved singleton theorem bypasses this difficulty for CT2,
 but it does not turn the cubic correction into an additive branching
 gain that compensates the anchor losses in Section 5.
 
+**Third-batch continuation.**
+[cubic-terminal-sign.md](cubic-terminal-sign.md) proves the universal
+paid sign `E[W_A W_B]>=-sum_pi prod_r G_(a_r,b_pi(r))`, with repeated
+marks allowed. Its explicit six-point rows fit the three-replica LP.
+For eligible negative-cubic maps, source contraction and the
+source-avoiding prescription give an aggregate error at most
+`3 d_max g_*^(-3) R(w)`, paid relatively by the inherited session-3
+theorem when the displayed constants are uniform. Genuine two-terminal
+separation gives exact positivity instead. The general sign of the
+cubic cross-correlation is not assumed. The same note proves
+`B_is<=G_is`, so the linear part still has the bounded-terminal
+attenuation; positive cubic information cannot simply be discarded.
+
 ## 7. Dependency and result ledger
 
 - **Inherited full one-leg theorem:** Phase-1 unit 3.3.3

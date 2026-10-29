@@ -149,6 +149,15 @@ cubic cross-correlation. The identity follows from the displayed product
 expansion; it is not one of the four-site rows compiled by the accompanying
 script.
 
+**Third-batch sign cuts.**
+[cubic-terminal-sign.md](cubic-terminal-sign.md), CS9--CS15, supplies
+six directional Ellis--Monroe rows and a compact paid-sign bound for
+this objective. Four replicas prove the underlying classical sign,
+but every resulting term uses at most three original moments, so
+these are valid affine cuts in the present three-copy architecture.
+The universal row is `E[W_A W_B]+permanent(G_AB)>=0`; the stronger
+unrestricted row `E[W_A W_B]>=0` has not been proved here.
+
 ## 3. A probability-positive mixed-DLR hierarchy
 
 Let `Lambda_N=[-N,N]^3`, let `partial_ext Lambda_N` be its external
@@ -324,6 +333,18 @@ why fixed-support convergence alone does not close a growing-source
 continuum estimate. A support-dependent norm or sharper boundary
 influence estimate is still needed.
 
+**Third-batch continuation.** For complete source moments and the
+Binder ratio, [replica-collar-width.md](replica-collar-width.md) now
+gives a different bound on this same full mixed-DLR feasible set.
+Writing `u=<X>_Lambda^+/sqrt(<X^2>_Lambda^f)`, its normalized
+degree-`p` width is at most `C_{p,k} u[1+log(1/u)]^((p-1)/2)` for
+small `u`, with explicit constants and denominator margins for
+`p=4`. The proof keeps arbitrary joint boundary laws, using their
+conditional product structure, monotone coupling and the published
+DSS concentration inequality. It does not supply a critical
+scale-uniform estimate for `u`, and the source-only bound is not
+silently assigned to the root-weighted pinned correction.
+
 ## 5. Normalized source objectives as exact linear-fractional problems
 
 Let `X^(r)=sum_i w_i sigma_i^(r)` for fixed nonnegative finite weights
@@ -452,6 +473,24 @@ certificate to a correlated finite replica candidate.
 The companion affine field-removal cuts avoid that cost in the
 specified small symmetric example. Neither method supplies the missing
 critical scale-propagation theorem.
+
+**Third-batch execution.** [replica-star-gap.md](replica-star-gap.md)
+now implements this 56-mass representation. With the whole marginal
+fixed to a specified auxiliary ferromagnet, the base LP has exact
+minimum zero; valid additional global GKS1 and localized GKS2 rows
+raise its certified minimum into `[9/10000,1/1000)`. An exact feasible
+law still leaves a substantial gap from the independent-product value.
+The note supplies rational primal and dual certificates, a known-
+marginal linear repair, and the precise role of full global MTP2.
+All values are at the declared rational parameter, without a physical
+critical-marginal identification.
+
+For conditional Hessian objectives,
+[response-spectral-certificates.md](response-spectral-certificates.md)
+uses replicas sharing one exterior record and a covariance-cycle
+polynomial. Its physical marginal and auxiliary DLR rows have a
+different conditioning convention from the independent full-state
+replicas above; those distinctions are part of the certificate.
 
 ## 7. Sources and exact finite output
 

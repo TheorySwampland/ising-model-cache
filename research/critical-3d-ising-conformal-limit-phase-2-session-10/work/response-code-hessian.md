@@ -681,6 +681,16 @@ kernel must remain explicit. No full-law contraction, non-Gaussian
 lower bound, pure-power normalization, or conformal covariance is
 claimed here.
 
+**Third-batch continuation.**
+[response-spectral-certificates.md](response-spectral-certificates.md)
+turns this gate into explicit finite observables. A bound on
+`tr[(Q C Q)^r]` controls every eigenvalue missed by the decoded low
+matrix, and `tr(W_s^2 C^r)` controls source norms of the full strong
+spectral subspace. Exact conditional replica cycles, paid adaptive
+resolution, and a common-physical-law two-scale LP target are given.
+No useful uniform bound for the original critical interior kernel has
+yet been certified; unweighted mode counts alone do not supply it.
+
 ## 10. Sources and scope record
 
 All repository references below were read at their current contents;

@@ -1,18 +1,199 @@
-# Session 10: finite certificates, response codes, and collective transport
+# Session 10: replica cuts, source collars, and nonlinear transport
 
-Updated: 2026-10-29 (UTC).
+Updated: 2026-10-28 (America/Los_Angeles).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/ACACIA0047/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
 Second-batch baseline: `b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`;
 source synchronization: `39a4810d2c907ef780a912477bb43278d53adcad`.
 Final scope synchronization: `ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c`.
+Second-batch commit: [`3b39cb87e927a6b3dc4da19363117d7bc59de365`](https://github.com/ACACIA0047/ising-model-cache/commit/3b39cb87e927a6b3dc4da19363117d7bc59de365).
+Third-batch baseline: `f6a4090f4d374749c4c7fc8757a9da56e3d029e4`.
+Third-batch source synchronization: `7300a134db0c6fc3c7d7b07a017978fdd36007eb`.
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
 repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: second exploration batch
+## Latest results: third exploration batch
+
+**The complete non-Gaussian conformal-limit proposition remains open.**
+This continuation executes the finite replica experiment, sharpens its
+source-level boundary control, gives a paid sign bound for the first
+nonlinear terminal correction, and specifies a conditional spectral
+observable for a genuine scale step. None of the finite benchmark laws
+is identified with the actual critical cubic marginal.
+
+### An executed replica LP with exact primal and dual certificates
+
+[replica-star-gap.md](../work/replica-star-gap.md) implements the
+56-mass representation proposed in the preceding batch. The main
+experiment fixes the **whole** one-copy marginal to a specified
+seven-spin ferromagnet at `t=1/5` and leaf coupling
+`tanh(lambda)=6/77`. Thus ordinary one-copy positivity is present;
+the remaining freedom is dependence between replica shell records.
+
+| Constraint system | Certified minimum of the lifted type-A response |
+|---|---:|
+| Whole marginal fixed; 171 base rows | `0` |
+| Same marginal; 2,412 rows with added global GKS1 and localized GKS2 | In `[9/10000,1/1000)` |
+| Independent product of that marginal | Greater than `7/500` |
+| Strengthened system with only the mean `r=3/10` fixed | `0` |
+
+The lower certificate uses 35 rational inequality multipliers and
+has strictly positive coordinate residuals. Exact feasible laws give
+both zero optima and the strengthened upper bound. The latter remains
+more than `13/1000` below the independent-product response, so the
+new cuts improve the relaxation without pretending to enforce
+factorization. A simple omitted global GKS1 row is negative at the
+base witness, and an elementary cross-copy MTP2 determinant is
+explicitly negative.
+
+The note proves that **strict positivity, independent whole-copy
+flips, and full global MTP2 imply replica independence**. Full MTP2
+is nonlinear and is not the same as the imposed linear GKS cuts.
+When the one-copy marginal is known, three known-coefficient linear
+factorization rows already restore the exact objective, and full
+conditional-marginal rows restore the entire product. The unknown
+physical marginal does not provide those coefficients for free.
+The benchmark has only central mixed DLR and is at one rational
+parameter; no critical-parameter interval is certified by this solve.
+
+### A source-weighted collar bound for the entire relaxation
+
+[replica-collar-width.md](../work/replica-collar-width.md) treats the
+source before expanding it into individual spin monomials. For
+`X=sum w_x sigma_x`, `w>=0`, use the finite interior free variance
+`v_0` and actual plus-boundary mean `m`, and set `u=m/sqrt(v_0)`.
+Complete mixed DLR, monotone coupling, and the published DSS
+concentration inequality give, at fixed degree `p`,
+
+\[
+ \operatorname{diam}(\text{normalized source moments})
+ \le C_{p,k}u[1+\log(1/u)]^{(p-1)/2}.
+ \tag{B3.1}
+\]
+
+This controls arbitrary correlated boundary tuples in the LP,
+without the earlier fourth power of total source weight. It also
+gives `v_0<=v_infty<=v_0+m^2`, a useful denominator floor for the
+linear-fractional Binder objective, fixed mixed-source versions,
+and a signed-probe version with its envelope normalization retained.
+
+One explicit rational rule is: if `m^2<=2^(-40)v_0` and the finite-
+free Binder is at least `1/8`, then **every** feasible replica Binder
+ratio, including the actual-state ratio, exceeds `1/10`. The
+acceptance constants are checked exactly. The critical collar
+condition itself has not been certified at growing source scales.
+
+This differs from session 3's already proved `O(R/L)` actual
+free-box Binder comparison: that current theorem is sharper for
+its actual free-state experiment, whereas B3.1 controls the whole
+mixed-DLR relaxation. The central-only seven-site LP cannot use
+this collar theorem for leaf-supported sources; all source sites
+must be interior with their full mixed equations.
+
+### The nonlinear terminal correction has a paid negative part
+
+[cubic-terminal-sign.md](../work/cubic-terminal-sign.md) proves for
+the cubic Wick expressions `W_A,W_B` that, with repeated marks allowed,
+
+\[
+ E[W_AW_B]\ge
+ -\sum_{\pi\in S_3}\prod_{r=1}^3G_{a_r,b_{\pi(r)}}.
+ \tag{B3.2}
+\]
+
+An explicit coefficient identity combines the classical Ellis--Monroe
+four-replica sign and the established nonnegative sixth Ursell
+function. The resulting six directional rows, and the compact bound
+B3.2, involve products of at most three original moments and therefore
+fit the existing affine three-replica representation. The integer
+coefficient identities are saved and checked exactly.
+
+For eligible three-terminal maps with cubic coefficient `d_i<=0`,
+the source-contracted error is at most `6|d_i|c_u c_v c_z`. Keeping
+all three source legs outside the eliminated component, and assuming
+`G_is>=g_*>0`, gives the aggregate bound
+
+\[
+ \mathcal E_{\rm cub}(w)
+ \le3d_{\max}g_*^{-3}\mathcal R(w).
+ \tag{B3.3}
+\]
+
+The credited session-3 relative regression theorem pays this error
+as `o(D(w))` for its fixed diffuse source families and uniform map
+constants. Such maps are not automatically present in the cubic
+lattice's six-neighbor elimination. Moreover their positive linear
+coefficients obey `B_is<=G_is`, so the bounded-terminal linear
+certificate retains the prior attenuation. A collective construction
+must retain positive nonlinear information or more terminal data.
+
+Across a genuine separator of one or two spins, the cubic cross has
+an exact positive formula in two- and four-point data, including
+networks with cycles. Without that hypothesis its unrestricted sign
+remains open here. An explicit ferromagnetic bridge family disproves
+a universal **two-sided** bound by the same three-pair expression:
+the positive cubic channel can be much larger than that expression.
+
+### A finite observable for the missing strong-response directions
+
+[response-spectral-certificates.md](../work/response-spectral-certificates.md)
+shows, for `C=H/n`, low projection `P`, and `Q=I-P`,
+
+\[
+ 0\le\lambda_j(C)-\lambda_j(PCP\oplus0)
+ \le\|QCQ\|\le[\operatorname{tr}(QCQ)^r]^{1/r}.
+ \tag{B3.4}
+\]
+
+A weighted moment `Phi=tr(W_s^2 C^r)` additionally controls the
+source norm of every strong spectral direction. It has an exact
+`2r`-replica cycle representation **conditional on one common exterior
+record**. The note specifies legitimate physical-marginal and mixed
+auxiliary DLR equations; conditioning an exterior heat-bath equation
+on the auxiliary copies would be invalid.
+
+The proof gives adaptive-resolution information costs, explicit
+collar errors, and a linear two-scale target under one common
+physical law. For `1/2<s<1`, the fourth weighted spectral moment is
+an eight-replica target. A noncubic ferromagnetic star proves that
+bounded unweighted spectral moments do not alone bound the strong
+direction's source norm. No useful uniform weighted-moment bound
+for the original critical cube-interior kernel has yet been obtained.
+
+### Where the next finite-to-infinite step must occur
+
+The useful computation is no longer an unexplained nonlinear objective:
+the finite variables, missing factorization information, source collar,
+and common-record spectral law are explicit. What remains is a
+physical collective propagation estimate or a uniform two-scale dual
+bound. The critical parameter, growing support, actual retained law,
+and source normalization still have to be paid in that step.
+
+### New finite checks
+
+Three new standard-library exact checks completed successfully:
+
+| Check | Finite content |
+|---|---|
+| [replica-star-gap.py](../work/replica-star-gap.py) with its [certificate](../work/replica-star-gap.json) | Three rational feasible laws, the positive 35-row dual, factorization repair, and explicit omitted-constraint violations |
+| [replica-collar-certificate.py](../work/replica-collar-certificate.py) with its [report](../work/replica-collar-certificate.json) | Rational collar acceptance constants and Binder-ratio margins; the physical collar premise remains an input |
+| [cubic-terminal-search.py](../work/cubic-terminal-search.py) with its [evidence](../work/cubic-terminal-evidence.json) | All six directional coefficient vectors, the paid-sign identity, and two exact finite-network illustrations |
+
+These checks verify the declared finite arithmetic, not the analytic
+theorems or the unresolved large-scale premises. The spectral note
+contains analytic derivations and an explicit graph example, without
+claiming an executed eight-replica solve.
+
+The complete entry was reread, GitHub access worked without a cache
+reset, and other units were consulted read-only at their current
+remote state. Prior exact checkers and unchanged inherited proofs
+were not rerun. This is author exploration, without an independent
+review or literature-novelty claim.
+
+## Previous results: second exploration batch
 
 **The original full conformal-limit proposition remains unresolved.**
 This batch advances the finite-certificate interface and identifies a
@@ -530,36 +711,42 @@ The optional [discovery LP](../work/star_pinned_lp.py) requires SciPy;
 its floating-point output is explicitly exploratory and is not an input
 to the exact claims.
 
-## 8. Continuation priorities (updated after the second batch)
+## 8. Continuation priorities (updated after the third batch)
 
-1. **Connect decoded curvature to the actual retained dynamics.**
-   The deterministic response code now supplies a low-mode Hessian
-   decoder and a paid posterior mean-mixing term. What remains is to
-   control the physical directions and source tilts needed by a scale
-   step, including their source-space norm and approximation error.
-   The piecewise-polynomial low space does not cover arbitrary
-   microscopic discarded modes. Keeping every original latent spin
-   is allowed; signed arbitrary-field Loewner domination is unavailable.
-2. **Choose a scale-propagating quantity before another large solve.**
-   A bounded standardized boundary response `u_R`, or a genuinely
-   cross-block pin/current quantity, remains more promising than
-   optimizing the volume-order certificate `E`. A proposed recursion
-   must specify how exact criticality is used and how its errors sum.
-3. **Use the certified affine or replica interface on a chosen target.**
-   The selected symmetric field-removal rows have explicit affine dual
-   certificates; the general polynomial has a three-copy linear lift.
-   A future solve must state which mixed DLR equations and physical
-   parameter bounds are enforced. Extending all six leaf neighborhoods
-   requires the twenty-five-site support and its missing joint variables.
-   The plus-boundary magnetization gives a concrete local hierarchy
-   error certificate, but a growing-source rate remains unpaid.
-   Improving the local constant alone cannot overcome the scale ceilings.
-4. **Use the inherited full-defect transport with a collective target.**
-   The general one-leg inequality is already available from Phase 1.
-   The second batch pays the regression error for a four-leg source
-   transport and proves that growing single-spin-anchor blocks lose
-   the budget. A useful terminal observable must retain collective
-   response rather than repeat the settled sign problem.
+1. **Certify a physical two-scale weighted spectral bound.**
+   The target SP34 in
+   [response-spectral-certificates.md](../work/response-spectral-certificates.md)
+   now has a common physical law, the correct common exterior record,
+   and explicit replica observables. Start with the fourth weighted
+   moment for the original cube interiors. The massive separator
+   calibration conditions on the opposite side of the interface and
+   cannot supply this input. A useful certificate must control the
+   actual retained law, its source tilts, and errors uniformly in scale.
+2. **Add the new sign rows on a physically complete support.**
+   The directional rows CS9 fit the three-replica lift. The executed
+   56-mass experiment shows exactly how much the present cuts leave
+   to factorization, even when the whole marginal is fixed. Extending
+   all six leaf neighborhoods requires the twenty-five-site support
+   and its joint variables. State the mixed DLR equations and certified
+   critical-parameter interval before solving; a better local constant
+   alone cannot overcome the previously established scale ceilings.
+3. **Pay the source collar at growing critical scales.**
+   The source-weighted theorem CW10 controls the entire mixed-DLR
+   feasible set, and CW16--CW19 give an explicit Binder acceptance
+   rule. Its small standardized plus response is still an input.
+   Use session 3's sharper current comparison for actual finite-free
+   Binder experiments, and the collar theorem when the whole replica
+   relaxation must be controlled. Keep signed-probe envelope
+   normalization separate from an uncertified own-variance ratio.
+4. **Retain a positive nonlinear or collective terminal channel.**
+   The possible negative cubic channel is now paid by the inherited
+   relative regression budget for eligible source-avoiding maps with
+   uniform terminal constants. Their positive linear coefficients
+   still satisfy `B_is<=G_is` and retain the bounded-terminal loss.
+   Construct a map for the actual six-neighbor cubic lattice that
+   retains additional collective data or useful positive nonlinear
+   response, then state how it propagates a deficit across scales.
+   A fixed-scale positive certificate is not an all-scale induction.
 
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may
