@@ -5,6 +5,24 @@ The complete own ENTRY was reread. This is an exploratory author
 derivation, with no literature-priority or independent-review claim.
 Other research units were read only.
 
+Continuation after `03379889` (2026-10-28 America/Los_Angeles):
+[two-channel-deletion.md](two-channel-deletion.md), DG4--DG30, now
+supplies a sufficient two-point transmission-minus-bypass certificate
+for this physical cut pressure. It pays both partition functions and
+gives a fixed-time response floor conditional on a positive average
+certificate under the unchanged source-current law. That geometric
+average remains unpaid; a hard-pin Schur capacity is not substituted
+for free interaction deletion.
+
+Concurrent continuation at `d544628b`: session 3's
+[pin-complement-scale](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-complement-scale.md)
+was read in full. PC20 and PC26--PC32 strengthen the formation-likelihood
+comparison below to polynomial growing windows with error budget
+`T^3 M+T^2 b`, retaining the original complement and the actual iid
+prefix. Its logarithmic Doob compensator differs from RI's arriving-pin
+factor. That stronger comparison is credited; it does not cover the
+known near-complete response horizon or prove fixed-time capture.
+
 ## 1. Outcome
 
 The published [pin-component-feedback.md][PF] separates the variance

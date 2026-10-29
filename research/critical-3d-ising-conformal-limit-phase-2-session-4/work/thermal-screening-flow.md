@@ -4,6 +4,16 @@ Date: 2026-10-29 (UTC). Continuation baseline: main `97a289a2`.
 The complete ENTRY.md was reread. These are exploratory author
 derivations, not an independent verification or a claim of priority.
 
+Continuation after `03379889` (2026-10-28 America/Los_Angeles):
+[thermal-source-comparison.md](thermal-source-comparison.md), TU2--TU5,
+now proves an actual upper thermal response with the physical exterior
+fixed, including nonuniform complete internal cuts. Its proof uses the
+published conditional-cluster association theorem, a proved preservation
+under negative vertex tilts, and an actual negative spin-field comparison.
+It does not assign association to the full tilted bond law. The lower
+identities and interval below remain unchanged; the useful adjacent
+cancellation and a bound on the standardized boundary mean remain open.
+
 ## 1. Result and correction of the preceding frontier
 
 The conditional energy term left unpaid in

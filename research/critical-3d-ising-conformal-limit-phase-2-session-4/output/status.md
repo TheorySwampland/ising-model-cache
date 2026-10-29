@@ -1,34 +1,68 @@
 # Research status — Phase 2, session 4
 
-Updated: 2026-10-29 (UTC). Task: exploration.
+Updated: 2026-10-28 (America/Los_Angeles). Task: exploration.
 Direction: magnetic pressure, finite scale, and ordinary FK boundary screening.
-Current mathematical baseline: main 97a289a29b8558ba4271c1944680026f6a962950.
-Previous unit publication: 97a289a29b8558ba4271c1944680026f6a962950.
+Current mathematical baseline: main 03379889abc8a43153f23263f4d49e7928d4ee2e.
+Previous unit publication: 03379889abc8a43153f23263f4d49e7928d4ee2e.
 Concurrent publications were preserved; exact publication parent is recorded
 by the commit containing this status.
 
 The complete [ENTRY.md](../ENTRY.md), [problem](../input/problem.md),
 input README and direction were read; ENTRY was reread in full for this
-continuation. This batch derives near-complete nonlinear response for
-independent pin births, pays the ordinary boundary's sequential regression,
-constructs a lower-cost sparse physical face, identifies quenched deletion
-pressure with a pure interaction-cut cost, and closes the averaged FK
-energy-sign gap. This record describes exploratory author
+continuation. This batch removes the independent birth compensator over
+the whole time axis, constructs an exact iid-history stopping law, pays
+an upper physical thermal response, and gives a two-channel certificate
+for free interaction deletion. This record describes exploratory author
 derivations, not independent review, formal verification, or literature
 novelty.
 
 ## 1. Strongest conclusion
 
-**The full Physics Atlas #13 proposition remains open.** Independent
-plus-pin births now have an exact positive variance evolution without
-record selection. For the original variance-one critical source, an
-explicit growing horizon captures nonlinear response `1-o(1)` while
-both the conditional variance and Gaussian Schur energy tend to zero.
-The resulting nonlinear Schur slack tends to one in probability under
-the independent record. This does not put any positive response fraction
-at fixed normalized time.
+**The full Physics Atlas #13 proposition remains open.** For the original
+variance-one critical source, response weighting now pays growing
+pin-free neighborhoods around all three response marks. This removes
+the independent arriving-pin compensator over all times: the integral
+of the uncompensated conditional third response tends to one and is
+close in full variation to the compensated response. All three pair
+marginals tend to the original source-weighted two-point law. The
+conditional spin backgrounds in any fixed finite neighborhoods of the
+three marks tend to independent copies of the original critical local
+law. These are conditional background statements, not renormalized
+continuum insertions or a comparison of the complete actual and
+independent record laws.
 
-Prepublication concurrency: session 3's complete
+A logarithmic pair-formation potential gives an exactly positive
+curvature-drop law. Its complete iid history and observed pair are
+independent, while its selected visit is a genuine covariance-dependent
+quantile stopping time. The complete marked law is close to the
+independent nonlinear response over the entire count and time range.
+Its exact mean visit is asymptotic to `W_R^2 log(2)`, but almost all
+probability lies before the already proved `o(W_R^2)` prefix: a vanishing
+late tail carries the mean. These moments cannot establish positive
+capture within `O(W_R)` visits or fixed normalized time.
+
+The physical FK screening response now has an upper bound as well as
+the earlier lower bound. Conditional wired-cluster association,
+preserved under negative vertex tilts, compares the displaced wired
+density to an actual negative spin field. DSS then pays the mixed free
+two-point cost. Every deterministic internal cooling profile, including
+bonds cooled to zero, has an explicit spatial upper cost while the
+ordinary exterior couplings stay fixed. The bound does not yet control
+the standardized boundary mean; its finer complementary-energy saving
+is retained as an unresolved estimate.
+
+For the unchanged source-current component, a new two-channel free-graph
+certificate pays both the cut and source partition functions. A positive
+average of its transmission-minus-bypass quantity would imply fixed-time
+variance response. That average is not proved. The certificate itself
+requires sufficiently large induced internal susceptibility, so mere
+connectedness or diameter cannot supply its premise.
+
+The preceding independent-birth horizon, vanishing Gaussian Schur energy,
+and nonlinear Schur slack tending to one remain in force. They still
+do not put a positive response fraction at fixed normalized time.
+
+Concurrency from the preceding batch: session 3's complete
 [independent-pin-flow at c2dee357](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md)
 was read in full after it reached main during this batch's publication.
 The independent generator, whole-time budget, stochastic sandwich,
@@ -78,15 +112,18 @@ connection event. An exact Russo remainder is nonnegative. A
 near-critical criterion valid for every random complement and a bounded
 local surgery now permit internal-bond cooling with physical exterior
 couplings fixed. The certified interval has width of order `1/chi_(4R)`;
-its displayed normalized response budget tends to zero. An upper thermal
-response or useful smaller-region localization remains unpaid.
+its displayed normalized response budget tends to zero. The new upper
+response is paid in TU2--TU5; useful adjacent cancellation or a smaller
+cooling region remains unpaid.
 
 For original sourced current components, the independent pin likelihood
 now self-averages jointly with the retained component on compact time
 intervals. The direct source-removal part of its deletion pressure has
 expected cost at most `t^2 M_R^2`. The surviving fixed-time variance
 deficit is therefore the positive physical interaction-cut pressure,
-up to that paid error. A lower bound for this cut pressure is still open.
+up to that paid error. DG now gives a sufficient two-point certificate;
+a positive average of that certificate or another lower cut-pressure
+bound remains open.
 No non-Gaussian tangent, nonzero pressure tangent, fixed pure-power
 normalization, full-sequence limit, or complete Möbius covariance is
 claimed unconditionally.
@@ -113,13 +150,24 @@ is the ordinary box law; there is no extra fixed-plus inner shell.
 
 | Result | Status and exact scope | Derivation |
 | --- | --- | --- |
+| Whole-time independent compensator removal | Weighted single-pin continuity and the actual pin probabilities pay a bad response mass `eta_R+20 card(B_r) W_R^2 max(w_R) sqrt(log(eW_R))`. For `r=R^alpha`, `0<alpha<1/6`, this vanishes by the adopted `chi_R>=cR^(4/3)`. Pin-free DLR then removes `1/(1+m_i^A)` with error at most that mass plus the ordinary plus-box magnetization. The uncompensated integrated response tends to one. | [response-site-isolation.md](../work/response-site-isolation.md), RI11--RI27 |
+| Three response pairs and isolated local backgrounds | All three normalized pair marginals recover `w_iw_j G_ij`. Under both independent and actual magnetic responses the marks have separated growing pin-free neighborhoods. For each fixed finite spin set, their conditional Gibbs backgrounds converge in TV to three independent critical local laws. No full actual/independent record comparison or unbounded insertion transfer is claimed. | response-site-isolation, RI28--RI31 |
+| Exact iid-history curvature stopping experiment | The positive drops of `log(1+C_ij^A/[(1+m_i^A)(1+m_j^A)])` define a genuine quantile stopping time. The complete iid history and observed pair are exactly independent; the selected index and arriving mark retain their dependence. Full marked variation from compensated independent response is at most `b_R/2+(10A_f+3)eta_R`; RI extends this to the uncompensated response. | [iid-formation-curvature.md](../work/iid-formation-curvature.md), FC11--FC24; response-site-isolation Section 7 |
+| Exact formation-energy count moments and their limitation | `EJ=W_R^2 log(2)/kappa_*` and `E[J(J+1)]=-2W_R^2 log mu(sigma_S=+)/kappa_*`. Almost all probability lies before the known `o(W_R^2)` prefix, while a vanishing tail carries the leading first moment and has probability at least `c/chi_R`. These unbounded moments do not transfer merely by TV and cannot pay `O(W_R)`-visit capture. | iid-formation-curvature, FC25--FC34 |
+| Actual upper thermal response, including complete internal cuts | BHK conditional-cluster association plus a proved negative-vertex-tilt induction gives `m_g-E_t W_g <=t Cov_free(F,G)`. The exact Russo identity then gives `-D_r log Q <=2t sum_e r_e[b_f(x)+b_f(y)]`, without inverse couplings. Physical exterior bonds remain fixed. Full internal cooling in `B_(2R)` has upper cost `96 delta t V_R`; useful adjacent cancellation and the boundary-load bound remain open. | [thermal-source-comparison.md](../work/thermal-source-comparison.md), TU2--TU5, TU6--TU19, TU24--TU27 |
+| Two-channel certificate for free interaction deletion | With `K=T^T G_C T`, `b=tr(KG_D)`, `a=Cov_D(U,sigma)`, `d=Cov_D(V,sigma)`, `q=Cov_D(U,V)`, the certificate is `[a^T Kd-qb]_+/(1+2b)`. Its maximum is at most `1/4`, lower-bounds the true free-deletion variance by a factor `1/sqrt2`, and gives `J_C(t)>=log(1+k_t certificate)`. A positive original-current average implies fixed-time response; that premise and the required internal-susceptibility scale remain unpaid. | [two-channel-deletion.md](../work/two-channel-deletion.md), DG4--DG30 |
+
+### Retained independent-flow and thermal-sign batch
+
+| Result | Status and exact scope | Derivation |
+| --- | --- | --- |
 | Shared concurrent independent evolution and near-complete response | Independent rates `w_i` give `-d E_nu v_A/dt=E_nu(K_A^0+a_A^0)` with `K_A^0=sum_i w_i[-kappa_3(X,X,sigma_i)]/(1+m_i^A)`. The all-time sandwich `nu_t <= pi_t <= nu_(2t)` pays a critical horizon `T_R=2W_R sqrt(m_c(W_R max w_R))` carrying `1-o(1)` nonlinear mass. Concurrent session 3 proves the same result and the sharper regression error `e_R=O_f(eta_R)`, adopted as IB20a. | [independent-birth-response.md](../work/independent-birth-response.md), IB3--IB21; concurrent session-3 IP8--IP29 |
 | Independent nonlinear Schur slack tends to one | At that same horizon, `E v_A ->0` and `E L_A <=c_beta^(-1) T_R M_R ->0`; the inherited nonnegative slack `1-v_A-L_A` tends to one in probability. The horizon diverges and is not assumed to satisfy the complete-record entropy window. | independent-birth-response, IB22--IB25 |
 | Full marked-response comparison with a paid response bias | The shared DSS bound makes the total positive conditional third-response kernel at most 4. The adopted full-path entropy then gives Hellinger squared at most `M T^4/2+b T^3/3`, improving concurrent direct-TV integration's sufficient `M T^5+b T^4` window. Response `L^1` error is at most `(1+sqrt2)` times its square root. Independent compensation costs at most `T^2 b+(2/3)T^3 M`; normalized TV retains its response-mass denominator. Observed-pair and Gamma-count identities are shared with the concurrent unit. | independent-birth-response, IB26--IB30 and RT1--RT14 |
 | Physical boundary's sequential regression vanishes | For every complete ordering of actual exterior neighbors, `sum (Delta m)^2 <=M_F u_R <=C m^+_(B_R)(0) ->0`. Independent rate-one births capture the hard-boundary conditional variance by site clock `4 log(R+2)` with `O(R^(-2))` endpoint error. The nonlinear mass is at least the paid boundary deficit minus `o(1)`. This is distinct from the full-boundary Gaussian Schur energy. | independent-birth-response, IBB1--IBB10 |
 | A sparse physical face reduces the exterior source cost | At a positive lower density of susceptibility-record radii, `k_R asymp R^3/chi_R` pins on one actual exterior face have uniformly bounded covariance rows. A fixed small field `h` gives a fixed fractional variance loss and normalized source cost `h sqrt(R^3/chi_R)`, with selection parameter at most `h B_*`. Its supplied Gaussian certificate is absorbed by the regression subtraction; method-specific lower costs match its orders. | [sparse-boundary-pins.md](../work/sparse-boundary-pins.md), SBP11--SBP40; inverse-covariance comparison credited to Phase 1 |
 | Quenched complement likelihood becomes pure interaction-cut pressure | The adopted PP formation estimate is uniform over induced free complements with original restricted coefficients. It gives joint compact-time control of pin path and original current component. Direct source removal costs at most `T^2 M^2`; the remaining exact cut-edge interpolation is positive and matches the fixed-time variance loss up to `2t^2 M^2`. Response normalization explicitly pays its mass. | [quenched-deletion-pressure.md](../work/quenched-deletion-pressure.md), QD4--QD26 |
-| Averaged FK energy sign is closed; physical internal cooling is paid | `q_e(C)=E[1_(x connected y)|C]` gives the averaged sign by original-law FKG. Edge conditioning yields `-partial_(J_e) log Q=(1+tanh J_e)Xi_e+R_e`, `R_e>=0`. Every complement satisfies a near-critical criterion on width `1/(12 chi_(4R))`; local surgery transfers exterior flux into internal bonds while keeping the physical exterior fixed. The certified normalized integral lies between constants times `R^(-3/2)` and `R^(-1/2)`. | [thermal-screening-flow.md](../work/thermal-screening-flow.md), TF5--TF25; the bound is on the certified expression, not an upper bound on actual response |
+| Averaged FK energy sign is closed; physical internal cooling is paid | `q_e(C)=E[1_(x connected y) conditional on C]` gives the averaged sign by original-law FKG. Edge conditioning yields `-partial_(J_e) log Q=(1+tanh J_e)Xi_e+R_e`, `R_e>=0`. Every complement satisfies a near-critical criterion on width `1/(12 chi_(4R))`; local surgery transfers exterior flux into internal bonds while keeping the physical exterior fixed. The certified normalized integral lies between constants times `R^(-3/2)` and `R^(-1/2)`. | [thermal-screening-flow.md](../work/thermal-screening-flow.md), TF5--TF25; the bound is on the certified expression, not an upper bound on actual response |
 
 ### Retained independent-pin and boundary batch
 
@@ -166,7 +214,7 @@ is the ordinary box law; there is no extra fixed-plus inner shell.
 | Averaged boundary criterion | A finite prefix-liminf average of `log(1+u_R)` on the exact spatial dyadic grid suffices; no pointwise bound is required. The average remains unpaid. | PS23--PS30; WM14--WM16 |
 | Thermal comparison with the full source cost | A prescribed subcritical cutset gives `m_(2R)(h)<=q m_R(h')+M(h')+chi_R[6 delta m_R(h')-(h'-h)]_+`. The exact mixed energy-spin quotient can replace this coarse error. | [thermal-compensation.md](../work/thermal-compensation.md), TC4--TC15 |
 | A specific complete-cut algorithm is too expensive | Universal local GHS compensation of any full separating cut costs at least `cR` in total field. With the adopted reflected-current variance lower bound, its bulk-fluctuation charge is at least `cR^(1/6)`. This excludes that algorithm, not all deformations. | [cut-compensation.md](../work/cut-compensation.md), NC12 onward |
-| Original positive-source profile optimization has only a constant gain | `Cov_mu(S_(B_R),sigma_x)<=8V_R/|B_R|` for every lattice site. Optimizing an interior nonnegative `ell^p` profile improves linear efficiency over uniform source by at most `8^(1/p)`. | NC1--NC9 |
+| Original positive-source profile optimization has only a constant gain | `Cov_mu(S_(B_R),sigma_x)<=8V_R/card(B_R)` for every lattice site. Optimizing an interior nonnegative `ell^p` profile improves linear efficiency over uniform source by at most `8^(1/p)`. | NC1--NC9 |
 
 The first batch's pressure-record density result extends an existing
 mechanism. Session 2's
@@ -441,6 +489,36 @@ conditional kernel bound `K_A<=4` additionally pays full marked-response
 transfer on `M_R T^4+b_R T^3 ->0`; the near-complete horizon is not
 shown to lie in that window. Here `b_R=sum_ij w_iw_j G_ij^2`.
 
+The new RI spatial argument has a different scope. Put
+`zeta_R=W_R^2 max_i(w_i) sqrt(log(eW_R))`. The weighted single-pin
+modulus gives `zeta_R<=C R^(-1/2)sqrt(log(R+2))`, and response-weighted
+pin-free balls of radius `R^alpha`, `0<alpha<1/6`, give
+
+\[
+ \mathcal E_R:={\int_0^\infty E_{\nu_t}
+   \sum_i\frac{w_i m_i^A[-\kappa_{3,\mu_A}(X_R,X_R,\sigma_i)]}
+                    {1+m_i^A}\,dt}
+ \le\gamma_{\lfloor R^\alpha\rfloor}+\eta_R
+       +C_fR^{3\alpha-1/2}\sqrt{\log(R+2)}\longrightarrow0.
+ \tag{S4-13}
+\]
+
+Hence the uncompensated independent total response is `1-a_R+E_R ->1`.
+Its full marked variation from the compensated law is exactly `E_R`.
+This does not enlarge the actual/independent entropy window. FC's
+positive formation-curvature law is within an additional
+`b_R/2+(10A_f+3)eta_R` of the compensated law, on the complete iid
+history, selected visit, observed pair, arriving mark and independent
+waiting times. Its history-pair marginal is exactly a product.
+
+FC28 gives `EJ=W_R^2 log(2)/kappa_*` and the exact second factorial
+moment from `-log mu(sigma_S=+)`. The existing capturing prefix is
+`o(W_R^2)`, so the late vanishing tail carries the first moment. Thus
+count-moment control is not a route to bounded-time capture without
+new distributional information. RI also proves asymptotic symmetry,
+all three two-point pair marginals, and the fixed finite-neighborhood
+background factorization; no continuum insertion law is inferred.
+
 For the actual physical exterior layer, a simpler telescope gives
 the stronger ordering-independent statement
 
@@ -500,6 +578,29 @@ still divides by the actual response mass. The open estimate is an
 order-one lower interaction-cut pressure at fixed normalized time,
 not a direct source-removal or direct pin-hit budget.
 
+The new DG certificate makes one sufficient route explicit. For the
+actual induced free graphs `C,D`, split `X_D=U+V+W` with nonnegative
+coefficients and retain any original cut matrix `0<=T<=J_(C,D)`.
+With `a=Cov_D(U,sigma)`, `d=Cov_D(V,sigma)`, `q=Cov_D(U,V)`,
+`K=T^T G_C T`, and `b=tr(KG_D)`, maximize
+`[a^T Kd-qb]_+/(1+2b)` to obtain `C_H(C;X)` in `[0,1/4]`.
+The cut Wick determinant and positive-source partition function are
+both paid, giving `J_C(t)>=log(1+k_t C_H(C;X))`. Therefore
+
+\[
+ 1-\frac{\operatorname{Var}_{\mu_{tX}}X}{v}
+ \ge c_t E_Q\mathfrak C_H(C;X),\qquad
+ k_t=\frac{t^2e^{-t^2/2}}{2\sqrt2},\quad
+ c_t=4[1-(1+k_t/4)^{-2}]>0.
+ \tag{S4-14}
+\]
+
+This lower bound needs no source-removal error subtraction. Its
+positive-average premise remains open. Moreover the certificate is
+at most `min(1/4,C_f rho_R^2 chi_C^max)` on the original lattice;
+this particular route needs induced internal susceptibility of order
+`R^3/chi_R`. This restricts the certificate, not the actual cut pressure.
+
 For physical FK screening, a separate exact identity pairs opening a
 closed edge from the wired cluster into a free cluster with closing the
 resulting bridge. Its \(q=2\) weight produces an adjacent coalescence
@@ -535,9 +636,29 @@ an internal cut flux with a favorable screening weight. At
 `t=1/sqrt(V_R)`, the full certified interval produces the expression
 `N_R/(chi_(4R) sqrt(V_R))`, which tends to zero under the already
 adopted variance bounds. This bounds the certificate, not the actual
-response. The new result pays internal cooling of the full box, not
-the smaller cooling region in TC4. An upper response or useful stronger
-localization is still missing.
+response. The lower result pays internal cooling of the full box,
+not the smaller cooling region in TC4.
+
+The new TU theorem now also bounds the actual upper response. Its
+conditional-cluster association argument gives
+`m_g-E_t W_g<=t Cov_(D,free,J)(F,G)` for any two nonnegative sources.
+Combined with the exact cut flux and conditional-energy decomposition,
+this pays every internal edge down to zero coupling:
+
+\[
+ 0\le\log\frac{Q_{J^-}^f(t)}{Q_{J^+}^f(t)}
+ \le2t\sum_{e=xy}(J_e^+-J_e^-)
+          [b_f^{J^+}(x)+b_f^{J^+}(y)],\qquad
+ b_f^J(x)=\sum_z f_zG_{D,J}^{\rm free}(z,x).
+ \tag{S4-15}
+\]
+
+The physical exterior is fixed. For full internal box cooling this
+is at most `96 delta t V_R`; at `t=lambda/sqrt(V_R)` the upper cost
+is `96 delta lambda sqrt(V_R)`. Thus an upper response is now proved,
+but its useful adjacent cancellation and a bounded normalized boundary
+load remain missing. TU27 retains the nonnegative complementary-energy
+term dropped in obtaining this upper bound.
 
 ## 4. Failure record
 
@@ -739,6 +860,17 @@ is adopted from that note beyond its stated scope.
 
 Primary sources opened at the necessary scope:
 
+- van den Berg--Häggström--Kahn,
+  [arXiv:math/0408176v1](https://arxiv.org/pdf/math/0408176v1),
+  Theorem 2.1: conditional association of clusters in finite inhomogeneous
+  FK graphs with `q>=1`. TU proves preservation under negative vertex
+  tilts and then the physical spin-field comparison. It does not assume
+  association for the entire screening-tilted bond law.
+- Lis, [arXiv:2009.12131v2](https://arxiv.org/pdf/2009.12131v2),
+  Section 6, Proposition 20: the classical Gaussian/Wick spin-correlation
+  upper bound on arbitrary finite graphs, with the Ising case credited
+  there to Newman. DG derives its own cut determinant and two-channel
+  certificate from this bound, GKS and positive-source GHS.
 - Ding--Song--Sun, [arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3),
   Corollary 1.3/(1.4), for arbitrary-real-field entrywise covariance.
 - Duminil-Copin--Tassion,
@@ -800,15 +932,24 @@ Primary sources opened at the necessary scope:
 The next investigation should target an order-one lower physical
 interaction-cut pressure `J_C(t)` at fixed normalized time for the
 retained original source-current component. QD now pays the direct
-source omission, direct hits, and joint pin-record dependence. A second
-specific route is to localize a positive fraction of IB's nearly full
-independent nonlinear response in a bounded normalized-time window.
-Its exact observed-pair marginal and Gamma count clock retain information
-for that problem without asserting time tightness. The concurrently
-proved iid-history theorem makes an equivalent concrete next target
-available: a fixed positive variance decrease after `O(W_R)` ordinary
-source-weighted iid visits. The proved prefix is longer, of order
-`W_R^2 sqrt(eta_R)`.
+source omission, direct hits, and joint pin-record dependence. DG28 is
+now a concrete sufficient test: lower-bound the original-current average
+of the two-channel transmission-minus-bypass certificate. Its internal
+free susceptibility must reach the displayed `R^3/chi_R` scale. A
+macroscopic disconnected-complement event would remove the bypass,
+but its probability and source weights must be paid in the original
+current law. Hard pinning and component diameter are insufficient
+substitutes for this free-deletion estimate.
+
+A second specific route is positive capture of the exact FC14 stopping
+index by `C W_R` visits for some fixed `C`. The full iid history and
+observed pair have an explicit product law, while the actual stopping
+rule remains covariance dependent. FC23 and RI25 transfer bounded
+joint tests over all time, and RI31 pays the local conditional
+backgrounds. None controls the selected index at the desired scale.
+FC28--FC34 show why the exact first or second count moment does not
+supply that information: a rare late tail carries their leading size.
+The proved capturing prefix remains of order `W_R^2 sqrt(eta_R)`.
 
 For the ordinary boundary, the endpoint deficit and vanishing sequential
 regression are now both paid. What remains is a variance loss inside
@@ -817,14 +958,15 @@ geometry reduces the cost but its Gaussian certificate is insufficient
 for the nonlinear subtraction. An additional actual nonlinear surplus
 would go beyond that method-specific limitation.
 
-The former conditional-energy sign in WC19 is no longer a next task.
-The thermal route now needs an **upper** response retaining its useful
-cancellation, a stronger interval with a nonvanishing normalized
-budget, or a flux localization into the smaller cooling region in TC4.
-The new local surgery pays removal of the physical exterior bonds from
-the differentiated profile, while leaving those couplings fixed. It
-does not move the whole flux to the prescribed smaller region. The
-existing positive lower response cannot be reversed to bound `u_R`.
+The former conditional-energy sign and the existence of an upper
+thermal response are both paid. The thermal route now needs a useful
+quantitative saving in TU27's free-complement energy subtraction, an
+improved deterministic cooling profile with smaller spatial cost, or
+flux localization into the smaller cooling region in TC4. TU4 allows
+any chosen internal profile to be cooled completely without changing
+the physical exterior. TF's local surgery does not itself move the
+whole flux into the prescribed smaller region. The current two-sided
+comparison does not bound `u_R`.
 
 The averaged ordinary boundary load S4-1 and a genuine finite-size
 pressure-capture theorem remain alternative routes. Ordinary boundary
@@ -834,15 +976,28 @@ pressure amplitude are still missing. The earlier necessary pressure
 capture radius and its Gaussian-source-envelope limitation remain
 unchanged.
 
-Only this unit's four new work notes, the dated correction in
-wired-cluster-score, and this status are part of this natural batch
-after 97a289a2. Concurrent main publications through
-`cc76a93ecf8eb9eecfefd60f5b6348d2a19e5200` were observed and preserved;
-none changed this unit. Publication uses the current main tree and an
-expected-head update, preserving later parallel work as well. GitHub
-access was available; no cache reset was needed. The forum is reserved
-for one focused result that affects shared response work, rather than
-routine progress messages.
+This natural batch after `03379889` contains four new work notes,
+dated continuation pointers in independent-birth-response,
+quenched-deletion-pressure and thermal-screening-flow, and this status.
+Concurrent main publications through
+`d544628bd040d602f735c20fbd9ace3ccf9d4d3a` were observed and preserved;
+none changed this unit. Session 6's new fk-entropy-response-coercivity
+note at `69d1536a` was read in full for direct overlap: its positive
+free-FK source tilt is different from TU's negative wired-cluster
+screening tilt, and no transfer between them is assumed here.
+At the first publication attempt, concurrent session 3 reached main
+at `d544628b`. Its current-deletion-flow, pin-complement-scale and
+pin-synergy-scale were read in full. They provide a collective
+current-deletion pressure floor, a stronger polynomial-window
+complement-likelihood comparison, and sign-changing conditional-variance
+synergy. The current union is not one original component; the Doob
+formation compensator is not RI's birth factor; the signed variance
+synergy does not contradict FC's logarithmic curvature. These stronger
+scopes and distinctions are recorded in the relevant note pointers.
+Publication uses the current main tree and an expected-head update,
+preserving later parallel work as well. GitHub access was available;
+no cache reset was needed. The forum is reserved for a focused shared
+result, rather than routine progress messages.
 
 The complete original task is still the joint fixed-model proposition
 in input/problem.md. This batch reaches an explicit remaining geometric

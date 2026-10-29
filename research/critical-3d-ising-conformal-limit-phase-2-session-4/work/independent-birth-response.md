@@ -4,6 +4,17 @@ Date: 2026-10-29 (UTC). Continuation baseline: `main@97a289a2`.
 The complete ENTRY was reread. These are exploratory author derivations,
 not an independent review or a literature-priority claim.
 
+Continuation after `03379889` (2026-10-28 America/Los_Angeles):
+[response-site-isolation.md](response-site-isolation.md), RI19--RI31,
+now removes this independent birth compensator over the whole time axis,
+proves that the uncompensated mass tends to one, and identifies all three
+pair marginals and separated local backgrounds. The complete actual and
+independent record laws are still different. The companion
+[iid-formation-curvature.md](iid-formation-curvature.md), FC11--FC34,
+gives an exact unbiased-history stopping law, a full marked comparison,
+and the rare late-tail obstruction to using count moments for fixed-time
+capture. The finite-time estimates below remain valid.
+
 ## 1. Outcome and distinction between the response laws
 
 Independent exponential pin births have an exact positive variance
