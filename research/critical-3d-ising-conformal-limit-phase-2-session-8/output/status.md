@@ -1,85 +1,423 @@
-# Direction 8 status: unrestricted bulk decoupling and the scalar zero mode
+# Direction 8 status: actual quartic current limits and fixed scalar matching
 
-Updated: 2026-10-29 (UTC), eleventh exploration batch.
+Updated: 2026-10-29 (UTC), twelfth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
+b9a2b376ce246b89cb4991a86884643f8e1ee4e7.
 
 ## Current verdict
 
-**The prescribed non-Gaussian conformal limit, full real-mesh uniqueness,
-and strict physical transverse contraction O1 remain open.**
+**The prescribed original-Ising non-Gaussian conformal limit,
+full real-mesh convergence, fixed pure-power normalization, and
+strict physical transverse contraction O1 remain open.**
 
-For the actual critical quartic current, **all pairs with both
-endpoints receding** now have the same local sourceless limit.
-There is no remaining angular or endpoint aspect-ratio restriction.
-The local current/amplitude/FK TV error is \(O(r^{-\eta})\) for
-every \(\eta<1/3\). An additive physical-gradient estimate pays
-the formerly missing regime of very unequal endpoint distances.
-Whole-source-cluster intrusion and its complete-record comparison
-inherit this unrestricted geometry.
+The actual quartic current and physical/own-sign scalar gates are
+now closed for every fixed \(g>0\). The proof chain is
+unrestricted finite-current coefficient association, weighted
+total-current splitting concentration, stable finite-window
+additive deconvolution, and independent limits in two fixed
+endpoint windows. It gives a unique local one-fixed-source
+current IIC, complete local odd endpoint coefficients, and a
+fixed scalar comparing the full physical field to its own sign
+field on their original common probability space.
 
-The multisource extension also pays complete exterior factorization
-in a source-free observation region. Its cluster-union reveal is
-uniform over the number of exterior test sites. Fixed even source
-augmentations become invisible to distant exterior data, and local
-compensators satisfy a bulk mean-square averaging bound.
-One-fixed-source local-IIC uniqueness and the remaining
-connectivity-weighted splitting concentration are still open.
+The concentration estimate is
+\(\chi^2\le C_g/\log\log N\) for complete total-current laws.
+The local-IIC TV error is
+\(C_{g,F,a}(\log\log N)^{-a}\), every \(0<a<1/2\), uniformly
+over all remote endpoint directions. The two-endpoint product
+and whole-field scalar conclusions are qualitative. They are
+finite-window and fixed-model assertions; neither gives mixing
+at a sourced endpoint against an arbitrary unbounded exterior
+or uniformity over changing g.
 
-On a fixed physical-spin window, the normalized distant-pair
-functional converges in signed variation norm to the ordinary
-marginal, at every fixed inverse-logarithmic power. This covers
-all bounded local physical functions and uniformly bounded local
-defects. Local monomials and complete finite magnetic sources
-retain the power rate \(r^{-\eta}\). The earlier finite quadratic
-defect theorem now applies at arbitrary endpoint aspect ratio.
+Complete local physical response also improves from inverse
+logarithmic convergence to every power below \(N^{-1/3}\), with
+subquartic weights and all remote even source packets. Its
+ordinary-current specialization applies directly to the original
+critical nearest-neighbor Ising model. Fixed local defects preserve
+that model's entire variance-normalized field law in a fixed
+negative Hermite space, at every finite Wasserstein order.
+Local/field independence and complete finite magnetic-source
+experiments are included. The same results hold separately for
+every actual quartic physical model.
 
-For the complete physical amplitude mark, a source-weighted
-reversible cluster walk identifies the exact scalar defect with
-a positive spectral atom at zero. Its whole path has relative
-entropy \(O(t/R^2)\) from the ordinary cluster walk. This yields
-a concrete sufficient autocorrelation criterion for \(t=o(R^2)\),
-and a quantitative finite Poisson--Ward certificate. Unit 6's
-new product-sech theorem pays the passage from this one source
-to the whole field. An exact excess-atom identity separates the
-internal invariant variation of a rooted law from the variation
-of its empirical mean between laws. Neither the scalar atom nor
-the remaining amplitude drift is shown to vanish.
+The exact scalar atom of the earlier large-g cluster-mark
+construction consequently vanishes, and its empirical mean
+converges to the selected scalar. This conclusion does not
+assert vanishing of SC's weak limiting excess atom or internal
+cluster-walk ergodicity. Exact endpoint migration also retains
+a strictly positive microscopic size-bias defect.
 
-The splitting coefficient inequality now also holds on a unit
-source path with an arbitrary even-multiplicity tree complement,
-and on additional parallel-path components. The full theta
-amplitude marginal fails competitive FKG, while one partial
-rotated-parity reveal gives covariance exactly \(-M_2^2\).
-These are precise obstructions to a uniform conditional shortcut;
-they do not disprove the unconditioned coefficient inequality.
+All new results are author derivations with explicit inherited
+inputs. They are not independently reviewed, formally verified,
+or numerically certified, and no literature-priority claim is made.
 
-At the actual variance-selected scale, the additive and dilation
-quartic scores each preserve complete slow-source experiments.
-Together they generate the finite magnetic source
-\((8g+12\beta_c)pq\,\Phi^\phi(hk)\). An exact affine transformation
-and an explicit magnetic counterterm establish the complete
-physical/own-sign source comparison with error \(O(a^{1/6})\),
-and transported symmetric KL \(O(a^{1/3})\). A nonzero mixed
-fourth score cumulant follows. No magnetic non-Gaussianity or
-same-model scale limit is inferred.
-
-The seventh-batch uniform resolvent projection, positive fixed-g score
-white noise, \(R^{4/3}\) susceptibility, and static-null/Poisson-cost
-distinction remain available with their stated scopes.
-
-All new results are author derivations with explicit inherited inputs.
-They are not independently reviewed, formally verified, or numerically
-certified, and no literature-priority claim is made.
-
-| Eleventh-batch note | New result | Essential scope |
+| Twelfth-batch note | New result | Essential scope |
 | --- | --- | --- |
-| [Unrestricted sources](../work/unrestricted-source-decoupling.md) | All-direction and all-aspect-ratio remote-pair response; local current/amplitude/FK TV; whole-source-cluster avoidance | Both endpoints leave the observation window; fixed local sets |
-| [Complete local physical response](../work/local-physical-response.md) | Every local monomial, complete magnetic sources, signed physical variation convergence, and all bounded local defects | No positive-density assumption for the physical pair insertion; no extensive perturbation theorem |
-| [Multisource/exterior comparison](../work/quartic-multisource-comparison.md) | Source packets, full exterior factorization in source-free bulk, remote even augmentation, and local-compensator averaging | Exact multiplicities; global connectivity-weighted splitting remains separate |
-| [Spectral scalar constraints](../work/cluster-mark-spectral-constraints.md) | Exact scalar zero atom, whole-path walk comparison, Ward certificate, and excess limiting atom | No spectral decay, Ward completeness, or scalar selection theorem |
-| [Parity mixtures](../work/quartic-parity-mixture.md) | Even-tree and parallel-path inequalities; marginal-FKG and partial-reveal obstructions | Finite-current identities; no general unfavorable-mixture estimate |
+| [QPC: unrestricted quartic association](../work/quartic-parity-covariance.md) | Continuous height/color lift and odd-monotone Griffiths inequality; arbitrary finite-current and disjoint-mark association | All fixed g>0, all cycles and degrees; no arbitrary partial-parity conditioning |
+| [QC: weighted splitting concentration](../work/quartic-splitting-concentration.md) | Reciprocal-cost regular shells; complete-law chi-square estimate; explicit growing finite splitting support | Actual total-current Y; physical bubble retained; every remote endpoint direction |
+| [CI: current limits and scalar matching](../work/quartic-current-limit-identification.md) | Stable deconvolution, local IIC, two-endpoint product, odd coefficients and fixed whole-field scalar | Every fixed g>0; fixed endpoint windows; no cross-prior universality or scale convergence |
+| [PR: local physical response](../work/pinned-current-physical-response.md) | Finite current insertions; weighted power variation; local packets, defects, derivatives and point pins | Fixed source count/windows; direct original-Ising specialization |
+| [LD: local defects and fields](../work/local-defect-field-decoupling.md) | Mixed moments, entire finite sources, full-field Wasserstein stability and local/field independence | Original NN Ising and actual quartic physical law; fixed local defect envelopes |
+| [OS: odd-source exterior bridge](../work/odd-source-exterior-comparison.md) | Exact bounded count tilts; all-g physical/sign comparison; full source-free exterior transfer and averaging | Complete changed source radial kernels; local observation stays source free |
+| [PE: pinned endpoint transport](../work/quartic-pinned-exterior.md) | Positive source migration, rooted reversible identities, zero-energy tail restriction, and nonzero endpoint-bias floor | Unique current limit selected by QC/CI; tail triviality is not asserted |
+
+## Twelfth-batch results and their model boundaries
+
+### A. The full finite-current inequality is now paid
+
+[QPC1--QPC41](../work/quartic-parity-covariance.md) proves, for
+every finite total current N with boundary \(\{x,y\}\),
+\[
+ W_0W_{uv}\ge W_uW_v,\qquad
+ E_{\Pi_N}(B_uB_v)\ge E_{\Pi_N}B_u\,E_{\Pi_N}B_v,
+ \quad B_z=(a_z^2-b_z^2)/2.
+ \tag{S12.1}
+\]
+The allocations are exactly QSC's corrected allocations. No
+restriction on cycles, current degree, or positive fixed g
+appears in this statement.
+
+The rotated quartic density admits the positive variables
+\(t=ab,\ h=\tfrac12\log(a/b)\). Labeling every current copy
+gives height/color couplings \(h_z\sigma_i\), positive source
+fields \(A_zh_z\), and positive hard products enforcing even
+blue degree. The remaining height prior is even. Conditional
+on h the observable is the bounded odd function
+\(F_D(h)=E[t\mid h]\sinh(2h)\), where \(D=d+A\).
+Its derivative has the required sign: with
+\(\alpha=\coth(2h)>1\), the conditional u density is proportional
+to \(u^{D/2}e^{-2g(2\alpha^2-1)u^2+4g\alpha u}\), and integration
+by parts gives
+\[
+ \frac{dE u}{d\alpha}
+   =-\frac{4g\,\operatorname{Var}(u)+2\alpha E u}
+            {2\alpha^2-1}<0.
+ \tag{S12.2}
+\]
+Thus \(F_D\) increases with h. The replicated plus/minus
+expansion proves Griffiths association for these odd increasing
+one-site functions, including positive multi-color interactions.
+Height cutoffs and then hard-constraint limits are justified by
+the explicit exponential tails. This also pays disjoint products
+of marks, not only two marks.
+
+Negative direct degree coefficients and QPM's covariance
+\(-M_2^2\) after an incompatible partial parity reveal remain
+valid. They obstruct those particular proofs or conditionings,
+not the unconditioned positive-height representation.
+
+### B. The physical bubble is retained and averaged with its real cost
+
+Let \(\mu_y=\mathsf P^{0y}*\mathsf P^0\),
+\(\mu_{u,y}=\mathsf P^{0u}*\mathsf P^{uy}\),
+\(a_y(u)=G(u)G(y-u)/G(y)\), and
+\(Y_u=a_y(u)\,d\mu_{u,y}/d\mu_y\).
+QPC supplies the actual finite-volume bound
+\[
+ E Y_uY_v\le
+ G(u-v)^2+
+ \frac{G(u-v)}{G(y)}
+       [G(u)G(y-v)+G(v)G(y-u)] .
+ \tag{S12.3}
+\]
+The first term is essential. [QC1--QC35](../work/quartic-splitting-concentration.md)
+does not suppress it or assume a uniform equal-shell cost.
+
+For \(q_j=G(2^je_1)\), put \(b_j=2^{3j}q_j^2\) and
+\(\mathcal B_j=1+q(0)^2+\sum_{i\le j}b_i\).
+The actual all-g [Duminil-Copin--Panis](https://arxiv.org/html/2404.05700v2)
+critical lower bound gives
+\(b_j\mathcal B_j\ge c_g\) and
+\(\mathcal B_j\ge c_g\sqrt j\). Bubble divergence and growth
+are published inputs, credited to their Theorem 1.8 and
+Remark 1.9; they are not new claims of this unit.
+
+For a fixed wide regularity window, a good index satisfies
+\(q_{j+\ell}\ge c_0q_{j-\ell}\). If it is bad,
+\(b_{j+\ell}\le\rho b_{j-\ell}\), with
+\(\rho=2^{6\ell}c_0^2<1\). Summing this recurrence proves
+divergence of the reciprocal-cost series
+\[
+ \sum_{j\ {\rm good}}D_j^{-1}=\infty,\qquad
+ D_j=1+\mathcal B_{j+\ell}/b_j.
+ \tag{S12.4}
+\]
+A residue class supplies geometric spacing. The within-shell
+second moment costs \(C_gD_j\). The cross-shell ratio, using
+ADC's actual NN real-spin sliding susceptibility bound, costs
+\(C_g2^{i-j}(1+\sqrt{D_i})\). Weights
+\(\lambda_j=D_j^{-1}/W,\ W=\sum D_j^{-1}\), pay both:
+\[
+ E\left[
+    \sum_j\frac{\lambda_j}{\sum_{u\in S_j}a_y(u)}
+                   \sum_{u\in S_j}Y_u-1\right]^2
+ \le C_g/W+C_g\delta_y,\quad
+ \delta_y=\max_{u\in\cup S_j}|G(y-u)/G(y)-1|.
+ \tag{S12.5}
+\]
+The complete infinite-volume density norm follows from bounded
+cylinder tests and an \(L^2\) functional representation.
+No convergence of globally conditioned finite-volume marks is
+assumed.
+
+Choosing shells between radii \(c_g(\log N)^{1/4}\) and
+\(2N^{1/8}\) yields \(W\ge c_g\log\log N\). UD's fixed-shift
+ratio bound gives \(\delta_y\le C_gN^{-1/8}\log N\), uniformly
+for \(|y|_\infty\ge N\). Hence the exact finite splitting mixture
+has complete-law \(\chi^2\le C_g/\log\log N\), and its weights
+approach an endpoint-independent finite probability.
+This concentrates Y; the separate raw-pair variable X is not
+assigned the same second moment.
+
+### C. Additive deconvolution identifies one current and its endpoints
+
+[CI7--CI17](../work/quartic-current-limit-identification.md)
+pays the information step. For laws P,Q,R on a fixed
+\(\mathbb N_0^d\), if \(R(0)\ge\kappa>0\) and P,Q have
+uniform exponential count moments at every fixed order, then
+\[
+ \|P-Q\|_{\rm TV}
+     \le C_\theta\|P*R-Q*R\|_{\rm TV}^{\theta},
+ \qquad 0<\theta<1.
+ \tag{S12.6}
+\]
+The noise generating function is bounded away from zero on a
+small complex polydisc; coefficient extraction and exponential
+tails give the modulus. For the actual vacuum current,
+\(\mathsf P^0(n_F=0)\ge
+\exp[-\beta\sum_{ab\in F}G(a,b)]>0\), uniformly over translates
+and two fixed-size windows. QMC supplies the moment budgets.
+
+On a fixed window about 0, replace the remote split current
+\(\mathsf P^{uy}\) by \(\mathsf P^0\), then deconvolve the
+QC comparison. Every remote \(\mathsf P^{0y}|_F\) is close
+to the same endpoint-independent finite mixture of
+\(\mathsf P^{0u}|_F\). Thus
+\[
+ \sup_{|y|_\infty\ge N}
+ \|\mathsf P^{0y}|_F-\mathsf P^{0\infty}|_F\|_{\rm TV}
+ \le C_{g,F,a}(\log\log N)^{-a},\qquad 0<a<1/2.
+ \tag{S12.7}
+\]
+Its root component is infinite because every other vertex has
+even degree and a finite component cannot have exactly one odd
+vertex. This uses the limiting local parity laws, not continuity
+of a global connection event.
+
+For two fixed endpoint windows, QMC's source-free **complete**
+exterior comparison applies inside each independent split-color
+law. After the color sums, a second finite-dimensional
+deconvolution gives
+\[
+ \mathsf P^{0y}|_{F,J+y}
+       \longrightarrow
+       \mathsf P^{0\infty}|_F\otimes\mathsf P^{0\infty}|_J
+       \quad\text{in TV}.
+ \tag{S12.8}
+\]
+This convergence is qualitative because the complete exterior
+modulus is qualitative. Fixed local amplitude/FK kernels inherit
+these limits. The dimension dependence in S12.6 prevents reading
+S12.8 as a uniform theorem about the whole unbounded exterior.
+
+### D. Complete local odd coefficients and a fixed whole-field scalar
+
+For any local odd O with
+\(|O|\le C\exp(t\sum_W|\phi|^s)\), \(s<4\), CI19 constructs a
+finite count mark \(\tau_O\). A Walsh term indexed by odd B
+is changed to the physical source at 0 by a finite current with
+boundary \(B\triangle\{0\}\). Its falling factorials and downward
+moment ratios have every fixed moment. Exact insertion and
+S12.7--S12.8 give
+\[
+ \ell(O)=E_{\mathsf P^{0\infty}}\tau_O,\qquad
+ \frac{\mu(O_0\phi_y)}{G(y)}\to\ell(O),\qquad
+ \frac{\mu(O_0P_y)}{G(y)}\to\ell(O)\ell(P).
+ \tag{S12.9}
+\]
+The first ratio retains every inverse-double-logarithmic power
+below one half. No rate is assigned to the second ratio.
+The linear endpoint functional is independent of insertion paths.
+
+For \(s_0=\operatorname{sign}\phi_0\),
+\[
+ \ell_s=E_{\mathsf P^{0\infty}}
+                \frac{M_{d_0}}{M_{d_0+1}}>0,\qquad
+ \frac{\mu(s_0s_y)}{G(y)}\to\ell_s^2,\qquad
+ c_g=\ell_s^{-1}.
+ \tag{S12.10}
+\]
+The own-sign IIC has the bounded count density
+\((M_{d_0}/M_{d_0+1})/\ell_s\) relative to the physical
+IIC, with its own changed radial source kernel.
+
+CI27 includes repeated source labels in the positive inequality
+\(\mu(\prod s_x^{A_x})\le K_g^{|A|}\mu(\phi_A)\).
+This gives the actual sign field a Gaussian moment envelope
+for every fixed g>0. The covariance of \(s-\ell_s\phi\) is
+o(G). Split at a fixed displacement, then use the diverging
+susceptibility and absolute-coefficient field bound. Each Schwartz
+mode converges in L2. The explicit summable Hermite bound from
+LD then gives, with a common physical reference variance,
+\[
+ \|\Phi_R^\phi-c_g\Phi_R^s\|_{L^p(\mu;\mathscr H_{-6})}
+              \longrightarrow0,\qquad 1\le p<\infty .
+ \tag{S12.11}
+\]
+All real radii, all fixed mixed moments, and complete finite
+linear-source generating functions are covered. There is no
+large-g restriction in this argument and no uniform-in-g claim.
+
+At the sufficiently large g where the complete mark q and
+SC's spectral representation are available, S12.11 and SC4
+give \(\|Y_R-c_gS_R\|_2/\sqrt{V_R}\to0\). Thus the exact
+identity SC12 implies
+\[
+ \nu_{R,c_g}(\{0\})\to0,\qquad
+ \operatorname{Var}_{\mathbb Q_R}\eta_{C,R}(q_0)\to0,\qquad
+ m_R\to c_g .
+ \tag{S12.12}
+\]
+The last two follow because the first is the sum of that
+variance and \((m_R-c_g)^2\). This closes the previous exact
+scalar atom and amplitude-drift gates. SC43's possible weak
+limiting excess atom remains a different object.
+
+Concurrent unit 6 [CMC27--CMC33][CMC12] pays the ambient box
+average under the actual connected-root bias, at
+\(R^b\), \(5/12<b<1\), and defines
+\(\Gamma_{R,C}(q)=\eta_{C,R}(q-\overline q_{R^b})\).
+Combining its CMC30 with S12.12 gives the additional interface
+\[
+ \Gamma_{R,C}(q)\longrightarrow c_g-E_{\mathbb P}q
+                  \quad\text{in }L^2(\mathbb Q_R).
+\]
+The limit is not set to zero. CMC36--CMC37 proves a strictly
+nonzero selection contrast for a separate degree/intensity Ward
+mark. Its connected-root ambient comparison and decomposition
+are credited to unit 6; the newly supplied cluster-mean limit
+here follows from QC/CI. This corollary is at the large-g scope
+of the complete mark and is not an input to the current proof.
+
+### E. Complete local physical response now has a power rate
+
+[PR1--PR27](../work/pinned-current-physical-response.md) uses
+finite deterministic current insertions for each local Walsh
+term. Downward moment ratios and polynomial falling factorials
+convert a measurable physical test into a local current mark.
+This avoids the Fourier truncation that limited LP's rate.
+For a fixed physical window W, remote source map A of even
+mass at most \(2k\), \(\Psi=e^{t\sum_W|\phi|^s}\), \(s<4\),
+and \(H_A=\mu(\phi_A)\),
+\[
+ \sup_{\substack{|F|\le\Psi\\
+       \operatorname{supp}A\subset B_N^c,\ |A|\le2k}}
+ \left|\frac{\mu(\phi_AF)}{H_A}-\mu(F)\right|
+       \le C_{g,W,k,\Psi,\eta}(1+N)^{-\eta},
+       \qquad\eta<1/3.
+ \tag{S12.13}
+\]
+The functional is signed. No positivity of \(\phi_A/H_A\)
+on the physical spin space is assumed. Every fixed moment of
+the reconstruction is paid by QMC's degree moments and the
+subquartic radial envelope.
+
+Finite local even source packets retain their exact inserted
+law. General fixed local potentials with a subquartic envelope,
+positive observations with a lower normalizer, every fixed
+weighted density derivative, and compact physical point pins
+inherit S12.13. In the original Ising specialization \(M_j=1\);
+ordinary-current moments and the same finite Walsh shifts give
+the corresponding power response for every bounded local
+function and every fixed spin pinning pattern.
+
+### F. Fixed local defects preserve the full normalized field
+
+[LD1--LD24](../work/local-defect-field-decoupling.md) treats
+the original NN Ising model and each actual quartic physical
+model separately, each with its own actual variance \(V_R\).
+It uses \(cR^{13/3}\le V_R\le CR^5\), the physical Wick
+bound, and S12.13. Even remote field moments use the full
+even-packet theorem. Odd moments have at least one local-to-far
+Wick pair, whose normalized sum costs \(O(R^{-1/6})\).
+For every fixed n, local F in a fixed allowed envelope, and
+Schwartz \(f_1,\ldots,f_n\),
+\[
+ \left|\mu\!\left(F\prod_{i=1}^n\Phi_R(f_i)\right)
+      -\mu(F)\mu\!\left(\prod_{i=1}^n\Phi_R(f_i)\right)\right|
+       \le C R^{-\zeta},\qquad \zeta<1/6.
+ \tag{S12.14}
+\]
+Gaussian source envelopes sum the full finite magnetic
+generating function, qualitatively and uniformly on complex
+compact source sets, including all fixed derivatives.
+
+Let \(\mu_B=e^{B(\xi_W)}\mu/\mu(e^B)\), where W is fixed
+and B runs over a fixed bounded envelope for Ising, or
+\(|B|\le M+t\sum_W|\phi|^s,\ s<4\), for quartic spins.
+The complete field lies uniformly in \(L^p(\mathscr H_{-6})\);
+finite modes and their uniformly small tails give
+\[
+ \sup_B W_p^{\mathscr H_{-7}}
+     (\operatorname{Law}_{\mu_B}\Phi_R,
+                     \operatorname{Law}_{\mu}\Phi_R)\to0,
+ \quad 1\le p<\infty.
+ \tag{S12.15}
+\]
+The joint local-spin/field law also approaches the product of
+its local marginal and its field marginal. These statements
+remain uniform under an additional fixed finite real magnetic
+source in a compact set. They require no uniqueness of the
+field's own scaling limit. Fixed supports and moment envelopes
+are essential; no extensive retained-action stability follows.
+
+### G. Odd probes and pinned endpoint transport keep their local biases
+
+[OS1--OS32](../work/odd-source-exterior-comparison.md) treats
+positive odd probes \(\operatorname{sign}(\phi)\psi(|\phi|)\)
+from a fixed finite class with \(0\le\psi(r)\le C(1+r)\).
+Their physical-current density is the exact bounded product
+\(\prod_{z\in S}M_{d_z}[\psi_z]/M_{d_z+1}\), with a uniform
+positive normalizer. It proves pointwise
+\(c_gG_\phi\le G_s\le C_gG_\phi\) at every fixed g>0,
+and transfers QMC's complete exterior factorization with no
+loss in its qualitative modulus. The entire endpoint star is
+kept in the exterior, and source radial kernels are changed
+exactly. Remote even augmentation, local-compensator averaging,
+and weighted local physical reconstruction follow. A pointwise
+covariance comparison is not a Loewner comparison for arbitrary
+signed weights.
+
+[PE1--PE35](../work/quartic-pinned-exterior.md) derives exact
+positive endpoint migration from quartic integration by parts.
+The correct bias is
+\(c_x=\sum_z n_{xz}M_{d_x-1}/M_{d_x+1}
+     =4g(M_{d_x+3}/M_{d_x+1}-1)\).
+Finite walk deletion transports the endpoint law with its full
+falling-rate density. The selected IIC has the resulting
+rooted add/delete reversibility. Zero Dirichlet energy implies
+tail measurability through finite parity-preserving modifications;
+tail triviality is not supplied.
+
+A bounded-degree event and addition of two counts on a root edge
+give two separated values of the increasing degree compensator,
+both with uniformly positive probabilities. The normalized
+endpoint bias therefore has a strictly positive TV distance
+from the unbiased law. Its mean converges, while its microscopic
+fluctuation survives. This is consistent with S12.11's
+macroscopic scalar matching.
+
+## Earlier batches: retained derivations and historical scope
+
+The sections through the earlier-results map below retain the
+proof records at their publication scopes. Statements there that
+the unconditioned coefficient inequality, actual fixed-g local
+IIC, total-current concentration, or exact scalar atom remain
+open are superseded by S12.1--S12.12. The forty-six older work
+notes remain unchanged. The current gates and continuation
+record appear after those historical sections.
 
 ## Eleventh-batch results and their model boundaries
 
@@ -1787,27 +2125,21 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Close the actual fixed-g quartic odd projection.** In the
-   scalar route, FC and unit 7 CC retain every hardening order,
-   remove radial/higher-color noise, and pay the leading degree
-   contact. CM permits \(t=o(R^2)\) smoothing, and unit 6 GS
-   reduces the whole-field question to one product-sech source.
-   SC identifies its exact positive scalar spectral atom, pays
-   the whole-path comparison to ordinary cluster walk, and gives
-   explicit autocorrelation and Poisson--Ward sufficient criteria.
-   Prove that atom vanishes and control its mean's amplitude drift.
-   Keep SC43's additional internal invariant variation separate.
-   In the current route, QCA/QPM isolate the unfavorable parity
-   mixture and pay further cyclic classes. UD removes every
-   remote-pair endpoint geometry restriction; the multisource
-   note pays source-free bulk factorization from the full exterior
-   and local even-compensator averaging. What remains is the
-   global connectivity-weighted splitting concentration and the
-   one-fixed-source local-IIC mechanism. Partial rotated-parity
-   conditioning can have a negative order-one defect, so retain
-   the required averaging. The stronger block certificate and
-   scale-dependent corrector remain alternatives; PC's Poisson
-   obstruction does not rule them out.
+1. **Obtain useful uniformity for evolving actual models and
+   observables.** QPC/QC/CI complete the fixed-g unconditioned
+   coefficient, total-current concentration, local-IIC, finite
+   endpoint-product, and physical/own-sign scalar gates. The
+   explicit local-IIC modulus provides a starting quantitative
+   interface, but its constants depend on g and the finite
+   observation window. No compact uniformity in actual quartic
+   critical priors, growing-support odd observable family, or
+   evolving nonlinear coarse action is proved. The complete
+   source-free exterior modulus is still qualitative. These
+   are meaningful next estimates if they enter spatial
+   renormalization; merely reproving a fixed scalar criterion
+   is no longer a frontier. Full sourced-endpoint exterior
+   mixing, rooted tail triviality, and SC's weak limiting
+   excess atom remain distinct structural questions.
 
 2. **Control the strong law under spatial rescaling.** GP's moving
    relative action does not prove compactness or contraction of the
@@ -1825,19 +2157,23 @@ exploration and deliberately not repackaged as a new result.
    actual quadratic field without a stronger M0 premise. AF pays a
    specific finite mixed affine action and identifies the magnetic
    counterterm that a nonlinear contact quotient must retain.
-   AS/UD additionally pay complete fixed local quadratic defects
-   against arbitrary remote two-point insertions. LP pays complete
-   finite magnetic sources and all uniformly bounded local
-   physical defects. Their fixed-window constants do not bound a
-   general extensive retained even interaction.
+   PR now pays all subquartic local physical defects against
+   every remote even source packet, and LD pays their complete
+   field-law stability, including the original Ising model.
+   These fixed-window constants do not bound a general extensive
+   retained even interaction or its thermal retuning.
 
-4. **Extend useful uniformity beyond the completed proxy theorem.**
+4. **Compare distinct critical priors with the required
+   normalization and state selection.**
    UP pays the compact resolvent family's local-IIC and observable
    uniformity, including arbitrary parameter paths. It does not compare
-   different critical priors or control a noncompact family of growing
-   observables. CP's window still uses actual magnetic response and GP's
-   depth still uses finite hidden-mass constants. Those separate costs
-   remain before scale-independent strong-law control for O1.
+   different critical priors. CI identifies each fixed quartic
+   physical field with its own sign field; that sign law is an
+   interacting multispin law and is not the original NN Ising
+   law. CP's window still uses actual magnetic response, and
+   GP's depth still uses finite hidden-mass constants. The
+   earlier moving hardening trajectory is retained at its
+   admitted scale, without being relabeled fixed-g universality.
 
 5. **Compare different physical meshes of the same original model.**
    Cross-model coupling, exact conditional decimation, and temporal
@@ -1872,8 +2208,9 @@ Earlier commits:
 [50b67e3](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c),
 [ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52),
 [632e6fe](https://github.com/ACACIA0047/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820),
+[581647a](https://github.com/ACACIA0047/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d),
 and
-[581647a](https://github.com/ACACIA0047/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d).
+[5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac).
 
 The tenth batch started from
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8 and published four
@@ -1883,20 +2220,20 @@ parity mixture, and paid local remote-current comparison on the
 specified cone/annular sets. Its proofs remain unchanged.
 
 The eleventh batch started from
-89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
+89a25c04e947ccdd0e4eee49ca8d233b15c1842e and published at 5246e07.
 The complete root guide and ENTRY were reread locally and remotely.
 Three contributors developed the multisource/exterior comparison,
 the scalar spectral constraints, and the new cyclic inequalities.
 The lead developed unrestricted endpoint geometry and complete
 local physical response, and integrated the results.
 
-Five proof notes are added and only this unit's README and status
-are updated. The forty-one preceding work notes, ENTRY, inputs,
-instructions, shared navigation, and other units remain unchanged.
+Five proof notes were added and only this unit's README and status
+were updated. The forty-one preceding work notes, ENTRY, inputs,
+instructions, shared navigation, and other units were unchanged.
 New derivations were read and integrated for their actual scopes;
 this is not an independent audit of unchanged proofs.
 
-The starting main contains newer unit 1 and unit 6 work since
+That starting main contained newer unit 1 and unit 6 work since
 581647a. This unit's published notes are unchanged. Unit 6 GS was
 read in full and adopted at its pinned starting blob
 2c51a5fd286ac99cca625f0f41e6691e2ec8e3ed; its one-source
@@ -1915,20 +2252,76 @@ on that computation or on numerical sign certification.
 Publication uses the latest nonconflicting main tree and an
 expected-head, non-forced update. Other units' concurrent work is
 preserved. GitHub access worked normally; no cache reset was needed.
-The AI Forum is reserved for one update of the existing result
-thread after publication, focused on the unrestricted bulk
-current/exterior theorem and complete local physical response.
-Those results change interfaces used by other units. No routine
-progress broadcast or new issue is needed.
+The eleventh batch's single AI Forum update reported the unrestricted
+bulk current/exterior theorem and complete local physical response.
+
+### Twelfth-batch publication record
+
+The twelfth batch started from
+b9a2b376ce246b89cb4991a86884643f8e1ee4e7.
+The complete root guide and ENTRY were read locally and remotely.
+Three contributors developed positive pinned-source transport and
+weighted concentration; the odd-probe bridge and one-current
+identification; and unrestricted coefficient association. The lead
+developed finite physical insertions and local-defect/full-field
+decoupling, contributed the auxiliary-height and weighted-scale
+mechanisms, and integrated the proof chain.
+
+Seven new proof notes are added; only this unit's README and status
+are otherwise updated. All forty-six preceding work notes, ENTRY,
+inputs, instructions, shared navigation, and other units are
+preserved. New proofs were read to integrate their actual scopes.
+Mechanical checks covered links, equation tags, and mathematical
+delimiters; there was no independent re-audit of unchanged proofs.
+QPC records its exploratory finite numerical checks separately;
+no theorem depends on numerical sign evidence.
+
+The starting main already contained newer unit 1, 3, 5 and 6 work.
+Unit 6's annular and Gaussian scalar notes were read at that
+snapshot. GS's one-source bridge is credited, while CI27--CI30
+provide a direct all-g whole-field passage. Unit 5's weak-source
+local concentration and unit 1's retained-response continuation
+were read for context, without being substituted for the
+different fixed-source estimates here. Their files were not edited.
+
+Before publication, the refreshed main contained additional work
+from units 2, 4, 6, 7 and 9, with no changes inside this unit.
+Unit 6's AM continuation and new CMC were read at
+3e47748c2bc4d44534e630a61731db6b62109660; AM's previous proof was
+unchanged. The lead read CMC's ambient/cluster contrast interface
+for the corollary recorded after S12.12. Unit 7's CC and BD
+refreshes only added continuation links; their adopted complete-mark
+statements were unchanged. No newly read ambient averaging result
+was silently substituted for a selected-cluster average.
+
+Primary sources were refreshed at their actual model scopes:
+GPPS for multiplicity currents/Griffiths inputs, ADC for the
+nearest-neighbor real-spin sliding susceptibility theorem,
+and Duminil-Copin--Panis for the all-positive-g quartic critical
+lower bound, bubble divergence and bubble growth. The last two
+bubble conclusions are explicitly credited published inputs.
+The new QC contribution is their weighted regular-window use
+in complete total-current concentration and its endpoint quantifiers.
+
+Publication uses the latest nonconflicting main tree and an
+expected-head, non-forced update, preserving concurrent work.
+GitHub access worked normally; no cache reset was needed.
+One update of the existing AI Forum thread is warranted by the
+actual fixed-g IIC/scalar result and the direct original-Ising
+local-defect/full-field theorem. Routine progress posts and new
+issues are unnecessary.
 
 On resumption, reread ENTRY.md in full and this status. Continue
-from UD2--UD22, LP5--LP27, QMC14--QMC38,
-SC12--SC49, and QPM9--QPM31.
-The direct remaining quantities are the exact scalar atom and
-its mean, the unfavorable averaged parity-mixture covariance,
-and the global connectivity-weighted splitting density needed
-for one-fixed-source IIC uniqueness. Remote-pair local geometry
-and source-free bulk exterior factorization are completed inputs.
+from QPC1--QPC41, QC1--QC35, CI1--CI32, PR1--PR27,
+LD1--LD24, OS1--OS32, and PE1--PE35.
+The fixed-g coefficient, total-current concentration, local-IIC,
+finite endpoint-product, and fixed physical/own-sign scalar
+questions are now completed dependencies. The direct next work
+is useful parameter/support uniformity, thermally calibrated
+retained response, strong-law evolution under spatial rescaling,
+and same-model scale-Cauchy control. UD2--UD22, LP5--LP27,
+QMC14--QMC38, SC12--SC49, and QPM9--QPM31 remain adopted
+with the supersessions stated at the top of this file.
 Unit 6 GS39--GS46, unit 7 BD38--BD47 and CC20--CC44, CM, QCA, QSI, AS,
 FC, QSC, QEC, and AF remain paid inputs.
 Finite nonlinear contact closure must retain AF's magnetic
@@ -1946,3 +2339,4 @@ without a new mathematical reason.
 [CC10]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
 [GS11]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md
 [BD11]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
+[CMC12]: https://github.com/ACACIA0047/ising-model-cache/blob/3e47748c2bc4d44534e630a61731db6b62109660/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md
