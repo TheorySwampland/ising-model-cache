@@ -1,8 +1,8 @@
 # Session 9 research status
 
-Date: **2026-10-28 (America/Los_Angeles)**. Sixth exploration batch for `critical-3d-ising-conformal-limit-phase-2-session-9`.
+Date: **2026-10-28 (America/Los_Angeles)**. Seventh exploration batch for `critical-3d-ising-conformal-limit-phase-2-session-9`.
 
-**The original problem remains open.** The sixth batch pays the complete overlapping-source side of the inherited translation score with an improved error, while keeping its actual stress-divergence residual explicit. A larger one-parity contact action is reduced to a specified even-field tilt; under target-power M0 it preserves every fixed slow-field source experiment although the microscopic spin laws separate in total variation. A degree-ten conditional contact inside the retained core is extracted with an exact thermal-square response. The specific-$U$ obstruction now covers every finite contact block at generic coupling, outside a countable algebraic exceptional set. The critical parameter remains unexcluded, and the signed thermal/stress estimates and full conformal-limit target are still open.
+**The original problem remains open.** The seventh batch projects the actual tensor onto products of conditional means, retains its finite trace contact, and subtracts an explicit quintic contact from the original stress residual. The remaining signed response is still unestimated. Nonlinear moderate contact actions now have a complete source comparison: even contacts can translate scalar fields by a finite amount while preserving magnetic experiments under target-power M0. Exactly normalized ordered heatbath updates preserve all fixed joint slow-field experiments under M0 alone, including a logarithmic update window. Growing-block conditional replacement has a stronger susceptibility-based second-moment bound, and unrestricted finite contacts are uniformly dense at the actual critical coupling, with a quantitative coefficient-cost obstruction in the spin channel. None of these statements resolves the full conformal limit or the zero-amplitude critical matching problem.
 
 The entry [ENTRY.md](../ENTRY.md) was read in full, together with the fixed [problem](../input/problem.md), [input instructions](../input/README.md), [direction](../input/direction.md), and repository exploration guide. The starting `main` was `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Session 9 had no `work/` or `output/` records at that snapshot. Other units and the navigation were read only. Frozen Phase 1 sources remain pinned to `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`.
 
@@ -12,12 +12,18 @@ The fourth batch was committed at [add195702d91f7dae77a9241d1560ee972a30d28](htt
 
 The fifth batch was committed at [759aefbf2c0f279aa57abd45a9f76de1020e1005](https://github.com/ACACIA0047/ising-model-cache/commit/759aefbf2c0f279aa57abd45a9f76de1020e1005). The sixth reread the complete entry and root guide and started from `main@c2dee357a8aec69ab20467a588e44bd14622b964`. The entry blob remained `2cfec554bbf158f05ffadaa2be11d9121d2a2a65`; the intervening four commits changed only sessions 1, 3, 7, and 10.
 
+The sixth batch was committed at [2b082f4daefcc7c6e6f7c627d61372c318f9f889](https://github.com/ACACIA0047/ising-model-cache/commit/2b082f4daefcc7c6e6f7c627d61372c318f9f889). The seventh reread the complete entry and root guide and started from `main@d544628bd040d602f735c20fbd9ace3ccf9d4d3a`. The entry and guide were unchanged; the intervening five commits changed only sessions 1, 3, 5, 8, and 10. GitHub access remained available. The new manuscripts use the original state and the previously adopted normalization bound throughout.
+
 All new proofs are **author-level exploratory derivations**, not independently reviewed or formally verified results. The team prioritized exploration as instructed; it did not organize a separate review round or repeat unchanged historical checks. No claim of literature priority is made.
 
 ## 1. Results and their evidence level
 
 | Record | Strongest result | Scope and remaining limit |
 | --- | --- | --- |
+| [Stress contact projection](../work/stress-contact-projection.md) | The actual pairwise-mean tensor represents every tracefree magnetic response; general probes retain the trace contact $-\beta_c\lambda_{q_0m_{2e_1}}\Phi((\operatorname{tr}h)H)$. A specified quintic residual contact has variance of order $a^{-5}$ but response $O(a^{41/6})$. | Subtracting it lowers one parity's conditional degree. The remaining signed response, tensor construction, and trace control are open. The final projection error uses qualitative odd matching. |
+| [Nonlinear contact actions](../work/nonlinear-contact-actions.md) | A fixed nonlinear one-parity contact action has an explicit quadratic retained field, bounded cubic pressure, and full source transport. Even contacts produce deterministic scalar translations; odd/even mixtures can generate a non-tight odd retained action. | One homogeneous spin-flip parity and fixed supports. Magnetic preservation uses target-power M0 unless the retained even action is kept. Simultaneous unnormalized two-parity actions are not covered. |
+| [Ordered contact flows](../work/ordered-contact-flows.md) | Exactly normalized parity heatbath kernels preserve all fixed joint magnetic/even experiments under M0, for fixed words and a logarithmic growing word. Last-step conditional entropy gives microscopic TV $1-O(a)$ and both endpoint KL costs between $c/a$ and $Cn/a$. | Explicit generally nonequilibrium endpoint laws. No equilibrium critical curve or macroscopic critical dynamics is constructed. Exact path compensators are retained. |
+| [Growing contact replacement](../work/growing-contact-replacement.md) | A strong covariance estimate permits magnetic block replacement at $r=o(R^{2/3})$, with full nonlinear sources at $r\le CR^{4/9}$. Uniform finite-contact closure holds at $\beta_c$, while spin approximation costs satisfy $\epsilon^{4/5}C_1+\epsilon^{3/5}D_1\ge c$. | Local-even fields have different stated radius windows. The coefficient barrier concerns nonzero magnetic amplitude; it does not resolve $U-\lambda_U\sigma$ or its critical exact exception. |
 | [Translation contact transport](../work/translation-contact-transport.md) | A centered bond correction gives $O(a^3)$ discrete and $O(a^2)$ continuum source transport, with every fixed magnetic derivative and exact two-field overlap cancellation. Cutoffs of conformal polynomials have uniform source bounds. | The actual edge/plaquette stress residual remains unestimated. Scalar improvements leave it unchanged pointwise. The underlying heatbath score and finite-range obstruction are inherited. |
 | [Moderate contact tilts](../work/moderate-contact-tilts.md) | A one-parity contact action of coefficient $a$ becomes an explicit $a^2q$-field tilt, with a paid finite source-law comparison. Target-power M0 makes all fixed slow-field experiments agree, while microscopic TV tends to one and both KL directions grow as $a^{-1}$. | The scalar reweighting may persist at variance normalization. The finite magnetic drift vanishes under M0 using the adopted reflected-current bound. Only one parity and the stated exponential neighborhood are covered. |
 | [Retained-core high chaos](../work/retained-core-high-chaos.md) | Extracts a nonzero degree-ten conditional projection from $D$, with a variance floor against all weighted thermal counterterms. Its raw magnetic response is $O(b_a^{10}a^{-3})$; the exact positive thermal-square response is of order $a$. | The white-noise sector is explicit and its $a^2$ field can be removed. A raw response against arbitrary even-core sources can diverge; the signed long-distance thermal direction is still unidentified. |
@@ -43,6 +49,156 @@ All new proofs are **author-level exploratory derivations**, not independently r
 | [Two scalar channels](../work/scalar-channel-nonclosure.md) | The contact still has a uniform positive variance after arbitrary nearest-neighbor compensation and arbitrary spatial multiples of the leading hardening scalar. A local score annihilates both compensation classes. | An actual-model algebraic extension prompted by session 7. It does not assert that two independent microscopic scalar channels produce two relevant continuum scalars. |
 | [Scalar improvement flux](../work/scalar-improvement-flux.md) | A scalar improvement with noncompact profile and compact Laplacian shifts the dilation/SCT charges by its monopole/dipole moments and shifts the trace-contact evaluation by exactly the same amount. | General distributional theorem and an exact centered-difference identity. The fifth-batch annulus note constructs an actual-grid scalar improvement and its conditional tail bound, without identifying the Ising stress. |
 | [Virial filter stability](../work/virial-filter-stability.md) | Explicit shrinking-support signed filters can destroy a uniform dyadic contraction; a quantitative coefficient budget, including an endpoint-free finite-matrix certificate, restores stability. | Abstract positive-transfer result. Neither the needed Ising matrix contraction nor approximation of the full virial sector is established. |
+
+## Seventh batch: projected stress, finite contact actions, and growing blocks
+
+### A. The actual stress has a specified projection and trace contact
+
+[Stress contact projection](../work/stress-contact-projection.md) keeps the actual vertex/plaquette tensor $Q^0$ and replaces every same-parity spin pair $\sigma_u\sigma_v$ by $m_um_v$, defining $Q^m$ on the same grids. The exact difference is a linear innovation plus a quadratic conditional contact. The latter has entire magnetic-source response $O(b_a^2a^{-3})=O(a^{4/3})$ under the previously adopted normalization bound.
+
+The linear part is identified by inherited odd matching. Set $\alpha_{\rm ax}=\lambda_{q_0m_{2e_1}}$. The actual midpoint shifts cancel all offdiagonal leading amplitudes, leaving
+
+\[
+\mu[\mathcal T_a^0(h)e^{X_{a,z}}]
+=\mu[\mathcal T_a^m(h)e^{X_{a,z}}]
+-\beta_c\alpha_{\rm ax}\,
+ \mu[\Phi_a((\operatorname{tr}h)H_z)e^{X_{a,z}}]+o(1).
+\tag{F7.1}
+\]
+
+Every fixed source derivative is included. The error is uniform for cutoffs of conformal vector fields of degree at most two, including arbitrary cutoff-radius schedules. It contains a qualitative matching error, not an assigned power rate. The pairwise replacement is not conditional expectation onto both parities simultaneously, and no tightness of $Q^m$ is claimed.
+
+There is a further explicit contact inside the original residual. For a fixed parity $I$, let $A_{x,j}^{\pm}=N(x)\setminus\{x\pm e_j\}$ and $Z_A=\prod_{u\in A}\xi_u$. Its complete fifth-degree conditional projection is
+
+\[
+N_{a,5}^I(v)=\frac{\sinh^4(2\beta_c)}{4a}
+\sum_{x\in I^c,j}\bar v_{j,a}(ax)\sigma_x
+                  (Z_{A_{x,j}^{-}}-Z_{A_{x,j}^{+}}).
+\tag{F7.2}
+\]
+
+The six-neighbor Walsh expansion has exactly these highest-degree monomials; their centers and missing neighbors are unique. Conditional orthogonality gives variance of order $a^{-5}$ for a nonzero compact vector field. A uniform finite-degree fourth-moment estimate also gives non-tightness of the raw residual after any counterterm of conditional degree at most four for both parity choices. This is a probability obstruction, not just a diverging variance. The raw tensor itself has a separate $a^{-3}$ variance floor and non-tightness against arbitrary nearest-neighbor energy counterterms.
+
+Nevertheless,
+
+\[
+|\partial_z^\alpha\mu[N_{a,5}^I(v)e^{X_{a,z}}]|
+\le C_{\alpha,T}b_a^5a^{-4}=O(a^{41/6}).
+\tag{F7.3}
+\]
+
+Subtract it to define $\widehat{\mathcal R}_a^I=\mathcal R_a^0-N_{a,5}^I$. The residual now has conditional degree at most four for that one parity, with unchanged limiting magnetic response. Combining (F7.1) with the paid translation score gives
+
+\[
+\begin{split}
+&\mu[\mathcal T_a^m(\mathcal S_a(v))e^{X_{a,z}}]
+ +\mu[\widehat{\mathcal R}_a^I(v)e^{X_{a,z}}]\\
+&\quad=-\mu\!\left[
+\Phi_a\!\left(v\cdot\nabla H_z+
+(1-\beta_c\alpha_{\rm ax})(\operatorname{div}v)H_z\right)
+e^{X_{a,z}}\right]+o(1).
+\end{split}
+\tag{F7.4}
+\]
+
+The remaining signed residual response is still the main stress obligation. For this exact ansatz only, vanishing residual, a traceless limiting $Q^m$, negligible conformal flux, and a nonzero homogeneous two-point function would require $\Delta_\sigma=3\beta_c\alpha_{\rm ax}$. None of those extra premises or this coefficient identification has been established. Scalar divergence-free improvements still leave the original residual unchanged pointwise; the subtraction (F7.2) is a different, explicit contact operation.
+
+### B. Nonlinear moderate actions translate scalar sources
+
+[Nonlinear contact actions](../work/nonlinear-contact-actions.md) takes a fixed local record $N$ with $KN=0$ under one parity's product kernel and one homogeneous spin-flip parity. For $A_a=a\sum_{x\in I}w(ax)N_x$, define
+
+\[
+P_a=\tfrac12\mu A_a^2,\quad
+V_a=\tfrac12(\kappa_2^K(A_a)-\mu A_a^2),\quad
+C_a=\tfrac16\mu A_a^3,\quad D_a(X)=\mu(A_aX).
+\tag{F7.5}
+\]
+
+A bounded dependency-graph cumulant theorem pays the conditional series despite overlapping contacts. Its quadratic fluctuation $V_a$ is a finite local-even field of coefficient $a^2$. The cubic pressure vanishes for odd contacts, but can remain bounded and nonzero for even contacts. For the actual action tilt $d\mu_{a,t}\propto e^{tA_a}d\mu$,
+
+\[
+\mu_{a,t}e^{X_a-tD_a(X)}
+=\frac{\mu e^{X_a+t^2V_a}}{\mu e^{t^2V_a}}
++\begin{cases}O(a^{1/2}),&N\text{ odd},\\O(a),&N\text{ even}.
+\end{cases}
+\tag{F7.6}
+\]
+
+This includes all fixed joint magnetic/local-even derivatives in the stated exponential neighborhood. Odd contacts have no scalar translation and their magnetic translation tends to zero by $b_a/a^2=O(a^{1/6})$. Even contacts have no magnetic translation, but their scalar translations generally have finite nonzero limits.
+
+An explicit example is $N_x=\xi_x\xi_{x+2e_1}$, $x\in I$. If $\gamma=\mu(q_0q_{2e_1})>0$, then the original field $a^2\sum_Ih(ax)N_x$ has variance $O(a)$, while its tilted limit is the deterministic scalar
+
+\[
+\frac{t\gamma}{2}\int wh.
+\tag{F7.7}
+\]
+
+Under target-power M0, $V_a$ vanishes and the magnetic experiments agree, with rate $O(a+a^{2\Delta-1})$ for even contacts. The scalar shift must still be retained. Positive summed contact intensity also gives whole-spin TV $1-O(a)$; both entropy directions have leading quadratic pressure and distinct specified cubic corrections.
+
+The parity restriction is necessary for this comparison. Mixing $\xi_x$ and $\xi_x\sigma_{x+e_1}/q_x$ produces a quadratic retained action proportional to $a^2\sum_Iw(ax)^2\sigma_{x+e_1}$. Its original variance is at least $ca^{-1/3}$, and the spin fourth-moment bound proves non-tightness. This leaves the paid even-action source regime; no conclusion about the mixed tilt's full limit is asserted.
+
+### C. Exact conditional normalizers allow ordered changes under M0
+
+[Ordered contact flows](../work/ordered-contact-flows.md) instead applies the actual kernels with conditional means $\tanh(\beta_cH_x+a u_j(ax))$, retaining the exact normalizer at every parity update. A shared-uniform coupling to the stationary unshifted path controls the changed law without correlation assumptions on its intermediate retained marginals.
+
+Let $D=\max(1,6\tanh\beta_c)$ and $B_n=\sum_{k<n}D^k$. For every fixed joint magnetic/even source derivative, the endpoint comparison has error
+
+\[
+\varepsilon_{a,n}
+\le C\left[\frac{b_a}{a^2}B_n+(1+n)^7\sqrt a\right].
+\tag{F7.8}
+\]
+
+It tends to zero under M0 for fixed words and for $n\le c\log(1/a)$ with $c\log D<1/6$ when $D>1$. All fixed real update strengths in a bounded profile family are allowed. The even-field estimate uses the odd first variation of its conditional causal-cone expectation; an absolute disagreement bound alone would not pay it. Joint distribution-valued subsequential limits and every fixed mixed moment transfer.
+
+The exact likelihood is an ordered path exponential with conditional compensators. Its directed path entropies equal the sum of the one-step quadratic pressures up to $O(an)$ and $O(a(1+n)^9)$ respectively. These are path identities, not endpoint equalities. If the final update profile is nonzero, its explicit conditional product law gives endpoint TV $1-O(a)$ and
+
+\[
+c/a\le D(\mu_a^{[n]}\Vert\mu),\ D(\mu\Vert\mu_a^{[n]})\le Cn/a.
+\tag{F7.9}
+\]
+
+The lower entropy bound follows from the conditional chain rule, not from TV alone. These generally nonequilibrium ordered laws are distinct from a simultaneous unnormalized contact action or a new equilibrium critical model.
+
+### D. Growing blocks have a strong replacement bound and a cost barrier
+
+[Growing contact replacement](../work/growing-contact-replacement.md) uses monotone covariance envelopes and the original NN Markov boundary. For $I_{x,r}=O_x-\mu(O_x\mid\sigma_{(x+B_r)^c})$ and $Z_{R,r}=c_R\sum_xh(x/R)I_{x,r}$,
+
+\[
+\mu|Z_{R,r}|^2\le C_h\Omega(O)^2c_R^2R^3\chi(Cr).
+\tag{F7.10}
+\]
+
+Conditional expectation contracts the monotone envelope even for overlapping blocks. The innovation covariance is exactly zero beyond $2r+2$; independence is not asserted. The resulting windows have different meanings:
+
+| Normalization | Strong field replacement and one insertion in the entire original source experiment | Complete nonlinear source experiment and all fixed mixed moments |
+| --- | --- | --- |
+| Actual magnetic variance | $\chi(Cr)/\chi(R)\to0$, in particular $r=o(R^{2/3})$ | $r\le C_0\chi(R)^{1/3}$, in particular $r\le C_0R^{4/9}$ |
+| $a^2$ local-even field | $\chi(Cr)/R\to0$, in particular $r=o(R^{1/2})$ | $r\le C_0R^{1/3}$, within its established even-source Laplace neighborhood |
+
+The nonlinear column keeps a separate block-color exponential budget. Its endpoints are allowed because that budget stays bounded while the improved variance vanishes. Intermediate fixed-$p$ windows are explicit in GR18--GR19. The even-field covariance proof uses $G$, not an unproved growing-block $G^2$ envelope. All mesh parameters may be real with rounded lattice radii.
+
+Finite-block Poisson inversion gives an exact finite single-site contact representation of $O-\mu(O\mid B_r^c)$. Critical uniqueness makes the conditional predictor tend uniformly to zero for every centered fixed local $O$. Hence finite contacts are uniformly dense in that centered local space at the actual critical coupling, without a uniform inverse estimate. In particular, the earlier exact finite-dictionary obstruction cannot become a positive approximation gap when supports and coefficient norms are unrestricted.
+
+There is a quantitative obstruction to making this closure cheap. For a representation
+$H=\sum_\ell\xi_{x_\ell}g_\ell+\sum_j(\tau_{v_j}F_j-F_j)$, with each $g_\ell$ independent of its contact-center spin, let
+$C_1=\sum_\ell\mu(q_{x_\ell}|g_\ell|)$ and
+$D_1=\sum_j|v_j|_1\Omega(F_j)$. If $\|H-\sigma_0\|_\infty\le\epsilon$, then
+
+\[
+\epsilon^{4/5}C_1+\epsilon^{3/5}D_1\ge c.
+\tag{F7.11}
+\]
+
+This holds at the exact critical coupling and for every finite representation. It uses the contact identity against a positive magnetic bump and the adopted $\chi_L\ge cL^{4/3}$. It extends to fixed odd records with nonzero magnetic amplitude, but supplies no lower bound for $U-\lambda_U\sigma_0$. Uniform local approximation and normalized macroscopic summation have different orders of limits; the growing spin predictors are not precompact in the summed-oscillation norm used by odd matching.
+
+### E. Sources, integration, and synchronization
+
+The public additions are the bounded dependency-graph cumulant estimate in [Féray--Méliot--Nikeghbali, Theorem 9.8 and Section 9.4](https://arxiv.org/pdf/1304.2934v4), and critical uniqueness in [Aizenman--Duminil-Copin--Sidoravicius, Theorem 1.2 and Corollaries 1.4--1.5](https://arxiv.org/pdf/1311.1937). Their relevant statements were read directly. The reflected-current normalization bound, original odd matching/envelopes, and even Laplace estimate remain inherited inputs; they were not reproved or upgraded in scope.
+
+The team inspected the current session-8 block-source, continuous-score, uniform-resolvent, and Poisson-cost interfaces, and the session-10 core-tilt scope, as recorded in the manuscripts. Their different actual-law and normalization assumptions are retained. No quartic-to-Ising identification or changed-core correlation inequality is used.
+
+A refresh reached `main@9d328408537c028a3687382f527a8eb20de97dbd`, adding two commits in sessions 2 and 4 and no session-9 changes. Session 2's resampling-path introduction and first transition bounds were read and credited as a shared exact-trajectory bookkeeping principle. Session 4's physical thermal-source comparison was inspected for its ordinary-plus FK and nonnegative cooling scope; it is not substituted for the signed stress response here. All concurrent files are preserved. The four new derivations were integrated with their explicit scope and source domains; no separate independent review round or rerun of unchanged certificates was organized.
 
 ## 2. Sixth-batch continuation: translation contacts and finite action transport
 
@@ -1127,7 +1283,7 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 2. **Decide the remaining scalar curvature criterion or pay its needed mixed response.** Formula (FC8) has removed the actual shear and orientation differences for fixed weights; the remaining unconditional question is $\chi_\square(R)=o(R)$. The target-power M0 premise with $\Delta>1/2$ would already pay this vanishing through (FC5), but that premise is not established for the full target. The unscaled relative-channel fusion response is still distinct. Section 3.2 now pays a uniform scalar-improvement response on expanding conformal annuli under that same target-power premise, with a separate whole-observable radius window. The raw signed stress still requires its own estimate. Smallness of the Wick term or a relative-channel-independent profile does not establish scalar irrelevance.
 
-3. **Bound the explicit stress residual after the contact side has been paid.** Formula (F6.4) uses the same actual tensor grids and the correctly anchored score. Its complete overlapping-source action is now controlled to $O(a^2)$, with an exact two-field discrete formula and all fixed source derivatives. What remains is a vanishing mixed bound for $\mathcal R_a(v)$ in the required contact topology, together with construction and convergence of the raw stress insertion. Scalar improvements leave that residual unchanged pointwise. A separated divergence identity or a relabelled contact score is insufficient.
+3. **Estimate the projected stress residual with its trace contact retained.** Start from (F7.4), the pairwise-mean tensor $Q^m$, and the exact one-parity subtraction $\widehat{\mathcal R}_a^I$. The original raw tensor and residual have explicit probability non-tightness bounds; their specified quadratic and quintic contact sectors nevertheless have vanishing magnetic response. What remains is a signed estimate on the projected residual and a construction of the tensor insertion, preserving the trace coefficient $\beta_c\alpha_{\rm ax}$ and all source derivatives. The qualitative odd-matching error cannot be multiplied by a diverging normalization without further control. Scalar improvements still leave the original residual unchanged pointwise. Neither low conditional degree nor the isolated coefficient relation $\Delta_\sigma=3\beta_c\alpha_{\rm ax}$ supplies the missing Ward theorem.
 
 4. **Pay the remaining signed stress amplitude.** The original-source SF16 route asks for an actual selected-source stress quantity $\mathcal L_{a,R,K(a)}$ satisfying $\limsup_{a\to0}\mathcal L_{a,R,K(a)}\le C R^\kappa$, with $\kappa<2\Delta$, for every sufficiently large fixed radius. Preserve $\lim_{R\to\infty}\limsup_{a\to0}$, all source derivatives, the full recentered profile, and uniform-family quantifiers where required. This batch supplies no such bound.
 
@@ -1135,6 +1291,6 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 6. **Keep improvement contacts and flux linked.** The actual-grid scalar improvement in (F5.4) retains the same linked-contact rule as (S9)--(S11). If it is used in a stress construction, preserve that complete identity. The translation residual is invariant under those exact staggered improvements. For a bulk trace with noncompact Laplacian, retain the complete compact-cutoff identity until the required limit is justified. Cancelling an exterior charge alone cannot establish conformal covariance.
 
-The remaining limit is mathematical: the actual model still lacks the required uniform mixed stress/trace estimates and virial-sector control. The sixth-batch exact obstruction for the particular $U$ covers every finite local dictionary at generic coupling; determining whether the exact critical parameter lies in its countable algebraic exceptional set remains open. There is still no residual lower bound uniform over growing supports. The quantitative boundary replacement (FC11), qualitative quasilocal matching, fixed-contact Gaussian limit (F5.9), and moderate finite action transport (F6.5)--(F6.7) solve different parts of that issue. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate parts of the joint target. None of the finite-dictionary obstructions is a strict negative answer to the original problem.
+The remaining limit is mathematical: the actual model still lacks the required uniform mixed stress/trace estimates and virial-sector control. The sixth-batch exact obstruction for the particular $U$ covers every finite local dictionary at generic coupling; determining whether the exact critical parameter lies in its countable algebraic exceptional set remains open. The seventh batch proves uniform local contact closure at that actual critical coupling, so an approximation obstruction must include a support or coefficient budget. The new cost barrier (F7.11) treats nonzero magnetic amplitude and does not bound $U-\lambda_U\sigma_0$. Strong growing-block replacement (F7.10), qualitative oscillation-norm matching, fixed-contact Gaussian limits, nonlinear moderate action transport (F7.6), and the exactly normalized ordered flow (F7.8) solve different problems with different source domains. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate parts of the joint target. No microscopic non-tightness or finite-dictionary obstruction here is a strict negative answer to the original problem.
 
 On resumption, reread [ENTRY.md](../ENTRY.md) in full, then this status and the relevant working note. Check the current repository for new parallel-unit results before choosing the next estimate. Do not repeat the already completed finite-Hessian, local-score, or finite-Mobius derivations without a concrete new reason.

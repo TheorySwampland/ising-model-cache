@@ -5,6 +5,15 @@ from `main@15b515e7baef229dc48c925aa722bb5cb84227ca`. The complete
 [ENTRY.md](../ENTRY.md) was reread. These are author derivations, without
 an additional independent review or a literature-priority claim.
 
+**Seventh-batch continuation.** The larger action coefficient $a$ is treated
+for fixed one-parity nonlinear contacts in
+[nonlinear contact actions](nonlinear-contact-actions.md), including finite
+scalar translations for even contacts. Growing-block conditional predictors
+have separate strong and nonlinear-source budgets in
+[growing contact replacement](growing-contact-replacement.md). Neither
+extension is inferred merely by evaluating this fixed-source Gaussian
+theorem at a diverging source parameter.
+
 ## 1. Inherited result and the extension made here
 
 The frozen [dynamic-locality note][dynamic], read in full, already proves

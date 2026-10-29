@@ -6,6 +6,14 @@ inherited fixed-local projection and odd oscillation comparison;
 neither underlying theorem is reproved. No independent review or
 literature-priority claim is made.
 
+**Seventh-batch continuation.** [Growing contact replacement](growing-contact-replacement.md)
+gives a separate susceptibility-budget comparison for conditional boundary
+predictors whose supports grow. The spin predictor tends uniformly to zero
+as its block grows, while its fixed-record magnetic amplitude remains one.
+It is therefore not precompact in the summed-oscillation norm used here.
+The broader strong replacement and narrower nonlinear-source windows do
+not assert a uniform rate for arbitrary bounded oscillation-norm families.
+
 ## 1. Result and the normalization kept fixed
 
 Let $\mu$ be the specified critical free nearest-neighbor Ising state

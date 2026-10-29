@@ -2,6 +2,14 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Sixth exploration batch at main c2dee357a8aec69ab20467a588e44bd14622b964. The session-9 ENTRY.md was reread in full. This is an author derivation and source adoption, without an additional independent review.
 
+**Seventh-batch continuation.** [Stress contact projection](stress-contact-projection.md)
+replaces the actual tensor's pairs by products of conditional means, with a
+specified finite trace contact. It also extracts the original residual's
+degree-five conditional contact: its variance is of order $a^{-5}$ while
+its magnetic response is $O(a^{41/6})$. Subtracting it gives the projected
+Ward interface SP33. The remaining signed residual is still unestimated;
+the exact scalar-improvement invariance below remains unchanged.
+
 ## 1. Advance over the inherited translation score
 
 The proposed local heat-bath translation score is already present in the frozen Ward bridge. Its finite-range divergence obstruction is also already proved there. The inherited characteristic-Ward supplement further controls its characteristic-source action with an $O(a)$ error along an existing spin tangent. None of those identities is claimed as new here.

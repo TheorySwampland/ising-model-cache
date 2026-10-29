@@ -18,6 +18,15 @@ The new ingredient is a uniform geometric calculation on $\mathbb Z^2\times C_L$
 
 Here the two $\mathfrak L$ are stabilized formal plus-boundary Ising functionals, as constructed in the preceding note. There is no convergence assumption on the series. The proof below handles the partition normalization through cumulants, rather than enumerating larger and larger minus configurations. The existing $L=5$ coefficient certificate is not rerun.
 
+**Seventh-batch continuation.** [Growing contact replacement](growing-contact-replacement.md)
+shows that every centered local record, including $U-\lambda\sigma_0$,
+is uniformly approximable by finite contact sums at the actual critical
+coupling. Thus this exact nonmembership result does not imply an
+unrestricted uniform approximation gap. The new quantitative coefficient
+barrier applies to the spin channel and other nonzero magnetic amplitudes;
+it does not resolve the exact critical exception or the zero-amplitude
+combination $U-\lambda_U\sigma_0$.
+
 ## 1. The observable and the enlarged exact dictionary
 
 Write

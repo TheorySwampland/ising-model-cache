@@ -31,6 +31,15 @@ The two increments are separate but useful together:
 
    rather than a Poisson coefficient norm or the number of sites in the block. At variance normalization this is at most $C\chi(Cr)/\chi(R)\le Cr^2/R$.
 
+**Seventh-batch continuation.** [Growing contact replacement](growing-contact-replacement.md)
+upgrades the static predictor comparison to a strong second-moment bound
+$C b_R^2R^3\chi(Cr)$. It pays $r=o(R^{2/3})$ for distribution-valued
+replacement and one entire-source insertion, with a distinct full nonlinear
+window $r\le C\chi(R)^{1/3}$. It also gives uniform finite-contact closure
+at the actual critical coupling and a quantitative coefficient-cost barrier
+for nonzero magnetic amplitude. The historical finite quotient and its
+scope below are retained.
+
 ## 1. Inherited tools and the fixed dictionary
 
 Write

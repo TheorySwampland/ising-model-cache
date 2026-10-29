@@ -2,6 +2,13 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Session 9 working derivation.
 
+**Seventh-batch continuation.** [Stress contact projection](stress-contact-projection.md)
+applies conditional-chaos analysis to the different, actual symmetric
+tensor array and its specified translation residual. It gives a general
+tensor non-tightness bound, an explicit trace-contact projection, and a
+quintic residual contact with vanishing magnetic response. The scalar
+Hessian calculation below remains the earlier distinct observable.
+
 ## Status and relation to inherited work
 
 The statements below are finite-model identities and estimates proved here. They apply to the prescribed critical free Ising state by finite-volume exhaustion, but do not construct a continuum stress tensor. The new point is an explicit scalar contact in the **diagonal Hessian trace** of a nearest-neighbor anisotropy probe, a local score dual to that contact, and an extensive obstruction to removing it with nearest-neighbor coupling Hessians. The obstruction also survives smooth, two-sided ferromagnetic pair extensions through the nearest-neighbor base model.

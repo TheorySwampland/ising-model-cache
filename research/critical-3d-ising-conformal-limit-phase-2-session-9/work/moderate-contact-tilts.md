@@ -6,6 +6,15 @@ from main at `c2dee357a8aec69ab20467a588e44bd14622b964`. The complete
 the previously recorded moment bounds; no independent review or
 literature-priority claim is made.
 
+**Seventh-batch continuation.** [Nonlinear contact actions](nonlinear-contact-actions.md)
+extends this calculation to fixed overlapping contacts of one spin-flip
+parity. Even contacts can translate $a^2$ scalar fields by finite constants;
+the cubic pressure and mixed-parity magnetic action are explicit.
+[Ordered contact flows](ordered-contact-flows.md) instead retains the exact
+conditional normalizer at every update, allowing alternating lattice
+parities and a logarithmic update window under M0 alone. These two finite
+changes of law have different retained actions and source translations.
+
 ## 1. Result and the scale being tested
 
 A contact that disappears as a linear observable need not disappear

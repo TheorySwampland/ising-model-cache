@@ -23,6 +23,15 @@ The first nonzero scaled-thermal contact is computed exactly and is of
 order $a$. The normalized even-field subtraction vanishes, while the
 signed long-distance component remains unidentified.
 
+**Seventh-batch continuation.** [Growing contact replacement](growing-contact-replacement.md)
+pays strong boundary replacement of any fixed $a^2$ even record for
+$r=o(R^{1/2})$, with complete nonlinear experiments for $r\le CR^{1/3}$
+inside the existing Laplace neighborhood. That growing-block argument uses
+a $G$ envelope, without claiming a projected $G^2$ bound. Separately,
+[nonlinear contact actions](nonlinear-contact-actions.md) shows why even
+scalar centerings can acquire finite shifts under an actual contact tilt.
+Neither result selects the signed thermal coefficient.
+
 ## 1. Outcome and exact scope
 
 The remaining scalar core has an actual-model estimate. Every fixed
