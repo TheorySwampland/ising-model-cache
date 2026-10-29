@@ -9,6 +9,8 @@ macroscopic fourth-defect lower bound.
 
 ## 1. Results and scope
 
+**Third-batch continuation.** [boundary-observable-transfer.md](boundary-observable-transfer.md) extends the relative source and fourth-defect bounds to arbitrary finite free graphs of bounded degree whose present edge couplings lie in a fixed interval \(0<j\le J_e\le B\). FK insertion tolerance replaces translation invariance, and the note includes mixed covariance and fourth-cumulant estimates. The translation-invariant results below, which allow \(\beta=0\), retain their original scope.
+
 Fix \(B<\infty\), \(0\le\beta\le B\), and the zero-field double-well model
 
 \[

@@ -9,6 +9,8 @@ interaction terms. It does not take a critical infinite-volume limit.
 
 ## 1. Finite-graph pair-response theorem
 
+**Third-batch continuation.** The pair-response theorem below is retained as an input. [critical-boundary-comparison.md](critical-boundary-comparison.md), BC38a–BC42, combines it with an exact FK comparison to remove the logarithm and the extensive action-remainder cost from positive normalized critical block moments: their error is \(O_k(\chi_0/g)\), and \(R^2/g\to0\) suffices in free cubes. [spatial-response.md](spatial-response.md) gives a spatial matrix refinement and an infinite-volume theorem for finite softened regions in the critical Ising background. Neither result identifies a polynomial hardening window for the homogeneous infinite-volume critical soft state.
+
 Let $V$ be finite. For a symmetric matrix $K$ with zero diagonal and
 nonnegative entries, use the zero-field Ising measure
 

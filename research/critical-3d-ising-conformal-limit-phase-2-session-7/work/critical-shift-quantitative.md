@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles). Status: author exploration with complete
 
 ## 1. Results and conventions
 
+**Third-batch continuation.** [critical-boundary-comparison.md](critical-boundary-comparison.md), BC4 and BC35, now proves the stronger two-sided rate \(\lvert\beta_c(g)-\beta_I\rvert=O(g^{-1})\) by comparison uniform over every FK edge record. Its method uses bounded-degree radial prefactors and fixed-order physical-moment factors. The explicit Gaussian/Wells bounds and the all-order Bernoulli-Wells obstruction below remain valid; that obstruction does not rule out the new FK comparison.
+
 On a finite free graph of maximum degree at most \(D\), use the positive log weight
 
 \[

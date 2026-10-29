@@ -18,6 +18,8 @@ their original scope below are retained.
 
 ## 1. Result and scope
 
+**Third-batch continuation.** [infinite-volume-diagonal.md](infinite-volume-diagonal.md) uses the actual infinite-volume local convergence below to construct one nonconstructive hardening band for all real meshes, all Schwartz sources, and every fixed mixed moment. Along any faster band, the two full critical fields admit a superalgebraically small coupling in a fixed weighted negative Sobolev norm. No rate for the growing-region local total-variation modulus, or overlap with a proved soft infrared construction, is supplied.
+
 For the exact double-well family in `input/direction.md`, radial concentration
 can be made uniform in graph volume without any assumption about correlation
 decay. In particular, for every fixed $p>0$,
