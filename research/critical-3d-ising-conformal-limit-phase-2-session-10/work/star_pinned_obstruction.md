@@ -44,6 +44,17 @@ GHS after pinning a **neighbor** plus is violated. Thus adding the full
 family of pin choices is an actionable next calculation, not an assumption
 that can be declared redundant. Section 7 records the exact violation.
 
+**Second-batch continuation.**
+[bootstrap-field-cuts.md](bootstrap-field-cuts.md) proves a positive
+bound over the entire stated strengthened family, using central DLR,
+one supported reflection row, plaquette deletion, and a field-removal
+tangent. At the construction slice `r=3/10`, both distinct triple
+types are at least `1/846000` throughout the same `t` interval.
+The slice is not an asserted enclosure of the actual critical
+nearest-neighbor correlation. This later result strengthens the
+finite constraint list; it does not invalidate the exact witness for
+the earlier, explicitly limited list below.
+
 The companion [distinct-pin budget note](distinct_pin_budget.md) proves
 that repeated source indices contribute at most
 `2 ||w||_infinity^2 v + 6 ||w||_infinity v^(3/2)` to CN2. At bounded

@@ -1,0 +1,149 @@
+{
+  "status": "exact identities and interval certificates passed",
+  "scope": "conditional lower bounds on stated finite feasible slices; not exact minima",
+  "geometry": {
+    "triple_counts": {
+      "A": 12,
+      "B": 8
+    },
+    "pair_counts": {
+      "opposite": 3,
+      "perpendicular": 12
+    },
+    "RP_expansion": {
+      "q_perpendicular": 2,
+      "q_opposite": -2
+    },
+    "maximum_nonzero_translation_overlap": 2
+  },
+  "fixed_r_certificate": {
+    "t_interval": [
+      "1/5",
+      "1/4"
+    ],
+    "split": "43/200",
+    "r_interval": [
+      "3/10",
+      "3/10"
+    ],
+    "delta": "1/600",
+    "alpha_lower": "20/47",
+    "response_lower": "1/846000",
+    "outward_scalar_slack_low_cell": "391/1290000",
+    "outward_scalar_slack_high_cell": "112793189/192410256120",
+    "dual_weight_shifted_tangent": "1",
+    "dual_weight_DLR_and_RP_each": "1/3525",
+    "dual_weight_plaquette": "1/705",
+    "cells": [
+      {
+        "t_interval": [
+          "1/5",
+          "43/200"
+        ],
+        "r_interval": [
+          "3/10",
+          "3/10"
+        ],
+        "covariance_floors": {
+          "central_DLR_plus_RP": "847/430000",
+          "plaquette_deletion": "-317/31300"
+        },
+        "selected_row": "central_DLR_plus_RP",
+        "delta": "847/430000",
+        "alpha_lower": "20/47",
+        "response_lower": "717409/434515000000"
+      },
+      {
+        "t_interval": [
+          "43/200",
+          "1/4"
+        ],
+        "r_interval": [
+          "3/10",
+          "3/10"
+        ],
+        "covariance_floors": {
+          "central_DLR_plus_RP": "-7/200",
+          "plaquette_deletion": "361230791/160341880100"
+        },
+        "selected_row": "plaquette_deletion",
+        "delta": "361230791/160341880100",
+        "alpha_lower": "860/1871",
+        "response_lower": "5610970427758884283/2405125456984959695735500"
+      }
+    ]
+  },
+  "r_window_certificate": {
+    "t_interval": [
+      "1/5",
+      "1/4"
+    ],
+    "split": "43/200",
+    "r_interval": [
+      "299/1000",
+      "301/1000"
+    ],
+    "delta": "1/3000",
+    "alpha_lower": "2000/4701",
+    "response_lower": "1/21154500",
+    "outward_scalar_slack_low_cell": "1003/16125000",
+    "outward_scalar_slack_high_cell": "6342540830797/4810256403000000",
+    "dual_weight_shifted_tangent": "1",
+    "dual_weight_DLR_and_RP_each": "4/70515",
+    "dual_weight_plaquette": "4/14103",
+    "cells": [
+      {
+        "t_interval": [
+          "1/5",
+          "43/200"
+        ],
+        "r_interval": [
+          "299/1000",
+          "301/1000"
+        ],
+        "covariance_floors": {
+          "central_DLR_plus_RP": "1063/2687500",
+          "plaquette_deletion": "-3358113/313000000"
+        },
+        "selected_row": "central_DLR_plus_RP",
+        "delta": "1063/2687500",
+        "alpha_lower": "2000/4701",
+        "response_lower": "1129969/16976853515625"
+      },
+      {
+        "t_interval": [
+          "43/200",
+          "1/4"
+        ],
+        "r_interval": [
+          "299/1000",
+          "301/1000"
+        ],
+        "covariance_floors": {
+          "central_DLR_plus_RP": "-36451/1000000",
+          "plaquette_deletion": "2648653210599/1603418801000000"
+        },
+        "selected_row": "plaquette_deletion",
+        "delta": "2648653210599/1603418801000000",
+        "alpha_lower": "86000/187143",
+        "response_lower": "9141231657294084781071771/7289933974645487137635500000000"
+      }
+    ]
+  },
+  "auxiliary_ferromagnet_nonempty_subrectangle": {
+    "t_interval": [
+      "1/5",
+      "21/100"
+    ],
+    "r_interval": [
+      "299/1000",
+      "301/1000"
+    ],
+    "slacks": {
+      "target_r_above_free_star": "89/1000",
+      "locked_leaf_r_above_target": "426307/793000",
+      "edge_deletion_floor": "8032049819/100194481000",
+      "perpendicular_deletion_floor": "9774632160179/1052042050500000"
+    }
+  }
+}

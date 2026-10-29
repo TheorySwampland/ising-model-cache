@@ -267,6 +267,17 @@ linearizations, a polynomial/replica lift with its assumptions recorded,
 or an appropriate nonlinear certificate. The analytic estimate (FP4)
 does not depend on a floating-point optimizer.
 
+**Second-batch implementation.**
+[bootstrap-field-cuts.md](bootstrap-field-cuts.md) now gives explicit
+affine tangent rows and rational dual certificates for the selected
+symmetric seven-site parameter slices. The general polynomial is
+handled by [replica-bootstrap-lift.md](replica-bootstrap-lift.md): its
+degree-four terms cancel, and a three-copy lift is linear in joint
+replica probabilities. Complete mixed DLR and probability positivity
+specify the outer hierarchy; finite replica independence is not
+assumed. These constructions pay the finite encoding issue above,
+while leaving the scale-propagation obligation in Section 5 intact.
+
 ## 5. Scope for the scaling problem
 
 The distinction between a strictly positive local response and a

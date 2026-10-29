@@ -580,6 +580,17 @@ small response error. That approximation question remains open. The
 all-record log-MGF approximation in BRQ13 alone is not identified here
 with a uniform Hessian or top-eigenvector approximation.
 
+**Second-batch continuation.**
+[response-code-hessian.md](response-code-hessian.md) now decodes the
+conditional Hessian on the represented low Euclidean source space
+directly from the centered second-moment labels. It also pays the
+hard-code posterior's mean-mixing term and constructs a smaller
+covariance-only selector code. The general microscopic-direction gap
+is retained: CH31--CH33 quantify the norm loss and show that the
+represented low space can have zero intersection with a sufficiently
+fine tile complement. Arbitrary full-spin changes of conditional
+kernel still require their own shape certificate.
+
 ## 6. Exact integration depth and a summable scale construction
 
 ### 6.1 No depth penalty inside one cube

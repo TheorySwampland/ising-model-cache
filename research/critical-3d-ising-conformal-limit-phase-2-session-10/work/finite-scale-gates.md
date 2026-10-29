@@ -4,13 +4,24 @@ Date: 2026-10-28 (America/Los_Angeles). Session 10 exploratory derivation.
 Repository baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 The root `AGENTS.md`, session-10 `ENTRY.md`, direction document, and the session-2 scalar-boundary and conditional-nonlinearity notes were read in full. Other units are read-only. This note contains elementary deductions, not an independent audit, a novelty claim, or a solution of the full 3D Ising scaling-limit problem.
 
+**2026-10-29 continuation correction.** The first batch missed the
+later Phase-1 source
+[exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md).
+Its Theorem 1 proves the general full-defect one-leg inequality (FG20),
+including arbitrary odd occurrence lists, and Section 7 passes it to
+the prescribed critical free state. That complete author derivation
+was read during this continuation and is now an inherited input.
+The unsuccessful switching attempt in Section 5 is retained as history,
+not as a current obstruction to the inequality. The new application and
+its scale limitation are in [collective-transport.md](collective-transport.md).
+
 ## 1. Outcome and reason for the finite-scale target choice
 
 Three rigorous deductions constrain the proposed finite-certificate programme.
 
 1. A finite list of strict conditions on local free-state moments cannot by itself imply anomalous-power noncollapse. Such conditions persist to some subcritical inverse temperatures, where that normalization collapses. A valid induction must use exact criticality, a non-open global condition, or additional hypotheses that exclude those subcritical states.
 2. The positive pinned third-cumulant budget carried entirely by neighborhoods of radius `L` is at most twice the full source variance times the largest variance of a source restricted to one such neighborhood. Consequently, all fixed-support translated pinned certificates, and quantitatively many growing-support certificates, account for a vanishing continuum budget. At pressure normalization, using the existing variance and pressure inputs, this includes `L=o(R^(9/10))`.
-3. The complete four-point defect transports exactly and positively through arbitrary components attached by at most two boundary spins. This includes components with cycles. The analogous generic three-terminal problem introduces cubic boundary terms and remains open here.
+3. The complete four-point defect transports exactly and positively through arbitrary components attached by at most two boundary spins. This includes components with cycles. A three-terminal conditional expansion introduces cubic boundary terms, so this particular linear representation does not extend directly. The general one-leg full-defect inequality is available from the Phase-1 source identified above.
 
 These results do not prohibit an open finite-window induction for the standardized plus-boundary mean `u_R`. Bounded `u_R` is compatible with subcritical behavior; exact critical pressure information can be invoked after that bound. They do prohibit treating a finite positive local pinned budget as a self-sustaining continuum non-Gaussian certificate without a new cross-scale mechanism.
 
@@ -315,12 +326,12 @@ Consequently, if `D_u^{abc}>=G_uy D_y^{abc}` and `D_v^{abc}>=G_vy D_y^{abc}`, th
 
 This extends the particular degree-at-most-two vertex computation in the Phase-1 source to whole two-terminal components. It does not prove a new general one-leg comparison. At three terminals the odd boundary expansion contains a cubic term; the above positive linear propagation no longer follows. It also cannot be used when a source `a,b,c` lies inside the eliminated component, because the products then depend on more than its conditional first moment.
 
-## 5. Unsuccessful general one-leg route, preserved for continuation
+## 5. Historical failed route and the inherited resolution
 
-The Phase-1 target is
+The first batch treated the following Phase-1 target as unresolved:
 
 \[
-D_x^{abc}\stackrel{?}{\ge}G_{xy}D_y^{abc}
+D_x^{abc}\ge G_{xy}D_y^{abc}
 \tag{FG20}
 \]
 
@@ -335,7 +346,7 @@ for arbitrary ferromagnetic finite graphs and five distinct sites. Under a plus 
 
 A three-current injection was considered between source tuples `(xa,bc,empty)` and `(ya,bc,xy)`. Switching an `x-y` path between the first and third currents changes the first source pair as needed, but it can destroy the original intersection with the second current. No injection preserving that full defect was constructed. A union-bound attempt has the same issue: the required source-switching admissibility indicators do not disappear when the first current has four sources. It is invalid to replace the resulting restricted current sum by an unrestricted product of partition functions.
 
-Exploratory floating-point finite-graph searches found no counterexample in the sampled models. Those searches do not establish any inequality, parameter interval, or certificate, and are not used above. No further random searches are recommended without a new analytic mechanism. The general one-leg route remains unpaid.
+Exploratory floating-point finite-graph searches found no counterexample in the sampled models. Those searches do not establish any inequality, parameter interval, or certificate, and are not used above. The subsequently read Phase-1 theorem proves (FG20) by a different source-pair-in-target comparison: the component ratio is controlled by GKS, and source-exact switching produces a positive root-multiplicity remainder. It retains the current normalizations that the failed attempt here did not control. We adopt that author derivation at its stated scope; it is not a new theorem of this batch and its checker was not rerun. The remaining issue is a collective scale budget, not the sign of (FG20).
 
 ## 6. Source ledger and scope
 
@@ -345,5 +356,6 @@ Exploratory floating-point finite-graph searches found no counterexample in the 
 - H. Duminil-Copin and V. Tassion, [A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model](https://arxiv.org/abs/1502.03050v3), Theorem 2.1 and Section 2.1--2.2; [author PDF](https://www.ihes.fr/~duminil/publi/sharpness%20perco%20Ising.pdf): finite subcritical susceptibility and the exact finite-size criticality family (FG6). The relevant statements were read from the primary PDF. Their theorem is used only in Section 2.
 - J. L. Lebowitz, [GHS and other inequalities](https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf), *Commun. Math. Phys.* 35 (1974), 87--92, equations (2.2)--(2.5) and the first remark on p.91: the duplicate-spin framework and four-point upper bound. A direct proof of the particular upper inequality used here is included above.
 - Phase-1 [local-dlr-four-point-amputation.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-dlr-four-point-amputation.md), read in full: the degree-two calculation and unresolved one-leg defect, equations (4.3)--(4.4). The present two-terminal statement retains the source-exclusion condition and does not resolve that note's generic cone.
+- Phase-1 [exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md), read in full in the second batch: Theorem 1 and Section 7 resolve the full-defect one-leg inequality in that earlier source. This later result supersedes the first batch's open-status claim, while the earlier failed method remains correctly identified as unsuccessful.
 
 Sections 2--4 contain the derivations of this batch. No scale-uniform boundary-ratio bound, positive continuum pinned budget, anomalous exponent, fixed pure-power amplitude, full-sequence uniqueness, or special conformal covariance is proved.

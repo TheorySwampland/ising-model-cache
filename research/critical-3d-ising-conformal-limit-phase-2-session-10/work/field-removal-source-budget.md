@@ -262,8 +262,13 @@ range macroscopically. Equations (FS11) and (FS14) identify a rigorously
 positive finite-block contribution on the natural volume scale. A further
 propagation theorem must move the field-removal control beyond the fixed
 number of neighbors of each pin, or use another collective observable.
-The general one-leg transport inequality remains a possible route; it is
-not proved by this note.
+The general one-leg full-defect transport inequality is available in
+the later Phase-1 source identified in
+[collective-transport.md](collective-transport.md). That continuation
+uses it to transport the entire source, pays the regression subtraction
+when returning to `K`, and proves a vanishing ceiling for compression
+to growing blocks of single-spin anchors. The present field-removal
+certificate is not by itself the required collective lower bound.
 
 ## 4. Dependency and result ledger
 

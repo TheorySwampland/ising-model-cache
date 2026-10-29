@@ -1,11 +1,174 @@
-# Session 10: certified finite responses and the remaining scale bridge
+# Session 10: finite certificates, response codes, and collective transport
 
-Date: 2026-10-28 (America/Los_Angeles).
-Read baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
+Updated: 2026-10-29 (UTC).
+First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
+First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/ACACIA0047/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
+Second-batch baseline: `b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`;
+source synchronization: `39a4810d2c907ef780a912477bb43278d53adcad`.
+Final scope synchronization: `ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c`.
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
-repository were treated as read-only. This is the first exploration batch
-in this unit.
+repository were treated as read-only. The complete entry was reread on
+continuation. The new files contain author derivations with explicit
+hypotheses; no independent mathematical review is claimed.
+
+## Latest results: second exploration batch
+
+**The original full conformal-limit proposition remains unresolved.**
+This batch advances the finite-certificate interface and identifies a
+concrete loss in raw-spin transport. It does not establish a positive
+macroscopic deficit, fixed pure-power normalization, or a full conformal
+scaling limit.
+
+### A positive affine certificate over an entire finite family
+
+[bootstrap-field-cuts.md](../work/bootstrap-field-cuts.md) strengthens
+the seven-site experiment. Central DLR, one explicitly supported
+diagonal reflection row, and plaquette deletion give
+
+\[
+ q_p-r^2\ge g(t,r):=
+ \max\left\{\frac{r(1+t^2)/t-1}{5},\frac{2t^2}{1+t^4}\right\}-r^2.
+ \tag{B2.1}
+\]
+
+The selected field-removal constraint is the convex square
+`T_A,T_B >= [2t/(1-tr)](q_p-r^2)^2`. A rational parameter split and
+one tangent row give an explicit positive LP dual combination:
+
+\[
+ T_A,T_B\ge1/846000
+ \quad(t\in[1/5,1/4],\ r=3/10).
+ \tag{B2.2}
+\]
+
+The ordered distinct-leaf budget is at least `1/7050`. Uniformly for
+the parameter window `r in [299/1000,301/1000]`, the corresponding
+individual bound is `1/21154500`. These bounds hold for every law in
+the stated strengthened feasible slices, not just the old witness.
+An auxiliary finite ferromagnet proves nonemptiness on a nontrivial
+subrectangle. The slices are not asserted to contain the actual
+critical nearest-neighbor correlation, and the bounds are not claimed
+to be attained minima. A finite tangent mesh has an explicit error
+bound, so future refinement has a defined stopping criterion.
+
+### A genuine linear lift for nonlinear moment targets
+
+[replica-bootstrap-lift.md](../work/replica-bootstrap-lift.md) proves
+that the apparent degree-four terms in the field-removal polynomial
+cancel. Three replicas encode both it and the pinned kernel as linear
+expectations. Complete probability positivity and **mixed** DLR tests
+give a valid LP outer hierarchy. Finite replica independence is not
+assumed: conditional on the entire joint boundary record, the interior
+law is exactly a product of finite Gibbs laws, while the boundary
+records may remain correlated.
+
+For a local pin kernel, the hierarchy width is at most `56 B_N`; for
+the field-removal polynomial it is at most `72 B_N` on the parameter
+interval, where `B_N` is the maximum finite plus-boundary magnetization
+at its four marked sites. At exact criticality this tends to zero for
+fixed marks, using published critical Gibbs uniqueness. No growing-
+support rate is obtained. A denominator floor valid throughout the
+full mixed-DLR relaxation gives an exact linear-fractional LP for
+normalized fourth-deficit and pinned-budget ratios. The sparse
+three-copy rows and their algebraic certificates are saved.
+
+### Response-code Hessians and the cost of the retained source space
+
+[response-code-hessian.md](../work/response-code-hessian.md) extracts
+a conditional low-mode covariance matrix directly from the response
+code's rounded centered second moments. It also controls the covariance
+of the actual hard-code posterior: its extra mixing term is the
+covariance of conditional means within a code fiber, paid by the
+existing mean-rounding radius. This uses total covariance, without
+assigning ferromagnetic inequalities to hard code fibers.
+
+The note separates a small covariance-only code for choosing directions
+from the larger code needed to approximate the actual mixed posterior.
+It also records the precise source-space limitation: curvature recovery
+on the retained piecewise-polynomial space is not recovery of arbitrary
+microscopic discarded Euclidean modes. Finite source changes, selection
+errors, and the distinction between the zero-source chart and a general
+full-spin tilt are stated explicitly.
+
+### Inherited transport, a paid pinned comparison, and an anchor ceiling
+
+The first batch's open-status claim for the general one-leg inequality
+was stale. The later Phase-1
+[exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
+Theorem 1 and Section 7, already proves it, with repeated marks allowed.
+That complete source was read; the result is inherited, not claimed
+as a discovery of this batch. The older failed switching attempt is
+retained and labeled historical in `finite-scale-gates.md`.
+
+[collective-transport.md](../work/collective-transport.md) applies the
+theorem successively to all four legs. For any nonnegative row-
+subprobability kernel `T`, define
+
+\[
+ q_a=\sum_i w_iT_{ia}G_{ia}.
+\]
+
+Then, for `D(w)=-kappa_4(X_w)` and the existing decomposition
+`D=K+R`,
+
+\[
+ D(w)\ge D(q),\qquad v(q)\le v(w),\qquad
+ K(w)\ge K(q)+R(q)-R(w).
+ \tag{B2.3}
+\]
+
+The regression subtraction is explicit. For compact pressure-normalized
+sources, this correlation-weighted map to one raw-spin anchor per side-`L`
+block gives
+`v(q)<=C/L` and consequently `D(q)<=C/L^2`, for `1<=L<=R`.
+Thus this valid four-leg transport cannot preserve a nonzero deficit
+through growing single-spin-anchor blocks. A collective terminal
+observable or an additional interaction contribution is needed.
+The map differs from session 8's concurrent cell-mass-preserving anchor
+source and does not exclude its proved sampling window; the transport
+note records that comparison explicitly.
+
+The concurrent session-3
+[pin-evolution.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
+PE12--13, strengthens the bookkeeping for fixed smooth profiles: its
+regression-to-deficit ratio tends to zero. Combined with the variance
+contraction above, this pays the transported regression uniformly for
+targets in the original source support. Retaining a fixed fraction of
+the complete deficit would therefore retain the same fraction, up to
+relative `o(1)`, in the pinned component. The source theorem is credited;
+the missing input is retention of that complete deficit, not a separate
+unpaid local pin sign.
+
+The transport note also isolates the exact three-terminal correction
+as a cross-correlation of cubic Wick expressions. Its sign is not
+assumed. The expansion in replica note RL7a has moment degree at most
+three, so the same LP architecture can target this six-point quantity
+with an explicit finite-boundary error budget. This connects the
+computational construction to a specific term in the retained response.
+
+### New exact checks and continuation
+
+The two new standard-library checkers passed once. Unchanged first-batch
+checkers and the inherited Phase-1 checker were not rerun.
+
+| File | Exact finite content |
+|---|---|
+| [bootstrap-field-cuts.py](../work/bootstrap-field-cuts.py) / [report](../work/bootstrap-field-cuts.json) | The affine dual identities, parameter-cell slacks, supported reflection and leaf geometries, and feasibility-subrectangle constants |
+| [replica-bootstrap-lift.py](../work/replica-bootstrap-lift.py) / [report](../work/replica-bootstrap-lift.json) | Degree cancellation, sparse symmetrized rows, 512 formal orbit triples for each lifted identity, and occurrence budgets |
+
+Their scope is finite algebra and the specified certificate inputs.
+They do not verify the analytic Ising theorems or a macroscopic limit.
+The next work should couple these certified finite rows and decoded
+low-mode responses to a genuinely collective scale quantity, retaining
+the actual law and paying source-space and regression errors. Merely
+improving a local constant or replacing a growing block by one raw spin
+does not supply that mechanism.
+
+---
+
+The sections below preserve the first-batch record, with the transport
+status corrected during the second batch.
 
 ## 1. Overall status
 
@@ -336,8 +499,12 @@ The exact four-point defect does transport by nonnegative linear
 weights through any source-avoiding component with one or two boundary
 terminals, even if that component has cycles. At three terminals, odd
 cubic boundary terms enter. The general one-leg comparison remains
-unproved; the unsuccessful switching attempt and its missing
-intersection/admissibility condition are preserved in the note.
+outside that elementary conditional-mean argument. **Continuation
+correction:** Phase-1 unit 3.3.3's `exact-singleton-product-transport.md`
+already proves the general comparison. Its theorem is now adopted in
+[collective-transport.md](../work/collective-transport.md); the earlier
+failed switching attempt is preserved as history, not an open sign
+problem.
 
 ## 7. Certificate record and reproduction
 
@@ -363,28 +530,36 @@ The optional [discovery LP](../work/star_pinned_lp.py) requires SciPy;
 its floating-point output is explicitly exploratory and is not an input
 to the exact claims.
 
-## 8. Continuation priorities
+## 8. Continuation priorities (updated after the second batch)
 
-1. **Use the proved response class on an actual retained-law step.**
-   Identify the full-law entropy and the selector information required
-   by the nonlinear response probes of that step. The new bound makes
-   these explicit quantities to estimate. Keeping every original latent
-   spin is allowed; substituting signed DSS Loewner domination is not.
+1. **Connect decoded curvature to the actual retained dynamics.**
+   The deterministic response code now supplies a low-mode Hessian
+   decoder and a paid posterior mean-mixing term. What remains is to
+   control the physical directions and source tilts needed by a scale
+   step, including their source-space norm and approximation error.
+   The piecewise-polynomial low space does not cover arbitrary
+   microscopic discarded modes. Keeping every original latent spin
+   is allowed; signed arbitrary-field Loewner domination is unavailable.
 2. **Choose a scale-propagating quantity before another large solve.**
    A bounded standardized boundary response `u_R`, or a genuinely
    cross-block pin/current quantity, remains more promising than
    optimizing the volume-order certificate `E`. A proposed recursion
    must specify how exact criticality is used and how its errors sum.
-3. **Strengthen finite constraints with the actual field-removal
-   operation and all required pin choices.** Equation (FP14) is an
-   explicit finite polynomial cut. Its products and denominators need
-   certified treatment. Improving the local constant alone cannot
-   overcome (S10.9)--(S10.10).
-4. **For a transport route, isolate the first three-terminal term.**
-   The two-terminal case is paid exactly. Preserve the complete defect
-   and source-exclusion conditions when studying the cubic response.
-   Repeating random finite-graph searches without a new mechanism is
-   not recommended.
+3. **Use the certified affine or replica interface on a chosen target.**
+   The selected symmetric field-removal rows have explicit affine dual
+   certificates; the general polynomial has a three-copy linear lift.
+   A future solve must state which mixed DLR equations and physical
+   parameter bounds are enforced. Extending all six leaf neighborhoods
+   requires the twenty-five-site support and its missing joint variables.
+   The plus-boundary magnetization gives a concrete local hierarchy
+   error certificate, but a growing-source rate remains unpaid.
+   Improving the local constant alone cannot overcome the scale ceilings.
+4. **Use the inherited full-defect transport with a collective target.**
+   The general one-leg inequality is already available from Phase 1.
+   The second batch pays the regression error for a four-leg source
+   transport and proves that growing single-spin-anchor blocks lose
+   the budget. A useful terminal observable must retain collective
+   response rather than repeat the settled sign problem.
 
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may

@@ -1,0 +1,647 @@
+{
+  "status": "PASS",
+  "arithmetic": "integer formal polynomials and fractions.Fraction",
+  "scope": "degree cancellation, three-copy row identities, occurrence budgets only; no LP optimum or analytic Ising theorem checked",
+  "moment_degree_after_cancellation": 3,
+  "field_row": "Phi_F(t) = row_K + t * row_field_t_coefficient",
+  "spin_flip_orbit_convention": "i=+1 representatives; each formal mass represents both globally opposite four-spin configurations",
+  "checks": {
+    "K": {
+      "enumerated_orbit_triples": 512,
+      "formal_mass_variables": 8,
+      "nonzero_homogeneous_polynomial_terms": 40,
+      "difference_terms": 0,
+      "sparse_replica_Walsh_rows": 27,
+      "occurrence_budget": "28"
+    },
+    "D4": {
+      "enumerated_orbit_triples": 512,
+      "formal_mass_variables": 8,
+      "nonzero_homogeneous_polynomial_terms": 120,
+      "difference_terms": 0,
+      "sparse_replica_Walsh_rows": 21,
+      "occurrence_budget": "16"
+    },
+    "field_t_coefficient": {
+      "enumerated_orbit_triples": 512,
+      "formal_mass_variables": 8,
+      "nonzero_homogeneous_polynomial_terms": 40,
+      "difference_terms": 0,
+      "sparse_replica_Walsh_rows": 27,
+      "occurrence_budget": "32"
+    }
+  },
+  "hierarchy_width_coefficients_times_B_N": {
+    "K": "56",
+    "D4": "32",
+    "field_row_at_t_le_1_over_4": "72"
+  },
+  "rows": {
+    "K": [
+      {
+        "copy_monomials": [
+          "1",
+          "1",
+          "iabc"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ia",
+          "bc"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ib",
+          "ac"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ab",
+          "ic"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ic",
+          "ab"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ac",
+          "ib"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "bc",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "iabc",
+          "1"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "1",
+          "bc"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ib",
+          "ic"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ic",
+          "ib"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "bc",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "1",
+          "ac"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "ia",
+          "ic"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "ic",
+          "ia"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "ac",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "1",
+          "ic"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "ic",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "1",
+          "ab"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "ia",
+          "ib"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "ib",
+          "ia"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "ab",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "1",
+          "ib"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "ib",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "bc",
+          "1",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "bc",
+          "ia",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "iabc",
+          "1",
+          "1"
+        ],
+        "coefficient": "-1/3"
+      }
+    ],
+    "D4": [
+      {
+        "copy_monomials": [
+          "1",
+          "1",
+          "iabc"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ia",
+          "bc"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ib",
+          "ac"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ab",
+          "ic"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ic",
+          "ab"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ac",
+          "ib"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "bc",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "iabc",
+          "1"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "1",
+          "bc"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "bc",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "1",
+          "ac"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "ac",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "1",
+          "ic"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "ic",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "1",
+          "ab"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "ab",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "1",
+          "ib"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "ib",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "bc",
+          "1",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "bc",
+          "ia",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "iabc",
+          "1",
+          "1"
+        ],
+        "coefficient": "-1/3"
+      }
+    ],
+    "field_t_coefficient": [
+      {
+        "copy_monomials": [
+          "1",
+          "ia",
+          "iabc"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ab",
+          "ac"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "ac",
+          "ab"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "1",
+          "iabc",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "1",
+          "iabc"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ia",
+          "bc"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ib",
+          "ac"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ab",
+          "ic"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ic",
+          "ab"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "ac",
+          "ib"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "bc",
+          "ia"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ia",
+          "iabc",
+          "1"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "ia",
+          "ac"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ib",
+          "ac",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "1",
+          "ac"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "ia",
+          "ic"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "ic",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ab",
+          "ac",
+          "1"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "ia",
+          "ab"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ic",
+          "ab",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "1",
+          "ab"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "ia",
+          "ib"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "ib",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "ac",
+          "ab",
+          "1"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "bc",
+          "ia",
+          "ia"
+        ],
+        "coefficient": "-1/3"
+      },
+      {
+        "copy_monomials": [
+          "iabc",
+          "1",
+          "ia"
+        ],
+        "coefficient": "1/6"
+      },
+      {
+        "copy_monomials": [
+          "iabc",
+          "ia",
+          "1"
+        ],
+        "coefficient": "1/6"
+      }
+    ]
+  }
+}
