@@ -2,7 +2,7 @@
 
 日期：2026-10-28（America/Los_Angeles）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第二十三批。实际 Gaussian 输出的偶性给出统一二次响应界，森林正时间窗口现覆盖任意有限耦合上界；无源隐藏层的精确信号损失又把该窗口传给任意深度、任意数量的含源三角块网络，且不观察辅助中心。有限总耦合变形也同时保留实际后验预算和原信号。两端块路线另完成内部源与完整内部记录的统一传递，不再要求活动块数量有界。全部新增结论为作者层面探索推导。原临界 cubic 的实际条件谱、全尺度集体信号、固定纯幂场极限与完整共形命题仍未完成。
+**原题仍开放。** 本单元已完成第二十四批。原临界紧支正源现有一族明确的稀疏观察网：间距为 bubble 质量的立方根，用阶数最优的 \(R^3/B_R\) 个原点和一个固定正分配保留稠密盒信号；原 overlap 谱有界、spin 集体模增长且全部单点源因子消失。另一方面，固定方块网络证明最坏输出下的 posterior 谱可以任意放大，任意固定常数的普遍外推均失败。多层隐藏区域的源几何、保留原内部源的 backbone 正时间窗口、局部弱耦合的完整响应和任意图的二次读出界分别推进了可支付范围。全部新增结论为作者层面探索推导。原临界网的完整实际后验响应、全尺度正信号、固定纯幂场极限与完整共形命题仍未完成。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -4201,19 +4201,231 @@ QP 的 Gaussian filtering 与物理接口保留 GA 来源，实际森林条件�
 原临界 cubic 的完整 posterior 谱预算和 \(\operatorname{Var}m/A\) 仍未支付；DP 的总额在 cubic 盒中广延，三角块及两端块几何也不覆盖原模型。既有 SG26–SG29 已控制紧支正源的单点因子并把物理盒信号化为 \(\chi_R^2/(R^3B_R)\)，但该量在所有充分大实尺度的正下界仍开放。固定纯幂幅度、全实格距场收敛、全部 Schwartz 混合矩、完整 OS 和 Möbius/SCT 继续为原题义务。
 
 
+## 第二十四批：原临界最优稀疏网、后验放大与保留原源的响应窗口
+
+第二十三批已发布为 [b12b656a2e39c96ae898f13a3ee988b22b349e07](https://github.com/ACACIA0047/ising-model-cache/commit/b12b656a2e39c96ae898f13a3ee988b22b349e07)。本批从 `89a25c04e947ccdd0e4eee49ca8d233b15c1842e` 接续，完整读取根指南、ENTRY.md 和当前方向。新增原稿为 [overlap-signal-23.md](../work/overlap-signal-23.md)（VG）、[overlap-posterior-23.md](../work/overlap-posterior-23.md)（SQ）、[overlap-block-23.md](../work/overlap-block-23.md)（BO）、[retained-response-23.md](../work/retained-response-23.md)（DO）及 [overlap-quadratic-23.md](../work/overlap-quadratic-23.md)（QG）。root 与三个子智能体共同发展证明，未组织独立复核或数值扫描。
+
+### 原临界紧支源的稀疏网有精确信号阶数
+
+保持题面指定的临界自由态、原正源 \(X_R=b_R\sum_x f(x/R)\sigma_x\) 和原方差。记
+\[
+\chi_R=\sum_{\Lambda_R}G(x),\qquad
+B_R=\sum_{\Lambda_R}G(x)^2,\qquad
+Q_R=\frac{\chi_R^2}{R^3B_R}.
+\]
+在 \(f\) 的一个固定正性物理盒内取整格距为 \(m\) 的原点网 \(I_{R,m}\)。VG16–VG18 用原 MMS 及 SG 紧支源估计证明，对所有充分大实 \(R\) 和 \(1\le m\le c_fR\)，
+\[
+\|G_{I_{R,m}}\|_{\rm op}\asymp_f1+\chi_R/m^3,
+\qquad
+\|K_{I_{R,m}}\|_{\rm op}\asymp_f1+B_R/m^3,
+\]
+\[
+\boxed{\quad
+\mathcal A_{I_{R,m}}(R)
+\asymp_f\frac{\chi_R^2}{R^3(B_R+m^3)}
+=Q_R\frac{B_R}{B_R+m^3}.
+\quad}
+\]
+证明完整保留对角自相关一。下界由每个可见点使用相同分配直接达到；上界合并物理盒能量界与 \(u_i^2\le1\) 的计数界。没有把稀疏协方差和换成不含对角项的积分。
+
+取
+\[
+m_R=\lceil B_R^{1/3}\rceil.
+\]
+已有原临界 bubble 发散及红外上界给 \(m_R\to\infty\)、\(m_R=O(R^{1/3})\)。VG19–VG22 因而给出一个与尺度无关的固定正分配 \(u_i=u_0>0\)，满足
+\[
+\boxed{\quad
+|I_R|\asymp_f R^3/B_R,\qquad
+A_R(u_0)\asymp_f\mathcal A_{I_R}(R)\asymp_f Q_R.
+\quad}
+\]
+这保留的是同一原源的稠密物理盒信号，没有重新选择源或方差归一化。
+
+计数阶数还是必要的。SG 的全空间源因子界给任意有限集合（可任意远离源）
+\[
+\mathcal A_I(R)\le C_f|I|\chi_R^2/R^6.
+\]
+故若 \(\mathcal A_I(R)\ge aQ_R\)，必有 \(|I|\ge c_{f,a}R^3/B_R\)。VG21 并未把任意远处观察的最优容量改称同尺度 \(Q_R\)；它只证明达到这一级信号所必需的观察数。
+
+同一网满足
+\[
+\|K_{I_R}\|_{\rm op}\asymp_f1,
+\qquad
+\|G_{I_R}\|_{\rm op}\asymp_f\chi_R/B_R
+\ge c_fR^{2/3}\longrightarrow\infty,
+\qquad
+\sup_i h_{R,i}\le C_f/R\longrightarrow0.
+\]
+这里使用 SC 已有的 \(B_R\le C\sqrt{\chi_R}\) 与 \(\chi_R\ge cR^{4/3}\)。这是一族原临界、全部单点因子消失而集体模增长的明确实验，不再只依赖结构树上的非消失根因子。其完整 posterior 界和 \(Q_R\) 的全尺度正 floor 仍未支付；在信号坍缩分支，这个网也只保留坍缩的信号。
+
+### 实际观察运输和多层隐藏区域的源几何
+
+VG3–VG4 在任意原有限铁磁图上给出新比较。若原可用集 \(J\) 中的每点都能映到 \(I\) 中一个原关联至少为 \(r\) 的点，则
+\[
+\mathcal A_I\ge r^8\mathcal A_J.
+\]
+证明将 SG 正 cone 优化向量按 \(G_{i,\phi(i)}^2\) 运输；原 GKS 同时支付源线性项和二次能量项，不要求映射纤维大小有界。VG4 另保留源势质量加权版本。
+
+在已支付 \(L=K^{-1}\) 为 Z-matrix 且 \(v=Lh\ge0\) 的森林/cactus 类上，令
+\[
+R_i=K_{iI}K_{II}^{-1}K_{Ii},\qquad
+\pi_i=h_iv_i/\mathcal A_V.
+\]
+精确正线性预测矩阵给
+\[
+\boxed{\quad
+\mathcal A_I\ge\mathcal A_V\sum_i\pi_iR_i,
+\qquad R_i\ge\max_{a\in I}G_{ia}^4.
+\quad}
+\]
+相同覆盖条件的保留因子因此改为 \(r^4\)，也允许未观察点上存在原源。
+
+对森林的任意连通隐藏分量 \(B\)，外部各分支源协方差 \(S_a\) 产生一个精确 \(L\)-调和下函数
+\[
+U_x=C^{-1}\sum_{a\in\partial B}(G_{xa}S_a)^2
+\le(Ph_I)_x.
+\]
+若每个隐藏分量至多有 \(m\) 个实际含源外部分支，且对正势质量点有
+\(g_x^{\rm out,B}\ge\kappa g_x\)，则 VG12 给
+\[
+\boxed{\quad
+\mathcal A_I\ge\frac{\kappa^2}{m}\mathcal A_V,
+\qquad \delta_X\le\frac{m}{\kappa^2}\mathcal A_I.
+\quad}
+\]
+无源隐藏区域取 \(\kappa=1\)，常数不再依赖隐藏深度、体积、内部度数或分量数。完整加权公式允许少量坏区域，不能只凭有界局部度数隐去外部分支数。VG13 把这些源几何条件接到同一原 Gaussian 实验的 QP 窗口；三角延拓仍只观察原可见点。
+
+### 方块网络把最坏输出下的后验放大到任意大
+
+SQ 将上一批单方块的常数一失败扩大为任意固定常数的失败。每条 \(b\)-叉 backbone 边替换成一个同耦合方块，两个相邻点作端点，另外两点保留为原内部点。固定
+\[
+r=\tanh^2J=1/n,\quad n\ge29,\qquad b=(n-3)^2.
+\]
+原 backbone overlap transmission 是
+\[
+k=\frac{r(1+r)^2}{(1+r^2)^2}.
+\]
+选择两个内部 overlap 为正后，该块端点权重为 \((a,1,1,1)\)，其中
+\[
+a=\frac{(1+r)^4+16r^2}{(1-r^2)^2}.
+\]
+用实际端点 overlap 场抵消诱导场后，传递变为
+\[
+\widehat k=\frac{\sqrt a-1}{\sqrt a+1},\qquad
+bk^2<1<b\widehat k^2,
+\]
+严格不等式由 SQ5 的多项式恒等式支付，不是数值扫描。
+
+对每个深度 \(R\)，完整原图的 \(K\) 均满足固定上界
+\[
+\|K\|\le M:=\frac{2b+3}{(1-\sqrt b\,k)^2}+2.
+\]
+这里包括所有原内部点：其 overlap 的两端正回归给精确块对角 residual 分解。故每个原点都取同一个 \(u_i=M^{-1/2}>0\) 是固定 admissible 分配。
+
+内部 pin 可由有限 Gaussian 输出逼近，端点场抵消在 pin 极限中精确成立。每个固定 \(t>0\) 均有真实正概率输出邻域，使
+\[
+\boxed{\quad
+\mathop{\rm ess\,sup}_y
+\|\operatorname{Cov}(D_uq\mid Y(t)=y)\|
+\ge\frac{\Lambda_R(\widehat k)}{2M}\longrightarrow\infty,
+\quad}
+\]
+其中 \(\Lambda_R(s)=1+(b-1)s^2\sum_{\ell=0}^{R-1}(bs^2)^\ell\)。最大度数、原耦合、块大小和分配值全部固定。
+
+同一原叶源还有正信号下界、原 \(G\) 集体模增长。因此原先验谱、原信号和局部块常数同时受控仍不足以支付这种最坏输出预算。坏输出的概率没有声称一致正下界；总协方差仍给 \(E\operatorname{Cov}(D_uq\mid Y)\preceq I\)。SQ 不反驳平均或源加权响应界，也不反驳原临界模型。其单根源因子不消失。
+
+### 原内部源保留，观察仅在 backbone 时取得正时间窗口
+
+BO 使用 SD9–SD15 已有的原条件投影与完整 backbone 偶方差收缩；这项收缩未重新登记为新定理。对任意两端块森林，保持原内部源 \(X\)，令 \(Z=E[X\mid\sigma_U]\) 为其正线性骨架投影，\(C_X=EX^2\)、\(C_Z=EZ^2\)。观察只在 \(U\) 上，源和方差分母仍为原 \(X,C_X\)。
+
+若骨架有效耦合上界为 \(J_{\rm eff,*}\)，SD 与 FC 反向最优信号给
+\[
+\operatorname{Var}(E[X^2\mid q_U]/C_X)
+\le(e^{2J_{\rm eff,*}}-1)\mathcal A_{X,U},
+\qquad
+\mathcal A_{X,U}=(C_Z/C_X)^2\mathcal A_{Z,U}.
+\]
+由于真实 \(q_U\) 边缘本身是森林，只给它加 Gaussian 场仍满足 FC。QP 因而得到
+\[
+\boxed{\quad
+\Delta_{X,t}^{\mathrm G}\ge\tfrac14t\mathcal A_{X,U},
+\quad
+0<t\le[1+4(e^2-e)(e^{2J_{\rm eff,*}}-1)]^{-1}.
+\quad}
+\]
+块数、深度、内部大小和含源块数量不进入时间常数；相对信号结论也不需要 BI 的端点关联或源回归系数 floor。任意长环且原边耦合不超过 \(J_*\) 时，端点 incident 代价直接给 \(J_{\rm eff,*}\le2J_*\)。
+
+正信号另有明确保留条件。若每块的内部源 \(X_e\) 满足
+\(E[E(X_e\mid\sigma_u,\sigma_v)^2]\ge\rho_0EX_e^2\)，条件独立与正源交叉项给
+\(C_Z/C_X\ge\rho_0\)，故 \(\mathcal A_{X,U}\ge\rho_0^2\mathcal A_{Z,U}\)。例如每个原源点与某个端点的原关联至少为 \(g_0\)，可取 \(\rho_0=g_0^2/2\)。该保留比例未由单独耦合上界推出，长隐藏源可以使其消失。BO 不声称完整内部观察继承此窗口，也未证明一般 \(\delta_X\le C\mathcal A_{X,U}\)。
+
+BO19–BO20 还给出每块内部均含源的增长族：固定一个端点关联为 \(g>0\)、源捕获比例为 \(\rho_0>0\) 的块，在固定 \(bg^2>1\) 的 \(b\)-叉树上重复。正的分层骨架源使 \(A_Z\ge D^{-2}\)，\(D=(b-1)g^2/(bg^2-1)\)，从而 \(\Delta_{X_R,t}^{\mathrm G}\ge t\rho_0^2/(4D^2)\) 对全部深度成立。根单点分配仅用于给完整最优分配取下界；实际通道仍使用骨架最优分配。该族保留增长 \(G\) 模与无界含源块数，但单根源因子不消失。BO21 的长路径中点单源则精确给 \(A_{X,U}\to0\)、\(\delta_X=1\)，保留方差条件不能省略。
+
+### 局部弱耦合支付任意多环的完整响应
+
+DO 给出另一项真实正时间定理，只需局部 doubled-coupling 条件
+\[
+\rho=\max_i\sum_j\tanh(2J_{ij})<1.
+\]
+把每个 \((\sigma_i,\tau_i)\) 作为四态 site，显式条件耦合和 Doob 方差估计对任意垂直 overlap 场一致成立。取 \(u_i=1-\rho\)，便有完整原记录的实际 posterior
+\(\operatorname{Cov}_h(D_uq)\preceq I\)。
+
+同时对真实相域源矩 \(M=C(D_+)+C(D_-)\)，令
+\(a=(I-T)^{-1}w\)、\(T_{ij}=\tanh(2J_{ij})\)、\(c=\max_e2J_e/\tanh(2J_e)\)。源插边 Lebowitz 界给
+\[
+\operatorname{osc}_iM\le2c\,a_i(a_i-w_i),
+\qquad
+\operatorname{Var}(M/C)\le B_\rho A,
+\quad B_\rho=\frac{c^2\rho^2}{(1-\rho)^8}.
+\]
+QP 遂给 \(t\le[1+4(e^2-e)B_\rho]^{-1}\) 内的原 \(\Delta_t^{\mathrm G}\ge tA/4\)。该局部预算允许额外边总耦合随体积增长，改善了 DP 对有限总额的要求。
+
+DO17–DO18 同时证明其局限：原 \(\|G\|\le(1-\rho)^{-1}\)，弥散源的 \(A\) 随 participation ratio 消失。它是可支付的次要模型类，未覆盖需要增长集体模的原临界网。稀疏观察不自动让其真实隐藏自旋反馈满足这个局部条件。
+
+### 任意原图的二次 Gram 与有限时间二次读出
+
+QG 对任何原 admissible 分配证明
+\[
+\left\|\operatorname{Cov}\bigl(
+[u_i u_j(q_iq_j-K_{ij})]_{(i,j)\in I^2}\bigr)\right\|\le8.
+\]
+关键四圈核是
+\(u_i u_j u_k u_lG_{ij}G_{kl}G_{ik}G_{jl}\)。在 \(UKU\preceq I\) 下选择正 Perron 权，再用 weighted Schur 直接将其范数控制为一；原 GKS/Lebowitz 把完整 quadratic Gram 分成四项。没有把逐项比较当作 signed Loewner 序。
+
+对任意偶 observable，初始曲率因此不超过其方差的八倍。**原源更强的 \(V_m''(0)\le4A\) 已在冻结 GA18 证明，本批不重复计为新增。** QG13–QG18 的新增正时间内容是：令 \(V_m^{(2)}(t)\) 为在真实输出 law 下对所有中心化二次多项式作最佳线性投影的解释方差，则
+\[
+\boxed{\quad V_m^{(2)}(t)\le2t^2A,\qquad t\ge0.\quad}
+\]
+独立 Gaussian 二次噪声给系数 Gram 至少 \(2I\)，原 GA18 支付 source cross covariance。这不是对二次统计量所生成 sigma-field 的条件期望界，更不是完整 posterior 上界。
+
+准确的剩余量是
+\[
+\operatorname{Var}(m_Y)
+=V_m^{(2)}(t)+E[(m_Y-1-p_{2,t})^2].
+\]
+后项在每个固定有限实验只是 \(o(t^2)\)，尚无源相对、尺寸一致的控制。这个分解可用于 VG 的固定正分配临界网，但不能把较小的二次读出代入物理差所需的完整偶项上界。
+
+### 来源、并行接续与完成边界
+
+VG 继承 SG/SC 的原紧支源、MMS 和已付临界输入，新增采样谱、最优计数和源加权隐藏几何。SQ 继承 DP 的单方块精确权重，新增固定参数的全深度放大、完整先验谱和同一原源信号。BO 继承 SD 的投影/残余收缩并与 FC、QP 接合；DO 自行支付四态条件影响和相域源方差；QG 保留冻结 GA18 的初始估计归属。
+
+只读查看 session-6 在起始提交中的 replica-joint-decoupling.md 的相关原稿：其空间四圈 trace 与完整自旋配置上的四副本 operator 分别处理条件 covariance 集中及磁场/overlap 解耦，和 QG 的有权空间 pair Gram 是不同对象，未借作本批 posterior 输入。研究中远端 main 前进至 `5246e077dba8354740739c7d0d27eec7e71ed3ac`，新增 session-3、2、7、10、9、8 的自然批次，本单元既有路径未变；发布在最新远端树上保留并行内容。适合跨 unit 合并沟通的主要增量是原临界最优观察网和普遍最坏输出障碍，证明来源仍为本批原稿。
+
+本批把原临界后续对象具体化为同一原紧支源、固定正分配、间距 \(B_R^{1/3}\) 和 \(R^3/B_R\) 个观察点的真实 Gaussian 实验。其平均或源加权 posterior 响应、完整偶方差与信号的联合控制，以及所有充分大实尺度的 \(Q_R\) 正下界仍开放。原模型、固定纯幂振幅、全实格距场收敛、全部 Schwartz 混合矩、完整 OS 和 Möbius/SCT 的量词均未改变。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第二十三批后的主攻顺序（方向 1）：
+第二十四批后的主攻顺序（方向 1）：
 
-* **把实际 Gaussian 偶性机制推进到原多点连接。** QP 已支付中心对称输出的二次响应转换，不再重开已经完成的森林二次证明。下一项是一般原 overlap 的已付 posterior 谱常数、可用的偶函数输出谱隙，或带原源权重的例外输出预算。DP 四边形表明先验 admissible 不自动给常数一后验界；不能把这项失败升级为平均响应否定。
-* **同时支付原紧支源的完整偶方差和信号。** 同一实验仍需 \(\operatorname{Var}m\le BA_R\) 与全尺度 \(A_R\) 正 floor。SG 已把物理盒优化量刻画为 \(\chi_R^2/(R^3B_R)\)，单点因子也已有 \(O(R^{-1})\) 界；正的结构族根源因子不能代替原临界集体机制。QP 的任意有限 \(B\) 时间窗口不等于 \(B_R\) 随尺度可发散而仍有统一时间。
-* **扩展源分叉与可见容量比较。** VS 给出独立隐藏层的精确 Schur 损失和原源支付，源分叉骨架保留可无损取得反向比较。下一项是多层隐藏结构的可累加损失、四边形以上块的合法延拓或原 source-dependent 容量比较。固定度数多隐藏层的解析族已经排除仅靠局部度数的统一结论。
-* **推进含源多端块的完整记录。** BI 已同时保留内部源与内部 overlap，常数独立于活动两端块数量。下一项是替代会衰减的源到端点与端点关联下界，或处理三端以上的真实连接。BI 的四标记搬移比较与 BT 的路径 Gram 分开支付，不得以逐点物理核比较代替后者。三角块的 QP/VS 定理已覆盖其所有原源，不必重算有限块拼接常数。
-* **消去广延扰动损失并保持原题量词。** DP 在每个固定有限总额 \(S\) 下给正时间差，但 cubic 的省略边总额增长。更局部的真实密度、源加权扰动或后验几何可能替代该总额；换测度、丢分母或删除完整记录均未支付。固定纯幂振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 与 Möbius/SCT 继续分立开放。
+* **控制已经明确的原临界稀疏网实验。** 使用 VG19 的 \(m_R=\lceil B_R^{1/3}\rceil\)、固定 \(u_0>0\)、同一紧支源和原方差。这个网已同时保留阶数最优的原信号、增长的 spin 集体模和消失的所有单点因子；下一项是其真实输出下的完整偶响应。先验 \(K\) 有界、网距增长和局部相互独立近似都不能替代该估计。
+* **从最坏输出转向已支付的平均或源加权控制。** SQ 已排除只凭局部块大小、固定度数、原分配和有界先验谱取得任意固定 all-output 常数；不要重新尝试常数稍大的同一外推。可以寻找实际偶函数谱隙、源加权坏输出代价或直接积分的 Hessian 平方预算。总协方差的无权平均不足以控制与输出相关的源向量场。此障碍不是原临界平均响应的否定。
+* **支付二次读出之外的实际非线性余项。** QG 已在任意图支付全部 quadratic Gram 和 \(V_m^{(2)}(t)\le2t^2A\)；原源初始曲率原本已有。需要源相对、尺寸一致地控制 QG19 的正交余项，或另付完整 \(\operatorname{Var}m/A\) 与 QP 输出条件。固定尺寸的 Taylor 小量不提供统一时间。
+* **保留信号并选择有用的实际记录。** VG 的加权覆盖和多层隐藏区域已支付原源容量损失，BO 已在两端块网络中保留原内部源而只观察 backbone；下一项是一般多端连接的真实记录与源损失。不能隐去外部源比例、潜势坏区域质量或投影方差比例；也不能把 BO 的较粗记录窗口称为完整内部记录窗口。
+* **原集体信号与原题量词继续单独支付。** VG 最优网仍只有 \(A_R\asymp Q_R\)，全尺度正 floor 尚未获得；SC 的坍缩分支不能由加密/远移点记录自动绕过。DO 去掉了有界总耦合要求，却只覆盖原 \(G\) 有界的局部高温类。继续寻找原临界空间结构的预算，同时保留固定纯幂振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 与 Möbius/SCT 的分立义务。
 
 第十三批的跨路线接续记录（保留，非本方向首要任务）：
 
@@ -4297,6 +4509,8 @@ QP 的 Gaussian filtering 与物理接口保留 GA 来源，实际森林条件�
 
 第二十三批将新突破与边界一起固定。QP 二次界要求真实后验谱预算，不能只检查先验分配；它也未自动传给独立揭示。森林的 Gaussian 弱耦合限制已经移除，但一般环图的常数一条件谱外推被原四边形排除。三角块延拓与独立隐藏层给出同一原实验的正时间差，多层隐藏分叉则可在固定度数下使源叶信号消失。DP 的有限总额常数和 BI 的源几何下界均不能在 critical cubic 中隐去。原紧支源的单点界已有 SG 独立证明，未解决的是集体容量的全部尺度正下界，不应把较早方向文档中的单点待办重新记为开放。
 
-接续时先完整重读 ENTRY.md，再读本状态第二十三批及 retained-response-22.md（QP）、overlap-signal-22.md（VS）、overlap-perturbation-22.md（DP）、overlap-block-22.md（BI）。按需要返回 FC、UM/LD/BC、SG/CM/FT、ST/BT/SD、GA/ER 及冻结 Phase 1 原稿。先使用已支付的偶性二次转换，再处理真正未闭合的原 posterior 谱、完整源方差与集体信号；不重复未变化的检查，继续保留并行 unit 的自然批次。
+第二十四批进一步区分先验、最坏输出和实际响应。固定方块网络的后验谱可任意大，但没有证明其坏输出携带足够概率或源权重来破坏平均二次界。原临界稀疏网的固定分配和最优观察数也未支付其完整后验。QG 的任意图二次读出只是完整预测器的一个正交部分；GA18 的源初始曲率不计作新结果。BO 的原内部源相对响应不需要回归 floor，正信号则仍需保留方差比例；DO 的完整响应允许广延环，却明确不包含原增长集体模。多层隐藏区域已可按真实外部源分支支付，单独有界局部度数仍不够。所有这些范围均保留在新稿内。
+
+接续时先完整重读 ENTRY.md，再读本状态第二十四批及 overlap-signal-23.md（VG）、overlap-posterior-23.md（SQ）、overlap-block-23.md（BO）、retained-response-23.md（DO）、overlap-quadratic-23.md（QG）。按需要返回 QP/VS/DP/BI、FC、SG/SC/CM/FT、ST/BT/SD、GA/ER 及冻结 Phase 1 原稿。优先处理 VG 的原临界真实观察实验与 QG19 的完整非线性余项，不重复已支付的森林窗口、初始系数或未变化的检查；继续保留并行 unit 的自然批次。
 
 
