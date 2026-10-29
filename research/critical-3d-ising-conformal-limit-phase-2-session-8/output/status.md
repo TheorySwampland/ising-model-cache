@@ -1,15 +1,335 @@
-# Direction 8 status: actual quartic current limits and fixed scalar matching
+# Direction 8 status: quantitative odd projection and compact actual quartic laws
 
-Updated: 2026-10-29 (UTC), twelfth exploration batch.
+Updated: 2026-10-29, America/Los_Angeles, thirteenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-b9a2b376ce246b89cb4991a86884643f8e1ee4e7.
+40a552f42f1e9cab3f39244c310d57bcc18f3796.
 
 ## Current verdict
 
 **The prescribed original-Ising non-Gaussian conformal limit,
 full real-mesh convergence, fixed pure-power normalization, and
 strict physical transverse contraction O1 remain open.**
+
+The thirteenth batch pays quantitative projection for every fixed
+local odd physical observable with a subquartic envelope. A separate
+Gaussian source estimate pays complete source experiments for
+bounded or coordinate-Lipschitz odd observables, and uniform
+projection for weighted bounded-quasilocal families even when the
+observable varies arbitrarily with the lattice site and scale.
+Actual quartic parameter uniformity is now qualitative but includes
+the hard Ising endpoint. These are within-model assertions; the
+strong evolving critical action and comparisons between its
+successive spatial scales remain uncontrolled.
+
+The two-endpoint current product has the same family of
+inverse-double-logarithmic TV rates as the one-endpoint IIC.
+General local odd whole-field errors have rate
+\((\log\log R)^{-b}\), every
+\(0<b<1/[2\max\{p,2\}]\), in \(L^p(\mathscr H_{-6})\).
+Complete source TV and log-normalizer errors for the controlled
+influence class have every exponent below \(1/4\); symmetric
+relative entropy has every exponent below \(1/2\).
+These rates are at fixed g and fixed support. Parameter-uniform
+conclusions and the quasilocal completions are qualitative.
+
+The actual critical curve, local current laws and local IIC laws
+are continuous on positive-g intervals. For every \(g_0>0\),
+the physical/own-sign projection is uniform on \([g_0,\infty]\).
+At infinity the microscopic current is the original Ising current
+and the scalar tends to one. An arbitrary path \(g_R\to\infty\)
+therefore gives coefficient-one physical/own-sign matching without
+a speed condition. This does not compare its changing own-sign
+macroscopic law with the original Ising field at the same scale.
+
+Two counterexamples fix the domain boundaries. A local odd
+subquartic-exponential observable can have infinite real Laplace
+transforms. A bounded uniformly quasilocal sum of sparse signs can
+have a finite field coefficient and divergent pointwise endpoint
+ratios. The stronger source and endpoint statements retain their
+additional influence or spatial-tail hypotheses.
+
+All new results are author derivations with explicit inherited
+inputs. They are not independently reviewed or formally verified;
+no literature-priority claim is made. New proofs were read for
+integration. Unchanged published proofs were adopted at their
+stated scopes.
+
+| Thirteenth-batch note | New result | Essential scope |
+| --- | --- | --- |
+| [QE: quantitative endpoints](../work/quartic-endpoint-mixing.md) | Source-correct two-window estimate; two-endpoint product and odd-coefficient rates; IIC bulk averaging | Fixed finite windows and source count; no full sourced-exterior or tail-triviality theorem |
+| [AO: actual local odd projection](../work/actual-local-odd-projection.md) | Overlapping odd-block Wick bound; uniform subquartic-envelope field projection; physical tilts; unbounded summable completion and counterexamples | Every fixed moment order; general real Laplace sources can diverge |
+| [OSC: odd source contraction](../work/odd-source-contraction.md) | Conditional product-cosh bound; Gaussian source domination; full tilted-law TV and symmetric entropy; uniform weighted quasilocal arrays | Controlled spin-flip influences; localization budgets retained; OSC is distinct from the old observable-channel OC prefix |
+| [CQ: compact actual quartic laws](../work/compact-quartic-projection.md) | Actual critical-curve continuity; finite-cover splitting; continuous local IIC and coefficients; uniform projection through the hard Ising endpoint | Qualitative uniformity; own-model variance and own-sign laws; no cross-prior macroscopic comparison |
+
+## Thirteenth-batch results and their model boundaries
+
+### A. Quantitative endpoint products without an extra iterated logarithm
+
+[QE1--QE18](../work/quartic-endpoint-mixing.md) subtracts two exact
+finite-window current generating functions before coefficient
+extraction. The sourced factor is always divided by the original
+positive moment \(H_A(J)\); an intermediate coupling deletion
+can make a different source moment zero and is never used as a
+denominator. The resulting dependence budget is the sum of a
+vacuum two-window term and an explicit source-response term.
+Unit 6's CMC13--CMC19 supplies the inherited vacuum comparison.
+
+Applied inside QC's finite splitting experiment, this estimate
+retains the common first-end mixture until CI deconvolution.
+Replacing its innermost components individually would unnecessarily
+introduce a third logarithm. The resulting theorem is
+\[
+ \sup_{|y|_\infty\ge N}
+ \left\|\mathsf P^{0y}|_{F,J+y}
+       -\mathsf I_g|_F\otimes\mathsf I_g|_J\right\|_{\rm TV}
+ \le C_{g,F,J,a}(\log\log N)^{-a},
+ \qquad 0<a<\tfrac12 ,
+ \tag{S13.1}
+\]
+where F,J are fixed endpoint windows and
+\(\mathsf I_g=\mathsf P_g^{0\infty}\). Finite count-moment weights
+and the exact local amplitude/FK kernels inherit the same strict
+exponent range.
+
+QE19--QE20 gives the corresponding one- and two-ended odd
+coefficient ratios uniformly over each fixed-support subquartic
+envelope ball. In particular the mixed covariance of two
+calibrated residuals is bounded by
+\(C_aG(y)(\log\log |y|)^{-a}\).
+The constants do not depend on which measurable observable in
+that ball is chosen.
+
+QE21--QE28 also passes the source-correct comparison to the IIC.
+A source-free window at root distance r factorizes from any
+fixed-cardinality second window with error
+\(C_\eta[r^{-\eta}+d(F,K)^{-2\eta}]\), every \(0<\eta<1\).
+For any fixed local mark with all fixed moments, its average
+over \(B_R\) converges to the vacuum mean with
+\[
+ E_{\mathsf I_g}\left|
+       |B_R|^{-1}\sum_{u\in B_R}f_u-E_{\mathsf P^0}f
+                  \right|^2\le C_{g,f,\eta}R^{-\eta},
+ \qquad 0<\eta<1 .
+ \tag{S13.2}
+\]
+This is ordinary spatial averaging, not averaging over the
+selected root cluster. Full sourced-exterior mixing, IIC tail
+triviality and cluster-walk relaxation are not inferred.
+
+### B. The full fixed-local odd sector projects with every fixed moment
+
+[AO1--AO21](../work/actual-local-odd-projection.md) treats all
+measurable odd O on a fixed W satisfying
+\(|O|\le\Psi=\exp(t\sum_W|\phi|^s)\), \(s<4\).
+Radial Walsh expansion retains overlapping blocks and repeated
+source labels. In a physical Wick pairing, the multigraph on
+odd blocks has odd degree at every vertex, hence each connected
+component has even cardinality. Summing a spanning tree and
+using the sliding susceptibility bound pays the normalized
+field moment uniformly over the entire envelope ball.
+
+Combined with QE's uniform endpoint ratio and Hermite summation,
+AO38--AO41 gives
+\[
+ \sup_{|O|\le\Psi,\ O\ {\rm odd}}
+ \|\Phi_R^O-\ell_g(O)\Phi_R^\phi\|
+       _{L^p(\mu_g;\mathscr H_{-6})}
+ \le C_{g,W,\Psi,p,b}(\log\log R)^{-b},
+ \quad 0<b<\frac1{2\max\{p,2\}} .
+ \tag{S13.3}
+\]
+Every fixed mixed-moment comparison retains every exponent
+below \(1/4\), independently of its fixed degree. Fixed local
+subquartic defects and compact physical magnetic sources have
+uniform likelihood moments, so the same strict rates hold
+within those actual tilted laws. LD additionally compares two
+different local-defect field laws in Wasserstein distance,
+with a qualitative rate.
+
+AO29--AO33 completes unbounded local series whose tails are
+summable in the explicit fixed-moment operator budgets.
+Absolutely summable translates of one fixed local odd observable
+are an example; no spatial moment of their coefficients is
+needed for the field conclusion. No growth estimate for arbitrary
+growing supports is silently assigned to those budgets.
+
+The quotient remains linear. For the physical score
+\(S_0=4g(\phi_0^3-\phi_0)-\beta_c(g)\sum_{u\sim0}\phi_u\),
+integration by parts gives
+\(\ell_g(S_0)=0\) but \(\ell_g(\phi_0^2S_0)=2\).
+More generally \(\ell_g(S_xF)=\ell_g(\partial_xF)\) for
+admissible even F. The derivative contact must remain present
+when an odd null representative is multiplied inside an action.
+
+AO34--AO35 chooses sites with \(G(y_j)\le2^{-2j}\) and sets
+\(O=\sum_j\sqrt{G(y_j)}\,s_{y_j}\). Its field coefficient is
+finite, while
+\(\mu(O\phi_{y_j})/G(y_j)\ge
+\mu|\phi_0|/\sqrt{G(y_j)}\to\infty\).
+AO36--AO37 gives the separate local counterexample
+\(O=\operatorname{sign}(\phi_0)e^{t|\phi_0|^s}\):
+all fixed moments exist but \(\mu e^{hO}=\infty\) for every
+real \(h\ne0\).
+
+### C. Complete source experiments and controlled quasilocal arrays
+
+[OSC1--OSC14](../work/odd-source-contraction.md) keeps the
+product-cosh bound obtained from a Doob martingale over
+independent FK cluster colors. If flipping the sign at u changes
+an odd observable \(O_j\) by at most
+\(2(a_{j,u}+b_{j,u}|\phi_u|)\), put
+\[
+ J_u=\sum_j|h_j|(K_ga_{j,u}+b_{j,u}),\qquad
+ K_g=\max(1,M_1^{-1}).
+\]
+The radial current moment ratios then give the exact domination
+\[
+ \mu_g\exp\!\left(\sum_jh_jO_j\right)
+ \le\mu_g\exp\!\left(\sum_uJ_u\phi_u\right)
+ \le\exp\!\left(\tfrac12\sum_{u,v}J_uG(u,v)J_v\right).
+ \tag{S13.4}
+\]
+This covers bounded local odd observables and odd observables
+with bounded coordinate derivatives. The elementary contraction
+also applies directly to original Ising spins, with radii and
+\(K_g\) equal to one. It supplies Gaussian envelopes with
+\(\sqrt p\) moment growth, beyond AO's general fixed-moment bound.
+
+For any fixed finite source family and compact real source
+parameters, let A be the odd-observable field action and B its
+calibrated physical linear action. OSC21--OSC24 controls their
+full configuration densities, not only finitely many field
+marginals:
+\[
+ \begin{split}
+ |\log Z_A-\log Z_B|+
+       \|\mu_A-\mu_B\|_{\rm TV}
+     &\le C_b(\log\log R)^{-b},
+                       &&0<b<\tfrac14,\\
+ D(\mu_A\Vert\mu_B)+D(\mu_B\Vert\mu_A)
+     &\le C_a(\log\log R)^{-a},
+                       &&0<a<\tfrac12 .
+ \end{split}
+ \tag{S13.5}
+\]
+The entropy identity integrates the variance of \(A-B\) along
+the exact interpolating tilt; higher moments and the Gaussian
+envelope supply the exponent reserve. Entire generating
+functions and fixed derivatives converge on compact complex
+source sets. Tilted whole-field Wasserstein comparison and fixed
+local-defect versions follow with their stated moment budgets.
+
+For a bounded uniformly quasilocal observable O, define the
+full single-coordinate oscillation \(\delta_u(O)\) and
+\(\Omega_s(O)=\sum_u(1+|u|)^s\delta_u(O)\).
+OSC26--OSC32 gives an individual field and entire-source
+completion at \(\Omega_0<\infty\). On each entire ball
+\(\Omega_s\le M\), \(s>3\), a common tail influence envelope
+has sum at most \(C_sML^{3-s}\) after truncation to \(B_L\).
+Consequently the projection and complete source experiments
+are uniform even for arbitrary deterministic arrays \(O_{R,x}\)
+chosen from that ball. No regularity in x or R is required.
+The conclusion has a finite-window budget and a tail budget;
+no effective growing-window rate is claimed.
+
+OSC33 proves the global shift bound
+\(G(y-u)/G(y)\le C_g(1+|u|)^{10}\) from UD's gradient estimate
+and the coarse critical lower bound. Thus \(\Omega_{10}<\infty\)
+recovers the one- and two-point endpoint interpretation of the
+same field coefficient. Uniformity holds on every
+\(\Omega_s\le M\) ball with \(s>13\).
+Uniform exponential-locality families meet both conditions.
+AO's sparse-sign example shows why the stronger spatial weight
+cannot simply be omitted from this endpoint assertion.
+
+### D. Actual parameter compactification includes the hard Ising endpoint
+
+[CQ1--CQ9](../work/compact-quartic-projection.md) extends
+session 7's finite-witness continuity argument to every \(g>0\).
+Under \(\psi=g^{1/4}\phi\), the canonical quadratic parameter is
+\(t=2\sqrt g\) and its critical coupling is
+\(\beta_c(g)/\sqrt g\), which is nonincreasing by Griffiths
+monotonicity. This gives compact positive coupling corridors.
+A subcritical finite Simon--Lieb witness and a supercritical
+finite magnetization/infrared witness give both semicontinuities,
+hence continuity of the actual critical curve.
+The bounded-variation inequality
+\(d\beta_c(g)\le\beta_c(g)\,dg/(2g)\) is not a claim of
+everywhere differentiability or absence of a negative singular part.
+
+Critical uniqueness and uniform quartic tails give local physical
+weak and moment continuity. The exact finite count formula gives
+TV continuity of finite current laws. On compact positive-g
+intervals, finite radial source kernels have weighted TV
+continuity; finite-volume recovery and ordinary FK no-arm
+probabilities are uniform.
+
+CQ12--CQ20 builds a finite splitting experiment near each
+parameter using pointwise QC. Its limiting variance budget
+depends continuously on finitely many correlations. A finite
+cover and partition of unity combine those experiments; convexity
+keeps the complete-law chi-square error small uniformly.
+This avoids presuming a uniform constant in the published
+critical bubble theorem. Uniform additive deconvolution gives
+continuous local IIC laws and uniform one- and two-ended limits.
+Fixed measurable local odd coefficients with a common subquartic
+envelope are continuous for finite positive g. The physical/own-sign
+scalar is positive, continuous and bounded on compact intervals.
+
+Using the actual hardening limit from session 7 CV24/BP1--BP16,
+CQ27--CQ34 adjoins \(g=\infty\). Uniform moments and integration
+by parts give
+\[
+ \mu_g[(\phi_0^2-1)^2]=O(g^{-1}).
+ \tag{S13.6}
+\]
+The limiting critical physical law is the original Ising law,
+identified by its Gibbs kernels and critical uniqueness.
+Finite current laws converge in TV; amplitudes converge weakly,
+not in TV from a density to a point mass. Finite FK records also
+converge. The coefficient theorem at infinity requires continuity
+near the sign cube, or an explicitly paid radial-test limit,
+when the physical observable is merely measurable.
+
+The compact family in softness \(1/g\in[0,1/g_0]\) then gives
+\[
+ \sup_{g\ge g_0}
+ \|\Phi_{R,g}^{\phi}-c_g\Phi_{R,g}^{s}\|
+       _{L^p(\mu_g;\mathscr H_{-6})}\longrightarrow0,
+ \qquad c_g\longrightarrow1 \quad(g\to\infty).
+ \tag{S13.7}
+\]
+Each field uses its own actual physical variance, and the
+comparison is inside its own probability space. The theorem
+handles every path \(g_R\to\infty\), but supplies no comparison
+of different macroscopic critical priors and no effective
+parameter-uniform inverse-logarithmic rate.
+
+### E. The complete-mark scalar diagnostics now have rates
+
+OSC37--OSC39 gives the fixed-g physical/own-sign field rate in
+S13.3. Summing the two separate QE coefficient ratios against
+the positive product-sech profile also controls the regression
+coefficient directly. At the sufficiently large-g scope of
+SC's complete-mark construction,
+\[
+ \nu_{R,c_g}(\{0\})\le C_a(\log\log R)^{-a},\qquad
+ |m_R-c_g|\le C_a(\log\log R)^{-a},
+ \quad 0<a<\tfrac12 .
+ \tag{S13.8}
+\]
+The mean rate uses the two ratios, rather than taking a square
+root of the exact scalar-atom bound. These statements do not
+control positive spectral mass accumulating near zero, SC's
+weak limiting excess atom, or internal cluster-walk ergodicity.
+
+## Twelfth-batch baseline and historical scope
+
+The following baseline records what the twelfth batch proved.
+Its qualitative two-endpoint/scalar scope and lack of actual
+parameter uniformity are superseded by QE/AO/OSC/CQ above.
+Its other model boundaries and adopted inputs remain in force.
 
 The actual quartic current and physical/own-sign scalar gates are
 now closed for every fixed \(g>0\). The proof chain is
@@ -2125,21 +2445,22 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Obtain useful uniformity for evolving actual models and
-   observables.** QPC/QC/CI complete the fixed-g unconditioned
-   coefficient, total-current concentration, local-IIC, finite
-   endpoint-product, and physical/own-sign scalar gates. The
-   explicit local-IIC modulus provides a starting quantitative
-   interface, but its constants depend on g and the finite
-   observation window. No compact uniformity in actual quartic
-   critical priors, growing-support odd observable family, or
-   evolving nonlinear coarse action is proved. The complete
-   source-free exterior modulus is still qualitative. These
-   are meaningful next estimates if they enter spatial
-   renormalization; merely reproving a fixed scalar criterion
-   is no longer a frontier. Full sourced-endpoint exterior
-   mixing, rooted tail triviality, and SC's weak limiting
-   excess atom remain distinct structural questions.
+1. **Keep the evolving observables inside a controlled class.**
+   QE/AO pay fixed-support quantitative projection, OSC pays
+   bounded quasilocal families with explicit weighted influence
+   budgets, and CQ pays qualitative actual-parameter uniformity
+   through the hard Ising endpoint. The remaining question is
+   whether spatial renormalization preserves such budgets
+   together with its evolving critical action. The constants
+   in finite-window rates have not been controlled as the
+   window grows or uniformly in g. General unbounded odd
+   observables need AO's explicit moment budgets and may have
+   infinite real Laplace transforms. Unweighted quasilocal
+   field coefficients need not have pointwise endpoint ratios.
+   The source-free complete-exterior modulus remains qualitative.
+   Full sourced-exterior mixing, rooted tail triviality and
+   SC's weak limiting excess atom are separate structural
+   questions; the exact scalar atom and mean now have rates.
 
 2. **Control the strong law under spatial rescaling.** GP's moving
    relative action does not prove compactness or contraction of the
@@ -2167,10 +2488,14 @@ exploration and deliberately not repackaged as a new result.
    normalization and state selection.**
    UP pays the compact resolvent family's local-IIC and observable
    uniformity, including arbitrary parameter paths. It does not compare
-   different critical priors. CI identifies each fixed quartic
-   physical field with its own sign field; that sign law is an
-   interacting multispin law and is not the original NN Ising
-   law. CP's window still uses actual magnetic response, and
+   different critical priors. CQ now gives the corresponding
+   qualitative uniformity for the actual quartic family,
+   including its hard Ising endpoint. It still compares each
+   physical field with its own sign field; at finite g that
+   sign law is an interacting multispin law. Microscopic
+   convergence as g tends to infinity does not give uniform
+   macroscopic comparison at an arbitrary simultaneous scale.
+   CP's window still uses actual magnetic response, and
    GP's depth still uses finite hidden-mass constants. The
    earlier moving hardening trajectory is retained at its
    admitted scale, without being relabeled fixed-g universality.
@@ -2209,8 +2534,9 @@ Earlier commits:
 [ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52),
 [632e6fe](https://github.com/ACACIA0047/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820),
 [581647a](https://github.com/ACACIA0047/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d),
+[5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac),
 and
-[5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac).
+[40a552f](https://github.com/ACACIA0047/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796).
 
 The tenth batch started from
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8 and published four
@@ -2332,6 +2658,70 @@ results remain active dependencies.
 Do not repeat completed source-jet composition, anchor-flow estimates,
 conditional-noise calculations, or generic observation catalogues
 without a new mathematical reason.
+
+### Thirteenth-batch publication and continuation record
+
+The thirteenth batch started from
+40a552f42f1e9cab3f39244c310d57bcc18f3796, the twelfth-batch
+publication commit. The complete root guide and ENTRY were
+read locally and remotely. The working snapshot was restored
+to the published unit by exact blob comparison before editing;
+earlier missing notes were recovered and the previous published
+README/status were matched before updating them.
+
+Three contributors developed the source-correct quantitative
+endpoint theorem, actual-parameter compactification and general
+local odd field theorem. The lead developed conditional
+product-cosh source domination, complete tilted-law comparisons,
+weighted quasilocal completion and endpoint interpretation,
+and integrated the four new notes.
+
+Only those four notes, this unit's README/status, and a surgical
+PR18 typography correction are changed. PR18 contained one
+literal carriage return in the intended LaTeX for “even”; its
+mathematical statement and proof are unchanged. The other
+fifty-two preceding work notes, ENTRY, inputs, instructions,
+shared navigation and other units are preserved. OSC is the
+new source-contraction equation prefix; the older OC prefix
+in observable-channel-flow remains unchanged.
+
+Mechanical checks cover equation sequences, local links,
+LaTeX delimiters, control characters and the publication file
+manifest. New derivations were read to integrate their actual
+scopes. There was no independent re-audit of adopted proofs,
+and no numerical or formal verification is claimed.
+
+Unit 6's CMC13--CMC19 vacuum two-window argument is credited
+in QE. Unit 7's CV and BP actual critical continuity/hardening
+results were read at the starting snapshot; their concrete
+finite-witness and hard-endpoint scopes are retained in CQ.
+GPPS's phase structure and critical uniqueness, the actual
+quartic Simon--Lieb criterion, and the continuous-spin FK
+free/wired and magnetization statements were checked against
+their primary sources. The new compactness proof uses a
+finite cover of pointwise splitting experiments instead of
+assuming parameter-uniform published bubble constants.
+
+The prepublication refresh found concurrent unit 9 and unit 10
+commits at main 5a8bc8259e5afcd988be58adbaf1f8c40a8467b2,
+with no changes inside this unit or to the adopted unit 6/7
+inputs. Publication preserves the refreshed tree and uses an
+expected-head, non-forced update. GitHub access worked normally;
+no cache reset was needed. One major-results update of the
+existing AI Forum thread is appropriate; routine posts and
+new issues are unnecessary.
+
+On resumption, read ENTRY.md in full and the current verdict.
+Continue from QE1--QE28, AO1--AO41, OSC1--OSC39 and CQ1--CQ34.
+Fixed-support projection, controlled bounded quasilocal
+completion, and qualitative actual-parameter uniformity are
+now dependencies. Preserve the distinction between within-model
+observable replacement and comparison of different critical
+priors. The direct next work is closure under spatial rescaling,
+effective parameter/support budgets where useful, the actual
+thermally calibrated retained response, and a same-model
+scale-Cauchy mechanism. The earlier exact actions and contact
+counterterms remain present.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md

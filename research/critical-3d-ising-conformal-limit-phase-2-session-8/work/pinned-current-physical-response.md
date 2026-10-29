@@ -251,7 +251,7 @@ The exact reconstruction identity is
 \[
  \boxed{\quad
  \lambda_{A,W}(F)
-   =\sum_{\substack{B\subset W\\|B|\ {m even}}}
+   =\sum_{\substack{B\subset W\\|B|\ {\rm even}}}
        E_{\mathsf P^A}\left[
           T_B^m(n) K_{B,n}^{\rm del}(f_B)\right].
  \quad}

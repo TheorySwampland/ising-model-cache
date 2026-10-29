@@ -6,70 +6,96 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** The twelfth batch closes the
-actual fixed-g quartic local-current and physical/own-sign scalar
-gates. Full scaling convergence of the original Ising model, a fixed
+**The complete target remains open.** The thirteenth batch extends
+actual quartic scalar matching to general local odd observables,
+complete finite sources for a controlled influence class, and
+uniform families of bounded quasilocal observables. It also pays
+qualitative parameter uniformity through the hard Ising endpoint.
+Full scaling convergence of the original Ising model, a fixed
 pure-power normalization, and conformal covariance remain separate.
-All new conclusions are author derivations with explicit inherited
+The new results are author derivations with explicit inherited
 inputs, without independent review or a literature-priority claim.
 
-For every fixed \(g>0\), the corrected quartic splitting coefficient
-inequality now holds for **every finite total current**, with arbitrary
-cycles and degrees. A continuous auxiliary-height representation and
-an odd-monotone Griffiths argument pay the full parity mixture.
-The earlier negative partially conditioned example remains valid;
-it does not contradict this unconditioned theorem.
+For every fixed \(g>0\), two fixed endpoint current windows now
+converge to independent IIC copies with TV error
+\(C_{g,F,J,a}(\log\log N)^{-a}\), every \(0<a<1/2\).
+A finite two-window generating-function estimate retains the
+original source normalizer; keeping the common splitting mixture
+avoids an extra iterated logarithm. The same rate holds for the
+odd endpoint coefficients, uniformly over each fixed-support
+subquartic envelope ball. Source-free bulk averages under the IIC
+have mean-square error \(O(R^{-\eta})\), every \(\eta<1\).
+This does not assert full sourced-exterior mixing or tail triviality.
 
-The physical \(G(u,v)^2\) term is retained in the averaged covariance.
-Published critical bubble growth, weighted regular-shell selection,
-and reciprocal-cost weights give complete total-current splitting
-\(\chi^2\le C_g/\log\log N\), uniformly for all remote endpoints
-beyond N. Stable finite-window additive deconvolution then gives a
-**unique one-fixed-source local current IIC**, with local TV error
-\(C_{g,F,a}(\log\log N)^{-a}\) for every \(0<a<1/2\).
-Two fixed endpoint windows converge to independent copies of this
-limit. This does not claim mixing against an arbitrary full exterior
-at a sourced endpoint.
-
-Exact finite current insertions give a single endpoint coefficient
-for every fixed local odd physical observable with a subquartic
-envelope. In particular, with \(s_x=\operatorname{sign}\phi_x\),
+Let \(\Phi_R^O\) use the actual physical variance, and let
+\(\ell_g(O)\) be the endpoint coefficient. For every fixed
+measurable local odd O with
+\(|O|\le \exp(t\sum_W|\phi|^s)\), \(s<4\),
 \[
- \ell_s=E_{\mathsf P^{0\infty}}
-           \frac{M_{d_0}}{M_{d_0+1}}>0,\qquad c_g=\ell_s^{-1},
- \qquad
- \|\Phi_R^\phi-c_g\Phi_R^s\|_{L^p(\mu;\mathscr H_{-6})}\to0
- \quad(1\le p<\infty).
+ \|\Phi_R^O-\ell_g(O)\Phi_R^\phi\|
+       _{L^p(\mu_g;\mathscr H_{-6})}
+ \le C_{g,W,t,s,p,b}(\log\log R)^{-b},
+ \qquad 0<b<\frac1{2\max\{p,2\}}.
 \]
-Both fields use the same actual physical variance normalization.
-The scalar is fixed for the model and the comparison holds through
-all real radii, for every fixed \(g>0\). It identifies the field with
-its **own** sign field; it does not identify different critical priors.
-At the large-g scope of the earlier complete-mark construction,
-its exact scalar zero atom therefore vanishes and its empirical
-mean tends to \(c_g\). A weak limiting excess atom and cluster-walk
-ergodicity remain distinct questions.
+The estimate is uniform over the entire envelope ball and survives
+fixed local defects and compact physical magnetic sources.
+The proof retains overlaps and repeated labels in an odd-block
+Wick graph. It also gives a summable local-series completion.
+This is a linear observable quotient: multiplying a null odd
+contact by an even observable need not preserve nullity.
 
-A finite current shift also improves complete local physical response
-from inverse-logarithmic convergence to \(N^{-\eta}\), every
-\(\eta<1/3\), for all remote even source packets and all local tests
-with a fixed subquartic envelope. This pays local defects, weighted
-density derivatives, and compact physical point pins. The ordinary
-current specialization covers the **original nearest-neighbor Ising
-model directly**. Fixed local defects preserve its complete
-variance-normalized field law in every fixed Wasserstein order on
-\(\mathscr H_{-7}\), with local/field asymptotic independence and
-complete finite magnetic-source comparisons. The same statements
-hold for each actual quartic physical model.
+A sharp conditional FK-color bound supplies the additional
+Gaussian estimate for bounded local odd observables and odd
+observables with bounded coordinate derivatives. Their complete
+finite source experiments can be replaced by calibrated physical
+linear sources, in TV of the full tilted configuration law and
+in symmetric relative entropy. Fixed-support errors are
+\(O((\log\log R)^{-b})\), \(b<1/4\), for TV and log normalizers,
+and \(O((\log\log R)^{-a})\), \(a<1/2\), for symmetric entropy.
+General subquartic observables can have infinite real Laplace
+transforms; their fixed-moment theorem does not imply this conclusion.
 
-The new odd-probe exterior bridge and positive endpoint-migration
-identities retain their exact changed radial kernels and endpoint
-biases. The latter bias has a strictly positive microscopic TV floor
-even though macroscopic scalar matching holds. Earlier uniform
-resolvent projection, hardening transport, complete contact actions,
-mixed affine magnetic correction, and score-noise conclusions remain
-available. Read [output/status.md](output/status.md) for the proof chain,
-the precise model boundaries, and the remaining actual-model gates.
+For bounded uniformly quasilocal O, write \(\delta_u(O)\) for its
+full single-coordinate oscillation. A finite
+\(\Omega_0(O)=\sum_u\delta_u(O)\) pays the individual field and
+source completion. Every weighted ball
+\(\sum_u(1+|u|)^s\delta_u(O)\le M\), \(s>3\), gives uniform
+projection and complete source comparison even for arbitrary
+deterministic site- and scale-dependent observable arrays.
+A finite tenth spatial moment additionally identifies the
+coefficient by point-correlation ratios; an explicit sparse-sign
+example shows why unweighted summability alone cannot do that.
+
+The actual critical parameter \(g\mapsto\beta_c(g)\), finite
+current laws and local IIC laws are continuous for \(g>0\).
+A finite-cover splitting experiment gives uniform local IIC,
+endpoint product and physical/own-sign projection on every
+compact positive-g interval. Using session 7's actual hardening
+bridge extends these qualitative conclusions to
+\([g_0,\infty]\), with the original Ising current at infinity and
+\(c_g=\ell_g(\operatorname{sign}\phi_0)^{-1}\to1\).
+Arbitrary paths \(g_R\to\infty\) therefore admit coefficient-one
+physical/own-sign matching, without a speed condition.
+This compares each model with its **own** sign law; it does not
+compare the macroscopic laws of different critical priors.
+
+The preceding unrestricted finite-current association, complete-law
+splitting concentration, original-Ising local-defect stability,
+endpoint migration, hardening transport and contact-source results
+remain dependencies. The large-g complete-mark exact scalar atom
+and mean now have inverse-double-logarithmic convergence rates;
+the weak limiting excess atom remains separate.
+Read [output/status.md](output/status.md) for the proof chain,
+model boundaries and remaining actual-model gates.
+
+## Thirteenth-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Quantitative endpoint mixing](work/quartic-endpoint-mixing.md) | Source-correct two-window comparison; endpoint-product TV and odd-coefficient rates; IIC bulk averaging at every power below one | Fixed finite windows/source count; all endpoint directions; no full sourced-exterior theorem |
+| [Actual local odd projection](work/actual-local-odd-projection.md) | Overlapping odd-block Wick bound; uniform subquartic-envelope field projection; tilted-law stability; summable unbounded completion and two counterexamples | Every fixed g>0 and finite moment order; unrestricted real Laplace sources can diverge |
+| [Odd source contraction](work/odd-source-contraction.md) | FK-color product-cosh bound; complete tilted-law TV and symmetric entropy; weighted quasilocal arrays and endpoint interpretation | Controlled spin-flip influences; weighted localization budgets; equation prefix OSC |
+| [Compact actual quartic projection](work/compact-quartic-projection.md) | Actual critical-curve continuity; finite-cover splitting; continuous local IIC and coefficients; uniform physical/own-sign comparison through Ising hardening | Qualitative parameter uniformity; no cross-prior macroscopic universality or effective uniform rate |
 
 ## Twelfth-batch proof notes
 
@@ -83,10 +109,12 @@ the precise model boundaries, and the remaining actual-model gates.
 | [Odd probes and exterior records](work/odd-source-exterior-comparison.md) | Bounded endpoint tilts; all-g physical/sign comparison; complete exterior transfer, even-packet removal and local averaging | Source-free observation regions; exact source radial kernels retained |
 | [Pinned-source transport](work/quartic-pinned-exterior.md) | Positive source migration; rooted reversibility; tail restriction for zero energy; nonvanishing microscopic endpoint bias | Unique limit selected by QC/CI; no tail-triviality or full-exterior endpoint-mixing theorem |
 
-The earlier batch tables below record what each note established at
-publication. Their former open IIC, unconditioned-association, and
-scalar gates are superseded by the twelfth-batch results above; the
-original work notes are preserved unchanged.
+The earlier batch tables record what each note established at
+publication. Their former open IIC, unconditioned-association and
+scalar gates are superseded by the twelfth batch; the thirteenth
+adds the quantitative and uniform extensions above. Prior work
+notes are preserved, apart from a literal-carriage-return correction
+in PR18's LaTeX for “even.”
 
 ## Eleventh-batch proof notes
 
@@ -225,7 +253,10 @@ The eleventh started at
 89a25c04e947ccdd0e4eee49ca8d233b15c1842e and is committed at
 [5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac).
 The twelfth started at
-b9a2b376ce246b89cb4991a86884643f8e1ee4e7.
+b9a2b376ce246b89cb4991a86884643f8e1ee4e7 and is committed at
+[40a552f](https://github.com/ACACIA0047/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796).
+The thirteenth started at
+40a552f42f1e9cab3f39244c310d57bcc18f3796.
 Each proof note records its date and timezone.
 
 The complete unit entry was read at the start of each batch.
@@ -242,8 +273,11 @@ SO extends it to the resolvent law and UP makes that extension
 uniform over its compact parameter interval. CP pays a shrinking
 change of actual law. QPC/QC/CI now construct the actual fixed-g
 quartic local endpoint coefficients and physical/own-sign scalar.
-A compact invariant family of growing observables under rescaling
-still requires separate uniform estimates.
+AO and OSC now pay actual local odd projection and explicit bounded
+quasilocal localization classes. CQ pays parameter uniformity
+through the hard Ising endpoint. Showing that spatial rescaling
+preserves such a controlled observable class and its evolving
+critical action remains separate.
 
 An extensive microscopic Fisher norm can coexist with negligible
 physical-source response; CR proves this for the complete actual
@@ -252,8 +286,9 @@ norm do not remove the actual thermal zero mode; EC pays it and
 gives a necessity example.
 
 On resumption, reread ENTRY.md in full, then the current status.
-Continue from QPC1--QPC41, QC1--QC35, CI1--CI32,
-PR1--PR27, LD1--LD24, OS1--OS32, and PE1--PE35.
+Continue from QE1--QE28, AO1--AO41, OSC1--OSC39 and CQ1--CQ34.
+QPC1--QPC41, QC1--QC35, CI1--CI32,
+PR1--PR27, LD1--LD24, OS1--OS32, and PE1--PE35 remain dependencies.
 UD2--UD22, LP5--LP27, QMC14--QMC38, SC12--SC49, and
 QPM9--QPM31 remain dependencies with their historical scopes.
 Unit 6 GS39--GS46 is newly adopted for the one-source/whole-field
@@ -266,12 +301,14 @@ QF/TE/RA/RT conclusions remain active dependencies. NF32 remains
 paid in the explicit hardening band, and GP supplies the admitted
 growing-depth retained comparison.
 
-The next work is quantitative uniformity for evolving physical
-observables and critical laws, the thermally projected retained
-response, strong-law evolution under spatial rescaling, and a
-same-model scale-Cauchy estimate. The fixed-g unconditioned coefficient,
-total-current concentration, local-IIC, and fixed scalar gates are
-completed dependencies. A globally weighted raw-pair variable is not
+The next work is closure of controlled observable and action classes
+under spatial rescaling, the thermally projected retained response,
+comparison of distinct critical priors, and a same-model scale-Cauchy
+estimate. Effective parameter-uniform rates and growing-window
+constants remain open. Fixed-g coefficients, total-current
+concentration, local IIC, fixed-support quantitative projection,
+the stated quasilocal completions, and qualitative actual-parameter
+uniformity are completed dependencies. A globally weighted raw-pair variable is not
 identified with its total-current conditional expectation, and SC's
 vanishing exact scalar atom is distinct from positive spectral mass
 that accumulates near zero. Any finite contact-action quotient must
