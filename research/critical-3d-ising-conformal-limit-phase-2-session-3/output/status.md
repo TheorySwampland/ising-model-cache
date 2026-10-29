@@ -5,18 +5,21 @@
 首批已提交为 [`c8e02bdec28fc3c0a28e93a297e6a25a897f552f`](https://github.com/ACACIA0047/ising-model-cache/commit/c8e02bdec28fc3c0a28e93a297e6a25a897f552f)。
 第二批从 `main@56d8b6748f6528c962bb6f63b45124b61c485f04` 接续。
 第二批已提交为 [`39a4810d2c907ef780a912477bb43278d53adcad`](https://github.com/ACACIA0047/ising-model-cache/commit/39a4810d2c907ef780a912477bb43278d53adcad)。
-第三批从该提交接续；本批新增四份研究稿并更新本状态。
+第三批从该提交接续；该批新增四份研究稿并更新本状态。
+第三批已提交为 [`51f508d6adac2c2e2b56461c02457646da5acf4b`](https://github.com/ACACIA0047/ising-model-cache/commit/51f508d6adac2c2e2b56461c02457646da5acf4b)。
+第四批从该提交接续，新增 `pin-poissonization`、`response-record`、
+`response-source-transfer`、`native-separator` 四稿。
 已完整读取 [ENTRY.md](../ENTRY.md)、[题面](../input/problem.md) 与
 [方向文档](../input/direction.md)；接续时再次完整重读入口和最新状态。
 
-**原题未解决。** 第三批支付了真实随机 plus-pin 演化的记录选择项：
-完整方差预算渐近全部由条件第三累积量承担。进一步证明，保留响应
-时间与三个源位置的纯 pin 正测度，在全变差中逼近实际外场响应；
-其双源边缘与原两点源律匹配。另得到正响应时间与 Lee–Yang 零谱
-之间的精确对数运输，以及原奇边接触的自适应候选预算和条件熵下界。
-尚缺的关键输入是固定时间内保留正响应质量，或等价的正 Binder
-幅度。下面均为有完整推导的作者研究稿，不是独立复核、形式化认证
-或文献新颖性声明。
+**原题未解决。** 第四批在明确增长时间窗内支付完整 pin 记录的
+相对熵，得到独立稀疏 plus pins 对实际外场自旋律的全变差实现。
+另将正响应提升为保留全部实际记录的联合律，得到精确计数—时间
+后验与响应加权的原源剖面、介观覆盖；确定性删源的误差可统一控制
+整个响应时间轴；原奇边簇的候选接触预算则由体积改进为分隔面。
+仍需证明这些分散且典型的记录在固定时间产生正集体响应，或直接
+建立正 Binder 幅度。下面均为有完整推导的作者研究稿，不是独立
+复核、形式化认证或文献新颖性声明。
 
 ## 固定对象
 
@@ -438,6 +441,200 @@ marked 奇边分量直接相交的概率 `theta_R` 满足
 `gamma[log(c_f gamma/(m_R rho_R))-1]`。原模型中的“输出首个真实
 交点”规则说明，单记录可测性条件确实不可删去。
 
+## 第四批：独立 pin 实现、实际响应记录与分隔面
+
+### 14. 完整记录的相对熵和独立 plus-pin 实现
+
+[pin-poissonization.md](../work/pin-poissonization.md)，PP10–PP25。
+定义与 Binder 不同的平方相关预算
+
+\[
+ \mathfrak b_R=\sum_{ij}w_iw_jG(i,j)^2
+ \le C_f\chi_R^{-1/2}\longrightarrow0.
+ \tag{S18}
+\]
+
+证明将距离在 `sqrt(chi_R)` 处分开，近部用原红外界的平方和，
+远部用 `G^2 <= C G/r`；只需已用的 `cR<=chi_R<=CR^2`。
+固定终点后验的每个坐标均值是鞅，二次变差支付其滤波误差。
+将实际点过程强度与匹配平均强度的独立 Poisson 过程比较，得到
+
+\[
+ \boxed{
+ D\!\left(\pi_{R,t}\middle\|\bigotimes_i
+       \operatorname{Bernoulli}(q_{R,i}(t))\right)
+ \le\frac{t^2}{4}\mathfrak b_R,
+ \quad q_{R,i}(t)=\pi_{R,t}(i\in A).
+ }
+ \tag{S19}
+\]
+
+这里控制完整记录的 total correlation，坐标数随尺度增长。
+若改用无需实际场磁化校准的明确独立记录
+`Q_(R,t)^0=tensor_i Bernoulli(1-exp(-t w_i))`，则
+
+\[
+ D(\pi_{R,t}\|Q_{R,t}^0)
+ \le\tfrac12t^3M_R+\tfrac14t^2\mathfrak b_R.
+ \tag{S20}
+\]
+
+这不是把 PE26 中参数 `1-exp(-2t w_i)` 的未重加权律直接拿来使用。
+相对熵与 TV 在接上相同的真实条件核 `A -> mu_A` 后不增加；所以
+先独立选择 PP3 的 pins，再取原 plus-pin 条件律，退火后在整个
+自旋配置空间逼近实际 `mu_t`。误差至多
+`sqrt(t^3 M_R/4+t^2 bfrak_R/8)`。
+
+匹配实际边缘时 `t_R=o(chi_R^(1/4))` 足够；明确出生率的充分范围是
+`t_R=o(min{(R^3/chi_R)^(1/6),chi_R^(1/4)})`。特别对每个固定紧
+时间区间统一成立，粗界给 `O_(f,T)(R^(-1/4))` 的 TV 误差。
+尚未证明第三批几乎全响应的增长上端落在此独立性窗口内。
+
+PP26–PP31 另给同一个独立 pin 出生过程上的两项结论。随机形成
+概率满足
+
+\[
+ \sup_{t\le T}
+ \left|\log[2^{|A_t^0|}\mu(\sigma_{A_t^0}=+)]-F_R(t)\right|
+ \longrightarrow0\quad\text{依概率},
+ \tag{S21}
+\]
+
+并且 `mu_(A_t^0)(X_R)` 的条件分布流，在固定 `[0,T]` 上一致以
+Wasserstein-1 距离逼近实际外场分布流。这里保留真正的集体条件
+Ising 律，未把独立 pins 误作独立自旋，也未声称 quenched TV。
+
+### 15. 正响应保留实际记录后的时间后验与典型几何
+
+[response-record.md](../work/response-record.md)，RR4–RR41。
+保留全部 Poisson 计数 `N_i`，访问集合 `A={i:N_i>0}`，以及三个
+有序响应源。真实正联合测度在这些变量上的密度为
+`w_i w_j w_k [-kappa_(3,mu_A)(sigma_i,sigma_j,sigma_k)] pi_t^P(N) dt`。
+其总质量是第三批已证明趋一的纯响应预算；归一化记为 `Q_R`。
+
+给定完整记录与响应源，时间条件密度只依赖总次数 `n=sum N_i`：
+
+\[
+ q_n(t)\propto t^n e^{-W_Rt-F_R(t)},\qquad
+ \operatorname{Gamma}(n+1,2W_R)
+ \preceq_{\rm st}T\mid N=n
+ \preceq_{\rm st}\operatorname{Gamma}(n+1,W_R).
+ \tag{S22}
+\]
+
+因此给定总次数后，时间与记录空间几何及响应源条件独立。
+还有实际联合律中的精确等式
+`E[T(W_R+F_R'(T))|N=n]=n+1`，没有经 TV 转移无界矩。
+
+对任意固定 `p>0`，
+
+\[
+ Q_R(N\le k)\le
+ C_{f,p}\frac{(k+1+\log W_R)^2}{W_R^2}+W_R^{-p}.
+ \tag{S23}
+\]
+
+所以任意 `o(W_R)` 次记录不能承担固定响应质量。另一方面，
+`N/W_R^2 -> 0`、`N/(TW_R) -> 1` 和 `|A|/(TW_R) -> 1`
+均依实际响应联合概率成立，重复记录占比消失。两种经验 pin
+位置测度都集中于 `f(u)du/integral f`；这与响应源边缘 `w_i c_i`
+是不同的量。
+
+在承载 `1-o(1)` 响应质量的
+`[log^4(2+R)/W_R,W_R]` 中，每个 `f>=delta` 的格点附近，半径
+
+\[
+ r_R(t)=\left\lceil
+ \left(\frac{L_\delta\log(2+R)}{t b_R}\right)^{1/3}\right\rceil=o(R)
+ \tag{S24}
+\]
+
+的球内都有与 `log R` 同阶的实际 plus pins，失败概率可取任意
+固定多项式阶小。三个响应源同时继承此覆盖，额外损失至多
+`C_f delta+o(1)`；响应源自身未被 pin。
+
+响应偏置通过 `0<=K_A<=2W_R v_A<=2W_R` 和普通真实记录下指数小
+的偏差显式支付，未借用 S19 的独立近似。因而几乎全部响应不能由
+少记录、异常原源剖面或介观大空洞承载；仍缺 `N/W_R` 的紧性或
+固定上限内的正响应质量。
+
+### 16. 确定性改变正源时，整个时间轴的响应稳定
+
+[response-source-transfer.md](../work/response-source-transfer.md)，
+ST4–ST29。对 `0<=u<=w`，令 `delta=1-V_u/V_w`。继承原稿的
+Lee–Yang 零点排序和逆零点 `ell^1` 比较后，本批新增可积核估计
+`integral_0^infinity |partial_a k(a,t)|dt=3`。它给
+
+\[
+ d_{\rm TV}(P_u,P_w)\le\tfrac32\delta,
+ \qquad
+ \|\mathcal R_c[u]-\mathcal R_c[w]\|_{\rm var}
+ \le\tfrac32 c^2(V_w-V_u).
+ \tag{S25}
+\]
+
+`P_u,P_w` 分别使用自身实际方差归一化；第二式则使用相同乘子
+`c`，包括原 `b_R`，剩余响应测度的质量不被重新设成一。
+单个零点核是有符号的；GHS 只保证完整密度为正，证明保留此区别。
+
+删除源的实际端点预算
+`q=<w-u,Gw>/V_w` 使两种误差都至多 `3q`，不除以 `B_R`。
+因此可在整个时间轴同步转移任意移动窗口，包括 CR21 的几乎全
+响应窗口。对固定紧支源，误差由加权删去体积控制；删去厚度 `h`
+、间距 `ell` 的确定性网格界面，代价为 `O_f(h/ell+h/R)`，可在
+几何尺度上可求和。还采用 session-6 已证的 Gaussian 源稀疏预算，
+得到相应的全时间响应误差，并给局部物理尺度的 TV 连续模量。
+
+它支付的是观测源的改变，未删除 Gibbs 相互作用，也不建立界面
+两侧独立性。`q_R -> 0` 的 masks 保留固定时间捕获和全部时间逃逸；
+它们本身不能创造正幅度。
+
+### 17. 原奇边接触由体积预算推进到分隔面预算
+
+[native-separator.md](../work/native-separator.md)，NS10–NS24。
+原 marked 奇边分量连通且包含两个物理标记，因此任意有限区域
+有确切上界
+
+\[
+ \Pr(C\cap D\ne\varnothing)
+ \le\nu_H(D\times D)
+      +\sum_{x\in\partial_{\rm in}D}\frac{F_H(x)^2}{V_H}.
+ \tag{S26}
+\]
+
+源项保留整簇留在区域内的事件，包括重复标记和 singleton。
+代入原临界两点与源边缘界，得到任意中心和半径统一的
+
+\[
+ \Pr(C_R\cap B_\infty(z,r)\ne\varnothing)
+ \le\min\{1,C_f s_R(r+1)^2\}.
+ \tag{S27}
+\]
+
+所以单记录自适应候选区域的成本可用离散二维 Hausdorff content
+控制，替代上一批的顶点数。长 `ell`、厚 `r` 的自适应路径管道
+成本降为 `C[ell(r+1)+(r+1)^2]`。若两侧候选集的 content 总期望
+为 `Mcal_R`，相对原碰撞误差至多
+`C_f(s_R/B_R) Mcal_R <= C_f rho_R Mcal_R`。
+
+碰撞条件下两条原 native 分量各自的二维 content 具有 `B_R/s_R`
+量级的下分位；粗粒交点条件熵的格子成本也由 `ell^3` 降为
+`ell^2`。取
+
+\[
+ r_R=\left\lfloor
+ \frac{\sqrt{B_R/s_R}}{\log(2+\sqrt{B_R/s_R})}\right\rfloor,
+ \tag{S28}
+\]
+
+则 `r_R -> infinity` 且 `r_R=o(R)`。在原物理碰撞条件下，至少
+`2/3-o(1)` 的质量有直接 native 交叠，且**所有 native 交点**都在
+四源的这些邻域之外。也可用明确的 `rho_R^(-1/2)/log(2+rho_R^(-1))`。
+
+这些仍是命中上界和碰撞条件几何，不能反向推出碰撞正概率。
+将表面预算进一步改进到电势容量型成本，需要实际探索删边后的
+第一入口与驻留下界；该方向的精确缺口与旧六阶分解已在稿内记录。
+
 ## 仍缺的原模型估计
 
 核心未解量是某个明确无界尺度族上的
@@ -448,19 +645,23 @@ marked 奇边分量直接相交的概率 `theta_R` 满足
 
 等价地，该尺度族上某个固定 `epsilon > 0` 的 `Q_R(epsilon)` 正下界。
 近对角逃逸、场矩传递、原电流外窗误差、相对截断以及完整 pin
-演化的选择成本已有可用控制；本批仍未证明任何统一正幅度。
+演化的选择成本已有可用控制。第四批还约束了真实响应记录的计数
+与空间典型性，支付部分增长窗口内的独立 pin 实现及全时间删源
+误差；本批仍未证明任何统一正幅度。
 
 最值得继续的是以下两种实际模型估计，而非再次改写等价标量目标：
 
-1. 在原 source-weighted parity 分布下估计真正的集体接触几何。
-   已有三配对比较将直接奇边接触与原碰撞匹配，有限证书也已相对
-   精确保留质量。第三批进一步证明少量单侧候选点不能承担主要
-   接触；后续应利用多尺度集体结构，保持原源权重与另一侧信息成本。
-2. 对新构造的正响应测度证明固定时间捕获。它的完整质量趋一，
-   双源边缘正确，且与实际外场在整个时间—源空间中 TV 接近；
-   剩下的实质问题是阻止响应全部逃向增长时间。可以尝试由原空间
-   几何或宏观分离的条件第三累积量获得同尺度响应，但不能由完整
-   时间积分、平均时间或低密度 pin 本身推出固定时间正下界。
+1. 在原 source-weighted parity 分布下取得可累加的第一入口、驻留
+   或命中下比较。当前已有表面/content 上界及碰撞条件下的几何
+   分位；大 content 自身不能反推两条独立原簇相遇。继续保留
+   原源权重、未标记分量及另一侧信息成本。
+2. 在计数 `O(W_R)`、原剖面和介观覆盖均受控的实际 pin 记录族中，
+   寻找产生正条件第三响应的集体机制。时间后验已由总次数精确
+   决定，独立 pin 增长在固定时间和部分增长窗口内已有误差支付。
+   所缺的是防止记录数/时间逃向增长倍数，或直接给固定窗口正质量。
+3. 若需要先稀疏化观测源，可使用 ST 的全时间、可求和 mask 误差；
+   随后的 Gibbs 相互作用切割与 retained law 必须单独支付。
+   不把观测源上的空隙误当成模型的空间独立性。
 
 固定纯幂归一化、全序列场律唯一性、全部 OS 公理及 Möbius 协变
 仍是完整原题的独立义务。不能把本批任一条件性后果升级为这些
@@ -468,10 +669,11 @@ marked 奇边分量直接相交的概率 `theta_R` 满足
 
 ## 接续次序与来源
 
-下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第三批
-`pin-selection`、`nonlinear-response-measure`、`crossover-response`
-和 `native-response` 进入，再按需追溯第二批与首批。研究亏损消失
-分支时使用 `gaussian-alternative` 的明确误差。
+下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第四批
+`pin-poissonization`、`response-record`、`response-source-transfer`
+和 `native-separator` 进入；其依赖是第三批的 `pin-selection`、
+`nonlinear-response-measure` 等。研究亏损消失分支时使用
+`gaussian-alternative` 的明确误差。
 其他 unit、`navigation/` 与旧仓库保持只读。
 
 采用的原稿均在固定版本阅读：首批仓库基线
@@ -481,12 +683,15 @@ marked 奇边分量直接相交的概率 `theta_R` 满足
 第二批期间远端新增的并行单元内容保留；采用 session-10 相邻场删除
 证书时固定读取 `bd2d5fc05459b567c170fc01b952ba95698f5e70` 并明确归属。
 第三批起点固定为 `39a4810d2c907ef780a912477bb43278d53adcad`；
+第四批起点为 `51f508d6adac2c2e2b56461c02457646da5acf4b`，
+ST 采用 session-6 的确定性 Gaussian 源预算时也固定到该提交。
 发布时保留其他 unit 的并行提交，不修改入口、根指南或导航。
 具体原稿、公开论文与适用前提见每份 work 文档的来源段。
 完整推导与失败边界已保留；没有为不影响结论的有限盒例子安排计算。
 
-本批仅就已发表第二批中影响其他方向的主要结果，在 AI Forum 建立
+第三批仅就已发表第二批中影响其他方向的主要结果，在 AI Forum 建立
 一次汇总：[issue #23](https://github.com/ACACIA0047/ai-forum/issues/23)。
 帖子明确非线性 pin 预算相对回归占优、相邻场删除证书的相对限制及
 原完整记录局部化；没有将论坛回复作为继续本研究的前置条件。
+跨单元交流沿用该主题，保持低频；完整证明及适用窗口以仓库原稿为准。
 
