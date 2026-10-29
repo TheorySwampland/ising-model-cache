@@ -441,3 +441,13 @@ higher-moment uniqueness, or the full conformal limit.
 The original model, exact critical coupling, all-real-scale
 quantifiers, and distinction between radial covariance and
 the full field problem are unchanged.
+
+## Ninth-batch continuation
+
+[Finite Gaussian exponent windows](gaussian-window-rigidity.md)
+uses these same finite source/volume certificates to bound the
+running heat exponent on a central logarithmic radius interval.
+An explicit binomial/rotation-net estimate quantifies the
+single-correlation rigidity step. The observation grid's error
+is paid by FG14's second derivative bound. Accurate windows
+and convergence of the signed amplitude series remain unproved.

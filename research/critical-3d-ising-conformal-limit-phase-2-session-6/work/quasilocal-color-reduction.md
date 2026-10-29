@@ -434,3 +434,15 @@ or the full conformal-limit proposition.
 No limiting IIC coefficient or critical exponent is imported.
 The original fixed model and its normalization requirements
 remain unchanged.
+
+## Ninth-batch continuation
+
+[One-source scalar projection](gaussian-scalar-projection.md)
+shows that one Gaussian regression experiment suffices for
+whole-Schwartz strong matching of the actual critical quartic
+field and its own sign marginal. Its exact spectral phase
+bounds separate a vanishing projection residual from the signed
+drift needed for a fixed scalar. The remaining cluster coefficient
+need not be controlled separately for every source shape, but
+its one-Gaussian concentration and amplitude are still unproved.
+This is not a comparison with the original Ising sign law.

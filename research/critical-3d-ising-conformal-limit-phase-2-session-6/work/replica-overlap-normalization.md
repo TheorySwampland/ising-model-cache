@@ -587,3 +587,16 @@ The new results above concern the exact two-replica composite,
 its field normalization, and its conditional full-law selection.
 They leave the original magnetic non-Gaussian conformal-limit
 problem open.
+
+## Ninth-batch continuation
+
+[Joint replica decoupling](replica-joint-decoupling.md) proves
+the joint extension under the same \(Q_R\to0\) premise:
+all finitely many pair overlaps converge to independent unit
+white noises. A replica cycle expansion and GKS squeeze pay
+the mixed moments; a four-cycle operator estimate also makes
+the noises independent of all constituent magnetic scaling
+limits along their actual convergent subsequences. Conditional
+convergence against complete base replicas has its precise
+additional-replica scope. None of these conclusions selects
+the magnetic field law or its fixed amplitude.

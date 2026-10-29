@@ -593,3 +593,16 @@ critical family. Exact large stopping moments and the
 rare late tail remain compatible with its failure; none
 has been used to infer fixed-time capture. Fixed amplitude,
 full-law uniqueness and the conformal-limit goal remain open.
+
+## Ninth-batch continuation
+
+Session 3's new FP/RP results now capture a fixed fraction of
+the original Binder mass by one normalized iid or Poisson time,
+without an additive error. [Response-clock stability](response-clock-stability.md)
+credits those results and strengthens their clock localization:
+the actual expected nonlinear rate is at least
+\(c_{f,T}\mathfrak B_R n/W_R\) at every count through \(TW_R\).
+A response-weighted Poisson tail and multiplicative persistence
+also give local formation-stop masses and a Gamma-clock density
+lower bound. The scale-uniform positive Binder/stopping floor
+is still open; relative capture does not supply its amplitude.

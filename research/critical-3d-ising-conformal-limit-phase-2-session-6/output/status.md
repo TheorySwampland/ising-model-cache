@@ -1,9 +1,9 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **finite Gaussian normalization certificates, exact
-formation-clock entropy, complete quasilocal color reduction,
-and a conditional full-law theorem for the actual replica overlap**.
+interface: **quantitative Gaussian exponent windows, one-source
+whole-field scalar projection, relative magnetic-response localization,
+and joint replica white noise independent of magnetic scaling limits**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -30,6 +30,9 @@ bf302bbe86c31ecef94fc7b8ae8ce0ceb0f332eb.
 It was committed as 1b5a50ee7d692275cce2f1408241dd0b99da4908.
 The eighth batch started at
 534333a2609094e7afb9df3a50a9d7817a4a6dd9.
+It was committed as 150eea200aa9a1db5d78485121f9ad0b0a77b930.
+The ninth batch started at
+cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -63,6 +66,12 @@ connection bound, and session 1's overlap FKG and signal-collapse
 criterion. It retains the exact source laws, credits those inherited
 results, and proves the new finite-certificate, clock, quasilocal and
 overlap-law consequences stated in Section 12.
+The ninth batch uses the complete cluster-coefficient and first-color
+results from sessions 7 and 8, and session 3's stronger relative
+pin-response transport and persistence estimates. It develops finite
+Gaussian rigidity, a one-source scalar-matching criterion, and the
+joint replica cycle/operator argument rather than re-proving those
+inputs. Its new results are recorded in Section 13.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -70,19 +79,19 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch turns the radial amplitude criterion into a signed
-series of finite free-box Gaussian correlations with summable source,
-volume and quadrature errors. An exact entropy identity connects the
-formation-curvature and magnetic clocks; one-prefix stopping and Binder
-noncollapse become quantitatively equivalent with algebraic errors.
-Complete quasilocal color reduction pays higher hardening orders
-uniformly toward hard spins, retaining the first-color geometric marks.
-For the actual two-replica overlap, slow variation of the bubble selects
-the entire canonical white-noise law and all Schwartz moments.
-Section 12 records these results and their scope.
-The finite series' convergence, positive pressure variance, positive
-early magnetic response, and the original non-Gaussian full-sequence
-field law remain open.
+The latest batch makes the single Gaussian correlation criterion
+quantitative on finite logarithmic radius windows. It also shows that
+one Gaussian physical/sign regression determinant controls the complete
+Schwartz field under the actual quartic/sign coupling, with a separate
+signed condition for the scalar amplitude. On the original slow-bubble
+branch, every finite replica-pair array has an independent white-noise
+limit. A four-cycle operator estimate makes these noises independent
+of all constituent magnetic scaling limits, with all mixed moments.
+The new relative pin-response bounds are kept distinct from a positive
+scale-uniform Binder floor. Section 13 records the precise new results.
+Actual correlation convergence, fixed magnetic amplitude, positive
+pressure variance, and the original non-Gaussian full-sequence field
+law remain open.
 
 The common quantity is
 
@@ -95,17 +104,17 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--12 extend their scope and specify the remaining
+conclusions; Sections 7--13 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
 
 | Gate | Current state | Available estimates and remaining requirement |
 | --- | --- | --- |
-| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit together with convergence of \(\operatorname{Corr}(M_R,M_{2R})\). Finite free-box correlations on a sparse logarithmic schedule now certify the latter at vanishing error. Neither limit nor pressure noncollapse is proved. |
-| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | One mixed Gaussian correlation limit is equivalent to radial-mass regular variation and selects its index in \([3/2,2]\). Adding the positive pressure-variance limit selects \(q=(3+\rho)/2\). The finite approximation does not prove Cauchy control or require a pointwise exponent or rotation premise. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | A signed weighted series of finite mixed correlations is equivalent to fixed radial mass amplitude. Its replacement and quadrature errors have a uniform summable tail. Together with the positive pressure-variance limit it fixes b's amplitude; the intrinsic signed series is still uncontrolled. |
-| Full-law and higher-moment uniqueness | **Unproved** | One-prefix formation stopping is quantitatively equivalent to a positive Binder deficit, but neither is bounded below. Complete higher-color hardening terms are controlled at the actual critical state; the first-color marks and critical-tube rate remain. A full white-noise theorem holds conditionally for the two-replica overlap only, not for the original magnetic field. |
+| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit and convergence of one mixed Gaussian correlation. Finite free-box windows now bound the running heat exponent quantitatively; no increasingly accurate windows or pressure noncollapse are proved. |
+| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | The same correlation limit selects radial index \(\rho\in[3/2,2]\); a positive pressure-variance limit then selects \(q=(3+\rho)/2\). Explicit finite phase bounds do not establish these limits. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | The finite signed mixed-correlation series still retains the intrinsic amplitude drift. The new quartic/sign scalar criterion separately requires convergence of its own signed regression drift; it does not identify that scalar with the original Ising amplitude. |
+| Full-law and higher-moment uniqueness | **Unproved** | One Gaussian determinant now suffices for whole-source quartic/sign matching, but its limit is unproved. On \(Q_R\to0\), all replica overlaps converge to independent white noises independent of any actual magnetic scaling limits. The original magnetic law and a positive Binder floor are not selected. |
 
 Nonzero pressure tangents, the target two-point normalization and special
 conformal covariance retain their separate obligations. Session 7's
@@ -1841,7 +1850,245 @@ from a magnetic limit is asserted. The three-dimensional
 current-avoidance localization needed by the attempted thermal route
 remains unpaid.
 
-## 13. Best next research targets
+## 13. Ninth batch: quantitative windows, scalar projection, and joint replicas
+
+### 13.1 A finite mixed-correlation window bounds the running exponent
+
+[Finite Gaussian exponent windows](../work/gaussian-window-rigidity.md)
+quantifies the harmonic step in Section 11.1.
+Let \(g(t)=\log F(e^t)\),
+\(\alpha=\frac12\log(5/2)\), \(\beta=\log2\), and
+\(d=\alpha-\beta/2>0\). The exact mixed Gaussian convolution
+retains the small lattice correction. If its logarithmic correlation
+stays within \(E\) of
+\((3-\rho)\log(4/5)/2\) on \([T-H,T+H]\),
+put \(\epsilon=E+Z(T-H)\), where \(Z\) bounds that correction.
+The inherited heat-posterior moment bound gives
+\(0\le g'\le3\) and the definite bound \(|g''|\le100\).
+
+Differentiating the small difference defect by a centered
+finite difference costs \(O(\sqrt\epsilon)\).
+Finite binomial averaging then gives approximate periods
+\(\alpha,\beta\), with error
+\[
+ \Delta_n=\frac6{\sqrt{n+1}}+(2n+1)\,20\sqrt\epsilon.
+\]
+Let \(\omega_N\) be the covering radius of
+\(\{j\alpha\bmod\beta:0\le j\le N\}\).
+For \(H\ge A+n+6\), the new explicit estimate is
+\[
+ \sup_{|s|\le A}|g'(T+s)-\rho|
+ \le
+ \frac{\epsilon+(\alpha+\beta/2)
+                  [(2N+1)\Delta_n+100\omega_N]}{d}.
+\]
+An elementary separation bound for unequal powers of two and
+five gives \(\omega_N\le16/\log(N+2)\). Optimizing the displayed
+integers yields a coarse bound
+\[
+ \sup_{|s|\le A}|g'(T+s)-\rho|
+ \le
+ \frac C{\log(e+[H^{-1/2}+\epsilon^{1/6}]^{-1})}
+ \qquad(H\ge2A+20).
+\]
+The finite-net form permits sharper arithmetic input.
+
+Section 12.1's finite free/wired construction applies at every
+grid radius. If each logarithmic correlation has certified error
+\(2\nu\), and the logarithmic grid spacing is at most \(h\),
+the continuum window premise costs only
+\[
+ E\le E_{\rm fin}+2\nu+C_2h^2/8.
+\]
+Thus finite physical-source observables give quantitative
+intervals for the running heat and Gaussian-variance exponents.
+The actual model is not shown to possess increasingly accurate
+windows. The signed amplitude series and positive pressure
+variance retain their separate obligations.
+
+### 13.2 One Gaussian regression controls the whole coupled field
+
+[One-source scalar projection](../work/gaussian-scalar-projection.md)
+fixes one sufficiently large finite \(g\) at its actual critical
+quartic law. Let \(X_R=\sum\psi_R\phi\), \(S_R=\sum\psi_Rs\),
+where \(s=\operatorname{sign}\phi\) is that law's own sign field,
+and set
+\[
+ V_R=E S_R^2,\qquad c_R=E(X_RS_R)/V_R,\qquad
+ d_R^2=E(X_R-c_RS_R)^2/V_R.
+\]
+The inherited complete bond-record mean and covariance bounds
+give positive upper and lower bounds for \(c_R\), and common
+source/moment envelopes in units of \(\sqrt{V_R}\).
+
+A positive Fejér quadratic form and the exact Gaussian Fourier
+transform prove, on the same law,
+\[
+ d_{\lambda R}\le\lambda^3d_R,\qquad
+ |c_{\lambda R}-c_R|\le\lambda^3d_R\quad(\lambda\ge1).
+\]
+A smooth Fourier cutoff, with its high-frequency tail paid in
+the physical source seminorm, gives
+\[
+ \frac{\|X(f(\cdot/R))-c_RS(f(\cdot/R))\|_2}{\sqrt{V_R}}
+ \le C_fe^{2K^2}d_R+C_{f,N}K^{-N},
+ \qquad 1\le K<\pi R/2 .
+\]
+Consequently \(d_R\to0\) for this one Gaussian source gives
+whole-field matching with the common running scalar \(c_R\),
+in a fixed negative Hermite norm and at every fixed moment
+order. Dyadic radii suffice. Equivalently, the one-source
+physical/sign correlation tends to one.
+
+A fixed scalar still needs its amplitude drift. The exact
+Gaussian cross-source derivative is
+\[
+ \gamma_R=\frac{dc_R}{d\log R}
+ =\frac{2E[(X_R-c_RS_R)S(\partial_{\log R}\psi_R)]}{V_R},
+ \qquad |\gamma_R|\le(16\sqrt2/e)d_R.
+\]
+The signed integral of \(\gamma_R\) converges if and only if
+\(c_R\) does. The sufficient budget
+\(\sum_n d_{2^n}<\infty\) gives, for \(2^n\le R\le2^{n+1}\),
+\[
+                  |c_R-c|\le16\sum_{k\ge n}d_{2^k}.
+\]
+Session 7's exact mass-biased cluster determinant now needs
+concentration and mean convergence for one Gaussian experiment,
+rather than separate source-shape premises. Neither is proved.
+The quartic sign law is not identified with the original Ising
+law, and these one-law estimates do not pay a calibrated
+interaction score or relative critical tube.
+
+The publication refresh also incorporates session 8's concurrent
+cluster-walk criterion at 581647a3f1438600ed03cb349662f6169a96bf9d.
+Its geometric proof requires bounded logarithmic source gradient,
+which the Gaussian does not have. The new source
+\(\theta(x)=\prod_{j=1}^3\operatorname{sech}x_j\) meets that
+condition and has an explicitly positive Fourier transform.
+Its variance is comparable to the Gaussian variance, and its
+vanishing regression defect is equivalent to the Gaussian one.
+Thus a common corrected-mark mean under every attainable
+theta-rooted subsequential law is equivalent to strong fixed-scalar
+matching for the whole Schwartz field. The concurrent
+\(t_R=o(R^2)\) smoothing window applies directly to theta;
+no common invariant mean or mixing rate is proved here.
+
+### 13.3 The unchanged iid flow has a relative lower response-rate profile
+
+[Response-clock stability](../work/response-clock-stability.md)
+uses session 3's newly paid \(c\mathfrak B_R\) fixed-prefix
+capture and compensated multiplicative persistence as inputs.
+Here
+\[
+ \mathcal K_R(A)=
+ \sum_iw_i\frac{-\kappa_{3,\mu_A}(X_R,X_R,\sigma_i)}
+                         {1+\mu_A\sigma_i}
+\]
+is the actual pure nonlinear response rate. The iid visit law
+remains \(w_i/W_R\); repeats and all denominators are retained.
+
+The new finite tail estimate keeps the positive original-component
+feedback rather than replacing it by one. With \(u=N/W\),
+\(0<\gamma<1\), \(a_\gamma=\log(1/\gamma)-1+\gamma\),
+and \(\bar\delta=K/(2v)\), it gives
+\[
+ \mathcal T_N
+ \le e^{-a_\gamma N}\mathcal F_{\rm P}(u)
+ \le e^{-a_\gamma N}u^2\bar\delta.
+\]
+This error is relative to the same fourth-deficit mass.
+The resulting quadratic capture begins at a fixed number of
+visits independent of scale and Binder amplitude.
+The inherited generator lower bound
+\(\mathcal G_0\mathcal K\ge-(2m_A+4M)\mathcal K\)
+then propagates the average captured rate to each later count.
+The exact one-pin seed pays the remaining finitely small counts.
+
+For every fixed \(T>0\), eventually in the original critical
+source scale,
+\[
+ E\mathcal K_R(A_n)\ge
+       c_{f,T}\mathfrak B_R\,n/W_R
+       \quad(1\le n\le\lfloor TW_R\rfloor),
+\]
+\[
+ E\mathcal K_R(A_t^0)\ge c'_{f,T}\mathfrak B_R\,t
+       \quad(0\le t\le T)
+\]
+for the ordinary Poisson input. Hence each fixed normalized
+time interval carries a positive multiple of the existing
+Binder mass. Session 4's stepwise curvature domination also
+gives local formation-stop masses and a lower density for its
+independent Gamma clock.
+No positive scale-uniform Binder floor, matching upper rate,
+universal profile or growing-time window is established.
+
+### 13.4 Joint replica white noises decouple from every magnetic limit
+
+[Joint replica decoupling](../work/replica-joint-decoupling.md)
+keeps any fixed number of independent original spin replicas,
+and the overlap fields
+\[
+ \mathcal O_R^{ab}(f)=
+ \frac{\sum_xf(x/R)\sigma_x^{(a)}\sigma_x^{(b)}}
+                         {\sqrt{R^3B_R}} .
+\]
+Under the same original condition
+\(Q_R=\chi_R^2/(R^3B_R)\to0\), they converge jointly,
+along all real scales and with all Schwartz mixed moments,
+to independent unit Gaussian white noises, including pairs
+that share a replica.
+
+The new moment argument expands each replica's Wick bound.
+Every occurrence has two differently colored incident edges,
+so the pairing graphs are cycles. Two-cycles occur only between
+the same pair label and give the desired covariance. Longer
+cycles obey the original covariance-matrix trace bound
+\[
+ (R^3B_R)^{-\ell/2}
+               \operatorname{tr}(\mathbf G_R^\ell)
+ \le C_\ell Q_R^{(\ell-2)/2}.
+\]
+GKS provides the matching lower product of one-pair moments
+when every pair label occurs evenly. This supplies the complete
+joint Gaussian law; vanishing pairwise covariance alone is
+not used to infer independence.
+
+Duplicating additional replicas proves mean-square convergence
+of conditional overlap test expectations given complete base
+replicas, provided each observed pair has an additional endpoint.
+There is also a stronger simultaneous magnetic statement.
+For a fixed bounded continuous overlap test \(H\), let
+\[
+ k_R(\sigma,\sigma')=
+ H(\mathcal O_R(\sigma,\sigma'))-EH(W)
+\]
+be its integral-operator kernel on \(L^2(\mu)\). The exact
+four-cycle identity gives
+\[
+ \|K_R\|_{\rm op}^4
+ \le \operatorname{Tr}[(K_RK_R^*)^2]
+ =E[k_{12}\overline{k_{32}}k_{34}\overline{k_{14}}]
+ \longrightarrow0.
+\]
+The four distinct pair limits are independent. Replacing the
+edges of any finite replica graph one at a time now pays
+factorization against products of arbitrary individually
+\(L^2\)-bounded one-replica tests. Characteristic functions
+and the original moment envelopes give joint convergence of
+the white noises with all constituent magnetic scaling fields,
+independent of their entire limiting collection.
+
+The magnetic fields must have their own actual convergent
+subsequence or full-sequence limit; none is selected here.
+Uniform independence from arbitrary nonseparable, scale-dependent
+functions of all full spin configurations is not claimed.
+Conditioning on both complete constituents still determines
+their overlap. The new statement is about the specified
+macroscopic fields and separable replica tests.
+
+## 14. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -1864,6 +2111,8 @@ of the following substantive missing estimates:
 3. **One finite Gaussian correlation series and its signed drift.**
    Prove Cauchy control for the finite correlations in Section 12.1,
    or convergence of their signed weighted defect series.
+   Section 13.1 now quantitatively converts a finite accurate
+   correlation window into a central running-exponent bound.
    All source-tail, thermodynamic replacement and quadrature errors
    are already summable. Their intrinsic drift and a separate
    positive radius-1 pressure variance limit remain the targets.
@@ -1885,29 +2134,29 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
-6. **Localize the actual formation-curvature stopping law.**
-   Section 12.2 makes positive stopping at one normalized prefix
-   equivalent to a positive Binder deficit with algebraic errors.
-   Prove this floor using the original iid law, or exhibit a physical
-   sampling construction with a paid information budget. A changed
-   adaptive rule must retain and charge its actual law; the entropy
-   obstruction does not itself supply an early-response mechanism.
-   The replica white-noise branch in Section 12.4 is a separate
-   actual-law alternative, not a magnetic response floor.
+6. **Obtain a scale-uniform Binder mass or a further response constraint.**
+   The new Section 13.3 already pays relative capture throughout
+   every fixed normalized iid/Poisson interval. The amplitude
+   \(\mathfrak B_R\) can still vanish. Seek a positive floor,
+   a useful matching upper profile, or a paid extension to growing
+   windows. Changed adaptive histories retain their information
+   costs. Joint replica decoupling in Section 13.4 identifies the
+   signal-collapse branch without supplying a magnetic Binder floor.
 7. **Control the calibrated interaction and mean-velocity response.**
    Section 11.4 pays the leading quadratic contact for the full
    physical source and cancels it between calibration fields.
    Section 12.3 additionally pays the complete higher-color
    conditional-mean sector at actual critical states. Control the
-   surviving first-color geometric marks, interaction response,
-   and relative critical-tube rate before claiming fixed-strength
-   amplitude transfer or universality.
+   surviving first-color geometric marks through the one-Gaussian
+   determinant in Section 13.2, then its signed scalar drift.
+   Interaction response and the relative critical-tube rate remain
+   separate before fixed-strength amplitude transfer or universality.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 14. Source ledger and continuation notes
+## 15. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -2062,6 +2311,36 @@ early signal without an absolute comparison-error subtraction.
 That signal may still vanish; the newly located rare current
 tail and fixed-window screening costs do not close the
 positive bounded-time response or ordinary boundary-mean gates.
+
+The ninth batch pins its new dependencies in the four manuscripts.
+Session 3's relative-pin-transport.md, pin-forcing-persistence.md,
+mixed-current-budget.md and relative-complement-response.md are
+used at their exact original component and ordinary pin laws.
+Their relative fixed-prefix capture and compensated generator are
+inherited; the new Poisson tail and all-count rate localization
+are distinguished from them. Session 7's
+cluster-coefficient-response.md and session 8's
+full-mean-color-projection.md supply the complete coupled
+physical/sign objects, conditional bounds and first-color
+determinant. The new spectral argument pays passage from one
+Gaussian source to the entire Schwartz family and retains its
+separate signed scalar drift.
+
+The replica note builds on the preceding actual-overlap theorem,
+using the original Wick and GKS inequalities. Its cycle expansion,
+conditional replica duplication, and four-cycle operator telescope
+are given in full. Session 1's overlap-moment-21.md was consulted;
+its conditioning on the complete overlap differs from the complete
+base-spin conditioning here. The Gaussian window note keeps the
+exact old convolution and lattice error, and proves its finite
+arithmetic and harmonic estimates directly. The classical bounded
+harmonic background was checked in the cited primary reference;
+no new exponent or continuum covariance theorem is imported.
+Other-unit changes remain read-only and are preserved at publication.
+The final refresh read session 8's new status and
+conditional-amplitude-mark-matching.md; the adopted CM proof
+was read in full for the product-sech bridge. Its attainable
+rooted-law and source-gradient hypotheses are retained.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

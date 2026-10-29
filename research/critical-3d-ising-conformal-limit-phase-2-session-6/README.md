@@ -4,21 +4,39 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The eighth batch
-replaces the Gaussian amplitude criterion by a signed series of finite
-free-box observables with summable errors, identifies an exact
-formation-clock/magnetic-response entropy bridge, and reduces complete
-quasilocal hardening records to their surviving low-color sectors.
-For the actual two-replica overlap, a slowly varying bubble is equivalent
-to a full Gaussian white-noise limit under its canonical normalization.
-That composite-field theorem does not select the original magnetic law.
-The required amplitude convergence, positive fixed-time magnetic
-response, first-color scalar matching, and conformal field remain open.
+**Current conclusion:** the full problem remains open. The ninth batch
+gives quantitative finite-window bounds for the running Gaussian
+exponent and reduces strong quartic/sign field matching to one Gaussian
+regression experiment plus a separate scalar-drift condition.
+On the slow-bubble branch, all finitely many actual replica overlaps
+converge jointly to independent white noises, independent of all
+constituent magnetic scaling limits. These results keep their original
+laws and normalization assumptions. They do not prove the required
+correlation convergence, fixed magnetic amplitude, positive Binder
+floor, or full conformal field.
+
+## Work from the ninth batch
+
+Starting snapshot: cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
+The unit entry was reread in full. Related units were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Finite Gaussian exponent windows](work/gaussian-window-rigidity.md) | A finite interval on which the actual mixed Gaussian correlation is nearly constant gives an explicit bound for the central running heat exponent. Binomial averaging and a finite irrational-rotation net make the former qualitative rigidity quantitative. Finite free-box source certificates pay the observation errors; increasingly accurate actual windows are still unproved. |
+| [One-source scalar projection](work/gaussian-scalar-projection.md) | For the actual critical quartic field and its own sign marginal, one Gaussian regression residual controls the entire Schwartz field under their original coupling. Exact phase bounds extend dyadic control to all real radii. A product-sech source connects the criterion to the concurrent cluster-walk invariant-mean problem. A separate signed drift selects a fixed scalar; the required limits remain unproved. |
+| [Response rates on the original pin clock](work/response-clock-stability.md) | A Poisson-tail estimate proportional to the actual feedback mass and the inherited multiplicative persistence give \(E\mathcal K_R(A_n)\ge c_{f,T}\mathfrak B_R n/W_R\) at every count \(1\le n\le TW_R\). Every bounded normalized interval captures a positive fraction of the existing Binder mass. This does not provide a scale-uniform Binder floor. |
+| [Joint replica decoupling](work/replica-joint-decoupling.md) | Under the original \(Q_R=\chi_R^2/(R^3B_R)\to0\) condition, all finitely many pair overlaps converge jointly to independent unit white noises with all Schwartz moments. Replica cycle bounds and a four-cycle operator argument also make the noises independent of all constituent magnetic scaling limits, along their actual convergent subsequences. |
+
+The scalar-projection statement concerns a quartic law and its own sign
+marginal, not a transfer to the original Ising model. The joint replica
+theorem neither selects a magnetic limit nor asserts independence from
+arbitrary scale-dependent joint functions of complete spin configurations.
 
 ## Work from the eighth batch
 
 Starting snapshot: 534333a2609094e7afb9df3a50a9d7817a4a6dd9.
 The unit entry was reread in full. Related units were consulted read-only.
+Published in 150eea200aa9a1db5d78485121f9ad0b0a77b930.
 
 | Note | Result and scope |
 | --- | --- |
