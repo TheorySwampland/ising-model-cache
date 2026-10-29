@@ -1,0 +1,100 @@
+{
+  "interval_t": [
+    "1/5",
+    "1/4"
+  ],
+  "r": "3/10",
+  "variables": 6,
+  "orbit_keys": [
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ]
+  ],
+  "total_checks": 9421,
+  "unique_rational_checks": 87,
+  "exact_zero_rational_functions": 1,
+  "max_subdivision_depth": 0,
+  "check_counts": {
+    "orbit": 6,
+    "edge": 1,
+    "perp": 1,
+    "star": 63,
+    "GKS1": 128,
+    "GKS2": 8256,
+    "pincov": 21,
+    "centralPinGHS": 56,
+    "MTP2": 672,
+    "RP": 217
+  },
+  "max_numerator_degree": 36,
+  "max_denominator_degree": 30,
+  "rp_blocks": 40,
+  "samples": {
+    "1/5": [
+      "21/250",
+      "20856407/70093750",
+      "63/500",
+      "17577661/70093750",
+      "20856407/280375000",
+      "46903571/280375000"
+    ],
+    "1/4": [
+      "89/1000",
+      "15858422647/49802272000",
+      "267/2000",
+      "1355194181/4980227200",
+      "15858422647/199209088000",
+      "329002853/3064755200"
+    ]
+  },
+  "status": "exact central-pin hierarchy obstruction; not an infinite-volume Ising law",
+  "central_offdiagonal_covariance_certificate": {
+    "zero": false,
+    "depth": 0,
+    "min_numerator_bernstein": "34568803/3932160000",
+    "min_denominator_bernstein": "71776/390625",
+    "degree_n": 10,
+    "degree_d": 9
+  },
+  "other_pin_GHS_countercondition": {
+    "parameter_t": "1/5",
+    "pin": "e1",
+    "source_sites": [
+      "-e1",
+      "e2",
+      "-e2"
+    ],
+    "expression": "-h+3*q^2-2*q^3; q=E(two distinct leaves), h=E(four distinct leaves)",
+    "q": "1548377/8411250",
+    "h": "3536288/35046875",
+    "value": "-1743153902974915879/148772147699707031250",
+    "excluded_constraint": "GHS after a noncentral plus pin"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction; no floating point",
+  "scope": "Listed finite divergence and Gram certificates only; all-size proof and Ising inputs are in the note.",
+  "scalar_identity_sizes": [
+    1,
+    12
+  ],
+  "stencils": [
+    {
+      "tile": [
+        1,
+        1
+      ],
+      "depth": 1,
+      "zero_sum_dimension": 0,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "0",
+      "largest_basis_energy": "0",
+      "gram_slack_psd": true,
+      "positive_pivots": 0,
+      "zero_pivots": 0
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "depth": 2,
+      "zero_sum_dimension": 1,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "1/2",
+      "largest_basis_energy": "1",
+      "gram_slack_psd": true,
+      "positive_pivots": 0,
+      "zero_pivots": 1
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "depth": 2,
+      "zero_sum_dimension": 3,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "1/2",
+      "largest_basis_energy": "1",
+      "gram_slack_psd": true,
+      "positive_pivots": 0,
+      "zero_pivots": 3
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "depth": 3,
+      "zero_sum_dimension": 5,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "1",
+      "largest_basis_energy": "29/18",
+      "gram_slack_psd": true,
+      "positive_pivots": 5,
+      "zero_pivots": 0
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "depth": 3,
+      "zero_sum_dimension": 8,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "1",
+      "largest_basis_energy": "16/9",
+      "gram_slack_psd": true,
+      "positive_pivots": 8,
+      "zero_pivots": 0
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "depth": 4,
+      "zero_sum_dimension": 3,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "3/2",
+      "largest_basis_energy": "2",
+      "gram_slack_psd": true,
+      "positive_pivots": 3,
+      "zero_pivots": 0
+    },
+    {
+      "tile": [
+        3,
+        4
+      ],
+      "depth": 4,
+      "zero_sum_dimension": 11,
+      "divergence_verified_on_basis": true,
+      "energy_factor": "3/2",
+      "largest_basis_energy": "41/18",
+      "gram_slack_psd": true,
+      "positive_pivots": 11,
+      "zero_pivots": 0
+    }
+  ],
+  "six_face_energy_factor": "3*(ell-1)",
+  "critical_parameter_upper_input": "1531/6000",
+  "subgaussian_factor_upper": "1531/2000*(ell-1)",
+  "two_spin_loewner_obstruction": {
+    "tanh_J": "1/5",
+    "tanh_h2": "1/2",
+    "tanh_h1": "-1/10",
+    "covariance_12": "5/33",
+    "mean_spin_2": "16/33",
+    "difference_off_diagonal": "8/165",
+    "difference_determinant": "-64/27225"
+  }
+}

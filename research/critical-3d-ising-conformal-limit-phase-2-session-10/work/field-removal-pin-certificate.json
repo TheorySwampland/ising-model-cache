@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "arithmetic": "integer multivariate polynomials and fractions.Fraction",
+  "scope": "Universal tilt algebra, rational constants, and listed cubic neighbor geometries; model inequalities are proved in the note.",
+  "tilt_identity": {
+    "formal_variables": [
+      "m_a",
+      "m_b",
+      "m_c",
+      "m_ab",
+      "m_ac",
+      "m_bc",
+      "m_abc",
+      "r"
+    ],
+    "cleared_denominator": "(1-r*m_a)^3",
+    "normal_form_terms_each_side": 20,
+    "difference_terms": 0,
+    "universal_polynomial_identity": true
+  },
+  "parameter_interval_t": [
+    "1/5",
+    "1/4"
+  ],
+  "sech_squared_at_upper_endpoint": "11390625/66863329",
+  "sech_squared_floor": "1/6",
+  "strict_sech_margin": "1480421/401179974",
+  "chain_regression_slope_floor": "1/30",
+  "perpendicular_neighbor_covariance_floor": "1/5400",
+  "distinct_neighbor_pinned_cumulant_floor": "1/72900000",
+  "geometry": {
+    "neighbor_triples": 20,
+    "induced_two_edge_paths_avoiding_pin": 40
+  }
+}
