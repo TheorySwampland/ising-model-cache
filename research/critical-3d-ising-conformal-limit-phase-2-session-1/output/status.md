@@ -2,7 +2,7 @@
 
 日期：2026-10-29（UTC）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第十九批。共享输出分母下的 \(O(t^2A)\) 真实偶响应界已扩大到每个割点分支至多两个相互作用观察点，保留原独立掩码和正源，并给出固定预算正差及正信号的集体模型族。完整 overlap 源核比较现可穿过任意深度的两端点块树，常数取局部传递的最大值；进一步允许含源 rooted 块分布在任意多个不同 backbone 顶点，连接块内部仍保持无源。另取得一般原图的精确源方差删除能量界和保留随机流增益的加边微分式。全部新增结果为作者层面探索推导。原临界立方格的多点连接、全尺度正信号、固定预算实际余量、固定纯幂场极限及完整共形命题仍未完成。
+**原题仍开放。** 本单元已完成第二十批。共享输出分母下的 \(O(t^2A)\) 真实偶响应界现覆盖每个割点分支任意固定有限个观察点，只需原观察点的 incident 耦合总额有界，并保留原独立掩码、全部高阶块特征和正源。完整 overlap 源核比较另扩展到任意深度、任意分叉且各处均可含正源的三角形块树，常数只依赖原耦合上界；一般有限原图上还得到保留查询根时的混合响应观测单调性。实际揭示律的平均源删除平衡给出新的能量加权判据，并保留零物理收益的方差历史。全部新增结果为作者层面探索推导。原临界立方格的多点连接、全尺度正信号、固定预算实际余量、固定纯幂场极限及完整共形命题仍未完成。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -3421,18 +3421,174 @@ NB 的一般归一化两点 current 比较继承 NR，Gaussian 上比较和奇�
 
 原临界立方格不是这些独立块网络，原全尺度正信号、固定预算实际余量、固定纯幂幅度和完整共形场极限仍未完成。本批没有把结构类定理或一般图的条件能量判据改称原题证明。
 
+## 第二十批：任意固定观测块、含源三角块树和平均删除平衡
+
+第十九批已发布为 `63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d`。本批从远端 `2b4400ed76ca5dc281ce0b6d05c7d4be92691549` 继续，完整重读根指南和本单元 `ENTRY.md`，并确认本单元已发布内容未变。新增推导见 [retained-response-19.md](../work/retained-response-19.md)（MB1–MB33）、[overlap-triangle-19.md](../work/overlap-triangle-19.md)（ST1–ST25，含 ST20a–ST20b）及 [overlap-balance-19.md](../work/overlap-balance-19.md)（AR1–AR19）。没有组织独立复核轮次、重算旧证书或进行数值例子扫描。
+
+### 任意固定大小观察块的真实归一化
+
+删除原割点 \(o\) 后，每个分支现可观察至多任意固定 \(m<\infty\) 个站点；不观察 \(o\)。分支体积、内部环数和未观察站点的耦合均不受此定理约束。假设每个观察点的原 incident 耦合总额至多 \(\Lambda<\infty\)，源仍为全原图上的非负线性源，可以包含根和隐藏站点。
+
+MB4 将 NR 的原两点 current 比较扩展到任意偶数集合 \(A_0\)：
+\[
+0\le c_{A_0}:=
+\frac{\langle\sigma_{A_0}\rangle}{C}
+\operatorname{Cov}(X^2,\sigma_{A_0})
+\le
+(1-\langle\sigma_{A_0}\rangle^2)
+\sum_{\{i,j\}\subset A_0}Q_w(i,j\in S).
+\]
+证明完整保留 marked component 的删域补图，并分别计算零、奇数、正偶数交集；没有把 posterior 条件律替换成独立流。对奇数局部特征 \(T\)，两次已有 Ising Wick 上界的配对并集形成从根到源点的交替路径及若干圈；GKS 沿路径收缩，得到新的源相关估计
+\[
+z_T\le |T|!!(|T|-2)!!\sum_{i\in T}G_{oi}g_i.
+\]
+普通 Wick 上界本身保留 Aizenman–Duminil-Copin §6.3、(6.44) 及 switching 的来源，稿内另给所需允许重复标记的有限图推导。
+
+真实块边缘 \(A_b\) 包含该块的所有偶背景矩。有限能量支付 \(A_b\) 的正下界及根消息 \(|R_b|<1\)；共享密度仍为
+\[
+D_J=\tfrac12\prod_b(1+R_b)+\tfrac12\prod_b(1-R_b).
+\]
+所有高阶源特征都保留在 \(q_T/A_b\) 中。MB17 的四个形式平方范数分别由 \(\sum r_i^2\)、\(\sum h_i^2\)、\(\sum r_ih_i\)、\(\sum B_{ij}^2\) 控制；到实际块 \(L^2\) 的收缩已证明，因此不会对可能有负项的真实 Gram 作无效逐系数比较。
+
+确定掩码式 MB23 在 odd 源项旁保留排除该源分支的根消息，保证每个最终项含两个不同观察点。于是同一独立坐标掩码 \(p_i=su_i^2\) 和原约束 \(D_uKD_u\preceq I\) 给出
+\[
+\boxed{
+V^{\mathrm E}(p)\le L_{m,\Lambda}(s)s^2A,
+\qquad
+V^{\mathrm G}(t)\le L_{m,\Lambda}(t)t^2A,
+\qquad
+\delta_t^{\mathrm G}\ge\tfrac12tA
+\quad(0<t\le t_0(m,\Lambda)).
+}
+\]
+\(L_{m,\Lambda}(s)\) 与 \(t_0>0\) 均显式，常数不依赖分支数、体积、环数、源支撑或完整协方差范数，但会随 \(m,\Lambda\) 恶化。Gaussian 上界和奇响应下界仍来自该 Gaussian 实验各自的已有比较，没有混减两个通道的值。
+
+MB30–MB33 给出任意一个固定内部铁磁装饰图的重复族，保留每份装饰内全部 \(m\) 个相互作用观察点。以 \(n^{-1/4}\) 的 gateway transmission 接到公共根，在明确 admissible 分配下，
+\[
+A_n\longrightarrow
+\frac{\sum_i v_i^4}{\|K_0\|_{\rm op}+\sum_i v_i^4}>0,
+\qquad
+\max_i h_{n,i}\to0,
+\qquad
+\|G_{I_n}\|_{\rm op}=\sqrt n\,\|v\|_2^2+O(1).
+\]
+同一固定预算因而有正物理余量。该族的根度数增长、gateway 耦合变化，不是原固定临界立方格；稀疏观察本身也不产生原割点分解。
+
+### 各处含源的任意深度三角形块树
+
+ST 考虑删除零耦合边后每个双连通块为一条边或三角形的原图；原耦合只需 \(J_e\le J_*<\infty\)，没有正下界。每个原顶点均可带非负源，且每个三角形的三个顶点均可继续附着其他块。
+
+经典 star–triangle 变换在这里用于精确保留所有原自旋的联合律。若三角形局部相关为 \(g_{ij}\)，引入一隐藏中心并取
+\[
+\tanh K_i=\lambda_i=
+\sqrt{g_{ij}g_{ik}/g_{jk}}.
+\]
+三个原自旋的 spin-flip 对称 law 由其三个偶矩完全确定，因此该替换是逐配置相差常数的局部权重恒等式。原 source、\(C,F,\alpha_u,T_u\) 均原样保留；新增隐藏自旋不带源。
+
+关键的新估计避免直接对变换后可能很强的耦合取最大值。原局部条件场给出 \(g_{ij}\le\tanh(2J_*)\)，故每个隐藏中心至多有一条边的 \(\lambda_i>\lambda_*:=\sqrt{\tanh(2J_*)}\)。删除其余弱边后，强边分量是星形，与任一路径至多相交三个顶点。FT 的路径 Gram 在正源锥内因此有统一比较常数
+\[
+L_\triangle=3\exp(4\operatorname{atanh}\lambda_*).
+\]
+这一界不随三角形数、深度或分叉增长，也不要求完整自旋协方差有界。证明只使用正锥中 \(z^{\mathsf T}G_Pz\ge\|z\|^2\)，没有误称 \(G_P\succeq I\)。
+
+令 \(A_u=E[X\sigma_u\mid q]\)、\(\alpha_u=EX\sigma_u\)、\(T_u=-\kappa_4(X,X,X,\sigma_u)\)、\(k_u=E[q_uT(q)A_u]\)。对完整原 overlap，得到
+\[
+\boxed{
+N\le L_\triangle F,
+\qquad
+\alpha_u^3\le k_u\le\tfrac12L_\triangle T_u,
+\qquad
+(EA_u^2)^2\le\tfrac12L_\triangle\alpha_uT_u,
+\qquad
+\max_u EA_u^4\le\tfrac32L_\triangle F.
+}
+\]
+每个原顶点均有 rooted 证书。原 allocation 推出 \(\delta\ge\mathcal A_I/L_\triangle\)；再增加总耦合为 \(S\) 的边时，EI 给出 \(N_{\rm final}/F_{\rm final}\le L_\triangle e^{18S}\)。这没有宣称加边后完整 rooted mixed 证书仍保持。
+
+### 一般原图的 overlap 缩减与保留根的单调性
+
+在任意有限自由零场铁磁原图上，固定 \(q_a\) 后，\(B_{ab}(q)=E[\sigma_a\sigma_b\mid q]\) 是 \(a\) 同号自由倍耦合域内的相关。GKS 删域单调性与 LI5 的真实 overlap lattice-FKG 给出可见四标记核的逐项缩减比较 ST17–ST18。它足以将隐藏森林的正源 mixed 上界带回原观察，并不是 signed Loewner 序。
+
+root 进一步取得只要求查询根可见的标量结论。对任意 \(u\in I\subseteq J\subseteq V\)，源可以位于观察集之外；定义
+\[
+k_{u,I}=E\left[q_u E[XX'\mid q_I]E[X\sigma_u\mid q_I]\right].
+\]
+在相对标签 \(s=q_uq\) 的根正纤维，\(q_uT\) 与 \(A_u\) 同时递增。条件 FKG 使它们的条件均值也递增，继而证明
+\[
+\boxed{\alpha_u^3=k_{u,\{u\}}\le k_{u,I}\le k_{u,J}\le k_{u,V}.}
+\]
+原 source 未缩减。Jensen 另支付 raw 第二、第四矩随观测增加的单调性。因此已有 full-overlap rooted 上界可传给任意保留根的部分观察；这个观测定理本身没有建立一般图对物理第四 cumulant 的统一上界。
+
+ST23–ST25 同时保留一般含源两端点 transmission 的精确 total-cumulant 分解。它把全源第四缺陷写为 backbone 投影缺陷、各局部 \(F_e-F_{z_e}\)、rooted 差 \(T_e^u-T_{z_e}^u\) 和一个已非负的 \(-6v_{1,e}(1-\theta_e^2)a_eb_e\) 项。前两类差的符号仍未证明；普通 GHS 的 \(\kappa_3(Y)\le0\) 没有在此推导中支付所需更强的 \(\kappa_3(Y)\le\beta_e^3\kappa_3(\eta_e)\)。三角形定理使用精确扩充避开了这些相减，没有把未证回归比较作前提。
+
+### 实际揭示律中的平均源删除平衡
+
+AR 首先确认 LI 的确定性最大振幅可能已包含目标量级的困难。若 \(\widehat G=G_{2J}\)、\(W=\sum_iw_i\)，则全同号记录给出
+\[
+d_i\ge2w_i(\widehat Gw)_i.
+\]
+在明确的有限模型假设 \((\widehat Gw)_i\ge m_0^2W\)（源支撑上）下，\(d^{\mathsf T}Kd\ge4m_0^4C^2\)。因此再证明 \(d^{\mathsf T}Kd\le4LF\) 就已经给 \(\delta\ge m_0^4/L\)。稿件没有引用未经支付的无限体积自由态长程序，也没有将这项假设赋给原临界源族。
+
+新的平均机制从已有 ER/RI 的实际 reveal martingale 出发。令 \(U=M+T=2C_+\)、\(V=M-T=2C_-\)，在每个历史中耦合当前坐标正、负 pin 后的两个真实未来 overlap 条件律，使 \(q^-\le q^+\)。沿两者的不同坐标逐一翻转，并累加 LI 的实际源方差插入代价 \(\Delta_j^\pm\)。设
+\[
+A=E_{\rm coup}\sum_j\Delta_j^+,
+\quad B=E_{\rm coup}\sum_j\Delta_j^-,
+\quad S=A+B,
+\quad \eta=p(1-p).
+\]
+这里 \(p\) 是同一历史下下一 overlap 为正的概率。继承的 martingale 恒等式变为
+\[
+F=4\sum E[\eta AB],\qquad N=\sum E[\eta S^2].
+\]
+它保留先在同一真实历史中平均未来、再取物理乘积的次序；辅助耦合没有成为新增观测。
+
+定义新的微观平均平衡量
+\[
+h=E_{\rm coup}\sum_j
+\frac{4\Delta_j^+\Delta_j^-}{\Delta_j^++\Delta_j^-}.
+\]
+Cauchy 给出 \(4AB\ge Sh\)，故
+\[
+F\ge\mathfrak H:=\sum E[\eta Sh],
+\qquad
+E_{\nu_N}(h/S)\ge\gamma>0
+\ \Longrightarrow\ N\le\gamma^{-1}F,
+\]
+其中 \(\nu_N\) 正比于 \(\eta S^2\) 的实际 odd innovation 能量。AR13 明确允许低平衡历史，只需其占该能量的比例受控。对所有原有限图、任意允许的揭示次序和所选单调耦合，GKS 已支付
+\[
+\mathfrak H\ge
+\operatorname{Cov}\left(T,\sum_jw_j^2q_j\right)
+=\sum_jw_j^2g_j^2.
+\]
+这一 \(F\) 下界弱于已有 CY21 的 \(F\ge\sum_jw_jg_j^3\)；新增的是其位于具体平均删除证书 \(\mathfrak H\) 内的定位，而非重报旧相关不等式。
+
+额外的 \(\widehat Gw\le\Lambda w\) 给出完整校准 \(N/F\le(1+\Lambda^2)^2/(4\Lambda^2)\)，但该 supervector 条件迫使 source-bearing 分量的完整倍耦合协方差 Perron 值有界，仍不覆盖目标增长集体模。AR19 保留 \(AB=0\) 但 \(S>0\) 的历史能量 \(N_0\)：
+\[
+\frac NF=\frac{N_0}{F}
++\frac14E_{\nu_F}(r+2+r^{-1}),\qquad r=A/B\quad(AB>0).
+\]
+先揭示全部正源站点可产生此类后续历史，不能只平均有限比值而丢掉 \(N_0\)。原模型仍需具体揭示规则下的能量加权平衡或坏历史预算。
+
+### 来源、并行内容与完成边界
+
+MB 保留 KC 的原 current disintegration、NR/NB 的共享分母结构和 ER/GA 的 Gaussian 来源；新增部分是高阶源系数、完整固定块特征与同掩码闭合。ST 的 star–triangle 变换明确署名 Fisher 和 Hilhorst，原森林 Gram、第四范数及加边递推继承 FT/BT/EI；新增的是强边短路径比较、完整原源三角块树、一般图 coarsening 和保留根的嵌套标量单调性。AR 的揭示恒等式署名 ER22/ER30 与 RI19/RI20，新的实际条件耦合、谐和代价和零收益历史预算在本稿推导。root 与三个子智能体共同发展这些结论，没有组织额外数学审查。
+
+本批起始 main 已含 session-8 的并行提交；研究中继续纳入 session-7、6、9、10、5，发布准备时又前进到 session-8 的 `50b67e305585cae5550b7b66f0e0ae0fdc65c13c`。自上一批发布以来，本单元路径没有远端变更，三个新稿路径未被占用。没有采用这些并行新稿作为本批证明输入，也未修改其他 unit。发布基于当次最新 main 树，并保留其全部内容。
+
+常数对固定观察块大小统一，不对增长块大小统一；三角形的三点偶矩闭合不代表一般长环有相同森林扩充。实际平均平衡目前是带已支付部分的判据。原临界立方格的源相关响应、全部尺度正信号、固定纯幂振幅、全实格距场收敛和完整 Möbius/SCT 仍开放。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第十九批后的主攻顺序（方向 1）：
+第二十批后的主攻顺序（方向 1）：
 
-* **推广真实块边缘与共享分母估计。** NB 已支付每个割点分支至多两个相互作用观察点的同掩码 \(O(t^2A)\) 偶项，并明确处理负 odd-Gram 交叉项。下一项是每分支更多观察点、有限 separator 状态或可控制的跨分支相互作用；须保留完整局部 even 背景及原正源系数，不能把三点以上分支拆成独立二点。也可探索在 NR4 的归一化两点因子中保留 \(1-K_{ij}\) 抵消，以降低 NB 对内部点对相关 cap 的依赖。
-* **从源删除能量或加边增益得到原尺度预算。** LI 已给一般原图的 \(N\le d^{\mathsf T}Kd/4\)，其中 \(d\) 是真实倍耦合自由域方差插入代价；下一项是原临界源族的 \(d^{\mathsf T}Kd/F\) 控制，或一种有证明的平均条件振幅替代。完整 \(G_{2J}\) 有界的方便推论不覆盖增长集体模。另一接口是 LI19–LI22 的 connected-current 增益 \(\Gamma_e\) 与同一个 actual-response tilted 能量差，以及保留符号的聚合插入范数；不能用不同 current law 的几何估计直接替换它们。
-* **扩展已经不随深度增长的真实传递。** BT 现直接把完整核和 rooted 证书传到任意深度两端点块树的所有 backbone 根；BD 又支付任意多个不同根的含源附着块。下一项是两端点 transmission 块内部的原正源、查询根落在含源块内部，或一个环中三个以上真实附着点。当前只在一根相交的独立局部源展开不能覆盖这些多点耦合；重复使用含源块证书时也须追踪常数，不可自动宣称所有 cactus 深度一致。
-* **支付原模型的信号存活。** NR/NB 的星形及双点分支族确认发散集体协方差、消失单点标记、正原信号和固定预算余量能够同时存在，但它们不是固定临界立方格序列。原坐标信号整体衰减的泡图慢变分支仍未排除，任意远处观察和低秩通道没有绕过它。PT 端点正势、有限 cactus 初始容量及本批结构图定理均不能替代原紧支源在所有大实尺度的正信号。
+* **从固定观察块推进到增长块或多点 separator。** MB 已支付任意固定 \(m\) 个相互作用观察点的完整局部边缘、高阶源特征及同掩码 \(O(t^2A)\) 偶项。下一项是控制随 \(m\) 增长的常数、有限 separator 的真实多状态分母，或可计费的跨分支相互作用。须保留 MB4 的原 current 因子和 MB17 的平衡源范数，不能把一个实际连通分支拆成独立小块，也不能仅用原格点的有界度数推断独立分支结构。
+* **支付实际平均删除平衡或带增益的加边预算。** AR 已把原 reveal martingale 解析为同一历史中平均的两相删除代价 \(A,B\)，并给出 \(F\ge\mathfrak H\) 和 odd-energy 下的 \(h/S\) 判据。下一项是指定源族和揭示规则的 AR12–AR13，或直接支付更强的 \(AB\)；必须计入 \(AB=0\) 历史的方差。AR1–AR4 说明在明确的 doubled-source 有序假设下，LI 的确定性最大振幅预算已隐含 Binder floor，不能将它视为廉价输入。LI19–LI22 的 connected-current 增益及同一 tilted 响应范数仍是另一原尺度接口；不同 current law 之间的比较须另证。
+* **扩展含源三角块树至一般传递块。** ST 已覆盖任意深度的 source-bearing 三角形 cactus、全部三个附着点和每个原查询根；ST20a 还将任意已有 full-overlap rooted 上界传给保留根的部分观察。下一项是更长的含源环或一般多端块。ST23–ST25 给出一般两端传递的精确物理相减，待付量为局部 \(F_e-F_{z_e}\) 及 \(T_e^u-T_{z_e}^u\)；普通 GHS 不得在此未经新证明升级为所需的回归敏感比较。另可寻找保留所有原源的正森林扩充，但三角形的三偶矩闭合不能直接外推。
+* **支付原模型的信号存活。** MB 的任意固定装饰重复族进一步确认相互作用多点观察、发散集体协方差、消失单点标记、正原信号和固定预算余量可以共存，但其根度数及 gateway 耦合随规模改变。原坐标信号整体衰减的泡图慢变分支仍未排除，任意远处观察和低秩通道没有绕过它。PT 端点正势、有限 cactus 初始容量及 ST 的结构图上界均不能替代原紧支源在所有大实尺度的正信号。
 * **保留同输出和完整量词。** DT 的源律耦合改变 overlap；全源信息比较也不等于部分观察的物理差。MC 分离掩码仍须原信号先存活，KC 的原 cubic 几何余量尚未普遍转成实际奇偶余量。固定纯幂场紧性、非零振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 和 Möbius/SCT 仍是分立义务。
 
 第十三批的跨路线接续记录（保留，非本方向首要任务）：
@@ -3509,6 +3665,8 @@ NB 的一般归一化两点 current 比较继承 NR，Gaussian 上比较和奇�
 
 第十九批进一步把结构和输出限制写入已完成的定理。NB 的真实局部 odd Gram 有负交叉项，只能在已证明收缩的正交系数空间使用逐系数估计；实际 pair 边缘不能被丢掉。BT 的任意深度比较保留所有内部记录，却要求两端点 transmission 内部无源；BD 支付的是在不同根处独立附着的局部源，不能忽略一般两端点内源残差或三点以上附着。LI 的精确删除 profile 保留正 pin susceptibility 的相减，较粗的倍耦合包络可能极大；确定性 FKG 振幅法也必须覆盖稀有的全同号记录。保留的 current 增益和响应 tilted law 属于不同测度，原尺度比较仍需证明。
 
-接续时先完整重读 `ENTRY.md`，再读本状态第十九批及 NB、BT、BD、LI 四份新稿；依实际需要返回 NR、EI、CY、KC、FT/DT、ER/SCV 与固定 Phase 1 原文。SI 的标签解释继续保留 CC17–CC19 的归属。优先推进真实多点分母、临界源删除能量、带增益的实际加边式或 source-bearing 多端块传递，不必重演已完成且未变化的检查；继续保留自然批次之间的并行 unit 内容。
+第二十批进一步区分了三个有效机制的适用边界。MB 保留完整高阶特征，但常数只对固定观察块大小统一，真实割点独立性不能由观察稀疏性代替。ST 的强边路径比较只在正源锥内使用；隐藏 overlap 的逐项比较和保留根的标量单调性没有宣称 signed Loewner 序或一般图 rooted 物理上界。一般两端内源的 total-cumulant 差仍含未定号的局部缺陷和第三形式差，三角形扩充避开这些差而未证明它们普遍为正。AR 的谐和平衡只是精确同历史 \(AB\) 的下证书，可能丢失位于不同路径或不同翻转处的交叉支付；零支付历史的 odd 方差不能省略。所有临界均匀预算继续明确待付。
+
+接续时先完整重读 `ENTRY.md`，再读本状态第二十批及 MB、ST、AR 三份新稿；依实际需要返回 NB/BT/BD/LI、NR/EI/CY、KC/FT、ER/RI 与固定 Phase 1 原文。SI 的标签解释继续保留 CC17–CC19 的归属，普通 Wick 和经典 star–triangle 也保持文献来源。优先推进增长块的真实分母、原条件律下的平均删除平衡、带增益的实际加边式或长环/多端块的原正源传递，不必重演已完成且未变化的检查；继续保留自然批次之间的并行 unit 内容。
 
 
