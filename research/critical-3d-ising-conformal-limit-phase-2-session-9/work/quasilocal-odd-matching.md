@@ -14,6 +14,15 @@ It is therefore not precompact in the summed-oscillation norm used here.
 The broader strong replacement and narrower nonlinear-source windows do
 not assert a uniform rate for arbitrary bounded oscillation-norm families.
 
+**Eighth-batch continuation.** [The linear stress reduction](stress-linear-reduction.md)
+exhibits a fixed odd vector of zero magnetic amplitude multiplied by $a^{-1}$.
+The qualitative matching below cannot remove that factor. [Surface Poisson
+contact bounds](surface-poisson-contact-bounds.md) instead pay an explicit finite
+contact replacement and its coefficient norms at a growing logarithmic radius,
+leaving a precise boundary-source estimate. No rate for the remaining predictor
+or uniform matching for an uncontrolled growing family is inferred.
+
+
 ## 1. Result and the normalization kept fixed
 
 Let $\mu$ be the specified critical free nearest-neighbor Ising state

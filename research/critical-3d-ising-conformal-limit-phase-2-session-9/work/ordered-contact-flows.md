@@ -6,6 +6,15 @@ The complete session-9 ENTRY and repository exploration guide were read.
 These are author-level exploratory derivations, without independent
 review, formal certification, or a literature-priority claim.
 
+**Eighth-batch continuation.** [Compensated contact actions](compensated-contact-actions.md)
+extends exact conditional normalization to overlapping nonlinear contacts on
+one lattice parity. A finite local cumulant compensation approximates that
+nonproduct kernel as an entire spin law and pays its joint slow-source response
+under M0. This complements the ordered independent-site kernels below; it does
+not extend their logarithmic word window or assert stability after arbitrary
+previous updates.
+
+
 ## 1. Result and the distinction from an action tilt
 
 The [moderate contact calculation][moderate] integrates a one-parity

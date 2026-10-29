@@ -6,6 +6,17 @@ The complete [ENTRY.md](../ENTRY.md) and repository guide were reread.
 These are author-level exploratory derivations, without independent
 review, formal certification, or a literature-priority claim.
 
+**Eighth-batch continuation.** [Compensated contact actions](compensated-contact-actions.md)
+removes the mixed-spin-parity obstruction below by an explicit odd quadratic
+counterterm. Subtracting the conditional cumulant polynomial through fixed
+order $p\ge3$ approximates the complete normalized nonlinear kernel in total
+variation by $O(a^{p-2})$ and in both relative entropies by $O(a^{2p-4})$.
+The joint source comparison then needs ordinary M0, with finite scalar
+translations retained. Explicit even contacts prescribe all three full oriented
+bond-energy translations. These statements concern the specified compensated
+action; the uncompensated action below still has its retained field.
+
+
 ## 1. Result and its relation to the preceding batch
 
 The preceding [moderate contact experiment][moderate] treated the

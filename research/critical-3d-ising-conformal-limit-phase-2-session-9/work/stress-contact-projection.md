@@ -2,6 +2,15 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Seventh exploration batch, starting from main d544628bd040d602f735c20fbd9ace3ccf9d4d3a. The unit entry and root guide were read in full. These are author-level exploratory derivations, without independent review or a claim of literature priority.
 
+**Eighth-batch continuation.** [The complete linear stress reduction](stress-linear-reduction.md)
+removes every conditional chaos of degree at least two in magnetic source
+pairings, with error $O(a^{1/3})$ under M0. It identifies the integrated-center
+linear response exactly and leaves an explicit zero-amplitude vector boundary
+gate and a score of the actual decimated law. The trace contact and the raw
+non-tightness results below remain in force; no signed stress estimate follows
+from the reduction alone.
+
+
 ## 1. Advance and scope
 
 The preceding [translation-contact note][transport] already controls the complete magnetic-source action of the heat-bath score, including overlaps, with an $O(a^2)$ continuum-transport error. It leaves a specified raw tensor and its divergence residual unestimated. The [quadratic-anisotropy note][quadratic] proves a variance obstruction for a different scalar Hessian contact. Neither supplies the tensor projection below.

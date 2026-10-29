@@ -23,6 +23,17 @@ translation-difference coefficient costs. The all-finite exact
 obstruction for the specific \(U\) remains distinct; its critical
 exception is not resolved by this note.
 
+**Eighth-batch continuation.** [Surface Poisson contact bounds](surface-poisson-contact-bounds.md)
+pays the finite inverse in GR22--GR24 uniformly in every boundary condition:
+weighted $L^2$ and supremum coefficient sums have a surface exponential bound.
+At a radius of order $\sqrt{\log R}$ they are polynomial in $R$, and the
+contact replacement survives one extra magnetic factor $R$, including fixed
+local-even source probes. A separate two-copy identity gives larger response-only
+radii. The remaining enhanced zero-amplitude condition is stated on the actual
+growing boundary predictor; critical uniqueness supplies no quantitative rate
+for it.
+
+
 ## 1. Original law, projections, and normalizations
 
 Throughout, \(\mu\) is the original critical, zero-field, unit-coupling,
