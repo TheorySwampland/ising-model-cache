@@ -1,5 +1,7 @@
 # Magnetic cluster deletion and the remaining even sign-score response
 
+**Eleventh-batch continuation.** [six-color-response.md](six-color-response.md), SX3–SX14, identifies the exact conditional-kernel partner of every high-color sign score. In the full raw-physical response, all even sectors of degree at least four cancel pointwise, including the complete four-star remainder and color six. The standalone bounds and signs below remain statements about their sign-score components; no standalone sixth-color decay is inferred. SX34–SX44 retain the complete response as a bond-geometry flow with paid physical endpoints.
+
 **Tenth-batch continuation.** [calibration-variation.md](calibration-variation.md) proves critical continuity, uniform selection of the actual finite HF curves and weighted temperature variation. [low-color-transport.md](low-color-transport.md), LT24–LT31, therefore pays SS53's former path obligation: the complete color-at-least-eight response is \(O(T^3/R)\), including along the actual critical Stieltjes path. LT13–LT23 pay the full conditional-kernel contribution; LT32–LT42 retain the low-color response and give a nonpositive sign to its leading four-star component. The sign is not assigned to the total response.
 
 Date: 2026-10-29, UTC. Ninth exploration batch.

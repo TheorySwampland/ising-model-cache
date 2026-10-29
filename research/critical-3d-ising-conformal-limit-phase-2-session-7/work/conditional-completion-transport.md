@@ -1,5 +1,7 @@
 # Transporting the complete conditional kernels of positive completions
 
+**Eleventh-batch continuation.** [completion-entire-transport.md](completion-entire-transport.md), ET1–ET57, supplies a separate qualitative infinite-model comparison at the completions' own critical points: all critical Gibbs states, compact hardness intervals, quadratic-exponential full-field coupling, entire sources and actual source tilts. No logarithmic alphabet rate at own criticality is claimed. [bond-parameter-comparison.md](bond-parameter-comparison.md), BP39, proves global uniform absolute critical-threshold convergence. The explicit finite-box alphabet bounds below remain a different quantitative construction.
+
 **Tenth-batch continuation.** [calibration-variation.md](calibration-variation.md), CV32–CV41, proves uniform critical susceptibility divergence over the compact softness family, including the hard-spin endpoint. Its uniform version of CK32 pays the shrinking-source pressure criterion for arbitrary moving hardness \(g_L\ge g_0\), with the same \(5/2+\zeta\) alphabet coefficient and calibrated physical-field errors. [completion-subcritical-stability.md](completion-subcritical-stability.md) separately proves convergence of the completions' own critical thresholds; this is distinct from identifying the finite pressure roots below.
 
 Date: 2026-10-29, UTC. Ninth exploration batch.

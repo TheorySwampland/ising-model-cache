@@ -1,5 +1,7 @@
 # Uniform positive quadrature and physical-field approximation
 
+**Eleventh-batch continuation.** [bond-parameter-comparison.md](bond-parameter-comparison.md), BP29–BP39, uses the uniform centered-radial bounds below to extend the actual FK/Ising comparison to every alphabet order, including \(N=1\), and proves global uniform absolute critical-threshold convergence when combined with CS. [completion-entire-transport.md](completion-entire-transport.md) supplies a qualitative own-critical entire-field diagonal over all critical Gibbs states. Its order cutoff is not the explicit logarithmic finite-box choice below.
+
 **Ninth-batch continuation.** [conditional-completion-transport.md](conditional-completion-transport.md), CK13–CK29, transports the exact conditional amplitude kernels through the sign entropy comparison. The physical full-field window improves to \(n^{5/2}(A/g)^N\to0\), including fixed \(g\), with no scalar projection of the nonlinear mean. CK32–CK37 also construct vanishing-source finite pressure calibrations with alphabet coefficient \(5/2+\zeta\). [completion-critical-threshold.md](completion-critical-threshold.md) separately proves \(\limsup_N\beta_c^{[N]}(g)\le\beta_c(g)\) for every fixed \(g>0\), via a finite supercritical witness. Reverse threshold convergence and an exponential threshold rate remain open.
 
 Date: 2026-10-28, America/Los_Angeles. Eighth exploration batch.

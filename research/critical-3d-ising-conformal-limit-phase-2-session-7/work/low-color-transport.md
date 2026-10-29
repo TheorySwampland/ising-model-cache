@@ -1,5 +1,7 @@
 # Critical Stieltjes transport and the remaining low-color response
 
+**Eleventh-batch continuation.** [six-color-response.md](six-color-response.md), SX1–SX48, combines the complete sign score with its full conditional-kernel partner: every even color at least four cancels exactly in the physical response. The standalone sign-sector estimates below remain valid, but separate sign-six decay is unnecessary for this combined representation. The retained bond/color source has a complete geometry score, a color-linear coefficient drift and \(O(\tau/\chi)\) physical endpoint errors. BP also proves a Lipschitz critical curve, removing the possible singular derivative measure on its hardening interval. The remaining geometry response is not proved small.
+
 Date: 2026-10-29, UTC. Tenth exploration batch.
 Status: author derivation, using the identified inherited inputs and
 the concurrent in-unit calibration theorem. This is not independent

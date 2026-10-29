@@ -1,5 +1,7 @@
 # Uniform critical calibration and weighted temperature variation
 
+**Eleventh-batch continuation.** [bond-parameter-comparison.md](bond-parameter-comparison.md), BP1–BP28, strengthens the actual critical curve near the hard endpoint to a Lipschitz function, so its derivative measure is absolutely continuous with bounded density. It also constructs separate sign-variance calibration roots with uniformly bounded slopes and uniform critical selection. The original physical-variance roots below retain their proved CV bounds; they are not silently replaced by the new roots.
+
 Date: 2026-10-29, UTC. Tenth exploration batch.
 The complete unit ENTRY was reread. These are author derivations from
 the stated inherited and published inputs, without independent review

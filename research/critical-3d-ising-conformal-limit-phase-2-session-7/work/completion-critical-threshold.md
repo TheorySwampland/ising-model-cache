@@ -1,5 +1,7 @@
 # A one-sided infinite critical threshold for positive completions
 
+**Eleventh-batch continuation.** [bond-parameter-comparison.md](bond-parameter-comparison.md), BP29–BP39, proves uniform \(O(g^{-1})\) hardening of every quadrature critical point and an explicit uniform \(O(\sqrt g)\) weak-hardness upper bound. Combined with CS, these give \(\sup_{g>0}|\beta_c^{[N]}(g)-\beta_c(g)|\to0\). This is absolute convergence, with no effective order rate. [completion-entire-transport.md](completion-entire-transport.md) gives the distinct own-critical entire-field comparison uniformly over all completion Gibbs states on compact hardness intervals.
+
 **Tenth-batch continuation.** [completion-subcritical-stability.md](completion-subcritical-stability.md), CS1–CS55, pays the missing lower bound: \(\beta_c^{[N]}(g)\to\beta_c(g)\) for every fixed \(g>0\), uniformly on compact positive hardness intervals. It also proves subcritical susceptibility and \(\ell^1\) two-point-kernel convergence. The mechanism transfers the actual quartic mixed-field covariance bound on every allowed completion block boundary, then uses overlapping-block contraction; it assumes no quadrature GHS or DSS property. CS40–CS55 additionally prove local convergence at the completions' own infinite critical points and a qualitative all-real-mesh full-field diagonal with all mixed Schwartz moments. The one-sided theorem and finite upper witnesses below remain inputs.
 
 Date: 2026-10-29, UTC. Ninth exploration batch.

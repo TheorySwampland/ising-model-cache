@@ -1,5 +1,7 @@
 # Subcritical stability and convergence of the completion thresholds
 
+**Eleventh-batch continuation.** [completion-entire-transport.md](completion-entire-transport.md), ET1–ET57, strengthens the own-critical local and field comparison to all completion critical Gibbs states, uniformly on compact positive hardness intervals, with quadratic-exponential coupling, entire sources and actual tilted full laws. Its alphabet selection remains qualitative. [bond-parameter-comparison.md](bond-parameter-comparison.md), BP29–BP39, additionally proves uniform absolute convergence of the critical thresholds over all \(g>0\), with separately paid weak- and strong-hardness endpoints.
+
 Date: 2026-10-29, UTC. Tenth exploration batch.
 Starting revision: cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 Status: author derivations with the stated published and inherited
