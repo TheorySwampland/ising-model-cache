@@ -8,6 +8,11 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban boundary propagation](work/balaban-boundary-propagation.md) | Protected activation paths control arbitrary raw boundaries without an area prefactor; the order-one positive hidden kernel is the unique DLR state under explicit activity and path conditions |
+| [Bałaban nonlinear response](work/balaban-nonlinear-response.md) | A marked heat-bath covariance identity gives nonlinear susceptibility, complete-output clustering, a paid real-source neighborhood and vanishing centered hidden noise in every fixed moment |
+| [Bałaban signed insertion](work/balaban-signed-insertion.md) | A finite lopsided induction controls complete soft or hard suppression normalizers and preserves joint bad-event rarity; complex-source conclusions retain an explicit finite or summable budget |
+| [Bałaban reference measure](work/balaban-reference-measure.md) | A deterministic global remainder defines an autonomous finite-volume strong reference, complete spin approximation and exact normalizer-free correction, with the sampling cost exposed |
+| [Bałaban retained density](work/balaban-retained-density.md) | The true reweighted retained marginal has explicit exceptional-density tails; a compatible power-cell schedule removes the composite exceptional field in every fixed compact-test moment |
 | [Bałaban core propagation](work/balaban-core-propagation.md) | Raw-mark every occupied shape and pay target activity in a spatial column norm; this yields an exact fixed-scale local positive insertion action without a core-size cutoff |
 | [Bałaban nonlinear kernel](work/balaban-nonlinear-kernel.md) | Transfer the uncut marked-family coupling to complete spin outputs, construct a canonical infinite positive-factor kernel, and obtain finite local computations with shrinking physical collars |
 | [Bałaban amplitude geometry](work/balaban-amplitude-geometry.md) | Ordinary-pair variance and actual separator geometry improve the rarity-free nonlinear amplitude range to order n^-1, with arbitrary-boundary hidden uniqueness and sharper pressure localization |

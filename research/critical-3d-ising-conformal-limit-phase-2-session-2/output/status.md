@@ -2,7 +2,378 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: uncut fixed-scale action and complete trajectory control
+## Latest direction-2 continuation: boundary uniqueness, nonlinear response and autonomous reference
+
+This batch starts from main
+9d328408537c028a3687382f527a8eb20de97dbd, continuing this unit's
+bf302bbe86c31ecef94fc7b8ae8ce0ceb0f332eb publication. The complete
+ENTRY and repository guide were reread. The intervening commit
+changed session 4 only. Other units remain read only. These are
+forward author derivations, with no repeated audit of unchanged
+proofs or numerical certificates. The original non-Gaussian
+conformal-limit proposition remains open.
+
+The fixed-scale positive insertion module now has arbitrary-raw-
+boundary uniqueness, an explicit nonlinear covariance envelope,
+and a real-source neighborhood preserving the original chart.
+A separate lopsided induction pays arbitrary finite families of
+soft or hard suppressions. For the stopping-record route, a
+deterministic global remainder removes the need to initialize
+from the true retained law in finite original volume. A further
+count argument now controls the exceptional region under the
+actual reweighted retained marginal on a comparable finite
+observation volume.
+
+| New result | Scope and manuscript |
+|---|---|
+| Arbitrary-boundary hidden uniqueness | Protected active paths pay boundary-attached insertion components. The complete finite-spin boundary error has no area prefactor and converges to the BNK canonical kernel: [BBP1–BBP30](../work/balaban-boundary-propagation.md). |
+| Nonlinear response and hidden noise | An exact marked heat-bath covariance identity retains the target occupation mass. It gives a covariance envelope, susceptibility chi+O(n^2 t), bounded-output clustering and source/moment control: [BNR1–BNR36](../work/balaban-nonlinear-response.md). |
+| Soft and hard suppression | The original remote-positive-weight estimate supplies a lopsided local-lemma induction, paying all normalization denominators and a refreshed joint chart in the actual suppressed law: [signed insertion](../work/balaban-signed-insertion.md). |
+| Autonomous complete reference | The local strong pressure defines its own normalized finite-volume measure. Its fair-spin lift, normalized decoder and exact rejection correction require no initial sample from the true law: [BRM1–BRM33](../work/balaban-reference-measure.md). |
+| Actual retained exceptional density | A sharper pressure budget and the original color-class count moments control the actual reweighted retained marginal. A power-cell schedule pays deletion of the composite exceptional field in every fixed compact-test moment: [BRD1–BRD29](../work/balaban-retained-density.md). |
+
+### The canonical hidden kernel is unique under a paid boundary criterion
+
+The preceding BNK construction selected one state by activating
+positive factors on the original ordinary pair kernel. It did
+not control arbitrary raw boundaries. The new argument includes
+every factor crossing an ownership-box boundary and embeds all
+external values in one finite cylinder of the original pair law.
+
+In a protected interior region, the BIS near/far comparison is
+still valid with that cylinder as its remote nonnegative weight.
+For the exact positive-factor activation bits eta_x,
+
+\[
+ {\mathbb P}^{\xi}(\eta_x=1\text{ for all }x\in I)
+       \le q_\partial^{|I|},\qquad
+ q_\partial=\frac{Z_*}{1+Z_*}\min\{1,Q_U\}.
+\]
+
+Here Q_U is the previously paid positive-background chart
+parameter. The additional sufficient condition is
+gamma=26 q_partial<1. A boundary-attached active component
+reaching a cell z must contain a protected active path of length
+at least its distance from the unsafe boundary collar B.
+Counting path prefixes from z gives
+
+\[
+ {\mathbb P}^{\xi}(z\in L)\le\gamma^{d(z,B)}.
+\]
+
+This counts from the target; there is no outer boundary-area
+factor. Condition jointly on the entire boundary-attached
+family and all its raw values. Remaining coordinates have
+ordinary raw-pinned conditional kernels. The BPG comparison
+then pays three forcing terms: fixed boundary-attached shapes,
+other forbidden boundary shapes, and the distant external pins.
+Only after this deterministic conditional comparison is the
+actual penetration bound averaged.
+
+For target F at protected coarse depth d, BBP29 gives
+
+\[
+ \sup_\xi\|K_{R,z}^{\tau,\xi}|_F-K_z^\tau|_F\|_{\rm TV}
+ \le |F|\left[C_\partial e^{-sd}
+       +\beta_c\Delta\chi\rho^{md}
+       +4C_{{\rm spin},\alpha}{\cal Q}_d\right],
+\]
+
+with any 0<s<min(alpha,-log gamma). Applying the DLR equation
+and letting the ownership box grow proves that K_z^tau is the
+unique nonlinear hidden state at every fixed retained record.
+Fixed finite positive fugacity satisfies the extra criterion
+eventually along the existing growing-cell chart schedule.
+
+This is complete-target boundary mixing in ownership boxes.
+A bound depending only on the changed part of an arbitrary
+perforated boundary, and uniform control after every possible
+hard raw prefix, are not asserted.
+
+### The nonlinear covariance is paid through the marked law
+
+The exact positive kernel is a mixture of ordinary pair
+decoders Pi_X, where X is its complete raw-marked insertion
+family. The law of total covariance separates the ordinary
+pinned-pair term from the covariance of decoder means.
+
+The finite marked heat bath contracts a spatially weighted
+Hamming distance at rate 1-kappa_alpha. Reversibility gives
+an exact integrated conditional-covariance identity. At a
+shape D the conditional occupied probability is at most
+t^|D|, so its conditional variance costs that occupation
+mass rather than the size of its raw alphabet. Summing the
+rooted shapes gives
+
+\[
+ |\operatorname{Cov}_{K_z^\tau}(\sigma_i,\sigma_j)|
+ \le R(i,j)+{\cal C}_\alpha(t)
+       \sum_xe^{-\alpha|x-o(i)|-\alpha|x-o(j)|},
+\]
+
+where
+
+\[
+ {\cal C}_\alpha(t)=
+ \frac{16C_{{\rm spin},\alpha}^2e^{-\alpha}A_1(te^\alpha)}
+      {1-\kappa_\alpha(t)}.
+\]
+
+The raw susceptibility is at most
+chi+w_n C_alpha(t) V_alpha^2=chi+O(n^2 t) at a fixed
+contraction margin. BNR23 also treats arbitrary bounded
+functions of complete finite spin outputs. None of these
+steps applies DSS directly to a nonlinear posterior.
+
+A real raw field f preserves the old joint chart with
+Q replaced by Q exp(|s| A(f)), where
+
+\[
+ {\cal A}(f)=
+ \sup_x 2\sum_j|f_j|\sum_{i\in\Gamma_x}J(j,i)
+       \le12J_0n^2\|f\|_\infty.
+\]
+
+If the enlarged activity remains in the BPG domain for
+|s|<=S, integrating the actual covariance gives
+
+\[
+ \log K_z^\tau e^{s(F_f-K_z^\tau F_f)}
+ \le\tfrac12{\cal M}_\alpha(te^{S{\cal A}(f)})
+                    s^2\|f\|_2^2.
+\]
+
+The zero-source flag and good-chart indicator are fixed.
+This is a paid real-source interval, not a complex analyticity
+claim. At n proportional to log(1/a), t=o(n^-2), and every
+prescribed Delta<3/2, a Schwartz separator field has
+
+\[
+ K_z^\tau|F_a-K_z^\tau F_a|^p
+ \le C_{f,p}\left(a^{3-2\Delta}/n\right)^{p/2}
+       \quad\text{for every fixed }p>0.
+\]
+
+The estimate is uniform in tau and therefore survives any
+one actual retained marginal. Its conditional mean remains
+the critical object; no exponent, retained-mean moment bound
+or scaling limit has been inferred.
+
+### Suppression keeps its normalization and joint chart
+
+For a bounded positive background, BIS's remote-output estimate
+controls a target bad flag after arbitrary separated avoidance
+conditions. Nearby gates are handled by a finite induction over
+the conditioning set. If
+
+\[
+ p_0=\delta e^{\eta+2\epsilon+27U_+}
+       \le p(1-p)^{26},
+\]
+
+then for soft gates s_x in [0,1], including the hard value one,
+
+\[
+ Z_J^-=
+ K_+\prod_{x\in J}(1-s_xb_x)
+ \ge\prod_{x\in J}(1-p s_x)>0.
+\]
+
+For example p_0<=1/104 permits p=2p_0. These are actual
+finite-volume normalization bounds, with no inverse
+probability of a rare conditioned event left unpaid.
+The complete joint bad-event parameter becomes at most
+Q_+(1-p)^-27. A negative exponent v at one site has a
+pressure cost bounded by
+-log(1-p+p exp(-v)); the cost saturates as v tends to
+infinity.
+
+The signed note also states genuine complex-source bounds
+only on the finite-support or summable perturbation domains
+proved there. Lopsided real rarity alone is not promoted to
+a volume-uniform complex neighborhood or a full signed
+local action. Such spatial and analytic closure remains
+a separate task.
+
+### A finite-volume reference that does not start from the true law
+
+For the finite timed stopping transcript, let Q_(R,h) be the
+normalized local sequential decoder with the actual real
+source h, and sigma^+(record) its all-plus hidden completion.
+The reference weight is the explicit local expression
+
+\[
+ w_{R,h}(\mathcal R)=
+ \frac{e^{E_h(\sigma^+(\mathcal R))}}{Q_{\mathcal R,R}^{h}(+)},
+ \qquad
+ |\log w_h-\log w_{R,h}|
+       \le d_{B,R}:=e_RN_\Sigma.
+\]
+
+The hidden sets partition a finite separator; this
+deterministic total bound needs no rarity under a changed
+law or arbitrary boundary. Its own normalized record
+measure pi_(B,R) has each directed entropy to the true
+record law at most d_(B,R)^2/2. Appending the local decoder
+gives a complete spin law with each directed entropy at most
+
+\[
+ \tfrac12d_{B,R}^2+\tfrac18N_\Sigma e_R^2.
+\]
+
+A fair-spin lift has local raw-spin weight
+exp(E_R(T sigma)-|H(T sigma)| log 2). Its exact fiber
+cardinality supplies an explicit independent rejection
+sampler for the reference, with its possibly exponentially
+poor acceptance displayed. There is no assumed free
+sample or hidden original normalizer.
+
+For a completed reference proposal, the computable quantity
+
+\[
+ A(\sigma)=E_h(\sigma)-E_h(\sigma^+)
+               +\log Q_R^h(+)-\log Q_R^h(\sigma_H)
+\]
+
+satisfies |A|<=2d_(B,R). Accepting with
+exp(A-2d_(B,R)) produces the exact finite original Ising
+law. Average acceptance is at least exp(-3d_(B,R)).
+The correction approaches unit acceptance; the cost of
+sampling the strong reference remains explicit.
+
+At logarithmic cell size, the BRM30 patch schedule makes
+d_(B,R)=O(a^epsilon n^-3), whole-spin symmetric entropy
+O(a^(2epsilon)n^-6), and physical range vanish. All real
+sources and ordinary fixed/free boundaries in the chosen
+finite original volume are covered. A family of
+source-indexed references is distinguished from the
+Laplace transform of one fixed approximate spin law.
+
+An autonomous finite free-box sequence can also converge
+locally to the prescribed original free state. No rate
+for the true critical boundary error, or interchange of
+volume and continuum limits, is supplied by that observation.
+
+### Exceptional density under the actual reweighted retained marginal
+
+This is a separate comparison of a finite tilt of the original
+infinite zero-source law. The full retained marginal is
+exp(P_Lambda) nu_int divided by its actual normalizer.
+The singleton BIS pressure derivative gives the sharper
+record-wise budget
+
+\[
+ 0\le P_\Lambda(\tau)\le
+ a_P(|\Lambda|-M_\Lambda(\tau)),\qquad
+ a_P=U\min\{1,\delta e^{\eta+2\epsilon+27U}\}.
+\]
+
+Here M counts the original retained-bad flags c_x. Keeping
+the eight parity classes until after taking the count
+generating function gives
+
+\[
+ \nu_{\rm int}(e^{hM_A})
+ \le(1-r+r e^{8h})^{|A|/8},
+ \qquad r=Q_{\rm ret}^8.
+\]
+
+In the balanced chart, r=delta exp(epsilon+eta). The eighth
+root in a general joint-event bound is therefore unnecessary
+for the typical density. The exact pressure bound gives
+one family of actual-marginal Chernoff estimates.
+
+There is a stronger averaged change-of-measure budget.
+The full positive weight W obeys
+1<=W<=exp(U sum_(x in Lambda)b_x). The original BE joint
+tail, before any chart loss, implies
+
+\[
+ \log\frac{\mu(W^2)}{\mu(W)^2}
+ \le|\Lambda|c_2,\qquad
+ c_2=\log[1+q_{\rm original}(e^{2U}-1)]
+       =O_U(r^2).
+\]
+
+This bounds relative entropy of both the full tilted law
+and its actual retained marginal. For A subset Lambda,
+N=|A| and R=|Lambda|/N, the mean retained-bad density obeys
+
+\[
+ {\mathbb E}_{+}(M_A/N)
+ \le r+4\sqrt{rRc_2}+16Rc_2
+       =r+O_{U,R}(r^{3/2}).
+\]
+
+The same color-preserving argument in the original full
+law treats the composite flag d_x=c_x or b_x with
+r_d=2r-r^2. Under the actual tilted law,
+
+\[
+ \begin{split}
+ {\mathbb E}_{+}(D_A/N)
+ &\le r_d+4\sqrt{r_dRc_2}+16Rc_2,\\
+ {\mathbb P}_{+}(D_A\ge bN)
+ &\le\min\{1,
+ \exp[-N\{D(b\Vert r_d)/16-Rc_2/2\}]\}.
+ \end{split}
+\]
+
+Thus the changed retained law is now included in a
+quantitative exceptional-density theorem. The factor R
+is substantive: these estimates do not give a local
+retained-component bound uniformly under arbitrarily
+large distant tilts.
+
+For n comparable to a^-zeta, K_n=kappa log n+O(1), and
+a fixed ratio of tilt volume to observation volume,
+the composite exceptional part of a compact-test field
+vanishes in every fixed L^k whenever
+
+\[
+ \Delta+\vartheta<
+       \min\{\zeta\kappa/1024,\ 3(1-\zeta)\},
+ \qquad\vartheta>0.
+\]
+
+The bad-density threshold a^(Delta+vartheta) has a
+superpolynomially small failure probability. Off that
+event the pathwise field contribution is O(a^vartheta).
+The global entropy argument also works for strictly
+positive complete weights with |log W|<=U sum b_x,
+including bounded signed energies, after adding
+2U q_original to c_2. Hard zero weights are excluded
+from that extension.
+
+BNR36 permits the same power-cell scale when zeta<3/5
+and t=o(n^-2). On the common parameter range, centered
+hidden noise and the composite exceptional contribution
+both vanish under the same actual finite positive tilt.
+The law of the retained conditional mean remains; full
+field moment convergence still needs its own moment
+control.
+
+### Current boundary
+
+The fixed-scale positive hidden module now has a complete
+local action, arbitrary-raw-boundary uniqueness and a
+nonlinear response budget. Soft/hard suppression has
+normalization and joint-rarity control, but no full
+signed spatial action is claimed. The finite strong
+reference is autonomous, while potentially retaining a
+difficult strong measure. Exceptional density is controlled
+under the actual retained marginal for comparable finite
+tilt volumes; arbitrary far-volume local control remains
+unpaid.
+
+The central original task remains propagation and
+compression of the true strong retained law through
+critical scale changes. None of the new conditional
+uniqueness, vanishing hidden noise, or finite reference
+construction closes that problem or proves the original
+non-Gaussian conformal limit.
+
+## Previous direction-2 continuation: uncut fixed-scale action and complete trajectory control
 
 This batch starts from main
 63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d, continuing this unit's
