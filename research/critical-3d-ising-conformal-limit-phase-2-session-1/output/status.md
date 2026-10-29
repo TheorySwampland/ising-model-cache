@@ -2,7 +2,7 @@
 
 日期：2026-10-29（UTC）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第二十批。共享输出分母下的 \(O(t^2A)\) 真实偶响应界现覆盖每个割点分支任意固定有限个观察点，只需原观察点的 incident 耦合总额有界，并保留原独立掩码、全部高阶块特征和正源。完整 overlap 源核比较另扩展到任意深度、任意分叉且各处均可含正源的三角形块树，常数只依赖原耦合上界；一般有限原图上还得到保留查询根时的混合响应观测单调性。实际揭示律的平均源删除平衡给出新的能量加权判据，并保留零物理收益的方差历史。全部新增结果为作者层面探索推导。原临界立方格的多点连接、全尺度正信号、固定预算实际余量、固定纯幂场极限及完整共形命题仍未完成。
+**原题仍开放。** 本单元已完成第二十一批。真实归一化偶响应界现覆盖有限相互作用核心及其任意多单观察分支，并给出正集体信号与固定 Gaussian 时间窗口的结构族。任意两端含源块组成的森林 backbone 在实际完整 backbone overlap 记录下取得正奇偶差；正线性条件投影的物理第四缺陷与保留根第三形式比较，明确作为冻结稿既有凸性的应用给出。实际揭示平衡另有精确补偿恒等式，并证明谐和下界在一族增长集体协方差树上对所有揭示顺序都损失宏观比例。全部新增结论为作者层面探索推导。原临界立方格的多点连接、全尺度正信号、固定预算实际余量、固定纯幂场极限及完整共形命题仍未完成。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -3577,19 +3577,251 @@ MB 保留 KC 的原 current disintegration、NR/NB 的共享分母结构和 ER/G
 
 常数对固定观察块大小统一，不对增长块大小统一；三角形的三点偶矩闭合不代表一般长环有相同森林扩充。实际平均平衡目前是带已支付部分的判据。原临界立方格的源相关响应、全部尺度正信号、固定纯幂振幅、全实格距场收敛和完整 Möbius/SCT 仍开放。
 
+## 第二十一批：有限相互作用核心、正源条件投影与补偿平衡
+
+第二十批已发布为 [5aeefa3d4bc57ff6a8d635cee59b7e528b647d8f](https://github.com/ACACIA0047/ising-model-cache/commit/5aeefa3d4bc57ff6a8d635cee59b7e528b647d8f)。本批从远端 9d328408537c028a3687382f527a8eb20de97dbd 继续，完整重读根指南和本单元 ENTRY.md。新推导见 [retained-response-20.md](../work/retained-response-20.md)（HC1–HC26、TI1–TI4）、[overlap-projection-20.md](../work/overlap-projection-20.md)（SD1–SD29）及 [overlap-balance-20.md](../work/overlap-balance-20.md)（AV1–AV24）。root 与三个子智能体共同发展结论；没有独立复核轮次、重算未变化证书或数值扫描。
+
+### 有限相互作用核心容纳无界数量的集体观察
+
+令未观察核心 \(H\) 为任意有限铁磁图；删去它后，每个连通分支只接触一个核心顶点，并至多含一个观察点。分支可以任意大、有任意内部环，且原正源可以遍及全部核心和分支。每个核心顶点可挂任意多个观察分支，因此该类已超出固定 \(m\) 的单割点定理。
+
+记观察 \(i\) 的核心附着点为 \(a(i)\)，
+\[
+\theta_i=G_{a(i),i}\le\theta_*<1,\qquad r_i=\theta_i^2,\qquad
+h_i=(EX\sigma_i)^2/C,\quad C=EX^2.
+\]
+保留原分配 \(D_uKD_u\preceq I\)、原独立坐标掩码 \(p_i=su_i^2\) 和原信号
+\(A=\sum_i u_i^2h_i^2\)。活动量及实际核心归一化代价为
+\[
+\rho_u=\sum_i u_i^2r_i^2\le |H|,\qquad
+\Xi_H=\left(E_{\mathrm{fair}}\exp\!\sum_{\{a,b\}\subset H}
+J_{ab}\sigma_a\sigma_b\right)^2.
+\]
+
+HC8 把每个实际偶系数展开成核心源、单分支和双分支协方差三部分。核心正条件均值只作为一个精确代数项使用，并保留 \(C_H/C\) 以及全部分支源涨落。由原 current 高阶偶系数界，得到
+\[
+0\le c_T\le
+\sum_{\{i,j\}\subset T}
+\left(h_ir_j+h_jr_i+4G_{ij}\sqrt{h_ih_j}\right)
+\prod_{\ell\in T\setminus\{i,j\}}r_\ell.
+\]
+实际相关核心的 overlap 密度下界为 \(\Xi_H^{-1}\)，故共同输出分母满足
+\[
+D_J(q_J)\ge\Xi_H^{-1}\prod_{i\in J}\sqrt{1-r_i^2}.
+\]
+没有把核心 overlap 改成独立标签；其比较代价显式保留。对同一原掩码求平均后，HC21 证明
+\[
+V^{\mathrm E}(su_i^2)\le L_{H,\theta_*,\rho_u}(s)s^2A,
+\]
+\[
+L_{H,\theta_*,\rho}(s)
+=(3\rho+24)\Xi_H\lambda_*^2e^{c_*\rho s}
+\mathcal F(\lambda_*\rho s),
+\quad
+\lambda_*=(1-\theta_*^4)^{-1/2},
+\]
+\[
+c_*=\frac1{\sqrt{1-\theta_*^4}(1+\sqrt{1-\theta_*^4})},
+\qquad
+\mathcal F(x)=(1+x^2/2)\cosh x+2x\sinh x.
+\]
+固定核心及固定 \(\theta_*<1\) 下，常数不随观察数、分支体积或分支环数增长。ER/GA 的既有实际通道比较给出 HC24：
+\[
+\delta_t^{\mathrm G}\ge\tfrac12tA,\qquad
+0<t\le
+\min\{1/3,\ 1/[(c_*+3\lambda_*)\rho_u],\
+1/[4e(3\rho_u+24)\Xi_H\lambda_*^2]\}.
+\]
+活动量为零时相应倒数取无穷。
+
+HC25–HC26 给出严格扩类的原模型族：在任意固定核心的每个顶点挂 \(n\) 个观察叶，边关联为 \(n^{-1/4}\)，同一核心顶点的叶源权为 \(w_a\ge0\)。原 \(\|G_I\|_{\rm op}\asymp\sqrt n\)，而 admissible 的均匀分配
+\(u_i^2=(1+\|K_H\|_{\rm op})^{-1}\) 有
+\[
+A_n\longrightarrow
+\frac{\sum_a(G_Hw)_a^4}
+{(1+\|K_H\|_{\rm op})(w^{\mathsf T}G_Hw)^2}>0,
+\qquad \max_i h_i\longrightarrow0.
+\]
+两个相互作用核心顶点已使任一单割点处出现含 \(n\) 个观察的分支，不能套固定 \(m\) 旧定理。该族的图及叶耦合随 \(n\) 改变，不能代替固定临界 cubic 的信号估计。
+
+另有任意自由森林上的实际根信息预算。TI2 保留两个对称二元消息合并时的精确分母，平方消息幅度 \(x,y\) 的信息贡献为
+\[
+\frac{x+y-2xy}{1-xy}\le x+y.
+\]
+逐边传播并应用原 \(K\) 谱预算得到
+\[
+E\!\left(E[q_v\mid J,q_J]^2\right)
+\le\sum_i p_iK_{vi}^2\le s.
+\]
+这是实际 posterior 的维数无关估计，但尚未控制偶响应所需的源插入范数与其条件中心化。增长路径核心可同时有 admissible 原分配、增长的 \(\rho_u\) 和增长的 \(\Xi_H\)，故有限核心常数不能直接宣布对任意森林统一。
+
+### 正线性条件投影的物理损失有显式非负分解
+
+这里明确应用冻结 Phase 1 unit 3.3.2 已有的 fixed-pair PSD 和正源锥凸性，而不把这两个输入重新登记为发现。对任意原有限零场铁磁图，设 \(X\) 为非负线性源，保留集 \(U\) 满足
+\[
+Z=E[X\mid\sigma_U]
+\]
+仍是 \(U\) 上的非负线性源。令 \(H=X-Z\)，并定义
+\[
+D(H,H;A,B)=-\kappa_4(H,H,A,B).
+\]
+既有 fixed-pair PSD 允许前两个位置为同一 signed 线性 \(H\)，后两个位置为非负线性 \(A,B\)。条件中心化使一个 \(H\) 与全部保留可测源的四累积量为零。沿 \(W_t=(1-t)Z+tX\) 积分既有正二阶导数，得到精确式
+\[
+\boxed{
+F_X-F_Z=
+\tfrac32D(H,H;Z,Z)+D(H,H;X,Z)+\tfrac12D(H,H;X,X)\ge0,
+}
+\]
+\[
+\boxed{
+\mathcal T_u(X)-\mathcal T_u(Z)
+=2D(H,H;Z,\sigma_u)+D(H,H;X,\sigma_u)\ge0
+\quad(u\in U).
+}
+\]
+对保留的非负线性 \(A,B\)，另有
+\[
+D(X,X;A,B)-D(Z,Z;A,B)=D(H,H;A,B)\ge0.
+\]
+这是正标记锥内的比较，没有把标记位置升级成任意 signed Loewner 序。
+
+任意至多两端接触的内部区域都有正线性条件均值，故此应用涵盖任意内部拓扑和任意周边图，明确关闭 ST24–ST25 当时保留的局部 \(F_e-F_{z_e}\) 与端点第三形式差。三端以上的条件均值一般含更高奇单项式，未被此假设覆盖。物理投影结论本身不宣称任意观测通道的偶响应收缩。
+
+### 含源任意两端块的完整 backbone overlap 取得正奇偶差
+
+SD 的实际响应定理取森林 backbone \(U\)，每条边可由任意两端铁磁块替代；块内部可以含任意源和任意环。积分内部后得到精确森林 marginal，并保留原归一化 \(C_X=EX^2\)。块源的条件均值与方差为
+\[
+z_e=\alpha_e\sigma_u+\beta_e\sigma_v,\qquad
+\operatorname{Var}(X_e\mid\sigma_u,\sigma_v)
+=v_{0,e}-p_e\sigma_u\sigma_v,\qquad
+0\le p_e\le2\alpha_e\beta_e.
+\]
+下界 \(p_e\ge0\) 继承冻结两端 field-envelope，另一侧由原 GKS 支付。真正 backbone 记录保持
+\[
+E[XX'\mid q_U]=E[ZZ'\mid q_U],\qquad
+E[X\sigma_u\mid q_U]=E[Z\sigma_u\mid q_U].
+\]
+偶项没有直接替换为投影源，而是保留
+\[
+\mathsf M_X=\mathsf M_Z+\sum_e v_{0,e}-\sum_ep_eb_e,\qquad
+b_e=\frac{2\theta_e}{1+\theta_e^2}1_{\{q_uq_v=+1\}}.
+\]
+森林上的 \(b_e\) 独立；\(\mathsf M_Z\) 是非负路径单项式之和，长度一的系数至少 \(p_e\)。因此 SD15 给出实际同记录的收缩及增益
+\[
+\operatorname{Var}\mathsf M_Z-\operatorname{Var}\mathsf M_X
+\ge\sum_{e=uv}p_e(4W_uW_v-p_e)\operatorname{Var}b_e\ge0.
+\]
+实际 overlap 的条件 FKG 还支付部分记录的物理上界。结合原森林比较，若有效边耦合不超过 \(B\)，令 \(L=e^{2B}\)，则
+\[
+\boxed{
+F_X\ge\Gamma_U:=N_U-\operatorname{Var}\mathsf M_X
+\ge F_Z\ge N_U/L.
+}
+\]
+若每个两端块至少一个端点的块内 incident 耦合总额不超过 \(B\)，即足够。简单环和边组成的此类网络在原 \(J_e\le J_*\) 下可取 \(L=e^{4J_*}\)，不依赖环长度、环数或网络深度。
+
+所有保留根都得到
+\[
+a_u^3\le k_{u,U}\le(L/2)\mathcal T_u(X),\qquad
+(EA_{u,U}^2)^2\le(L/2)a_u\mathcal T_u(X),\qquad
+\max_{u\in U}EA_{u,U}^4\le(3L/2)F_X.
+\]
+对 \(I\subseteq U\) 的任意原 admissible 分配，
+\[
+\Gamma_U/C_X^2\ge\mathcal A_{X,I}/L,\qquad
+\delta_X\ge\mathcal A_{X,I}/L.
+\]
+此为完整 hard backbone 记录的正差。它未覆盖额外揭示全部块内 overlap，也未给该结构类固定正 Gaussian 时间的差下界；已有有限强度反例与此范围一致。进一步 coarsening 的响应上界可由收缩传递，下差不据此直接外推。
+
+### 精确补偿恢复谐和源删除遗漏的跨翻转收益
+
+AV 保留同一实际揭示历史及其条件未来耦合。记每次翻转的两个相域源方差插入为 \(\Delta_j^\pm\)，令
+\[
+A=E_c\sum_j\Delta_j^+,\quad B=E_c\sum_j\Delta_j^-,
+\quad S=A+B,\quad
+h=E_c\sum_j\frac{4\Delta_j^+\Delta_j^-}{\Delta_j^++\Delta_j^-}.
+\]
+用 \(\Delta_j^++\Delta_j^-\) 给“路径加翻转”加权成概率律 \(\Pi\)，并记
+\(\varepsilon=(\Delta_j^+-\Delta_j^-)/(\Delta_j^++\Delta_j^-)\)。在 \(S>0\) 的历史，
+\[
+\frac{4AB}{S^2}=\frac hS+\operatorname{Var}_{\Pi}\varepsilon.
+\]
+故 AR 的下证书有精确补偿：
+\[
+\boxed{
+F=\mathfrak H+\mathfrak V,\qquad
+\mathfrak V=\sum_{\rm history}E[p(1-p)S^2
+\operatorname{Var}_{\Pi}\varepsilon]\ge0.
+}
+\]
+原 odd-energy 律下 \(F/N\) 恰为 \(h/S+\operatorname{Var}_{\Pi}\varepsilon\) 的平均。\(AB=0\) 但 \(S>0\) 的历史仍可贡献 \(N\)，两项收益均为零，不能删去。
+
+新解析障碍说明只控制谐和项不足以覆盖已知好的集体模型。凡正源只放在度数至多一的顶点、零源顶点度数至多三，任意揭示顺序、适应性选择及单调耦合均满足
+\[
+P_w:=\sum_iw_i^2(EX\sigma_i)^2
+\le\mathfrak H\le2P_w.
+\]
+在深度 \(d\)、\(n=2^d\) 个等权源叶的二叉树上，取固定边关联 \(\theta\) 使 \(a=2\theta^2\in(1,2)\)。原叶协方差主模随 \(d\) 增长，并且
+\[
+N\le\left[\frac a{2(a-1)}\right]^2F,\qquad
+\frac{\mathfrak H}{N},\frac{\mathfrak H}{F}
+\le\frac{a^2}{2(a-1)^2n}\longrightarrow0.
+\]
+若先揭示根，补偿项已支付至少
+\[
+(1-2/n)_+\left[\frac{2(a-1)}a\right]^2N.
+\]
+因此失败属于谐和下界策略，不能通过重新排序修复；它不是原临界 cubic 的反例，也不是实际 \(N/F\) 比较的反例。
+
+### 根条件相域把剩余比较定位为实际退火缺陷
+
+在两个原副本都把根 \(u\) pin 为正后，overlap 的相对律是原 \(q\) 在 \(q_u=+1\) 下的条件律 \(\nu_u\)。令 \(A_u\) 为 agreement 相域根条件均值，\(C_\pm\) 为实际 \(2J\) 相域源方差，\(\alpha_u=EX\sigma_u\)，并设
+\[
+P_u=\operatorname{Cov}_{\nu_u}(A_u,C_+)\ge0,\qquad
+Q_u=-\operatorname{Cov}_{\nu_u}(A_u,C_-)\ge0.
+\]
+AV20–AV21 给出
+\[
+\frac{\mathcal T_u}{2}=\alpha_u^3+2Q_u,\qquad
+k_u=\alpha_u^3+P_u+Q_u,\qquad
+3k_u=\frac{\mathcal T_u}{2}+H_u,
+\]
+其中 \(H_u\) 是实际 agreement-domain 自由模型的 rooted 第四缺陷在 \(\nu_u\) 下的平均，没有识别为独立原 current 的期望。加权求和及 total-cumulance 给出
+\[
+E(F_++F_-)=F+\tfrac32\operatorname{Var}\mathsf M,\qquad
+3N=F+2E(F_++F_-).
+\]
+这些恒等式把剩余 rooted 上界等价地定位在同一实际随机域中；其 uniform 上界尚未支付。
+
+在任意旧根 \(v\) 上加一个零源叶 \(u\)，边关联为 \(\theta>0\)，有精确
+\[
+\alpha_u=\theta\alpha_v,\quad
+\mathcal T_u=\theta\mathcal T_v,\quad
+k_u=\theta k_v,\quad H_u=\theta H_v.
+\]
+任意弱叶边都保留 \(k/\mathcal T\) 比值，说明只看新根 incident 总额并没有把比较局部化；这不是对某个普遍有限常数的反例。
+
+### 来源、并行内容与完成边界
+
+HC 的新部分是完整核心源展开、其 pair majorant 和实际核心分母；MB/NR 的 current 系数、mask 求和及 ER/GA 通道输入继续保留原归属。SD 的物理投影推论直接应用冻结 3.3.2 的第四矩阵稿 §1、§7；两端方差符号来自同稿 §2–§3，固定 commit 为 ad44e35149b82033b1705c47aabe30227b469c73，blob 为 0737ca3d32e3fbb2078b86e61830b2560bdb92c7。具体原稿定位和引用范围在 SD 的来源节。新实际响应步骤是保留源方差后的 backbone 路径系数收缩及其定量后果。AV 在 AR 的同历史耦合上加入精确补偿、与顺序无关的谐和障碍和 rooted 相域恒等式；total-cumulance 作为概率恒等式应用，不声称其本身的新颖性。
+
+本批起始 main 已含 session-3、2、4 的并行内容；准备发布时 main 经 session-6、9、8、10、7 的提交，前进到 session-3 的 f76b3397dc11a6b3e66f22441d6054db5b4dd5e0。本单元旧路径与上一批发布一致，三个新稿路径未被占用。相关外部 current/pin/thermal 稿只作范围导航，未作为本批证明输入；没有移用其不同实验或 CJN 全阶路线。发布保留其他单元的全部内容。本批不追加 AI Forum 帖子，避免与上一批刚发布的汇总重复。
+
+原临界 cubic 上的增长多点连接、原 source-dependent 正时间余量和全部大实尺度的正信号仍未支付。固定纯幂归一化、完整场极限、全部 Schwartz 混合矩、OS 与 Möbius/SCT 的原题量词保持开放。
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第二十批后的主攻顺序（方向 1）：
+第二十一批后的主攻顺序（方向 1）：
 
-* **从固定观察块推进到增长块或多点 separator。** MB 已支付任意固定 \(m\) 个相互作用观察点的完整局部边缘、高阶源特征及同掩码 \(O(t^2A)\) 偶项。下一项是控制随 \(m\) 增长的常数、有限 separator 的真实多状态分母，或可计费的跨分支相互作用。须保留 MB4 的原 current 因子和 MB17 的平衡源范数，不能把一个实际连通分支拆成独立小块，也不能仅用原格点的有界度数推断独立分支结构。
-* **支付实际平均删除平衡或带增益的加边预算。** AR 已把原 reveal martingale 解析为同一历史中平均的两相删除代价 \(A,B\)，并给出 \(F\ge\mathfrak H\) 和 odd-energy 下的 \(h/S\) 判据。下一项是指定源族和揭示规则的 AR12–AR13，或直接支付更强的 \(AB\)；必须计入 \(AB=0\) 历史的方差。AR1–AR4 说明在明确的 doubled-source 有序假设下，LI 的确定性最大振幅预算已隐含 Binder floor，不能将它视为廉价输入。LI19–LI22 的 connected-current 增益及同一 tilted 响应范数仍是另一原尺度接口；不同 current law 之间的比较须另证。
-* **扩展含源三角块树至一般传递块。** ST 已覆盖任意深度的 source-bearing 三角形 cactus、全部三个附着点和每个原查询根；ST20a 还将任意已有 full-overlap rooted 上界传给保留根的部分观察。下一项是更长的含源环或一般多端块。ST23–ST25 给出一般两端传递的精确物理相减，待付量为局部 \(F_e-F_{z_e}\) 及 \(T_e^u-T_{z_e}^u\)；普通 GHS 不得在此未经新证明升级为所需的回归敏感比较。另可寻找保留所有原源的正森林扩充，但三角形的三偶矩闭合不能直接外推。
-* **支付原模型的信号存活。** MB 的任意固定装饰重复族进一步确认相互作用多点观察、发散集体协方差、消失单点标记、正原信号和固定预算余量可以共存，但其根度数及 gateway 耦合随规模改变。原坐标信号整体衰减的泡图慢变分支仍未排除，任意远处观察和低秩通道没有绕过它。PT 端点正势、有限 cactus 初始容量及 ST 的结构图上界均不能替代原紧支源在所有大实尺度的正信号。
-* **保留同输出和完整量词。** DT 的源律耦合改变 overlap；全源信息比较也不等于部分观察的物理差。MC 分离掩码仍须原信号先存活，KC 的原 cubic 几何余量尚未普遍转成实际奇偶余量。固定纯幂场紧性、非零振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 和 Möbius/SCT 仍是分立义务。
+* **从有限核心推进任意深度森林与真实多点连接。** HC 已容纳有限相互作用核心上的无界观察数；TI 已支付任意森林同一原预算下的实际根消息信息。下一项是源插入的平衡条件范数与中心化递推，不能以小根信息替代源响应，也不能把增长的 \(\Xi_H,\rho_u\) 当成常数。原 cubic 的多端连接仍需新的实际分母比较，稀疏观察不产生独立附着分支。
+* **在原源律中控制补偿后的平均删除平衡。** AV 的精确式为 \(F=\mathfrak H+\mathfrak V\)；二叉树解析族已排除单靠谐和项及重排揭示的普遍策略。应控制 odd-energy 律下 \(h/S+\operatorname{Var}_{\Pi}\varepsilon\)，并保留 \(AB=0\) 的方差历史。AV20–AV23 把 rooted 比较定位为实际 \(2J\) 随机相域缺陷的退火上界；弱源零叶恒等式说明只约束根 incident mass 不使问题局部化。LI 的带增益加边和原 tilted 范数仍是可接合对象，但不同 current/overlap 律不能混用。
+* **从已付物理投影推进完整观察或有限时间的块传递。** ST24–ST25 的两端物理差现由 SD 的正线性条件投影应用关闭，勿继续把它们列作未定号。SD15 另支付任意两端含源块在森林 backbone 完整 hard 记录下的偶响应；下一项是增加内部 overlap 后的源相关代价、固定正 Gaussian 时间的实际差，或超过两个接触点时的高阶条件源。不能把物理凸性当成任意通道的响应收缩，也不能从正标记比较推出 signed 标记核序。
+* **支付固定原模型的信号存活。** HC 的多核心重复叶族保留发散协方差、消失单点标记、正原信号与固定预算差，但其图及叶耦合随规模变化。原临界紧支源在所有大实尺度的信号 floor 仍开放，整体衰减的泡图慢变分支未排除；任意远处观察、低秩通道和结构图证书均不替代此项。
+* **保留同输出和原题全部量词。** DT 的源律耦合改变 overlap，MC 的分离掩码仍依赖原信号先存活；原 current 几何余量尚未普遍转成固定时间的实际奇偶差。固定纯幂场紧性、非零振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 和 Möbius/SCT 仍是分立义务。
 
 第十三批的跨路线接续记录（保留，非本方向首要任务）：
 
@@ -3667,6 +3899,8 @@ MB 保留 KC 的原 current disintegration、NR/NB 的共享分母结构和 ER/G
 
 第二十批进一步区分了三个有效机制的适用边界。MB 保留完整高阶特征，但常数只对固定观察块大小统一，真实割点独立性不能由观察稀疏性代替。ST 的强边路径比较只在正源锥内使用；隐藏 overlap 的逐项比较和保留根的标量单调性没有宣称 signed Loewner 序或一般图 rooted 物理上界。一般两端内源的 total-cumulant 差仍含未定号的局部缺陷和第三形式差，三角形扩充避开这些差而未证明它们普遍为正。AR 的谐和平衡只是精确同历史 \(AB\) 的下证书，可能丢失位于不同路径或不同翻转处的交叉支付；零支付历史的 odd 方差不能省略。所有临界均匀预算继续明确待付。
 
-接续时先完整重读 `ENTRY.md`，再读本状态第二十批及 MB、ST、AR 三份新稿；依实际需要返回 NB/BT/BD/LI、NR/EI/CY、KC/FT、ER/RI 与固定 Phase 1 原文。SI 的标签解释继续保留 CC17–CC19 的归属，普通 Wick 和经典 star–triangle 也保持文献来源。优先推进增长块的真实分母、原条件律下的平均删除平衡、带增益的实际加边式或长环/多端块的原正源传递，不必重演已完成且未变化的检查；继续保留自然批次之间的并行 unit 内容。
+第二十一批把几条已关闭与仍开放的边界分开。有限核心证明使用真实核心密度的显式代价，未由原谱预算推出任意增长核心的统一常数；任意森林的小根消息也不等于带源偶响应。正线性条件投影的物理缺陷比较是冻结 PSD/凸性的应用，其成立不自动排除早期有限 Gaussian 偶项反例。新的 backbone 收缩需要独立边变量；完整内部 overlap 与三端以上的高阶条件源没有被删除。谐和项在增长树族中的失败是顺序无关的，精确补偿项保留跨路径、跨翻转收益；该失败不是物理比较或原临界模型的反例。实际相域缺陷与原独立 current 保持不同测度，未把新退火恒等式当成已经支付的 uniform 上界。
+
+接续时先完整重读 ENTRY.md，再读本状态第二十一批及 HC/TI、SD、AV 三份新稿；依实际需要返回 MB/ST/AR、NB/BT/BD/LI、NR/EI/CY、KC/FT、ER/RI 和固定 Phase 1 原文。正源凸性、field-envelope、普通 Wick 与经典 star–triangle 均保留原来源归属，SI 的标签解释继续保留 CC17–CC19 的归属。优先推进实际源消息递推、补偿后的条件删除平衡、含源块的内部记录代价或原 cubic 正信号，不重演未变化的旧检查；继续保留自然批次之间的并行 unit 内容。
 
 
