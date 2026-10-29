@@ -423,3 +423,14 @@ fixed amplitude, or full conformal-limit theorem.
 All new error bounds are for the same finite physical quartic
 sources as the calibration. The original Ising problem and its
 normalization quantifiers are unchanged.
+
+## Eighth-batch continuation
+
+[Complete quasilocal color reduction](quasilocal-color-reduction.md)
+controls every higher-color term of the complete conditional mean
+velocity at the actual critical state. Its source norm is bounded
+by \(C\tau\sqrt{\log(2+R)}\|u\|_2\), improving the earlier
+softness dependence. The exact scalar determinant retains the
+uncontrolled first-color geometric marks. These critical-state
+estimates do not automatically pay the relative critical tube
+or the interaction response along the calibrated paths here.

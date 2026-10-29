@@ -516,3 +516,14 @@ positive pressure variance is still required for V3,
 and the signed integral is still required for fixed
 amplitude. These statements do not solve either task
 by assuming an isotropic continuum prior.
+
+## Eighth-batch continuation
+
+[Finite Gaussian correlation certificates](finite-gaussian-correlation-certificates.md)
+now replaces the actual correlation by finite free-box observables
+on a sparse logarithmic radius schedule. Explicit source tails,
+free/wired variance gaps and midpoint quadrature give a summable
+total replacement error. The signed amplitude integral is therefore
+equivalent to a signed series of those finite observables.
+The series' convergence and a positive pressure-variance limit remain
+unproved; no numerical or polynomial-complexity certificate is claimed.

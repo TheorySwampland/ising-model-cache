@@ -518,3 +518,15 @@ its precisely scoped path consequences. It does not prove that
 the entropy tends to zero or remains macroscopically positive.
 No regular variation, fixed amplitude, non-Gaussianity, full-law
 uniqueness or conformal conclusion is supplied by this estimate.
+
+## Eighth-batch continuation
+
+[Formation clocks and entropy](formation-clock-entropy.md) combines
+the present entropy modulus with session 4's exact iid curvature
+stopping law and session 3's reverse count-path entropy. It derives
+an exact magnetic-clock identity and a one-prefix stopping/Binder
+comparison with algebraic critical-source errors. On the branch
+\(H_R\to0\), an adaptive sampling law forcing positive early stopping
+must spend diverging relative entropy, including changed initial
+query marks. Neither ordinary early capture nor entropy decay is
+inferred from this conditional obstruction.

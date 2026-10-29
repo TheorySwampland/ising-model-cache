@@ -663,3 +663,15 @@ to a sufficient Gaussian-triviality criterion.
 The growth-envelope construction, completed-interval record estimate,
 annular bubble sum, and finite peak–valley calculation are derived
 above. No independent review or claim of literature novelty is made.
+
+## Eighth-batch continuation
+
+[Actual replica overlap](replica-overlap-normalization.md) applies
+the bubble and mass-history estimates to two independent copies
+of the original model. Under canonical normalization
+\(\sqrt{R^3B_R}\), the overlap has a full unit white-noise limit
+exactly when the bubble is slowly varying. The note credits
+session 1's existing signal-collapse equivalence and overlap FKG.
+At radial mass index \(3/2\), it proves this canonical limit and
+non-tightness of the naive product normalization. These are
+composite-field results; they do not select the magnetic law.

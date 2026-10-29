@@ -1,9 +1,9 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **one mixed correlation for radial scaling, mass-record
-density and bubble growth, exact lattice FK nets, and calibrated
-physical-source contact control**.
+interface: **finite Gaussian normalization certificates, exact
+formation-clock entropy, complete quasilocal color reduction,
+and a conditional full-law theorem for the actual replica overlap**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -27,6 +27,9 @@ c2dee357a8aec69ab20467a588e44bd14622b964.
 It was committed as 69d1536acfc2ee943bdc5aaec412ed5f2b7e5203.
 The seventh batch started at
 bf302bbe86c31ecef94fc7b8ae8ce0ceb0f332eb.
+It was committed as 1b5a50ee7d692275cce2f1408241dd0b99da4908.
+The eighth batch started at
+534333a2609094e7afb9df3a50a9d7817a4a6dd9.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -54,6 +57,12 @@ inputs, and reads session 3's new whole pin-path likelihood estimates
 and session 7's conditional quadratic-response geometry. Its Gaussian
 correlation criterion includes an elementary bounded harmonic-increment
 proof; it does not import a continuum covariance prior.
+The eighth batch uses session 4's exact formation-curvature stopping law,
+session 3's reverse count-path entropy, session 8's distinct-cluster
+connection bound, and session 1's overlap FKG and signal-collapse
+criterion. It retains the exact source laws, credits those inherited
+results, and proves the new finite-certificate, clock, quasilocal and
+overlap-law consequences stated in Section 12.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -61,17 +70,19 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch reduces radial regular variation to one normalized
-mixed Gaussian correlation limit, and fixed radial amplitude to a
-signed integral of the same observable. It improves the lower density
-of \(R^{3/2}\) mass-good scales from every value below \(1/2\) to every
-value below \(2/3\), proves logarithmic original bubble growth, and
-quantifies the larger earlier peaks required by endpoint valleys.
-An exact lattice net sharply improves the FK entropy modulus, while
-the leading quadratic physical-source contact is paid along finite
-quartic pressure calibrations. Section 11 records these results.
-The correlation limit, signed amplitude integral, positive pressure
-variance, and selected non-Gaussian full-sequence field law remain open.
+The latest batch turns the radial amplitude criterion into a signed
+series of finite free-box Gaussian correlations with summable source,
+volume and quadrature errors. An exact entropy identity connects the
+formation-curvature and magnetic clocks; one-prefix stopping and Binder
+noncollapse become quantitatively equivalent with algebraic errors.
+Complete quasilocal color reduction pays higher hardening orders
+uniformly toward hard spins, retaining the first-color geometric marks.
+For the actual two-replica overlap, slow variation of the bubble selects
+the entire canonical white-noise law and all Schwartz moments.
+Section 12 records these results and their scope.
+The finite series' convergence, positive pressure variance, positive
+early magnetic response, and the original non-Gaussian full-sequence
+field law remain open.
 
 The common quantity is
 
@@ -84,17 +95,17 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--11 extend their scope and specify the remaining
+conclusions; Sections 7--12 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
 
 | Gate | Current state | Available estimates and remaining requirement |
 | --- | --- | --- |
-| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit together with convergence of \(\operatorname{Corr}(M_R,M_{2R})\). Integer radii suffice for the correlation limit. The enlarged mass-good scale set does not supply either required limit or pressure noncollapse. |
-| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | One mixed Gaussian correlation limit is equivalent to radial-mass regular variation and selects its index in \([3/2,2]\). Adding the positive pressure-variance limit selects \(q=(3+\rho)/2\). These are unproved limits; no pointwise exponent or rotation premise is used. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | A signed logarithmic integral of the same mixed correlation is equivalent to fixed radial mass amplitude; it itself forces radial regular variation. Together with the positive pressure-variance limit it fixes b's amplitude. Neither that signed integral nor the earlier pressure primitive is controlled. |
-| Full-law and higher-moment uniqueness | **Unproved** | FK entropy now gives \(\mathbb ED\le C H^{2/35}\log(e+H^{-1})^{23/35}\), with original-law magnetic and pin-path consequences. The calibrated radial source contact is paid, but interaction response and conditional mean velocity remain. No positive fixed-time response, entropy limit, or noncollapsed pressure field is proved. |
+| V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit together with convergence of \(\operatorname{Corr}(M_R,M_{2R})\). Finite free-box correlations on a sparse logarithmic schedule now certify the latter at vanishing error. Neither limit nor pressure noncollapse is proved. |
+| Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | One mixed Gaussian correlation limit is equivalent to radial-mass regular variation and selects its index in \([3/2,2]\). Adding the positive pressure-variance limit selects \(q=(3+\rho)/2\). The finite approximation does not prove Cauchy control or require a pointwise exponent or rotation premise. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | A signed weighted series of finite mixed correlations is equivalent to fixed radial mass amplitude. Its replacement and quadrature errors have a uniform summable tail. Together with the positive pressure-variance limit it fixes b's amplitude; the intrinsic signed series is still uncontrolled. |
+| Full-law and higher-moment uniqueness | **Unproved** | One-prefix formation stopping is quantitatively equivalent to a positive Binder deficit, but neither is bounded below. Complete higher-color hardening terms are controlled at the actual critical state; the first-color marks and critical-tube rate remain. A full white-noise theorem holds conditionally for the two-replica overlap only, not for the original magnetic field. |
 
 Nonzero pressure tangents, the target two-point normalization and special
 conformal covariance retain their separate obligations. Session 7's
@@ -1601,7 +1612,236 @@ the relative critical-tube rate, and finite-volume transfer
 are still required for a fixed-strength universality or
 amplitude conclusion.
 
-## 12. Best next research targets
+## 12. Eighth batch: finite certificates, clock identities, and overlap selection
+
+### 12.1 Finite Gaussian correlations replace the amplitude integral
+
+[Finite Gaussian correlation certificates](../work/finite-gaussian-correlation-certificates.md)
+retains the actual mixed correlation
+\[
+ \mathcal R(R)=\operatorname{Corr}(M_R,M_{2R}),\qquad
+ M_R=\sum_xe^{-|x|^2/(2R^2)}\sigma_x.
+\]
+The heat-posterior moment bound and the differentiated Poisson correction
+give a uniform second derivative bound for
+\(\log\mathcal R(e^t)\), \(t\ge0\). The correction is differentiated
+explicitly; its small value alone is not used to infer derivative control.
+
+Take
+\[
+ t_k=\sqrt{k},\quad d_k=t_{k+1}-t_k,\quad
+ R_k=\exp((t_k+t_{k+1})/2),\quad
+ \epsilon_k=[100(k+1)^2]^{-1}.
+\]
+Truncate the two physical Gaussian sources at
+\(L_kR_k\), where \(L_k=4\sqrt{\log(120/\epsilon_k)}\).
+Their normalized source-tail error is at most \(\epsilon_k\).
+For the sum of these positive sources, exhaust free and free-ghost
+wired boxes until their variance gap is smaller than
+\(\epsilon_k\) times the smaller free source variance.
+The physical wired moments are even, uncentered moments, not
+connected plus covariances. FK monotonicity bounds all three
+covariance entries by that one gap. Critical uniqueness makes this
+finite stopping test terminate for each fixed \(k\), yielding
+\[
+ |\log\widehat{\mathcal R}_k-\log\mathcal R(R_k)|
+ \le2\epsilon_k.
+\]
+This uses finite partition functions at the exact critical coupling.
+It is a mathematical finite certificate, not an executed computation,
+an effective enclosure of \(\beta_c\), or a polynomial bound on the
+outer box size.
+
+The midpoint errors are bounded by \(C d_k^3\). Since
+\(\sum_{k\ge K}d_k^3\le C K^{-1/2}\), the combined quadrature
+and finite-replacement tail is uniformly \(O(K^{-1/2})\),
+independently of the upper endpoint. Consequently, for
+\(\rho\in[3/2,2]\),
+\[
+ \frac{C(R)}{R^\rho}\longrightarrow A\in(0,\infty)
+ \quad\Longleftrightarrow\quad
+ \sum_{k\ge0}d_k\log
+ \frac{\widehat{\mathcal R}_k}{(4/5)^{(3-\rho)/2}}
+ \text{ converges to a finite real value}.
+\]
+Convergence of the sampled finite correlations is also equivalent
+to convergence of the actual full-real-radius correlation.
+Only \(O((\log R)^2)\) radii are sampled below \(R\); that count
+does not measure the cost of their ambient partition functions.
+The signed series' intrinsic drift remains the amplitude problem.
+
+### 12.2 Formation curvature identifies the exact magnetic-clock comparison
+
+[Formation clocks and entropy](../work/formation-clock-entropy.md)
+adopts session 4's actual iid formation-curvature stopping index \(J\).
+Appending independent rate-\(W\) arrival times gives \(T=S_J\).
+At variance one let \(\Theta\) be the magnetic response clock,
+\(\kappa_*=\sum_{ij}w_iw_j\log(1+G_{ij})\), and
+\(F(t)=\log E e^{tX}\). Session 3's actual magnetic count-path law
+and ordinary Poisson law obey
+\[
+ D_t=D(Q^{[t]}\Vert P^{[t]})
+ =F(t)-E_Q\log[2^{N(t)}\mu(\sigma_{A_t}=+)].
+\]
+Repeated visits are counted. Replacing this logarithm by the
+final-set logarithm would add an explicit collision term.
+Two integrations of the inherited curvature identity give the
+new exact bridge
+\[
+ \kappa_*E(t-T)_+^2-E(t-\Theta)_+^2
+ =2D_t-(1-\kappa_*)t^2.
+\]
+With \(M=\max_iE(X\sigma_i)\) and
+\(\mathfrak b=\sum_{ij}w_iw_jG_{ij}^2\), the adopted bound is
+\(D_t\le t^3M/2+t^2\mathfrak b/4\).
+Discrete convexity of the formation pressure
+\(\Phi_n=E\log[2^n\mu(\sigma_{A_n}=+)]\) then pays
+de-Poissonization directly:
+\[
+ 0\le F(n/W)-\Phi_n
+ \le\tfrac12(n/W)^3M+\tfrac14(n/W)^2\mathfrak b
+                      +\frac{\kappa_*n}{2W^2}.
+\]
+
+Writing \(\mathfrak B=-\kappa_4(X)\), the finite prefix
+identity and the exact Lee--Yang remainder yield
+\[
+ \mathfrak B/18-C\mathfrak b-W^{-1}
+ \le\Pr(J\le\lceil W\rceil)
+ \le C\mathfrak B+C(M+\mathfrak b+W^{-1}).
+\]
+For the original critical source family, the error is
+\(O_f(R^{-1/2})\). The clock CDFs also differ by
+\(O_{f,L}(R^{-1/6})\) on every fixed interval \([0,L]\).
+Neither statement implies tightness of the clocks or a
+positive early-stop probability.
+
+The preceding FK entropy theorem bounds fixed-prefix stopping
+by \(C[\epsilon(H_R)+R^{-1/2}]\), with
+\(\epsilon(h)=h^{2/35}\log(e+h^{-1})^{23/35}\).
+If \(H_R\to0\), an adaptive sampling law forcing early
+success probability \(q_0>0\) must therefore spend at least
+\[
+ q_0\log\frac1{C[\epsilon(H_R)+R^{-1/2}]}-\log2
+ \longrightarrow\infty
+\]
+in relative entropy. Binary data processing gives the sharp
+finite variational cost, and its causal implementation charges
+any changed initial query marks. The original iid nonlinear-response
+comparison is not silently transferred to the adaptive law.
+
+### 12.3 Complete quasilocal records have a controlled higher-color part
+
+[Complete quasilocal color reduction](../work/quasilocal-color-reduction.md)
+extends session 8's distinct-cluster connection estimate using
+conditional Parseval. If two local records have a common color
+character of degree at least \(k\), at least \(k\) distinct
+clusters meet both supports. The sum of their shared Fourier
+coefficients is bounded by the records' sup norms.
+There is no exponential color-enumeration factor.
+
+For a complete anchored expansion
+\(O_x=\sum_{S\ni0}O_{S,x}\), define
+\[
+ \mathcal N_k(O)=
+ \sum_{S\ni0}|S|^k(1+\operatorname{diam}S)^k
+                         \|O_S\|_\infty.
+\]
+An exponential support norm makes this finite. At the actual
+critical quartic states the inherited infrared bound gives
+\[
+ |E[(P_{\ge k}O)_x(P_{\ge k}O)_y]|
+ \le C_k\mathcal N_k(O)^2(1+|x-y|_\infty)^{-k}.
+\]
+Odd higher colors consequently cost a logarithmic source-volume
+factor; even colors of degree at least four have a summable kernel.
+Their corrections are exactly orthogonal to all physical linear
+and, respectively, quadratic observables.
+
+Session 7's complete conditional mean-velocity expansion has a
+first-color linear term and an \(O(\tau)\) quasilocal remainder.
+Thus, with \(\tau=1/g\),
+\[
+ \|P_{\ge3}\bar v_{\tau,u}\|_2^2
+ \le C\tau^2\log(2+R)\|u\|_2^2.
+\]
+The earlier conditional radial-noise estimate already gave
+fixed-\(g\) vanishing of this sector after magnetic normalization.
+The new gain is the \(O(\tau)\) coefficient uniform toward hard
+spins and the treatment of every higher hardening order.
+Bounded physical-source insertions obey the same normalized
+error bound. The exact remaining scalar determinant is
+\[
+ E(\bar v_{\tau,u}-cX_u)^2
+ =E\sum_C[a_C(u)-cM_C^\phi(u)]^2
+                      +\|P_{\ge3}\bar v_{\tau,u}\|_2^2.
+\]
+The first term retains the unpaid first-color geometric marks.
+The spatial estimates apply at actual critical states. Along an
+arbitrary pressure-calibrated curve, only the finite connection
+budget is automatic; the relative critical tube remains required.
+
+### 12.4 The canonical actual overlap has an exact white-noise criterion
+
+[Actual replica overlap](../work/replica-overlap-normalization.md)
+uses two independent original critical Ising copies:
+\[
+ \tau_x=\sigma_x\sigma'_x,\quad
+ B_R=\sum_{|x|_\infty\le R}G(x)^2,\quad
+ \mathcal O_R(f)=
+ \frac{\sum_xf(x/R)\tau_x}{\sqrt{R^3B_R}}.
+\]
+The replica Wick estimate is
+\[
+ E Y^{2m}\le[(2m-1)!!]^2(EY^2)^m
+\]
+for nonnegative sources. In particular \(EY^4\le9(EY^2)^2\),
+and \(E e^{tY}\le(1-t^2EY^2)^{-1/2}\) in its stated interval.
+The sliding infrared estimate gives
+\(B_L\le C(L/N)B_N\) and
+\(G(z)^2\le CB_N/(N|z|^2)\) for \(L,|z|\ge N\).
+The canonical fields are therefore tight, noncollapsed,
+and uniformly integrable at every fixed Schwartz moment order.
+Separated overlap probes have covariance \(O(|z|^{-2})\).
+
+The main full-law result, along all real scales, is
+\[
+ \mathcal O_R\Rightarrow
+ \text{unit Gaussian white noise}
+ \quad\Longleftrightarrow\quad
+ B_R\text{ slowly varying}
+ \quad\Longleftrightarrow\quad
+ \frac{\chi_R^2}{R^3B_R}\to0.
+\]
+The last equivalence is session 1's existing SC8.
+Slow variation gives exact covariance convergence to \(\int fg\).
+The actual overlap FKG property, also inherited from session 1,
+then decouples fixed physical blocks; the replica fourth bound
+pays the subsequent shrinking-block Gaussian argument.
+Conversely, vanishing covariances of disjoint positive probes
+cover a displacement annulus and force slow variation.
+All Schwartz mixed moments converge with the law.
+
+The logarithmic bubble lower bound makes the overlap normalization
+\(R^{-q_{\rm ov}}\) non-tight for \(q_{\rm ov}\le3/2\);
+the necessary nonzero tight range is \(3/2<q_{\rm ov}\le2\).
+At original radial mass index \(3/2\), write
+\(C(R)=R^{3/2}\ell(R)\).
+The earlier mass-history estimate gives
+\[
+ B_R\asymp1+\int_1^R\ell(r)^2\,dr/r,\qquad
+ \frac{1+\int_1^R\ell(r)^2\,dr/r}{\ell(R)^2}\to\infty.
+\]
+This forces the inherited signal-collapse criterion and hence
+the canonical white-noise limit. But the naive product normalization
+\(C(R)^{-1}\sum f(x/R)\tau_x\) is not tight, by the same
+fourth-moment bound and Paley--Zygmund.
+No Gaussianity of the original magnetic field or joint independence
+from a magnetic limit is asserted. The three-dimensional
+current-avoidance localization needed by the attempted thermal route
+remains unpaid.
+
+## 13. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -1621,13 +1861,14 @@ of the following substantive missing estimates:
    free-box observables at an absolutely summable total cost. The finite
    pressures' intrinsic signed drift remains the target. PC28 supplies
    the complete phase interpolation; no all-phase dyadic premise is needed.
-3. **One actual Gaussian correlation and its signed drift.** Prove
-   Cauchy control for \(\operatorname{Corr}(M_n,M_{2n})\).
-   Section 11.1 then selects radial regular variation on all real
-   radii. Its signed logarithmic defect integral is the next
-   fixed-amplitude target. A separate positive radius-1 pressure
-   variance limit is still necessary for V3. The larger mass-good
-   density and bubble history do not supply those limits.
+3. **One finite Gaussian correlation series and its signed drift.**
+   Prove Cauchy control for the finite correlations in Section 12.1,
+   or convergence of their signed weighted defect series.
+   All source-tail, thermodynamic replacement and quadrature errors
+   are already summable. Their intrinsic drift and a separate
+   positive radius-1 pressure variance limit remain the targets.
+   An effective outer-box rate would make the certificates more
+   usable, but would not by itself control the signed series.
 4. **Use the complete comparisons to obtain intrinsic critical control.**
    Section 8.1 pays finite even-action perturbations in its explicit
    norm class, and Section 8.2 pays homogeneous critical spatial
@@ -1644,25 +1885,29 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
-6. **Obtain actual entropy or cluster-mass control.** Section 11.3
-   improves the quantitative modulus while preserving the magnetic
-   and iid-pin laws. A positive response by bounded normalized time
-   would give a macroscopic entropy floor. Neither that localization
-   nor an entropy limit is established. The growing Gaussian pin
-   likelihood window has explicit budgets and is not a positive
-   fixed-time response theorem.
+6. **Localize the actual formation-curvature stopping law.**
+   Section 12.2 makes positive stopping at one normalized prefix
+   equivalent to a positive Binder deficit with algebraic errors.
+   Prove this floor using the original iid law, or exhibit a physical
+   sampling construction with a paid information budget. A changed
+   adaptive rule must retain and charge its actual law; the entropy
+   obstruction does not itself supply an early-response mechanism.
+   The replica white-noise branch in Section 12.4 is a separate
+   actual-law alternative, not a magnetic response floor.
 7. **Control the calibrated interaction and mean-velocity response.**
    Section 11.4 pays the leading quadratic contact for the full
    physical source and cancels it between calibration fields.
-   Estimate the remaining signed response integral and the relative
-   critical-tube rate before claiming fixed-strength amplitude
-   transfer or universality.
+   Section 12.3 additionally pays the complete higher-color
+   conditional-mean sector at actual critical states. Control the
+   surviving first-color geometric marks, interaction response,
+   and relative critical-tube rate before claiming fixed-strength
+   amplitude transfer or universality.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 13. Source ledger and continuation notes
+## 14. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -1783,6 +2028,40 @@ mean is controlled. Those new results are distinguished from the
 earlier publication snapshots above; the present bounds retain
 their original exact pin laws and do not import a missing capture
 premise. The publication tree preserves this concurrent batch.
+
+The eighth batch pins its dependencies in the four new notes.
+Session 4's iid-formation-curvature.md supplies the stopping law,
+and session 3's pin-complement-scale.md supplies the reverse
+count-path entropy. Session 8's six-neighbor-projection.md supplies
+the distinct-cluster product bound; session 7's complete
+quadratic-response-geometry.md supplies the quasilocal mean velocity.
+Session 1's non-gaussian-01.md and signal-collapse-13.md supply
+the actual overlap FKG property and slow-bubble equivalence.
+The new overlap proof adds full-law selection, not a new claim
+of the inherited covariance criterion. Session 10's
+lee-yang-source-gates.md connects actual zero certificates to
+early stopping without supplying a scale-uniform zero bound.
+
+The finite Gaussian certificates also read session 10's
+free-volume-source-coupling.md, crediting its session-1 coupling
+provenance. Critical plus/free uniqueness is the published
+Aizenman--Duminil-Copin--Sidoravicius continuity theorem,
+[arXiv:1311.1937](https://arxiv.org/abs/1311.1937);
+it supplies termination for each fixed source, not an effective
+joint source/volume rate. Panis's thermal current localization
+in arXiv:2406.15243v2 requires dimension greater than four in the
+form considered. The new three-dimensional bubble bound is
+not substituted for that missing localization premise.
+The publication refresh found no concurrent changes inside this
+unit; all other-unit changes are preserved in the narrow tree update.
+It also read session 4's new FC35--FC36 and the consolidated
+session-3/session-4 forum reports at
+532eb5b89ce67638035da987d61f69cd41e5f202. The direct
+curvature-drop domination preserves a positive finite-scale
+early signal without an absolute comparison-error subtraction.
+That signal may still vanish; the newly located rare current
+tail and fixed-window screening costs do not close the
+positive bounded-time response or ordinary boundary-mean gates.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

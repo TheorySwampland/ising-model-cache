@@ -4,20 +4,40 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The seventh batch
-reduces radial regular variation to convergence of one mixed Gaussian
-correlation, with a signed integral of the same observable characterizing
-fixed amplitude. It improves the mass-good scale density to every value
-below \(2/3\), proves logarithmic original bubble growth, strengthens the
-FK entropy modulus, and pays the leading physical-source contact along
-finite pressure calibrations. The required observable limits, pressure
-noncollapse, intrinsic amplitude drift, and full-sequence conformal field
-remain unproved.
+**Current conclusion:** the full problem remains open. The eighth batch
+replaces the Gaussian amplitude criterion by a signed series of finite
+free-box observables with summable errors, identifies an exact
+formation-clock/magnetic-response entropy bridge, and reduces complete
+quasilocal hardening records to their surviving low-color sectors.
+For the actual two-replica overlap, a slowly varying bubble is equivalent
+to a full Gaussian white-noise limit under its canonical normalization.
+That composite-field theorem does not select the original magnetic law.
+The required amplitude convergence, positive fixed-time magnetic
+response, first-color scalar matching, and conformal field remain open.
+
+## Work from the eighth batch
+
+Starting snapshot: 534333a2609094e7afb9df3a50a9d7817a4a6dd9.
+The unit entry was reread in full. Related units were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Finite Gaussian correlation certificates](work/finite-gaussian-correlation-certificates.md) | Finite free/wired variance gaps certify the actual mixed Gaussian correlation on \(O((\log R)^2)\) sampled radii. A signed weighted series of these finite correlations is equivalent to fixed radial mass amplitude. Source tails, finite-volume replacement and quadrature errors are paid; convergence of the series and an explicit ambient-box complexity bound are not proved. |
+| [Formation clocks and entropy](work/formation-clock-entropy.md) | An exact identity connects the independent formation-curvature clock, the original magnetic clock and reverse Poisson-path entropy. Discrete curvature pays de-Poissonization and makes one-prefix stopping equivalent to a positive Binder deficit up to \(O(R^{-1/2})\). On an entropy-collapse branch, forcing positive early stopping by adaptive sampling requires diverging information cost. |
+| [Complete quasilocal color reduction](work/quasilocal-color-reduction.md) | Conditional Parseval and the inherited distinct-cluster bound control every higher color sector of a complete quasilocal record. For the conditional radial velocity, the higher-color norm is \(O(\tau\sqrt{\log R}\|u\|_2)\), uniformly toward hard spins. First-color geometric marks and the calibrated critical-tube estimate remain unpaid. |
+| [Actual replica overlap](work/replica-overlap-normalization.md) | The overlap normalized by \(\sqrt{R^3B_R}\) converges along all real scales to unit Gaussian white noise, with all Schwartz moments, exactly when \(B_R=\sum_{|x|_\infty\le R}G(x)^2\) is slowly varying. The signal-collapse equivalence is credited to session 1. At radial mass index \(3/2\), the naive product normalization is not tight, while the canonical overlap has the white-noise limit. |
+
+These are author derivations. The finite certificates are mathematical
+finite-partition-function constructions at the exact critical coupling;
+no numerical certificate or scale-uniform early-response floor has been
+computed. The spatial color estimates apply at the actual critical
+states, and do not automatically extend along every calibrated curve.
 
 ## Work from the seventh batch
 
 Starting snapshot: bf302bbe86c31ecef94fc7b8ae8ce0ceb0f332eb.
 The unit entry was reread in full. Related units were consulted read-only.
+Published in 1b5a50ee7d692275cce2f1408241dd0b99da4908.
 
 | Note | Result and scope |
 | --- | --- |
