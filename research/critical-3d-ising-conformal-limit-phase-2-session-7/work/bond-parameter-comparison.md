@@ -1,5 +1,7 @@
 # Bond parameter comparison and a Lipschitz critical hardening curve
 
+**Twelfth-batch continuation.** [CH](completion-compactified-hardness.md) extends BP39 to uniform relative critical-threshold convergence over all positive hardnesses and identifies the pure-quartic weak-hardness endpoint. [GF](critical-geometric-flow.md) uses BP's Lipschitz path and complete derivative bounds to remove the normalized-shape source drift after integration. The complete bond-geometry covariance remains the changing-prior obstruction.
+
 Date: 2026-10-28, America/Los_Angeles. Eleventh exploration batch.
 Starting main: 0b0279a3e709174b94e363dde490f7096df736fb.
 The complete unit ENTRY was reread, including its remote copy.

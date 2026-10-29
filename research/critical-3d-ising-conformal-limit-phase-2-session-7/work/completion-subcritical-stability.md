@@ -1,5 +1,7 @@
 # Subcritical stability and convergence of the completion thresholds
 
+**Twelfth-batch continuation.** [CH](completion-compactified-hardness.md), CH4–CH20, extends the finite lower/upper certificates to the compact normalized mass family including the pure-quartic endpoint. It proves \(\beta_c(g)/\sqrt g\to\kappa(0)>0\) and uniform relative completion-threshold convergence over all \(g>0\). Its global all-state local transport is converted into full-field transport in [GT](global-completion-transport.md).
+
 **Eleventh-batch continuation.** [completion-entire-transport.md](completion-entire-transport.md), ET1–ET57, strengthens the own-critical local and field comparison to all completion critical Gibbs states, uniformly on compact positive hardness intervals, with quadratic-exponential coupling, entire sources and actual tilted full laws. Its alphabet selection remains qualitative. [bond-parameter-comparison.md](bond-parameter-comparison.md), BP29–BP39, additionally proves uniform absolute convergence of the critical thresholds over all \(g>0\), with separately paid weak- and strong-hardness endpoints.
 
 Date: 2026-10-29, UTC. Tenth exploration batch.

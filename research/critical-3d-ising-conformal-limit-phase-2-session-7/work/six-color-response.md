@@ -1,5 +1,7 @@
 # Exact high-color cancellation and complete bond-geometry transport
 
+**Twelfth-batch continuation.** [GF](critical-geometric-flow.md), GF1–GF35, pays the complete retained coefficient drift in integrated normalized-shape response using [IM](cluster-iic-scalar-identification.md). It gives equivalent geometry-only formulas with raw own-sign cluster masses, keeps the thermodynamic limit after integration, and separates the deterministic amplitude correction from any unproved derivative of the IIC law. Vanishing of the full geometric response is still open.
+
 Date: 2026-10-28 (America/Los_Angeles). Eleventh exploration batch.
 Status: author derivation with the inherited and concurrent in-unit
 inputs identified below; not independent review or a priority claim.

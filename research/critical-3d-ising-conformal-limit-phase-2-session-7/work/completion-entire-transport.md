@@ -1,5 +1,7 @@
 # Entire source transport at the completions' own critical points
 
+**Twelfth-batch continuation.** [CH](completion-compactified-hardness.md) pays normalized local convergence over the compactified hardness family, including the pure-quartic and Ising endpoints. [GT](global-completion-transport.md) then gives one qualitative own-critical alphabet cutoff for every positive hardness and every completion critical Gibbs state, with any prescribed selected source accuracy, an explicit \(H_{-5}\) exponential-norm coupling bound, and admissible tilted Wasserstein estimates. No effective alphabet-size rate is asserted.
+
 Date: 2026-10-28, America/Los_Angeles. Eleventh exploration batch.
 Starting revision: 0b0279a3e709174b94e363dde490f7096df736fb.
 Preceding unit commit: f9ecdbe4a859791e71e7ae799a3b9d6b2f78bb2f.

@@ -1,5 +1,7 @@
 # Closed-neighbor constraints for the remaining degree channel
 
+**Twelfth-batch continuation.** [IM](cluster-iic-scalar-identification.md) supplies the missing two-endpoint input: the original-Ising degree histogram and the bounded coordinate \(U_R\) now converge to deterministic IIC-identified constants. DG's finite-vector insufficiency and Ward-rank statements remain correct; the new theorem selects the actual value using additional information. Complete quartic bond marks and their cluster selection contrasts are likewise identified at each fixed hardness.
+
 **Date:** 2026-10-28, America/Los_Angeles. Eleventh exploration batch.
 **Status:** author derivation with the inherited inputs identified below,
 not independent review or formal certification. The complete
