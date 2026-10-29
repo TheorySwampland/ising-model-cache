@@ -731,3 +731,24 @@ was written.
 [QSI]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
 [BD]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
 [CM]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md
+
+## Twelfth-batch continuation: the fixed-hardness contrast is selected
+
+[Fixed scalar amplitude transport](fixed-scalar-amplitude-transport.md),
+FA1--FA43, uses session 8's subsequently proved actual current
+endpoint product theorem to close the remaining contrast in
+this note. Under the plain FK connection limit, every bounded
+quasilocal mark has a fixed mean \(\alpha_g(F)\); its empirical
+cluster mean concentrates there for every nonnegative source
+family with divergent effective susceptibility.
+Thus the contrast above tends to
+\(\alpha_g(F)-E_{\mathbb P_g}F\), including the nonzero Ward
+example. The quadratic degree mean is selected, and the complete
+scalar has the hard-endpoint expansion
+\(c_g=1+(6\beta_c^I-3/2)/(8g)+O(g^{-2})\).
+The concurrent compact endpoint theorem also supplies uniformity
+through the hard endpoint, selecting the limiting degree law.
+Original-Ising macroscopic universality remains separate.
+The present ambient proof is
+unchanged; its historical unresolved contrast is now paid
+by that additional endpoint input and the FA deduction.

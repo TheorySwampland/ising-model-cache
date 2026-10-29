@@ -4,18 +4,49 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The eleventh batch
-pays the ordinary-pin first-order profile, extends replica factorization
-to arbitrary fixed characteristic strengths and Wasserstein distance,
-and identifies actual replica products above the radial mass endpoint.
-It also proves ambient mark concentration under the connected-root bias,
-while retaining an explicit nonzero cluster-selection contrast.
-The original correlation convergence, fixed magnetic amplitude,
-positive Binder floor, and full conformal field remain unproved.
+**Current conclusion:** the full problem remains open. The twelfth batch
+gives unconditional white-noise limits for products of three or more
+original replicas, algebraic growing windows for ordinary pin response,
+and quantitative stability under arbitrary sparse local defects.
+Adopting session 8's new endpoint theorem, it also selects every bounded
+quasilocal cluster-mark mean and the first hard-endpoint scalar coefficient.
+Its concurrent compact theorem also selects the hard-limit degree law
+and a second coefficient after retaining the actual critical coupling.
+Fixed local defects have an absolutely summable normalization drift;
+rapidly changing bounded defects need an explicit speed payment.
+The original magnetic correlation limit, fixed magnetic amplitude,
+positive Binder floor, and full non-Gaussian conformal field remain unproved.
+
+## Work from the twelfth batch
+
+Starting snapshot: 40a552f42f1e9cab3f39244c310d57bcc18f3796.
+The root guide and complete unit entry were read. The new fixed-hardness
+current endpoint theorem is credited to session 8; its scope is retained.
+The publication refresh also adopts session 8's new compact endpoint
+theorem at fc79a57bdfffa2f19744fa361ed6b80da2e63ecf. Concurrent session-9
+and session-10 changes were preserved at publication.
+
+| Note | Result and scope |
+| --- | --- |
+| [Higher replica normalization](work/higher-replica-normalization.md) | Every finite array of distinct products of at least three original replicas converges jointly to independent unit white noises under \((R^3B_{k,R})^{-1/2}\), without a pair-overlap collapse or exponent premise. Cubic Hardy control pays the marginal contraction. For \(k\ge4\), \(b_k=\sum G^k<\infty\) gives the fixed pure normalization \(b_k^{-1/2}R^{-3/2}\). Finiteness of \(b_3\) remains open. The higher noises are independent of every actual joint magnetic/pair-overlap scaling limit. |
+| [Growing ordinary pin windows](work/growing-pin-response.md) | Direct ordinary residual-field control and a polynomial shifted-field rate bound extend the magnetic-response identification to \(T_R\to\infty\) whenever \(M_RT_R^5\to0\) and \((M_R^2/\mathfrak B_R)T_R^4\to0\). Cumulative response, Poisson rates and every iid count retain relative Binder precision. Natural nonlinear-time capture and a positive Binder floor remain open. |
+| [Fixed cluster means and amplitude transport](work/fixed-scalar-amplitude-transport.md) | Converts the adopted physical endpoint theorem to the plain FK connection law and proves deterministic empirical means for every bounded quasilocal bond mark under squared source-mass cluster bias. The exact degree correction is retained, and \(c_g=1+(6\beta_c^I-3/2)/(8g)+O(g^{-2})\). The fixed-hardness contrast is selected. The concurrent compact endpoint theorem then selects the hard-limit degree law and the second coefficient centered at the actual critical coupling. A critical-curve derivative and original-Ising universality remain open. |
+| [Local normalization drift](work/local-normalization-drift.md) | Arbitrary nonnegative likelihoods on \(N_R\) sites have whole-field coupling cost \(O(N_R\sqrt{\chi_R/R^3})\), with Wasserstein, moment and finite-source consequences. Fixed defects give \(V_R^L/V_R=1+O(R^{-1})\), the same bound for every fixed logarithmic derivative, and absolutely integrable normalizer drift. An exact bounded one-site oscillatory prior shows why varying defects need a speed condition. |
+
+The new proofs retain the original source laws and replica configurations.
+The fixed quartic/sign scalar is an adopted session-8 result; the new mark
+concentration and amplitude expansion are consequences with explicit
+complete-mark inputs. The sparse-defect theorem concerns the original
+Ising state and does not remove an extensive critical interaction.
+Session 7's concurrent IM manuscript also proves the complete cluster
+mean and contrast conclusions; the overlap is explicitly credited.
+All are exploratory author derivations, without formal certification
+or claims of literature priority.
 
 ## Work from the eleventh batch
 
 Starting snapshot: 1561a78047895d1c7b1fb505cf9f956014ef1dc8.
+Published in d114c32127d690f96d907e514caf86b5c4925922.
 The root guide and complete unit entry were read. Related units and
 primary spatial inequalities were consulted at their stated scopes.
 

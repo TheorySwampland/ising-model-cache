@@ -845,3 +845,16 @@ a corresponding extension of that complete marked law.
 [RP]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-pin-transport.md
 [FP]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
 [TG]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/three-source-response-geometry.md
+
+## Twelfth-batch continuation: algebraic growing windows
+
+[Growing pin response](growing-pin-response.md), GP1--GP44,
+extends the comparisons here to \(T_R\to\infty\) with
+\(M_RT_R^5\to0\) and
+\((M_R^2/\mathfrak B_R)T_R^4\to0\).
+Its direct ordinary residual-field generator and quadratic-mean
+concentration replace the exponential density cost; a polynomial
+shifted-field rate upper pays every response-weighted count tail.
+The natural nonlinear clock still needs GP44, and no positive
+Binder floor is proved. The fixed-window derivation above is
+unchanged and remains an adopted input.

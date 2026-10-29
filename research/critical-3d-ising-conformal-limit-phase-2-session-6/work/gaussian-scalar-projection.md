@@ -771,3 +771,19 @@ be imported at the connected roots. The finite-observation
 endpoint averages and the separate running scalar still need
 control. The certificate also accepts session 7's newer
 complete quadratic Ward representative with its full remainder.
+
+## Twelfth-batch continuation: the fixed scalar criterion is now met
+
+Session 8's new actual current endpoint theorem proves fixed
+physical/own-sign scalar matching at every fixed \(g>0\).
+[Fixed scalar amplitude transport](fixed-scalar-amplitude-transport.md)
+adopts that theorem and derives the common mean for every complete
+bounded quasilocal cluster mark, with no source-shape restriction
+beyond divergent effective susceptibility. It identifies the
+previously retained scalar as \(c_g=\ell_{s,g}^{-1}\), selects the
+complete cluster contrast, and proves its first hard-endpoint
+coefficient. The general regression and phase criteria above
+remain valid. Session 8's concurrent compact theorem now also
+pays same-model matching uniformly through the hard endpoint.
+Universality with the original nearest-neighbor Ising field
+at growing radii remains open.

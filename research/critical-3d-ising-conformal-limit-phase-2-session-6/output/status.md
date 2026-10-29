@@ -1,9 +1,9 @@
 # Research status — Phase 2, session 6
 
-Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **ordinary-pin first-order asymptotics, arbitrary replica
-source and Wasserstein estimates, conditional magnetic-product
-identification, and complete ambient concentration under root bias**.
+Updated: 2026-10-29 (America/Los_Angeles). Task: exploration. Current
+interface: **unconditional higher-replica white limits, algebraic ordinary
+pin windows, fixed cluster-mark means and hard-endpoint scalar transport,
+and sparse-defect field stability with summable fixed-defect drift**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -39,6 +39,9 @@ The tenth batch started at
 It was committed as 83b55f921701dceb94bec7b2797b804cd2b8f675.
 The eleventh batch started at
 1561a78047895d1c7b1fb505cf9f956014ef1dc8.
+It was committed as d114c32127d690f96d907e514caf86b5c4925922.
+The twelfth batch started at
+40a552f42f1e9cab3f39244c310d57bcc18f3796.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -96,6 +99,15 @@ radial branch and pays a logarithmic amplitude under an actual unit
 covariance premise. The connected-root moment bound and a two-window
 physical comparison pay ambient concentration of complete marks.
 Section 15 retains the remaining cluster-selection contrast explicitly.
+The twelfth batch adopts session 8's new fixed-hardness current endpoint
+theorem and uses it to select that complete contrast, every bounded
+quasilocal cluster-mark mean, and the first hard-endpoint scalar
+coefficient. Direct ordinary residual-field control gives algebraic
+pin windows. A cubic Hardy estimate pays unconditional higher-replica
+white limits, including independence from actual lower-field limits.
+Monotone sparse-defect coupling and a quadratic Walsh response bound
+give whole-field stability and absolutely summable fixed-local drift.
+Section 16 records the new conclusions and their explicit limitations.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -103,21 +115,24 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch identifies the ordinary iid/Poisson response with
-the actual magnetic third derivative at relative Binder precision,
-uniformly on fixed windows; both previously unpaid UP35 errors vanish.
-Finite replica errors now cover arbitrary characteristic strengths
-and Wasserstein distance. Under actual radial regular variation
-above index \(3/2\), replica overlaps are products of their magnetic
-limits; under an actual unit covariance premise, the endpoint
-logarithmic coefficient is also fixed. None of these premises is
-proved. Complete ambient mark averages concentrate under the actual
-connected-root bias, leaving an explicitly retained cluster-selection
-contrast; a Ward example shows that its mean need not be zero.
-Section 15 records the new results and concurrent provenance.
-Actual correlation convergence, fixed magnetic amplitude, positive
-pressure variance, and the original non-Gaussian full-sequence field
-law remain open.
+The latest batch establishes unconditional joint white-noise limits
+for every finite array of products of at least three original replicas.
+For four or more replicas, the pure-power amplitude is the finite
+original sum \(\sum G^k\); cubic summability remains undecided.
+Ordinary pin response now matches the actual magnetic derivative on
+explicit algebraic growing windows, still at relative Binder precision.
+Using session 8's new endpoint theorem, all bounded quasilocal marks
+have source-independent selected cluster means at each fixed hardness,
+and the complete physical/own-sign scalar has a paid first hardening
+coefficient. The concurrent compact endpoint theorem additionally
+selects the hard-limit degree law and the second scalar coefficient
+after retaining the actual critical coupling. The former fixed-hardness
+selection contrast is closed.
+Sparse arbitrary local defects preserve every actual magnetic field
+limit, and fixed defects have absolutely summable normalization drift.
+None of these results selects the original magnetic correlation limit,
+its fixed amplitude, a positive Binder floor, or the full conformal law.
+Section 16 gives the exact statements and sources.
 
 The common quantity is
 
@@ -130,7 +145,7 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--15 extend their scope and specify the remaining
+conclusions; Sections 7--16 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
@@ -139,8 +154,8 @@ Keep the following statements separate:
 | --- | --- | --- |
 | V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Equivalent to a positive radius-1 variance limit and convergence of one mixed Gaussian correlation. Finite free-box windows now bound the running heat exponent quantitatively; no increasingly accurate windows or pressure noncollapse are proved. |
 | Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | The same correlation limit selects radial index \(\rho\in[3/2,2]\); a positive pressure-variance limit then selects \(q=(3+\rho)/2\). Explicit finite phase bounds do not establish these limits. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | The finite signed mixed-correlation series still retains the intrinsic amplitude drift. The new quartic/sign scalar criterion separately requires convergence of its own signed regression drift; it does not identify that scalar with the original Ising amplitude. |
-| Full-law and higher-moment uniqueness | **Unproved** | Ambient complete-mark fluctuations are now paid under root bias, but the remaining cluster-selection contrast needs concentration and mean convergence. Replica Wasserstein estimates retain \(Q_R\), while magnetic-product identification assumes actual radial regular variation. Neither result selects a magnetic law. Relative Binder certificates and ordinary first-order profiles still allow the Binder amplitude to vanish. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | The finite signed mixed-correlation series still retains the intrinsic drift. Fixed local defects change the Gaussian inverse normalizer by \(1+O(R^{-1})\) with absolutely summable drift. The quartic/own-sign scalar is now fixed at every fixed hardness by the adopted session-8 endpoint theorem; its first hardening coefficient does not select the original Ising magnetic amplitude. |
+| Full-law and higher-moment uniqueness | **Unproved** | The complete fixed-hardness cluster-selection contrast is now selected by the endpoint product theorem and FA. Every higher-replica array of ranks at least three is unconditionally white and independent of actual lower-field limits. The pair-overlap branch still retains \(Q_R\), and magnetic-product identification assumes radial regular variation. Sparse-defect stability preserves actual limits without selecting them. Growing ordinary pin windows still allow the Binder amplitude to vanish. |
 
 Nonzero pressure tangents, the target two-point normalization and special
 conformal covariance retain their separate obligations. Session 7's
@@ -2721,7 +2736,351 @@ uniform transfer for the complete finite-\(g\) quartic mark.
 That scope check is recorded in CMC and does not close
 the remaining contrast.
 
-## 16. Best next research targets
+## 16. Twelfth-batch results
+
+Starting main was 40a552f42f1e9cab3f39244c310d57bcc18f3796.
+The root guide and complete entry were read in full; other units remained
+read-only. The four manuscripts below contain the complete new arguments.
+Their source ledgers distinguish new deductions from adopted inputs.
+
+### 16.1 Ordinary response on algebraic growing windows
+
+[Growing pin response](../work/growing-pin-response.md), GP1--GP44,
+retains the original variance-one nonnegative source, ordinary Poisson
+rates and every iid count. Write \(M_R=\max_i\mu(X_R\sigma_i)\),
+\(W_R=\sum_iw_{R,i}\), \(\mathfrak B_R=-\kappa_4(X_R)\), and
+\(\varepsilon_R=M_R^2/\mathfrak B_R\). If
+\[
+ T_R\to\infty,\qquad M_RT_R^5\to0,\qquad
+                        \varepsilon_RT_R^4\to0,
+\]
+then, uniformly on \(0<t\le T_R\) and
+\(1\le n\le\lfloor T_RW_R\rfloor\),
+\[
+ \begin{split}
+ \mathscr I_R^0(t)&=1-F_R''(t)+o(\mathfrak B_Rt^2),\\
+ r_R(t)&=-F_R'''(t)+o(\mathfrak B_Rt),\\
+ k_{R,n}&=-F_R'''(n/W_R)+o(\mathfrak B_Rn/W_R).
+ \end{split}
+\]
+Both parameters defining
+\[
+ T_R=o\!\left(\min\{M_R^{-1/5},
+                   (\mathfrak B_R/M_R^2)^{1/4}\}\right)
+\]
+diverge by the already paid original estimates.
+
+The new mechanism replaces the fixed-window density loss with the
+ordinary residual-field generator. For
+\(z=\sum_iw_im_i k_i\), \(S_2=\sum_iw_im_i^2\), it gives
+\[
+                  \mathcal L_0z\le2S_2z+2M^2(v+2m_X^2).
+\]
+Ordinary residual means are supermartingales. Independent pin-input
+concentration controls the integrated \(S_2\), and the actual
+\(\mathfrak B_RW_R^2\) lower bound pays exceptional histories.
+The auxiliary weighted bubble obeys
+\(\omega_R\le C_fW_R^{-2/5}\le C_fM_R^{2/5}\).
+A separate all-time shifted-field upper
+\[
+                    r_\theta(s)
+                       \le C_f\mathfrak B_R(\theta+s)
+                                            [1+(\theta+s)^2]
+\]
+pays the response-weighted Poisson tails. The cumulative budget,
+one-sided persistence and exact discrete recurrence then give the
+three uniform comparisons. GP29 and GP33 retain explicit finite
+costs; GP34 allows a larger cumulative-only window.
+
+If the additional Lee--Yang condition \(b_RT_R^2\to0\) holds,
+all these profiles are linear to first order, with the exact iid
+factor \(N(N-1)\). The natural root clock requires the separate
+conditions GP44; it is not automatically covered. There is still
+no positive Binder floor. The only numerical check concerned
+the new finite generator algebra, on 84 states; it did not infer
+the asymptotic theorem from a simulation.
+
+### 16.2 Unconditional higher-replica fields and fixed amplitudes
+
+[Higher replica normalization](../work/higher-replica-normalization.md),
+HR1--HR46, considers
+\[
+ \tau_x^A=\prod_{a\in A}\sigma_x^a,\quad |A|=k\ge3,\qquad
+ B_{k,R}=\sum_{|z|_\infty\le R}G(z)^k,\qquad
+ \mathcal T_R^A(f)=(R^3B_{k,R})^{-1/2}
+                              \sum_xf(x/R)\tau_x^A .
+\]
+Every fixed finite array of distinct label sets converges along
+all real radii to independent unit white noises in tempered
+distributions, with all Schwartz mixed moments. No original
+radial exponent, magnetic limit or pair-overlap \(Q_R\)-collapse
+is assumed.
+
+The marginal new estimate is
+\[
+       (\chi_R/R^2)^3\log(2+R)\le C B_{3,R}.
+\]
+A dyadic Hardy convolution of cubic shell masses and the actual
+sliding infrared bound prove it. Combined with
+\(B_{2,R}^2\le C\chi_R\), it gives the vanishing contraction
+\[
+ \frac{B_{2,R}^3}{R^3B_{3,R}^2}
+           \le\frac{C}{\sqrt{\log(2+R)}\,B_{3,R}^{3/2}}.
+\]
+Typed tensor contractions then pay every nonleading replica diagram.
+The original-spin GKS maximum and two complementary legal hybrids
+give the matching lower moment comparison, including odd ranks
+and repeated lattice sites. This is a direct Ising theorem,
+not a replacement by a Gaussian-chaos limit.
+Fixed mixed-moment errors are \(O((\log R)^{-1/4})\), improved
+to \(O(R^{-1/2})\) when all ranks are at least four.
+No factorial moment-order or arbitrary-strength MGF bound is asserted.
+
+The fixed-amplitude hierarchy is now explicit:
+
+* \(k\ge4\): \(1\le b_k=\sum_zG(z)^k<\infty\), so
+  \(b_k^{-1/2}R^{-3/2}\) is the fixed unit-white normalizer.
+* \(k=3\): \(B_{3,R}\) is slowly varying, with fixed-ratio
+  error \(O(1/\log R)\). The pure \(R^{-3/2}\) normalization
+  is nonzero and tight exactly when \(b_3<\infty\).
+  Cubic summability remains undecided.
+* No different pure power gives a nonzero tight field for
+  a fixed rank \(k\ge3\). An actual unit magnetic covariance
+  with \(\Delta>1/2\) would imply cubic summability; that
+  covariance premise is not proved.
+
+A \(2^k\)-copy box norm and descending-cardinality telescoping
+give factorization against bounded products of arbitrary
+one- or two-replica full-configuration observables.
+Therefore the higher noises are independent of every actual
+joint magnetic/pair-overlap scaling limit, retaining its
+possibly non-Gaussian lower law. The theorem does not assert
+uniform independence from arbitrary nonseparable functions
+of all constituent configurations.
+
+### 16.3 Fixed cluster-mark means and the hard-endpoint scalar
+
+Session 8's new CI theorem, at the starting snapshot, supplies
+the unique one-current endpoint limit, two-endpoint product
+limit, and fixed physical/own-sign scalar for every fixed
+quartic hardness \(g>0\). Those are credited adopted results.
+[Fixed scalar amplitude transport](../work/fixed-scalar-amplitude-transport.md),
+FA1--FA43, derives the following additional consequences.
+
+For a bounded local bond mark \(F\), the physical odd insertion
+\[
+                    O_F(\phi)=s_0\,E[F(\omega)\mid\phi]
+\]
+converts CI's amplitude-weighted source laws to the actual
+plain connection law \(\nu_g^{0y}\).
+It yields a positive norm-one mean \(\alpha_g\) and
+\[
+ \nu_g^{0y}(F)\to\alpha_g(F),\qquad
+ \nu_g^{0y}(F\,J\circ\tau_y)\to\alpha_g(F)\alpha_g(J).
+\]
+Uniform approximation extends this to complete bounded
+quasilocal marks, retaining every hardening order.
+
+For any nonnegative summable source \(w\), let
+\(V_w=E(\sum w_xs_x)^2\), \(\chi_w=V_w/\|w\|_2^2\),
+and select a cluster with its exact squared source-mass bias
+\(\mathbb Q_w(d\omega,C)=M_C^2\mathbb P_g(d\omega)/V_w\).
+The exact coloring/displacement identity gives
+\[
+ E_{\mathbb Q_w}|\eta_{C,w}(F)-\alpha_g(F)|^2
+ \le4\|F\|_\infty^2\,h_g(L)/\chi_w+\delta_{g,F}(L),
+                       \qquad\delta_{g,F}(L)\to0 .
+\]
+Thus every source family with \(\chi_w\to\infty\) has
+the same deterministic empirical bond-environment limit.
+No source smoothness or logarithmic-gradient condition
+is required for this concentration statement.
+The complete CMC contrast now tends to
+\(\alpha_g(F)-E_{\mathbb P_g}F\); its Ward example remains
+nonzero. The degree histogram and
+\(\kappa_2(g)=\alpha_g(k_0^2)\in[1,36]\) are selected.
+
+The actual physical/sign scalar satisfies
+\(c_g=\ell_{s,g}^{-1}=\alpha_g(q)=\alpha_g(q^{[2]})\).
+The complete second-order representative from session 7 gives,
+with \(v=(8g)^{-1}\), \(b_\beta=2\beta/(1-e^{-2\beta})\),
+\[
+ c_g=1+v(6\beta_g-\tfrac32)
+   +v^2[Z_{\beta_g}-\tfrac32 b_{\beta_g}^2\kappa_2(g)]
+   +\alpha_g(r^{[3]}),\qquad |\alpha_g(r^{[3]})|\le Cv^3 .
+\]
+Using its proved Lipschitz critical curve, not a presumed
+critical-curve derivative, gives
+\[
+                   c_g=1+\frac{6\beta_c^I-3/2}{8g}+O(g^{-2}).
+\]
+Radial mass regular variation and a fixed mass amplitude
+transfer between physical and own-sign fields by \(c_g^2\).
+The publication refresh supplies a further adopted theorem:
+session 8's CQ, at fc79a57bdfffa2f19744fa361ed6b80da2e63ecf,
+proves uniform endpoint convergence on every compactified
+\([g_0,\infty]\) and continuity of local current/FK endpoint
+laws through the ordinary Ising endpoint. Its same-model
+physical/own-sign field matching is also uniform there.
+It supplies qualitative uniformity, without an effective
+common endpoint rate.
+
+Applying the same explicit plain-connection conversion
+in FA now makes \(\alpha_g\) continuous through that
+endpoint. In particular
+\[
+ \kappa_2(g)\longrightarrow\kappa_{2,\infty}
+           :=\alpha_\infty(k_0^2),
+\]
+where the right side is the ordinary critical Ising
+plain-FK endpoint mean. With
+\[
+ A_2^I=Z_{\beta_c^I}
+             -\tfrac32 b_{\beta_c^I}^2\kappa_{2,\infty},
+\]
+the complete remainder gives
+\[
+ \frac{c_g-[1+v(6\beta_g-3/2)]}{v^2}
+                                  \longrightarrow A_2^I.
+\]
+This is a fixed second coefficient after centering at
+the actual critical coupling. Replacing \(\beta_g\)
+by \(\beta_c^I\) to second order still needs its first
+hardening slope; Lipschitz continuity alone does not
+give that slope. More precisely, with
+\(A_1=(6\beta_c^I-3/2)/8\),
+\[
+ g^2(c_g-1-A_1/g)-\tfrac34g(\beta_g-\beta_c^I)
+                                      \longrightarrow A_2^I/64 .
+\]
+The full second scalar coefficient exists if and only
+if that actual first critical shift converges.
+
+Uniform selected-mark concentration also holds for
+moving \(g_R\ge g_0\) whenever the actual effective
+source susceptibility diverges. If \(g_R\to\infty\),
+fixed bounded quasilocal marks converge to their
+ordinary Ising endpoint means. CQ already pays
+the same-law physical/sign field matching on arbitrary
+such parameter paths; this is explicitly credited,
+not presented as a new theorem of FA.
+It does not compare the changing sign field at a
+growing radius to the original Ising field. Changing
+the critical prior still requires its extensive
+interaction response. The fixed-\(g\) contrast and
+compact hardness continuity are now completed inputs.
+
+### 16.4 Sparse defects and absolutely summable fixed-local drift
+
+[Local normalization drift](../work/local-normalization-drift.md),
+ND1--ND37, stays in the original critical Ising state.
+Let \(L_R\ge0\), \(\mu L_R=1\), depend on any \(N_R\) sites,
+with no likelihood-strength or location bound.
+The all-minus/all-plus monotone coupling and sequential
+GHS pinning give
+\[
+ E|\sigma_x^{L_R}-\sigma_x|
+                    \le2\sum_{i\in A_R}G(x-i).
+\]
+A uniform weighted row estimate then proves
+\[
+ E\|\Phi_R^{L_R}-\Phi_R\|_{-6}
+      \le C d_R,\qquad
+ d_R=N_R\sqrt{\chi_R/R^3}\le C N_R/\sqrt R .
+\]
+Positive-source GHS and original Wick bounds pay uniform
+sub-Gaussian distribution-norm tails. Consequently
+\[
+ W_p\le C_p d_R^{1/p}
+                [\log(e/d_R)]^{(p-1)/(2p)}
+\]
+when \(d_R\le1/2\), with fixed mixed-moment error
+\(O(d_R[\log(e/d_R)]^{(m-1)/2})\) and complete compact
+complex-source error \(O(d_R e^{C\sqrt{\log(e/d_R)}})\).
+In particular arbitrary likelihoods on \(o(\sqrt R)\)
+spins preserve every actual normalized magnetic limit.
+There is no rare-event probability denominator.
+
+For a fixed finite support \(A\) and bounded local \(F\),
+Walsh expansion, GKS and GHS give the quadratic response
+\[
+ |\operatorname{Cov}(F,X_aX_b)|
+ \le 2^{|A|}\mu(A+)\|F\|_\infty
+       \left(\sum_{i\in A}\mu(X_{|a|}\sigma_i)\right)
+       \left(\sum_{i\in A}\mu(X_{|b|}\sigma_i)\right).
+\]
+This pays the centered Gaussian variance and every
+fixed logarithmic derivative:
+\[
+ \left|(R\partial_R)^j(V_R^L/V_R-1)\right|
+       +\left|(R\partial_R)^j\log(V_R^L/V_R)\right|
+                         \le C_{A,L,j}/R .
+\]
+Thus \(b_R^L/b_R=1+O(R^{-1})\), and the difference of
+normalization drifts has absolute integral at most
+\(C/R_0\) above \(R_0\). The fixed-amplitude multiplier
+is one. The mixed Gaussian correlation changes by
+\(O(R^{-1})\); its logarithm adds an absolutely summable
+error to the original GC/FG criteria, with tail
+\(O(e^{-\sqrt K})\) on FG's grid.
+The numerical signed series shifts by a finite constant,
+which must be retained in amplitude reconstruction.
+No radial identity is transferred directly to a
+nontranslation-invariant defect law.
+
+For a differentiable bounded path \(L_t\) on a fixed
+support, the additional drift costs
+\[
+                 C e^{-t}(1+\|\dot L_t\|_\infty).
+\]
+Boundedness alone is insufficient for absolute
+integrability. The actual one-site family
+\(L_R=1+a\sin(R^2)\sigma_0\), \(0<a<1\), has exactly
+\[
+ V_R^{L_R}/V_R=1-a^2\sin^2(R^2)\theta_R,\qquad
+ \theta_R=(\mu[M_R(g)\sigma_0])^2/V_R
+                                  \asymp\chi_R/R^3 .
+\]
+Its ratio tends to one, but the lower susceptibility
+bound makes its absolute log-drift integral infinite.
+The signed integral still converges.
+This distinguishes a varying-prior speed condition
+from fixed-amplitude invariance; it is not a negative
+answer to the original unmodified problem.
+
+### 16.5 Scope of completion and the publication refresh
+
+The completed additions remove four specific obstacles:
+the exponential fixed-window pin cost, the missing
+cubic replica contraction, the fixed-hardness complete
+cluster contrast, and the normalization cost of fixed
+local defects. None proves intrinsic magnetic scale
+convergence, a positive Binder amplitude, a critical
+interaction cancellation, or conformal covariance.
+
+The publication refresh at
+5a8bc8259e5afcd988be58adbaf1f8c40a8467b2 found no changes
+inside this unit. It preserves session 10's new balanced
+pin-response compression and session 9's current stress
+gates and retained tensor hierarchy. Their commit scopes
+were inspected; no additional theorem from those changes
+is a hidden premise of the four new proofs.
+The subsequent refresh at fc79a57bdfffa2f19744fa361ed6b80da2e63ecf
+adopts session 8's new compact-quartic-projection.md at its full
+source-law scope and strengthens FA as recorded in Section 16.3.
+That refresh closes the compact-uniform endpoint and hard-limit
+degree questions initially left open during this batch.
+The final refresh at 32a5e3ad757b3f2c81a0ae6167d41b1ad91a4268
+also found no own-unit changes. Session 7's concurrent IM1--IM35
+was read for the direct overlap: it obtains the same complete
+plain-connection mark means, arbitrary-source concentration,
+contrast and fixed scalar through its own-sign current tilt.
+Those shared conclusions are explicitly credited in FA.
+Its new completion and critical-geometry work is preserved,
+without importing additional macroscopic universality claims.
+Unchanged source proofs were not independently re-audited.
+
+## 17. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -2751,6 +3110,9 @@ of the following substantive missing estimates:
    positive radius-1 pressure variance limit remain the targets.
    An effective outer-box rate would make the certificates more
    usable, but would not by itself control the signed series.
+   Section 16.4 now pays fixed local-defect correlation replacement
+   at an absolutely summable cost; it leaves the original signed
+   series as the same intrinsic target.
 4. **Use the complete comparisons to obtain intrinsic critical control.**
    Section 8.1 pays finite even-action perturbations in its explicit
    norm class, and Section 8.2 pays homogeneous critical spatial
@@ -2767,53 +3129,58 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
-6. **Obtain a scale-uniform Binder mass or useful growing-time control.**
-   Section 15.1 now pays the ordinary first-order profile
-   and both UP35 errors, uniformly over every fixed
-   normalized iid/Poisson window. Do not re-open that
-   completed comparison without a concrete new issue.
-   The amplitude \(\mathfrak B_R\) can still vanish.
-   Seek a positive floor or improve the explicit OA25
-   budget toward a natural growing nonlinear time.
-   Section 14.1 already pays relative finite-box and all-radius
-   approximation costs for the Gaussian Binder family; the
-   intrinsic finite sequence remains uncontrolled. Changed
-   adaptive histories retain their information costs.
-7. **Control the calibrated interaction and mean-velocity response.**
-   Section 11.4 pays the leading quadratic contact for the full
-   physical source and cancels it between calibration fields.
-   Section 12.3 additionally pays the complete higher-color
-   conditional-mean sector at actual critical states. Control the
-   surviving cluster-selection contrast in Section 15.4,
-   then its signed scalar drift. The full ambient fluctuation
-   is already paid under the actual root bias. The Ward
-   contact has a nonzero contrast, so its mean cannot be
-   discarded. The annular endpoint and probability-weighted
-   Poisson--Ward bounds are available alternative interfaces.
-   Ordinary remote-source local recovery
-   cannot be used at connected roots without paying the
-   explicit intrusion-conditioning cost. The complete
-   quadratic Ward mark supplies an alternative representative,
-   not permission to drop its fixed-\(g\) remainder.
-   Interaction response and the relative critical-tube rate remain
-   separate before fixed-strength amplitude transfer or universality.
-8. **Use the identified replica branches to obtain new original
-   covariance information.** Section 15.2 already covers
-   arbitrary characteristic strengths and actual finite-array
-   Wasserstein distance. Section 15.3 identifies the magnetic
-   product branch above radial index \(3/2\) and its
-   conditional bubble amplitude. Prove a covariance premise,
-   useful control of the original \(Q_R\), or an estimate
-   that distinguishes actual radial/angle subsequences.
-   The exact logarithmic coefficient at \(\Delta=3/4\)
-   still assumes actual unit-covariance convergence.
-   Neither branch theorem is an unconditional magnetic limit.
+6. **Obtain a scale-uniform Binder mass or reach the natural
+   nonlinear clock.** Sections 15.1 and 16.1 now pay the ordinary
+   first-order profile on fixed and explicit algebraic growing
+   windows. Do not re-open those completed comparisons without
+   a concrete new issue. The amplitude \(\mathfrak B_R\) can still
+   vanish. Seek a positive floor, or prove GP44's original-source
+   estimates at the Lee--Yang root clock. GP34 provides a larger
+   cumulative-only window when the actual weighted bubble is
+   favorable. Relative finite Binder certificates already pay
+   approximation costs; the intrinsic sequence remains uncontrolled.
+   Changed adaptive histories retain their information costs.
+7. **Control the calibrated critical interaction, using the
+   completed compact endpoint input.** Section 16.3 selects
+   complete cluster means, the hard-limit degree law and the
+   second amplitude coefficient centered at the actual critical
+   coupling. Session 8's CQ supplies compact-uniform endpoint
+   convergence and same-model physical/own-sign matching
+   through \(g=\infty\). The next missing coefficient is the
+   first hardening slope of the actual critical curve.
+   An effective compact-uniform endpoint rate may be useful,
+   but the main remaining comparison is macroscopic and
+   cross-prior: the evolving sign law versus the original
+   Ising field. Uniform local continuity does not pay that
+   comparison. Retain the complete Ward remainder, calibrated
+   interaction/mean-velocity response and relative critical-tube
+   cost until they are separately controlled.
+8. **Use the replica hierarchy to obtain original covariance
+   information.** Section 16.2 is now unconditional for every rank
+   at least three, including independence from actual joint
+   magnetic/pair-overlap limits. The remaining marginal question
+   is cubic summability \(\sum G^3<\infty\); rank at least four
+   already has a fixed pure-power amplitude. The two-replica
+   \(Q_R\) branch and the original magnetic law remain unresolved.
+   Section 15.3's product branch and numerical logarithmic
+   coefficient still retain actual covariance premises.
+   Seek a proof of such a premise or useful original \(Q_R\)
+   control, rather than another conditional white-noise theorem.
+9. **Extend local drift control only where the support cost can
+   be paid.** Section 16.4 now handles arbitrary sparse local
+   likelihoods and absolutely summable fixed-defect normalization.
+   It does not handle an order-\(R^2\) boundary or an extensive
+   critical prior. For a varying fixed local prior, the explicit
+   weighted speed condition suffices and the oscillatory
+   counterexample rules out boundedness alone. A useful next
+   step must control the actual extensive response or improve
+   its spatial support cost, not repeat fixed-local invisibility.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 17. Source ledger and continuation notes
+## 18. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -3088,6 +3455,63 @@ assumed in the scalar fixed-window proof.
 Only the new algebra, source scope and artifact consistency
 were checked; no independent review round of unchanged
 proofs was commissioned.
+
+The twelfth batch's new source layer is pinned at
+40a552f42f1e9cab3f39244c310d57bcc18f3796:
+
+* Session 8's quartic-current-limit-identification.md, blob
+  6a4313e6192ea8db5658a16df7b84bd87cbe75c0, and
+  quartic-splitting-concentration.md, blob
+  a26b4030768465506cc9273d378f8cb431f558ed, were read for
+  the actual source splitting, one-current endpoint limit,
+  endpoint product, exact odd insertion and fixed scalar.
+  Their stated QPC/QMC/UD dependencies are adopted without
+  a new independent audit. The physical/own-sign local
+  densities and radial kernels are retained separately.
+* Session 7's complete cluster-coefficient and quadratic
+  bond-observable representatives retain their entire
+  fixed-hardness remainder. Its new bond-parameter-comparison.md,
+  blob 43f386933ba441ff5fd4d1824d034745070b5366, supplies
+  only the actual Lipschitz critical-curve input needed
+  for the first scalar hard-endpoint derivative.
+* The growing-pin note reads the original compensated
+  FP/PM tensor bounds at the source slots it uses,
+  together with OA's exact positive balance.
+  Its only finite enumeration checks the new generator
+  on 84 states; asymptotic claims use the written proof.
+* The higher-replica note adopts the original RO/QW
+  covariance budgets and checks the elementary contraction
+  formulation in the primary Peccati--Taqqu manuscript.
+  It proves the needed tensor and box-copy inequalities
+  directly and does not invoke a Gaussian replacement
+  theorem for the actual spins.
+* The local-defect note reads session 8's LD framework,
+  blob 290b5e96d0737c367109ff853c1a156fcd13ba54,
+  and uses the already adopted original GKS/FKG/GHS,
+  sliding infrared and susceptibility inequalities.
+  The classical sign scope was checked against the
+  primary Lebowitz GHS paper, DOI 10.1007/BF01646608.
+  Focused author collaboration checked the new Walsh
+  and monotone-coupling steps, the Hermite envelope,
+  and the correlation-series replacement scope.
+
+The final concurrent input is session 8's compact-quartic-projection.md,
+blob b1a4cfef3ac61042ccb08e726ef0e5a3eebbd324, read in full
+at fc79a57bdfffa2f19744fa361ed6b80da2e63ecf. Its finite-cover
+splitting proof supplies qualitative uniformity and continuity
+through the hard endpoint, retaining each model's own source
+normalizer and local kernels. The new plain-FK mark consequences
+and centered second coefficient are recorded in FA. The new
+quartic-endpoint-mixing.md statement was also inspected; no
+effective hardness-uniform rate is inferred from its fixed-g rate.
+
+The current status and next-target list now mark the
+fixed-hardness scalar/contrast and compact endpoint continuity
+as completed, while retaining original-Ising universality,
+the actual critical-curve slope and intrinsic magnetic
+normalization as distinct open requirements. Earlier batch sections
+describe their historical frontiers. The root entry
+and direction were not modified.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

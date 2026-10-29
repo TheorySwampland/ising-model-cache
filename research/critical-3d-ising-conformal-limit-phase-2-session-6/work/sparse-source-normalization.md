@@ -616,3 +616,19 @@ uniqueness, and special conformal covariance remain open.
 [boundary]: pressure-boundary-scaling.md
 [entropy]: ../../critical-3d-ising-conformal-limit-phase-2-session-8/work/entropy-mode-transport.md
 [stencils]: ../../critical-3d-ising-conformal-limit-phase-2-session-10/work/entropy-controlled-boundary-stencils.md
+
+## Twelfth-batch continuation: sparse changes of the spin law
+
+[Local normalization drift](local-normalization-drift.md),
+ND1--ND37, treats a different operation from source omission:
+an arbitrary normalized nonnegative likelihood on \(N_R\)
+original spins. A monotone coupling gives whole-field cost
+\(O(N_R\sqrt{\chi_R/R^3})\), without a likelihood-strength
+or conditioning-probability denominator.
+Fixed finite defects have centered Gaussian variance ratio
+\(1+O(R^{-1})\), every fixed logarithmic derivative has the
+same error, and their normalizer drift is absolutely integrable.
+An explicit bounded one-site oscillatory prior shows why a
+changing defect needs a paid speed for absolute drift.
+The source-omission results above and the new law-perturbation
+results retain their distinct definitions and scope.

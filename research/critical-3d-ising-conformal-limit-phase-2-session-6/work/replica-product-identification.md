@@ -845,3 +845,17 @@ Binder floor, and no conformal or Osterwalder--Schrader limit.
 Those remain the original research obligations. The product
 and white-noise identifications specify what those covariance
 branches would force in the unchanged replica observables.
+
+## Twelfth-batch continuation: ranks at least three need no covariance premise
+
+[Higher replica normalization](higher-replica-normalization.md),
+HR1--HR46, proves unconditional joint white-noise limits for all
+distinct products of at least three original replicas, normalized
+by \((R^3B_{k,R})^{-1/2}\). The cubic Hardy estimate pays the
+marginal contractions; ranks at least four have finite amplitudes
+\(b_k=\sum G^k\) and pure \(b_k^{-1/2}R^{-3/2}\) normalization.
+The higher noises are independent of every actual joint magnetic
+and pair-overlap limit, including the dependent product branch
+identified here. Cubic summability remains undecided without
+an extra covariance premise. None of this removes the radial
+or unit-covariance hypotheses of the present pair-product theorem.
