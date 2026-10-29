@@ -1,0 +1,298 @@
+{
+  "status": "PASS",
+  "scope": "New exact cubic tripod and four-terminal star calculations; no old checker rerun and no all-scale capture or current-component occurrence probability certified.",
+  "continuous_transmission_interval": [
+    "101/500",
+    "1/4"
+  ],
+  "tripod_geometry": {
+    "vertices": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "source_vertices": [
+      1,
+      2,
+      3
+    ]
+  },
+  "tripod_partition_polynomials": {
+    "z": [
+      "1"
+    ],
+    "m2": [
+      "3",
+      "0",
+      "6"
+    ],
+    "m4": [
+      "21",
+      "0",
+      "60"
+    ],
+    "pair": [
+      "0",
+      "0",
+      "1"
+    ]
+  },
+  "tripod_response": {
+    "free_pair_derivative": "16",
+    "exact_gain_coefficients": [
+      "0",
+      "0",
+      "48",
+      "0",
+      "108"
+    ],
+    "one_path_gain_coefficients": [
+      "0",
+      "0",
+      "16",
+      "0",
+      "12"
+    ],
+    "excess_over_three_paths_coefficients": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "72"
+    ],
+    "cleared_lower_gap_coefficients": [
+      "0",
+      "0",
+      "45",
+      "0",
+      "156",
+      "0",
+      "108"
+    ],
+    "uniform_rational_gain_lower": {
+      "fraction": "30603/260201",
+      "decimal_display": 0.11761292231774667
+    },
+    "simple_certificate_improvement_at_least": "45/16",
+    "triangle_J_upper": "1/15",
+    "triangle_HS_squared_upper": "2/75",
+    "path_HS_squared_upper": "512/65025"
+  },
+  "generic_arm_identity": {
+    "formula": "AB-CD=4*r1*r2*(1-r3^2)",
+    "exact_nonzero_coefficients": [
+      {
+        "powers": [
+          1,
+          1,
+          0
+        ],
+        "coefficient": "4"
+      },
+      {
+        "powers": [
+          1,
+          1,
+          2
+        ],
+        "coefficient": "-4"
+      }
+    ],
+    "terminal_tables_checked": 8,
+    "scope": "Polynomial identity for unequal arm transmissions; analytic positive-log and hyperbolic inequalities are in TT8--TT11."
+  },
+  "four_terminal_obstruction": {
+    "vertices": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "terminal_class_counts": {
+      "4": 2,
+      "2": 8,
+      "0": 6
+    },
+    "terminal_class_polynomials": {
+      "4": [
+        "1",
+        "0",
+        "6",
+        "0",
+        "1"
+      ],
+      "2": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      "0": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "1"
+      ]
+    },
+    "exp_8J1234_numerator": [
+      "1",
+      "0",
+      "4",
+      "0",
+      "-10",
+      "0",
+      "4",
+      "0",
+      "1"
+    ],
+    "exp_8J1234_denominator": [
+      "1",
+      "0",
+      "4",
+      "0",
+      "6",
+      "0",
+      "4",
+      "0",
+      "1"
+    ],
+    "denominator_minus_numerator": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "16"
+    ],
+    "J1234_strict_negative_upper_on_interval": {
+      "fraction": "-53278925312/20390869140625",
+      "decimal_display": -0.0026128815277349647
+    },
+    "pair_only_representation": false
+  },
+  "endpoint_values": {
+    "critical_lower": {
+      "t": "101/500",
+      "triangle_exp_4J": {
+        "fraction": "280603/239799",
+        "decimal_display": 1.1701591749757088
+      },
+      "new_simple_response_lower": {
+        "fraction": "30603/260201",
+        "decimal_display": 0.11761292231774667
+      },
+      "exact_tripod_gain": {
+        "fraction": "33412630827/15625000000",
+        "decimal_display": 2.138408372928
+      },
+      "exact_one_path_gain": {
+        "fraction": "10513181203/15625000000",
+        "decimal_display": 0.672843596992
+      },
+      "four_terminal_exp_8J1234": {
+        "fraction": "4479847098092657280801/4583907499092657280801",
+        "decimal_display": 0.9772987563513011
+      }
+    },
+    "critical_upper": {
+      "t": "1/4",
+      "triangle_exp_4J": {
+        "fraction": "19/15",
+        "decimal_display": 1.2666666666666666
+      },
+      "new_simple_response_lower": {
+        "fraction": "3/17",
+        "decimal_display": 0.17647058823529413
+      },
+      "exact_tripod_gain": {
+        "fraction": "219/64",
+        "decimal_display": 3.421875
+      },
+      "exact_one_path_gain": {
+        "fraction": "67/64",
+        "decimal_display": 1.046875
+      },
+      "four_terminal_exp_8J1234": {
+        "fraction": "79425/83521",
+        "decimal_display": 0.9509584415895403
+      }
+    }
+  },
+  "analytic_inputs_not_independently_reviewed": [
+    "GKS and finite zero-field CJN pair-coupling monotonicity",
+    "CP determinant response theorem and its initial-coefficient scope",
+    "RC all-site row bound and ell_uv<=16*V*c_u*c_v",
+    "Inherited rigorous enclosure of tanh(beta_c)"
+  ]
+}

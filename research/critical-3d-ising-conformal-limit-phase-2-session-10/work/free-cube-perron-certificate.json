@@ -1,0 +1,238 @@
+{
+  "status": "PASS",
+  "scope": "Exact new finite free-cube orbit moments and rational Perron certificates.",
+  "method": "Integer slice transfer with tensor-product vertical bonds and quadratic source jets",
+  "analytic_inputs_not_reproved": [
+    "Cube-symmetry Perron reduction for n=2,3,4",
+    "DSS arbitrary-field covariance domination, FR2--FR6",
+    "GKS coupling monotonicity, FR20--FR22"
+  ],
+  "all_scale_surface_estimate_proved": false,
+  "results": [
+    {
+      "side": 2,
+      "spins": 8,
+      "bonds": 12,
+      "transmission": "1/4",
+      "boundary_coordinate_types": [
+        3
+      ],
+      "physical_orbit_counts": [
+        8
+      ],
+      "face_occurrence_orbit_counts": [
+        24
+      ],
+      "partition_integer": "4412997632",
+      "second_moment_numerators": [
+        [
+          "84721664000"
+        ]
+      ],
+      "positive_integer_perron_vector": [
+        1000000
+      ],
+      "row_ratio_interval": {
+        "lower": {
+          "fraction": "1939125/269348",
+          "decimal_display": 7.199329491958359
+        },
+        "upper": {
+          "fraction": "1939125/269348",
+          "decimal_display": 7.199329491958359
+        }
+      },
+      "lambda_max_over_side_upper": "18/5",
+      "exact_row_slacks": [
+        "45150000/67337"
+      ],
+      "beta_enclosure": {
+        "lower": "859214086390181922649/3364021092190896783360",
+        "upper": "10740176079877275626633/42050263652386209792000"
+      },
+      "normalized_covariance_operator_upper": "2349/10000",
+      "normalized_covariance_extremum_lower_at_this_t": {
+        "fraction": "19087423919827749434558194192085265516826531855/81283034331571663672172765384780617005020479488",
+        "decimal_display": 0.2348266655740961
+      },
+      "crude_gluing_beta_lambda_lower": {
+        "fraction": "111074901018090768050449475/60406156875962244453629952",
+        "decimal_display": 1.8388009892132604
+      },
+      "scope": "Upper bounds transfer to every original conditional cube covariance at any beta with tanh(beta)<=this transmission. The lower bounds are only for the all-field supremum at this specified transmission. No lower bound for every field and no all-scale induction is claimed.",
+      "three_face_gluing_feedback_lower_at_this_t": {
+        "fraction": "111074901018090768050449475/120812313751924488907259904",
+        "decimal_display": 0.9194004946066302
+      },
+      "three_face_resolvent_endpoint_rejected": false
+    },
+    {
+      "side": 3,
+      "spins": 27,
+      "bonds": 54,
+      "transmission": "1/4",
+      "boundary_coordinate_types": [
+        1,
+        2,
+        3
+      ],
+      "physical_orbit_counts": [
+        6,
+        12,
+        8
+      ],
+      "face_occurrence_orbit_counts": [
+        6,
+        24,
+        24
+      ],
+      "partition_integer": "52804089357605594914182413084444315353088",
+      "second_moment_numerators": [
+        [
+          "619184930864288593926707696291278296711168",
+          "706785504637750135259815481672391840497664",
+          "311803888200607473711661310818437744820224"
+        ],
+        [
+          "706785504637750135259815481672391840497664",
+          "1454972059412426367627505641114139122204672",
+          "641400303768953234368210432628318432919552"
+        ],
+        [
+          "311803888200607473711661310818437744820224",
+          "641400303768953234368210432628318432919552",
+          "622544286078448534540995910031188932165632"
+        ]
+      ],
+      "positive_integer_perron_vector": [
+        1175877,
+        1087398,
+        1000000
+      ],
+      "row_ratio_interval": {
+        "lower": {
+          "fraction": "702140286210297660263270734645/81728158655633942186582110524",
+          "decimal_display": 8.591167325435583
+        },
+        "upper": {
+          "fraction": "255013358806421822976107760069/29683197873001479902766400000",
+          "decimal_display": 8.591168643536573
+        }
+      },
+      "lambda_max_over_side_upper": "358/125",
+      "exact_row_slacks": [
+        "2866654983209043569750333506113/2931215789958896140398182000",
+        "331758174682208643733450013889/366401973744862017549772750",
+        "123386592034461742305743655/148415989365007399513832"
+      ],
+      "beta_enclosure": {
+        "lower": "859214086390181922649/3364021092190896783360",
+        "upper": "10740176079877275626633/42050263652386209792000"
+      },
+      "normalized_covariance_operator_upper": "1869/10000",
+      "normalized_covariance_extremum_lower_at_this_t": {
+        "fraction": "5456360591592845789579534521748535176657171017997121966479767102156091/29206988793190195904633053850290173400635404259562971449741129243688960",
+        "decimal_display": 0.18681695090953823
+      },
+      "crude_gluing_beta_lambda_lower": {
+        "fraction": "6350408679304439524146292280659593602431587310259/2894055258352385144674390323133325284837385306112",
+        "decimal_display": 2.1942942039468143
+      },
+      "scope": "Upper bounds transfer to every original conditional cube covariance at any beta with tanh(beta)<=this transmission. The lower bounds are only for the all-field supremum at this specified transmission. No lower bound for every field and no all-scale induction is claimed.",
+      "three_face_gluing_feedback_lower_at_this_t": {
+        "fraction": "6350408679304439524146292280659593602431587310259/5788110516704770289348780646266650569674770612224",
+        "decimal_display": 1.0971471019734071
+      },
+      "three_face_resolvent_endpoint_rejected": true,
+      "simple_three_face_feedback_strict_lower": "1073/1000",
+      "simple_three_face_feedback_margin": {
+        "fraction": "73221538791987566706237238373/81728158655633942186582110524000",
+        "decimal_display": 0.0008959156794478941
+      }
+    },
+    {
+      "side": 4,
+      "spins": 64,
+      "bonds": 144,
+      "transmission": "1/4",
+      "boundary_coordinate_types": [
+        1,
+        2,
+        3
+      ],
+      "physical_orbit_counts": [
+        24,
+        24,
+        8
+      ],
+      "face_occurrence_orbit_counts": [
+        24,
+        48,
+        24
+      ],
+      "partition_integer": "17417180277460062358784138247009727486703751510018826073900583930766490519659318450819493934989200968384512",
+      "second_moment_numerators": [
+        [
+          "1806397734499327027253798515913688154398648683888119771802243956019937860459317668420784574072655917875200000",
+          "1137313106114012806912065750191012858166874733122092050996385236149890312251125895083542196303492546560000000",
+          "250788125751674327187609744061393100626991799357826535845958864685060732205573114109959527057693081600000000"
+        ],
+        [
+          "1137313106114012806912065750191012858166874733122092050996385236149890312251125895083542196303492546560000000",
+          "1184024948457142699803990159896507497984690501753871867686887629330578266450204809044350262202306207416320000",
+          "260885354561920678630201544101759866476299011975440254419618877743706196601903365528127175118012861644800000"
+        ],
+        [
+          "250788125751674327187609744061393100626991799357826535845958864685060732205573114109959527057693081600000000",
+          "260885354561920678630201544101759866476299011975440254419618877743706196601903365528127175118012861644800000",
+          "169294374611446666915745900531931203859678103791578499986339626643511202789955535386712776284761095143424000"
+        ]
+      ],
+      "positive_integer_perron_vector": [
+        1336109,
+        1162469,
+        1000000
+      ],
+      "row_ratio_interval": {
+        "lower": {
+          "fraction": "2914017823190568978286820440399002998651729234858968668605675322847029786590625/280117498543597490545739470003179790555979415429427886699159118039698951767828",
+          "decimal_display": 10.402841087548236
+        },
+        "upper": {
+          "fraction": "697911593703538209790339688265283180435189512053028796427132227494645883761/67088538086302238046923290241303316554198357272810020547523381530027613440",
+          "decimal_display": 10.402843967262328
+        }
+      },
+      "lambda_max_over_side_upper": "2601/1000",
+      "exact_row_slacks": [
+        "40578957127414168881625689259942786585075408599883076547017654749763450232189/26206460189961811737079410250509108028983733309691414276376320910167036500",
+        "17649073441384293180057821866530866014582795004793925479510480216408317441187/13103230094980905868539705125254554014491866654845707138188160455083518250",
+        "242364207344608905781948141364140608406865666520804216565731074254395214875/209651681519694493896635282004072864231869866477531314211010567281336292"
+      ],
+      "beta_enclosure": {
+        "lower": "859214086390181922649/3364021092190896783360",
+        "upper": "10740176079877275626633/42050263652386209792000"
+      },
+      "normalized_covariance_operator_upper": "1697/10000",
+      "normalized_covariance_extremum_lower_at_this_t": {
+        "fraction": "28683603945682746505155542570480418435123467172877718541872299964466394368802490493518495459943368286516598430806937875/169066042821875123053685726027334443532284766617679140420886017744570782990944988690434354608804181496536658500686708736",
+        "decimal_display": 0.16965916671926404
+      },
+      "crude_gluing_beta_lambda_lower": {
+        "fraction": "166917677445159427025640947601050264693981377971031744740299752294038649293449786279643481411904375/62821411559494317945930694233023186551643692747421374984587231227041131381857143846894543382249472",
+        "decimal_display": 2.6570188937426518
+      },
+      "scope": "Upper bounds transfer to every original conditional cube covariance at any beta with tanh(beta)<=this transmission. The lower bounds are only for the all-field supremum at this specified transmission. No lower bound for every field and no all-scale induction is claimed.",
+      "three_face_gluing_feedback_lower_at_this_t": {
+        "fraction": "166917677445159427025640947601050264693981377971031744740299752294038649293449786279643481411904375/125642823118988635891861388466046373103287385494842749969174462454082262763714287693789086764498944",
+        "decimal_display": 1.3285094468713259
+      },
+      "three_face_resolvent_endpoint_rejected": true,
+      "simple_three_face_feedback_strict_lower": "13/10",
+      "simple_three_face_feedback_margin": {
+        "fraction": "3979191685775383055649761829665884347716571964593234672102476170803441026069/11204699941743899621829578800127191622239176617177115467966364721587958070713120",
+        "decimal_display": 0.00035513594352943126
+      }
+    }
+  ]
+}

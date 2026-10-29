@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "scope": "New rational finite-energy constants and cubic local geometry; no all-scale capture or independent proof review.",
+  "transmission_interval_checked_analytically": [
+    "1/5",
+    "1/4"
+  ],
+  "actual_critical_enclosure_is_subset": "[101/500,1/4]",
+  "single_spin_probability_floor": {
+    "fraction": "729/16354",
+    "decimal_display": 0.0445762504586034
+  },
+  "single_spin_conditional_variance_floor": {
+    "fraction": "11390625/66863329",
+    "decimal_display": 0.17035683341462105
+  },
+  "sum_residual_flip_coefficient_lower": {
+    "fraction": "220316/793169",
+    "decimal_display": 0.2777667811021359
+  },
+  "flip_coefficient_margin_above_one_quarter": {
+    "fraction": "88095/3172676",
+    "decimal_display": 0.027766781102135863
+  },
+  "distance_two_sites": [
+    [
+      -2,
+      0,
+      0
+    ],
+    [
+      -1,
+      -1,
+      0
+    ],
+    [
+      -1,
+      0,
+      -1
+    ],
+    [
+      -1,
+      0,
+      1
+    ],
+    [
+      -1,
+      1,
+      0
+    ],
+    [
+      0,
+      -2,
+      0
+    ],
+    [
+      0,
+      -1,
+      -1
+    ],
+    [
+      0,
+      -1,
+      1
+    ],
+    [
+      0,
+      0,
+      -2
+    ],
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ]
+  ],
+  "number_of_prescribed_plus_sites": 18,
+  "selected_sublattice_density": "1/27",
+  "residual_gram_mass_lower": {
+    "fraction": "1426524713517400175923687183665476743677503768748611671875/7491001079398933223492958627204409216280831150282519152276076189871203705116482863104",
+    "decimal_display": 1.9043178587178396e-28
+  },
+  "formula": "a-6b >= p^19(1-p)/108; p=729/16354",
+  "whole_interval_reason": "tanh(6 beta)<=tanh(6 atanh(1/4)); tanh(4 beta)>=tanh(4 atanh(1/5)); finite-energy p uses the upper endpoint."
+}
