@@ -2,6 +2,13 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Fifth exploration batch. Own-unit baseline: add195702d91f7dae77a9241d1560ee972a30d28; the later main at 15b515e7baef229dc48c925aa722bb5cb84227ca changed session 3 only. The session-9 ENTRY.md was reread in full. This is an author derivation and adoption of a primary infrared estimate, without an additional independent review.
 
+**Sixth-batch continuation.** The [translation-contact calculation](translation-contact-transport.md)
+places the inherited heatbath score on these same edge grids, pays its
+entire-source collision correction, and writes the remaining raw-stress
+divergence residual explicitly. Adding any scalar improvement constructed
+here leaves that residual unchanged pointwise. The annulus bounds below
+therefore do not repair the separate translation residual.
+
 ## 1. What is paid in this batch
 
 A bounded fixed local even scalar can be inserted into an exact improvement tensor on the **actual vertex and plaquette grids** of the inherited raw tensor. Its divergence is exactly zero, and its trace is exactly minus the nearest-neighbor Laplacian of the same scalar. The construction uses edge-centered vector tests, so no common-site replacement of an offdiagonal tensor is made.

@@ -6,6 +6,15 @@ Date: 2026-10-28 (America/Los_Angeles). Session 9, fifth exploratory batch. The 
 
 The argument uses two stabilized formal Ising functionals to separate $U$ from the spin. It does not assume convergence of a low-temperature series, evaluate an approximate $\beta_c$, or use a floating-point rank. Finite-dimensional rational linear algebra then turns the formal separation into a statement at actual finite couplings outside the exceptional set. The dictionary remains fixed throughout; no conclusion is asserted for contacts centered in arbitrary larger blocks.
 
+**Sixth-batch continuation.** The [arbitrary finite-support extension](all-finite-contact-obstruction.md)
+proves the cylinder coefficient for every period $L\ge5$ by a layer
+and cumulant argument. It excludes exact matching simultaneously for
+all finite contact and difference dictionaries outside one countable
+algebraic exceptional set. The finite exceptional-set bound below
+remains sharper for this fixed star. Neither result excludes the exact
+critical parameter, and neither gives a lower bound uniform over
+growing supports.
+
 ## 1. The fixed local question
 
 Keep the notation and exact reduction of [combined-contact-quotient.md](https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/combined-contact-quotient.md):

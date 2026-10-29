@@ -41,6 +41,14 @@ the noise independent of every bounded function of the original spins;
 the noise itself is a function of those spins. No time process, dynamical
 scaling limit, or stress Ward identity is constructed.
 
+**Sixth-batch continuation.** The [moderate contact experiment](moderate-contact-tilts.md)
+studies a larger action coefficient $a$ on one parity. Exact conditional
+integration retains a centered $a^2q$ field and a deterministic magnetic
+drift. Under target-power M0 both disappear from slow-field experiments,
+although the two complete spin laws have total variation tending to one.
+This does not follow by substituting a growing parameter into the
+fixed-source Gaussian comparison below.
+
 **Concurrent-source update.** Session 8's [heatbath observable quotient][ho],
 HO1--HO13, already treats nonlinear conditional contacts, their exponential
 source comparison, and a relative-entropy bound under explicit influence

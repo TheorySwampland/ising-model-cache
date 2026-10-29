@@ -7,6 +7,13 @@ batch is at `add195702d91f7dae77a9241d1560ee972a30d28`.
 Status: author derivation, without an independent review or a
 literature-priority claim.
 
+**Sixth-batch application.** The [moderate contact-tilt theorem](moderate-contact-tilts.md)
+uses this exponential neighborhood to integrate a one-parity heatbath
+contact action with coefficient $a$. The surviving action is an explicit
+$a^2q$ field. Its vanishing under target-power M0 preserves all fixed
+slow-field source experiments even while the full spin laws separate
+in total variation.
+
 ## 1. Outcome and why this is a different remaining estimate
 
 The earlier [even-core comparison][core] controls covariances and

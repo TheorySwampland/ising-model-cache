@@ -14,6 +14,15 @@ variance from the local Green potential. Under target-power M0 with
 $\Delta>1/2$, all finite moments of the $a^2$-normalized even fields vanish.
 This supplies no signed thermal matching coefficient.
 
+**Sixth-batch continuation.** The [retained-core contact calculation](retained-core-high-chaos.md)
+extracts an explicit conditional degree-ten component from $D$. It gives
+an extensive variance floor against every spatial thermal counterterm,
+yet its raw magnetic response is $O(a^{56/3})$ at variance normalization
+after adopting the reflected-current variance bound.
+The first nonzero scaled-thermal contact is computed exactly and is of
+order $a$. The normalized even-field subtraction vanishes, while the
+signed long-distance component remains unidentified.
+
 ## 1. Outcome and exact scope
 
 The remaining scalar core has an actual-model estimate. Every fixed

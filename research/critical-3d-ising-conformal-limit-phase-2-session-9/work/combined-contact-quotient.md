@@ -13,6 +13,13 @@ defined exceptional set of at most $2442$ algebraic parameter values.
 The exact critical parameter has not been excluded from that set; the
 critical $U$ question and larger-block dictionaries remain open.
 
+**Sixth-batch extension.** The [all-finite contact obstruction](all-finite-contact-obstruction.md)
+now treats every finite block at generic coupling, using an arbitrarily
+long periodic cylinder as a dual test of any proposed finite identity.
+Its countable algebraic exceptional set still may contain the exact
+critical parameter. The growing-block approximation rates below remain
+distinct from that exact-identity obstruction.
+
 The two increments are separate but useful together:
 
 1. An exact reduction really handles **both** nonlinear heat-bath contacts and translation differences. For the seven-site star, its odd cubic quotient has dimension at least $3087$. Explicit finite families contain records that cannot be made into a spin multiple through that entire dictionary.
