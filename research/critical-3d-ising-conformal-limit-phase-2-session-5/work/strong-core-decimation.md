@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Research note for Phase 2, session 5. Input snapshot: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. The root `AGENTS.md` and the complete session-5 `ENTRY.md` were read. Only the indicated session-2 source files were read; no other unit was modified. This is an author derivation, not an independent audit or a novelty claim.
 
+Continuation, 2026-10-29: [local-core-absorption.md](local-core-absorption.md) removes the finite-depth restriction of the decomposition used below by absorbing every generated range-one coarse term into the strong core. It proves a contracting distant remainder at every finite iteration, with growing alphabets. [surface-fiber-renormalization.md](surface-fiber-renormalization.md) additionally develops an exact collar-and-magnetization compression. The original statements below are retained as the derivation on which these continuations build; their finite-depth limitation is no longer the strongest available conclusion.
+
 ## 1. Outcome
 
 There is an alphabet-independent and strong-core-independent stability theorem for a restricted, actual coarse transformation. It applies to a complete many-spin interaction
