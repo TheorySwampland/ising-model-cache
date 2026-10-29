@@ -1,8 +1,8 @@
 # Session 9 research status
 
-Date: **2026-10-29 (America/Los_Angeles)**. Eleventh exploration batch for this research unit.
+Date: **2026-10-29 (America/Los_Angeles)**. Twelfth exploration batch for this research unit.
 
-**The original problem remains open.** The eleventh batch gives an exact two-source tensor formula in original current connection/avoidance kernels, evaluates its literal endpoint collisions, and identifies a two-root current sufficient condition for the actual trace deficit. The enhanced vector now has local current count marks, a paid growing collision collar, and an explicit divergence-plus-three-difference representative. A finite retained-source formula with vanishing error covers every fixed tensor hierarchy and its residual contacts. The new signed current estimates, rooted collision conditions, full stress construction and all conformal-limit quantifiers remain unresolved.
+**The original problem remains open.** The twelfth batch bounds the enhanced vector's single-spin response through reflection folding, relates nearest-neighbor rooted-current collision to the two actual tensor pair shapes, transports two-source contacts through a growing collar, and sharpens the conditional tensor/residual noise estimates. The relative dipole limit, collision hypotheses, compensated signed exterior response, full stress construction and all conformal-limit quantifiers remain unresolved.
 
 The entry [ENTRY.md](../ENTRY.md) was read in full, together with the fixed [problem](../input/problem.md), [input instructions](../input/README.md), [direction](../input/direction.md), and repository exploration guide. The starting `main` was `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Session 9 had no `work/` or `output/` records at that snapshot. Other units and the navigation were read only. Frozen Phase 1 sources remain pinned to `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`.
 
@@ -22,12 +22,18 @@ The ninth batch was committed at [b2c4eaf1beab10d122b1e41e585ef6ad4ede2864](http
 
 The tenth batch was published in research commit [3e47748c2bc4d44534e630a61731db6b62109660](https://github.com/ACACIA0047/ising-model-cache/commit/3e47748c2bc4d44534e630a61731db6b62109660) and TeX repair [bdf7ba540c5ba530bb1db3799097986b972278f5](https://github.com/ACACIA0047/ising-model-cache/commit/bdf7ba540c5ba530bb1db3799097986b972278f5). The eleventh reread the complete entry and root guide and started from main@40a552f42f1e9cab3f39244c310d57bcc18f3796. Both guides and the unit files were unchanged; the intervening commit changed only session 8. A later refresh at 9b0408998f32573d5e2777a5035180626ef6cc97 changed only session 10. GitHub access remained available. Current sources were read at the interfaces identified below, concurrent work is preserved, and only this unit is edited.
 
+The eleventh batch was committed at [5a8bc8259e5afcd988be58adbaf1f8c40a8467b2](https://github.com/ACACIA0047/ising-model-cache/commit/5a8bc8259e5afcd988be58adbaf1f8c40a8467b2). The twelfth reread the complete entry and root guide and started at that same head of main. GitHub access remained available. A later refresh at 32a5e3ad757b3f2c81a0ae6167d41b1ad91a4268 added three commits in sessions 7, 8 and 10 only; the publication refresh at 11381b1dbab079d31d8b6a3763e32bbbd6c277a1 added session 6. Their relevant source interfaces were read at the scopes identified below; concurrent changes are preserved and only this unit is edited.
+
 All new proofs are **author-level exploratory derivations**, not independently reviewed or formally verified results. The team prioritized exploration as instructed; it did not organize a separate review round or repeat unchanged historical checks. No claim of literature priority is made.
 
 ## 1. Results and their evidence level
 
 | Record | Strongest result | Scope and remaining limit |
 | --- | --- | --- |
+| [Reflected dipole response](../work/rooted-dipole-response.md) | A fixed reflection-odd local polynomial is dominated in its one-spin correlation by the positive reflected Green dipole. This pays the enhanced vector's \(O(1)\) two-point response and a larger one-source collision collar. | A qualitative relative dipole-ratio limit would suffice for the single-spin descendant relation; that limit and the full nonlinear-source extension remain open. |
+| [Rooted current transport](../work/rooted-current-transport.md) | Nearest-neighbor zero avoidance is equivalent to axial plus face-diagonal zero avoidance, and then to zero avoidance for every fixed pair. Root-incident current counts have exact Poisson marginals. | Bounded-density parity surgery preserves the specified connection events; no collision condition is proved. The axial condition alone remains separate. The inherited fixed-shift ratio is credited. |
+| [Growing stress collars](../work/current-stress-local-transport.md) | Every fixed or sufficiently slow growing source collar has only a scalar leading contact, with positive increasing coefficient \(\Theta_L\). The compensated exterior response has an explicit shell-transport law. | Includes the double-collar overlap and the full growing-family matching modulus. Neither \(\Theta_\infty\) nor the signed exterior Ward estimate is settled. |
+| [Conditional stress noise](../work/conditional-stress-noise.md) | Actual tensor/residual innovations have explicit Gaussian covariance and a next random even-field correction. Raw compact-interval probabilities tend to zero uniformly over retained centerings. Even-contact magnetic-source factorization improves to \(O(a)\). | The pre-existing Gaussian theorems are credited. Joint even sources keep an explicit \(a^{1/2}\) covariance; normalized-noise errors cannot be amplified to raw tensor strength. |
 | [Fixed tensor hierarchies](../work/retained-stress-hierarchy.md) | A centered conditional-cumulant approximation and auxiliary tensor sources give an explicit retained formula with \(O(a^2)\) error for every fixed tensor multiplicity, and for one original residual with those tensors. | Keeps conditional covariance, Boolean collisions and scalar-pressure derivatives. Counts/tests are fixed; signed Ward vanishing and tensor tightness remain open. |
 | [Two-source current stress](../work/two-source-current-stress.md) | Exact actual-grid Wick/current-root decomposition and complete literal endpoint collision operator; the residual has a specified signed off-root avoidance gate. | Wick budget is \(\chi(R)/R^2\); endpoint error is \(O(a^{4/3})\) under M0. The scalar coefficient belongs only to that collision split, and the signed current sum is unestimated. |
 | [Trace current avoidance](../work/trace-current-avoidance.md) | Exact weighted two-current avoidance criterion, strict finite-energy Wick improvement, and a two-root local-limit sufficient condition for the actual trace deficit. | Rooted avoidance/count-growth conditions remain unproved. Only one-sided local-limit bounds are used in \(d=3\); a nearest-neighbor version conditionally removes all fixed \(a^2\) even fields. |
@@ -74,6 +80,323 @@ All new proofs are **author-level exploratory derivations**, not independently r
 | [Two scalar channels](../work/scalar-channel-nonclosure.md) | The contact still has a uniform positive variance after arbitrary nearest-neighbor compensation and arbitrary spatial multiples of the leading hardening scalar. A local score annihilates both compensation classes. | An actual-model algebraic extension prompted by session 7. It does not assert that two independent microscopic scalar channels produce two relevant continuum scalars. |
 | [Scalar improvement flux](../work/scalar-improvement-flux.md) | A scalar improvement with noncompact profile and compact Laplacian shifts the dilation/SCT charges by its monopole/dipole moments and shifts the trace-contact evaluation by exactly the same amount. | General distributional theorem and an exact centered-difference identity. The fifth-batch annulus note constructs an actual-grid scalar improvement and its conditional tail bound, without identifying the Ising stress. |
 | [Virial filter stability](../work/virial-filter-stability.md) | Explicit shrinking-support signed filters can destroy a uniform dyadic contraction; a quantitative coefficient budget, including an endpoint-free finite-matrix certificate, restores stability. | Abstract positive-transfer result. Neither the needed Ising matrix contraction nor approximation of the full virial sector is established. |
+
+## Twelfth batch: reflected dipoles, rooted collisions and moving contacts
+
+### A. Reflection folding pays the enhanced vector's two-point scale
+
+[The reflected dipole note](../work/rooted-dipole-response.md)
+proves, for every fixed local spin polynomial \(O\) odd under
+reflection in the \(j\)-coordinate plane,
+
+\[
+|\mu(O\sigma_y)|\le C_O k_j(y),\qquad
+k_j(y)=\frac{G(y-e_j)-G(y+e_j)}2>0,\quad y_j>0.
+\tag{F12.1}
+\]
+
+The proof is finite-volume and stays in the original model.
+After folding reflected pairs, their disagreement signs form a
+zero-field Ising model on the induced positive half-space graph.
+FK coloring bounds an odd local polynomial by finitely many
+positive disagreement connections. An explicit finite path
+modification compares each fixed local root to \(e_j\).
+The actual vector \(\mathcal A_j\) has the explicit finite
+constant in DP17, using its existing Walsh budget \(90\).
+
+Reflection of the remote spin produces a test-function
+difference before absolute values are taken. Exact reindexing
+then moves the dipole onto that test. Under M0 this proves,
+for every bounded deterministic mask \(|\eta_{R,u}|\le1\),
+
+\[
+\left|Rb_R^2\sum_{u,y}\eta_{R,u}g(u/R)f(y/R)
+                         \mu(O_u\sigma_y)\right|\le C.
+\tag{F12.2}
+\]
+
+Thus the actual enhanced vector contribution to the
+two-magnetic-source response is \(O(1)\). Its one-source
+collision collar costs \(C\chi(L)/\chi(R)\); taking
+\(L=R^{1/2}\) gives \(O(R^{-1/3})\), and every fixed
+power \(L=R^\gamma\), \(\gamma<2/3\), is allowed.
+The older CD collar remains the full-exponential statement.
+
+If, as a new unproved hypothesis,
+\(\rho_O(y)=\mu(O\sigma_y)/k_j(y)\) has an all-direction limit
+\(d_O\) on \(y_j>0\), then the descendant error is at most
+
+\[
+C\left\{
+\sup_{\substack{y_j>0\\|y|>L}}|\rho_O(y)-d_O|
+  +\frac{\chi(L)}{\chi(R)}\right\}.
+\tag{F12.3}
+\]
+
+No rate for this ratio is needed: the derivative has already
+been supplied by the positive dipole and test reindexing.
+For the actual parity mask the limit is the existing
+\(-d_O/2\) ordinary spin-derivative response. DP31 identifies
+the positive disagreement-connection pinning experiment and
+DP32--DP33 gives a bounded finite-scale calibration.
+Ordinary current IIC convergence relative to \(G(y)\)
+does not supply convergence relative to the smaller \(k_j(y)\).
+The dipole ratio, higher spin insertions, complete magnetic
+source extension and signed tensor/core cancellation remain open.
+
+### B. The actual stress pair shapes control all rooted collisions
+
+[Rooted current transport](../work/rooted-current-transport.md)
+extends the finite parity-path source-change identity to the
+full product sigma algebra. Its bounded density permits
+connectivity-preserving surgeries on the limiting original
+currents. The normalizing fixed-shift ratio was already
+contained in MS3--MS5; RT1--RT4 gives a direct current-count
+proof and credits the inherited conclusion.
+
+Let \(\theta(a,b)\) denote nonconnection of two independent
+original currents rooted at \(a,b\), with their other sources
+at infinity. Write \(\theta_{\rm nn},\theta_{\rm ax},
+\theta_{\rm diag}\) for displacements \(e_1,2e_1,e_1+e_2\).
+A finite path surgery sends any positive avoidance event to
+one for neighboring roots. Deleting an occupied root parity
+edge, whose exact density is \(t=\tanh\beta_c\), also gives
+
+\[
+\theta(a,b)\le t\sum_{u\sim a}\theta(u,b),\qquad
+\theta_{\rm nn}\le t(\theta_{\rm ax}+4\theta_{\rm diag}).
+\tag{F12.4}
+\]
+
+Together they prove
+
+\[
+\boxed{\theta_{\rm nn}=0
+\iff(\theta_{\rm ax}=0\ \hbox{and}\ \theta_{\rm diag}=0)
+\iff \theta(a,b)=0\text{ for every fixed pair}.}
+\tag{F12.5}
+\]
+
+No global finite-endpoint connection-limit equality is used.
+The axial condition alone is not proved equivalent. These
+are the two pair shapes in the actual vertex/plaquette tensor.
+If both collision conditions held, TC28--TC29 would remove
+every fixed centered local-even \(a^2\) field, all its fixed
+moments, and the stated joint source experiments.
+
+RT5--RT7 identifies each edge incident to a rooted current:
+all factorial moments are \(\beta_c^k\), so its marginal is
+\(\operatorname{Poisson}(\beta_c)\). Different incident edges
+remain dependent. Using one root edge from each independent
+current gives
+
+\[
+\theta_{\rm nn}\le e^{-2\beta_c},\qquad
+\max(\theta_{\rm ax},\theta_{\rm diag})
+\le1-(1-e^{-\beta_c})^2.
+\tag{F12.6}
+\]
+
+TC15 squares these constants in the asymptotic crossed Wick
+bounds. They are strict constants, not vanishing deficits.
+None of the collision conditions has been proved.
+
+### C. Every paid collar has only a scalar leading contact
+
+[Contact transport](../work/current-stress-local-transport.md)
+introduces the positive local response
+
+\[
+c_d(z)=\lambda_{\sigma_0\sigma_d\sigma_z}-G(d),
+\qquad 0\le c_d(z)\le G(z)+G(z-d),\quad c_d(d-z)=c_d(z).
+\tag{F12.7}
+\]
+
+It includes all reduced repeated sites. CT11 computes its
+finite pair-perturbation magnetic amplitude, and CT11b writes
+it as the difference of expectations of the same bounded
+two-edge parity mark under a \(z\)-rooted current and a
+sourceless current. Only local current-limit convergence
+is used for that identity.
+
+For \(K_d(L)=B_L\cup(d+B_L)\), let
+\(\Theta_L=(\beta_c/2)\sum_{z\in K_{2e_1}(L)}c_{2e_1}(z)\).
+Then
+
+\[
+0<\Theta_0=\beta_c[1-G(2e_1)]\le\Theta_L\le\Theta_{L+1},
+\qquad \Theta_L\le C\chi(L+3).
+\tag{F12.8}
+\]
+
+The old literal endpoint coefficient is precisely \(\Theta_0\).
+Monotonicity does not decide whether \(\Theta_\infty\) is finite.
+The complete inclusion-exclusion formula retains the
+double-collar overlap. Source-centered odd matching,
+symmetric test expansion and cancellation of the two actual
+plaquette families give
+
+\[
+\mathcal C^{\rm col}_{a,L}(h;f,g)
+=-\Theta_L B_a(h;f,g)+O(\delta_a(L)),
+\quad
+B_a=C_a((\operatorname{tr}h)f,g)+C_a(f,(\operatorname{tr}h)g).
+\tag{F12.9}
+\]
+
+CT30 records the entire error:
+
+\[
+\delta_a(L)\le C\!\left[
+(L+1)^3\inf_N\sqrt{\varepsilon_L(N)+(N+1)^3/\chi(R)}
++a^2(L+3)^2\chi(L+3)
++\frac{\chi(L+3)^2}{\chi(R)}\right].
+\tag{F12.10}
+\]
+
+Here \(R=a^{-1}\), and \(\varepsilon_L(N)\to0\) for
+fixed \(L\) is the actual finite-family residual-covariance
+modulus. In particular the growing cardinality is not hidden
+in an unspecified matching error. The last term is the
+improved overlap bound. Some diagonal choice \(L(R)\to\infty\)
+below every prescribed \(R^\gamma\), \(0<\gamma<1/3\), pays
+all errors; no effective power schedule is claimed.
+
+The signed original-current exterior sum \(\mathcal E_{a,L}\)
+has both external labels outside the collar. Its compensated
+quantity \(\mathcal E_{a,L}-\Theta_LB_a\) agrees with the
+complete tensor response up to F12.10 and is asymptotically
+independent of the collar. CT36 gives the shell transfer,
+and CT38 retains the full residual contact \(1-\Theta_L\).
+A growing coefficient must multiply the finite-mesh \(B_a\);
+qualitative covariance convergence cannot be amplified by it.
+
+The local-window argument CT24b proves
+\(\limsup_{|z|\to\infty}c_d(z)/(G(z)+G(z-d))\le\theta_d\).
+Thus the unproved axial collision condition would give
+\(\Theta_L=o(\chi(L))\), not summability. F12.5 supplies
+the zero-right-side conclusion for all fixed pair shapes
+if both axial and diagonal conditions hold.
+
+### D. Conditional tensor noise retains the next even-field coefficient
+
+[Conditional stress noise](../work/conditional-stress-noise.md)
+uses the existing CN/WN Gaussian mechanisms. The normalized
+innovations are
+
+\[
+W_a^T=a^{3/2}(\mathcal T_a^0-K\mathcal T_a^0),\qquad
+W_a^R=a^{5/2}(\mathcal R_a^0-K\mathcal R_a^0).
+\tag{F12.11}
+\]
+
+SN4 keeps the complete linear and quadratic tensor chaos,
+and SN16 evaluates its covariance form with the correct
+parity densities and actual midpoint coefficients. Its
+quadratic part is uniformly positive on nonzero tensor
+tests. The residual has a finite score-covariance intensity
+with floor \(\kappa_\beta^2v_5>0\). Central inversion
+makes the mixed tensor/vector noise intensity zero.
+Their normalized Gaussian limits are therefore independent,
+also jointly with any retained test of bounded conjugate
+moment. This concerns innovations, not their retained means.
+
+For a fixed complex linear combination \(W_a\), set
+\(V_a=KW_a^2\), \(\Gamma_a=\nu V_a\),
+\(D_a=V_a-\Gamma_a\), and
+\(p_{a,3}=\nu\kappa_3^K(W_a)/6\). Conditional cumulants
+and the existing local-even moments give
+
+\[
+Ke^{W_a}=e^{\Gamma_a/2}
+ (1+D_a/2+p_{a,3}+D_a^2/8)+O_{L^p}(a^{5/2}).
+\tag{F12.12}
+\]
+
+Here \(D_a=O_{L^p}(a)\) is exactly \(a\) times a
+specified \(a^2\) local-even field, and \(p_{a,3}=O(a^{3/2})\).
+The first random correction records the unresolved even sector.
+
+The conditional cumulant bound and an explicit Fourier
+smoothing kernel also show, for fixed nonzero compact tests
+and arbitrary retained-measurable centerings \(c_a\),
+
+\[
+\begin{split}
+\mu\{|\mathcal T_a^0(h)-c_a|\le r\}&\le C_h(1+r)a^{3/2},\\
+\mu\{|\mathcal R_a^0(v)-c_a|\le r\}&\le C_v(1+ar)a^{3/2}.
+\end{split}
+\tag{F12.13}
+\]
+
+Every fixed bounded interval has probability tending to zero.
+Counterterm versions require SN25--SN26's bounded local
+coefficient budgets; the older SP probability floors retain
+their wider unbounded-strength scope.
+
+Finally, for even contact noise and the original joint source
+\(X_a=\Phi_a(H_z)+\sum_j s_jE_a^j\), let
+\((\Gamma_a)_{\alpha\delta}=\mu(W_a^\alpha W_a^\delta)\) and
+\(a^{1/2}(B_a)_{\alpha j}=\mu(W_a^\alpha E_a^j)\).
+Keeping that explicit local covariance gives
+
+\[
+\mu e^{u\cdot W_a+X_a}
+=\exp\{u^{\mathsf T}\Gamma_a u/2
+          +a^{1/2}u^{\mathsf T}B_as\}\mu e^{X_a}+O(a).
+\tag{F12.14}
+\]
+
+Every fixed source derivative is included. The magnetic cross
+coefficient is an odd local field with bounded normalized moments,
+which improves magnetic-only factorization to \(O(a)\).
+Discarding the generally nonzero even-source cross term returns
+the older \(O(a^{1/2})\) bound. These normalized-noise errors
+cannot be amplified to raw tensor powers in RH.
+
+### E. Current source scopes and next estimates
+
+The mid-batch main refresh at
+32a5e3ad757b3f2c81a0ae6167d41b1ad91a4268 changed only
+sessions 7, 8 and 10. The following interfaces were read
+selectively; none supplies the missing original dipole
+ratio or signed stress estimate.
+
+* Session 8's actual-local-odd-projection.md,
+  blob 97c0299458c74e875e019d142f980a2138787f9e, and
+  odd-source-contraction.md,
+  blob 46c06eab6d0fbd3e3f8c98a3726a5bd0126b1bfc, have
+  main endpoint/rate statements for fixed critical quartic
+  models. Their elementary FK-color contraction also
+  specializes to original Ising. No fixed-quartic rate is
+  imported into the derivative-enhanced hard-spin vector.
+* Session 7's cluster-iic-scalar-identification.md,
+  blob 87bbbd36e0e7025fcc5fc3a20b8b06f0f3d560c3,
+  uses Panis directly for its separate original-Ising
+  two-window FK statement. It does not prove F12.5's
+  rooted collision conditions.
+* Session 10's free-surface-response-gate.md,
+  blob 43be15387df146cac7c66beadfaec895a4b4e9d4,
+  concerns an original conditional pair-Hessian and a
+  free-cube spectral/surface susceptibility criterion.
+  It is a different source experiment.
+* The publication refresh added session 6's
+  growing-pin-response.md, blob
+  2914e06e433d981a4223b6c2aaa7e5356e6713e8.
+  Its algebraic growing time window concerns ordinary
+  source-weighted plus-pin clocks. It does not establish
+  the reflection-disagreement connection limit in DP31.
+
+The primary original-current IIC theorem and its dimensional
+scope were read directly. The dependency-graph cumulant
+bound in SN is the public Féray--Méliot--Nikeghbali theorem,
+with the specified Ising applications derived here.
+
+The next focused questions are the reflected dipole
+pinning limit in DP27/DP31, an actual vanishing rooted
+collision or weighted-avoidance estimate in RT/TC, and
+the compensated signed exterior Ward response in CT35.
+None is replaced by the new boundedness or contact formulas.
 
 ## Eleventh batch: current-root stress formulas and fixed tensor hierarchies
 
@@ -2297,7 +2620,7 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 2. **Decide the remaining scalar curvature criterion or pay its needed mixed response.** Formula (FC8) has removed the actual shear and orientation differences for fixed weights; the remaining unconditional question is $\chi_\square(R)=o(R)$. The target-power M0 premise with $\Delta>1/2$ would already pay this vanishing through (FC5), but that premise is not established for the full target. The unscaled relative-channel fusion response is still distinct. Section 3.2 now pays a uniform scalar-improvement response on expanding conformal annuli under that same target-power premise, with a separate whole-observable radius window. The raw signed stress still requires its own estimate. Smallness of the Wick term or a relative-channel-independent profile does not establish scalar irrelevance.
 
-3. **Estimate the actual signed current response before amplifying local matching.** For the complete two-magnetic-source coefficient, start with F11.7/CW32: every endpoint collision and the coefficient \(\vartheta_{\rm end}=\beta_c[1-G(2e_1)]\) is explicit, leaving the signed axial/plaquette avoidance sum. This coefficient is only the literal collision layer. For nonlinear magnetic sources, retain CB25 or use CD32's averaged original-parity core and explicit three-difference vector. CD20 offers the equivalent standalone rooted dipole gate with its collision collar paid at \(O(R^{-1/6})\); source-free remote-even-packet mixing is insufficient. For the trace mean-source shortcut, estimate TC12's actual weighted avoidance or TC19--TC24's disjoint completion opportunities. The rooted zero-avoidance conditions are sufficient and remain open. For any fixed number of added tensors, RH14/RH31 give complete finite conditional source formulas with \(O(a^2)\) error and all collision terms; no signed vanishing follows from source truncation alone. Preserve the earlier one-insertion cutoff costs and all amplitudes in the existing full-source gates.
+3. **Estimate the actual signed current response with its moving contact kept explicit.** For two magnetic sources, CT35/CT38 replaces the old literal endpoint split by the compensated exterior sum \(\mathcal E_{a,L}-\Theta_LB_a\), with a complete error for every fixed or sufficiently slowly growing collar. Its signed Ward value is still open. DP1/DP24 now bounds the actual enhanced vector's one-spin contribution at order one; proving DP27's relative reflected-dipole limit would identify its descendant coefficient without an amplified matching rate. This does not supply the full nonlinear-source estimate: CB25, CD20/CD32 and their all-packet obligations retain that scope. For the trace mean-source shortcut, estimate TC12's weighted avoidance or the concrete rooted collision condition. RT19 now makes nearest-neighbor zero avoidance equivalent to axial plus face-diagonal zero avoidance and hence every fixed pair; none is proved. For any fixed number of tensors, RH14/RH31 retain the complete finite conditional source formulas with \(O(a^2)\) error. SN's sharper contact-noise formulas do not permit deleting or rescaling those raw conditional covariances. Preserve the earlier cutoff costs, all amplitudes and every contact in the full-source gates.
 
 4. **Pay the remaining signed stress amplitude.** The original-source SF16 route asks for an actual selected-source stress quantity $\mathcal L_{a,R,K(a)}$ satisfying $\limsup_{a\to0}\mathcal L_{a,R,K(a)}\le C R^\kappa$, with $\kappa<2\Delta$, for every sufficiently large fixed radius. Preserve $\lim_{R\to\infty}\limsup_{a\to0}$, all source derivatives, the full recentered profile, and uniform-family quantifiers where required. This batch supplies no such bound.
 
@@ -2305,6 +2628,6 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 6. **Keep improvement contacts and flux linked.** The actual-grid scalar improvement in (F5.4) retains the same linked-contact rule as (S9)--(S11). If it is used in a stress construction, preserve that complete identity. The translation residual is invariant under those exact staggered improvements. For a bulk trace with noncompact Laplacian, retain the complete compact-cutoff identity until the required limit is justified. Cancelling an exterior charge alone cannot establish conformal covariance.
 
-The remaining limit is mathematical: the exact original model still lacks the signed stress/trace estimates and virial-sector control required for the joint target. The eleventh batch isolates the complete two-source current gate, evaluates literal endpoint collisions, and makes the trace obstruction a weighted avoidance problem with a specified rooted-current sufficient condition. It also pays the vector's collision collar and its ordinary divergence contribution, while leaving the signed dipole/three-difference response. Every fixed tensor hierarchy now has a finite conditional source representation, with all covariance and Boolean contacts retained. None of these reductions proves the missing signed cancellation or raw tensor convergence. Earlier exact-critical exceptional sets and finite local/color obstructions keep their stated limited scopes. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate obligations. The new current conditions and microscopic obstructions are not strict negative answers to the original proposition.
+The remaining limit is mathematical: the exact original model still lacks the signed stress/trace estimates and virial-sector control required for the joint target. The twelfth batch pays the enhanced vector's two-point scale by reflection folding, links the rooted collision conditions for the actual tensor pair shapes, and identifies the complete scalar contact as its collar grows. Its microscopic tensor/residual noise now has explicit conditional covariance, an even-field correction and vanishing probabilities in bounded intervals. The relative dipole limit, zero-avoidance estimates and compensated exterior Ward value remain open; the new bounds do not prove signed cancellation or a renormalized stress construction. Every fixed tensor hierarchy retains its finite conditional source representation with covariance and Boolean contacts. Earlier exact-critical exceptional sets and finite local/color obstructions retain their limited scopes. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate obligations. Neither the rooted conditions nor the microscopic noise results are strict negative answers to the original proposition.
 
 On resumption, reread [ENTRY.md](../ENTRY.md) in full, then this status and the relevant working note. Check the current repository for new parallel-unit results before choosing the next estimate. Do not repeat the already completed finite-Hessian, local-score, or finite-Mobius derivations without a concrete new reason.

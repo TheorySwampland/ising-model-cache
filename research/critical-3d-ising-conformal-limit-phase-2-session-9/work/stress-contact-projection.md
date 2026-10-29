@@ -11,6 +11,16 @@ non-tightness results below remain in force; no signed stress estimate follows
 from the reduction alone.
 
 
+**Twelfth-batch continuation.** [Conditional stress noise](conditional-stress-noise.md)
+gives the explicit Gaussian covariance of the complete one-parity
+tensor and residual innovations and its next even-field correction.
+For fixed nonzero compact tests, SN25--SN26 bounds probabilities
+in intervals by \(C(1+r)a^{3/2}\) for the raw tensor and
+\(C(1+ar)a^{3/2}\) for the raw residual, even after arbitrary
+retained-measurable centering. The enlarged counterterm versions
+there require bounded local coefficients; SP10/SP29 remain the
+statements for the wider unbounded-strength classes.
+
 ## 1. Advance and scope
 
 The preceding [translation-contact note][transport] already controls the complete magnetic-source action of the heat-bath score, including overlaps, with an $O(a^2)$ continuum-transport error. It leaves a specified raw tensor and its divergence residual unestimated. The [quadratic-anisotropy note][quadratic] proves a variance obstruction for a different scalar Hessian contact. Neither supplies the tensor projection below.

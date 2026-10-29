@@ -7,6 +7,15 @@ derivations, without independent review, formal verification, or a
 claim of literature priority. The original conformal-limit problem
 remains open.
 
+**Twelfth-batch continuation.** [Rooted current transport](rooted-current-transport.md),
+RT14--RT22, proves that nearest-neighbor zero avoidance is equivalent
+to zero avoidance for both axial and face-diagonal roots, and then
+for every fixed root pair. It also gives exact Poisson root-edge
+marginals and improved asymptotic constant bounds. No avoidance
+probability is proved zero. [Growing stress collars](current-stress-local-transport.md),
+CT24b--CT24c, links this collision question to the growth of the
+separate scalar source-contact coefficient.
+
 ## 1. Outcome and inputs
 
 The actual axial trace in [JW](joint-retained-stress-source.md), JW25,

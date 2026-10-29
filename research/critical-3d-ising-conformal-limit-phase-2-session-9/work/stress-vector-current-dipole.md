@@ -6,6 +6,18 @@ The complete unit entry was read. These are author-level exploratory
 derivations, not independently reviewed or formally certified results.
 No literature-priority claim is made.
 
+**Twelfth-batch continuation.** [Reflection-folded dipole response](rooted-dipole-response.md),
+DP1--DP33, bounds the actual vector's one-spin correlation by
+a positive reflected Green dipole. It pays an \(O(1)\)
+derivative-scale two-point response and the larger one-source
+collar \(\chi(L)/\chi(R)\). A qualitative relative dipole limit
+would then suffice for the single-spin descendant relation.
+That limit is open, and the full-exponential collar and
+all-packet current remainder below retain their separate scope.
+[Root transport](rooted-current-transport.md), RT6--RT8, also
+identifies the exact Poisson marginal and zero mean of the
+rooted count dipole, without a quantitative descendant estimate.
+
 ## 1. What is newly paid
 
 There are two complementary original-law representations of the

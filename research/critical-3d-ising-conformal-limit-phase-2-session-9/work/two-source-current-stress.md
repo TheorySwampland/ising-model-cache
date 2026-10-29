@@ -6,6 +6,15 @@ The session-9 entry was read in full. These are author-level exploratory
 derivations, not independently reviewed or formally certified results.
 No priority claim is made.
 
+**Twelfth-batch continuation.** [Contact transport through a growing
+collar](current-stress-local-transport.md), CT5--CT39, evaluates every
+fixed or sufficiently slowly growing root/source collar. Its leading
+contact is scalar, with a positive increasing coefficient
+\(\Theta_L\) starting at the endpoint coefficient below. The
+compensated exterior response is asymptotically independent of
+the collar; convergence of the coefficient or signed exterior
+response separately is not asserted.
+
 ## 1. Advance and scope
 
 The retained source formulation CB25 keeps a large tensor and two low

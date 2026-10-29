@@ -8,6 +8,13 @@ The complete entry and root guide were reread. These are author-level
 exploratory derivations, without independent certification or a
 literature-priority claim.
 
+**Twelfth-batch continuation.** [Conditional stress noise](conditional-stress-noise.md),
+SN4/SN16, evaluates a positive microscopic contribution to the
+conditional tensor covariance kept below. SN10--SN11 records
+its next random even-field correction at the Gaussian noise
+scale. Neither estimate permits deleting the covariance contacts
+or amplifying a normalized-noise error by raw tensor powers.
+
 ## 1. Result and its limit
 
 [JW][joint] pays one raw tensor or one Ward residual against a joint

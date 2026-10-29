@@ -23,6 +23,17 @@ covariance sum replaces the finite-range coefficient used here.
 Its intensity can vary even when the slow magnetic amplitude is
 separately calibrated.
 
+**Twelfth-batch continuation.** [Conditional stress noise](conditional-stress-noise.md),
+SN27--SN32, improves the comparison for spin-flip-even contacts:
+magnetic-only factorization has error \(O(a)\), while joint
+local-even sources retain an explicit order-\(a^{1/2}\) contact
+covariance and leave \(O(a)\) error. SN3--SN26 identifies the
+actual tensor/residual conditional covariance and its first
+random even-field correction, and strengthens the raw
+non-tightness to vanishing probabilities in fixed bounded
+intervals. The underlying contact Gaussian theorem remains the
+one already proved here.
+
 ## 1. Inherited result and the extension made here
 
 The frozen [dynamic-locality note][dynamic], read in full, already proves
