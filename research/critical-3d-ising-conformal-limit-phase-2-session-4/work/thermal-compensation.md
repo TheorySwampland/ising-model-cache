@@ -269,10 +269,97 @@ Consequently, an actual estimate `m_R(0)<=C sqrt(V_R)/|B_R|` would imply bounded
 
 This note proves neither the required mean bound nor PS. Its usable new finite-scale object is the exact energy-to-magnetic response quotient (TC9), and its useful warning is that the coarse GHS source budget may grow on the very scales that the pressure argument needs. The next worthwhile input for this route is a bound on the weighted energy response in (TC10), exploiting the actual cumulant deficit (TC13), or a construction of a screening deformation with a smaller response cost. Merely obtaining a subcritical cutset at a prescribed radius is insufficient.
 
+## 7. Continuation: an exact ghost identity does not pay adjacent-pair localization
+
+This section was added on 2026-10-29 after the mixed-response exploration.
+Let `nu` be a finite Ising law on the prescribed cooling path, with its
+actual plus boundary and nonnegative bulk fields. Introduce one auxiliary
+spin `g`, remove the fields, and couple `g` to each physical site by that
+site's bulk field plus its sum of actual exterior-neighbor couplings.
+The resulting law `mu_tilde` is a zero-field ferromagnet, and conditioning
+`sigma_g=+` recovers `nu` exactly. This is an identity for spin moments,
+without an added inner boundary or a change to the physical target law.
+
+For a nonnegative coefficient spin sum `F`, put
+`m_F=nu(F)`, `m_x=nu(sigma_x)` and
+`b_x=Cov_nu(F,sigma_x)`. Spin flip identifies each odd moment of `nu`
+with the corresponding even moment containing `sigma_g` under
+`mu_tilde`. Expanding both cumulants therefore gives
+
+\[
+\boxed{
+D_{gxy}:=-\kappa_{\widetilde\mu}(F,\sigma_g,\sigma_x,\sigma_y)
+=-\kappa_{\nu}(F,\sigma_x,\sigma_y)+2m_Fm_xm_y.
+}
+\tag{TC20}
+\]
+
+For any nonnegative physical edge-decrement rates `r_xy`, the actual
+energy response is consequently
+
+\[
+\begin{split}
+A_r&=\sum_{x\sim y}r_{xy}
+       \operatorname{Cov}_{\nu}(F,\sigma_x\sigma_y)\\
+&=\sum_{x\sim y}r_{xy}
+       (m_xb_y+m_yb_x+2m_Fm_xm_y-D_{gxy}).
+\end{split}
+\tag{TC21}
+\]
+
+The amount saved relative to universal local GHS compensation is exactly
+
+\[
+\boxed{
+\Omega_r=\sum_{x\sim y}r_{xy}(D_{gxy}-2m_Fm_xm_y)
+=\sum_{x\sim y}r_{xy}[-\kappa_{\nu}(F,\sigma_x,\sigma_y)]
+\ge0.
+}
+\tag{TC22}
+\]
+
+The last sign uses only ordinary nonnegative-field GHS. In particular,
+the product term subtracted in TC22 must be retained.
+
+The analytic mixed-source theorem applies to the finite zero-field
+augmented graph. A broad annular source, however, sums fourth deficits
+over all pairs of its labels. TC22 needs a specified weighted sum over
+adjacent physical endpoints, followed by the displayed product
+subtraction. Positivity of individual zero-field fourth deficits does
+not turn a lower bound for the larger sum into a lower bound for this
+selected sum. The ghost identity preserves the desired cancellation
+but does not localize it.
+
+The recent Jiang--Lang--Sun result [P3] was also checked at its stated
+scope. For finite free random-cluster measures with `q>=1`, its
+Theorem 1 and Corollary 1 give the lower connection comparison
+
+\[
+\phi(x\leftrightarrow B)\ge
+\phi(x\leftrightarrow A)\min_{a\in A}\phi(a\leftrightarrow B).
+\tag{TC23}
+\]
+
+Applying it to a quotient graph with wired vertices still leaves every
+probability in that quotient law; it supplies no comparison with the
+original infinite free covariance needed here. Its Proposition 1
+point-to-plane upper bound is `exp(-mn)`, with `m` the inverse
+correlation length, and becomes one at `m=0`. These particular statements
+do not supply TC22's missing weighted adjacent-pair estimate.
+
+The actual reweighted-pin selection bound in
+[pin-selection.md](pin-selection.md) resolves a different response
+budget. It can control selection for an exterior-source experiment,
+but still requires an actual interior variance drop. It is not an
+estimate for `Omega_r` along a changing-coupling cooling path.
+The next geometric task remains to bound this precise cancellation,
+or to construct a deformation whose response avoids that localization.
+
 ## Source ledger
 
 - P1: D. van Engelenburg, C. Garban, R. Panis and F. Severo, *One-arm exponents of the high-dimensional Ising model*, [arXiv:2510.23423v2](https://arxiv.org/html/2510.23423v2). Lemma 2.10 is the boundary comparison imported in Section 2; Section 3.2.2 motivated the cooling interpolation. Its high-dimensional sharp-length and magnetization estimates are not imported into dimension three.
 - P2: R. B. Griffiths, C. A. Hurst and S. Sherman, *Concavity of magnetization of an Ising ferromagnet in a positive external field*, J. Math. Phys. 11, 790--795 (1970), [DOI:10.1063/1.1665211](https://doi.org/10.1063/1.1665211). Used only for the nonnegative-field third-cumulant sign and covariance monotonicity. These are also the standard model inputs of the adopted note below.
+- P3: J. Jiang, S. Lang and Y. Sun, *A Connection Inequality for the Random-Cluster Model*, [arXiv:2610.26419v1](https://arxiv.org/html/2610.26419v1), Theorem 1, Corollary 1 and Proposition 1. The primary setup and statements were read for Section 7's scope comparison; no boundary/free-law transfer is inferred.
 - R1: [scalar-boundary-entropy.md](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/scalar-boundary-entropy.md), SB1--SB16: the denominator is the infinite-volume critical free-state variance, and the ordinary outer-boundary FK mass criterion is equivalent to bounded standardized plus mean.
 - R2: [pressure-record-selection.md](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-record-selection.md), RS6--RS9: record pressure inequality used in (TC17).
 

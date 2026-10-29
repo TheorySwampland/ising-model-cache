@@ -2,16 +2,17 @@
 
 Updated: 2026-10-29 (UTC). Task: exploration.
 Direction: magnetic pressure, finite scale, and ordinary FK boundary screening.
-Current continuation baseline: main `56d8b6748f6528c962bb6f63b45124b61c485f04`.
-Previous unit publication: `1eb48607eeafe7302b145202638ba8c48e80ed48`.
+Current mathematical baseline: main `39a4810d2c907ef780a912477bb43278d53adcad`.
+Concurrent pin-result reading: `51f508d6adac2c2e2b56461c02457646da5acf4b`.
+Previous unit publication: `53cf77c3a579a643986171e287003d2462717fa8`.
 
 The complete [ENTRY.md](../ENTRY.md), [problem](../input/problem.md),
 input README and direction were read; ENTRY was reread in full for this
-continuation. The first batch developed concentration, thermal comparison,
-pressure matching and projected boundary response. The present batch
-connects actual boundary response to bulk fourth cumulants, pays an
-annular two-point premise on positive-density scales, and quantifies
-pressure collapse and the cost of localizing a homogeneous response.
+continuation. Earlier batches developed boundary concentration, pressure
+matching, mixed response and annular covariance. This batch bounds the
+selection cost of the actual reweighted pin process, improves the spatial
+pressure-capture budget using the published sliding infrared bound, and
+identifies the adjacent-pair estimate still missing from thermal screening.
 This record describes written exploratory derivations, not independent
 review, formal verification, or literature novelty.
 
@@ -28,6 +29,18 @@ pressure. No unconditional non-Gaussian tangent, nonzero pressure tangent,
 fixed pure-power normalization, full-sequence limit, or complete Möbius
 covariance is claimed.
 
+The pointwise record-response estimate controls selection by a small
+fraction of the actual variance loss. Its critical growing-time consequence
+is a shared concurrent result: session 3's newly published posterior-
+martingale proof is stronger, paying selection over the full time axis
+and giving total conditional nonlinear response tending to one. Its full
+proof was read and is credited below. This unit's additional interface is
+the pointwise generator comparison, the pure-birth stochastic sandwich,
+and the spatial window for exterior-source experiments. The new spatial result
+sharpens the necessary physical capture radius to
+`c B_R^(-(2-p)/(2p))` on the stated pressure records; it supplies no bounded
+capture radius.
+
 Keep the original normalization throughout:
 
 \[
@@ -43,12 +56,23 @@ is the ordinary box law; there is no extra fixed-plus inner shell.
 
 | Result | Status and exact scope | Derivation |
 | --- | --- | --- |
-| Mixed-source response lower bound | For finite nonnegative coefficient sources, `C=Cov(F,G)>0`, `D=-kappa(F,G,G,G)`, the original zero-field response obeys `m_F(t)>=Ct/(1+Dt^2/(6C))` for every `t>0`. Full multivariate Lee--Yang and a positive-real representation pay the global source range. | [mixed-source-response.md](../work/mixed-source-response.md) |
+| Actual record-selection bound | For `X=sum w_i sigma_i`, `M=max_i Cov(X,sigma_i)` and `tM<1`, the exact reweighted pin law has conditional influence `d_ij<=t w_i G(i,j)`. Its selection term obeys `J_t<=tM[-d E_pi(v_A)/dt]`. | [pin-selection.md](../work/pin-selection.md), PS10--PS24 |
+| Growing-time consequence and a more general pointwise interface | The heatbath bound recovers conditional nonlinear response at least `3/4-o(1)` at the old critical times. This consequence overlaps with session 3's stronger new all-time result. The own-unit note also controls a different observed positive source, compares the actual correlated record law to pure births, and pays the exterior-source pressure window. | pin-selection, PS3--PS4, PS26--PS35; concurrent session-3 manuscript explicitly credited |
+| Spatially weighted source budget | `Cov(Y_R,sigma_y)<=C_f(V_R/R^3)/(1+abs(y)/R)` retains the actual susceptibility at the observation radius. A source bounded by `Ah` needs physical radius at least `c z_R^(-1/2)` and at least `cR^3 z_R^(-3/2)` sites to capture a fixed homogeneous-response fraction. Arbitrary placements are allowed. | [spatial-pressure-response.md](../work/spatial-pressure-response.md), SP7--SP16 |
+| Genuine free-box capture interval | `P_L^free(h)/P(h)<=min(1,C z_R max(1,L/R)^2)`. The first box capturing fraction `eta` has `L_eta>=cR B_R^(-(2-p)/(2p))` on Gaussianizing records, while the already proved LP6 gives `L_eta<=C_eta M(h)^2/P(h)`. | spatial-pressure-response, SP18--SP23; LP6 is credited as prior work |
+| Integrated spatial response and an explicit method limit | A finite-volume covariance-response probability has near-pair mass at most `C z_R max(1,L/R)^2/(1-delta_(N,h))`, with its denominator paid by LP6. For `p<8/5`, every capturing radius is outside the sufficient source window of the existing volume-envelope Gaussian estimate. | spatial-pressure-response, SP24--SP31; no assertion that the actual observation is non-Gaussian outside that window |
+| Thermal cancellation remains a localized problem | An exact zero-field ghost identity retains `Omega_r=sum_(x~y) r_xy[-kappa_3(F,sigma_x,sigma_y)]`. Broad annular mixed-deficit lower bounds do not control this adjacent-pair sum. Recent FK connection inequalities do not supply a wired-to-free comparison. | [thermal-compensation.md](../work/thermal-compensation.md), TC20--TC23 |
+
+### Retained second-batch results
+
+| Result | Status and exact scope | Derivation |
+| --- | --- | --- |
+| Mixed-source response lower bound, with prior attribution | For finite nonnegative coefficient sources, `C=Cov(F,G)>0`, `D=-kappa(F,G,G,G)`, the original zero-field response obeys `m_F(t)>=Ct/(1+Dt^2/(6C))` for every `t>0`. This exact analytic theorem already appears in old unit 3.3.6's B41, MC3 and MC11--MC13. | [mixed-source-response.md](../work/mixed-source-response.md), now with the complete fixed-commit prior reference |
 | Boundary cap forces an interaction deficit | If `F` is inside a box and `G` outside, `M=E_plus F` gives `D>=3 C^3/(2M^2)`. The full fourth deficit of `F+G` is at least `6 C^3/M^2`, or `12 C^3/M^2` for the symmetric translated-block experiment. | mixed-source-response; [boundary-cumulant.md](../work/boundary-cumulant.md) retains an elementary scalar Lee--Yang route with coefficient `32/9` |
 | Annular covariance is large at a positive density of radii | On the specified factor-64 grid, an actual finite exterior annulus has `Cov(S_R,G_R)>V_R` on lower index density at least `0.2236`, with an explicit finite-prefix error. It uses `V_R>=cR^(13/3)` and a block tiling. | [annular-variance.md](../work/annular-variance.md), AV9--AV15 |
 | Direct boundary-to-Binder transfer | On those same radii one fixed smooth bump has Binder deficit at least `c/(1+u_R)^2`. A bounded prefix-liminf average of `log(1+u_R)` supplies a positive Binder floor on an unbounded set and a non-Gaussian variance-normalized field tangent. The average is still a premise. | AV19--AV24; session-3 FI2--FI9 for the adopted field interface |
 | Finite pressure--Binder comparison | At any `p`-pressure record, `1<p<2`, `z_R=h^2 Var(M_R(f)) <= C B_R^((2-p)/p)`. Repeated source marks pay the growing source used in the proof. It gives whole-field collapse rates and the same-scale separated-current estimate. | [pressure-binder.md](../work/pressure-binder.md), PB7--PB24 |
-| Actual finite-source and free-box localization obstruction | Capturing a fixed homogeneous-response fraction requires source charge at least `c B_R^(-(2-p)/p)`. Capturing a fixed pressure fraction in a free box requires physical radius at least `c B_R^(-(2-p)/(3p))`. These are necessary bounds on a Gaussianizing record family, not a proof that it occurs. | PB30--PB38 |
+| Actual finite-source and free-box localization obstruction | Capturing a fixed homogeneous-response fraction requires source charge at least `c B_R^(-(2-p)/p)`. PB's weaker physical-radius exponent `(2-p)/(3p)` is now improved to `(2-p)/(2p)` in SP13/SP22. These remain necessary bounds on a Gaussianizing record family, not a proof that it occurs. | PB30--PB38; spatial-pressure-response |
 
 ### Retained first-batch results
 
@@ -150,7 +174,7 @@ The original `V_R`-noise converse remains unproved. The failure of the
 particular Gaussian denominator estimate at that endpoint is not a
 counterexample.
 
-The new response theorem acts directly on the original zero-field model.
+The mixed-response theorem acts directly on the original zero-field model.
 For an interior nonnegative coefficient source `F` and a finite exterior
 one `G`, write `m_F(t)=mu(F exp(tG))/mu(exp(tG))`. Multivariate Lee--Yang
 makes this an analytic function with nonnegative real part in the right
@@ -195,6 +219,71 @@ Changing cut shape, cooling order, or the undeformed positive-source
 profile cannot repair this particular loss. Partial cooling and
 target-specific compensation are not excluded.
 
+### Actual pin selection is controlled on the critical response window
+
+For a finite nonnegative source `X=sum_i w_i sigma_i`, the exact record
+law is `pi_t(A) proportional to B_t(A) mu(sigma_A=+)`, with
+`p_i(t)=1-exp(-2tw_i)`. Its spin marginal is precisely the magnetic
+tilt by `tX`. Given `A`, the spin law is the actual plus-pin conditional
+law `mu_A`; absent records do not assert minus spins.
+
+Session 3 proved the exact positive evolution
+
+\[
+-\frac d{dt}\mathbb E_{\pi_t}v_A
+=\mathbb E_{\pi_t}K_A+\mathbb E_{\pi_t}a_A+J_t,
+\]
+
+where `v_A=Var_(mu_A)X`, `K_A=-kappa_(3,mu_A)(X)`, `a_A` is the
+single-pin regression rate, and `J_t=-Cov_(pi_t)(mu_A X,v_A)`.
+The new conditional influence bound has column sum at most
+`tM`, where `M=max_i Cov_mu(X,sigma_i)`. Rate-one record heatbath
+contraction and its reversible covariance identity now prove
+
+\[
+J_t\le tM\left(-\frac d{dt}\mathbb E_{\pi_t}v_A\right),
+\qquad tM<1.
+\tag{S4-4}
+\]
+
+Thus both selection and regression integrate to at most `TM Var_mu X`.
+For the original variance-normalized profile, session 3's critical
+continuity argument supplies `T_R=4W_R eta_R`, `eta_R->0`,
+`T_R M_R<=4A_f eta_R`, and actual tilted variance at most `1/4`.
+It follows that
+
+\[
+\int_0^{T_R}\mathbb E_{\pi_t}
+  [-\kappa_{3,\mu_A}(X_R)]\,dt\ge\frac34-8A_f\eta_R.
+\tag{S4-5}
+\]
+
+This resolves the record-selection alternative in that specific budget.
+It leaves the time localization open: the integral need not have a
+positive fraction on any fixed bounded interval. The different-observed-
+source estimate in PS26 permits external pins, but still needs a genuine
+interior variance loss. No plus-boundary mean estimate is implicit.
+
+Before publication, concurrent session 3's
+[pin-selection at 51f508d6](https://github.com/ACACIA0047/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md)
+was read in full. Its PS25--PS35 prove
+`r_T+2 integral J <= M F'(T)` for every `T`, without `TM<1`, by a
+fixed-terminal posterior martingale and a one-sided record third-moment
+bound. Its PS41--PS46 then give complete nonlinear response tending to
+one and vanishing full-time regression plus selection cost. This is the
+stronger current integrated frontier. Our pointwise bound S4-4 and
+correlated pure-birth comparison remain separately proved interfaces;
+S4-5 is retained as their scoped consequence, not a new integrated frontier.
+
+Combining the two new notes also controls selection for the actual tilt
+`X=h S_D`, with `D` any subset of a box of radius
+`L=ceil(ell R/sqrt(z_R))>=R`. The error is at most
+`epsilon_h=C_f ell^2 P(h)/h`, for both selection and the normalized
+regression budget of the original observed profile. Since `P(h)/h->0`,
+this allows `ell->infinity` sufficiently slowly. PS31--PS35 prove this
+even for an exterior `D`; they do not assert that such a source produces
+the missing fixed variance loss or captures a fixed pressure fraction.
+
 ## 4. Failure record
 
 The following attempts did not close the geometric bound:
@@ -221,6 +310,18 @@ The following attempts did not close the geometric bound:
 - The new annular covariance density does not bound `u_R`. Gaussianization
   remains compatible with it only by making the boundary load grow; the
   quantitative mixed-cumulant estimate records that cost, not its exclusion.
+- The scalar surface comparison LP6 gives a real free-box capture upper
+  scale `M(h)^2/P(h)`, whose available physical size diverges. It cannot
+  be replaced by a bounded enlargement of `P(h)^(-1/3)`.
+- The current Gaussian source envelope would require
+  `sqrt(B_R) z_R (L/R)^6` small. A capturing radius has
+  `L/R>=c z_R^(-1/2)`; the pressure--Binder theorem makes that sufficient
+  envelope condition fail on Gaussianizing `p`-records with `p<8/5`.
+  This rules out using that estimate for capture, not Gaussianity of
+  the actual larger observable.
+- The exact ghost conversion retains a product subtraction and adjacent
+  physical endpoints. Broad mixed-fourth lower bounds and the recent
+  lower FK connection comparison do not pay this localization.
 
 These failures do not refute the original Ising proposition or the
 averaged criterion. They locate the missing input in a coupled
@@ -247,6 +348,23 @@ and its
 SS18, for the optional separated-current conversion. Neither supplies a
 positive Binder floor on its own. The new boundary and annular estimates
 do not assume those units' unpaid positive-time current estimates.
+
+At the fixed current baseline, session 3's complete
+[pin-evolution.md](https://github.com/ACACIA0047/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md)
+was read for its exact record law, generator, critical growing time and
+variance loss. Those inputs are adopted with their original normalization.
+The present selection estimate is proved directly, without a higher-record-
+cumulant premise. The spatial note reads its native-window,
+relative-current-certificate and gaussian-alternative manuscripts at the
+same revision to distinguish their zero-field scope from pressure capture.
+
+The forum located the older
+[B41 mixed-cavity derivation, commit ae0148cf](https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md).
+It was read in full. MC3 and MC11--MC13 already prove the exact rational
+mixed response and positive-measure representation used here; this
+attribution is now explicit in the own-unit note. The old finite-response
+certificate also already uses sliding susceptibility regularity. Neither
+analytic fact nor that published regularity theorem is claimed as new.
 
 The concurrent session-6
 [susceptibility-escape](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/susceptibility-escape.md)
@@ -286,21 +404,34 @@ Primary sources opened at the necessary scope:
   [arXiv:1205.6643](https://arxiv.org/pdf/1205.6643), Theorem 1/(2.4),
   and Ruelle, *Characterization of Lee--Yang polynomials*, Annals 171
   (2010): full multivariate zero-freeness used in the one-spin disk-root
-  argument. The source response result is derived in the new note.
+  argument. The own-unit note retains a self-contained derivation of
+  the already existing B41 mixed-response result.
 - Luger--Nedic,
   [arXiv:1705.10562](https://arxiv.org/pdf/1705.10562), Theorem 2.2,
   Proposition 2.3 and the one-variable inversion formula: the positive
   analytic-function representation used in that derivation.
+- Aizenman--Duminil-Copin,
+  [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4),
+  Theorem 5.6/(5.24): `chi_L/L^2<=C chi_R/R^2`, with its actual
+  `d>2`, `beta<=beta_c` scope. This is the spatial note's operative
+  existing input; no four-dimensional triviality statement is imported.
+- Jiang--Lang--Sun,
+  [arXiv:2610.26419v1](https://arxiv.org/html/2610.26419v1),
+  Theorem 1, Corollary 1 and Proposition 1: read to check whether the
+  new FK comparison pays thermal screening. The missing wired/free
+  transfer and adjacent-pair sum are recorded explicitly.
 
 ## 6. Continuation and publication
 
-The next batch should prioritize the actual upper boundary estimate in
-S4-1 or a genuinely uniform finite-size pressure-capture estimate on the
-same pressure records. PB37 shows precisely what a free-box estimate
-would need to pay: a bounded physical enlargement capturing a fixed
-pressure fraction forces a positive pressure variance and Binder floor.
-An effective action retaining a strong critical exterior reference is
-not automatically the free-box pressure in PB37.
+The next batch should prioritize time or spatial localization of a paid
+response, the actual upper boundary estimate S4-1, or a uniform finite-size
+pressure-capture estimate on the same pressure records. S4-5 now isolates
+genuine conditional nonlinear response; keeping a positive fraction on a
+bounded normalized-source interval would be a substantive next step.
+SP18 sharpens what a free-box estimate must pay: a bounded physical
+enlargement capturing a fixed pressure fraction forces a pressure variance
+and Binder floor. An effective action with a critical exterior reference
+is not automatically this free-box pressure.
 
 For the direct response route, the global positive-source response bound
 and the positive-density exterior covariance premise are now paid. What
@@ -313,13 +444,16 @@ annulus multiplication is needed for the present reduction.
 Only this unit's work and status files are part of the publication.
 Root instructions, input, other research units and frozen navigation
 remain unchanged. Concurrent unit publications through main
-`27f53a44528fa7f1f8a1b84f47a8d1e35bcf6bca` were observed and preserved.
+`84df59bbd19ba312d29ce69038e565e91b070050` were observed and preserved.
+The concurrent session-3 pin proof was read and credited at its fixed
+revision; other new concurrent results are not additional premises here.
 Publication uses the current main tree and an expected-head update,
-preserving any later concurrent work as well. The four current proof
-notes and this status form one natural batch after `1eb4860`.
+preserving any later concurrent work as well. The two complete new proof
+notes, the thermal continuation, the mixed-response attribution, and
+this status form one natural batch after `53cf77c`.
 
 The complete original task is still the fixed-model joint proposition
 in input/problem.md. The mathematical limit reached here is the unpaid
-boundary upper bound or finite-size localization input. The new results
-make their coupling to bulk non-Gaussian response quantitative; they do
-not remove that remaining input.
+boundary upper bound, fixed-time nonlinear response, or finite-size
+localization input. Selection cost is now controlled in the displayed
+windows; the physical variance drop and the needed amplitude remain open.
