@@ -1,5 +1,7 @@
 # Positive finite-amplitude completions of the quartic sign action
 
+**Eighth-batch continuation.** [uniform-quadrature-completion.md](uniform-quadrature-completion.md) removes the order-dependent threshold below. Gaussian quadrature underestimates the centered quadratic exponential, so the same complete amplitude disk works for every \(N\): \(\|\Delta_{g,N}\|_\kappa\le C(A/g)^N\), with constants and a large-hardness threshold independent of \(N\). Its physical-field theorem permits fixed hardness and \(N=O(\log(1/a))\), at the actual quartic critical coupling in fresh finite boxes. The fixed-order construction and coefficients below are retained; the historical absence of a uniform-in-order claim is superseded by that note.
+
 **Seventh-batch continuation.** [positive-completion-comparison.md](positive-completion-comparison.md) uses the attractiveness of the actual spin laws to obtain a valid magnetic comparison at the full \(O(g^{-N})\) action accuracy. Its finite-box relative-entropy and whole-sign-law bounds retain the actual quartic susceptibility. These comparisons are at a common physical temperature and do not assert \(O(g^{-N})\) accuracy of the completion's own critical temperature. [nonlinear-observable-correctors.md](nonlinear-observable-correctors.md) uses RC26 to construct an optimal explicit local observable correction with a complete \(O(g^{-3})\) remainder.
 
 Date: 2026-10-29 (UTC), sixth exploration batch, continuing from

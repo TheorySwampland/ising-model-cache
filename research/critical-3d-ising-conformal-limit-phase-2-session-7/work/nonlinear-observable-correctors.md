@@ -1,5 +1,7 @@
 # Explicit nonlinear observable correctors at fixed hardening
 
+**Eighth-batch continuation.** [nonlinear-projection-geometry.md](nonlinear-projection-geometry.md) proves an actual annealed-FK distinct-cluster product bound after retaining the negative radial boundary fields left by cluster deletion. For the record \(R\) below, its color-degree-three and color-degree-five sectors have covariance bounds \(O_g(r^{-3})\) and \(O_g(r^{-5})\), and vanish in all fixed normalized source moments and the full weighted field. NC51 is thereby reduced to one cluster's coefficient variance. A paid smooth-source shift replaces that coefficient by an explicit mark in \([0,3]\). Its concentration remains open; high spin degree still has a nonzero one-cluster component, so the magnetic correction below is retained.
+
 **Date:** 2026-10-29. **Status:** author derivation using the complete
 second-order amplitude expansion and the actual-sign estimates already
 proved in this unit. No independent review or literature-priority claim

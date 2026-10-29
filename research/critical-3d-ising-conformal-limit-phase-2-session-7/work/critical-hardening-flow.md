@@ -1,5 +1,7 @@
 # A compensated hardening tangent and finite-volume critical calibrations
 
+**Eighth-batch continuation.** [bulk-response-quotient.md](bulk-response-quotient.md) replaces the integrated conditional amplitude ledger by exact endpoint counterterms. On the already selected two-endpoint comparisons these vanish as \(\tau_-/\chi_-+\tau_+/\chi_+\to0\), so paying them does not require an intermediate tuning rate or a variation bound on the finite temperature curve. The complete sign-action response and odd conditional-mean drift remain; the latter retains all \(\beta'\)-dependent terms.
+
 **Seventh-batch continuation.** [quadratic-response-geometry.md](quadratic-response-geometry.md), QG65–QG74, uses HF37's eventual quantifiers and bounded reverse Fatou to select finite smooth calibration curves with summable integrated distance to the actual critical curve and any prescribed finite set of endpoint accuracies. Their observation-source susceptibilities diverge almost everywhere in softness, so the new quantile-transport contact cost vanishes after integration; smooth source-gradient costs vanish as well. No derivative of the infinite critical curve or quantitative growth bound on calibration radii is assumed. The bulk interaction response and a complete \(O(g_*^{-2})\) kinematic remainder remain.
 
 Date: 2026-10-29 (UTC), fifth exploration batch. Status: new author derivations with their dependencies and remaining assumptions stated below; not independently reviewed or formally certified. The original three-dimensional conformal-limit proposition remains open.

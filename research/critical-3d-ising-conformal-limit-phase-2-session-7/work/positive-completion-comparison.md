@@ -1,5 +1,7 @@
 # A magnetic coupling and entropy comparison for positive completions
 
+**Eighth-batch continuation.** [uniform-quadrature-completion.md](uniform-quadrature-completion.md) makes the complete-action error \(C(A/g)^N\) with constants and threshold independent of \(N\). The entropy and pressure comparisons below therefore hold uniformly in the quadrature order. Its UQ-F theorem also compares the **physical** finite-amplitude field with the actual critical quartic field at fixed hardness, using a logarithmically growing alphabet. [thermal-completion-response.md](thermal-completion-response.md) proves a direct actual-quartic pressure response and constructs finite physical-pressure calibration roots within \(C(A/g)^N/h\), with the complete thermal/source error paid. These roots are not the completion's own infinite-volume critical temperature.
+
 Date: 2026-10-29. Seventh exploration batch.
 
 The positive finite-amplitude completions in

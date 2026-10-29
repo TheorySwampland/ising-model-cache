@@ -1,5 +1,7 @@
 # Radial transport and the geometry of the remaining critical response
 
+**Eighth-batch continuation.** [bulk-response-quotient.md](bulk-response-quotient.md), BR17–BR35, integrates the complete conditional-cumulant correction as an endpoint term. Physical normalized moments and log-variance ratios reduce to those of the exact conditional-mean field with cost \(C_p(\tau_-/\chi_-+\tau_+/\chi_+)\), without a variation bound on the calibration curve. QG48's one-source conditional interaction covariance is retained in the full odd drift \(D_\tau m\); its higher contractions and the corresponding sign-law covariance are combined exactly. The pointwise transport estimates below remain valid, while the reduced unpaid response is now the full conditional-mean drift and complete sign score.
+
 Date: 2026-10-29 (UTC), seventh exploration batch. Status: new author derivations, not independently reviewed or formally certified.
 
 This note continues [score-transport-identities.md](score-transport-identities.md), without differentiating the infinite-volume critical curve. It gives an exact local transport representation of the remaining quadratic score. The singular radial velocity has a short-range conditional fluctuation. In normalized polynomial transport this fluctuation costs \(C/\chi_{\rm eff}\), uniformly as softness tends to zero: conditional centering pairs its apparent \(\tau^{-1/2}\) singularity with an ordinary amplitude fluctuation of size \(\tau^{1/2}\).
