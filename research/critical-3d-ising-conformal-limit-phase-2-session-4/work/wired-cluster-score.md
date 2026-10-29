@@ -5,6 +5,13 @@ Date: 2026-10-29 (UTC). Exploration baseline: main
 `82d9df67`. These are author derivations, not an independent verification
 or a claim of literature priority.
 
+Continuation, 2026-10-29: [thermal-screening-flow.md](thermal-screening-flow.md)
+closes the averaged conditional-energy sign left open in the original
+version of Section 7. It also gives an exact nonnegative Russo remainder,
+a near-critical interval uniform over all complements, and a local
+transfer that keeps physical exterior couplings fixed. The pointwise
+counterexample WC21 and the bridge/cut identities remain valid.
+
 ## 1. Outcome and scope
 
 Conditioning the **actual physical wired FK cluster** leaves an exactly
@@ -38,8 +45,9 @@ The same variance lower bound holds for the conditional projection of
 
 These are original-model estimates, not a change to a retained kernel or
 an independent-cluster surrogate. They do **not** bound `E exp(-W/sqrt(V))`
-from below. A separate conditional energy term remains in its thermal
-derivative. The exact partial-weight identity below applies to a
+from below. The conditional energy term in its thermal derivative now
+has its averaged sign paid by TF5--TF7 in the continuation. The exact
+partial-weight identity below applies to a
 deterministic annular cooling profile, but the all-edge critical lower
 bound in WC1 does not automatically localize to that profile.
 
@@ -350,7 +358,7 @@ exponent assumption nor the stronger reflected lower bound on `V_R` is
 needed here. These are unscaled thermal scores; multiplying a thermal
 deformation by a vanishing parameter also scales its score.
 
-## 7. The remaining conditional energy term
+## 7. Conditional energy and the pointwise obstruction
 
 Keep `t` fixed when differentiating the physical couplings. By WC9 and
 the fact that the screening density is `C`-measurable,
@@ -362,8 +370,15 @@ the fact that the screening density is `C`-measurable,
 \]
 
 The last term is quantitatively controlled by WC15, and by WC1 in the
-all-edge critical experiment. The first difference is not paid. For
-uniform weights,
+all-edge critical experiment. The first difference was left open in
+this note's original publication. The continuation TF5--TF7 resolves it:
+`q_e(C)=E[1_{x connected y}|C]`, so its covariance with the
+`C`-measurable decreasing `exp(-tW)` is the covariance with the
+increasing full FK connection indicator. Original-law FKG gives
+`E_t q_r-E q_r<=0` for every nonnegative deterministic profile.
+The following calculation explains why that proof uses a conditional
+projection rather than pointwise monotonicity of `q(C)`. For uniform
+weights,
 
 \[
  q_1(C)=|E(C)|+
@@ -372,8 +387,9 @@ uniform weights,
 \]
 
 The internal wired edge count increases as `C` grows, whereas the free
-complement contribution decreases. FKG alone does not give their sum
-the required sign.
+complement contribution decreases. Applying FKG directly to this
+function of the wired vertex set is unjustified; the valid increasing
+test is the full connection indicator before conditioning.
 
 In fact, pointwise monotonicity already fails in the **actual critical
 box**, including when the added vertex belongs to the observed block.
@@ -410,11 +426,14 @@ determine the sign of the averaged difference in WC19 and are not
 claimed to carry macroscopic probability.
 
 The exact weighted identities remain candidates for a genuine partial
-cooling argument. What is still needed is an estimate on the conditional
-energy change in WC19, or a suitable weighted localization of WC15,
-over a useful thermal interval. WC18 does not itself exclude such an
-interval, and WC1 does not establish a lower screening probability or
-an upper bound on the ordinary normalized boundary load `u_R`.
+cooling argument. The continuation now supplies the averaged sign,
+its reinforcing edge-conditioned remainder, and an internal-cooling
+interval of order `1/chi_(4R)`. Its certified integrated normalized
+budget tends to zero. What is still needed is an upper thermal response,
+a stronger useful interval, or localization to the prescribed smaller
+cooling region. WC18 does not itself exclude such improvements, and
+WC1 does not establish a lower screening probability or an upper bound
+on the ordinary normalized boundary load `u_R`.
 
 ## 8. Sources and relation to the current frontier
 
