@@ -1,9 +1,10 @@
-# Session 10: finite surface spectra, nonlinear capture and branching returns
+# Session 10: nonlinear cube contraction, cubic capture and shared returns
 
-Updated: 2026-10-29 (America/Los_Angeles).
-Current continuation read baseline: `2b532354e5aa6f78bc9cc850e06634421e28062e`.
-Bounded publication synchronization: `2b532354e5aa6f78bc9cc850e06634421e28062e`.
-Previous continuation commit: [d2d5525](https://github.com/ACACIA0047/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
+Updated: 2026-10-29 (UTC).
+Current continuation read baseline: `1b06ccbc400418ef9e568767ae95ea48c3e18d9f`.
+Bounded publication synchronization: `c88650fd2aad76ea2ca740c555a978aa8f3e623d`.
+Previous continuation commit: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
+Boundary/return transfer batch: [d2d5525](https://github.com/ACACIA0047/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/ACACIA0047/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
 Second-batch baseline: `b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`;
@@ -40,7 +41,192 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: executed surface spectra and three precise propagation limits
+## Latest results: nonlinear finite propagation with three executed gains
+
+The complete `ENTRY.md` was reread. This continuation retains
+nonlinear information that the preceding batch identified as missing:
+an inverse-covariance gluing correction, cubic generator trials for
+boundary capture, and branching return patches with shared interior
+vertices. All new computations use exact integer/rational acceptance
+on the stated coupling intervals. The full conformal-limit proposition
+and all-scale Binder floor remain open. No independent review of the
+explicitly inherited correlation inputs is claimed.
+
+### A full-matrix two-to-four cube contraction and a sharper critical enclosure
+
+[nonlinear-surface-gluing.md](../work/nonlinear-surface-gluing.md),
+NG1--NG33, uses the fixed-pair PSD theorem already adopted in SC
+Section 2.1, beyond the entrywise sign used in the previous SG note.
+For the same-law matrix
+`K_xy=-kappa_4(sigma_x,sigma_y,sigma_u,sigma_v)`, endpoint correlation
+`g=G_uv`, `C=G[:,{u,v}]` and `Q=[[1,g],[g,1]]`, it gives
+\[
+ K\succeq2gCQ^{-1}C^T,\qquad
+ R=K-2gCQ^{-1}C^T
+   =\frac{1-g^2}{2}(C^{+-}-C^{++})\succeq0.
+\]
+The two conditional covariances are the actual laws pinned at the
+same endpoints. Integrating the exact inverse-covariance equation
+retains this repeated-mark damping. For independent free children,
+the basic precision correction has diagonal coefficient
+`t^2/(1-t^2)` and edge coefficient `-t/(1-t^2)`. Reflection reduction
+changes the all-even loss from the old Gaussian `beta` to
+`t/(1+t)`, while keeping the full outer-to-inner matrix. Same-path
+lower bounds on return correlations reduce this loss further.
+
+[precision-gluing-execution.md](../work/precision-gluing-execution.md),
+PG1--PG28, executes a stronger two-child interface return bound using
+only a free eight-spin cube and rational matrices of order at most
+four. The new certificate proves
+\[
+ \boxed{c_4(t)\le\frac{31}{32}c_2(t)
+       \quad\text{for all }101/500\le t\le1/4,}
+ \qquad
+ c_n(t)=\frac{\operatorname{atanh}(t)^2}{n}
+                   \lambda_{\max}(\Gamma_n(t)).
+\]
+All sixteen parameter cells have strict positive feedback and Perron
+row slacks; the largest certified ratio is about `0.9664492`, below
+`31/32`. This is a genuine finite gluing contraction from the small
+child data. The earlier 64-spin calculation is not an acceptance
+input and was not rerun.
+
+At `t=1/4`, the old Gaussian feedback exceeds `1.082744`, whereas
+the basic nonlinear precision feedback is below `0.866197`. The
+loop correction and complete outer matrix bound the parent spectral
+radius by `3419/250`, and give `c_4<2231/10000` uniformly over the
+original conditional field class. The saved direct bound
+`1697/10000` remains stronger numerically; the new result explains
+a finite propagation step rather than improving that standalone
+number.
+
+The same return patch embeds in arbitrary two-cube tilings. At
+`t_0=2043/10000`, exact arithmetic gives full-face feedback
+`<1999/2000` and a volume-independent susceptibility bound `<4000`.
+The strict finite inequality persists above this test point, giving
+the improved unit enclosure
+\[
+             \boxed{2043/10000<\tanh\beta_c<1/4.}
+\]
+This deduction uses the stated inherited fixed-pair theorem and the
+original critical prescription; it is not a numerical estimate of
+the critical value or a claim of the best available enclosure.
+All earlier interval certificates continue to cover this smaller
+interval without recomputation.
+
+The coarse scalar gluing rule still cannot strictly contract at
+criticality: the strengthened tiling criterion forces
+`k(beta_c) lambda_max(Gamma_n^(3))>=1/2`. The full-matrix step above
+is consistent with this obstruction. Neither PG2 nor its constant
+has been proved for a new child size. Quantitative use of the pinned
+covariance remainder is a concrete next scale target.
+
+### A nonlinear capture trial crosses a threshold that all linear trials miss
+
+[nonlinear-capture-flow.md](../work/nonlinear-capture-flow.md),
+NF1--NF33, executes an explicit cubic polynomial generator trial
+on the original free `2 x 2 x 3` prism. The source is its first
+four-spin face, the update domain is its first two layers, and the
+last layer retains its actual exterior marginal. A fixed rational
+quadratic-in-t choice of cubic `U_t`, with `F=-L_D U_t`, gives
+\[
+ E(2SF-F^2)>(35/36+1/2000)\,E S^2,
+ \qquad q/s<491/18000<1/36
+\]
+throughout the full inherited interval. The new 4096-state sum
+produces a degree-40 polynomial with all 41 Bernstein coefficients
+strictly positive.
+
+At `t=1/4`, exact optimization over every deterministic linear
+single-site residual coefficient leaves fraction `0.029605804`,
+which is greater than `1/36`. The displayed cubic trial leaves
+`0.026968664`, while the actual predictable fraction is
+`0.026148542`. Thus the nonlinear enlargement has an executed
+strict gain in the same physical law. This finite prism is not the
+original infinite-state growing-collar capture premise or the
+earlier 32-spin merge geometry.
+
+The note also gives a source-specific heat-bath spectral flow,
+local Krylov moment certificates, and a Chebyshev error expressed
+in terms of low-frequency source spectral mass. For unit-rate
+single-site updates, any flow capturing a fixed fraction `1-rho`
+requires time at least `(1-rho) chi_R/2`. Unit-rate fixed-size block
+updates require at least `(1-rho) chi_R/(2 chi_ell^free)`. These
+necessary time bounds hold with arbitrarily large collars and with
+nonlinear evolution; they do not bound all possible nonlinear
+trials or disprove actual capture. A successful construction must
+pay growing time/depth, growing update blocks, or another explicit
+nonlinear approximation.
+
+### Shared interior vertices and the exact four-terminal response channel
+
+[four-terminal-response.md](../work/four-terminal-response.md),
+FT1--FT26, extends the CP/TT return comparison by source-free
+vertex splitting. Each selected patch receives private interior
+copies, with the sum of copied **physical edge couplings** at most
+the original coupling. Increasing ferromagnetic ties between copies
+to infinity identifies them and gives a lower original graph by
+CJN monotonicity. Thus edge-disjoint paths may cross at interior
+vertices, and fractionally overlapping paths are allowed when
+their edge budgets are paid. The reduced pair response still uses
+the same actual free complement and unchanged restricted source.
+
+For a full four-arm star, exact integration retains its signed
+four-spin channel. With terminal weight `W=1+zA+z^2B`, its defect
+gain in the actual complement is
+\[
+ \Delta\mathscr D=
+      \frac{zp+z^2q}{Z}
+         +3\frac{(zh+z^2k)^2}{Z^2}.
+\]
+Here q is a signed four-spin response, not boundary predictability;
+the note displays a physical case with `q=-24`. Its sign is paid
+jointly rather than discarded.
+
+A new original nine-spin planar-square calculation, retaining the
+complete eight-spin boundary cycle as the correlated complement,
+proves `I_four>6` and `I_four>2 I_best-three>0` on the entire
+coupling enclosure. The exact Bernstein certificates have degrees
+36 and 68. A six-arm cubic star split into two private tripods
+also gives the simple certificate `6J_triangle>=61206/260201`,
+exactly twice the previous single-patch simple certificate in that
+example. Its finite tie interpolation and identification limit are
+recorded exactly.
+
+The broader geometry does not remove TT's short-return ceiling for
+the determinant certificate. The original-current occurrence and
+scale-normalized amplitude of useful returns remain unpaid. The
+exact non-pair four-terminal formula is outside that particular
+determinant family, but no growing-source lower amplitude is proved.
+
+### New records and next targets
+
+Three new exact computation suites passed:
+
+- [Precision gluing](../work/precision-gluing-certificate.json):
+  256-state child data, sixteen whole-interval cells, the nonlinear
+  two-to-four contraction, and the strict subcritical test.
+- [Nonlinear capture](../work/nonlinear-capture-certificate.json):
+  the 4096-state cubic trial, its interval polynomial, and the exact
+  strict separation from the complete linear residual family.
+- [Four-terminal returns](../work/four-terminal-certificate.json):
+  signed four-terminal identities, correlated-complement interval
+  gains, vertex splitting, and the six-arm tie limit.
+
+The linked scripts run through `uv` with the standard library.
+No unchanged previous checker or large partition sum was rerun.
+Every analytic result retains its physical-law and inherited-input
+scope; no independent review is claimed.
+
+The next substantive tasks are to extend the full-matrix or pinned
+covariance gluing estimate to growing child sizes, construct a
+quantitative nonlinear capture hierarchy with its increasing cost
+paid, and obtain original-current response on weakly connected
+complement pairs or a growing joint four-terminal certificate.
+The all-scale Binder floor and every remaining component of the
+exact conformal-limit proposition remain open.
+
+## Previous results: executed surface spectra and three precise propagation limits
 
 The complete `ENTRY.md` was reread. This continuation executes the
 finite free-cube Perron target through 64 original spins, derives an
