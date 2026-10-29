@@ -6,6 +6,17 @@ The complete current `ENTRY.md` was reread. This note adds a finite,
 proof-carrying way to use physical moment intervals without fixing the
 unknown physical marginal. Only the new checker described below was run.
 
+**Sixth-batch continuation.**
+[source-aggregation-gate.md](source-aggregation-gate.md) gives a
+two-replica threshold-preserving gate for actual rectangular source
+merges, an exact interpolation cone, and new physical 16/32/64-spin
+certificates. [lee-yang-source-gates.md](lee-yang-source-gates.md)
+provides target-valid Newton rows and a one-copy characteristic-sign
+objective. These specialize or complement the cell compiler here;
+the earlier 13-cell checker was not rerun. The growing-source
+connected surplus or equivalent scale-uniform zero window remains
+unproved.
+
 ## 1. Result and scope
 
 There are two results.

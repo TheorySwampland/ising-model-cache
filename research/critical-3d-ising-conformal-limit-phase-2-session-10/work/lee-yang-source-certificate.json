@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "scope": "New finite polynomial identities and exact deductions from a frozen variance anchor only",
+  "adopted_report": {
+    "path": "physical-anchor-certificate.json",
+    "git_blob_sha": "649ebb3a7f4bf01d2a8a6c45b237f79b89a4f73d",
+    "partition_checker_rerun": false
+  },
+  "eight_spin_regression_deduction": {
+    "physical_variance_lower": "1024773983262882484447594312440801294213454431520550202645686700251590079676416232894049098340972135042403034169297722836192102408/59624807985975531537539780195707551567908394300756901400703111208117954813236710837051700103961029657375990364825189548186034801",
+    "required_variance_lower": "2148/125",
+    "strict_variance_margin": "22660353984868813313841194720341008814572982042951122000554656411393020719574233769085469313225176256751967517708205020410048452/7453100998246941442192472524463443945988549287594612675087888901014744351654588854631462512995128707171998795603148693523254350125",
+    "physical_binder_lower": "128096747907860310555949289055100161776681803940068775330710837531448759959552029111756137292621516880300379271162215354524012801/238499231943902126150159120782830206271633577203027605602812444832471819252946843348206800415844118629503961459300758192744139204",
+    "chosen_rational_binder_floor": "537/1000",
+    "strict_binder_margin": "5665088496217203328460298680085252203643245510737780500138664102848255179893558442271367328306294064187991879427051255102512113/59624807985975531537539780195707551567908394300756901400703111208117954813236710837051700103961029657375990364825189548186034801000",
+    "decimal_display_only": 0.5370950122723674,
+    "stronger_anchor_elimination": "See source-aggregation-gate.md; not claimed to be the best base bound here"
+  },
+  "source_N": 8,
+  "Q_k_coefficients_in_x_squared": [
+    [
+      "1"
+    ],
+    [
+      "0",
+      "1/2"
+    ],
+    [
+      "0",
+      "-1/6",
+      "1/24"
+    ],
+    [
+      "0",
+      "4/45",
+      "-1/36",
+      "1/720"
+    ],
+    [
+      "0",
+      "-2/35",
+      "7/360",
+      "-1/720",
+      "1/40320"
+    ]
+  ],
+  "pointwise_source_polynomial_identities": [
+    {
+      "absolute_source_value": 0,
+      "coefficients_in_sinh_squared": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "absolute_source_value": 2,
+      "coefficients_in_sinh_squared": [
+        "1",
+        "2",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "absolute_source_value": 4,
+      "coefficients_in_sinh_squared": [
+        "1",
+        "8",
+        "8",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "absolute_source_value": 6,
+      "coefficients_in_sinh_squared": [
+        "1",
+        "18",
+        "48",
+        "32",
+        "0"
+      ]
+    },
+    {
+      "absolute_source_value": 8,
+      "coefficients_in_sinh_squared": [
+        "1",
+        "32",
+        "160",
+        "256",
+        "128"
+      ]
+    }
+  ],
+  "four_root_newton_SOS": {
+    "identity": "4 sum a_i^2 - (sum a_i)^2 = sum_(i<j) (a_i-a_j)^2",
+    "quadratic_coefficients": [
+      {
+        "monomial": [
+          0,
+          0
+        ],
+        "coefficient": "3"
+      },
+      {
+        "monomial": [
+          0,
+          1
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "monomial": [
+          0,
+          2
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "monomial": [
+          0,
+          3
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "monomial": [
+          1,
+          1
+        ],
+        "coefficient": "3"
+      },
+      {
+        "monomial": [
+          1,
+          2
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "monomial": [
+          1,
+          3
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "monomial": [
+          2,
+          2
+        ],
+        "coefficient": "3"
+      },
+      {
+        "monomial": [
+          2,
+          3
+        ],
+        "coefficient": "-2"
+      },
+      {
+        "monomial": [
+          3,
+          3
+        ],
+        "coefficient": "3"
+      }
+    ]
+  },
+  "independent_dimer_sharpness": {
+    "dimers": 4,
+    "transmission": "1/3",
+    "variance": "32/3",
+    "deficit": "128/3",
+    "binder": "3/8",
+    "regression_floor": "1/3"
+  },
+  "one_copy_gate": {
+    "moment_coordinates": "E X^(2j) / U^j, 0<=j<=12; U is a certified physical variance upper bound",
+    "coefficients": [
+      "1",
+      "-3",
+      "3/2",
+      "-3/10",
+      "9/280",
+      "-3/1400",
+      "3/30800",
+      "-9/2802800",
+      "9/112112000",
+      "-3/1905904000",
+      "9/362121760000",
+      "-9/27883375520000",
+      "9/2565270547840000"
+    ],
+    "sign_to_be_certified": "sum_j coefficients[j] * moment_coordinates[j] <= 0",
+    "source_moment_degree": 24,
+    "replicas_needed_for_objective": 1,
+    "normalized_frequency_squared_upper": "6",
+    "consequent_binder_floor": "1/3",
+    "uniform_truncation_error_upper": "6561/25625600",
+    "error_margin_below_one_over_3000": "29713/384384000",
+    "original_model_sign_gate_executed": false
+  },
+  "analytic_inputs_not_checked": [
+    "Physical pinned-GHS regression inequality",
+    "PA critical interval and free-to-original variance comparison",
+    "Classical multivariate Lee-Yang theorem and finite-source Hurwitz specialization",
+    "Hadamard factorization and zero-cumulant formulas",
+    "Ising pairing bound and global cosine Taylor remainder",
+    "Any growing-source characteristic sign, scale induction, or conformal-limit claim"
+  ]
+}

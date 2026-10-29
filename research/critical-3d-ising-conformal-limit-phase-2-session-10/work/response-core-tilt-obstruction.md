@@ -6,6 +6,16 @@ complete unit `ENTRY.md` were reread. Other units are read-only.
 This note gives a constructive scope obstruction, not an independent
 audit or a claim about priority.
 
+**Sixth-batch continuation.**
+[original-core-mode-selection.md](original-core-mode-selection.md)
+returns to the unchanged physical core law. It gives a rank-sensitive
+information bound and an encoder-to-spectrum criterion, with a
+four-replica covariance-residual certificate under one common
+exterior record. The actual covariance norm and orientation-code
+costs are explicit. These results do not extend the original-law
+bounds to the arbitrary core tilts constructed below, or prove the
+missing strong weighted regularity above a half derivative.
+
 ## 1. What is established, and what remains a physical-law question
 
 The shell theorem SH7--SH18 holds after arbitrary nonlinear

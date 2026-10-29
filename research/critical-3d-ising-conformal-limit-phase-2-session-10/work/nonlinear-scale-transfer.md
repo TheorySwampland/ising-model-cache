@@ -6,6 +6,16 @@ The current complete unit `ENTRY.md` was read before this work.
 Other units were read only. This is an exploratory author derivation,
 not an independent review or a claim of literature priority.
 
+**Sixth-batch continuation.**
+[cyclic-interface-response.md](cyclic-interface-response.md) extends
+the exact edge ledger to arbitrary cyclic graphs and proves a
+positive two-bond join inequality. It also supplies a connected
+ladder obstruction to a count-independent many-bond extension and
+shows that the accumulated microscopic square gains are `o(B_R)`
+in the original diffuse-source normalization. The surviving
+zero-field interaction-response term is explicit, but its positive
+scale-uniform floor remains open. No previous checker was rerun.
+
 ## 1. What this adds
 
 The previous [six-neighbor-appell.md](six-neighbor-appell.md), SN54,

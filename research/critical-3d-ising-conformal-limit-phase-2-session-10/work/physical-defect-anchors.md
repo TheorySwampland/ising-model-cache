@@ -5,6 +5,18 @@ Fifth exploration batch, from
 The complete unit entry was reread. These are author derivations and a new
 finite certificate; no independent mathematical review is claimed.
 
+**Sixth-batch continuation.** The saved physical anchors below now
+support the stronger eight-spin bound `B>307/500`, by combining the
+defect anchor with the inherited pinned-GHS regression inequality.
+[source-aggregation-gate.md](source-aggregation-gate.md) gives the
+exact variance-elimination certificate and a new 56-site collar
+calculation proving `B>2/5` on a 16-spin rectangle, hence `B>1/10`
+on the full 64-spin cube. [lee-yang-source-gates.md](lee-yang-source-gates.md)
+adds physical Newton cuts and a fixed-degree one-copy sign gate.
+The present calculation was not rerun, and its original lower bound
+remains valid. None of these microscopic certificates is an
+all-scale propagation theorem.
+
 ## 1. Result and the remaining scale quantifier
 
 For the **prescribed infinite-volume critical free state**, let
