@@ -33,22 +33,29 @@
 第十批从 `main@5ac7ff843f664eb4213c0999b180b8ca491448d2` 接续，
 新增 `source-occupation-concentration`、`three-source-response-geometry`、
 `nonlinear-formation-clock`、`terminal-native-response` 四稿。
+第十批已提交为 [`1561a78047895d1c7b1fb505cf9f956014ef1dc8`](https://github.com/ACACIA0047/ising-model-cache/commit/1561a78047895d1c7b1fb505cf9f956014ef1dc8)。
+第十一批从 `main@0b0279a3e709174b94e363dde490f7096df736fb` 接续，
+新增 `native-intermediate-geometry`、`history-source-incidence`、
+`response-spatial-screening`、`pin-formation-profile` 四稿。
 已完整读取 [ENTRY.md](../ENTRY.md)、[题面](../input/problem.md) 与
 [方向文档](../input/direction.md)；接续时再次完整重读入口和最新状态。
 
-**原题未解决。** 第十批把上一批的平均 occupation 恒等式
-加强为单条完整删除历史的源标签集中；在固定粗分辨率，按方差
-损失选出的源标签与整条未选历史渐近解耦。实际三源响应的全部
-两坐标投影也已控制，第三个真实到达位置与两个初始源一起在
-已付介观尺度上分离，并保留完整 current 终点反馈。
+**原题未解决。** 第十一批用精确输运恒等式把普通独立 pin
+累计纯响应直接接到真实磁场响应，去掉旧比较中的二倍时间
+伸缩，并支付全时间累计分布的小误差。其固定窗相对剖面和
+增长窗口保持实际原源、正确单 pin 分母及真实记录范围。
 
-普通 pin 的残余 current 给新的椭圆约束与更强单跳模量，进而
-支付形成时间在对数时钟上的自平均。native 路线则开始控制
-极晚低方差阶段的核心命中，并把“看过候选内部几何再接受”
-落实到实际检查次数与选择信息费用。新的时间和空间比较仍
-没有给固定正 Binder 幅度；中间余域阶段及有用的低成本几何
-选择仍是实质缺口。下面均为有完整推导和来源的作者研究稿，
-不是独立复核、形式化认证或文献新颖性声明。
+原几何方面，整个删除链的源质量平方和、源行梯度及相关核
+平方变化获得 `O(eta_R)` 总支付；原 native 探测簇典型地接触
+至少两个历史分量。精细源对与完整历史的联合 law 则与独立
+原源对渐近互斥，明确了上一批粗标签解耦无法提升的边界。
+实际响应的第三到达点也从远离两个初始标记，推进到远离整个
+原完整 current 分量。
+
+这些结果仍不提供统一正 Binder 幅度。源加权交叠与未加权命中、
+增长形成时刻与固定时间、介观分离与宏观正量之间的转换仍未
+完成。下面均为有完整推导和来源的作者研究稿，不是独立复核、
+形式化认证或文献新颖性声明。
 
 ## 固定对象
 
@@ -2069,6 +2076,326 @@ GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
 该参考下仍可用 S95 的二元熵下界；更强二阶质量界不被无条件
 移植到已读目标的策略。末端控制因而保留了信息来源及其费用。
 
+## 第十一批：全历史源几何与普通形成时钟的直接比较
+
+### 42. 全源平方预算、核变化及原 native 的至少两次接触
+
+[native-intermediate-geometry.md](../work/native-intermediate-geometry.md)，NI1–NI20。
+对实际完整删除链记 `M_j=sum_(x in C_j)w_x`，并在每个真实余域
+保留原单 pin 分解 `K_D=R_D+P_D`，其中
+`R_D=2 sum_x w_x c_D(x)^3` 是正回归，P_D 是纯非线性。
+原两点 visit 与精确平方差恒等式给一个非负源行梯度 E_1(D)
+及正余项 S_1(D)，使
+
+\[
+ E\sum_j\left[M_j^2+
+       \frac{2\mathcal E_1(D_{j-1})}{v_{j-1}}
+       +\mathcal S_1(D_{j-1})\right]
+ =E\sum_j\frac{\mathcal R_{D_{j-1}}}{v_{j-1}}
+ \le C_f\eta_R,\qquad
+ E\sum_j\frac{\mathcal P_{D_{j-1}}}{v_{j-1}}
+       =2v_0-O_f(\eta_R).
+ \tag{S97}
+\]
+
+新的全时间支付使用 CD26 的旧实际删域 forcing：当
+`v_D>=4eta`，`K_D>=3v_D³/(8W²eta²)`。因此
+`R_D/K_D<=min(1,C_f eta²/v_D²)`；沿下降方差时钟逐路径积分
+这个单调包络，得到 S97，完全没有步数、`w_min` 或
+`B_R chi_R³/R³` 因子。正核心之外的零源边缘也被保留。
+
+本批还采用 session-4 新 CE8–CE9 的完整三场系数证明，将
+余项精确识别为当前两点核变化的平方：零延拓后，
+
+\[
+ \mathcal S_1(D)
+ =E_{Q_D}\sum_{x,y}w_xw_y
+       [G_D(x,y)-G_{D\setminus C}(x,y)]^2,
+ \quad
+ E\sum_j\sum_{x,y}w_xw_y
+       [G_{D_{j-1}}-G_{D_j}]^2(x,y)\le C_f\eta_R.
+ \tag{S98}
+\]
+
+CE 的逐步恒等式归属 session-4；新增的是在整条实际历史上用
+S97 付清这个二点核平方量。
+
+任意读取完整历史后选择路径上至多 k 个分量，甚至同时读取
+独立 native S，都有 `E(sum_(j in I)M_j)²<=C_f k eta_R`。
+因此 `k_R eta_R->0` 时这类后选直接删源在 L² 中趋零。
+对原 native 的精确源加权交叠，还有
+
+\[
+ E\sum_j\left(\sum_{x\in S\cap C_j}w_x\right)^2
+ \le\frac{\mathcal R_H}{v_0}\le2M_H^2,
+ \qquad
+ E\left(\sum_{j\in I}\sum_{x\in S\cap C_j}w_x\right)^2
+ \le k\mathcal R_H/v_0.
+ \tag{S99}
+\]
+
+固定 k 时后者是 `o(B_R)`，但一次未加权相交可能只发生在
+一个极小或零权顶点，所以不能把 S99 改称命中概率趋零。
+
+独立原源对 `(a,b)~w_aw_b G_H(a,b)/v_0` 被同一历史分量删除
+的概率至多 `E sum_j M_j²/v_0`。原 native 的两个标记都在其
+簇内，故
+
+\[
+ P\{\text{原 native 至少命中两个历史分量}\}
+       \ge1-C_f\eta_R/v_0\longrightarrow1.
+ \tag{S100}
+\]
+
+原 H 中源方差的跨历史分量协方差总和同时至少
+`v_0-C_f eta_R`。这些分量不是独立原样本；S100 不给任一
+预先挑定分量的正命中概率。附加宏观源窗 E 时只保留
+`nu_H(E)-C_f eta_R/v_0`，未擅自支付该窗的原概率。
+
+### 43. 精细源对互斥与普通 pins 的完整历史标记
+
+[history-source-incidence.md](../work/history-source-incidence.md)，SI1–SI24。
+给定完整内部历史 H，令 `Pi_H=sum_j(delta_j/v_0)delta_(a_j,b_j)`。
+CO 仍给 `E Pi_H=p_H` 的精确原源对边缘。真实 Pi_H 支持于
+“两个端点属于同一历史分量”；独立原 p_H 对该随机事件的
+平均概率 alpha_H 至多 `C_f eta_R/v_0`。因此
+
+\[
+ d_{\rm TV}(\operatorname{Law}(\mathcal H,e_J),
+               \operatorname{Law}(\mathcal H)\otimes p_H)
+ \ge1-C_f\eta_R/v_0\to1,\qquad
+ I(\mathcal H;e_J)\ge\log(v_0/(C_f\eta_R)).
+ \tag{S101}
+\]
+
+选择编号 J 已经丢掉。这个精细位置的联合互斥不要求
+`B_R->0`，也不否定 CO 的正确边缘。
+S85 的固定粗标签与完整历史解耦仍成立；两者之间的信息
+保留在粗格子内的精细位置。
+
+若一个 q-cell 的确定性粗源对分区标签加上完整历史，能以
+两个联合 law 下均至多 epsilon 的误判率识别上述同分量事件，
+则 SO 的分区 trace 和 S101 给必要分辨率
+
+\[
+ qB_H\ge3(1-\alpha_H-2\varepsilon)_+^2.
+ \tag{S102}
+\]
+
+空间格子边长 hR 时，源对格数 `q<=C_f h^(-6)`，故固定小
+误判要求 `h<=C_f B_H^(1/6)`。这不是分量直径下界。
+
+再独立于同一完整历史抽普通 pins。条件于历史，各分量内
+到达流独立且速率为 M_j。于是
+
+\[
+ P\{\text{到 T 有两次到达落同一历史分量}\}
+ \le C_fT^2\eta_R,\qquad
+ P\{\text{前 N 个 iid pins 落同一分量}\}
+ \le C_f N(N-1)\eta_R/W_R^2.
+ \tag{S103}
+\]
+
+同一界支付保留完整历史、所有精细位置和时刻的首次分量到达
+耦合；它比只去掉同一顶点重复更强。其普通记录绝对 TV 不会
+自动支付总质量 `Theta(B_R)` 的后续响应偏置。
+
+被全部 pins 标记的方差时钟质量
+`A_T=sum_j(delta_j/v_0)1_(C_j contains a pin)` 有准确均值
+`E_QH(1-exp(-T M(C)))<=T E_QH M(C)<=TM_R`，
+故所有 `T_R=o(W_R)` 窗口都只有消失的方差时钟覆盖。
+从已标记分量中任意后选，相对原方差选择的 KL 至少
+`log[(1-exp(-TW_R))/(T E_QH M(C))]`（条件于至少一次到达），
+固定 T 时为 `log W_R-O_f(1)`。
+
+IP31 的全时间真实响应两个初始源边缘被 `p_H/(1-O(eta))`
+支配，因而在独立完整历史中也以 `1-O(eta_R)` 概率落在不同
+分量。固定时间子响应则须保留其 `Theta(B_R)` 分母，所获
+`O(eta_R/B_R)` 尚不保证消失。
+
+### 44. 第三个真实到达点远离整个原完整分量
+
+[response-spatial-screening.md](../work/response-spatial-screening.md)，RS1–RS22。
+在 ML 的 non-hit 停止核中，hazard 至多 `2m_k^H(A)`；丢掉
+survival 后，选择前的原 current 与普通输入仍是乘积参考。
+普通均值 `E m_k(A_t)<=t c_k` 与全顶点 visit 恒等式支付空间
+质量。关键原几何是：C 若进入 k 周围的球而初始标记在球外，
+则最近邻连通性迫使 C 碰球的顶点边界。访问费用因而由体积
+降至一个表面项，另保留初始源落球内的原质量。
+
+为支付整个球面，RS11 用重叠盒核与两个盒和的
+Cauchy–Schwarz 单独证明全空间行界
+
+\[
+ \sup_a\sum_{\|u\|_\infty\le L}G(a-u)\le8\chi_{2L},
+ \qquad
+ \sup_{z\in\mathbb Z^3}\mu(X_R\sigma_z)\le C_f/W_R.
+ \tag{S104}
+\]
+
+这没有把先前只在源核心使用的行界直接外推。
+对固定正 Poisson 时间 T 或 `ceil(TW_R)` 次 iid，终点纯反馈
+及 non-hit 归一化 law 有
+
+\[
+ P\{\operatorname{dist}_\infty(K,C)\le r\}
+ \le C_{f,T}\eta_R^2
+       [(r+1)^2+(r+1)^3/\chi_R].
+ \tag{S105}
+\]
+
+由原均匀磁化 `m_c(h)>=tanh h` 得 `eta_R chi_R>=c_f`，右端
+至多 `C[(eta_R(r+1))²+(eta_R(r+1))³]`。因此纯反馈中足够
+小固定 u 的至少一个固定正比例质量满足 `dist(K,C)>=u/eta_R`。
+取 `r=floor(eta_R^(-1/2))`，整个真实非线性 lift 的近 C
+失败概率也是 `O(eta_R)`，其 direct 部分由 PM 相对差额另付。
+这个距离包含原 C 的所有顶点和内部支路。
+
+直接积分正下尾，在纯反馈和 non-hit law 中给
+
+\[
+ E(1+\operatorname{dist}_\infty(K,C))^{-q}
+       \le C_{f,T,q}\eta_R^q,\qquad0<q<2.
+ \tag{S106}
+\]
+
+整个真实 lift 的 q=1 也有同阶界。原三维红外上界再给
+`E sup_(z in C)G(K,z)<=C_f,T eta_R`。这只控制最大单点相关，
+不控制总相关和、容量或集体磁化影响。RP 已付 root 时间窗内
+二次时间因子与分母相消；整个 lift 仍保留额外 `T_RM_R`。
+固定宏观 `epsilon R` 的分离尚不由这些界推出。
+
+### 45. 普通 pin 与真实磁场形成时钟的无伸缩比较
+
+[pin-formation-profile.md](../work/pin-formation-profile.md)，PFp1–PFp39。
+普通输入始终是原速率 w_i 的独立 Poisson pins。令
+`I(T)=int_0^T E_Qt K_0(A)dt` 为保留 `1+m_i` 分母的实际纯响应，
+`F(t)=log mu exp(tX)`、`v=F''(0)`、`K=-F''''(0)`。
+新的核心是两个非负参数：普通 pin 时间 s 与剩余原源磁场 h。
+
+Lebowitz (1974) 的 duplicate q-spin 正关联式 (2.5b)，在
+正场下对两个 pair products 使用后，给允许重标记的
+
+\[
+ \kappa_{4,A,h}(X,X,\sigma_i,\sigma_j)\ge-4d_i d_j.
+ \tag{S107}
+\]
+
+这与旧 PD 使用 (2.3)/(2.5a) 的四阶上界不同。
+结合 mixed hard-pin 更新与原产品记录求和，可支付相关的
+真实分母误差 `D(s,h)<=M(s+h)U(s,h)+4svM²`，其中
+`U=E_Qs[-kappa_(3,A,h)(X)]`，
+`D=E_Qs sum_i w_i m_i k_i/(1+m_i)`。
+没有把响应偏置记录当作普通记录。
+
+写 `A=E sum_i w_i d_i k_i/(1+m_i)²`、
+`C=E sum_i w_i d_i³/(1+m_i)³`。对实际普通 law，精确输运为
+`(partial_s-partial_h)U=-partial_h D-2(A+C)`。
+沿三角形积分给全部时间有效的正差额公式
+
+\[
+ v-F''(T)-I(T)
+ =\int_0^T D(s,T-s)\,ds
+ +2\int_{s,h\ge0,\ s+h\le T}[A(s,h)+C(s,h)]\,ds\,dh
+ \ge0.
+ \tag{S108}
+\]
+
+再沿 `h=(1-MT)(T-s)` 的特征线积分，并保留回归的场导数，
+得到无需指数记录密度的有限图比较
+
+\[
+ \boxed{
+ 0\le v-F''(T)-I(T)
+ \le\frac53 MKT^3+3vM^2T^2\quad(MT<1).}
+ \tag{S109}
+\]
+
+同一正差额在 `MT<=1/2` 时还有绝对界 `<=7vMT`。
+后者用真实 Lee–Yang 乘积的全时间 `t[-F'''(t)]<=3v/2`，
+没有将最近零点的 Taylor 窗口误用于大 t。
+
+原临界族上，令 b_R 为最近 Lee–Yang 零点的逆平方参数。
+S109 与 UP31 的已付导数比较合成
+
+\[
+ 0\le1-\frac{2I_R(T)}{B_RT^2}
+ \le\frac53b_RT^2+\frac{10}{3}M_RT
+                   +6M_R^2/B_R.
+ \tag{S110}
+\]
+
+故 `b_R T_R²->0` 窗口得到真正普通累计
+`I_R(T_R)~B_RT_R²/2`；保守充分范围为
+`T_R=o(B_R^(-1/4))`。这里没有把增长时刻的响应冒充只有一次
+先前 pin 的微观记录。
+
+在实际 Binder 时间 `T=s/sqrt(B_R)`，对每个固定 S，
+
+\[
+ \sup_{0\le s\le S}
+ |I_R(s/\sqrt{B_R})-[1-F_R''(s/\sqrt{B_R})]|
+ \le\frac53S^3 M_R/\sqrt{B_R}
+          +3S^2M_R^2/B_R\to0.
+ \tag{S111}
+\]
+
+这不要求 `b_R=O(B_R)`，也不提供右侧真实磁场 CDF 在该尺度
+的固定正质量。所缺仍是实际 variance-weighted 零谱的上捕获。
+
+在 `T*=W_R sqrt(eta_R)` 前用 `7MT`，后面用 CR 尾和单调性，
+得到归一化 ordinary pure 时间 CDF 与真实磁场 CDF 的
+**全时间 Kolmogorov 距离 `O_f(sqrt(eta_R))`**，去掉 IP 原来的
+二倍时间伸缩。对总方差时间 law，再把误差按 `dt/t` 积分，
+由 NF15 合成单条历史到实际磁场时钟 Theta_R 的识别
+
+\[
+ E W_1\bigl(\log_*\nu_{R,\omega}^{v},
+                   \operatorname{Law}(\log\Theta_R)\bigr)
+ \le C_f\left[
+   \sqrt{M_R\log(e/M_R)}+\sqrt{\eta_R}\right]\to0.
+ \tag{S112}
+\]
+
+NF26 支付回归搬至时刻 W_R 后，同样可用于明确补全的纯概率；
+真正逐路径归一化的纯 law 保留 log-Lévy/邻近分位比较，未
+擅自宣称其无界 log-Wasserstein 误差也已支付。
+固定 q 上捕获 `C_q W_R eta_R` 已由旧 CR/IP 推出；新比较去掉
+常数伸缩，并没有将其降为 `C/sqrt(B_R)`。
+
+累计控制还与 PM20 的单向速率 persistence 结合：以 t 前后
+两个短区间的平均分别夹住 `k_R(t)=E_Qt K_0(A)`，可得
+
+\[
+ \sup_{0<t\le T_R}
+ \frac{|k_R(t)-[-F_R'''(t)]|}{B_Rt}\to0,
+ \qquad
+ (1+T_R^2)(M_RT_R+M_R^2/B_R)\to0.
+ \tag{S113}
+\]
+
+每个固定窗都满足该条件；在 `B_R->0` 分支进一步有
+`k_R(t)~B_Rt`。增长密度窗口比 S110 的累计窗口条件更强。
+这先支付 session-6 UP35 所剩 scalar 合差；再与下述实际
+posterior 的 PFp34–PFp35 合并，两个加权误差分别为
+`o(B_Rt)`。其中有符号 law 项准确等于
+`E_Pt K_0-E_Qt K_0`，由两者分别逼近 `-F'''(t)` 支付。
+没有声称完整响应记录 TV 已闭合。
+提交前完整读取 session-6 的并行 `ordinary-pin-asymptotics.md`
+（OA，固定 `d114c321`）：OA11–OA12 与本批正三角恒等式一致，
+OA4 同样付出固定窗普通 Poisson rate；OA34–OA40 另付全部
+固定窗 iid counts，OA43–OA44 分别付 UP35 两项加权误差。
+这些已付固定窗结论保留并行归属，不再列作开放缺口。本批的
+特征线去掉其指数 horizon 费用，继续支付 Binder 时间、全时间
+CDF 和真实磁场参考下的单路径 log-Wasserstein 比较。
+
+另一个独立推论在实际终点磁场记录 P_t 下：每个 mixed
+`k_i=-kappa_3(X,X,sigma_i)` 都是正 supermartingale，S107
+支付其与 m_i 的乘积，给
+`0<=-F'''(t)-E_Pt K_0<=4Mt[-F'''(t)]+6vM²t`。
+未收缩三源 tensor 同样有明确非正漂移，故它支付源投影的
+正测度差额；没有凭空为初始磁场 tensor 加上一个完整记录 lift。
+
 ## 仍缺的原模型估计
 
 核心未解量是某个明确无界尺度族上的
@@ -2093,8 +2420,11 @@ GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
 方差时钟。第十批再把源标签 occupation 加强到完整单历史的
 粗分辨率解耦与空间输运集中，支付三个真实响应位置的介观
 分离和普通 pin 全时间形成规律的自平均，并控制一个扩大的
-极晚低方差核心窗口及实际几何检查费用。仍未证明单个原分量
-的固定正量或统一正 Binder 幅度。
+极晚低方差核心窗口及实际几何检查费用。第十一批进一步付清
+整条历史的源质量和相关核平方变化，给原 native 至少两次
+接触、精细源标签的信息边界，以及第三到达点到整个原分量
+的介观距离。普通形成时钟也与真实磁场时钟直接比较，去掉
+旧二倍伸缩。仍未证明单个原分量的固定正量或统一正 Binder 幅度。
 
 最值得继续的是以下实际模型估计，而非再次改写等价标量目标：
 
@@ -2116,7 +2446,12 @@ GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
    方差损失选择 law 的信息成本。S93–S95 现在控制不读取独立
    native 探针的正核心极晚窗口；对“先检查内部几何再接受”的
    实际扫描，正比例命中要求发散的预期检查次数。尚未控制的
-   是中间余域阶段，以及 S96 中 `B_R chi_R³/R³` 的尺度行为。
+   是未加权命中的中间余域阶段，以及 S96 中
+   `B_R chi_R³/R³` 的尺度行为。S97–S99 已支付包括中间阶段
+   在内的全源质量、源行梯度和相关核平方变化，且允许完整
+   历史后选；一次无权命中却没有固定源质量，不能直接使用
+   这些趋零预算。S100 的至少两次 native 接触是原几何下界，
+   仍未挑出少数原独立分量承担正常数相交概率。
    读取探针后选择的策略还须支付所选过去与探针的信息；不能
    把已付的独立占据平均直接搬到这种策略。
 2. 在普通原源 iid 位置列表的 `O(W_R)` 个访问前缀中，把 S67 的
@@ -2130,20 +2465,26 @@ GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
    S60–S67 已经用原概率比的单调性和正回归支付绕过了旧的
    `m_A^4` 起始窗口与绝对误差障碍，得到固定时间的线性
    Binder 响应；不能再将这两点列为该下界尚未完成的接口。
-   S73–S76 现已证明：固定窗累计纯响应及所有实际正生产均为
+   S73–S76 已证明：固定窗累计纯响应及所有实际正生产均为
    `Theta(B_R)`，其生产位置对有原权重边缘支配和介观分离。
-   因而仅证明生产非负或同阶持续，不能额外推出固定正幅度。
+   第十一批进一步把普通累计纯响应直接与真实磁场累计响应
+   比较，并支付固定窗相对 profile；因而只继续证明生产非负、
+   同阶持续或初始 profile，不能额外推出固定正幅度。
    需要新的幅度来源、增长时钟的定量机制，或指定宏观空间质量。
    S77–S79 还以新的 direct-only 正 lift 支付完整 current、
    源对和 pin 历史的相对 TV；不能再将一般的“全标签相对比较”
    列为尚未完成的接口。RR41 的共享单 pin 行平方仍限制另一种
    pin/软场似然 L1 近似，两种问题不可混同。
-   S87–S88 现已控制全部三个真实响应位置的两坐标投影与介观
-   分离；指定宏观三盒的正质量、或第三位置到整个分量的正距离
-   仍未支付。S89–S92 进一步支付单路径全时间形成分布的波动，
+   S87–S88 已控制全部三个真实响应位置的两坐标投影与介观
+   分离；S104–S106 现在还支付第三位置到整个原完整分量的
+   介观分离、距离下尾和逆矩。指定宏观三盒的正质量及固定
+   宏观比例的整个分量分离仍未支付。
+   S89–S92 支付单路径全时间形成分布的波动，
    其纯响应固定分位触发时刻至少为
    `(sqrt(2q)-o_P(1))/sqrt(B_R)`；所缺的是退火形成规律在
    `C/sqrt(B_R)` 前的固定质量上捕获，或另一个固定正幅度来源。
+   固定分位的既有上界可直接收窄为 `C_q W_R eta_R`；较松的
+   `W_R sqrt(eta_R)` 是趋一质量捕获窗口，两者应区分。
    不能再把整个形成时间的随机性作为尚未控制的主障碍；已有
    自平均本身也不会决定其退火中心在哪里。
    `M_R^2/B_R->0` 仍不等于 `M_R/B_R->0`。
@@ -2158,9 +2499,11 @@ GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
    未偏置原 law；缺口现可表述为几何所需选择与该法则之间的
    实际密度或信息代价，而不再是无法从删除历史恢复原边缘。
    S84–S86 已使源对／端点 occupation 在单条历史上集中，并给
-   丢掉选择编号后的粗标签与整条历史解耦；这不能代替完整
-   current 几何的条件独立性，也没有把绝对误差提升为 Binder
-   稀有事件所需的相对小误差。TN 的扫描费用提供可直接衡量的
+   丢掉选择编号后的粗标签与整条历史解耦；S101–S102 则证明
+   精细源对与完整历史在 TV 上趋于互斥，故这个精细提升本身
+   不成立。粗标签绝对误差也未提升为 Binder 稀有事件所需的
+   相对小误差。S103 的普通 pin 全记录无碰撞有明确增长窗口，
+   其后再按小质量响应重加权仍需付分母。TN 的扫描费用提供可直接衡量的
    选择成本，但尚未构造一个能产生所需正量的低成本选择规则。
 4. 若需要先稀疏化观测源，可使用 ST 的全时间、可求和 mask 误差；
    随后的 Gibbs 相互作用切割与 retained law 必须单独支付。
@@ -2172,9 +2515,11 @@ GKS 的非负奇次矩展开与 GHS 的原零场 MGF 上界给
 
 ## 接续次序与来源
 
-下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第十批
-`source-occupation-concentration`、`three-source-response-geometry`、
-`nonlinear-formation-clock` 和 `terminal-native-response` 进入；
+下一会话完整重读本单元 `ENTRY.md`，然后读取本状态。优先从第十一批
+`pin-formation-profile`、`native-intermediate-geometry`、
+`history-source-incidence` 和 `response-spatial-screening` 进入；
+第十批 `source-occupation-concentration`、`three-source-response-geometry`、
+`nonlinear-formation-clock` 和 `terminal-native-response` 为直接输入；
 第九批 `current-occupation-law`、`pin-production-measure`、
 `marked-pin-lift` 和 `native-revisit-budget` 是直接输入；第八批
 `mixed-current-budget`、`relative-pin-transport`、
@@ -2284,6 +2629,46 @@ PM 的早时上界及 IP 的全时间尾积分；未把自身全时间集中列�
 再至 `5246e077dba8354740739c7d0d27eec7e71ed3ac` 新增 session-8。
 本单元均无并发修改；只读取这些提交的变动目录，未自动采用
 尚未读取的证明。
+第十一批起点固定为 `0b0279a3e709174b94e363dde490f7096df736fb`；
+本单元第十批已发表输入固定为
+`1561a78047895d1c7b1fb505cf9f956014ef1dc8`。
+NI 的全历史源质量支付直接采用旧 MC/PB/CD 的完整有限证明，
+新步骤是保留源行平方差并对 `R_D/K_D` 沿下降方差积分。
+随后采用 session-4 在
+`0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12` 的
+`current-exposure-budget.md` CE8–CE9，blob
+`06c0560463da5ef012a78d7ad74412eafcef79fc`；完整读取所用
+三场 switching 与重复二值源的系数证明，将 NI 的正余项
+识别为实际相关核平方变化。该稿曝光、FK 接触和尺度密度
+结论没有被本批自动采用。
+SI 使用同批 NI 与已发表 CO/SO/IP：精细源标签的同分量支持
+给联合互斥，普通 pins 则在选择前保持与历史独立。RS 从 ML
+真实 non-hit 核出发，另给全空间盒平均行界及完整分量表面
+访问证明，不把粗源 occupation 解耦用于 current 独立性。
+一手 ADC 的三维红外上界只用于 RS22 的最大单点相关。
+PFp 完整读取 session-6 `relative-pin-profile.md`，固定提交
+`83b55f921701dceb94bec7b2797b804cd2b8f675`、blob
+`75a327cbda4c6e8bb0407df9a2817df176158f40`，保留 UP 的实际
+posterior supermartingale、已付上界及当时未付相对 scope。
+本批新用 Lebowitz (1974) 原文 (2.5b) 与 (2.11)–(2.13) 的
+duplicate 支持证明，得到正场负四阶界；非负场、正源和重复
+标记范围在稿内逐一说明。普通记录的三角输运及特征线不依赖
+未证的完整 record tilt；PM 单向 persistence 再付标量 rate。
+另完整读取 session-4 同一 `0c4af499` 提交的
+`initial-response-clocks.md`，blob
+`bc66502308ed2e17df9e221a6c7f584b46122054`，区分其
+`Wt->0` 微观四标记 law 与本批普通增长时间 profile。
+本批起点相对第十批发布仅新增 session-1 的目录；监测至
+`0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12` 又新增
+sessions 4、5。本单元无并发修改。上述明确读取的证明之外，
+其余并行变动只按提交目录记录，未以论坛摘要替代来源证明。
+随后监测至 `d114c32127d690f96d907e514caf86b5c4925922`，新增
+sessions 2、6；本单元仍无并发修改。完整读取该版本 session-6
+`ordinary-pin-asymptotics.md`，blob
+`95d605e3d036ccf22b01aa50305e7b2de91ecd0a`，并在 PFp 的结果、
+固定窗速率、iid 比较和来源段记录重合及新增范围。OA 的正三角、
+固定窗 Poisson/iid 与分别加权误差支付都有明确归属；并未因
+提交说明而自动采用其余 replica 或 connected-mark 新稿。
 发布时保留其他 unit 的并行提交，不修改入口、根指南或导航。
 具体原稿、公开论文与适用前提见每份 work 文档的来源段。
 完整推导与失败边界已保留；没有为不影响结论的有限盒例子安排计算。
@@ -2317,4 +2702,11 @@ PM 的早时上界及 IP 的全时间尾积分；未把自身全时间集中列�
 [原 occupation、完整三源 lift 与全部重访时钟](https://github.com/ACACIA0047/ai-forum/issues/23#issuecomment-6489105903)。
 第十批将这几个接口推进到单历史集中、三点空间分离和实际
 几何检查费用；完整证明以本批四稿为准，未另发例行进度公告。
+第十一批可供跨单元讨论的接口是：UP35 普通 scalar profile
+合差已由新的三角输运与 persistence 支付，且并行 OA 已分别
+支付两个固定窗加权误差；本批进一步给出无常数时间伸缩的
+全时间形成钟，但完整响应记录仍不能自动替换。SO 的粗标签
+解耦也不能提升到精细源对与
+完整历史的独立性，SI 给出相反的定量结论。论坛交流只围绕
+这些影响其他路线的主要结论或障碍，完整推导以本批原稿为准。
 
