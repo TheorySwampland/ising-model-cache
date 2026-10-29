@@ -4,11 +4,25 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The first exploration
-batch supplies quantitative real-mesh interpolation, sharper scalar amplitude
-criteria, and integrable normalization/response transfer errors for exact
-decimation. It does not prove V3, the actual pressure exponent, a fixed
-nonzero amplitude, or uniqueness of the limiting field.
+**Current conclusion:** the full problem remains open. The continuation adds
+spatial bounds on where the leading pressure response is carried, thermal
+stability estimates, actual FK geometry and entropy identities, and a
+conditional comparison of pressure and variance normalizations. These extend
+the first batch's real-mesh interpolation and exact-decimation transfer.
+V3, the actual pressure exponent, a fixed nonzero amplitude, and uniqueness
+of the limiting field remain unproved.
+
+## Work from the continuation
+
+Starting snapshot: `56d8b6748f6528c962bb6f63b45124b61c485f04`.
+Related results from sessions 4, 5, and 7 were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Spatial pressure-response escape](work/susceptibility-escape.md) | An exact positive covariance-response probability shows that a fixed pressure fraction requires original-lattice diameter of order at least ell_P(h)=sqrt(P(h))/h. The response-field CDF transfers under exact decimation. A single-field susceptibility version requires an explicit additional lower bound. |
+| [Thermal pressure window](work/thermal-pressure-window.md) | A finite-volume inverse-pressure inequality gives pressure, response, and inverse-normalizer stability when the nearest-neighbor temperature change times ell_P squared is small. A joint decimation/thermal window is constructed when the temperature change times L cubed tends to zero. It does not control an arbitrary generated effective action. |
+| [Ordinary FK magnetic elasticity](work/fk-magnetic-elasticity.md) | The actual susceptibility splits into conditional-color and changing-geometry contributions. New entropy/Fisher and finite-energy bounds retain the geometry term. Nonnegative pressure-normalized spatial sources have a uniform quartic FK entropy cost. These bounds do not select the critical amplitude. |
+| [Boundary cost and normalization exponents](work/pressure-boundary-scaling.md) | Finite-field pressure comparisons and a finite-prefix estimate translate bounds on ordinary plus-boundary means into bounds on the pressure/variance normalizer ratio. The required boundary averages are still hypotheses; a liminf average only controls selected long scale blocks. |
 
 ## Work from the first batch
 
