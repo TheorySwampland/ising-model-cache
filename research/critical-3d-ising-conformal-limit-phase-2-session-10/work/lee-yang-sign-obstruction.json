@@ -1,0 +1,343 @@
+{
+  "status": "PASS",
+  "scope": "Four marked spins on a homogeneous finite free path; not the original critical cubic state",
+  "edge_transmission": {
+    "numerator": "1",
+    "denominator": "5"
+  },
+  "middle_path_length": 20,
+  "middle_transmission_interval": [
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1",
+      "denominator": "95367431640625"
+    }
+  ],
+  "total_path_vertices_at_tau_max": 23,
+  "binder_strictly_above": {
+    "numerator": "2",
+    "denominator": "3"
+  },
+  "binder_at_tau_max": {
+    "numerator": "454747350886475563049316406331",
+    "denominator": "682121026329704761505126953152"
+  },
+  "binder_at_tau_max_decimal": 0.6666666666666751,
+  "minimum_characteristic_value_at_tau_max": {
+    "numerator": "-238418579101567",
+    "denominator": "113686837721617221832275390625"
+  },
+  "minimum_characteristic_value_decimal": -2.0971520000000176e-15,
+  "degree_24_cosine_upper_polynomial": {
+    "strictly_positive_for_all_s_nonnegative_and_tau_in_interval": true,
+    "method": "Exact Sturm root count at the two tau endpoints, then affine interpolation",
+    "endpoint_certificates": [
+      {
+        "tau": {
+          "numerator": "0",
+          "denominator": "1"
+        },
+        "certificate": {
+          "degrees": [
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "signs_at_zero_plus": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "signs_at_positive_infinity": [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          "variations_at_zero_plus": 6,
+          "variations_at_positive_infinity": 6,
+          "positive_real_roots": 0,
+          "primitive_sturm_chain_sha256": "54cc639160ec34a3d2247ea040de3754144760fdae182405820207f316a37dda"
+        },
+        "coefficients_ascending": [
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "-12",
+            "denominator": "5"
+          },
+          {
+            "numerator": "56",
+            "denominator": "25"
+          },
+          {
+            "numerator": "-16",
+            "denominator": "15"
+          },
+          {
+            "numerator": "776",
+            "denominator": "2625"
+          },
+          {
+            "numerator": "-176",
+            "denominator": "3375"
+          },
+          {
+            "numerator": "24592",
+            "denominator": "3898125"
+          },
+          {
+            "numerator": "-39328",
+            "denominator": "70945875"
+          },
+          {
+            "numerator": "28088",
+            "denominator": "760134375"
+          },
+          {
+            "numerator": "-314576",
+            "denominator": "162820783125"
+          },
+          {
+            "numerator": "571952",
+            "denominator": "7030897453125"
+          },
+          {
+            "numerator": "-1438048",
+            "denominator": "510443155096875"
+          },
+          {
+            "numerator": "100663312",
+            "denominator": "1232720219558953125"
+          }
+        ]
+      },
+      {
+        "tau": {
+          "numerator": "1",
+          "denominator": "95367431640625"
+        },
+        "certificate": {
+          "degrees": [
+            12,
+            11,
+            10,
+            9,
+            8,
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "signs_at_zero_plus": [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            1
+          ],
+          "signs_at_positive_infinity": [
+            1,
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            -1,
+            -1,
+            1,
+            1,
+            -1,
+            1
+          ],
+          "variations_at_zero_plus": 6,
+          "variations_at_positive_infinity": 6,
+          "positive_real_roots": 0,
+          "primitive_sturm_chain_sha256": "40df76066845968927e233ff7ef8d6464604a5a4ae2c88bcf07dfc919a4f8b60"
+        },
+        "coefficients_ascending": [
+          {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          {
+            "numerator": "-5722045898437536",
+            "denominator": "2384185791015625"
+          },
+          {
+            "numerator": "5340576171875048",
+            "denominator": "2384185791015625"
+          },
+          {
+            "numerator": "-38146972656250384",
+            "denominator": "35762786865234375"
+          },
+          {
+            "numerator": "74005126953125768",
+            "denominator": "250339508056640625"
+          },
+          {
+            "numerator": "-587463378906256144",
+            "denominator": "11265277862548828125"
+          },
+          {
+            "numerator": "2345275878906274576",
+            "denominator": "371754169464111328125"
+          },
+          {
+            "numerator": "-18753051757812696608",
+            "denominator": "33829629421234130859375"
+          },
+          {
+            "numerator": "1442366379957947816",
+            "denominator": "39034187793731689453125"
+          },
+          {
+            "numerator": "-8823619169347518992",
+            "denominator": "4566999971866607666015625"
+          },
+          {
+            "numerator": "600001525878912541456",
+            "denominator": "7375704954564571380615234375"
+          },
+          {
+            "numerator": "-4800003051757862831648",
+            "denominator": "1703787844504415988922119140625"
+          },
+          {
+            "numerator": "9600001525879006913296",
+            "denominator": "117561361270804703235626220703125"
+          }
+        ]
+      }
+    ]
+  },
+  "degree_8_positive_gap_gate": {
+    "variance_upper_bound": "U=V(tau), exact for this comparison family",
+    "certifies_binder_strictly_above": {
+      "numerator": "1",
+      "denominator": "2"
+    },
+    "objective_threshold": {
+      "numerator": "59",
+      "denominator": "100"
+    },
+    "A4_at_tau_max": {
+      "numerator": "26480791443602151904600401638881775625122851460358142852818475061",
+      "denominator": "45025095102487535492219450372210587374866053609130859375070543872"
+    },
+    "A4_at_tau_max_decimal": 0.5881340479864783,
+    "cleared_gap_polynomial_ascending": [
+      {
+        "numerator": "325016",
+        "denominator": "328125"
+      },
+      {
+        "numerator": "8852864",
+        "denominator": "546875"
+      },
+      {
+        "numerator": "13469184",
+        "denominator": "390625"
+      },
+      {
+        "numerator": "49517568",
+        "denominator": "1953125"
+      },
+      {
+        "numerator": "60466176",
+        "denominator": "9765625"
+      }
+    ],
+    "bernstein_coefficients_on_tau_interval": [
+      {
+        "numerator": "325016",
+        "denominator": "328125"
+      },
+      {
+        "numerator": "154979705810553514648",
+        "denominator": "156462192535400390625"
+      },
+      {
+        "numerator": "73900082497863843105316162156517144",
+        "denominator": "74606987254810519516468048095703125"
+      },
+      {
+        "numerator": "35238305329259399955844855934763637542724869342232",
+        "denominator": "35575383784680614240869545028544962406158447265625"
+      },
+      {
+        "numerator": "16802933373098807161814816144494185209624033805812835694629164696",
+        "denominator": "16963664905872637863573811067841035082892631180584430694580078125"
+      }
+    ],
+    "minimum_bernstein_coefficient": {
+      "numerator": "325016",
+      "denominator": "328125"
+    },
+    "exp_minus_10_over_19_rational_lower": {
+      "numerator": "3696554403",
+      "denominator": "6257102173"
+    },
+    "exponential_threshold_margin": {
+      "numerator": "486412093",
+      "denominator": "625710217300"
+    },
+    "uniform_taylor_error_bound_when_sU_equals_one": {
+      "numerator": "1",
+      "denominator": "3840"
+    }
+  },
+  "not_computed": [
+    "No critical-model sign LP",
+    "No original-cube propagation step",
+    "No previous partition sum"
+  ]
+}

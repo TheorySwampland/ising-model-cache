@@ -6,6 +6,15 @@ The complete current `ENTRY.md` was reread locally before this work.
 These are author derivations and a new exact calculation, not an
 independent review. No unchanged checker was rerun.
 
+**Seventh-batch continuation.**
+[source-cone-propagation.md](source-cone-propagation.md) contracts
+the adopted fixed-pair cumulant positivity to the complete two-source
+cone. It isolates a positive square-correlation loss and derives a
+sufficient mixed `2+2` moment gate with a positive-definite quadratic
+part, hence globally valid one-copy affine tangents. The original
+finite bounds below remain the strongest executed cube certificates;
+the new growing-source gate has not been certified.
+
 ## 1. What is proved in the original critical state
 
 For the prescribed infinite-volume zero-field critical free state, let

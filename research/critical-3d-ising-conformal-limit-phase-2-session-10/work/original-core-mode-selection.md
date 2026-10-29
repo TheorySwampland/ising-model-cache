@@ -6,6 +6,16 @@ ENTRY.md was reread. Other units are read-only. These are forward
 author derivations, with no independent audit, numerical scan or
 literature-priority claim.
 
+**Seventh-batch continuation.**
+[original-covariance-compression.md](original-covariance-compression.md)
+constructs codes for an explicitly permutation-averaged version of
+the original Hessian. It also gives a hard-spin comparison family
+satisfying the current covariance envelopes and averaged neutral
+source bound, but requiring surface-order information to retain its
+microscopic spike. The family changes the core interactions and is
+not an original-cubic counterexample. The actual unsymmetrized
+operator decoder required below remains unconstructed.
+
 ## 1. Result and the unpaid original-law premise
 
 This note returns to the unchanged original critical Ising law.

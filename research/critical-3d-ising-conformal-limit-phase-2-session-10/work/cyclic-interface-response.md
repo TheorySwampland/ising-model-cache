@@ -7,6 +7,17 @@ Other units were read-only. Status: author derivation, with one new
 exact finite calculation; no independent-review or literature-novelty
 claim.
 
+**Seventh-batch continuation.**
+[collective-response-flow.md](collective-response-flow.md) derives
+the mixed-source coupling-curvature identity and applies it to the
+actual reflection cut. Its aggregation gate is convex in a single
+bond's binary-tilt coordinate, while the square-correlation loss is
+concave there. Simultaneously changing disjoint bonds introduces a
+four-spin response channel of indefinite sign; a homogeneous cycle
+at the exact critical coupling makes that channel strictly negative.
+The collective response cannot be replaced by an unproved sum of
+single-edge positive curvature terms.
+
 ## 1. Results and the boundary they establish
 
 Write `V=mu X^2` and `D=-kappa_4(X)` for a finite nonnegative spin

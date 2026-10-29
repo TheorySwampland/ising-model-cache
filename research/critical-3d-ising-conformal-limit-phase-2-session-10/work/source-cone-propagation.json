@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "scope": "New exact polynomial identities and uniform analytic tilt-remainder bounds. No partition enumeration, old checker invocation, or verification of the inherited fixed-pair cumulant theorem.",
+  "identities": [
+    "SC2: reflection-symmetric sum defect",
+    "SC9: square-anticorrelation curvature",
+    "SC10: curvature decomposition",
+    "SC10: signed contrast cumulant",
+    "SC11: exact physical averaging loss",
+    "SC11: positive loss decomposition",
+    "SC13: child slack and contrast budget",
+    "SC16: mixed 2+2 sufficient gate residual",
+    "SC16: mixed 2+2 raw-moment gate",
+    "SC17: direct gate equals upper curvature-loss test",
+    "SC17: direct gate raw moments",
+    "SC18: general nonnegative-slack multiplier gate",
+    "SC19: tangent matrix is base matrix plus PSD diagonal",
+    "SC19: determinant certificate on 0<=b<=2",
+    "SC20: exact affine-tangent remainder",
+    "SC21: equal-halfwidth cell loss coefficient",
+    "SC24: pair law lies on determinant-zero cone boundary",
+    "SC24: pair child at fixed threshold",
+    "SC24: exact negative matched-pair parent slack",
+    "SC12/SC24: sharp loss ratio limits 7 and 5",
+    "SC7: squared-covariance retention misses invariant threshold",
+    "SC27: independent-pair variance/fourth derivative",
+    "SC27: strictly improving child threshold derivative"
+  ],
+  "strict_rational_checks": [
+    {
+      "name": "SC29: uniform positive child bracket",
+      "positive_fraction": "387468287/1562500"
+    },
+    {
+      "name": "SC29: uniform negative-parent coefficient",
+      "positive_fraction": "31249132/390625"
+    },
+    {
+      "name": "SC26: rational in-plane transmission is below 1/2",
+      "positive_fraction": "999999999999/2000000000000"
+    },
+    {
+      "name": "SC30: connected sample child slack lower bound",
+      "positive_fraction": "3487214583/762939453125000000000"
+    },
+    {
+      "name": "SC30: connected sample parent slack is strictly negative",
+      "positive_fraction": "749979168/9765625"
+    }
+  ],
+  "tangent_gate": {
+    "parameter_ranges": {
+      "b": "[0,2]",
+      "lambda": "[0,2]"
+    },
+    "base_determinant_lower_bound": 136,
+    "cell_loss": "[20-4b-lambda(3-b)] eps_v^2 + 8b eps_v eps_c + (28-4b) eps_c^2",
+    "common_halfwidth_h_times_known_variance_unit_L": "loss <= 48 h^2 L^2",
+    "scope": "A known-center affine lower objective; positivity must be proved, not added as an assumed physical cut."
+  },
+  "connected_prism_family": {
+    "shape": [
+      2,
+      4,
+      5
+    ],
+    "vertices": 40,
+    "source_size_each": 20,
+    "in_plane_edges_each": 31,
+    "tilt_hamiltonian_absolute_bound": 62,
+    "normal_edge_transmission": "t in (0,1)",
+    "in_plane_edge_transmission": "q=t^2(1-t^2)^2/(2*10^12)",
+    "in_plane_coupling": "epsilon=atanh(q), with 0<epsilon<=t^2(1-t^2)^2/10^12",
+    "fixed_binder_threshold": "1/10",
+    "child_second_derivative_bound": 40592640000,
+    "parent_first_derivative_bound": 2222080000,
+    "uniform_child_bracket": {
+      "fraction": "387468287/1562500",
+      "decimal": 247.97970368
+    },
+    "uniform_parent_negative_coefficient": {
+      "fraction": "31249132/390625",
+      "decimal": 79.99777792
+    },
+    "conclusion": "A_child>0 and A_parent<0 for every t in (0,1); all K_{b,lambda} with lambda>=0 are negative. The covariance ratio tends to 1 as t tends to 1.",
+    "critical_model_scope": "Connected finite nearest-neighbor ferromagnet with inhomogeneous couplings. It is not the uniform critical infinite Z^3 law and is not feasible for all of that law's DLR equations."
+  },
+  "concrete_rational_transmission_member": {
+    "t": {
+      "fraction": "1/5",
+      "decimal": 0.2
+    },
+    "q": {
+      "fraction": "9/488281250000000",
+      "decimal": 1.8432e-14
+    },
+    "child_binder_at_q_zero": {
+      "fraction": "1/10",
+      "decimal": 0.1
+    },
+    "parent_binder_at_q_zero": {
+      "fraction": "1/15",
+      "decimal": 0.06666666666666667
+    },
+    "connected_child_slack_lower_bound": {
+      "fraction": "3487214583/762939453125000000000",
+      "decimal": 4.57076189822976e-12
+    },
+    "connected_parent_slack_upper_bound": {
+      "fraction": "-749979168/9765625",
+      "decimal": -76.7978668032
+    },
+    "scope": "The connected-model moment values are not asserted to equal these bounds; the inequalities follow from the analytic tilt estimate."
+  }
+}

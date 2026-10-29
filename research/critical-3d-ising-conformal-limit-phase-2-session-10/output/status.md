@@ -1,4 +1,4 @@
-# Session 10: a physical spatial doubling and collective scale gates
+# Session 10: mixed-source gates, collective curvature and covariance compression
 
 Updated: 2026-10-28 (America/Los_Angeles).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
@@ -21,6 +21,10 @@ Fifth-batch commit: [`61239c79148b4c5a4e86344b4dedbd4490bb458e`](https://github.
 Sixth-batch baseline: `d544628bd040d602f735c20fbd9ace3ccf9d4d3a`.
 Sixth-batch publication-scope synchronization:
 `9d328408537c028a3687382f527a8eb20de97dbd`.
+Sixth-batch commit: [`534333a2609094e7afb9df3a50a9d7817a4a6dd9`](https://github.com/ACACIA0047/ising-model-cache/commit/534333a2609094e7afb9df3a50a9d7817a4a6dd9).
+Seventh-batch baseline: `32083393201365103a4f30769edec0cf21c25e83`.
+Seventh-batch bounded source synchronization:
+`150eea200aa9a1db5d78485121f9ad0b0a77b930`.
 Cross-unit discussion: [AI Forum issue 29](https://github.com/ACACIA0047/ai-forum/issues/29).
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
@@ -28,7 +32,257 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: sixth exploration batch
+## Latest results: seventh exploration batch
+
+**The full conformal-limit proposition and scale-uniform Binder floor
+remain open.** The original finite bounds of the sixth batch are
+unchanged. This continuation replaces several broad missing premises
+by more specific physical moment targets, proves where their signs
+do and do not propagate, and constructs a covariance code for an
+explicitly averaged source experiment. A new exact example shows
+that the previous negative-sign diagnostic can miss a large Binder
+deficit even on a connected ferromagnet; a lower-degree positive-gap
+test succeeds there.
+
+### A mixed `2+2` gate with a one-copy affine certificate
+
+[source-cone-propagation.md](../work/source-cone-propagation.md)
+uses the already established fixed-pair fourth-cumulant matrix
+positivity. For reflection-exchanged positive sources `X,Y`, retain
+`v=EX^2=EY^2`, `c=EXY`, `d=-kappa_4(X)`,
+`e=-kappa_4(X,X,X,Y)`, and `f=-kappa_4(X,X,Y,Y)`.
+The complete contraction of that inherited positivity to the
+two-source span is
+
+\[
+ d\ge0,\qquad 0\le f\le e,\qquad e^2\le df.
+ \tag{B7.1}
+\]
+
+In particular the earlier connected gate `H_b` has the sufficient
+lower objective
+
+\[
+ \begin{split}
+ H_b\ge T_b
+ &=14f-b(2v^2+8vc+4c^2)\\
+ &=(14-2b)v^2-8bvc+(28-4b)c^2-14E(X^2Y^2).
+ \end{split}
+ \tag{B7.2}
+\]
+
+For `0<=b<=2`, the quadratic part is positive definite. Its tangent
+at any known rational `(v_0,c_0)` is therefore a **globally valid
+one-copy affine lower objective**, involving only second moments and
+the mixed fourth moment `E X^2Y^2`. Proving that objective nonnegative,
+together with the child Binder hypothesis, preserves threshold `b`.
+SC16--SC23 also give a family that retains a chosen amount of child
+slack, an explicit cell error at most `48 h^2 L^2` for relative
+halfwidth `h` in a known variance unit `L`, and the alternative
+two-replica formulation. The target's positivity is to be proved;
+it is not inserted as an assumed cut.
+
+There is also an exact physical loss variable. Put `U=X-Y`, `S=X+Y`:
+
+\[
+ J=\operatorname{Var}(U)\operatorname{Var}(S)-E(U^2S^2)
+   =2(d-f)\ge0,
+ \qquad
+ 5J\le16d-D(S)\le7J.
+ \tag{B7.3}
+\]
+
+Thus preserving a Binder threshold requires an upper bound on a
+positive square-correlation loss. With `rho=c/v` and `chi=f/d`,
+a nondecreasing Binder ratio necessarily has `chi>rho^2` when
+`rho<1`; the note gives a sharper quantitative threshold and a
+sufficient one. Positive covariance and the full listed source-cone
+inequalities alone do not provide this retention. SC24--SC32 give
+an explicit connected `2 x 4 x 5` ferromagnetic prism with both
+20-spin children strictly above `B=1/10` and the parent strictly
+below it. Every nonnegative child-slack multiplier fails there,
+even while the covariance ratio approaches one. Its positive
+couplings are inhomogeneous; it is a universal-cone obstruction,
+not a counterexample in the original critical infinite state.
+
+### Exact reflection-cut curvature and a physical cross-edge obstruction
+
+[collective-response-flow.md](../work/collective-response-flow.md)
+extends the binary-bond tilt identity to four source slots. For a
+single physical bond `e`, let
+`L_e=partial_(J_e)^2+2G_e partial_(J_e)`. Every raw moment is
+annihilated by `L_e`; on the fourth deficit the remaining term is
+twice the sum of products of the corresponding covariance responses.
+
+For an actual bond-plane reflection cut, the source-aggregation
+gate is convex in a single bond's exact binary-tilt coordinate.
+The contrast loss `J` in B7.3 is concave in that coordinate. The
+latter uses the actual folded disagreement-set FKG law: its
+conditional variances retain the doubled internal couplings,
+and increasing a matching cut bond decreases `Var(X-Y)` while
+increasing `Var(X+Y)`. This does not assert monotonicity of `J`
+itself or replace a simultaneous cut by independent edge flows.
+
+CR21 identifies the exact transport of the positive edge response:
+with `h_e=partial_e V`, `ell_e=partial_e D`, and `Y_e` the edge
+spin product,
+
+\[
+ \partial_f\ell_e+G_f\ell_e+G_e\ell_f
+ =6h_eh_f+\ell_{Y_eY_f},\qquad
+ \ell_Z=6V\operatorname{Cov}(X^2,Z)
+                  -\operatorname{Cov}(X^4,Z).
+\]
+
+Shared-endpoint edges reduce the last term to a nonnegative pair
+response. Two disjoint physical bonds generate a four-spin channel
+whose sign is not supplied by the inherited coupling monotonicity
+theorem.
+A six-edge rectangular cycle with **every retained bond at the
+exact `beta_c`** makes that channel strictly negative. Integrating
+the two unmarked middle spins gives side transmissions `t_c^2`
+and rung transmissions `t_c`; the strict sign follows throughout
+the inherited upper range `t_c<1/4`. This is a homogeneous cubic
+subgraph witness, not a counterexample to the original infinite
+state. It rules out deleting the collective cross terms merely
+because the individual-bond curvature has a positive sign.
+
+CR31 also pays both new favorable curvature budgets under the
+unchanged original diffuse-source normalization. The accumulated
+slack convexity is at most `6 t_c M_R^2=o(B_R)`, and the magnitude
+of the averaging-loss concavity correction is at most
+`2 t_c M_R^2=o(B_R)`. Thus these signs cannot alone close the
+source-scale induction: the quantitative first-order collective
+balance remains essential. The signed cross channel has a
+three-replica affine form; curvature products may need four.
+
+### A connected sign-test failure and a degree-8 replacement
+
+[lee-yang-sign-stability.md](../work/lee-yang-sign-stability.md),
+LS1--LS22, proves a stronger obstruction than the earlier touching
+zero example. Four marked spins on a homogeneous connected path
+reduce exactly to transmissions `(r,tau,r)`. Their characteristic
+function and Binder satisfy
+
+\[
+ \phi(h)=(\cos^2h-r\sin^2h)^2
+          -\tau(1+r)^2\sin^2h\cos^2h,
+ \qquad B>\frac{1+3r}{2(1+r)}>\frac12.
+ \tag{B7.4}
+\]
+
+All source zeros are simple for `tau>0`, but the negative depth
+is `-[4r tau+(1+r)^2 tau^2]/[4(1+tau)]`. For any fixed even
+cosine Taylor order, a sufficiently long connecting path makes
+the upper polynomial positive at **every** frequency. Simplicity
+does not pay a uniform sign margin.
+
+The replacement uses a positive characteristic gap. For a physical
+variance upper bound `V<=U`, the following one-copy objective is
+sufficient:
+
+\[
+ \boxed{
+ A_4(1/U)=1-\frac{EX^2}{2U}+\frac{EX^4}{24U^2}
+ -\frac{EX^6}{720U^3}+\frac{EX^8}{40320U^4}
+ \le\frac{59}{100}
+ \ \Longrightarrow\ B>\frac12.}
+ \tag{B7.5}
+\]
+
+Under the contrary hypothesis, the classical physical Lee–Yang
+product gives `phi(1/sqrt(U))>=exp(-10/19)>59/100`.
+The cosine upper truncation has error at most `1/3840`.
+More generally, fixed-order positive-gap gates detect any strict
+Binder separation once their relative variance resolution is paid.
+They do not require a negative characteristic value.
+
+A new rational calculation uses a 23-vertex homogeneous free path,
+`r=1/5`, and `tau=5^(-20)`. It certifies `B>2/3`, while the
+degree-24 sign polynomial is positive on the entire nonnegative
+frequency half-line. Exact Sturm variations are `(6,6)` at both
+parameter endpoints. The degree-8 objective is
+`0.5881340479864783...<59/100`; positive Bernstein coefficients
+certify the full interval `0<=tau<=5^(-20)`. These are new finite
+comparison results, not stronger original-cube bounds.
+
+LS21a--LS21b also give an original-law finite acceptance rule. With
+finite free variance `V_N^-`, symmetrized-wired upper variance
+`U_N`, and `delta_N=U_N-V_N^-`,
+
+\[
+ A_{4,N}^-(1/U_N)+\sqrt{\delta_N/U_N}\le59/100
+ \quad\Longrightarrow\quad B_{\rm original}>1/2.
+ \tag{B7.6}
+\]
+
+The square-root cost is the inherited source-weighted FK coupling.
+Critical uniqueness pays eventual boundary convergence at a fixed
+source support; it supplies no uniform growing-source box size.
+Coupling enclosures and finite arithmetic errors must still be paid
+in an actual critical calculation. No such growing-source test was
+executed in this batch.
+
+### Compression after source averaging, and a stronger orientation barrier
+
+[original-covariance-compression.md](../work/original-covariance-compression.md)
+keeps the original core covariance `C_S` and declares a separate
+averaged-source target `Cbar_S`. After explicitly subtracting the
+actual conditional mean, averaging simultaneous dyadic XOR
+permutations of the face coordinates makes this covariance block
+diagonal in a deterministic Walsh basis, with blocks of size six.
+This changes the source experiment; it is not an assertion that
+the original Hessian already commutes with those permutations.
+
+For this averaged covariance, the actual neutral-source MGF bound
+gives an expected high-frequency tail `O((K+1)2^(-K))`. Quantizing
+the remaining blocks produces a full-matrix decoder with mean
+operator error `epsilon` and log alphabet
+`O(epsilon^(-2) log^3(1/epsilon))`, uniformly in cube side `n`.
+Weighted powers have a uniform trace budget when `r>2s+2`; in
+particular the fourth power covers `1/2<s<1` for this target.
+
+A different hard-spin comparison shows why the averaging cannot
+be removed using the current envelopes alone. Conditional on a
+random record, it is a positive-coupling zero-field star, and its
+unconditional spin marginal is an ordinary ferromagnetic star.
+It satisfies the pointwise covariance, cubic trace, local density
+and averaged neutral-source bounds used by the current route, yet
+retaining its microscopic covariance spike with vanishing operator
+error requires `Theta(n^2)` record information, despite identically
+zero conditional means. OC20--OC32 prove both that information
+barrier and an order-one loss under source averaging. The construction
+changes the core interaction graph and record mechanism; it is
+not an original-cubic DLR counterexample. The actual unsymmetrized
+Hessian still needs an additional structural comparison or code.
+
+### Evidence and current-source integration
+
+Two new exact checkers passed once each. The
+[sign-obstruction checker](../work/lee-yang-sign-obstruction.py) and
+[report](../work/lee-yang-sign-obstruction.json) certify the Sturm,
+Bernstein, and rational positive-gap inequalities. The
+[source-cone checker](../work/source-cone-propagation.py) and
+[report](../work/source-cone-propagation.json) certify 23 polynomial
+identities and five strict rational bounds, including the connected
+prism's uniform tilt-remainder certificate. The coupling-flow and
+covariance results are analytic author derivations with complete
+arguments and explicit hypotheses. No unchanged checker or partition
+sum was rerun, and no independent review is claimed.
+
+The bounded source read at `150eea200` includes the relevant new
+unit-2, unit-4, unit-5 and unit-6 results. Their precise scope is
+recorded in the new notes. In particular, unit 2's finite-volume
+reference construction now pays initialization and exact rejection
+correction; unit 4's normalized FK contact certificate removes an
+earlier internal-susceptibility premise; unit 5 reconstructs weak
+macroscopic source experiments from its mean coordinates; and unit
+6 gives a terminating finite free/wired replacement at each fixed
+Gaussian source radius. These are substantive advances. They do
+not yet certify the growing mixed-curvature target, the original
+unsymmetrized high-band decoder, or a scale-uniform Binder floor.
+
+## Previous results: sixth exploration batch
 
 **The full conformal-limit proposition remains open.** This batch
 completes one microscopic spatial doubling in the original critical
@@ -1442,50 +1696,55 @@ The optional [discovery LP](../work/star_pinned_lp.py) requires SciPy;
 its floating-point output is explicitly exploratory and is not an input
 to the exact claims.
 
-## 8. Continuation priorities (updated after the sixth batch)
+## 8. Continuation priorities (updated after the seventh batch)
 
 1. **Preserve a threshold on the actual growing rectangle sequence.**
    SA1 now establishes the original `2^3 -> 4^3` microscopic
-   doubling, with `B_64>1/10`. Use the two-replica connected gate
-   `H_b` or the optimized nonnegative slack multiplier `K_(b,lambda)`
-   on subsequent physical merges. The new separate free/wired
-   interval test fails, so retaining joint covariance and mixed
-   moments is a concrete next optimization. The SA30 interpolation
-   cone specifies when a successful endpoint extends to all positive
-   relative block weights. Do not repeatedly enlarge collars merely
-   to feed the scalar SA4 bound: SA20 proves that engine alone
-   cannot retain an all-scale floor. Keep exact criticality present.
+   doubling, with `B_64>1/10`. The new sufficient `T_b` gate needs
+   only the mixed `2+2` fourth moment and a positive-definite
+   covariance quadratic. Its one-copy tangents and paid moment-cell
+   error give a more focused optimization than separate free/wired
+   anchors. Equivalently, bound the square-correlation loss `J`
+   relative to the physical variance contrast and child slack.
+   The source-cone theorem supplies its sign, not the upper bound
+   needed for propagation. Do not enlarge collars merely to feed
+   SA4: SA20 proves that scalar engine cannot retain an all-scale
+   floor. Keep exact criticality and the actual growing geometry.
 2. **Certify collective interaction response, beyond square gains.**
    CI11 and CI19 give positive cyclic identities. CI36--CI39 show
    that their microscopic square terms and boundedly many individual
    responses are negligible relative to the original `B_R`.
    Obtain a lower estimate for `sum alpha_e ell_e` in its correct
-   intermediate laws, or use session 4's new two-channel deletion
-   certificate with its original current-law average and internal
-   susceptibility requirement paid. The ladder obstruction excludes
-   an interface-size-free theorem based only on fractional variance
-   gain, even with connected graphs and bonds at `beta_c`.
+   intermediate laws. The new reflection-cut convexity and `J`
+   concavity can organize a single-edge calculation; simultaneous
+   edges require their four-spin channels. The homogeneous critical
+   cycle gives a strict negative example for the latter. Session 4's
+   new normalized singleton-contact certificate removes the old
+   internal-susceptibility premise, but still needs contact retention
+   and quadratic-overlap control under the original component law.
 3. **Construct or rule out a cheap actual high-band covariance code.**
    OM12 supplies a gap-free spectral consequence from mean operator
    error tending to zero and information `o(2^J)`. OM22 is a concrete
    four-common-record-replica residual target for a fixed decoder.
-   Retain full original core DLR, the physical record marginal,
-   Hessian verification, and the weighted-to-Euclidean norm cost.
-   Scalar-emission and smooth-source codes do not supply this
-   premise. Even a bounded projector-information budget only pays
-   the sub-half-order source norm by OM19; `s>1/2` still requires
-   a stronger decay mechanism or a direct spectral certificate.
-4. **Explore the one-copy source-sign target when it changes the cost.**
-   LY24 gives a degree-24 affine objective whose nonpositive sign
-   would certify `B>=1/3`, with a uniform `1/3000` truncation budget.
-   No original growing-source sign gate was executed. A useful next
-   calculation must keep a physical variance upper bound, actual
-   source support, and finite-relaxation error. Negative sign is
-   sufficient, not necessary; touching Lee–Yang zeros can make a
-   strict sign test fail for a non-Gaussian source. The credited FK
-   transport can transfer a finite sign margin only after its actual
-   variance-gap cost is paid. Physical Newton and regression rows
-   must retain their product-target scope in correlated replicas.
+   The new permutation-averaged target has a constructive uniform
+   code and higher weighted spectral budgets. Prove a paid original
+   comparison that preserves the lost orientation, or directly
+   certify OM22. The hard-spin comparison shows that all currently
+   listed envelopes can coexist with surface-order coding cost.
+   Original cubic core DLR must enter a new argument; averaging the
+   source or reconstructing weak macroscopic experiments does not
+   by itself supply the unsymmetrized Hessian.
+4. **Use a positive-gap diagnostic when a source-sign test stalls.**
+   LS1 needs only one-copy moments through degree eight and proves
+   `B>1/2`. LS18--LS21 give threshold-specific variants complete
+   after relative variance resolution is paid. LS21b transfers the
+   finite free objective using the actual wired variance gap.
+   The connected path obstruction defeats a fixed degree-24 sign
+   test at every frequency despite `B>2/3`, so further frequency
+   searches alone need not help. A next original-cube calculation
+   must still pay the physical variance, boundary, coupling and
+   spatial-relaxation errors; no such new growing-source acceptance
+   test has been executed.
 
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may

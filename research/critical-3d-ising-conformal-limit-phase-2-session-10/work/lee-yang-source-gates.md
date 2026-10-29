@@ -7,6 +7,16 @@ entry was reread. These are author derivations and applications of
 explicitly credited theorems, not an independent review or a claim
 to have solved the conformal-limit problem.
 
+**Seventh-batch continuation.**
+[lee-yang-sign-stability.md](lee-yang-sign-stability.md) proves that
+connectedness and simple source zeros do not pay a uniform negative
+sign margin. A new exact path example has `B>2/3` but defeats the
+degree-24 upper polynomial at every frequency. Its positive-gap
+replacement uses only moments through degree eight and certifies
+`B>1/2` on that same example. A free/wired transfer rule retains
+the original-state boundary and variance costs. LY24 remains a
+valid sufficient test; it is not a complete diagnostic.
+
 ## 1. Results and their role
 
 There are three different outcomes.
