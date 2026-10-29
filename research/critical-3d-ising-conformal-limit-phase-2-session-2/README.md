@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban stopping action](work/balaban-stopping-action.md) | Exact complete weights of the timed stopping record, positive rare component corrections with actual-law interaction norms, nonlinear deletion control and one coherent approximate infinite decoder |
+| [Bałaban stationary cover](work/balaban-stationary-cover.md) | A finite-round local reveal schedule produces a global exceptional cover, almost surely finite components and an exact projectively consistent product disintegration |
+| [Bałaban exact remainder](work/balaban-exact-remainder.md) | The true bounded-core insertion gas has an exact local retained-spin action with a small complete diameter norm; explicit positive cutoff bounds connect it to the uncut gas |
+| [Bałaban insertion stability](work/balaban-insertion-stability.md) | Uniform conditional rarity and complete marked activities survive actual positive nonlinear environments, remote hard insertions and a cumulative amplitude budget at one fixed scale |
 | [Bałaban adaptive reveal](work/balaban-adaptive-reveal.md) | Predictable freeze certificates have joint tails without a reveal-depth loss, cover every actual bad cell, and leave ordinary conditional component kernels with rarity-weighted local-decoder entropy bounds |
 | [Bałaban posterior chart](work/balaban-posterior-chart.md) | A local rare flag on the original interior record makes old bad activities uniformly small on every new-good record; the composite exceptional set has a paid joint tail |
 | [Bałaban local decoder](work/balaban-local-decoder.md) | Normalized finite-patch sequential kernels replace the exact finite-window separator decoder, with uniform log-odds localization, two directed quadratic entropy bounds and complete positive-mark comparisons |

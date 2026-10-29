@@ -2,7 +2,254 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: posterior charts, predictable covers and local decoders
+## Latest direction-2 continuation: global stopping weights and exact local insertion actions
+
+This batch starts from main
+15b515e7baef229dc48c925aa722bb5cb84227ca, continuing the published
+7300a134db0c6fc3c7d7b07a017978fdd36007eb batch. The complete unit
+ENTRY was reread. The preceding unit files and root instructions
+were unchanged; concurrent work in other units is preserved.
+The original non-Gaussian conformal-limit proposition remains open.
+
+The new progress concerns actual complete zero-source weights.
+The predictable cover now has one global locally verifiable
+record and an exact finite-component conditional law. Its
+true record density has an explicit complete interaction
+representation with a paid actual-law norm. Separately, the
+exact correlated insertion gas with bounded core sizes now
+has a local retained-spin action, improving the preceding
+extensive pressure comparison to a complete local norm.
+The conditional chart also survives actual positive nonlinear
+environments at a fixed scale.
+
+| New result | Scope and manuscript |
+|---|---|
+| Global local cover | Reveal whole ownership blocks in (2r+3)^3 color rounds. The timed transcript has deterministic original-input radius O(r^4), local validity radius r+1, the old joint certificate bound and pathwise coverage of all original bad cells: [BSC1–BSC17](../work/balaban-stationary-cover.md). |
+| Exact consistent conditional law | A selected finite hidden support is a stopping set: its selection and all record tests are measurable outside it. Finite-set DLR proves the ordinary component kernels and their countable product under the one exact transcript marginal. All finite outputs are restrictions of this global law: BSC18–BSC25. |
+| Complete true stopping-record action | Direct raw-fiber summation yields local hard admissibility and visible-edge weights, the local erasure entropy, and every full component log partition function. Admissible finite-modification ratios and record-dependent local conditional weights follow by finite DLR reduction: [BSA7–BSA14](../work/balaban-stopping-action.md). |
+| Paid complete rare corrections | Relative to fair hidden spins, every component correction is nonnegative and bounded by its microscopic incident-edge budget. The actual-record support-weighted Lp norm, including the n^2 surface factor and domain shapes, is explicitly summable and can tend to zero: BSA15–BSA23. |
+| Nonlinear deletion and coherent decoding | Removing a nonnegative complete finite-window correction costs at most its true expectation in symmetric KL. Exact finitary reconstruction and one global product of finite-patch approximate kernels have paid component-radius tails and consistent finite-window entropy/TV bounds: BSA24–BSA37. |
+| Stability under real positive weights | The normalized kernel weighted by arbitrary bounded positive bad factors retains a uniform joint bad-event parameter. Complete marked bounds and compatible insertion ratios survive remote hard selections. Repeated same-flag rounds pay cumulative local amplitude once: [BIS1–BIS24](../work/balaban-insertion-stability.md). |
+| Exact local cutoff remainder | Bounded-core marked mixing and small anchor occupancy give a compatibility-preserving finite coupling. Exact anchor-vacancy pressure increments are localized and telescoped into a complete small exponential-diameter interaction for the true cutoff gas: [BER11–BER38](../work/balaban-exact-remainder.md). |
+| Controlled uncut approximation | The full gas has a positive size-cutoff TV bound and a pressure-density tail without a small-window restriction. The exact local action is still stated with its explicit bounded-core conditions; a cutoff-independent full-gas action is not asserted: BER40 onward. |
+
+### The true timed-record weight
+
+Write s=r+1, v=(2s+1)^3, and w_n=abs(S_z)<=3(n+1)^2.
+The global transcript retains all original open-cell interiors,
+the certificate/reveal times, and each revealed raw separator
+block. Its image is described by finite-range local constraints.
+For a selected domain D, let H_D be its hidden spins and put
+
+\[
+ \Psi_D(\mathcal R)=\mathbf1_{\{D\ {\rm selected}\}}
+ \log\mathbb E_{\rm fair,H_D}
+ \exp\{\hbox{all original edges incident to }H_D\}.
+\]
+
+All visible-boundary fields and internal hidden couplings are
+kept. The exact finite record weight is proportional to
+
+\[
+ \mathbf1_{\rm admissible}(\mathcal R)
+ \exp\left\{
+   E_{\rm visible}(\mathcal R)
+   +w_n\log2\,N_{\rm erased}(\mathcal R)
+   +\sum_D\Psi_D(\mathcal R)\right\}.
+\]
+
+The same expression gives admissible finite-modification
+ratios of the infinite true record on its full-measure
+finite-component set. A finite conditional record window
+only needs the finitely many adjacent certificate components
+and their fixed empty collars. Its continuity radius depends
+on that outside record.
+
+Fair hidden spins make the energy have mean zero, so
+
+\[
+ 0\le\Psi_D\le6\beta_c w_n|D|\,\mathbf1_{\{D\ {\rm selected}\}}.
+\]
+
+The entire correction, including its exact domain selector,
+is supported on D^+=N_(s+2)(D), and abs(D^+)<=27 abs(D).
+If zeta=e^(-vartheta) is the actual joint domain rate, define
+
+\[
+ F_v(t)=\frac{t(124^2t)^{v-1}}{1-124^2t},
+ \qquad G_v(t)=tF_v'(t).
+\]
+
+The complete actual-record interaction norm satisfies
+
+\[
+ \sup_x\sum_{D:x\in D^+}e^{a|D^+|}
+       \|\Psi_D\|_{L^p(\nu_{\mathcal R})}
+ \le6\beta_c w_n(2s+5)^3
+       G_v(e^{27a-\vartheta/p}).
+\]
+
+For K_n=kappa log n+O(1) and v_n comparable to c log n, it
+tends to zero when
+kappa/(8192p)>2+c(27a+2log124). This is an actual-law norm,
+not a uniform small action on all formal transcripts.
+
+For a finite-window sum U of these nonnegative corrections,
+the normalized deletion nu^-=e^(-U)nu/nu(e^(-U)) has
+
+\[
+ D(\nu\Vert\nu^-)+D(\nu^-\Vert\nu)
+     =\nu(U)-\nu^-(U)\le\nu(U).
+\]
+
+Its expectation is paid by the same rooted domain sum.
+A positive or general signed change of the complete
+correction needs an additional exponential-moment budget.
+Small error per coarse site does not itself pay a growing
+physical observation volume.
+
+### One global decoder instead of separate window constructions
+
+The finite-round record has deterministic input radius
+R_dep=2r((2r+3)^3+1)+1. Its selected domains have exponential
+size tails. Conditional on the exact record, sampling each
+finite component from its full partition function gives
+exact finitary reconstruction, with an explicit random
+radius tail beyond R_dep. The retained input law is still
+the original correlated law.
+
+For approximation, apply the BLD finite-patch sequential
+kernel to each entire selected component using an order
+fixed by that component. This defines one approximate
+infinite spin law with the same exact record marginal.
+For an output contained in coarse cells W, each directed
+joint record/output KL divergence is at most
+
+\[
+ \frac{e_R^2}{8}\,w_n|W|G_v(\zeta),
+ \qquad
+ e_R=2\Delta^2\beta_c^2\chi\rho^{R-1}.
+\]
+
+All its finite marginals are mutually consistent.
+The deterministic transcript range and the microscopic
+decoder range can both vanish in physical units. An
+independent retained phase gives coarse-translation
+stationarity. A fixed microscopic separator offset remains.
+
+### Positive nonlinear closure of the conditional chart
+
+The chart bound now concerns the actual normalized law
+K_u proportional to K^tau times product_y(1+z_y b_y),
+with U=sup_y log(1+z_y). On every original good retained
+region, its joint bad-event parameter is
+
+\[
+ Q_U=
+  [\delta e^{3\epsilon_n+\eta_{n,r}+27U}]^{1/8}.
+\]
+
+The proof separates nearby amplitude from the entire
+remote positive weight. The latter is handled once by the
+original pair-kernel cross-ratio theorem. Remote hard
+insertions are allowed at their specified separation;
+arbitrary nearby hard conditioning is not.
+
+Repeated rounds on the same flags aggregate pointwise
+through their cumulative log amplitudes. At K_n=kappa log n,
+an explicitly bounded logarithmic number of fixed-amplitude
+rounds still gives a vanishing conditional chart parameter.
+The result also retains complete bounded multispin factors
+with a bounded local amplitude sum. It does not infer
+spatial mass for the nonlinear weighted kernel or preserve
+the retained-bad tail under an uncontrolled new retained
+partition weight.
+
+### The exact cutoff insertion action
+
+For insertion polymers with abs(C)<=M, the exact candidate
+insertion ratios are uniformly small. Their distant
+sensitivity follows from ML's complete marked comparison.
+Combining it with the anchor's small occupation probability
+gives an explicit weighted contraction matrix. The finite
+coupling proof respects hard compatibility by removing
+differing occupied anchors before adding the target ones.
+
+The pressure increment at an anchor is minus the logarithm
+of its vacancy probability. Its difference from the local
+reference increment is uniformly small. Restricting the
+active anchors to a neighborhood and then applying BCL
+gives finite local approximants. Clipping to the proved
+small amplitude and telescoping preserves the exact
+remainder while paying its complete diameter norm:
+
+\[
+ \log Z_{\Lambda,M}^{\tau}-\log\Xi_{\Lambda,M}^{\tau}
+       =\sum_{x\in\Lambda}\sum_{k\ge0}\Psi_{x,k}^{\tau},
+ \qquad
+ \operatorname{supp}\Psi_{x,k}
+       \subset N_{2k+M+r+2}(x).
+\]
+
+BER33 supplies the explicit norm, uniform in the retained
+record and finite window under its displayed conditions.
+Combining it with the reference cluster expansion gives
+the exact complete real-positive action of the cutoff gas.
+There is no complex analyticity claim for the exact model.
+
+For t=Z_*Q exp(2epsilon_n) and 676t<1, removing the cutoff
+has pressure error and family-law TV bounded by
+
+\[
+ |\Lambda|\,\frac{t}{1-676t}(676t)^M.
+\]
+
+This is a cutoff on auxiliary insertion components; the
+original spin model retains all uninserted bad flags.
+The explicit bounded-core influence constants grow with M,
+so a local norm uniform at fixed n as M tends to infinity
+remains open.
+
+There is a concrete alternative to growing M in a physical
+window. Aggregate same-flag positive rounds with cumulative
+amplitude U_n<=u_0 log n, and put
+b_*=kappa/8192-u_0>0. At dyadic n(a_lat) comparable to
+a_lat^(-omega), 0<omega<1, a single fixed cutoff satisfying
+
+\[
+ \omega b_*(M+1)>3(1-\omega)
+\]
+
+makes the whole-window cutoff error vanish. The exact local
+remainder norm is then smaller than every fixed power of
+a_lat, and the physical core range shrinks to zero.
+The stricter u_0<kappa/27648 also preserves the nonlinear
+chart. An optional BRR source-channel attachment keeps
+omega<3/4 and that channel's actual source-envelope
+requirements. These are finite-window approximation
+conditions, not a cutoff-uniform fixed-scale action or
+an induction along the critical trajectory.
+
+The new complete actions concern the declared timed raw
+record and the conditional bounded-core insertion model.
+Further forgetting to the compressed BM/BRQ response
+record still requires integrating the strong retained law.
+Cross-scale closure, positive macroscopic nonlinear
+amplitude, fixed pure-power normalization, full-sequence
+uniqueness and full conformal covariance remain unresolved.
+The next local-weight target is an activity-weighted
+large-core influence estimate that removes the worst-case
+size cutoff while retaining the complete actual-law action.
+
+Three contributors developed the stationary cover,
+positive insertion stability and exact local cutoff
+remainder. The lead derived the complete stopping-record
+weights, their actual-law norm, and coherent reconstruction
+interface. Only new proof interfaces and file integrity
+were checked; no old proof audit or numerical certificate
+was repeated.
+
+## Previous direction-2 continuation: posterior charts, predictable covers and local decoders
 
 This batch starts from main
 82d9df67e7ada7d8c56190158f78e12aea6f51d0, continuing the published
