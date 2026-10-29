@@ -1,36 +1,44 @@
-# Direction 8 status: complete color projection, current geometry, and affine sources
+# Direction 8 status: cluster invariant means and distant-source decoupling
 
-Updated: 2026-10-28 (America/Los_Angeles), ninth exploration batch.
+Updated: 2026-10-28 (America/Los_Angeles), tenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-534333a2609094e7afb9df3a50a9d7817a4a6dd9.
+cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 
 ## Current verdict
 
 **The prescribed non-Gaussian conformal limit, full real-mesh uniqueness,
 and strict physical transverse contraction O1 remain open.**
 
-The complete physical conditional mean now has exact first-color
-representatives retaining every hardening order. Their pairwise
-normalized fixed-moment error is \(O(g^{-1/2}R^{-2/3})\), without
-the preceding logarithmic loss. The remaining scalar problem is one
-exact conditional-amplitude cluster-mark determinant and a common
-response coefficient; there is no separate unexpanded hardening
-remainder.
+The complete physical amplitude mark now has a paid cluster-walk
+smoothing window \(t=o(R^2)\), uniform over the actual bond record.
+This adopts unit 7's new complete bond-local coefficient and exact
+degree correction. The scalar determinant is a variance of its mean
+over attainable empirical rooted laws. Those laws are reversible
+and unimodular, have infinite root clusters, and satisfy actual
+degree/intensity and radial Ward constraints. The remaining problem
+is their common mark mean, not microscopic radial noise or an
+omitted hardening remainder.
 
-The corrected two-mark total-current quantity now has an exact
-positive replica covariance representation. Unit-current bridges
-factor it, bounded-degree bridge chains contract it, and forest
-supports give the desired coefficientwise sign. Critical
-double-connection or bridge-scarcity control, or an association
-argument through the cyclic parity constraint, is still needed.
+For corrected total-current splitting, every fixed rotated parity
+sector is associated. Only the covariance between sector means can
+have the unfavorable sign. The desired coefficient inequality now
+holds on cactus components with odd cycle multiplicities. An exact
+theta-graph defect survives arbitrarily long subdivisions, ruling
+out absolute pointwise Euclidean decay while leaving averaged
+upper bounds possible.
 
-Parity-only source-path histories have uniformly bounded exponential
-degree moments and a paid count-averaged arm estimate. Whole FK
-source-cluster revelation gives an exactly suppressed sourceless
-complement, including uniform local-current recovery behind a remote
-boundary. Its remaining endpoint-uniform mixing cost is intrusion of
-that entire source cluster into the observation region.
+A direct finite-coupling generating-function estimate pays local
+current TV in terms of an explicit two-point response budget.
+The exact common radial/sprinkling kernel extends it to local
+amplitude/FK data. Whole-source-cluster intrusion and full-cluster
+record decoupling are proved on the MMS endpoint cone, at all
+comparable endpoint radii, and in a growing radius-disparity range.
+At comparable radii the local error is \(O(r^{-\eta})\) for every
+\(\eta<1/3\). Complete finite local mass/bond generating functions,
+coupling increases and deletions, and fixed derivatives obey the
+same comparison. Full local-IIC uniqueness and unrestricted
+separated-end mixing remain open.
 
 At the actual variance-selected scale, the additive and dilation
 quartic scores each preserve complete slow-source experiments.
@@ -50,11 +58,251 @@ All new results are author derivations with explicit inherited inputs.
 They are not independently reviewed, formally verified, or numerically
 certified, and no literature-priority claim is made.
 
-| Ninth-batch note | New result | Essential scope |
+| Tenth-batch note | New result | Essential scope |
+| --- | --- | --- |
+| [Complete mark smoothing](../work/conditional-amplitude-mark-matching.md) | Diffusive smoothing window, empirical rooted limits, actual Ward constraints, and invariant-mean criterion | No cluster gap, common mark mean, or fixed-g scalar matching theorem |
+| [Cyclic quartic association](../work/quartic-cycle-association.md) | Conditional parity-sector association, odd-cycle cactus inequality, exact theta obstruction to pointwise decay | Unfavorable parity-mixture covariance remains unbounded at criticality |
+| [Source-cluster intrusion](../work/quartic-source-cluster-intrusion.md) | Local PGF/TV comparison, exact radial/FK lift, intrusion and complete-cluster decoupling | Explicit response budget; MMS endpoint sets paid; no arbitrary exterior-current mixing |
+| [Annular sources and local defects](../work/annular-source-decoupling.md) | All-direction annular rates, growing radius disparity, and entire local quadratic defect experiments | Fixed windows; no one-fixed-source IIC theorem or unrestricted endpoint result |
+
+## Tenth-batch results and their model boundaries
+
+### A. The complete mark can be smoothed without a cluster spectral gap
+
+[CM1--CM6](../work/conditional-amplitude-mark-matching.md) adopts
+unit 7's new [cluster coefficient note][CC10] at the starting
+snapshot. CC proves the actual uniform fixed-bond radial expansion
+and removes the open-degree channel by an exact independent-bond
+response. Its complete corrected mark is
+\[
+ q_x(\omega)=\rho_x(\omega)+v b_\beta[I_x(\omega)-k_x(\omega)]
+       =z_{g,\beta}+q_x^\circ(\omega),\qquad
+ v=(8g)^{-1},\quad \|q^\circ\|_{\rm osc,\kappa}\le C_\kappa v^2.
+ \tag{S10.1}
+\]
+Here \(\rho_x=E[r_x\mid\omega]\), \(k_x\) is open degree, and
+\(I_x\) is the sum of the actual conditional opening intensities.
+CC's full physical-field replacement has a vanishing source error
+\(\epsilon_{R,p}\); every hardening order remains in q.
+
+CM uses the rate-one walk on open bonds,
+\(\mathcal LF=\sum_e\omega_{0e}(F\circ\tau_e-F)\).
+For a positive Schwartz profile with bounded logarithmic gradient,
+the weighted empirical cluster law
+\(\eta_{C,w}=M_C^{-1}\sum_{x\in C}w_x\delta_{\tau_x\omega}\)
+satisfies a deterministic weighted Dirichlet identity. It gives
+\[
+ |\eta_{C,w}(P_tq-q)|
+ \le C v^2\left(\frac{\sqrt t}{R}+\frac t{R^2}\right).
+ \tag{S10.2}
+\]
+Conditional color comparison turns this pointwise bound into every
+fixed source moment and bounded-source generating-function estimate.
+Thus the complete physical field can be represented by \(P_{t_R}q\)
+for any \(t_R=o(R^2)\), at error \(\epsilon_{R,p}\) plus S10.2.
+A positive envelope construction includes arbitrary fixed signed
+Schwartz tests. No walk displacement estimate, spectral gap, or
+relaxation time has been assumed.
+
+Under the actual cluster bias
+\(\mathbb Q_w(d\omega,C)=M_C(w)^2\mathbb P_\omega(d\omega)/V_w\),
+let \(\Lambda_R\) be the law of \(\eta_{C,w_R}\).
+Every subsequential law \(\Lambda\) is concentrated on reversible,
+unimodular rooted bond measures with an infinite root cluster.
+Reversibility and bounded-range mass transports have deterministic
+\(O(R^{-1})\) errors. Small selected clusters have probability at
+most \(N/\chi_w\), which pays the infinite-cluster conclusion.
+
+The actual degree/intensity response survives as
+\(\eta(k_0-I_0)=0\). Polynomial vector-field scores
+\(\phi_x^{2k}\partial_xH-2k\phi_x^{2k-1}\), whose covariance
+has range one, also give an infinite hierarchy of radial Ward
+constraints. For example,
+\[
+ \eta(\rho_3)=\left(1+\frac{3\beta}{2g}\right)\eta(\rho_1).
+ \tag{S10.3}
+\]
+The higher constraints retain neighboring mixed moments.
+
+The exact remaining scalar criterion is
+\[
+ \lim_j\inf_c
+ \frac{E(X_{w_{R_j}}-cS_{w_{R_j}})^2}{V_{w_{R_j}}}
+       =\operatorname{Var}_{\Lambda}(\eta(q_0)).
+ \tag{S10.4}
+\]
+A common scalar requires the same q-mean for every attainable
+empirical limit and every admissible envelope profile. Reversibility,
+finite-cluster irreducibility, and the Ward hierarchy have not
+proved that assertion. They do specify the actual constrained
+invariant-mean problem left after the paid replacements.
+
+### B. Only the parity mixture can produce an unfavorable splitting defect
+
+[QCA6--QCA13](../work/quartic-cycle-association.md) fixes the
+rotated red-edge parities in QSC's positive replica measure.
+Summing the allowed counts on each edge produces positive parity
+binomial polynomials. In logarithmic coordinates \(\log a,-\log b\),
+every fixed-parity edge factor is log-supermodular, as is the
+rotated single-site density. Thus the conditional amplitude law
+is associated on every graph.
+
+With \(b_z(p)=E[B_z\mid p]\), the corrected covariance splits as
+\[
+ T_{uv}-Y_uY_v
+ =E_{\pi_N}\operatorname{Cov}(B_u,B_v\mid p)
+          +\operatorname{Cov}_{\pi_N}(b_u,b_v),
+ \qquad
+ E_{\pi_N}\operatorname{Cov}(B_u,B_v\mid p)\ge0.
+ \tag{S10.5}
+\]
+The averaged upper bound therefore needs only the negative part
+of the second term, not absolute decorrelation of the full measure.
+
+For odd edge multiplicity, the odd/even binomial ratio is increasing.
+On a cactus source component whose cycle edges all have odd
+multiplicity, the cycle parities are independent binary coordinates
+as a set of allowed configurations. Their joint density with the
+amplitudes is FKG, so \(Y_uY_v\le T_{uv}\). Bridges may have any
+positive multiplicity, and cycles may share articulation vertices.
+No claim that this class predominates at criticality is made.
+
+On a unit-current theta component, the exact defect for marks on
+different paths is \(m_2^2r_g(1-r_g)>0\), with \(r_g\in(0,1)\)
+an explicit ratio of \(m_2,m_4\). It is unchanged by arbitrary path
+subdivision. Hence bounded current degree and Euclidean separation
+alone cannot force the absolute fixed-current covariance to vanish.
+Its positive sign is favorable for the desired upper inequality.
+QCA removes both these cyclic classes from the previous exceptional
+event and identifies the remaining unfavorable parity covariance.
+All support-class statements are finite-volume; no global graph
+event is passed through weak convergence without a bound.
+
+### C. Direct local current comparison pays a source-cluster cost
+
+[QSI2--QSI17](../work/quartic-source-cluster-intrusion.md) defines
+\[
+ \Delta_F(x,y)=\frac1{G(x,y)}
+ \sum_{\{a,b\}\in F}\beta
+       [G(x,a)G(y,b)+G(x,b)G(y,a)].
+ \tag{S10.6}
+\]
+For \(z\in[0,1]^F\), the exact generating-function ratio is
+\[
+ P_{xy,F}(z)=P_{0,F}(z)\frac{G_{J^z}(x,y)}{G_J(x,y)}.
+ \tag{S10.7}
+\]
+Finite-coupling GKS and the physical four-point Wick inequality
+bound the generating-function difference by \(\Delta_F\).
+QEC's uniform exponential degree moments and a finite polynomial
+coefficient estimate then give
+\[
+ \|\mathsf P^{xy}|_F-\mathsf P^0|_F\|_{\rm TV}
+       \le C_{g,F,\vartheta}\min(1,\Delta_F)^\vartheta,
+                     \qquad 0<\vartheta<1.
+ \tag{S10.8}
+\]
+All fixed exponential count weights are also paid. The number of
+observed edges stays fixed.
+
+Conditional on the incident counts, the local radial density is the
+same product \(r_v^{d_v(n)}\rho_g^+/M_{d_v(n)}\) in both laws if
+the sources are outside the observed vertices. The subsequent
+local FK sprinkling is the same kernel as well. This gives the
+joint local current/amplitude/FK version of S10.8.
+
+If C is the entire FK source cluster, then, for fixed \(m<L\),
+\[
+ \nu^{xy}(C\cap B_m\ne\varnothing)
+ \le\alpha_m(L)+C_{g,L,\vartheta}
+                    \min(1,\Delta_{D(B_L)}(x,y))^\vartheta.
+ \tag{S10.9}
+\]
+The first term is the ordinary critical local FK arm probability.
+The entire cluster, including sprinkled edges, is included.
+On the actual MMS cone the local endpoint ratio is at most one,
+so \(\Delta_F=O_F(r^{-1})\), uniformly in the other arbitrarily
+remote endpoint. Taking L and then r pays the previously open
+selected-endpoint intrusion estimate.
+
+QEC's exact suppressed complement then yields TV independence of
+the local current from the entire revealed source-cluster record,
+with error \(\epsilon_F(n)+\alpha_{n+1}(L)+C\Delta^\vartheta\).
+The order is n, then L, then the source separation. This does not
+identify all remote current edges with that cluster record.
+
+### D. Spectral interpolation extends the geometry and the defect family
+
+[AS3--AS17](../work/annular-source-decoupling.md) uses only the
+positive axial spectral representation, MMS, and the critical
+bounds \(c(1+n)^{-2}\le q(n)\le C(1+n)^{-1}\).
+For \(0<t_0<s,t<\ell\), log-convexity gives
+\[
+ \frac{q(s)q(t)}{q(\ell)}
+ \le q(t_0)^{2-\gamma}q(\ell)^{\gamma-1},
+ \qquad
+ \gamma=\frac{s+t-2t_0}{\ell-t_0}.
+ \tag{S10.10}
+\]
+Use \(s=r-L,t=R-L,\ell=3(r+R),t_0=\epsilon r\), where r and R
+are the smaller and larger source radii. At comparable radii,
+the exponent tends to \(1/3\) as the fixed anchor epsilon decreases.
+This pays the two numerator correlations together and proves
+\[
+ \Delta_F(x,y)\le C r^{-\eta}
+ \quad\begin{cases}
+ \eta<1/3,&R\le Ar,\ A<\infty\text{ fixed},\\
+ \eta<1-2b/3,&R\le r^b,\ 1<b<3/2.
+ \end{cases}
+ \tag{S10.11}
+\]
+The second line also uses a one-ratio spectral interpolation.
+No angular cone or regular-scale premise remains in these two
+endpoint ranges. The same exponents, with reserve chosen in advance,
+hold for local current/amplitude/FK TV. Source-cluster avoidance
+and full-cluster record decoupling follow qualitatively from S10.9.
+Their one-arm/complement moduli have no claimed power rate.
+
+Local radial quadratic exponential moments upgrade S10.8 to
+exponentially weighted joint current/radial TV. For
+\[
+ B_{z,s}(\phi)=
+ \sum_{\{a,b\}\in F}\beta(z_{ab}-1)\phi_a\phi_b
+                          +\sum_{v\in W}s_v\phi_v^2,
+ \tag{S10.12}
+\]
+the exact current weight is
+\(\prod z_e^{n_e}\exp(\sum s_vr_v^2)\).
+Thus, uniformly on every fixed complex compact parameter set,
+\[
+ \frac{\langle\phi_x\phi_y e^{B_{z,s}}\rangle}{G(x,y)}
+          -\langle e^{B_{z,s}}\rangle
+                      =O(\min(1,\Delta_{D(W)})^\vartheta).
+ \tag{S10.13}
+\]
+Every fixed derivative has the same bound. On compact real sets
+\(z\ge0\), the positive local normalizer is uniformly bounded
+below, so the two-point function under the complete finite defect
+satisfies \(G^{z,s}(x,y)/G(x,y)=1+O(\Delta^\vartheta)\).
+Coupling increases, deletion, and either sign of local quadratic
+mass changes are included. The extension beyond decreasing
+couplings uses the weighted local law, not an invalid monotonicity
+argument. No statement for arbitrary signed physical-spin events
+or growing observation windows is inferred.
+
+## Ninth-batch baseline
+
+The following results retain their original scopes. CM adopts the
+new CC input to advance the complete mark problem; QCA pays cyclic
+classes; QSI and AS pay intrusion on explicit endpoint families.
+AF's finite mixed-score magnetic source and counterterm remain a
+separate completed constraint on nonlinear contact closure.
+
+| Ninth-batch note | Result retained | Essential scope |
 | --- | --- | --- |
 | [Complete mean color projection](../work/full-mean-color-projection.md) | Exact full-mean color budget, all-order representatives, and full-field/source comparison | Deterministic test weights; complete cluster marks still require scalar matching |
 | [Quartic splitting covariance](../work/quartic-splitting-covariance.md) | Replica covariance, unit bridges, quantitative bridge contraction, and forest association | Cyclic/bridge-scarcity geometry at criticality remains unpaid |
-| [Compressed quartic exploration](../work/quartic-exploration-compression.md) | Conditional degree tails, averaged arm estimate, suppressed source-cluster complement, and local recovery | No endpoint-uniform source-cluster intrusion estimate |
+| [Compressed quartic exploration](../work/quartic-exploration-compression.md) | Conditional degree tails, averaged arm estimate, suppressed source-cluster complement, and local recovery | Ninth-batch baseline; QSI/AS now pay intrusion on specified endpoint families |
 | [Mixed affine score crossover](../work/affine-score-magnetic-crossover.md) | Exact finite action, generated magnetic source, complete source transport, mixed cumulants, and exact counterterm | Actual fixed-g law; no magnetic non-Gaussianity or general retained even-response bound |
 
 ## Ninth-batch results and their model boundaries
@@ -1112,8 +1360,8 @@ without that model-specific boundary theorem.
 
 ## 5. Earlier results remain available
 
-The thirty-three notes from the first eight batches are unchanged in
-this ninth batch. The following table records the earlier baseline.
+The thirty-seven notes from the first nine batches are unchanged in
+this tenth batch. The following table records the earlier baseline.
 The fifth batch is committed at
 [3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
 
@@ -1181,19 +1429,20 @@ exploration and deliberately not repackaged as a new result.
 ## 6. The next actual-model gates
 
 1. **Close the actual fixed-g quartic odd projection.** In the
-   scalar route, FC retains every hardening order and removes all
-   higher colors in one conditional-noise budget. Prove vanishing
-   of S9.3 and a common response coefficient for its complete
-   conditional-amplitude marks. In the current route, QSC gives
-   the corrected two-mark covariance and pays bridges/forests;
-   control its remaining critical cyclic or bridge-scarcity error.
-   QEC pays parity-conditioned count tails and whole-FK-cluster
-   complement recovery. It still needs endpoint-uniform control
-   of the source cluster's intrusion. These are different concrete
-   routes; raw path avoidance or independent augmentation cannot
-   replace their unpaid events. The stronger block certificate and
-   scale-dependent corrector remain alternatives. PC's Poisson
-   obstruction does not rule out these narrower routes.
+   scalar route, FC and unit 7 CC retain every hardening order,
+   remove radial/higher-color noise, and pay the leading degree
+   contact. CM permits \(t=o(R^2)\) cluster-walk smoothing.
+   Prove a common q-mean over the attainable empirical rooted laws
+   in CM41; their actual invariance and Ward constraints are paid.
+   In the current route, QCA confines an unfavorable defect to the
+   parity mixture and pays new cyclic classes. Control that signed
+   error after annular normalization. QSI/AS pay the complete
+   source-cluster intrusion and record decoupling on the cone and
+   annular/growing-disparity families. Extend the needed full
+   separated-end regime or combine those families with a valid
+   splitting-density concentration argument. The stronger block
+   certificate and scale-dependent corrector remain alternatives;
+   PC's Poisson obstruction does not rule them out.
 
 2. **Control the strong law under spatial rescaling.** GP's moving
    relative action does not prove compactness or contraction of the
@@ -1211,7 +1460,9 @@ exploration and deliberately not repackaged as a new result.
    actual quadratic field without a stronger M0 premise. AF pays a
    specific finite mixed affine action and identifies the magnetic
    counterterm that a nonlinear contact quotient must retain.
-   Neither result bounds a general retained even interaction.
+   AS additionally pays complete fixed local quadratic defects
+   against remote two-point insertions. Its fixed-window constants
+   do not bound a general extensive retained even interaction.
 
 4. **Extend useful uniformity beyond the completed proxy theorem.**
    UP pays the compact resolvent family's local-IIC and observable
@@ -1252,51 +1503,58 @@ Earlier commits:
 [3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268),
 [2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549),
 [50b67e3](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c),
+[ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52),
 and
-[ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52).
+[632e6fe](https://github.com/ACACIA0047/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820).
 
-The ninth batch started from
-534333a2609094e7afb9df3a50a9d7817a4a6dd9.
-Three contributors developed FC, QSC, and QEC; the lead developed AF
+The tenth batch started from
+cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
+Three contributors developed CM, QCA, and QSI; the lead developed AS
 and integrated the actual-model frontier. The complete ENTRY and
 root guide were reread. Scope checks of newly derived arguments
 do not constitute an independent audit of inherited work.
 
 Four proof notes are added and only this unit's README and status
-are updated. The thirty-three earlier notes, ENTRY, inputs,
+are updated. The thirty-seven earlier notes, ENTRY, inputs,
 instructions, shared navigation, and other units remain unchanged.
 Publication uses the latest nonconflicting main tree with an
 expected-head, non-forced update. GitHub access has worked normally;
 no cache reset was needed.
 
-The starting snapshot added only unit 10 work since the eighth-batch
-publication. The prepublication refresh at
-150eea200aa9a1db5d78485121f9ad0b0a77b930 found concurrent work
-in units 1--7 and 9, all outside this unit. In the adopted FC inputs,
-SM, CN, and QT are byte-for-byte unchanged; OP and NC only add
-continuation pointers. ST and NA likewise add continuation pointers,
-with their adopted assumptions and formulas unchanged. The proof
-inputs remain at their specified snapshots.
+The starting snapshot includes new work in units 1, 2, 3, 5, 7,
+and 10 since the ninth-batch publication. This unit's prior notes
+are unchanged. Unit 7's complete cluster-coefficient note CC was
+read in full and explicitly adopted at this snapshot. Its uniform
+fixed-bond radial kernel, degree correction, and complete source
+replacement are credited in CM; they are not presented as new
+results of this unit. The prepublication refresh retained the same
+main head. All other-unit work is preserved.
 
-The lead inspected the relevant QG16, QC1--QC15, and CC1--CC14
-overlap, and credited the shared projection and contact-compensation
-mechanisms in FC and AF. Their distinct models, normalization, and
-uniformity claims are retained. No independent re-audit of these
-concurrent results was undertaken.
+The primary-source refresh examined the actual quartic correlation
+inequalities, the nearest-neighbor GS/MMS/spectral inputs, and the
+original Ising IIC geometry at their stated scopes. The new current
+comparison derives its distributional estimate directly from
+physical GKS/Wick response. No Ising source-deletion identity or
+four-dimensional Gaussian theorem is substituted for a quartic
+claim. New arguments were integrated without an independent
+re-audit of unchanged proofs.
 
 The AI Forum is reserved for one update of the existing result
-thread after publication: the complete conditional-amplitude
-reduction, suppressed source-cluster complement, and generated
-magnetic counterterm affect other units. No routine progress
-broadcast or new issue is needed.
+thread after publication: the direct local-current comparison,
+paid source-cluster intrusion regimes, and complete-mark smoothing
+affect other units. No routine progress broadcast or new issue
+is needed.
 
 On resumption, reread ENTRY.md in full and this status. Continue from
-FC17--FC47, QSC12--QSC29, QEC13--QEC34, and AF20--AF51.
-The direct unresolved quantities are the complete mark determinant
-S9.3, the source-connected cyclic/bridge error, and endpoint-uniform
-source-FK-cluster intrusion. Finite nonlinear contact closure must
-retain AF's magnetic correction. AQS, PB, SN, and MS remain paid
-dependencies.
+CM19--CM41, QCA11--QCA30, QSI3--QSI36, and AS3--AS32.
+The direct unresolved quantities are the common mark mean on the
+attainable empirical rooted laws, the unfavorable parity-mixture
+covariance, and the remaining full endpoint/exterior-current
+mixing regime. Source-cluster intrusion on the proved cone and
+annular/growing-disparity sets is a completed dependency.
+Unit 7 CC20--CC44, FC, QSC, QEC, and AF remain paid inputs.
+Finite nonlinear contact closure must retain AF's magnetic
+correction. AQS, PB, SN, and MS remain paid dependencies.
 QCP, PC, UP13--UP40 and CS15--CS37 remain paid dependencies.
 SO, BC11--BC30, CP20--CP36, EC9--EC26 and the prior GP/HO/CR/MD
 results remain active dependencies.
@@ -1307,3 +1565,4 @@ without a new mathematical reason.
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
 [NC]: https://github.com/ACACIA0047/ising-model-cache/blob/114837a7792bb32c1af6d35c535e0670de4f81aa/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md
+[CC10]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
