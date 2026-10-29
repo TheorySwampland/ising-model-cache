@@ -2,7 +2,191 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: global stopping weights and exact local insertion actions
+## Latest direction-2 continuation: local strong reference and controlled cutoff removal
+
+This batch starts from main
+`ab8d2bbfa87bde96c8da181ec60da16875abf0a5`, continuing this unit's
+`0576d407b26890734014f58d8faff8e5e15fffc7` publication. The complete
+ENTRY and root instructions were reread. The four intervening commits
+changed other units only. Their work is preserved, and no unchanged
+proof or numerical certificate was rerun. These are forward author
+derivations, with the original conformal-limit proposition still open.
+
+The new batch separates two ways to overcome the preceding cutoff
+restriction. A small positive amplitude gives an exact uncut local
+action at a fixed scale. For larger amplitudes, an explicit growing
+cutoff works on a merely logarithmic cell scale, with vanishing error
+on a whole physical window. Independently, the timed stopping record
+now has a finite-range strong pressure reference whose complete signed
+remainder has exponential moments. This permits actual local
+resampling while keeping the original exterior marginal.
+
+| New result | Scope and manuscript |
+|---|---|
+| Local strong pressure reference | One global microscopic order and finite-patch all-plus probabilities extract every local strong term from the exact stopping weight. The signed remainder costs a tunable decoder error rather than the original surface energy: [BSM5–BSM15](../work/balaban-stopping-moment.md). |
+| Complete exponential and entropy control | A positive expansion uses the joint selected-domain bound once per family. Both perturbation signs, their actual denominators, source transfer, and exterior-preserving local-reference resampling have explicit entropy bounds: BSM18–BSM41. |
+| Uncut weak-amplitude local action | An overlapping raw-spin block coupling proves uniqueness and boundary locality for the full nonlinear hidden kernel at an explicit amplitude of order n^-3. Integration of the actual first pressure derivative gives its exact complete local retained action: [BPL1–BPL33](../work/balaban-positive-locality.md). |
+| Local large-core removal | Condition jointly on large insertion cores and their raw support. Only the original cutoff comparison needs to contract. Actual averaging yields local anchor, pressure-increment and fugacity-response cutoff errors independent of total candidate volume: [BUA4–BUA26](../work/balaban-uncut-activity.md). |
+| Logarithmic physical cell scale | With n proportional to log(1/a), M proportional to log(1/a)/log log(1/a), and a decreasing but paid spatial rate, the complete cutoff action remains summable. The true uncut whole-window pressure has a finite-range approximation whose physical range vanishes: [BLW5–BLW26](../work/balaban-logarithmic-window.md). |
+
+### A local reference for the true stopping weight
+
+The previous full component correction Psi_D is nonnegative but has
+size up to 6 beta_c w_n abs(D), with w_n of order n^2. Instead of
+trying to pay an order-one exponential of that surface budget, BSM
+extracts a local pressure term. For hidden spins in a selected finite
+domain D, evaluate the exact and finite-patch plus probabilities along
+the restriction of one global lexicographic order. The all-plus
+partition identity gives
+
+\[
+ \Psi_D=A_{D,R}+\mathcal E_{D,R},\qquad
+ |\mathcal E_{D,R}|\le b_R|D|\mathbf1_D,
+ \quad b_R=w_ne_R,
+ \quad e_R=2\Delta^2\beta_c^2\chi\rho^{R-1}.
+\]
+
+The sum of A_(D,R) is a local site action depending only on the hidden
+mask and visible fields in a patch of radius R+1. Other hidden domains
+factor out of its finite one-site probability. All partition
+denominators and generated multispin terms are kept. Together with
+the original visible action and hard transcript constraints this
+defines one strong reference E_R. The exact record weight is
+exp(E_R+sum_D E_(D,R)) on its admissible support. Finite-modification
+ratios follow from the same exact stopping-fiber DLR identity.
+
+For a finite record window W let T_W sum the absolute residuals whose
+supports D^+ meet W. With the previous rooted count F_v and a_s=(2s+5)^3,
+
+\[
+ \log\nu(e^{tT_W})
+ \le L_W(t):=a_s|W|[F_v(\zeta e^{tb_R})-F_v(\zeta)],
+ \qquad tb_R<\vartheta-2\log124.
+\]
+
+Also nu(T_W)<=M_W=b_R a_s abs(W) G_v(zeta). For any complete signed
+perturbation abs(V_W)<=lambda T_W, both the global normalized tilt
+and the conditional tilt that preserves the actual exterior marginal
+satisfy
+
+\[
+ D_{\rm sym}\le
+ \frac{L_W(u\lambda)+u\lambda M_W}{u-1},\qquad u>1.
+\]
+
+For the conditional version, apply convexity on each actual exterior
+fiber and then use Jensen to average its logarithmic exponential
+moment. No conditional selected-domain rarity is assumed. Deleting
+the residuals meeting W therefore replaces the conditional record
+law inside W by the finite local partition kernel of E_R, leaving
+the outside marginal exactly unchanged. The same exact BSC decoder
+can be appended to compare complete original-spin laws.
+
+At fixed r, n proportional to log(1/a), and logarithmic K_n, choose
+R so that its mass exponent is 2 log n+(3+epsilon)log(1/a).
+The resulting whole-window symmetric entropy is
+O(a^epsilon n^-3), with bounded coarse pressure range and vanishing
+physical radius. Different patched laws are not asserted to be
+marginals of one global reference state, nor is repeated resampling
+controlled under the changed exterior law.
+
+BSM also keeps the volume prefactor in normalized tilted rarity and
+shows, by an explicit latent-variable example, why absolute joint
+rarity cannot remove it. Raising K to order n^2 is not a nontrivial
+alternative: the original normalized score has the deterministic cap
+C n 2^(-J). The local pressure extraction changes the reference at the
+fixed chart instead of making every bad flag disappear.
+
+### A genuine uncut action at weak positive amplitude
+
+BPL treats the full positive spin weight exp(sum_x u_x b_x), without
+restricting insertion-component sizes. Let
+
+\[
+ L=\max\{n+1,\lceil24\beta_c\chi\rceil\},\qquad
+ 0\le u_x\le U_*=[64\cdot8(2L+1)^3]^{-1}.
+\]
+
+An ordinary pair block coupling is transferred through the complete
+positive nonlinear weight using a finite transportation estimate.
+Summing over overlapping raw cubes gives disagreement creation at
+most 23/64 against deletion rate one. The proof uses the arbitrary-
+field covariance envelope only for the original pair law. It never
+assigns that theorem directly to the weighted posterior.
+
+The resulting hidden nonlinear kernel is unique, uniformly local on
+every retained record, and stable under arbitrary raw pins. Exterior
+forcing for truncated boundary blocks is charged separately. Exact
+differentiation of the finite nonlinear pressure gives
+
+\[
+ P_\Lambda^\tau(u)
+ =\sum_{x\in\Lambda}u_x\int_0^1K_{tu}^\tau(b_x)\,dt
+ =\sum_{x\in\Lambda}\sum_{k\ge0}\Phi_{x,k}^\tau.
+\]
+
+Finite raw patches, optional good-chart clipping, and a radius
+telescope give every term and a uniform exponential-diameter norm.
+For fixed coefficient-locality radius and large n, the norm is at
+most C U[p_U+p_U^(1-theta)n^(5theta)], with the explicit diameter
+condition in BPL31. Choosing theta<3/5 already makes it small at
+U=U_*, even without a rare-flag gain. The true retained marginal
+remains proportional to exp(P_Lambda) nu_int. Its strong critical
+law is not claimed to contract or become unique.
+
+### Local cutoff control and a logarithmic window
+
+For the general positive insertion range of BER, BUA decomposes the
+full family into large cores and the remaining size-M gas. It then
+conditions on the large cores' actual raw face spins. Active small
+candidates are separated from those pins, so their insertion ratios
+are bounded directly in the original kernel. Comparison uses only
+the unpinned cutoff gas's existing contraction, followed by actual
+averaging of the large-core geometry.
+
+For any requested anchor set A the resulting TV error is
+abs(A) Theta_M, independent of total candidate volume, where
+
+\[
+ \Theta_M=T_M\left[1+
+   \frac{B_M(t)((2M+1)^3+J_a\mathcal V(a))}{1-\kappa_0}\right].
+\]
+
+Here J_a is an explicit massive raw-pin influence and mathcal V(a)
+is the summable spatial profile in BUA19. Vacancy-pressure increments
+and true fugacity derivatives have corresponding local cutoff
+bounds. Separately renormalizing the retained law by Z versus Z_M
+still requires its own extensive pressure budget; the local
+conditional estimate does not remove that cost.
+
+BLW pays that whole-window budget using
+n=Theta(log(1/a)), M=ceil(A log(1/a)/log n), t<=n^(-b), b>3,
+Ab>3, and s_n=xi log n/M with 2xi<b-3. The exact BER contraction
+then tends to zero, and its complete remainder norm at diameter rate
+s_n/8 is at most exp(-abs(log rho)n/3+o(n)). The cutoff TV and pressure
+error over a fixed macroscopic window are at most a^(Ab-3-o(1)).
+Truncating the already convergent local action at the explicitly
+chosen radius gives uniform whole-window error tending to zero
+and physical support diameter O(a log(1/a)^3/log log(1/a)^2).
+
+### Current boundary and next useful step
+
+At fixed scale the full insertion action is now local in the explicit
+weak-amplitude regime. At larger amplitudes the cutoff comparison and
+the logarithmic physical-window approximation are controlled, while
+cutoff-independent fixed-scale locality remains open. The stopping
+record has a local strong reference with a small complete residual,
+including an actual exterior-preserving resampling bound. Its strong
+reference law, hard support, and original retained interiors remain.
+
+The next substantial target is a rarity-paid influence estimate for
+order-one positive amplitudes, or propagation of the strong local
+reference under a genuine critical scale change. Neither the new
+hidden-kernel uniqueness nor the averaged residual entropy estimate
+settles that propagation, a fixed pure-power normalization,
+non-Gaussianity, or full conformal covariance.
+
+## Previous direction-2 continuation: global stopping weights and exact local insertion actions
 
 This batch starts from main
 15b515e7baef229dc48c925aa722bb5cb84227ca, continuing the published

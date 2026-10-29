@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban stopping moment](work/balaban-stopping-moment.md) | Extract an exact local strong pressure reference; its signed component remainder has paid exponential moments and an exterior-preserving local-resampling entropy bound |
+| [Bałaban positive locality](work/balaban-positive-locality.md) | An explicit weak positive amplitude gives a unique nonlinear hidden kernel and an exact complete local action without any insertion-size cutoff |
+| [Bałaban uncut activity](work/balaban-uncut-activity.md) | Raw-pin decomposition of large cores yields local cutoff, pressure-increment and fugacity-response errors independent of the total candidate volume |
+| [Bałaban logarithmic window](work/balaban-logarithmic-window.md) | Logarithmic cells and a growing insertion cutoff give complete local actions and vanishing whole-window errors with shrinking physical range |
 | [Bałaban stopping action](work/balaban-stopping-action.md) | Exact complete weights of the timed stopping record, positive rare component corrections with actual-law interaction norms, nonlinear deletion control and one coherent approximate infinite decoder |
 | [Bałaban stationary cover](work/balaban-stationary-cover.md) | A finite-round local reveal schedule produces a global exceptional cover, almost surely finite components and an exact projectively consistent product disintegration |
 | [Bałaban exact remainder](work/balaban-exact-remainder.md) | The true bounded-core insertion gas has an exact local retained-spin action with a small complete diameter norm; explicit positive cutoff bounds connect it to the uncut gas |
