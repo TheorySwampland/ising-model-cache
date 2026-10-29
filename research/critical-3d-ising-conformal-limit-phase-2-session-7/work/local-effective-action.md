@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Status: author exploration with a complete derivation below, using the stated published abstract cluster-expansion theorem. This is not an independent review, a formal certification, or a literature-novelty claim. The original conformal-limit problem remains open.
 
+**Continuation interfaces.** [localized-response.md](localized-response.md) controls the first-order pair action through a finite-volume susceptibility and keeps the complete remainder's \(N/g^2\) cost explicit. [quartic-transfer.md](quartic-transfer.md) uses the source-derivative remainder's sign oscillations to obtain relative source and Binder comparisons in symmetric translation-invariant states. Neither result discards any generated interaction or proves critical infinite-volume stability of the sign law.
+
 ## 1. Result and scope
 
 Let \(G=(V,E)\) be any finite simple graph of maximum degree \(D\ge1\), let \(0\le J_{xy}\le B\), and let \(|h_x|\le H\). Use free boundary conditions and the **positive log-weight** convention

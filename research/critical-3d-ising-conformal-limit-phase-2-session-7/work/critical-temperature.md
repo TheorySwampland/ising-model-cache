@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles).
 
 Status: author exploration result with complete derivation below, using the published Wells comparison theorem and the published finite-set sharpness criterion. Not independently reviewed. This proves convergence of critical parameters, not a critical scaling limit or universality theorem.
 
+**Continuation update.** [critical-shift-quantitative.md](critical-shift-quantitative.md) now supplies the missing quantitative lower side, \(\beta_c(g)\ge\beta_c^{\rm Ising}-C/g\). Combined with the upper estimate proved here, this gives \(|\beta_c(g)-\beta_c^{\rm Ising}|\le C\log g/g\). The same continuation proves that a Bernoulli Wells radius squared \(1-C/g\), with fixed \(C\), fails its all-odd-moment criterion at sufficiently high orders. Statements below about the missing quantitative lower side describe the original batch; its proof and one-sided bound are preserved.
+
 ## 1. Result
 
 Let

@@ -7,6 +7,16 @@ sources. It concerns the conditional amplitude law at a fixed sign record
 and the actual soft-spin sign marginal. It does not replace that marginal by
 the nearest-neighbor Ising law.
 
+**Continuation update.** [quartic-transfer.md](quartic-transfer.md) removes
+the \(\ell^1\)-source loss for the conditional-mean remainder in the
+symmetric translation-invariant setting. It proves a scale-uniform
+\(O(g^{-1})\) Binder comparison with the actual sign field and an
+\(O(g^{-2})\) comparison after first-order source matching and covariance
+contact correction. Under a bounded variance for nonnegative test
+envelopes, any joint \(g(a)\to\infty\) now suffices for source and mixed-moment
+transfer in that setting. The general finite-graph estimates and sufficient
+windows below remain valid with their original, weaker assumptions.
+
 ## 1. Result
 
 Use the finite-graph model and notation of LE1–LE4, with maximum degree $D$,
