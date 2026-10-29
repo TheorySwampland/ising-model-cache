@@ -1,5 +1,7 @@
 # An explicit homogeneous infinite-volume hardening window
 
+**Thirteenth-batch continuation.** [UCH](uniform-completion-hardening.md) proves a separate original-Ising field bridge for every quadrature order and every completion critical Gibbs state, using one qualitative hardness cutoff specified through the actual critical Ising plus-boundary magnetization modulus and a finite Ising heatbath budget. It also identifies the exact order-one rescaled-Ising subclass. The efficient \(a^2g\to\infty\) window in the present note retains its actual-quartic free-state scope.
+
 Date: 2026-10-28 (America/Los_Angeles), fourth exploration batch. Status: complete author derivations with the dependencies identified below; not independently reviewed, formally certified, or a novelty claim.
 
 **Seventh-batch refinement.** [susceptibility-adaptive-window.md](susceptibility-adaptive-window.md), SW13–SW30, replaces the worst-case small parameter \(N^2/g\) by \(\min\{\chi_I(N),\chi_g(N)\}/g\). The lower ordinary FK envelope is controlled by the actual physical soft susceptibility, so either side may pay this condition. If one positive bump is tight at a proposed fixed exponent \(\Delta\), the sufficient law-and-moment transfer window improves to \(g(a)a^{3-2\Delta}\to\infty\). Tightness and the exponent remain explicit premises; the unconditional \(a^2g\to\infty\) conclusion below is retained.

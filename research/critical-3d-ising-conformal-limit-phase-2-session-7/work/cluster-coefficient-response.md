@@ -1,5 +1,7 @@
 # Conditional radii, bond response, and the cluster coefficient
 
+**Thirteenth-batch continuation.** [QCM](quantitative-complete-marks.md) pays explicit rates for the complete conditional-radius and corrected bond marks, their biased empirical means and their full-field scalar projections, uniformly on the hardening intervals where their common exponential locality bound holds. The full higher-order remainder is included, and the same modulus controls entire sources and actual magnetic-tilt comparisons within each model.
+
 **Twelfth-batch continuation.** [IM](cluster-iic-scalar-identification.md) now identifies the complete bounded coefficient with a fixed own-sign IIC mean, proves its empirical concentration under the actual source-mass bias, and retains every hardening order. [GF](critical-geometric-flow.md) uses this fixed-parameter scalarization to pay the integrated normalized-shape source drift; the extensive geometric response remains open.
 
 **Eleventh-batch continuation.** [six-color-response.md](six-color-response.md), SX34–SX44, uses the complete conditional mean below as a color-linear retained source. Its normalized physical endpoint correction is \(O(\tau/\chi)\), and its exact evolution retains a color-zero bond score and color-one coefficient drift, with every order included. [degree-channel-constraints.md](degree-channel-constraints.md) adds local degree constraints without inferring the missing scalar concentration. The complete zero-source action also supplies BP's critical-curve comparison.

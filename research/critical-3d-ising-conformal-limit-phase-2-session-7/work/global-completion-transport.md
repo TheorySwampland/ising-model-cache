@@ -1,5 +1,7 @@
 # Global own-critical completion transport with a prescribed field accuracy
 
+**Thirteenth-batch continuation.** [UCH](uniform-completion-hardening.md), UCH12–UCH29, gives a hardness-only cutoff valid for every alphabet order and every completion critical state, with an explicit local DLR budget involving the original critical Ising plus-boundary magnetization. Combined with GT, its joint approximation condition is \(N\ge N_n\) or \(g\ge G_n\); the hard branch permits bounded alphabets. The cutoff remains qualitative, and the actual-quartic \(a^2g\to\infty\) window retains its separate scope.
+
 Date: 2026-10-29, America/Los_Angeles. Twelfth exploration batch.
 Starting main: 40a552f42f1e9cab3f39244c310d57bcc18f3796.
 The complete [ENTRY.md](../ENTRY.md) was reread.

@@ -1,5 +1,7 @@
 # Local bond responses and the one unresolved degree statistic
 
+**Thirteenth-batch continuation.** [QCM](quantitative-complete-marks.md) gives explicit rates for the complete quadratic-degree representative's empirical scalar law and full-field projection, with the complete \(O(g^{-3})\) coefficient retained. The estimates are uniform on the established hardening intervals with a common exponential locality bound and also pay entire sources and all fixed mixed moments.
+
 **Twelfth-batch continuation.** [IM](cluster-iic-scalar-identification.md), IM25–IM35, identifies the complete quadratic-degree representative with the physical/own-sign scalar and proves deterministic original-Ising degree frequencies using a separately scoped published Ising IIC input. The higher-order coefficient is retained. This closes the fixed-law empirical scalar question, without identifying different critical priors or bounding their extensive geometric response.
 
 **Eleventh-batch continuation.** [degree-channel-constraints.md](degree-channel-constraints.md) derives additional exact constraints on the remaining degree statistic from edge-excluded bond contacts and neighboring degree counts, and records the limits of histogram positivity and finite radial Ward truncations as closure mechanisms. The actual complete coefficient and fixed-hardness remainders below remain in force. [six-color-response.md](six-color-response.md) identifies the same degree square in the first complete bond-action score; that bulk covariance is distinct from single-cluster coefficient concentration.

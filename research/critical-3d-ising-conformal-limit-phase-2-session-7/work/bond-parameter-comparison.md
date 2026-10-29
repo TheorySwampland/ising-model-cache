@@ -8,6 +8,8 @@ The complete unit ENTRY was reread, including its remote copy.
 Status: author derivation with the stated inherited inputs; no
 independent review, formal certification or literature-priority claim.
 
+**Thirteenth-batch continuation.** [GCR](geometric-cluster-response.md) uses BP's associated monotone score cone to construct a common positive thermal opening flow and bounded softness velocity for the complete action, without assuming conditional soft-bond attractiveness. Its merger response retains the critical-versus-calibration slope mismatch and the unpaid growing-scale covariance.
+
 ## 1. Results and exact model scope
 
 The previous [CV](calibration-variation.md) established continuity,

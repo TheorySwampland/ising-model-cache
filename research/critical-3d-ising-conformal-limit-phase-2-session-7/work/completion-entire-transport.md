@@ -1,5 +1,7 @@
 # Entire source transport at the completions' own critical points
 
+**Thirteenth-batch continuation.** [UCH](uniform-completion-hardening.md) supplies an alternative qualitative hardness cutoff for entire-source, full-field and admissible tilted-law transport to original Ising, uniformly over every alphabet order and every completion critical Gibbs state. Its proof retains an explicit finite Ising Poisson cost and the actual critical Ising plus-boundary magnetization modulus; no rate for that boundary modulus is presumed.
+
 **Twelfth-batch continuation.** [CH](completion-compactified-hardness.md) pays normalized local convergence over the compactified hardness family, including the pure-quartic and Ising endpoints. [GT](global-completion-transport.md) then gives one qualitative own-critical alphabet cutoff for every positive hardness and every completion critical Gibbs state, with any prescribed selected source accuracy, an explicit \(H_{-5}\) exponential-norm coupling bound, and admissible tilted Wasserstein estimates. No effective alphabet-size rate is asserted.
 
 Date: 2026-10-28, America/Los_Angeles. Eleventh exploration batch.

@@ -7,6 +7,8 @@ Status: new author derivations from the inputs explicitly identified
 below, without independent review, formal certification or a
 literature-priority claim.
 
+**Thirteenth-batch continuation.** [GCR](geometric-cluster-response.md), GCR1–GCR39, writes the complete finite geometric response as a positive thermal opening flow with bounded softness velocity, supported on mergers of two source-bearing clusters. The calibrated shape response is a covariance under that merger law; the actual critical path retains its slope-mismatch thermal term. The growing-scale response-weighted covariance and amplification remain unpaid.
+
 Session 8's current-limit identification now supplies a fixed
 physical/own-sign amplitude at each fixed positive hardness.
 The companion

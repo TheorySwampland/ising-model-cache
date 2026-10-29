@@ -7,6 +7,8 @@ Status: author derivation with the inherited and concurrent in-unit
 inputs identified below; not independent review or a priority claim.
 ENTRY.md was reread in full.
 
+**Thirteenth-batch continuation.** [GCR](geometric-cluster-response.md) converts the complete remaining bond score into positive opening flows and explicit cluster-merger increments, including entire sources and a finite convex certificate. This keeps every action order and distinguishes the actual critical slope from the finite variance-calibration slope; no vanishing of the resulting growing-scale geometric covariance is proved.
+
 The sixth-color diagram in SS and LT is marginal under the available
 infrared upper bound. This note does **not** prove that its standalone
 sign-score insertion decays. Instead, the complete physical response

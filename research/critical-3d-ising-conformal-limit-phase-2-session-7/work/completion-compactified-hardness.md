@@ -1,5 +1,7 @@
 # Relative critical convergence and the two hardness endpoints
 
+**Thirteenth-batch continuation.** [UCH](uniform-completion-hardening.md) converts the all-order hard endpoint into an all-critical-state field bridge using one qualitative hardness cutoff; its local DLR bound separates an explicit finite Ising heatbath cost from the original critical Ising plus-boundary magnetization modulus. [Compactified current projection](compactified-current-projection.md) extends the normalized actual-current and IIC family through the pure-quartic endpoint, with its stated within-model source scope.
+
 Date: 2026-10-29, America/Los_Angeles. Twelfth exploration batch.
 Starting main: 40a552f42f1e9cab3f39244c310d57bcc18f3796.
 The complete [ENTRY.md](../ENTRY.md) was reread.
