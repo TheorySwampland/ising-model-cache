@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles). Second exploration batch, starting
 from `main@56d8b6748f6528c962bb6f63b45124b61c485f04`.
 Status: author derivation, without independent review or a novelty claim.
 
+**Third-batch continuation.** [Matched scalar response](matched-scalar-response.md) applies an inherited theorem to the fixed odd record $B+\kappa qH/2$, giving the common spin-amplitude coefficient $\lambda_B+\kappa\lambda_{qH}/2$ and a qualitative $o(1)$ matching error, uniformly for bounded $\kappa$. [Analytic scalar response](analytic-scalar-response.md) supplies the explicit $O(R^{-1})$ response identity for every fixed source derivative before matching. The total matched remainder has no claimed rate. Estimating the even scalar $D_w+\kappa C_{E,w}$ and identifying a thermal response remain open; the earlier unmatched-odd statements below record the second-batch boundary.
+
 ## 1. Outcome and fixed objects
 
 The scalar Hessian contact $P$ from

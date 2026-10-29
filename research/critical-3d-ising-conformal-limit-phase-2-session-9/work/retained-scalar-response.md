@@ -4,6 +4,8 @@ Date: 2026-10-28 (America/Los_Angeles). Session 9, second exploratory batch. Bas
 
 The complete local [ENTRY.md](https://github.com/ACACIA0047/ising-model-cache/blob/56d8b6748f6528c962bb6f63b45124b61c485f04/research/critical-3d-ising-conformal-limit-phase-2-session-9/ENTRY.md) was reread for this continuation. This note extends the first-batch scalar Hessian calculation. It is an author derivation, not an independent review of that batch.
 
+**Third-batch continuation.** [Matched scalar response](matched-scalar-response.md) applies the inherited fixed-local-odd projection theorem to $B$ and $qH$: their normalized smooth fields match fixed multiples of the original spin field in every finite $L^p$, under the stated M0 premise and unconditionally at actual variance normalization. The matching is qualitative; the explicit response remainder below retains its separate $O(R^{-1})$ rate. [Analytic scalar response](analytic-scalar-response.md) extends that quantitative response identity to entire sources and every fixed polynomial. [Contact representatives](contact-representatives.md) gives a radius-two representative for $B$. The even core remains uncontrolled. Statements below about unidentified odd matching describe the second-batch boundary, now advanced by these notes.
+
 ## Status and strongest result
 
 The local scalar anisotropy contact has a response decomposition into an explicit even scalar core and an explicit odd local field-redefinition insertion. All remaining contact and profile errors tend to zero at the target powers. Under one stated positive-bump second-moment bound, the odd insertion is uniformly bounded in $L^2$, and a lattice-difference part of it is paid with an additional $a^2$ factor.

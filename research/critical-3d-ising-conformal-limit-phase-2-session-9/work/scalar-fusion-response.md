@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Session 9, second exploration batch, starting from `main@56d8b6748f6528c962bb6f63b45124b61c485f04`. The unit's full ENTRY.md was reread before this continuation.
 
+**Third-batch continuation.** [Scalar center curvature](scalar-center-curvature.md) retains the quadratic source-center correction that was part of the recentering error below. The remaining error is $O(M^2a^7/b_a^2)$, hence $O(R^{-2})$ at actual variance normalization, while the retained curvature itself is only bounded by $O(1)$ there. An exact formula on the actual vertex and plaquette midpoint grids separates this correction into an even pair channel and the original plaquette shear response. No scalar irrelevance or stress matching follows from this improvement.
+
 ## 0. Results and proof boundary
 
 The quadratic scalar already constructed in this unit has a useful exact factorization:
