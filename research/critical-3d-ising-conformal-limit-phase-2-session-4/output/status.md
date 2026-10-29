@@ -2,44 +2,65 @@
 
 Updated: 2026-10-29 (UTC). Task: exploration.
 Direction: magnetic pressure, finite scale, and ordinary FK boundary screening.
-Current mathematical baseline: main `39a4810d2c907ef780a912477bb43278d53adcad`.
-Concurrent pin-result reading: `51f508d6adac2c2e2b56461c02457646da5acf4b`.
-Previous unit publication: `53cf77c3a579a643986171e287003d2462717fa8`.
+Current mathematical baseline: main 25ae21286e9a5065ea943f6226ae63ccbe300daf.
+Previous unit publication: 82d9df67e7ada7d8c56190158f78e12aea6f51d0.
+Concurrent publications were preserved; exact publication parent is recorded
+by the commit containing this status.
 
 The complete [ENTRY.md](../ENTRY.md), [problem](../input/problem.md),
 input README and direction were read; ENTRY was reread in full for this
-continuation. Earlier batches developed boundary concentration, pressure
-matching, mixed response and annular covariance. This batch bounds the
-selection cost of the actual reweighted pin process, improves the spatial
-pressure-capture budget using the published sliding infrared bound, and
-identifies the adjacent-pair estimate still missing from thermal screening.
-This record describes written exploratory derivations, not independent
-review, formal verification, or literature novelty.
+continuation. This batch proves an ordinary physical boundary variance
+deficit on the already paid positive-density annular scales, pays the
+replacement of the correlated magnetic record by independent plus pins,
+and identifies both an exact current-component feedback term and an
+adjacent-edge FK thermal score. This record describes exploratory author
+derivations, not independent review, formal verification, or literature
+novelty.
 
 ## 1. Strongest conclusion
 
-**The full Physics Atlas #13 proposition remains open.** There are now
-quantitative original-model links between boundary load and a surviving
-fourth-cumulant deficit. A positive-density annular covariance estimate is
-proved unconditionally, while the required averaged upper bound on boundary
-load remains open. A separate pressure--Binder theorem quantifies what a
-Gaussianizing record family would force: pressure-field collapse and a
-diverging physical region needed to capture homogeneous response or free-box
-pressure. No unconditional non-Gaussian tangent, nonzero pressure tangent,
-fixed pure-power normalization, full-sequence limit, or complete Möbius
-covariance is claimed.
+**The full Physics Atlas #13 proposition remains open.** The ordinary
+plus boundary now has a proved fixed fractional variance deficit on a
+positive lower density of the stated geometric scales. Its finite-source
+realizations still have diverging normalized source strength. This does
+not supply a fixed-time nonlinear response, a positive Binder floor,
+or a bound on the ordinary boundary mean.
 
-The pointwise record-response estimate controls selection by a small
-fraction of the actual variance loss. Its critical growing-time consequence
-is a shared concurrent result: session 3's newly published posterior-
-martingale proof is stronger, paying selection over the full time axis
-and giving total conditional nonlinear response tending to one. Its full
-proof was read and is credited below. This unit's additional interface is
-the pointwise generator comparison, the pure-birth stochastic sandwich,
-and the spatial window for exterior-source experiments. The new spatial result
-sharpens the necessary physical capture radius to
-`c B_R^(-(2-p)/(2p))` on the stated pressure records; it supplies no bounded
-capture radius.
+Before publication, session 3's concurrent
+[pin-poissonization at 15b515e7](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
+was read in full. It proves the stronger complete-record entropy and
+full-spin total-variation realization for an explicit independent pin
+law, and a scalar conditional distribution flow on compact time intervals.
+Independent-pin realizability is therefore a shared concurrent result.
+The own-unit note credits and transfers that theorem to its probability
+convention; its direct field-norm costs and geometric response split
+remain separately derived.
+
+At every bounded normalized magnetic time, independent plus pins with
+probabilities \(\tanh(tw_i)\) reproduce the actual tilted field law with
+a paid error \(O(t^2\rho_R)\) in a fixed negative Hermite Wasserstein norm,
+where \(\rho_R=\sqrt{\chi_R/R^3}\le CR^{-1/2}\).
+A common independent pin process reproduces the full field distribution
+flow in Wasserstein distance, uniformly on compact time intervals in
+probability. Both their Gaussian regression loss and their
+direct interception of the original sourced current component vanish.
+Any surviving fixed-time variance loss is therefore carried by the
+collective conditional feedback terms isolated below.
+
+The physical wired-cluster law has an exact bridge/cut thermal score.
+Its nonlinear screening shift is bounded below uniformly over the actual
+random free complements. The remaining conditional energy term and the
+localization to a useful partial cooling profile are still unpaid.
+No non-Gaussian tangent, nonzero pressure tangent, fixed pure-power
+normalization, full-sequence limit, or complete Möbius covariance is
+claimed unconditionally.
+
+Earlier selection and pressure results remain in force. Session 3's
+concurrent posterior-martingale theorem already exhausts the full
+integrated nonlinear response and pays selection over all time; this
+unit's pointwise generator comparison and exterior pressure window are
+separate interfaces. The source-time localization and coherent boundary
+load remain the central missing estimates.
 
 Keep the original normalization throughout:
 
@@ -53,6 +74,17 @@ Here `mu` is the infinite-volume critical free state. The plus measure
 is the ordinary box law; there is no extra fixed-plus inner shell.
 
 ### Current batch
+
+| Result | Status and exact scope | Derivation |
+| --- | --- | --- |
+| Ordinary physical boundary removes a fixed variance fraction | The inherited all-pattern covariance minimum and DLR give \(V(F)-\operatorname{Var}_{\Lambda,+}F\ge \operatorname{Var}(E[F\mid\sigma_{\partial^{\rm ext}\Lambda}])\ge\operatorname{Cov}(F,G_{\rm ext})^2/\operatorname{Var}G_{\rm ext}\). The paid annular covariance gives a fixed fractional loss on a positive lower-density grid. | [ordinary-boundary-variance.md](../work/ordinary-boundary-variance.md), OB8--OB15; universal field-envelope theorem explicitly credited to Phase 1 |
+| Finite exterior realization with its full source cost | A field \(3\log(R+2)\) on the actual exterior neighbor layer approximates the hard-plus variance with relative \(O(R^{-1})\) error. A separate credited inverse-covariance construction uses a vanishing per-site field in the exterior annulus. Both have diverging normalized source time; the annular selection parameter also diverges. | ordinary-boundary-variance, OB20--OB31 |
+| Independent plus pins approximate the true magnetic field, with concurrent credit | The exact record law dominates independent pins \(q_i=\tanh(tw_i)\); an ordered coupling adds at most \(t^2v\) pins in expectation. Its observable error is at most \(t^2Mv\). In the critical field this gives \(W_{1,\mathcal H}\le Ct^2\rho_R\), every fixed mixed-moment transfer, and a full-field conditional distribution flow uniformly at bounded times. Concurrent session 3 supplies the stronger full-record entropy and full-spin TV theorem, explicitly adopted. | [independent-pins.md](../work/independent-pins.md), IP3--IP29a, IP37--IP40 |
+| The surviving pin response is collective | Product concentration and a finite-parity covariance lower bound make the Gaussian Schur loss negligible. The exact current split separately makes direct pin/component interception negligible; the remaining nonnegative complement-likelihood damage matches the actual fixed-time variance loss up to a vanishing error. No lower bound for that damage is assumed. | independent-pins, IP30--IP33; [pin-component-feedback.md](../work/pin-component-feedback.md) |
+| Exterior pressure experiment retains its normalization | For \(F=hY_R\), pins of density \(\tanh h\) in radius \(L=\ell R/\sqrt{z_R}\) approximate the actual finite-source field at cost \(C\ell^2m_c(h)\). This is paid when \(\ell^2P(h)/h\to0\); it does not assert pressure capture or permit silently dividing by \(\sqrt{z_R}\). | independent-pins, IP34--IP36; pin-component-feedback for the sharper direct-hit budget |
+| Original FK geometry supplies an adjacent thermal score | A weighted bridge/cut pairing identifies the conditional wired-cluster score and its coalescence flux. Lebowitz and size-biased Jensen pay a nonlinear bound on every actual random complement. With all original edges, the critical finite-size criterion gives a score shift at least \(c\sqrt R\) and variance at least \(cR\). The conditional energy term remains. | [wired-cluster-score.md](../work/wired-cluster-score.md), WC3--WC19; the all-edge lower bound is not asserted for arbitrary partial cooling |
+
+### Retained selection and spatial-pressure batch
 
 | Result | Status and exact scope | Derivation |
 | --- | --- | --- |
@@ -284,6 +316,86 @@ this allows `ell->infinity` sufficiently slowly. PS31--PS35 prove this
 even for an exterior `D`; they do not assert that such a source produces
 the missing fixed variance loss or captures a fixed pressure fraction.
 
+### Paid exterior endpoint and independent-pin geometry
+
+The new ordinary boundary result changes the endpoint question. With
+the exact annulus from AV5, put \(C_R=\operatorname{Cov}(S_R,G_R)\).
+At its paid good radii \(C_R>V_R\), the original-state DLR projection
+and the inherited all-plus covariance minimum give
+\[
+ V_R-\operatorname{Var}_{B_{2R},+}S_R
+ \ge\frac{C_R^2}{\operatorname{Var}_\mu G_R}
+ \ge\delta_K V_R,\qquad \delta_K>0.
+ \tag{S4-6}
+\]
+The old annular theorem supplies a lower index density greater than
+0.22 for these radii. This is a physical boundary endpoint, with no
+inner shell and no change in the denominator. The inherited comparison
+tests arbitrary signed linear observables; it was adopted only after
+the complete Phase-1 Hessian/Schur and posterior proofs were read.
+
+The explicit finite-layer source realizes half of S4-6, but its
+normalized time is at least \(cR\log R\). The finite-annulus inverse-
+covariance realization has vanishing per-site field and normalized
+time of order \(R^{3/2}\); its sufficient selection parameter diverges.
+Thus a loss inside the already controlled fixed-time or pressure
+window remains an additional geometric estimate.
+
+There is now a paid independent spatial experiment for that estimate.
+For \(X_R=\Psi_R(f)\), choose independent
+\(q_{R,x}=\tanh(t b_R f(x/R))\), and then condition the original free
+state to plus on the chosen sites. The averaged conditional field law
+and the actual tilt by \(tX_R\) have Wasserstein distance at most
+\(Ct^2\rho_R\) in a common fixed negative Hermite space. Product
+tensorization makes the random conditional law concentrate about the
+actual tilted law at every bounded source time.
+
+This approximation retains the exact conditional laws and pays their
+record weighting. It leads to two nonnegative response decompositions.
+For Gaussian regression, let
+\(L_A=c_A^{\mathsf T}G_A^{-1}c_A\) and
+\(\mathcal S_A=1-\operatorname{Var}_{\mu_A}X_R-L_A\ge0\).
+Then, uniformly on bounded time intervals,
+\[
+ \mathbb E_\nu L_A=O_T(\rho_R),\qquad
+ \mathbb E_\nu\mathcal S_A
+ =1-\operatorname{Var}_{\mu_{R,t}}X_R
+   +O_T\!\left(\rho_R\sqrt{\log(e/\rho_R)}\right).
+ \tag{S4-7}
+\]
+The Schur comparison is inherited. Independent-pin realizability overlaps
+with the stronger concurrent full-record result; this note retains its
+direct full-field norm, conditional distribution flow and critical errors.
+
+For the original sourced-plus-vacuum current component, switching gives
+a direct-hit loss at most \(tM_R\), with \(M_R=O(\rho_R)\).
+The rest of the conditional variance loss is the nonnegative change
+in all-plus probabilities on the free complement of the component.
+The companion note keeps the exact squared likelihood ratio and uses
+finite outer-volume limits; it does not assume that an infinite-volume
+complete component is finite. A direct encounter with independent pins
+therefore cannot supply a leading fixed-time response. The collective
+complement feedback is an explicit remaining target.
+
+For physical FK screening, a separate exact identity pairs opening a
+closed edge from the wired cluster into a free cluster with closing the
+resulting bridge. Its \(q=2\) weight produces an adjacent coalescence
+score \(H_r\). At the original critical couplings and with every physical
+edge included,
+\[
+ -E_tH_1\ge
+ \frac{t(N_R-E_tW_R)}
+ {\tanh\beta_c(1+\sqrt3\,t\sqrt{V_R})}.
+ \tag{S4-8}
+\]
+The free-complement cluster moment bound making this nonlinear estimate
+uniform is proved in the actual random domain. But
+\(\partial_s\log Q_{J+sr}(t)
+ =E_tq_r-Eq_r+E_tH_r\) still contains the conditional energy change.
+That energy is not pointwise monotone even for positive-probability
+wired sets in the actual critical box. No averaged sign or useful
+thermal-interval bound is inferred from the pointwise obstruction.
+
 ## 4. Failure record
 
 The following attempts did not close the geometric bound:
@@ -335,8 +447,10 @@ The baseline session-2 manuscripts used at their stated scopes are
 [pressure-record-selection](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-record-selection.md),
 [magnetic-scale](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/magnetic-scale.md),
 and [boundary-load](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md).
-The new concentration, Fisher and source-profile proofs require no
-frozen signed-Loewner assertion. The optional contact conclusion retains
+The earlier concentration, Fisher and source-profile proofs require no
+frozen signed-Loewner assertion. The present ordinary-boundary and
+Schur-slack results explicitly adopt the now fully read Phase-1 field-
+envelope and all-plus Schur comparisons at their finite-graph scope. The optional contact conclusion retains
 the frozen covariance input explicitly; it is not included in the
 unconditional boundary estimates.
 
@@ -376,6 +490,45 @@ a Gaussian-reference boundary window. The addition in PB is its finite
 Binder-controlled estimate and the resulting charge, radius, scalar-law
 overlap and actual free-box pressure rates. No extra conditional
 susceptibility floor or regular-variation premise is adopted.
+
+The current batch additionally read in full, at
+ad44e35149b82033b1705c47aabe30227b469c73 in the original repository:
+
+- The base unit's field-envelope-posterior-slack and schur-pinning-capacity:
+  the all-pattern covariance minimum, posterior slack and finite-field
+  inverse-covariance comparison. The old all-scale dilute interior pin
+  construction and its Gaussian calibration remain credited as prior.
+- Unit 3.3.2's fourth-cumulant-matrix-and-field-comparison:
+  the complete DSS-Hessian and two-ghost Schur derivation.
+- Unit 3.3.4's ghost-critical-geometry: only its finite two-leg component
+  identity GG7--GG8 is adopted for the pin feedback calculation.
+  Its sixth-order and adaptive-bridge claims are not new premises here.
+
+The concurrent session-3 pin-poissonization manuscript was read in full
+at 15b515e7baef229dc48c925aa722bb5cb84227ca before publication. Its
+posterior coordinate quadratic variation pays a complete-record Poisson
+relative entropy. IP37 explicitly adopts that stronger theorem, and
+IP38--IP40 transfer its full-spin TV comparison from probabilities
+\(1-e^{-tw_i}\) to \(\tanh(tw_i)\). Its scalar compact-time conditional
+flow is credited in the full-field continuation IP29a. The direct
+coupling and component feedback proofs do not depend on its entropy
+estimate.
+
+Session 2's complete pin-response-density note at 25ae2128 was read
+for its earlier single-pin Wasserstein coupling; this batch adds the
+simultaneous independent record law and its full-field approximation.
+Session 8's complete compensated-thermal-score note at that snapshot
+controls a checkerboard conditional kernel. It does not pay the physical
+wired-cluster score or the remaining TC22 adjacent-pair cancellation.
+Session 7's new free-box variance capture concerns zero-field variance,
+not homogeneous pressure capture. Neither statement is used outside
+that scope.
+
+The concurrent session-6 coherent-boundary-information note at 756b8757
+was read in full. Its Gaussian-smoothed endpoint entropy is comparable
+to the same \(u_R^2\), while a bounded Shannon code can still select a
+rare all-plus atom. It therefore does not pay the coherent boundary
+load in S4-1. The current proofs do not require its entropy estimates.
 
 Primary sources opened at the necessary scope:
 
@@ -423,37 +576,39 @@ Primary sources opened at the necessary scope:
 
 ## 6. Continuation and publication
 
-The next batch should prioritize time or spatial localization of a paid
-response, the actual upper boundary estimate S4-1, or a uniform finite-size
-pressure-capture estimate on the same pressure records. S4-5 now isolates
-genuine conditional nonlinear response; keeping a positive fraction on a
-bounded normalized-source interval would be a substantive next step.
-SP18 sharpens what a free-box estimate must pay: a bounded physical
-enlargement capturing a fixed pressure fraction forces a pressure variance
-and Binder floor. An effective action with a critical exterior reference
-is not automatically this free-box pressure.
+The next investigation should target a lower bound for the collective
+component-complement feedback under the independent pins, or a positive
+fraction of the ordinary exterior variance loss inside a source window
+whose selection and observation costs are already paid. The new exact
+product-pin approximation makes both questions experiments in the
+original lattice model. Direct component interception and the Gaussian
+regression part have vanishing budgets at fixed normalized time.
 
-For the direct response route, the global positive-source response bound
-and the positive-density exterior covariance premise are now paid. What
-remains is to bound the ordinary boundary cap on enough of those scales,
-or directly prove a surviving mixed fourth deficit. Partial thermal
-deformation retaining the energy-spin cumulant cancellation is still a
-possible mechanism. No further diagnostic smoothing or independent
-annulus multiplication is needed for the present reduction.
+A second concrete target is the conditional free-energy change in
+WC19 together with a localization of its bridge/cut flux to a useful
+partial cooling profile. The exact free-complement moment estimate is
+uniform in holes, so it need not be replaced by an unproved reflected
+box estimate on a deleted domain. The positive all-edge flux alone does
+not furnish the missing screening-probability lower bound.
 
-Only this unit's work and status files are part of the publication.
-Root instructions, input, other research units and frozen navigation
-remain unchanged. Concurrent unit publications through main
-`84df59bbd19ba312d29ce69038e565e91b070050` were observed and preserved.
-The concurrent session-3 pin proof was read and credited at its fixed
-revision; other new concurrent results are not additional premises here.
+The averaged ordinary boundary load S4-1 and a genuine finite-size
+pressure-capture theorem remain alternative routes. Ordinary boundary
+variance removal is now proved on the stated positive-density scales;
+an upper mean bound, a nonlinear surplus at controlled time, and the
+pressure amplitude are still missing. The earlier necessary pressure
+capture radius and its Gaussian-source-envelope limitation remain
+unchanged.
+
+Only this unit's four new work notes and this status are part of this
+natural publication batch after 82d9df67. Root instructions, input,
+other units and frozen navigation remain unchanged. Concurrent main
+publications through 15b515e7baef229dc48c925aa722bb5cb84227ca were observed.
 Publication uses the current main tree and an expected-head update,
-preserving any later concurrent work as well. The two complete new proof
-notes, the thermal continuation, the mixed-response attribution, and
-this status form one natural batch after `53cf77c`.
+preserving any later parallel work as well. GitHub access was available;
+no cache reset was needed.
 
-The complete original task is still the fixed-model joint proposition
-in input/problem.md. The mathematical limit reached here is the unpaid
-boundary upper bound, fixed-time nonlinear response, or finite-size
-localization input. Selection cost is now controlled in the displayed
-windows; the physical variance drop and the needed amplitude remain open.
+The complete original task is still the joint fixed-model proposition
+in input/problem.md. This batch reaches an explicit remaining geometric
+limit, not a resolution of that proposition. No fixed pure-power field
+normalization, all-real-mesh uniqueness, full OS package, smooth separated
+hierarchy or special conformal transformation law is supplied.
