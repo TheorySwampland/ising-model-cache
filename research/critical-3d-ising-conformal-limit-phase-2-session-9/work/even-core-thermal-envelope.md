@@ -6,6 +6,14 @@ The full session-9 `ENTRY.md` was reread. This is an author derivation,
 without an independent review or a claim of literature priority.
 Other units were read only.
 
+**Fifth-batch continuation.** The [local-even Laplace bound](even-core-laplace-control.md)
+upgrades the variance and one-even-insertion conclusions below to uniform
+exponential moments and all fixed mixed moments of finitely many even
+fields and magnetic fields. Its two budgets distinguish the bubble
+variance from the local Green potential. Under target-power M0 with
+$\Delta>1/2$, all finite moments of the $a^2$-normalized even fields vanish.
+This supplies no signed thermal matching coefficient.
+
 ## 1. Outcome and exact scope
 
 The remaining scalar core has an actual-model estimate. Every fixed

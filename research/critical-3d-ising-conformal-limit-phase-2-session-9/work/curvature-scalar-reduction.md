@@ -2,6 +2,16 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Fourth exploration batch, starting from main at 64f94979ed2fff7b8623f0e20c02447b33f4c6db. The session-9 ENTRY.md was reread in full. This is an author derivation and source adoption, without an additional independent review.
 
+**Fifth-batch continuation.** The [scalar-annulus note](scalar-improvement-annuli.md)
+constructs the associated improvement on its actual staggered grids,
+retains the linked trace contact, and bounds its magnetic response uniformly
+over expanding conformal annuli. Target-power M0 makes this response vanish
+for every radius schedule. The whole random observable has a narrower,
+explicit radius window. The [Laplace extension](even-core-laplace-control.md)
+also supplies all finite mixed moments of the fixed-test even fields.
+Neither result proves the unconditional scalar susceptibility deficit or
+controls the raw signed stress remainder.
+
 ## 1. New conclusion
 
 The retained curvature in the preceding [scalar-center note](scalar-center-curvature.md) has a sharper original-model description. Its raw shear part and all differences between the three even face-diagonal orientations vanish in ordinary $L^2$ at rate $O(a^{1/2})$. After retaining the exact midpoint grids and paying the changes of anchor, only one scalar remains:

@@ -1,0 +1,131 @@
+{
+  "cubic": {
+    "U_coefficients": {
+      "10": "-48",
+      "12": "80",
+      "14": "-264",
+      "16": "1016",
+      "18": "-2712",
+      "6": "-8"
+    },
+    "U_over_m_coefficients": {
+      "10": "-48",
+      "12": "64",
+      "14": "-264",
+      "16": "824",
+      "18": "-2472",
+      "6": "-8"
+    },
+    "contributing_configurations": {
+      "connected:boundary=10": 114,
+      "connected:boundary=14": 243,
+      "connected:boundary=16": 12,
+      "connected:boundary=18": 20,
+      "connected:boundary=6": 24,
+      "pair_and_singleton:boundary=16": 126,
+      "three_singletons:boundary=18": 20,
+      "two_singletons:boundary=12": 7746
+    },
+    "finite_box_vertices": 343
+  },
+  "cylinder_minus_cubic_U": {
+    "18": "-16/3"
+  },
+  "cylinder_minus_cubic_U_over_m": {
+    "18": "-16/3"
+  },
+  "cylinder_minus_cubic_U_over_m_in_z": {
+    "9": "-16/3"
+  },
+  "finite_box_radius": 3,
+  "period_five_cylinder": {
+    "U_coefficients": {
+      "10": "-48",
+      "12": "80",
+      "14": "-264",
+      "16": "1016",
+      "18": "-8152/3",
+      "6": "-8"
+    },
+    "U_over_m_coefficients": {
+      "10": "-48",
+      "12": "64",
+      "14": "-264",
+      "16": "824",
+      "18": "-7432/3",
+      "6": "-8"
+    },
+    "contributing_configurations": {
+      "connected:boundary=10": 113,
+      "connected:boundary=14": 243,
+      "connected:boundary=16": 12,
+      "connected:boundary=18": 20,
+      "connected:boundary=6": 24,
+      "pair_and_singleton:boundary=16": 126,
+      "three_singletons:boundary=18": 20,
+      "two_singletons:boundary=12": 5395
+    },
+    "finite_box_vertices": 245
+  },
+  "polynomial_matrix_bounds": {
+    "difference_and_spin_degree_upper_bound": 18,
+    "exceptional_algebraic_degree_upper_bound": 2442,
+    "exceptional_parameter_count_upper_bound": 2442,
+    "maximal_minor_degree_upper_bound": 2442,
+    "note": "Structural bounds from the manuscript; no matrix rank or exceptional roots computed.",
+    "reduced_difference_columns": 133,
+    "spin_columns": 1,
+    "target_columns": 1,
+    "target_degree_upper_bound": 30,
+    "variable": "z=t^2=exp(-4 beta)"
+  },
+  "proof_scope": "stabilized formal plus-boundary coefficients; no analytic convergence claim",
+  "series_order": 18,
+  "two_geometric_paths": [
+    {
+      "boundary_size": 14,
+      "coefficient_of_t18_in_U_difference": "-8/3",
+      "first_q_power": 4,
+      "minus_sites": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          -2
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "boundary_size": 14,
+      "coefficient_of_t18_in_U_difference": "-8/3",
+      "first_q_power": 4,
+      "minus_sites": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          -2
+        ]
+      ]
+    }
+  ],
+  "variable": "t=exp(-2 beta)"
+}

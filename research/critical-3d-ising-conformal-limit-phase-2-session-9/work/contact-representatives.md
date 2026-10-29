@@ -15,6 +15,20 @@ inside the scalar response at cost $C\chi(Cr)/\chi(R)\le Cr^2/R$ for bounded
 smooth cylinders. The corresponding entire-source result permits every
 fixed power $r\le R^\gamma$, $\gamma<1/2$.
 
+**Fifth-batch continuation.** The [contact Gaussian sector](contact-gaussian-sector.md)
+identifies the joint white-noise limit of any fixed bounded block-contact
+family, with periodic masks, and gives a quantitative comparison of its
+complete complex generating function with slow magnetic and even-core
+sources. The bare heatbath-force white-noise theorem is inherited from
+the frozen dynamic note cited below; the extension identifies general
+contact families and their joint source limit under M0.
+
+The [specific combined-quotient certificate](specific-contact-obstruction.md)
+also settles the declared finite-dictionary obstruction for $U$ at all
+couplings except a finite determinantal exceptional set. Its exact
+coefficient calculation does not determine whether the critical parameter
+is exceptional, so no obstruction at $\beta_c$ is claimed.
+
 ## 1. Inherited facts and the distinction being studied
 
 Write

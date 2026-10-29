@@ -4,6 +4,15 @@ Date: 2026-10-28 (America/Los_Angeles). Session 9, fourth exploratory batch. Bas
 
 **Status.** The overlap reduction, finite quotient bounds, finite-family obstructions, and weak boundary-projection estimates below are proved. The finite counts are deterministic integer enumerations, independent of the coupling. No floating-point rank is used in a proof, and no numerical value is substituted for the exact critical coupling. The particular radius-two record $U$ is not proved to have a nonzero residual in the combined quotient. These are author-level exploratory derivations. The full local `ENTRY.md` was read before this continuation; other units remained read-only.
 
+**Fifth-batch continuation.** The [specific-record obstruction](specific-contact-obstruction.md)
+now separates $U$ from the spin in this combined dictionary over
+$\mathbb Q(e^{-4\beta})$, using exact stabilized formal functionals on
+$\mathbb Z^3$ and a period-five cylinder. A finite polynomial-matrix
+argument excludes matching at every finite coupling outside an explicitly
+defined exceptional set of at most $2442$ algebraic parameter values.
+The exact critical parameter has not been excluded from that set; the
+critical $U$ question and larger-block dictionaries remain open.
+
 The two increments are separate but useful together:
 
 1. An exact reduction really handles **both** nonlinear heat-bath contacts and translation differences. For the seven-site star, its odd cubic quotient has dimension at least $3087$. Explicit finite families contain records that cannot be made into a spin multiple through that entire dictionary.

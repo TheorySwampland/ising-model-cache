@@ -2,6 +2,14 @@
 
 **Working result for phase 2, session 9; 2026-10-28.** This is a general analytic extension of the inherited stress-charge reduction, together with an exact lattice algebra statement. It does not construct the Ising stress insertion, a dimension-one scalar improvement, or a vanishing Ising Ward remainder. In particular no stress, scaling-limit, or operator-matching premise is paid by the results below.
 
+**Fifth-batch continuation.** The [actual scalar-annulus calculation](scalar-improvement-annuli.md)
+now realizes the lattice improvement on vertex and plaquette grids using
+the retained cube scalar, with exact divergence cancellation and its
+linked trace contact. A sliding infrared bound pays its complete magnetic
+response on all conformal annuli under target-power M0. The construction
+does not identify this improvement with the raw Ising stress or remove
+the invariant Ward defect described here.
+
 The initial finite-Möbius task was already completed in the inherited record: [finite-Möbius navigation entry](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/navigation/topic/conformal.md#base-finite-mobius-from-ward) points to the original [conformal bridge](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md), and the pinned [Ward bridge](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md), §5.4, supplies an explicit inversion factorization. That theorem is inherited, not a new result of this session. The narrower extension developed here concerns the noncompact **mixed insertion profile** of a scalar improvement. A local scalar operator can have such a profile; “noncompact” here does not imply that the operator itself is nonlocal.
 
 ## 1. Baseline and the uncovered case
