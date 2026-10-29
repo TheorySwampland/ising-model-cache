@@ -4,19 +4,38 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The fourth batch
-integrates small even interactions through a positive FK representation,
-compares the full homogeneous critical soft and hard fields using the
-original scalar pressure, and proves a spatial restriction on vanishing
-FK source entropy. It also identifies the rare boundary-code cost that
-average code entropy does not control. V3, the actual pressure exponent,
-a fixed nonzero amplitude, and existence and uniqueness of the limiting
-field remain unproved.
+**Current conclusion:** the full problem remains open. The fifth batch
+gives finite free/plus certificates for the intrinsic pressure normalizer,
+a quantitative FK entropy-to-Gaussian estimate without a pressure-exponent
+assumption, and entropy/collapse equivalence on actual subquadratic
+pressure records. A hard-ghost comparison also pays the full bounded
+nonnegative physical source in quartic hardening. V3, the intrinsic
+normalization drift, a fixed nonzero amplitude, and existence and
+uniqueness of the required limiting field remain unproved.
+
+## Work from the fifth batch
+
+Starting snapshot: 15b515e7baef229dc48c925aa722bb5cb84227ca.
+The unit entry was reread in full. Related units were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Finite-volume normalization](work/finite-volume-normalization.md) | Existing magnetic surface bounds lead to finite free/plus certificates for the actual inverse normalizer and its slope. A nested finite-volume schedule pays the thermodynamic correction absolutely summably. The intrinsic finite-pressure drift remains uncontrolled. |
+| [Quantitative FK entropy and Gaussian approximation](work/fk-entropy-quantitative-gaussian.md) | At every bounded variance normalization, one compact positive source satisfies \(\mathbb ED_a\le C[\mathcal H_a^{1/3}+a^2]^{1/59}\). Vanishing one-source entropy forces Gaussian approximation for the whole field, without pressure regular variation. Gaussianity alone is not a converse. |
+| [Entropy on pressure records](work/entropy-record-normalization.md) | Combining the spatial estimate with session 4's finite Binder theorem gives \(v_a\le C[\mathcal H_a^{1/3}+a^2]^{(2-p)/[59(4-p)]}\) on fixed-\(p\) pressure records. Small entropy is equivalent to whole pressure-field collapse there. Boundary and noisy-endpoint inequalities quantify the alternative. |
+| [Physical-source FK pressure comparison](work/physical-source-fk-pressure.md) | A fixed hard ghost extends the radial FK sandwich to bounded nonnegative physical sources, including their full log MGFs. The homogeneous reciprocal-pressure error is \(O(g^{-1})\) uniformly on bounded positive field intervals, also at the respective critical couplings. Fixed-\(g\) universality and the compensated response remain open. |
+
+The new spatial estimate uses session 7's actual relative covariance decay.
+The pressure-record theorem and record-counting lemmas are credited to
+session 4. Their boundary premises are still hypotheses. No reflection
+positivity of the first-order pair truncation is used; session 7 has
+shown that this truncation fails bond reflection positivity.
 
 ## Work from the fourth batch
 
 Starting snapshot: 82d9df67e7ada7d8c56190158f78e12aea6f51d0.
 The unit entry was reread in full. Related units were consulted read-only.
+Published in 756b8757d63a79329b7747cb19a0de676afe130b.
 
 | Note | Result and scope |
 | --- | --- |

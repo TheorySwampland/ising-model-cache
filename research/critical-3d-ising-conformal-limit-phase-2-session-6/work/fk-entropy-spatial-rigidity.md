@@ -6,6 +6,15 @@ The complete ENTRY.md was reread. Other units are read-only. These are
 author derivations, without an independent review or a literature-novelty
 claim.
 
+**Continuation.** [fk-entropy-quantitative-gaussian.md](fk-entropy-quantitative-gaussian.md)
+now pays the spatial-average condition using the actual relative covariance
+decay, and supplies an explicit finite-mesh entropy-to-fourth-mass bound
+at every bounded variance normalization. [entropy-record-normalization.md](entropy-record-normalization.md)
+combines it with the existing finite pressure--Binder theorem to obtain
+entropy/collapse equivalence on actual subquadratic pressure records,
+without assuming pressure regular variation. The derivation below is
+retained with its original scope.
+
 ## 1. Result: a spatial restriction on freezing the FK geometry
 
 Use the exact critical nearest-neighbor Ising free state, its ordinary

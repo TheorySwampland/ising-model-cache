@@ -1,8 +1,8 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-28 (America/Los_Angeles). Task: exploration. Current
-interface: **finite even-interaction comparisons, homogeneous critical
-hardening, and spatial FK entropy rigidity**.
+interface: **finite-volume normalization certificates, quantitative
+FK entropy on pressure records, and full physical-source hardening**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -17,6 +17,9 @@ The third batch was committed as
 ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c.
 The fourth batch started at
 82d9df67e7ada7d8c56190158f78e12aea6f51d0.
+It was committed as 756b8757d63a79329b7747cb19a0de676afe130b.
+The fifth batch started at
+15b515e7baef229dc48c925aa722bb5cb84227ca.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -29,6 +32,11 @@ The fourth batch uses session 7's newer canonical FK sandwich and
 critical shift, the complete local remainder, and the existing
 actual-model source bounds. It also reads current boundary and
 information results to keep their distinct scopes clear.
+The fifth batch uses session 7's relative separated-source covariance
+bound and its canonical radial comparison, together with session 4's
+finite pressure--Binder theorem and discrete record counts. The prior
+session-2 pressure and magnetization surface bounds are credited when
+deriving the finite-normalizer and slope certificates.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -36,13 +44,13 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch adds a finite FK comparison for small complete even
-actions; a pressure-controlled comparison of the actual homogeneous
-infinite-volume critical soft/hard fields; a spatial rigidity theorem
-for vanishing FK source entropy; and an exact endpoint information
-formulation of the ordinary-plus boundary load. Section 8 records these
-results. They do not supply a selected non-Gaussian full-sequence field
-law or fix its amplitude.
+The latest batch gives finite free/plus certificates for the actual
+normalizer and its logarithmic derivative; a quantitative spatial FK
+entropy-to-Gaussian theorem with no pressure-exponent premise; an
+entropy/collapse equivalence on actual subquadratic pressure records;
+and a bounded nonnegative physical-source comparison for the complete
+quartic family. Section 9 records these results. They do not supply
+a selected non-Gaussian full-sequence field law or fix its amplitude.
 
 The common quantity is
 
@@ -55,7 +63,7 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7 and 8 extend their scope and specify the remaining
+conclusions; Sections 7--9 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
@@ -64,13 +72,18 @@ Keep the following statements separate:
 | --- | --- | --- |
 | V3: full-real-mesh limits of the three pressure-normalized Gaussian variances, with a positive radius-1 limit | **Unproved** | Integer inverse meshes suffice, with nearby-scale errors O(1/n). Sparse Gaussian-source omissions have relative variance errors controlled without a variance floor. Neither reference-sequence convergence nor the required positive lower bound is proved. |
 | Regular variation of b(a)=P^(-1)(a^3), and existence of its power index | **Unproved** | Actual elasticity derivative bounds and finite phase-net estimates quantify the two-ratio route; they do not prove the ratios converge. |
-| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | Exact criteria use either a signed dyadic series plus a scale-3 ratio, or a susceptibility primitive. Exact-decimation, sparse-mask and suitable hardening errors can be paid; intrinsic critical drift is still uncontrolled. |
-| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh interpolation and complete homogeneous soft/hard comparison are available under their explicit conditions. Small even interactions admit finite pair envelopes. Under pressure regular variation \(1<p<2\), vanishing one-source FK entropy forces variance collapse; it cannot produce a noncollapsed frozen-geometry limit. |
+| A finite nonzero fixed amplitude b(a)/a^q -> L_* | **Unproved** | Exact criteria use either a signed dyadic series plus a scale-3 ratio, or a susceptibility primitive. A nested finite free-volume schedule now replaces the actual pressure with an absolutely summable correction, including volume-change jumps. The remaining finite-pressure signed drift and scale-3 phase are uncontrolled. |
+| Full-law and higher-moment uniqueness | **Unproved** | Full-law mesh interpolation and complete homogeneous soft/hard comparison are available under their explicit conditions. At every bounded variance normalization, vanishing one-source FK entropy forces Gaussian approximation of the whole field. On fixed-\(p\) subquadratic pressure records it forces collapse, quantitatively and without pressure regular variation. |
 
-Nonzero pressure tangents, the target two-point normalization, the required
-OS/clustering conclusions and special conformal covariance retain their
-separate obligations and existing source status. No frozen rotation or
-endpoint theorem is needed for the new scalar and phase estimates below.
+Nonzero pressure tangents, the target two-point normalization and special
+conformal covariance retain their separate obligations. Session 7's
+fixed-profile-field-limit.md now proves translation invariance,
+coordinate reflection positivity and mixing for subsequential limits of
+the original variance-normalized field. Its relative covariance estimate
+is used here. Full rotation and conformal covariance are not supplied by
+that theorem. No reflection positivity of the first-order pair truncation
+is imported; session 7 proves that this truncation fails bond reflection
+positivity.
 
 ## 2. Actual real-mesh interpolation, including the full law
 
@@ -918,7 +931,197 @@ example is explicitly outside the target model. CI29 puts the true
 endpoint entropies into the earlier finite-prefix normalization
 bound. No actual uniform or averaged bound on them is proved.
 
-## 9. Best next research targets
+## 9. Fifth batch: finite certificates and quantitative spatial entropy
+
+### 9.1 Finite free/plus observables certify the intrinsic normalization
+
+[Finite-volume normalization](../work/finite-volume-normalization.md)
+uses the free cube of side \(N\), its magnetic pressure increment
+\(F_N(h)\), and its average magnetization \(m_N(h)=F_N'(h)\).
+At the original critical coupling,
+
+\[
+ 0\le P(h)-F_N(h)\le\frac{3\beta_I}{N}M(h)^2,\qquad
+ 0\le M(h)-m_N(h)\le\frac{6\beta_I}{Nh}M(h)^2.
+\]
+
+Both surface inequalities are the existing session-2 LP6--LP7 bounds,
+rederived with the cube and interpolation conventions explicit.
+The magnetization estimate uses GHS directly; it is not obtained by
+differentiating a real-pressure error. Both have relative error at most
+\(12\beta_I P(h)/(Nh^2)\).
+
+Let \(\widehat b_N(a)=F_N^{-1}(a^3)\), and let \(m_L^+(h)\) be the
+center magnetization in any finite ordinary-plus cube. The finite
+quantity
+
+\[
+ \zeta=\frac{3\beta_I}{Na^3}
+             [m_L^+(\widehat b_N(a))]^2
+\]
+
+certifies
+
+\[
+ \frac{\widehat b_N(a)}{1+\zeta}\le b(a)\le\widehat b_N(a),
+ \qquad
+ \left|
+ \frac{3a^3}{b(a)M(b(a))}
+ -\frac{3a^3}{\widehat b_N(a)m_N(\widehat b_N(a))}
+ \right|\le18\zeta.
+\]
+
+The second finite derivative keeps \(N\) fixed. On dyadic intervals,
+the nested schedule \(N_j=2^{kj}\), integer \(k>3\), pays both the
+integrated derivative error and every volume-change jump by an
+absolutely summable \(O(2^{-(k-3)j})\) bound. The intrinsic amplitude
+criterion can therefore be expressed using a signed series of finite
+critical free-box observables, with the full thermodynamic replacement
+cost paid. Its convergence and the independent scale-3 ratio remain
+unproved. These large boxes do not establish pressure capture in a
+fixed physical observation region.
+
+### 9.2 One-source entropy controls cluster mass and the whole field
+
+[Quantitative FK entropy and Gaussian approximation](../work/fk-entropy-quantitative-gaussian.md)
+works with any deterministic \(c_a\) satisfying
+\(c_a^2V_a(f_0)\le K^2\) for one fixed nonnegative compact plateau
+source. This includes original variance normalization, pressure
+normalization with no regular-variation premise, and every tight
+candidate pure-power field family.
+
+For a fixed nonzero compact positive source \(f\), ordinary FK cluster
+masses \(m_C=c_a\sum_{x\in C}f(ax)\), \(B_a=\sum_Cm_C^2\),
+\(D_a=\sum_Cm_C^4\), and \(t_*>0\), the finite estimate is
+
+\[
+ \mathbb ED_a
+ \le C[\operatorname{Var}B_a+a^2]^{1/59}
+ \le C[\mathcal H_{a,f}(t_*)^{1/3}+a^2]^{1/59}.
+\]
+
+The new spatial input is the actual uniform covariance bound
+\(C/(1+|y-z|)\) for translated sources, obtained from session 7's
+MMS/sliding infrared argument. It makes a source average over a
+physical region of size \(R\) have variance \(O(R^{-1})\).
+A smooth bump in cluster-mass space has variance bounded by a
+constant times \(\operatorname{Var}B_a\). Selecting a low-occupancy
+mass interval and covering translations by a finite grid gives the
+displayed explicit power. No continuum cluster extraction or order
+of limits is needed in that estimate.
+
+Vanishing entropy, concentration of \(B_a\), vanishing \(\mathbb ED_a\),
+and vanishing largest source-cluster mass are equivalent. Exact
+lattice-translate covering propagates small fourth mass to every
+Schwartz source. Consequently every subsequential field limit is
+Gaussian when the entropy of this one source tends to zero; covariance
+convergence is still needed to select a particular Gaussian law.
+A fixed Gaussian characteristic-function gap \(d>0\) instead forces
+an entropy liminf at least \(c d^{177}\) at every nonzero compact
+positive source. Gaussian field convergence alone is not a converse
+to entropy vanishing.
+
+### 9.3 Actual pressure records turn Gaussian approximation into collapse
+
+[Entropy on pressure records](../work/entropy-record-normalization.md)
+uses the existing finite pressure--Binder inequality from session 4.
+At \(h=b(a)\), suppose
+
+\[
+ P(sh)/P(h)\le C_{\rm rec}s^p,\qquad
+ 1\le s\le h_0/h,\qquad1<p<2.
+\]
+
+For \(v_a=\operatorname{Var}X_a(f)\), the exact FK identity
+\(-\kappa_4(X_a(f))=2\mathbb ED_a-3\operatorname{Var}B_a\),
+together with PB3, gives
+\(v_a\le C(\mathbb ED_a)^{(2-p)/(4-p)}\).
+The preceding spatial theorem then yields
+
+\[
+ v_a\le C[H_a^{1/3}+a^2]^{\kappa_p},\qquad
+ H_a\ge[c\,v_a^{1/\kappa_p}-a^2]_+^3,\qquad
+ \kappa_p=\frac{2-p}{59(4-p)}.
+\]
+
+Here \(H_a=\mathcal H_{a,f}(t_*)\). For \(p=3/2\),
+\(\kappa_p=1/295\); it is an estimate exponent, not a critical
+exponent. On every such fixed-\(p\) record sequence, \(H_a\to0\)
+is equivalent to \(v_a\to0\) and to convergence of the entire
+pressure field to zero in a fixed negative Hermite Hilbert space,
+with all fixed mixed moments vanishing. The finite record envelope
+replaces the regular-variation premise in the older ER6 route.
+
+For the compact boundary plateau \(\psi\), the previously proved
+\(v_a(\psi)\ge c/(1+u_r)^2\) gives
+
+\[
+ \mathcal H_{a,\psi}(t_*)\ge
+ [c(1+u_r)^{-2/\kappa_p}-a^2]_+^3.
+\]
+
+The true noisy scalar boundary-endpoint entropy consequently satisfies
+\(d_r^\gamma\ge c_\gamma[H_a^{1/3}+a^2]^{-\kappa_p}-C_\gamma\).
+The existing finite record counts also imply a finite-prefix lower
+count of records with positive FK entropy whenever enough of the
+same boundary indices have bounded \(u_r\). Session 4's record
+density, non-Gaussian tangent selection and boundary premises are
+credited; the new part is this quantitative geometry-entropy
+consequence. No actual boundary average is proved.
+
+### 9.4 A hard ghost pays the complete physical source
+
+[Physical-source FK pressure comparison](../work/physical-source-fk-pressure.md)
+extends session 7's canonical radial comparison by adding a single
+hard positive ghost. Each integrated soft site gains only one bounded
+linear field term; the ghost radius is fixed, so its large degree
+does not change the amplitude expansion.
+
+Uniform conditional edge-odds bounds give a ferromagnetic Ising
+ghost-FK sandwich. The physical magnetization's radial prefactor is
+chosen equal to the comparison field rescaling. Integrating the source
+path therefore gives, for bounded nonnegative physical source \(h\),
+
+\[
+ W_{I,J^-}(a^-h)
+ \le W_{g,J,W}(h)
+ \le W_{I,J^+}(a^+h),
+\]
+
+with multiplicative coupling and field shifts \(e^{\pm C/g}\) only
+at the affected sites and edges. These are normalized log MGFs of
+the actual physical variables. All source-dependent radial
+corrections are retained, and no pressure prefactor is introduced.
+Ghost parity also gives fixed-order physical monomial comparisons
+at nonzero field.
+
+In the homogeneous thermodynamic limit, the pair inverse-pressure
+estimate and source elasticity give
+
+\[
+ \sup_{0<h\le H}
+ \left|\frac{h^2}{\mathcal P_g(h)}
+             -\frac{h^2}{P(h)}\right|
+ \le K_H/g
+\]
+
+at the models' respective critical couplings. The bound has no
+relative-window or magnetic power-law premise. To turn it into a
+relative normalizer estimate, define
+\(\eta_a=(K_H/g)a^3/b(a)^2<1\). Then
+
+\[
+ 1-\eta_a\le
+ \mathcal P_g^{-1}(a^3)/b(a)\le1+\eta_a.
+\]
+
+The same MGF sandwich supplies bounded physical exponential moments
+when the comparison variance is controlled. The comparison Ising
+temperatures still straddle criticality, so this does not pay the
+projected compensated response HF54, fixed-\(g\) universality, or
+the intrinsic signed normalization drift.
+
+## 10. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -933,9 +1136,11 @@ of the following substantive missing estimates:
    then transfers to P by Section 5. A pointwise limiting exponent or
    the microscopic geometry floor alone is not enough.
 2. **One pressure orbit and one independent scale.** Prove convergence of
-   the actual signed dyadic defect series and the scale-3 ratio. PC28
-   supplies the complete phase interpolation; no all-phase dyadic premise
-   needs to be added.
+   the actual signed dyadic defect series and the scale-3 ratio. Section
+   9.1 now replaces the thermodynamic pressure by explicit nested finite
+   free-box observables at an absolutely summable total cost. The finite
+   pressures' intrinsic signed drift remains the target. PC28 supplies
+   the complete phase interpolation; no all-phase dyadic premise is needed.
 3. **Actual Gaussian variance convergence.** Prove Cauchy control for
    v_(1/n)(1), v_(1/n)(2), v_(1/n)(3), including positive radius-1 mass,
    or control the magnetic/radial mismatch in GP29. Integer-mesh
@@ -956,12 +1161,18 @@ of the following substantive missing estimates:
    has a uniform bound and does not pay that endpoint. Information-
    limited sparse masks do not represent an arbitrary order-one plus
    boundary.
+6. **Obtain actual entropy or cluster-mass control.** Section 9.2 pays
+   the spatial part of the FK rigidity argument without an exponent.
+   Prove an actual lower bound on its source entropy or a non-Gaussian
+   witness, or use Section 9.3's finite record tradeoff to constrain
+   the ordinary-plus load. Another scalar entropy expansion alone
+   will not establish any of these currently unpaid bounds.
 
 There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 10. Source ledger and continuation notes
+## 11. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -1025,6 +1236,23 @@ changes, with no conflicting changes inside this unit. The newer
 session-7 hardening and boundary-capture results are distinguished
 above from the starting-snapshot inputs. The AI Forum is used only
 for a consolidated cross-unit result, after publication of the proofs.
+
+The fifth batch additionally uses session 7's fixed-profile-field-limit.md,
+critical-boundary-comparison.md and critical-hardening-flow.md; session 4's
+pressure-binder.md and pressure-scale.md; and session 2's
+local-pressure-response.md. The new notes pin the applicable blobs or
+starting snapshot and keep prior results distinct from their extensions.
+The MMS and sliding infrared inputs were checked in Aizenman--Duminil-Copin,
+arXiv:1912.07973v4, Proposition 5.1 and Theorem 5.6, within their
+three-dimensional two-point scope. The Duminil-Copin--Tassion magnetic
+lower bound was reread; no exact exponent is inferred from it.
+
+Before fifth-batch publication, the refreshed main also contained new
+session-1, session-4 and session-5 work, with no conflicting edits in this
+unit. Session 4's current status was read: its ordinary boundary variance
+deficit and independent-pin results still leave bounded normalized
+source-time response and the ordinary boundary mean unpaid. They do not
+silently supply the boundary premise in Section 9.3.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and

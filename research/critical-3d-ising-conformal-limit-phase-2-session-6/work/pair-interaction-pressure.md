@@ -6,6 +6,13 @@ in full. Session 7 was read at that fixed snapshot; its files remain
 unchanged. This note records new deductions with explicit adopted inputs,
 without an independent-review or literature-priority claim.
 
+**Fifth-batch continuation.** [physical-source-fk-pressure.md](physical-source-fk-pressure.md)
+compares the complete bounded nonnegative physical source directly through
+a hard ghost. It gives a global \(O(g^{-1})\) reciprocal-pressure error on
+bounded field intervals and a direct inverse-normalizer certificate, with
+no magnetic lower-power bound needed for that absolute estimate. The
+pair-kernel and response derivations below retain their stated scope.
+
 ## 0. Outcome
 
 The nearest-neighbor thermal pressure estimate extends to every
