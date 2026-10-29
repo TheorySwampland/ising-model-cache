@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban retained locality](work/balaban-retained-locality.md) | An exact raw geometric cut gives a dense-block chart conditional on every exterior, removing the total far-volume restriction from actual-law exceptional-field deletion |
+| [Bałaban dense activity](work/balaban-dense-activity.md) | Complete conditional component kernels pay surface-order weights under bounded signed local energies and physical real sources, with one actual common denominator |
+| [Bałaban local correction](work/balaban-local-correction.md) | Sparse Poisson tests and finite-patch refinement give exact original block updates; uniform two-sided path entropy permits arbitrary initialization and common predictable policies |
+| [Bałaban suppression locality](work/balaban-suppression-locality.md) | Saturated hard-gate costs and an exact separator seam cut yield finite-patch pressure approximation and a stationary pressure density, while signed action locality remains open |
 | [Bałaban boundary propagation](work/balaban-boundary-propagation.md) | Protected activation paths control arbitrary raw boundaries without an area prefactor; the order-one positive hidden kernel is the unique DLR state under explicit activity and path conditions |
 | [Bałaban nonlinear response](work/balaban-nonlinear-response.md) | A marked heat-bath covariance identity gives nonlinear susceptibility, complete-output clustering, a paid real-source neighborhood and vanishing centered hidden noise in every fixed moment |
 | [Bałaban signed insertion](work/balaban-signed-insertion.md) | A finite lopsided induction controls complete soft or hard suppression normalizers and preserves joint bad-event rarity; complex-source conclusions retain an explicit finite or summable budget |

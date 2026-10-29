@@ -2,7 +2,312 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: boundary uniqueness, nonlinear response and autonomous reference
+## Latest direction-2 continuation: local actual-law charts, complete dense activities and exact correction
+
+This batch starts from main
+acebc241cb3cc1fc21336081b420549786dfc6c3, continuing this unit's
+3d11196b44f560b36cc8ee99baa37853e03f6f63 publication. The complete
+ENTRY and repository guide were reread. The intervening commit
+changed session 5 only; no new external-unit theorem was adopted.
+Other units remain read only. These are forward author
+derivations with a limited check of the newly derived formulas,
+not a repeated audit of unchanged inputs. The original
+non-Gaussian conformal-limit proposition remains open.
+
+The main advance is a raw geometric cut on the actual full-spin
+law. It removes the previous comparison between total tilt volume
+and observation volume. At a larger mesoscopic block scale, dense
+exceptional regions are rare conditional on every raw exterior.
+Their complete component subkernels can pay surface-order
+weights, bounded signed local energies and actual physical
+magnetic sources. Separately, the autonomous stopping reference
+now gives exact local updates and two-sided trajectory entropy
+from any common initial law. Hard suppression has a finite-patch
+pressure approximation with a uniform saturated seam cost.
+
+| New result | Scope and manuscript |
+|---|---|
+| Local actual-law exceptional chart | Exact cancellation of far factors and a raw boundary-energy comparison give dense-block tails under every exterior, arbitrary far positive reweighting, and every compatible Gibbs state: [BRL1–BRL22](../work/balaban-retained-locality.md). |
+| Complete surface-paid dense activities | The chart extends to bounded signed complete local energies and real sources. Complete single- and multiple-component subkernels use one actual conditional normalizer and obey a summable rooted activity bound: [BDA1–BDA29](../work/balaban-dense-activity.md). |
+| Exact local correction and arbitrary-start paths | A local erasure counterterm gives a nonnegative product correction. Sparse Poisson tests and certified patch refinement recover exact original block heat baths; uniform conditional KL adds under a common predictable policy: [BLC1–BLC40](../work/balaban-local-correction.md). |
+| Hard-suppression pressure locality | Delete only gates crossing a block seam at a saturated cost, then cut the original separator bonds. Complete finite patch pressures approximate the signed pressure with an explicit surface error: [suppression locality](../work/balaban-suppression-locality.md). |
+
+### A conditional dense-block chart with no far-volume budget
+
+Let A be an L-cell cube and let the raw region Omega contain
+all ownership cubes within fixed coarse radius R0 of A. Every
+target flag and factor centered in A is then measurable inside
+Omega. Factors centered outside N_(2R0)(A) cancel exactly when
+conditioning on the raw exterior.
+
+For positive complete local energies 0<=F_x<=U b_x, compare the
+ordinary Ising conditional laws after inserting the same
+interior weight W_A. Their only boundary-dependent energy is
+the original crossing bonds. Averaging the comparison against
+the actual exterior marginal of the local finite tilt gives
+
+\[
+ \gamma_{\Omega,+}^{\xi}(H)
+ \le e^{B_{L,n}}\mu_A^+(H),\qquad H\ge0,
+\]
+
+with
+
+\[
+ B_{L,n}
+ =24\beta_c m^2(L+2R_0)^2
+       +U[(L+4R_0)^3-L^3],\qquad m=n+1.
+\]
+
+The first term is the raw Ising cut and the second counts every
+near factor that may cross it. This uses unconditional
+original-law rarity only after paying the geometric cost; it
+does not presume rare individual flags after raw pinning.
+
+For the composite original flag d_x=c_x vee b_x, retain
+r_d=2r-r^2 and c2=log[1+q(exp(2U)-1)]=O_U(r^2).
+The original count moment and Cauchy--Schwarz give the
+uniform conditional dense-block probability
+
+\[
+ p_L=\min\left\{1,\exp\left[
+ B_{L,n}-L^3\left\{\frac{D(b\Vert r_d)}{16}
+                                    -\frac{c_2}{2}\right\}
+ \right]\right\}.
+\]
+
+Tile by L-blocks, denote their dense events by E_z, and let
+U_D be the union of the raw buffers of a finite set D.
+Buffers in one macro parity class are disjoint. Conditional
+iteration through a largest class therefore gives
+
+\[
+ \gamma_{U_D,+}^{\xi}\left(\bigcap_{z\in D}E_z\right)
+       \le p_L^{\lceil|D|/8\rceil}.
+\]
+
+The statement is pointwise in the complete raw exterior.
+Rooted connected dense-block counts have tail at most
+q_L(676q_L)^(k-1), q_L=p_L^(1/8). Every compatible finite
+or infinite actual law inherits these estimates. The total
+number of far factors is unrestricted.
+
+### Complete signed component weights and actual magnetic sources
+
+For arbitrary local complete energies |F_x|<=U b_x, Jensen
+pays the local signed denominator with
+
+\[
+ c_2^\pm=\log[1+q(e^{2U}-1)]+2Uq=O_U(r^2).
+\]
+
+The common interior weight still cancels in the boundary
+comparison. The signed crossing factors cost 2U per center.
+A real field h pays only its oscillation inside the raw
+buffer, namely 2 sum_(i in Omega)|h_i|. Thus the same chart
+has
+
+\[
+ \begin{split}
+ B_{L,n,h}^{\pm}
+   &=24\beta_c m^2(L+2R_0)^2
+     +2U[(L+4R_0)^3-L^3]
+     +2\sum_{i\in\Omega}|h_i|,\\
+ J_\pm(b)&=D(b\Vert r_d)/16-c_2^\pm/2,\\
+ \Xi_{L,n,h}&=L^3J_\pm(b)-B_{L,n,h}^{\pm}.
+ \end{split}
+\]
+
+When Xi>0, the uniform single-block probability is at most
+exp(-Xi). Keep the original zero-source flags throughout.
+No nonlinear-posterior covariance premise enters this cut.
+
+For a connected macroshape D, the complete subkernel keeps
+its actual regional conditional law, the event that every
+block in D is dense, all compatibility or stopping labels,
+the full raw internal assignment and a normalized auxiliary
+output kernel. An extra complete component energy is allowed
+when its exponential modulus is at most exp(v_L |D|).
+The variation mass is bounded by
+
+\[
+ \sup_\xi\|\mathcal A_D^{\xi,h}\|_{\rm var}
+       \le \exp[(v_L-\Xi/8)|D|].
+\]
+
+For several components the construction uses one conditional
+kernel on their union, even if their buffers overlap. It
+does not multiply separately normalized rare probabilities.
+The conditional raw dependence is in a fixed halo whenever
+the output marks and selections have that same locality.
+
+Rooted connected counting gives
+
+\[
+ \sum_{D\ni0,\ D\ {\rm connected}}
+       e^{\alpha|D|}\sup_\xi\|\mathcal A_D^{\xi,h}\|_{\rm var}
+       \le \frac{t_L}{1-676t_L},
+ \qquad t_L=e^{\alpha+v_L-\Xi/8}.
+\]
+
+This pays v_L=nu[m(L+2R0)]^2 for any fixed nu once the
+rare volume exponent exceeds the displayed surface costs.
+It is a complete conditional activity norm; a global
+polymer expansion of the critical retained law is not
+inferred from it.
+
+For a proposed 0<=Delta<1 take n comparable to a^(-zeta),
+K_n=kappa log n+O(1), p_c=kappa/1024, b_a=a^(Delta+theta),
+and L_a comparable to a^(-lambda), with
+
+\[
+ \zeta p_c>\Delta+\theta,\qquad
+ 3\zeta+\Delta+\theta<1,\qquad
+ 2\zeta+\Delta+\theta<\lambda<1-\zeta.
+\]
+
+Then the physical block scale amL_a vanishes. A bounded
+finite family of physical sources
+h_i=c_*a^(3-Delta) sum_l s_l f_l(ai) has local-source
+cost divided by the rare exponent at most
+
+\[
+ O\!\left(
+ a^{3-2\Delta-3\zeta-\theta}/\log(1/a)
+ \right)\longrightarrow0.
+\]
+
+The geometric surface terms and v_L are also negligible
+relative to the rare volume exponent. Both the dense-block
+probability and the rooted complete activity norm vanish
+faster than every power of a. The composite exceptional
+field vanishes in every fixed compact-test moment under
+these actual sourced, signed laws, with no far-volume
+restriction and no choice of a unique compatible Gibbs
+state.
+
+### Exact local updates and trajectories without true initialization
+
+For a finite original-spin update block B with its actual
+raw exterior xi, let w be the exact timed-record weight
+and w_R its local-patch pressure reference. Write
+e_R=2 Delta_graph^2 beta_c^2 chi rho^(R-1),
+d=e_R N_Sigma(B), and H for the hidden set.
+The new reference includes the local shift
+
+\[
+ w_R^\uparrow=w_R e^{e_R|H|}.
+\]
+
+At the all-plus raw prefix, let p_x and q_(x,R) be the
+exact and patch plus probabilities. The exact correction
+then factors as
+
+\[
+ \frac{w}{w_R^\uparrow}
+   =e^{-\sum_{x\in H}\lambda_x},\qquad
+ \lambda_x=e_R-\log q_{x,R}+\log p_x\in[0,2e_R].
+\]
+
+Poisson candidates of rate 2e_R at each potential hidden
+site implement these factors without either normalizer.
+Each needed threshold comparison is decided from growing
+patches with extra-radius tail rho^k. The exact normalized
+decoder has a similar refinement probability at most
+(e_R/2)rho^k at each raw prefix.
+
+The expected number of reference records is at most
+exp(2d); the expected number of patch evaluations beyond
+base radius R is at most
+
+\[
+ \frac{2de^{2d}+d/2}{1-\rho}.
+\]
+
+The corrected kernel equals the original Ising conditional
+kernel for every raw boundary. Overlapping chosen blocks
+therefore recover the coherent original DLR specification,
+without rejecting an ambient full-volume configuration.
+An exact draw from the strong reference is still needed.
+The explicit fair-spin construction may cost exponentially
+many proposals, and a rare radius refinement may reach an
+entire finite component.
+
+Drawing the shifted reference only once and using the
+base-radius normalized decoder gives an autonomous
+approximate update. Each direction of its conditional
+relative entropy to the exact update is at most
+
+\[
+ c_{B,R}=\tfrac12d^2+\tfrac18N_\Sigma(B)e_R^2.
+\]
+
+This is uniform at every boundary, so the path chain rule
+works from any common initial law, in both directions.
+A common predictable selection kernel may depend on the
+recorded physical history, provided it agrees in the two
+processes at identical histories. The costs add under the
+corresponding exact or approximate path law. Arbitrary
+adaptive scheduling need not preserve an equilibrium law.
+
+For O(a^(-p)) updates of bounded coarse boxes, logarithmic
+n and R can make the expected extra correction operations
+O(a^epsilon) and both directed path entropies
+O(a^(p+2epsilon)). No rapid-mixing or inexpensive
+strong-reference sampler is asserted.
+
+### Hard-gate pressure locality and the next closure
+
+Hard gates do not satisfy the finite signed-energy bound
+used above. Their separate pressure result uses BSI's
+saturated insertion cost. Gates crossing a tiling seam
+are removed before cutting the ordinary separator bonds;
+the remaining finite patch pressures retain all local
+multispin dependence and hard restrictions. The resulting
+error is of surface order and uniform in negative
+amplitudes, including the hard limit. At fixed retained
+record tau, BSI's domain gives
+c_*=max(pU,-log(1-p)). For an N-cube tiled by L-cubes,
+the exact separator cut has
+3(2m-1)(N^3/L+N^2) bonds, and
+
+\[
+ \left|N^{-3}P_{\Lambda_N}^{\tau}
+       -N^{-3}\sum_{B\ {\rm tile}}\Pi_B^\tau\right|
+ \le \frac{3c_*}{L}
+       +6\beta_c(2m-1)\left(\frac1L+\frac1N\right).
+\]
+
+The local insertion pressure against arbitrary finite far
+signed or hard background has the analogous error
+c_*(6L^2+2)+12 beta_c(2m-1)L^2. Complete hard patch
+normalizers are positive by finite-energy equivalence;
+no chart after raw boundary pinning is assumed.
+
+A stationary retained environment therefore has a
+finite-patch description of its mean pressure density.
+Offset averaging also gives an almost-sure density,
+which is constant when the environment is ergodic.
+
+This does not close the exponentially summable signed
+action. A compact independent-spin hard-avoidance example
+in the manuscript shows why generic massive background
+and rare flags do not alone imply uniqueness under every
+raw boundary. It is not a counterexample for this unit's
+specific Ising flags.
+
+The remaining geometric issue is a thin connected path of
+old exceptional cells. Such a path occupies only order L
+cells in a crossed L-block, so the new density chart does
+not detect it when b_a L_a^2 tends to infinity. A thin-path
+estimate or a local strong retained-interaction step is
+needed before the complete old-cell anomalous region is
+controlled. The critical retained mean, cross-scale
+interaction closure, noncollapse and full conformal-limit
+claims remain unresolved.
+
+
+## Previous direction-2 continuation: boundary uniqueness, nonlinear response and autonomous reference
 
 This batch starts from main
 9d328408537c028a3687382f527a8eb20de97dbd, continuing this unit's
