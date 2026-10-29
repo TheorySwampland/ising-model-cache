@@ -1,42 +1,256 @@
-# Direction 8 status: uniform projection and actual quartic obstructions
+# Direction 8 status: quartic splitting, color correction, and score transport
 
-Updated: 2026-10-28 (America/Los_Angeles), seventh exploration batch.
+Updated: 2026-10-28 (America/Los_Angeles), eighth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-2b4400ed76ca5dc281ce0b6d05c7d4be92691549.
+d544628bd040d602f735c20fbd9ace3ccf9d4d3a.
 
 ## Current verdict
 
 **The prescribed non-Gaussian conformal limit, full real-mesh uniqueness,
 and strict physical transverse contraction O1 remain open.**
 
-The resolvent proxy now has a uniform odd-projection theorem on a compact
-parameter interval including the original NN endpoint. The actual
-fixed-g quartic current now has local compactness, positive endpoint
-comparisons, and unconditioned critical cluster control. Its unique
-local-IIC limit and separated-end mixing remain unproved; an exact
-source-mark identity and a three-edge path-bias example identify the
-remaining gaps.
+The actual fixed-g quartic current now has common raw-current splitting
+variables, degree moments uniform at every vertex, and an exact
+infinite-volume total-current density formula. A canonical simultaneous
+two-mark identity fails by an explicit positive amount. What remains
+for local-IIC uniqueness is spatial covariance decay, not merely the
+construction of a common probability space.
 
-A second actual-model result separates static nullity from uniformly cheap
-heatbath inversion. The sign gradient has a vanishing scaling field but
-diverging specific Poisson energy. The same argument improves the actual
-fixed-g sign susceptibility lower bound to \(c_gR^{4/3}\). This improves
-the paid block-contact scale budget without supplying the nonlinear
-scalar certificate.
+The exact residual law of a count-path exploration is now paid, with
+an explicit finite-defect arm bound. Positive-probability remote
+high-count histories force an untouched branch to connect. Hence no
+fixed nonpercolating envelope can dominate all such histories. An
+averaged defect budget or a less revealing exploration is still needed.
 
-The actual continuous score also has a fixed-g white-noise theorem,
-with strictly positive explicit intensity and joint independence from
-the physical/own-sign field limits. Its complete cubic-source experiments
-match filtered-linear sources with a squared-source cost. This fills the
-fixed-g gap left by session 7's moving-hardening score theorem, while
-leaving magnetic physical/sign scalar matching open.
+For the actual six-neighbor scalar remainder, a distinct-cluster FK
+product bound removes its higher-color part at normalized variance
+\(O_g(R^{-4/3}\log R)\). The remaining determinant concerns random
+first-color marks along magnetically significant clusters. Its
+vanishing, a common response coefficient, and the complete higher
+hardening orders remain unproved.
+
+A pure continuous quartic score tilt admits an exact physical
+translation. In the unconditional displacement band
+\(a^\kappa\), \(1<\kappa<3/2\), the original and tilted microscopic
+laws separate while their complete variance-normalized physical/sign
+source experiments agree after that translation. The coefficient-a
+boundary retains the actual centered \(a^2\phi^2\) field unless an
+additional target-power M0 premise removes it. The noise-only score
+generating-function remainder improves to \(O(a^2)\).
+
+The seventh-batch uniform resolvent projection, positive fixed-g score
+white noise, \(R^{4/3}\) susceptibility, and static-null/Poisson-cost
+distinction remain available with their stated scopes.
 
 All new results are author derivations with explicit inherited inputs.
 They are not independently reviewed, formally verified, or numerically
 certified, and no literature-priority claim is made.
 
-| Seventh-batch note | New result | Essential scope |
+| Eighth-batch note | New result | Essential scope |
+| --- | --- | --- |
+| [Common quartic splitting variables](../work/augmented-quartic-splitting.md) | Mean-proportional moments, globally uniform degrees, total-current density, and exact two-mark discrepancy | Spatial covariance decay and local-IIC uniqueness remain open |
+| [Quartic path-bias control](../work/quartic-path-bias-control.md) | Admissible exploration, finite-defect arm cost, and remote histories forcing a residual branch | No history-uniform nonpercolating envelope; averaged control still needed |
+| [Six-neighbor color correction](../work/six-neighbor-projection.md) | Distinct-cluster connection bound and a vanishing, nonzero actual-sign correction | Random first-color marks and the full higher-order remainder remain |
+| [Moderate quartic score transport](../work/moderate-quartic-score-transport.md) | Exact translation, two-sided quadratic Laplace bound, complete source transport despite microscopic separation | Boundary even field explicit; no magnetic scalar projection or conformal conclusion |
+
+## Eighth-batch results and their model boundaries
+
+### A. Common raw-current variables and uniform moments
+
+[AQS5--AQS18](../work/augmented-quartic-splitting.md) places all
+Rao--Blackwellized splitting variables \(X_u\) on the single pair
+\(\mathsf P^{xy}\otimes\mathsf P^0\). Switching with a function of the
+total degree, rather than the color degree, gives
+\[
+ E X_u=a_{xy}(u),\qquad E X_u^p\le C_{g,p}a_{xy}(u),\qquad
+ E X_uX_v\le C_g\min\{a_{xy}(u),a_{xy}(v)\},
+ \quad a_{xy}(u)=\frac{G(x,u)G(u,y)}{G(x,y)}.
+ \tag{S8.1}
+\]
+Jensen then proves \(a_{xy}(u)\le B_g\). Inserting this into the
+QCP multiplicity bound removes its distance-dependent Harnack factor:
+every local degree moment is bounded uniformly in both source
+locations and the observed vertex.
+
+Conditioning further on \(N=n_1+n_2\) gives the exact identity
+\[
+ Y_u=E[X_u\mid N]
+    =a_{xy}(u)\frac{d\mu_{\mathrm{split},u}}{d\mu_{\mathrm{original}}},
+ \qquad \int Y_u^2\,d\mu_{\mathrm{original}}\le B_ga_{xy}(u).
+ \tag{S8.2}
+\]
+The cylinder-function \(L^2\) bound passes to the actual infinite
+total-current laws without passing a nonlocal tangle event through
+weak convergence. The variance of a normalized average of these
+densities is exactly the chi-square divergence of the corresponding
+mixture. No estimate making that divergence small is yet proved.
+
+On a four-vertex source path, separately averaged one-site
+augmentations have product \(M_2^2\). The canonical simultaneous
+six-source event, with both designated marks joined to the remote
+source, has compensated weight \((3M_2^2-M_4)/2\). Their difference is
+\[
+ \frac{M_4-M_2^2}{2}>0 .
+ \tag{S8.3}
+\]
+It persists after inserting arbitrary degree-two path vertices.
+This disproves that particular product identification and ordinary
+source-deletion consistency. It does not exclude other augmentations
+or direct estimates of the raw/total-current covariance.
+
+### B. The revealed moment cost is explicit and cannot be uniform
+
+[PB11--PB22](../work/quartic-path-bias-control.md) defines a greedy
+odd-edge trail revealing complete edge counts, including skipped
+even counts. It terminates almost surely for fixed sources in the
+actual critical law. For a terminal history \((F,k)\),
+\[
+ \mathcal L(n_{E\setminus F}\mid F,k)=\mathsf P_{E\setminus F}^{2b},
+ \qquad 2b=\delta_x+\delta_y+d_F(k),\qquad
+ \sum_vb_v=1+\sum_{e\in F}k_e .
+ \tag{S8.4}
+\]
+The residual uses the original quartic moments with these actual
+insertions. Its density relative to the deleted-graph sourceless
+law has an explicit \(L^2\) bound \(C(b)\). At bounded local
+increments, \(C(b)\le L^{|\operatorname{supp}b|}\). Amplitude/FK
+monotonicity under edge deletion then gives
+\[
+ P(\text{residual arm from }B_n\text{ to }B_R^c\mid F,k)
+   \le \min\{1,C(b)\sqrt{\alpha_n(R)}\},
+ \qquad \alpha_n(R)\longrightarrow0 .
+ \tag{S8.5}
+\]
+Every path in this event uses unrevealed edges only.
+
+PB23--PB34 constructs strictly positive-probability histories of one
+fixed exploration whose whole source trail lies outside \(B_R\),
+yet whose untouched branch to the origin is occupied with probability
+arbitrarily close to one. A finite chain calculation supplies explicit
+one-dimensional integral bounds. Consequently a single bond law
+dominating all histories and source placements would have every edge
+open almost surely. This rules out every fixed nonpercolating
+replacement, not just the ordinary sourceless law.
+
+It does not rule out discarding rare high-count histories with a
+quantified loss, averaging the defect budget, or a different tangled
+exploration. Whole-cluster FK revelation is a separate operation:
+its closed boundary produces the suppressing radial penalties used
+in the next result.
+
+### C. The higher-color part of the six-neighbor record vanishes
+
+[SN8--SN18](../work/six-neighbor-projection.md) keeps the amplitudes
+and closed boundary of each fully revealed FK cluster. The complement
+is exactly a free annealed quartic FK law with nonnegative penalties
+\(h_x|\phi_x|\). Absolute-value FKG and free-domain enlargement show
+that these penalties suppress connection events. Sequential
+revelation therefore proves
+\[
+ P(a_i\leftrightarrow b_i\ \forall i,\
+          C(a_i)\text{ distinct})
+       \le\prod_i G_s(a_i,b_i).
+ \tag{S8.6}
+\]
+The infinite-volume cluster partition and fair-color passages are
+paid using critical nonpercolation. This is a distinct-cluster
+inequality, not a BK assertion for arbitrary disjoint events.
+
+For NC's actual six-neighbor record \(R_x=\mathfrak r(\sum_{y\sim x}s_y)\),
+let \(A_x\) be its conditional first-color projection. The residual
+\(H_x=R_x-A_x\) has color degrees three and five and is exactly
+orthogonal to every spin. Their covariance bounds are respectively
+\(C_g(1+|x-y|)^{-3}\) and \(C_g(1+|x-y|)^{-5}\). Hence
+\[
+ \frac{\|H_{w_R}\|_2^2}{V_R}
+       \le C_{g,f}\frac{\log(2+R)}{\chi_{\rm eff}(w_R)}
+       \le C_{g,f}R^{-4/3}\log(2+R).
+ \tag{S8.7}
+\]
+The actual-sign record \(h_x=E[H_x\mid s]\) is bounded, odd,
+nonzero, and spin-orthogonal, and obeys the same source bound.
+All fixed moments vanish after normalization. Bounded real source
+log-normalizers and symmetric KL have error
+\(O(R^{-2/3}\sqrt{\log R})\).
+
+SN35--SN37 decomposes the scalar susceptibility determinant exactly.
+Its remaining first-color term is
+\(\mathbb E\sum_C[a_C(w)-r_wM_C(w)]^2/
+\mathbb E\sum_CM_C(w)^2\). Neither vanishing of this term nor a
+common limit of \(r_w\) is proved. The complete \(O(g^{-3})\)
+hardening remainder still stays in the actual conditional mean.
+
+### D. Exact continuous-score transport beyond the noise scale
+
+[MS7--MS17](../work/moderate-quartic-score-transport.md) proves a
+two-sided centered quadratic Laplace bound. Its negative side uses
+the actual negatively mass-tilted quartic law, GKS monotonicity,
+and the repeated-site Lebowitz bound. Thus it does not infer
+negative-tail control from a positive exponential estimate alone.
+
+For \(A_\delta=4gR_\delta\), \(P_{\delta,t}\propto e^{tA_\delta}\mu\),
+and \(T_{t\delta}\phi=\phi+t\delta\), the exact identities are
+\[
+ \begin{split}
+ T_{-t\delta\#}P_{\delta,t}&=\mu^{t^2Q_\delta+t^3L_\delta},\\
+ e^{-t^2\operatorname{Var}(A_\delta)/2}Ee^{tA_\delta}
+   &=e^{3gt^4\sum_x\delta_x^4}Ee^{t^2Q_\delta+t^3L_\delta},\\
+ Q_\delta&=6g\sum_x\delta_x^2(\phi_x^2-m_2),\qquad
+ L_\delta=8g\sum_x\delta_x^3\phi_x .
+ \end{split}
+ \tag{S8.8}
+\]
+They also give the positive exact score cumulant
+\(\kappa_4(A_\delta)=72g\sum\delta_x^4+12\operatorname{Var}(Q_\delta)\).
+This is not a magnetic non-Gaussianity lower bound.
+
+At actual bounded bump variance, \(\delta_x=a^\kappa h(ax)\) with
+\(1<\kappa<3/2\) gives error budgets
+\[
+ \eta_a=O_g(a^{2\kappa-2}),\qquad
+ B_a=O_g(Da^{\kappa-5/6}).
+ \tag{S8.9}
+\]
+Here \(\eta_a\) controls the translated residual action, while
+\(B_a\) pays physical translation and the actual sign-flip count.
+MS28 compares complete bounded physical/sign source experiments
+using the same source-independent translations, with TV
+\(O(\eta_a+B_a)\) and symmetric KL \(O((\eta_a+B_a)^2)\).
+The direct slow-field generating functions and every fixed mixed
+source derivative have error \(O(\eta_a+B_a)\).
+
+For fixed nonzero t the untransported microscopic laws instead obey
+\[
+ \|P_{\delta_a,t}-\mu\|_{\rm TV}
+       \ge1-C_{g,h,t}a^{3-2\kappa},\qquad
+ D(P_{\delta_a,t}\Vert\mu),D(\mu\Vert P_{\delta_a,t})
+       =\tfrac12t^2\sigma_a^2+o(1),\
+ \sigma_a^2\asymp a^{2\kappa-3}.
+ \tag{S8.10}
+\]
+A separating score statistic proves the TV assertion directly.
+
+At coefficient a the translated action retains
+\(6ga^2\sum h(ax)^2(\phi_x^2-m_2)\), with a small fixed t radius
+and slow-source error \(O(a^{1/6})\). It vanishes under the additional
+target-power M0 premise \(1/2<\Delta<1\), which also allows every
+fixed t interval. Session 9's [MT](../../critical-3d-ising-conformal-limit-phase-2-session-9/work/moderate-contact-tilts.md)
+already proves the analogous one-parity bounded-Ising phenomenon;
+its concurrent [NA](../../critical-3d-ising-conformal-limit-phase-2-session-9/work/nonlinear-contact-actions.md)
+extends that method to fixed nonlinear contacts and scalar translations.
+The present contribution is the actual continuous, both-parity additive
+transport. MS39--MS40 also improves the fixed-g
+noise-only generating-function remainder to \(O(a^2)\).
+No magnetic scalar matching or general even-action closure follows.
+
+## Seventh-batch baseline
+
+These completed dependencies retain their original scope. The new
+AQS/PB/SN results above advance the specific gaps identified in this
+baseline; unchanged proofs are not re-audited.
+
+| Seventh-batch note | Result | Essential scope |
 | --- | --- | --- |
 | [Uniform resolvent projection](../work/uniform-resolvent-projection.md) | Lipschitz critical curve; uniform critical no-arm, current IIC/mixing, continuous coefficients and full-field projection | Own-model reference variance; arbitrary parameter paths; no cross-model continuum identification |
 | [Actual quartic currents](../work/quartic-current-projection.md) | Degree moments, subsequential IIC, positive sign/physical comparison, sourceless nonpercolation and exact source/path obstructions | Unique IIC and two-end mixing remain unproved |
@@ -109,8 +323,9 @@ The two missing parts are now exact. At a splitting site u, GPPS uses
 sources \(0x+2u\), with normalizer
 \(\langle\phi_0\phi_u^2\phi_x\rangle\). QCP28 compensates back to
 \(0x\) with the colour-degree weight \(M_{d_u+2}/M_{d_u}\), while
-retaining the augmented tangle kernel. A common augmented construction
-and a covariance bound for different u are still needed.
+retaining the augmented tangle kernel. AQS now supplies the common
+raw-current variables and uniform moment bounds; the needed spatial
+covariance decay remains open.
 
 Separately, after revealing the two source-path edges of a three-edge
 star, an untouched branch has weights
@@ -640,7 +855,8 @@ without that model-specific boundary theorem.
 
 ## 5. Earlier results remain available
 
-The twenty-five notes from the first six batches are unchanged.
+The twenty-nine notes from the first seven batches are unchanged in
+this eighth batch. The following table records the earlier baseline.
 The fifth batch is committed at
 [3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
 
@@ -695,17 +911,20 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Close the actual fixed-g quartic odd projection.** QCP now pays
-   local compactness, positive endpoint coefficients and unconditioned
-   cluster control. Construct the augmented splitting variables on a
-   common probability space with a usable covariance bound, and control
-   the explored moment bias. Alternatively prove a scalar block
-   certificate or a scale-dependent corrector after retaining spatial
-   divergences separately. PC rules out a uniformly cheap inverse for
-   every static null record; it does not rule out these narrower routes.
-   Concurrent NC isolates a six-neighbor response determinant and shows
-   that its explicit second-order coefficient is not the final scalar.
-   The complete higher-order remainder must remain in the argument.
+1. **Close the actual fixed-g quartic odd projection.** AQS supplies
+   common raw/total-current variables and uniform degree moments.
+   Prove spatial covariance decay for their actual products or an
+   annular density mixture; the canonical simultaneous-mark identity
+   cannot be substituted. PB computes the count-path residual and
+   finite-defect cost, but rules out a history-uniform nonpercolating
+   envelope. Average that cost with a quantified loss or use a
+   different exploration. In the scalar route, SN removes the
+   six-neighbor record's higher-color part. Prove matching of its
+   surviving first-color cluster marks and a source-independent
+   response limit, while retaining the complete higher hardening
+   orders. The stronger block certificate and scale-dependent
+   corrector remain alternatives. PC's Poisson obstruction does not
+   rule out these narrower routes.
 
 2. **Control the strong law under spatial rescaling.** GP's moving
    relative action does not prove compactness or contraction of the
@@ -718,7 +937,10 @@ exploration and deliberately not repackaged as a new result.
    finite thermal cost from an actual phase cost. Critical calibration
    alone does not erase that cost for arbitrary multispin actions.
    The retained \(Q_R\) response and session 7's remaining calibrated
-   integral are still specific unresolved quantities.
+   integral are still specific unresolved quantities. MS pays one
+   exact odd-score translation, but at coefficient a it leaves its
+   actual quadratic field without a stronger M0 premise. This is
+   not a bound for a general retained even interaction.
 
 4. **Extend useful uniformity beyond the completed proxy theorem.**
    UP pays the compact resolvent family's local-IIC and observable
@@ -757,43 +979,52 @@ Earlier commits:
 [f6a4090](https://github.com/ACACIA0047/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4),
 [339bf7d](https://github.com/ACACIA0047/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb),
 [3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268),
+[2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549),
 and
-[2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549).
+[50b67e3](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c).
 
-The seventh batch started from
-2b4400ed76ca5dc281ce0b6d05c7d4be92691549.
-Three contributors developed UP, QCP and PC; the lead developed CS
-and integrated the actual-model frontier. Scope and consistency
-checks of newly derived arguments do not constitute an independent
-audit of inherited work.
+The eighth batch started from
+d544628bd040d602f735c20fbd9ace3ccf9d4d3a.
+Three contributors developed AQS, PB, and SN; the lead developed MS
+and integrated the actual-model frontier. The complete ENTRY and
+root guide were reread. Scope checks of newly derived arguments
+do not constitute an independent audit of inherited work.
 
 Four proof notes are added and only this unit's README and status
-are updated. The twenty-five earlier notes, ENTRY, inputs, instructions,
-shared navigation, and other units remain unchanged. Publication
-uses the latest nonconflicting main tree with an expected-head,
-non-forced update. Concurrent other-unit commits are preserved.
-GitHub access has worked normally; no cache reset was needed.
+are updated. The twenty-nine earlier notes, ENTRY, inputs,
+instructions, shared navigation, and other units remain unchanged.
+Publication uses the latest nonconflicting main tree with an
+expected-head, non-forced update. GitHub access has worked normally;
+no cache reset was needed.
 
 The dependency refresh at
-114837a7792bb32c1af6d35c535e0670de4f81aa found continuation additions
-in RP, its completion, OP and CN, rather than corrections to the
-adopted arguments. Their new continuation references were inspected
-only as needed. NC's new scalar frontier was read and recorded in
-PC33--PC34 and Section C above. The proof inputs otherwise retain their
-frozen starting-revision scope. Concurrent commits in other units
-are preserved in the publication tree.
+1b5a50ee7d692275cce2f1408241dd0b99da4908 found concurrent changes
+only in units 2, 4, and 6; this unit and the proof inputs used here were
+unchanged. Those commits are preserved. NC's actual six-neighbor
+formula and first-color coefficients are adopted at the starting
+snapshot. Session 9's MT was read in full and is explicitly credited
+for its one-parity moderate-contact transport. The new calculations
+do not repackage that Ising result as a continuous-score theorem.
+
+During publication, main advanced to
+d2b01c344bc5b29269ca702f402468db5e27ae32 with unit 9's new batch.
+Its changes to the adopted MT/QM/CN files are continuation pointers,
+not corrections. NA was read in full and credited for its fixed
+nonlinear one-parity extension. The publication was rebuilt on that
+head, preserving the concurrent work and keeping the original proof
+inputs at their stated snapshots.
 
 The AI Forum is reserved for one update of the existing result
-thread after publication, because the uniform proxy theorem, actual
-quartic-current obstruction and fixed-g score result affect other
-units. No routine progress
-broadcast or additional issue is needed.
+thread after publication: the no-uniform-envelope obstruction,
+distinct-cluster correction, and moderate-score transport affect
+other units. No routine progress broadcast or new issue is needed.
 
 On resumption, reread ENTRY.md in full and this status. Continue from
-QCP25--QCP32, PC24--PC34, UP13--UP40 and CS15--CS37. The most direct
-unresolved quantities are the common augmented-current covariance,
-the explored residual moment bias, and the actual scalar predictor
-or six-neighbor response determinant with its full remainder.
+AQS12--AQS35, PB21--PB34, SN27--SN42, and MS17--MS40. The direct
+unresolved quantities are spatial covariance of the raw/total-current
+variables, an averaged residual moment budget, and the first-color
+scalar determinant with its complete higher-order remainder.
+QCP, PC, UP13--UP40 and CS15--CS37 remain paid dependencies.
 SO, BC11--BC30, CP20--CP36, EC9--EC26 and the prior GP/HO/CR/MD
 results remain active dependencies.
 Do not repeat completed source-jet composition, anchor-flow estimates,
