@@ -1,8 +1,8 @@
 # 三维临界 Ising 研究方向入口
 
-日期：2026-10-28。本组文档将一次研究历史与策略分析整理为八个可独立读取的方向，供后续 session 选择攻击目标和接续来源。分析基线为 `ACACIA0047/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。
+日期：2026-10-28（America/Los_Angeles）。本总览组织 `research/` 下十个并行研究单元的主攻方向，供后续 session 选择目标、接续成果和识别分工。本次方向编排的分析基线为任务开始时远端 `main` 的固定提交 `ACACIA0047/ising-model-cache@3c59dbc06cc14e7fffb018f342856b5fd86c85f2`。
 
-提交前另核对了后继提交 `c394e0d3b62d4cf01af7377e8dff2867598377a1`，并在相关方向中补充其影响。该批作者探索稿新增固定 massive separator 网络上的完整局部作用量、指定范围内的重复积分、源组合及响应预算；构造路线的下一关口因此更明确地转向强有限程 core 的演化与粗模态的记录依赖。原题的非退化性、固定振幅、全序列唯一性和特殊共形协变仍开放。[最新状态][latest-status]
+方向 1、2 根据两个老单元已积累的研究稿写定；方向 3–10 沿用既定文档及各自的历史分析基线。本次只整理研究任务与接口，没有开展新的数学推导，也没有更新已有结果的证明地位。实际接续时须同时阅读所在单元的最新状态，不能把历史路线文档中的旧缺口当作仍然未付的工作。
 
 **本目录是非权威 sidecar。** 文档提供研究建议，不改变题面、研究单元入口或已有结果的证明状态。公开定理、仓库作者层面的探索推导、新提出的待证目标须分别使用。后续执行范围由当次用户任务及适用的仓库指南决定；进入某个研究单元时，应读取该单元的 `ENTRY.md` 和最新状态。
 
@@ -20,8 +20,8 @@ $$
 
 | 编号 | 文档 | 主要接口 | 第一项值得攻克的目标 |
 | --- | --- | --- | --- |
-| 1 | [待定](../research/critical-3d-ising-conformal-limit-phase-2-session-1/input/direction.md) | 待定 | 待定 |
-| 2 | [待定](../research/critical-3d-ising-conformal-limit-phase-2-session-2/input/direction.md) | 待定 | 待定 |
+| 1 | [副本重叠观测与集体非高斯响应](../research/critical-3d-ising-conformal-limit-phase-2-session-1/input/direction.md) | 同一原态的真实观察后验与绝对响应 | 在承载增长集体模的观察族中，控制原信号加权偶响应并保留正的奇偶响应差 |
+| 2 | [Bałaban 异常区域积分与局部活动量控制](../research/critical-3d-ising-conformal-limit-phase-2-session-2/input/direction.md) | 同一零源响应记录内的异常区域积分 | 固定共同尺度上控制连通异常分量的局部配分函数比、多体活动量及带源误差 |
 | 3 | [原始随机电流的宏观交叠](../research/critical-3d-ising-conformal-limit-phase-2-session-3/input/direction.md) | 非高斯相互作用的绝对强度 | 原模型归一化四阶缺陷的正下界，或等价的正 pin 非线性预算 |
 | 4 | [磁压有限尺度与 FK 边界屏蔽](../research/critical-3d-ising-conformal-limit-phase-2-session-4/input/direction.md) | 固定物理尺度上的非退化性 | 标准化边界均值有界，或有限自由盒保留正比例磁压 |
 | 5 | [精确粗粒化的构造性 RG](../research/critical-3d-ising-conformal-limit-phase-2-session-5/input/direction.md) | 完整临界有效作用量 | 强有限程 core 在新的粗粒化下的稳定性及远端尾项传播 |
@@ -33,19 +33,25 @@ $$
 
 方向 N 由研究单元 `research/critical-3d-ising-conformal-limit-phase-2-session-N/` 承担，文档为该单元的 `input/direction.md`。
 
-每份文档均包含原题接口、公开研究背景、仓库出发点、符号、待证目标、首轮里程碑、失败信号、其他方向的接口和来源。编号用于导航，不表示八条互相独立的完整证明，也不是成功概率排名。
+每份文档均包含原题接口、公开研究背景、仓库出发点、符号、待证目标、首轮里程碑、失败信号、其他方向的接口和来源。编号用于分工与导航，不表示十条互相独立的完整证明，也不是成功概率排名。共同使用一种工具或追求同一最终性质时，应按具体工作对象与交付物区分责任。
 
 ## 当前策略判断
 
-基线及提交前更新中，精确消元、局部源反项、完整局部作用量、条件重构和非线性预算转移的发展，明显快于对保留临界联合律的控制。下一阶段需要使这些工具产生绝对非零量或真正的临界跨尺度稳定性。[Session 1 状态][status1]、[基线 Session 2 状态][status2]、[更新状态][latest-status]
+在本次基线中，session-1 的作者探索稿已支付弱相关观察窗的真实 Gaussian-overlap 偶响应，并指出这类观察对完整 Poisson 宏观源的原信号会衰减；局部稀疏场、有限组复合场和磁热信息传递已有各自明确范围。session-2 的作者探索稿已得到每个固定累计间距下的完整标量局部作用量、源与磁压接口，以及确定性响应坐标、局部异常标签和异常连通区域的概率尾。当前需要推进的分别是承载宏观信号的真实集体观察，以及响应记录的完整零源相互作用费用。[Session 1 状态][status1]、[Session 2 状态][status2]
 
-建议优先以方向 3、4 争取第一个非高斯或非退化定理，以方向 5、6 建立通向完整原题的结构；方向 9 平行准备局部场论接口。方向 7 和 8 保留不同的闭合机制，方向 10 为多条路线提供有限尺度证书。具体投入应由新证据调整，不应平均分配或为了保持八个标签而重复同一估计。
+**方向 1、3、4 形成三个不同的下界入口。** 方向 1 用同一原态的副本重叠观察、真实后验分母及奇偶响应比较争取绝对非高斯量；方向 3 用原始双电流与 pin 几何争取宏观缺陷；方向 4 用磁压和普通 FK 外边界影响防止压力尺度塌缩。相互采用结论时必须匹配原源、归一化与尺度族。
+
+**方向 2、5、8 分别负责局部积分、完整流与跨律比较。** 方向 2 先在固定共同尺度、同一真实零源边缘律内，控制异常连通分量积分后产生的完整多体活动和源误差。方向 5 接收这类局部估计，研究强临界作用量在新粗粒化下的闭合、不动点及入口；方向 8 负责临界坐标跨记录、跨尺度的控制和不同保留律之间的归一化响应收缩。方向 2 不以重新证明已有的异常区概率尾或重新选择低维坐标作为首轮目标。
+
+方向 6 专门处理指数、全实格距尺度比及固定振幅；方向 7 保留临界局域连续场与硬自旋之间的独立桥梁；方向 9 推进局部应力插入、接触项和完整 Ward 结构；方向 10 为上述明确的有限尺度估计提供可核查证书，并保留解析传播义务。十个单元的投入应随证据调整，不因标签数量而重复同一工作，也不把另一方向的待证目标当作已经取得的输入。
 
 ## 共同的证明边界
 
 - **相对保留不等于绝对存活。** 两个非高斯预算的比值趋于一，允许它们一起趋零。
 - **源实验可重构不等于保留律受控。** 同一保留边缘律下的近似误差，不能代替不同保留律之间的收缩。
-- **固定 massive 网络上的重复积分有确定范围。** 完整局部作用量和小的远端尾项尚未给出强 core 在新临界粗粒化下的闭合；记录依赖的有限强模态预算也不自动给出统一粗变量。
+- **隐藏质量与保留临界律必须分开。** 当前已有每个固定累计间距下的完整标量局部轨道，但常数依赖间距；局部性和精确消元复合尚未给出强临界作用量的尺度稳定。
+- **异常区概率尾不等于活动量界。** 真实零源配分权重、连通多体相互作用及带源误差仍需单独控制；共同层级的概率估计也不能直接赋给每块各自选择的层级。
+- **集体模存在不等于原信号存活。** 方向 1 必须同时控制实际分配约束、原源信号和真实归一化后验；弱相关观察窗的偶响应估计不能被无条件移植到强集体观察。
 - **指数存在、正则变化和固定振幅是不同结论。** 慢变因子及尺度相位必须分别控制。
 - **二点唯一不等于全律唯一。** 非高斯高阶关联或生成泛函仍需识别。
 - **临界完整系统不应被假定严格 Dobrushin 收缩。** 应明确保留并跟踪临界方向。
@@ -62,9 +68,8 @@ $$
 3. 写清本批要证明的原模型估计、使用的归一化、量词和额外前提。不要把同名但不同条件律、不同源或不同图上的量互换。
 4. 以一个真实引理或反例作为首轮交付点，记录它关闭了哪个缺口、仍依赖什么。避免只增加表示而没有改善估计。
 
-在当前基线及已核对更新下，最值得形成独立结果的四个入口是：宏观四阶缺陷正下界、同一压力归一化下的非退化界、强 core 在新粗粒化下的稳定性，以及归一化漂移的可求和控制。
+各方向的首轮成果应能明确接入相邻方向：正的实际响应差、原电流或压力下界、异常区非线性积分界、完整作用量稳定性、可求和归一化漂移、软硬桥梁误差、跨律收缩、局部 Ward 关系或有效有限尺度证书。它们是同一完整原题的协作接口，不能相互替代尚未证明的环节。
 
-[problem]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md
-[status1]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md
-[status2]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md
-[latest-status]: https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md
+[problem]: https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md
+[status1]: https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md
+[status2]: https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md

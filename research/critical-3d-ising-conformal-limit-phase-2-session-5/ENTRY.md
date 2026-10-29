@@ -20,8 +20,8 @@ Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](
 
 | Unit | 主攻方向 |
 | --- | --- |
-| `critical-3d-ising-conformal-limit-phase-2-session-1` | 方向 1：待定 |
-| `critical-3d-ising-conformal-limit-phase-2-session-2` | 方向 2：待定 |
+| `critical-3d-ising-conformal-limit-phase-2-session-1` | 方向 1：副本重叠观测与集体非高斯响应 |
+| `critical-3d-ising-conformal-limit-phase-2-session-2` | 方向 2：Bałaban 异常区域积分与局部活动量控制 |
 | `critical-3d-ising-conformal-limit-phase-2-session-3` | 方向 3：原始随机电流的宏观相互作用与非高斯下界 |
 | `critical-3d-ising-conformal-limit-phase-2-session-4` | 方向 4：磁压、有限尺度与 FK 边界屏蔽 |
 | `critical-3d-ising-conformal-limit-phase-2-session-5`（本 unit） | 方向 5：精确粗粒化的构造性重整化群 |
