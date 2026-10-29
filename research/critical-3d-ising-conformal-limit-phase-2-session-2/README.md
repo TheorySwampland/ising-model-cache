@@ -8,6 +8,9 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban buffered component](work/balaban-buffered-component.md) | Growing good buffers retain exact marked integration and a summable actual-law activity norm; the complete strong collar action remains explicit |
+| [Bałaban randomized record](work/balaban-randomized-record.md) | A public dither, one bit and an adaptive amplitude grade give exact block-source reconstruction with bounded record information and a sharper joint-entropy scale window |
+| [Bałaban interface information](work/balaban-interface-information.md) | Original-spin interfaces retain surface-order mutual information after low-information coding, including public randomization; product decoders and finite cross-face actions have quantitative costs |
 | [Bałaban component weight](work/balaban-component-weight.md) | Exact complete marked zero-source integration on a raw separator collar, compatible-fiber weight, simultaneous-component factorization, and source restoration |
 | [Bałaban weighted activity](work/balaban-weighted-activity.md) | Actual-law joint norms and summation of complete exceptional-component kernels; nonlinear free-energy/entropy budget and positive finite-window truncation |
 | [Bałaban local fiber](work/balaban-local-fiber.md) | Actual hard support of the response law, a matching surface-order lower bound on the full cell action, and a deterministic score cap exposing a vacuous threshold scheme |

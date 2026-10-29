@@ -2,7 +2,177 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim independent review, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: complete anomalous-component weight
+## Latest direction-2 continuation: growing buffers and stochastic source records
+
+This batch starts from main
+`56d8b6748f6528c962bb6f63b45124b61c485f04` and continues the complete
+component-weight batch `9612789751e033610d7a9c6ef1caba11a0a084fb`.
+The unit ENTRY was read in full again. Three contributors developed
+the growing buffer, stochastic record and residual interface
+information arguments. The work uses the same original Ising law
+and the fixed zero-source exceptional chart; concurrent work in
+other units is preserved. The original non-Gaussian conformal-limit
+proposition remains open.
+
+The new advances separate three obligations. Good buffers can grow
+while the complete exceptional weights remain summable. A small
+stochastic record can reproduce block-source spin marginals exactly.
+The zero-source decoder nevertheless retains surface-order
+microscopic interface dependence. Source sufficiency therefore does
+not supply a product retained law or remove the strong collar action.
+
+| New result | Exact scope and manuscript |
+|---|---|
+| Growing good buffers | For a bad core A, take D=N_r^infinity(A). Distinct maximal cores give conditionally separated domains; every straddling label is good. The exposed coarse boundary satisfies b(D)<=6 abs(D)/(2r+1). Complete internal and collar interactions, output marks, and maximality constraints are retained: [BCF1–BCF11](../work/balaban-buffered-component.md). |
+| Actual-law buffered activity | Counting all bad witnesses by the positive generating polynomial gives an exponential domain-volume bound. Domains are connected in the fixed degree-124 graph, giving the rooted activity function F_v below. Taking K=O(log n) permits r proportional to (log n)^(1/3), a uniform summability gap and a rooted norm tending to zero: BCF12–BCF24. |
+| Source error on a buffered domain | The numerator charges good-buffer volume as well as external affected labels; the full denominator has the safe cost (1+3/(2r+1)) abs(D) epsilon. Its complete rooted activity error is O(epsilon) at a fixed summability gap: BCF25–BCF28. |
+| Exact stochastic block-source reconstruction | One public uniform dither and one sign bit give a pointwise exponential identity. An adaptive amplitude grade preserves that identity and has bounded zero-source entropy per cell. Tilting the true zero-source record law and using its full zero-source conditional spin decoder restores every finite block-constant source exactly: [BRR2–BRR24](../work/balaban-randomized-record.md). |
+| A sharper observation budget | The natural sourced observation experiment and the tilted-record generator are different joint laws. Their symmetric relative entropy is bounded by a squared source budget; grading improves this to O(sum h_C^2/L) under a bounded actual source Laplace ratio. At pressure normalization this ratio is paid, and smooth-source reconstruction and joint observation agreement hold on L=o(a^(-3/4)): BRR25–BRR37. |
+| Original-model residual interface information | For two n-by-n faces separated by one separator layer, I(A:B)>=c_beta n^2. A finite/countable code T removes at most H(T); a code C with independent public auxiliary D removes at most H(C given D). Explicit KL, joint-TV and cross-face-action costs follow: [BI1–BI39](../work/balaban-interface-information.md). |
+
+### Buffered integration with a fixed activity graph
+
+Write v=(2r+1)^3 and q=(sqrt(2) exp(-K/8))^(1/64).
+For pairwise separated candidate domains D_i, the actual all-witness
+event satisfies
+
+\[
+ \Pr_{\mu_X}\!\left(\bigcap_i E_{D_i}\right)
+ \le A_X\rho_r^{\sum_i|D_i|},\qquad
+ \rho_r=(vq)^{1/v}(1+v^{-1}-q),\qquad vq<1.
+\]
+
+There is one source factor A_X, one common actual exterior, and no
+independent-bad-cell replacement. With theta_r=-log rho_r,
+
+\[
+ \theta_r\ge\frac{-\log q-\log v-1}{v},\qquad
+ t=e^{a+b-\theta_r/p},\qquad
+ \mathfrak B_{a,p,b}\le A_X^{1/p}
+ F_v(t),\qquad
+ F_v(t)=\frac{t(124^2t)^{v-1}}{1-124^2t}.
+\]
+
+This holds when 124^2 t<1. The minimum buffered volume v is retained
+in the count. An explicit K_n=kappa log n+O(1),
+r_n^3 asymptotic to kappa log n/(8192 theta_*) schedule pays a fixed
+theta_*>p(a+b+2 log 124) gap and makes the rooted norm decay
+polynomially in n. It is compatible with the existing finite
+response code and vanishing local source error.
+
+The exposed strong collar action still has deterministic cost
+O(n^2 abs(D)/r_n). It remains inside the exact normalization. The
+activity estimate does not pay for deleting or independently
+replacing that collar. This is a growing-buffer theorem at one
+common chart; it is not yet a theorem for changing charts under
+an arbitrary multiscale RG iteration.
+
+### Exact stochastic source identity and its experiment
+
+Use ownership side L, with L=n+1 when coupling to the existing
+separator convention. For a cell average m_C, retain a positive amplitude R_C>=abs(m_C),
+an independent public U_C uniform on [-1,1], and the bit
+B_C=sign(m_C/R_C+U_C). Put
+
+\[
+ \widehat m_C=R_C(B_C-U_C),\qquad
+ \psi(t)=\log\frac{\sinh t}{t},\qquad \psi(0)=0.
+\]
+
+For every original spin configuration and every real h_C,
+
+\[
+ E_U\exp\!\left\{
+   \sum_C[h_C\widehat m_C-\psi(h_CR_C)]
+ \right\}
+ =\exp\!\left\{\sum_C h_Cm_C\right\}.
+\]
+
+Consequently the corrected tilt of the true zero-source record
+law, followed by its exact full-spin conditional decoder, has
+the required sourced spin marginal for every finite n. The dither
+is integrated jointly with the record. Keeping a sampled dither
+fixed and separately normalizing its bit law is a different
+experiment. Likewise the generator's record law is generally
+different from the natural record observed under the sourced
+spin law.
+
+Dyadic grades with R_C<=2 max(L^(-1/2),abs(m_C)) have bounded
+entropy under the original law. The public auxiliary contributes
+no spin information before coding, so the grade-plus-bit conditional
+information costs O(1) per cell. This is a public-randomness statement,
+not a finite total alphabet or a finite representation of the
+continuous auxiliary.
+
+For the natural observation law P and the tilted-record generator Q,
+the spin marginals agree exactly and
+
+\[
+ D(P\|Q)+D(Q\|P)
+ \le\frac13\sum_C h_C^2 E_{\mu_X}R_C^2
+ \le\frac{C A_X}{L}\sum_C h_C^2.
+\]
+
+The second inequality is an actual-law estimate from the original
+infrared and fourth-moment bounds. No corresponding moment bound
+is assigned to every hard constrained posterior. At pressure
+normalization, b(a)<=C a^(9/4), h_C=b(a)L^3 f_C, the graded budget
+is O(a^(3/2)L^2). The inherited pressure source envelope and the
+neutral-flow bound pay A_X uniformly for the block-averaged and
+interpolating sources. Smooth block averaging has the separate
+neutral-flow proxy O(a^(7/2)L^4); both vanish for L=o(a^(-3/4)). For a fixed-power
+normalization b(a)=c a^(3-Delta), the corresponding graded window is
+L=o(a^(-(3/2-Delta))), with the stated bounded source-ratio premise
+and the original candidate range Delta>1/2.
+
+The exponential identity is pointwise before any bad-sector
+selection or fixed-exterior integration. Adding the stochastic
+marks to CW/BCF kernels leaves their zero-source masses and actual
+activity norm unchanged. Corrected source reconstruction uses the
+full zero-source decoder; this gives a separate exact mechanism
+from the earlier deterministic source chart. BRR40–BRR41 also give
+a projected-vector version that samples the actual interior linear
+coordinates, with an explicit sum-of-squares source-noise budget.
+Omitted high modes retain their BM/BE allocation obligation.
+
+### The coupled decoder remains a substantive object
+
+The information lower bound is proved in the original pair model
+by a three-spin finite-energy calculation, FKG under ordinary spin
+pins, and the information chain rule. Its explicit constant is
+
+\[
+ c_\beta=\tfrac12\beta^4\operatorname{sech}^{12}(6\beta)>0.
+\]
+
+For a public auxiliary D independent of the original spins and a
+finite/countable code C,
+
+\[
+ I(A:B\mid C,D)\ge c_\beta n^2-H(C\mid D).
+\]
+
+This includes the finite deterministic response code and the new
+bounded-entropy grade-plus-bit record. The best conditional product
+face decoder has KL error equal to this conditional information;
+an explicit entropy-continuity argument also gives a nonvanishing
+joint-TV lower bound. With a continuous public auxiliary, that TV
+statement concerns the joint spin-and-record experiment, not
+automatically the spin marginal after the auxiliary is discarded.
+A finite cross-face action relative to arbitrary one-face factors
+must have expected oscillation at least the same information floor.
+Hard support constraints are treated explicitly.
+
+These are microscopic, also off-critical, interface estimates.
+They do not give a positive macroscopic nonlinear response. The
+remaining research obligations are to control the actual coupled
+decoder/strong retained law across changing scales and to obtain
+a positive macroscopic non-Gaussian amplitude. Fixed pure-power
+normalization, full-sequence uniqueness and special conformal
+covariance remain unresolved. The batch consists of written
+derivations, with no new numerical certificate or independent audit.
+
+## Previous direction-2 continuation: complete anomalous-component weight
 
 This batch starts from main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. The complete unit ENTRY,
