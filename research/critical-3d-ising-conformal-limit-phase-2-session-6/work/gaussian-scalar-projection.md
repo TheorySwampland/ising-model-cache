@@ -758,3 +758,16 @@ were consulted to avoid identifying their distinct parameter
 notions with the fixed critical law used here. No independent
 audit, simulation or finite-scale certificate of the missing
 projection limit is claimed.
+
+## Tenth-batch continuation
+
+[Annular scalar matching](annular-scalar-matching.md) expresses
+the complete-mark determinant as a signed connected-endpoint
+covariance average plus variation of endpoint means. Nearby
+pairs, Gaussian tails, mark localization and finite connection
+exploration have explicit costs. Its actual FK arm obstruction
+explains why ordinary remote-source local recovery cannot
+be imported at the connected roots. The finite-observation
+endpoint averages and the separate running scalar still need
+control. The certificate also accepts session 7's newer
+complete quadratic Ward representative with its full remainder.

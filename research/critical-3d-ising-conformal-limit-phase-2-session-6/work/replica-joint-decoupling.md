@@ -779,3 +779,16 @@ their original hypotheses. Fixed pure-power magnetic normalization,
 a positive bounded-time magnetic response, original non-Gaussian
 full-law selection, and the complete conformal-limit proposition
 remain open.
+
+## Tenth-batch continuation
+
+[Quantitative replica Wick approximation](replica-quantitative-wick.md)
+replaces the asymptotic lower argument by a direct GKS
+maximum/hybrid diagram estimate. At the actual covariance,
+finite even-moment errors are \(O(Q_R)\) and odd errors are
+\(O(\sqrt{Q_R})\), with factorial constants for all Schwartz
+profiles. Smooth covariance replacement costs \(O(Q_R^{2/3})\).
+Four-cycle bounds give \(O(Q_R^{1/4})\) magnetic factorization
+for small bounded characteristic overlap sources and arbitrary
+individually \(L^2\)-bounded magnetic tests. The branch
+\(Q_R\to0\) and magnetic-limit existence remain unproved.

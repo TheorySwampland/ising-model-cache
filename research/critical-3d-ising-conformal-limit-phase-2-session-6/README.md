@@ -4,21 +4,40 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The ninth batch
-gives quantitative finite-window bounds for the running Gaussian
-exponent and reduces strong quartic/sign field matching to one Gaussian
-regression experiment plus a separate scalar-drift condition.
-On the slow-bubble branch, all finitely many actual replica overlaps
-converge jointly to independent white noises, independent of all
-constituent magnetic scaling limits. These results keep their original
-laws and normalization assumptions. They do not prove the required
-correlation convergence, fixed magnetic amplitude, positive Binder
-floor, or full conformal field.
+**Current conclusion:** the full problem remains open. The tenth batch
+gives direct finite errors for joint replica Gaussian approximation,
+an exact posterior-response supermartingale, and matching fixed-window
+upper and lower bounds for the original pin-response rates.
+Relative finite-box Binder certificates and annular connected-endpoint
+mark certificates make two remaining approximation problems explicit.
+The original correlation convergence, fixed magnetic amplitude,
+positive Binder floor, and full conformal field remain unproved.
+
+## Work from the tenth batch
+
+Starting snapshot: 89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
+The root guide and complete unit entry were read. Related units and
+frozen Phase 1 sources were consulted read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Relative fourth-defect certificates](work/relative-fourth-deficit-certificates.md) | Applies the inherited positive-source fourth-root estimate and physical free/wired cumulant order to a terminating finite-box certificate for the Gaussian Binder parameter, with relative error even when it is small. A uniform logarithmic second-derivative bound pays interpolation across every real radius. No finite values or all-scale Binder floor are computed. |
+| [Relative pin profile](work/relative-pin-profile.md) | An exact third-cumulant supermartingale along the actual terminal-field record gives an error-free finite-model upper bound for ordinary Poisson production. Together with prior persistence and lower bounds, it makes iid and Poisson rates comparable to the Binder mass times normalized time on every fixed window. Its sharper first-order profile is stated for the actual field record; the ordinary-record profile remains open. |
+| [Quantitative replica Wick approximation](work/replica-quantitative-wick.md) | Original-spin GKS and legal hybrid Wick diagrams give finite errors \(O(Q_R)\) at even orders and \(O(\sqrt{Q_R})\) at odd orders, at the actual covariance. Smooth covariance approaches white noise at \(O(Q_R^{2/3})\); four-cycle bounds give \(O(Q_R^{1/4})\) magnetic factorization for small overlap characteristic sources. The condition \(Q_R\to0\) remains unproved. |
+| [Annular scalar matching](work/annular-scalar-matching.md) | Splits the complete one-Gaussian mark determinant into connected-endpoint covariance and variation of endpoint means, with explicit nearby-pair, tail, local-mark and finite-exploration costs. An actual FK arm event explains why remote-source local recovery cannot be imported at connected roots. The required endpoint estimates and fixed scalar remain open. |
+
+The cone inequality and finite free/wired fourth-defect order are
+credited inputs, not new correlation inequalities. A concurrent
+session-3 result already gives fixed-window upper production control;
+the new response contribution is the exact supermartingale and its
+pointwise finite-model and actual-field-record consequences.
+All new derivations keep the declared physical laws.
 
 ## Work from the ninth batch
 
 Starting snapshot: cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 The unit entry was reread in full. Related units were consulted read-only.
+Published in 89a25c04e947ccdd0e4eee49ca8d233b15c1842e.
 
 | Note | Result and scope |
 | --- | --- |

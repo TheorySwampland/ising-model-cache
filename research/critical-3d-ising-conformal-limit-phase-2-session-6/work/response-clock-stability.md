@@ -557,3 +557,17 @@ proofs read:
 
 The fixed-power normalization, non-Gaussian magnetic limit, and
 full conformal-limit problem remain open.
+
+## Tenth-batch continuation
+
+[Relative pin profile](relative-pin-profile.md) adds an exact
+third-cumulant supermartingale along the actual terminal-field
+posterior bridge. It proves the finite-model pointwise upper
+\(r_H(t)\le e^{vt^2/2}Kt\), then uses this note's persistence
+to obtain matching iid upper bounds. Together with RC3--RC4,
+ordinary rates are comparable to the existing Binder mass
+times normalized time on every fixed window. A sharper
+first-order profile is paid for the actual field record;
+UP35 retains the ordinary-law/denominator comparison.
+The continuation credits session 3's concurrent PM upper
+production and relative feedback results.

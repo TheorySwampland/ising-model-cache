@@ -451,3 +451,15 @@ An explicit binomial/rotation-net estimate quantifies the
 single-correlation rigidity step. The observation grid's error
 is paid by FG14's second derivative bound. Accurate windows
 and convergence of the signed amplitude series remain unproved.
+
+## Tenth-batch continuation
+
+[Relative fourth-defect certificates](relative-fourth-deficit-certificates.md)
+adds a relative finite-box certificate for the Gaussian Binder
+parameter, using the inherited positive-source fourth-root and
+physical cumulant-order theorems. It pays Gaussian tails relative
+to the raw fourth defect and selects the ambient box by a
+computed free/wired relative test. Uniform logarithmic second
+derivatives transfer these certificates across every real radius.
+No Binder floor, evaluated finite sequence, or effective
+ambient-box rate is thereby established.
