@@ -2,7 +2,318 @@
 
 Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: exact global record action, signed locality and source experiments
+## Latest direction-2 continuation: hard face integration, physical transport and adaptive resolution
+
+This batch continues the unit publication
+5ac7ff843f664eb4213c0999b180b8ca491448d2. Remote main at intake was
+0b0279a3e709174b94e363dde490f7096df736fb; its seven intervening
+commits changed other units. The complete ENTRY and root guide were
+reread. Other units remain read only, and no new result from them is
+assumed here. This batch develops new arguments and checks their
+added steps without repeating unchanged mass certificates or old
+proof audits. The original conformal-limit proposition remains open.
+
+The main zero-source advance uses a changed elimination geometry:
+retain the separator's edge skeleton, then integrate its independent
+open faces. On an exactly paid local risk chart, this gives a genuine
+signed connected action all the way to hard suppression. A second
+result transports every truncated stopping Gibbs state back to an
+explicit perturbation of the original Ising action. The remaining
+two results pay adaptive response resolution and isolate the exact
+boundary mean term in the thin-tube score estimate.
+
+| New result | Scope and manuscript |
+|---|---|
+| Hard signed face action | Retain the edge skeleton; exact face independence and a two-color local risk chart yield a complex zero-free polymer expansion, a complete signed action and canonical full-output locality, including hard factors: [face integration](../work/balaban-suppression-continuation.md). |
+| Physical transport of truncations | A record perturbation becomes its exact raw pullback. Coding-cone bounds give common-boundary source-posterior KL estimates and stochastic field comparison for every reconstructed truncation state: [BTT1–BTT52](../work/balaban-truncation-transport.md). |
+| Adaptive response resolution | Mixed resolutions in one common separator record have joint first-success depth tails. The tails pay graded positive submeasures and an all-record finite response code with subarea actual entropy: [BRS1–BRS23](../work/balaban-resolution-stopping.md). |
+| Centered tube score and mean profile | A finite escape recursion and a trace/operator Gaussian lemma pay the centered score. The changed-law path question reduces to one explicit high-detail boundary mean-profile budget: [BTU1–BTU27](../work/balaban-tube-response.md). |
+
+### A complete hard action after retaining the separator edges
+
+Keep all original open-cell interiors tau and additionally retain
+the spins zeta on sites having at least two coordinates in m Z,
+where m=n+1. The added record has 3n+1 spins per ownership cube.
+The remaining 3n^2 separator spins lie on disjoint open n by n
+faces. No original nearest-neighbor edge joins two different free
+faces, so conditional on hat tau=(tau,zeta), their exact Ising
+kernel is a product of finite face kernels. The true enlarged
+retained marginal has an explicit finite-range action: the original
+retained-retained bonds plus the logarithm of every complete face
+partition function. This reference is strong and correlated; its
+face-energy term is of order n^2 and is not placed in the small
+activity norm.
+
+The original flag b_x depends on precisely the six faces incident
+to cell x. Define its exact local conditional risk
+pi_x(hat tau)=K_F^(hat tau)(b_x), and protect the centers with
+pi_x<=delta_F. The risk is a finite six-face partition ratio,
+with a fixed local retained collar. Its definition uses the same
+original zero-source flag; it is not recomputed under an insertion.
+
+Cell flags on one parity class use disjoint free faces. If q_0 is
+the original unconditional joint bad parameter, the two resulting
+joint estimates are
+
+\[
+ \nu_{\mathscr R}(\widehat c_I=1)
+       \le(q_0/\delta_F)^{|I|/2},\qquad
+ K_F^{\hat\tau}(b_I)\le\delta_F^{|I|/2}
+       \quad(I\subset\widehat G).
+\]
+
+The first bound is under the true original retained marginal; it
+is obtained by integrating the parity-class product of exact risks.
+The second is pointwise in every enlarged retained record. Choosing
+delta_F=sqrt(q_0) balances both parameters at q_0^(1/4).
+
+For exponents a_x in [-infinity,U] supported on this new chart,
+write z_x=exp(a_x)-1. Hard suppression is exactly z_x=-1. Connected
+components D in the nearest-neighbor coarse graph have activities
+
+\[
+ w_D=\Bigl(\prod_{x\in D}z_x\Bigr)K_F^{\hat\tau}(b_D),\qquad
+ |w_D|\le t^{|D|},\quad
+ t=\max\{1,e^U-1\}\sqrt{\delta_F}.
+\]
+
+Components with no nearest-neighbor edge between them use disjoint
+free-face families. Their expectations therefore factor exactly,
+giving a genuine signed hard-core polymer gas. This exact geometric
+factorization is the new step; neither a positive Markov contraction
+nor a real void-probability estimate is used as a complex argument.
+
+There are at most 36^(k-1) connected k-cell shapes through a root,
+and at most 7|D| possible roots incompatible with D. For alpha>0,
+the sufficient cluster condition is
+
+\[
+ t e^{\alpha+1}<1/43,\qquad
+ B_\alpha=\frac{t e^{\alpha+1}}
+                     {1-36t e^{\alpha+1}}.
+\]
+
+The complex Kotecky--Preiss criterion, with its pinned absolute
+series bound, gives a uniform zero-free polydisc containing every
+physical hard factor. The connected logarithm retains all orders.
+If ell contains the retained dependence collar, its full action norm
+is at most (2ell+1)^3 exp(2alpha ell) B_alpha. No component-size
+cutoff is introduced. The inherited KP normalization was checked
+against the primary Fernandez--Procacci paper cited in the manuscript.
+
+A single bounded observable of any finite set of face spins can
+be inserted as an additional source vertex. The resulting rooted
+series has absolute weighted sum at most exp(2B_alpha|A|), where
+A is the set of cells incident to its target faces. Removing factors
+beyond coarse distance R changes the complete physical face-output
+marginal by at most exp(2B_alpha|A|)exp(-alpha(R+1)). These are
+probability statements for the physical real factors. They produce
+an exhaustion-independent canonical kernel, also at hard suppression,
+without asserting uniqueness for every admissible hard raw boundary.
+
+For finite insertions the exact full law retains both pieces: the
+true enlarged retained law tilted by exp(sum_C Phi_C), and the
+normalized complete face kernel. With K=kappa log n, the additional
+action norm is of order n^(-kappa/2048+o(1)) at fixed positive U.
+All negative magnitudes remain allowed, including infinity.
+
+This closes a hard signed module on the enlarged record and its
+new chart. Returning to the old tau-only chart still requires two
+explicit operations: integrate the small face action against the
+true edge marginal K_E^tau, and treat old factors lying outside the
+new face-risk chart. Their exact residual is displayed in the note.
+The original retained rarity estimate alone does not pay that
+residual under a changed full law.
+
+### Truncation is an explicit perturbation of the original model
+
+Let T be the local BSG stopping map and K^h its exact ordinary
+hidden decoder. For any summable soft record perturbation V, the
+two Gibbs-state implications extend to
+
+\[
+ \mathcal G(\Phi_h+V,\Omega)
+ \underset{T_*}{\stackrel{K^h}{\rightleftarrows}}
+ \mathcal G(E_h+V\circ T).
+\]
+
+The added interaction is constant on each hidden fiber. This keeps
+the conditional decoder ordinary; the finite raw DLR argument then
+passes the record perturbation through exactly. It does not assign
+pair-model covariance inequalities to the full perturbed raw law.
+
+For V_R=Phi_h^(R)-Phi_h, let t_R be the previous summable tail bound,
+d_T the coding radius and C_T=(2d_T+1)^3. Flipping one raw spin changes
+at most C_T record blocks. Its original Ising log odds therefore
+change by at most 2 delta_R, where delta_R=C_T t_R. This bound is
+pointwise at every raw exterior and for every reconstructed
+truncation Gibbs state, including nontranslation-invariant ones.
+
+For a finite raw region D, keep the sharper enlarged ownership
+volume W_D=N_(d_T)(owners D) and b_D=|W_D|t_R. Every crossing tail is
+included. The complete conditional density is the original Ising
+law tilted by an action of absolute value at most b_D. Thus each
+directed conditional relative entropy is at most b_D^2/2, uniformly
+in the common raw exterior. The same bound survives every common
+complete nonnegative weight with a nonzero normalizer, including
+arbitrary finite signed sources and hard event conditioning.
+
+On n comparable to log(1/a), a radius of order log(1/a), with the
+specified coding-cone logarithms paid, makes b_D polynomially small
+for a bounded physical box. Adding log(1/a)^2 gives errors smaller
+than every power while the physical reference range still vanishes.
+These conditional and finite-volume conclusions need no mixing or
+critical response-rate assumption.
+
+For arbitrary infinite truncation states, a common-uniform heat-bath
+coupling places both the reconstructed law and the original law
+between Ising fields h-delta_R and h+delta_R. Only the endpoint
+kernels need be attractive. At zero source it gives per-site
+disagreement at most the original magnetization m_+(delta_R).
+Consequently fixed raw marginals converge whenever delta_R tends
+to zero, even as the stopping geometry changes. Normalized Schwartz
+field and moment errors retain the explicit factor m_+(delta_R).
+
+The finite-plus-box certificate is
+
+\[
+ m_+(u)\le\inf_L\{M_L+u|B_L|\},\qquad
+ M_L=\mu_{B_L}^{+,0}(\sigma_0)\downarrow0.
+\]
+
+Critical uniqueness pays qualitative convergence, not its rate.
+The note states the precise inverse-response/range condition needed
+to pay global physical field laws and full source experiments. It
+also distinguishes tilting one fixed zero-source approximate law
+from choosing separately truncated references at each source.
+
+### Adaptive resolution pays its complete code complexity
+
+Within one original separator sigma-algebra S, different cells may
+use different dyadic detail resolutions J_Q: their normalized flows
+still have the same disjoint supports on each of the 64 colors.
+The mixed-resolution Gaussian Gram bound therefore remains valid.
+This allows a local first-success rule
+
+\[
+ J_Q^*=\min\{j\ge J_0:V_{Q,j}\le K+\kappa(j-J_0)\},
+ \qquad D_Q=J_Q^*-J_0.
+\]
+
+The finest finite face resolution always succeeds. Under any actual
+tilt with its retained budget A_X, the joint depth estimate is
+
+\[
+ \Pr_{\mu_X}(D_Q\ge d_Q\ \forall Q\in I)
+ \le A_X q^{|I|}r^{\sum_Q(d_Q-1)},\qquad
+ q=2^{1/256}e^{-K/512},\quad r=e^{-\kappa/512}.
+\]
+
+Selecting the color with the largest total threshold cost preserves
+the unequal depths. Expanding increasing depth costs into tail
+indicators pays their mixed moments, complete positive graded
+component submeasures and a rooted connected sum. It does not claim
+independence of different components or remove A_X.
+
+At the selected resolution every cell retains its index, rounded
+low mean and finite centered-shape label. All-record source error
+is at most
+
+\[
+ R\sqrt{(K+\kappa C_s)\tau_{J_0}}
+       +CR^22^{-sJ_0}+\eta+R\delta.
+\]
+
+There is no prescribed full-raw fallback branch. Rare rough records
+instead pay for finer response resolution. A growing Taylor degree
+requires paying the whole shape alphabet, not just its low-mode
+dimension. Choosing kappa proportional to that degree while
+K is of order log n gives a uniform vanishing logarithmic source
+error and H_(mu_X)(T_Q)=n^o(1), including all code labels.
+
+The exact zero-source pushforward and its original separator decoder
+are retained. All finite-family source errors are explicitly summed.
+This construction changes observable resolution in a common record;
+it does not allow unrelated conditioning stages per cell or establish
+a local Gibbs action for the compressed response law.
+
+### The thin-tube obstruction is now a high-detail mean profile
+
+Consider finite induced raw tubes inside a cylinder of fixed coarse
+transverse width, containing all target cells and their separator
+faces. A finite Simon--Lieb cut of longitudinal length O(W^2), where
+W is the microscopic transverse width, has escape coefficient at
+most one half by the inherited infrared envelope. Recursing over
+the tube gives a face covariance row of order n log n when W=O(n).
+This uses no assumed slab mass or three-dimensional one-arm rate.
+
+Each detail vector is supported on a face patch of side n 2^(-j).
+The same infrared bound on that patch gives variance O(2^(-j))
+under every real field. Thus the normalized tail covariance trace
+is bounded by T_0|I|, while its operator norm is at most
+A=C log n 2^(-J), independently of tube length and raw boundary.
+
+A new finite-dimensional Gaussian integral lemma uses precisely
+these two bounds: if every real tilted log-MGF Hessian has trace
+at most T and operator norm at most A, then
+
+\[
+ \log E e^{\lambda\|Y-EY\|^2}
+       \le-(T/A)\log(1-2\lambda A).
+\]
+
+It follows that the original cell scores in a tube satisfy
+
+\[
+ \gamma_\Omega^\xi
+    e^{\lambda\sum_{x\in I}\widetilde V_x}
+ \le\exp\{8\lambda T_0|I|
+              +2\lambda\mathcal M_{\Omega,I}(\xi)\},
+ \qquad4\lambda A\le1/2.
+\]
+
+Here M is the squared weighted high-detail mean vector of the
+single ordinary tube law. Free raw tubes have M=0. Under the true
+original exterior law, its exponential moment is already paid by
+conditional Jensen and the original Gaussian flow. Under an actual
+changed exterior law Pi, the only new boundary input is
+log integral exp(2lambda M) dPi. For lambda<1/8 it is at most
+
+\[
+ \tfrac12D_2(\Pi^{\mathcal M}\Vert\Pi_0^{\mathcal M})
+       -\tfrac14|I|\log(1-8\lambda).
+\]
+
+The comparison is of the scalar mean-profile output, not the whole
+raw exterior. A uniform o(K|I|) budget would pay the retained-path
+criterion after its stated local signed/source costs. That budget
+is not proved for arbitrary far reweighting. Nor is the bounded
+transverse-width calculation extended to arbitrary wandering animals.
+
+The compatible common resolution can have 2^J of order
+(log n)^a with a>=1 and a(2s-1)>1, retaining the existing source-code
+regime. The primary Simon--Lieb form and the absence of an available
+generic polynomial three-dimensional one-arm upper bound were checked
+in [van Engelenburg--Garban--Panis--Severo,
+arXiv:2510.23423v2](https://arxiv.org/html/2510.23423v2),
+Proposition 2.13 and the paragraph after Theorem 1.12.
+
+### Next interfaces
+
+The new hard-action interface is exact with the edge skeleton and
+new risk chart retained. Its edge integral and old-chart residual
+are the next local weight problems. For thin paths, the centered
+cost is paid and the changed exterior's high-detail mean-profile
+budget is explicit. For global physical truncation, the remaining
+rate is an original critical response modulus rather than a hidden
+strong-reference mixing assertion. Adaptive codes preserve the
+same exact zero-source object and their complete source budgets.
+
+Critical retained-flow closure, a positive macroscopic nonlinear
+amplitude, fixed pure-power normalization, and the full non-Gaussian
+conformal limit remain open.
+
+## Previous direction-2 continuation: exact global record action, signed locality and source experiments
 
 This batch starts from main
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8, the preceding

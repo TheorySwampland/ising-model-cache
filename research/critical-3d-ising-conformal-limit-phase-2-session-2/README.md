@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban suppression continuation](work/balaban-suppression-continuation.md) | Retaining the edge skeleton gives an exact face product and finite-range strong reference; a new paid local chart supports the complete signed connected action through hard suppression |
+| [Bałaban truncation transport](work/balaban-truncation-transport.md) | Every truncated record state reconstructs to an explicit raw Ising perturbation, with complete finite-source entropy bounds and varying-geometry field comparisons |
+| [Bałaban resolution stopping](work/balaban-resolution-stopping.md) | Joint mixed-resolution depth tails pay graded complete submeasures and adaptive finite response codes with all-record source accuracy and subarea actual entropy |
+| [Bałaban tube response](work/balaban-tube-response.md) | A finite escape bound and a trace/operator Gaussian lemma pay centered tube scores; the remaining actual-law thin-path input is a scalar boundary mean-profile budget |
 | [Bałaban stopping Gibbs](work/balaban-stopping-gibbs.md) | An exact global action gives an original/record Gibbs correspondence; at fixed geometry, every radius-truncation Gibbs state converges locally to the unique critical record |
 | [Bałaban signed canonical](work/balaban-signed-canonical.md) | Complementary marks give a fixed signed-amplitude window and a rarity-small complete action; the small absolute-cap regime also has arbitrary-boundary strong spatial mixing |
 | [Bałaban exceptional experiment](work/balaban-exceptional-experiment.md) | Actual masked-source interpolation pays growing-source two-sided entropy and zero-source reconstruction; dense-block deletion preserves all fixed Schwartz source jets |
