@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "scope": "New four-spin cubic-square contraction and whole-interval corridor-response certificate. This does not verify occurrence probabilities of corridors in the original sampled component or an all-scale Binder floor. No prior certificate was rerun.",
+  "geometry": {
+    "vertices": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "source_vertices": [
+      0,
+      1
+    ],
+    "corridor_interior": [
+      2,
+      3
+    ]
+  },
+  "continuous_interval": {
+    "left": "101/500",
+    "right": "1/4"
+  },
+  "partition_polynomials": {
+    "z": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "1"
+    ],
+    "m2": [
+      "2",
+      "2",
+      "0",
+      "2",
+      "2"
+    ],
+    "m4": [
+      "8",
+      "8",
+      "0",
+      "8",
+      "8"
+    ],
+    "pair": [
+      "0",
+      "1",
+      "0",
+      "1"
+    ]
+  },
+  "identities": {
+    "endpoint_correlation": "(t+t^3)/(1+t^4)",
+    "two_spin_defect": "4+16g+12g^2",
+    "corridor_lower": "t^3*(1+3*t/2)*(1-t^2)",
+    "gain_numerator": [
+      "0",
+      "0",
+      "0",
+      "16",
+      "24",
+      "-16",
+      "-12",
+      "16",
+      "0",
+      "-16",
+      "-12"
+    ]
+  },
+  "strict_interval_certificate": {
+    "denominator": "(1+t^4)^2 > 0",
+    "cleared_gap_power_coefficients": [
+      "0",
+      "0",
+      "0",
+      "15",
+      "45/2",
+      "-15",
+      "-21/2",
+      "14",
+      "-3",
+      "-14",
+      "-9",
+      "-1",
+      "-3/2",
+      "1",
+      "3/2"
+    ],
+    "bernstein_coefficients": [
+      "18983715671490377589299431752025285203/122070312500000000000000000000000000000",
+      "6401288538721349979226888584957903/39062500000000000000000000000000000",
+      "9437159496868661645466408344193933/54687500000000000000000000000000000",
+      "1032845124937648411344175512844053/5687500000000000000000000000000000",
+      "95586854463006828521683684978107/500500000000000000000000000000000",
+      "803698447519276894778252015487/4004000000000000000000000000000",
+      "964760730364334757718144821/4576000000000000000000000000",
+      "1620348884583333452976573/7321600000000000000000000",
+      "475964592229365744549867/2050048000000000000000000",
+      "3992239046776022463471/16400384000000000000000",
+      "367760824308364761/1441792000000000000",
+      "25489272412905909/95420416000000000",
+      "213431293505841/763363328000000",
+      "137396968497/469762048000",
+      "164175195/536870912"
+    ],
+    "minimum_bernstein": {
+      "fraction": "18983715671490377589299431752025285203/122070312500000000000000000000000000000",
+      "decimal_display": 0.15551459878084917
+    }
+  },
+  "determinant_budget": {
+    "lambda_upper": "64/4095",
+    "P_plus_H_upper": "16/585",
+    "M": 1,
+    "exp_15_over_8_upper": {
+      "fraction": "44009185895651183714089463/6749027243899781956763648",
+      "decimal_display": 6.5208191203302075
+    },
+    "exp_upper_below_8_margin": {
+      "fraction": "9983032055547071940019721/6749027243899781956763648",
+      "decimal_display": 1.479180879669792
+    }
+  },
+  "parameter_independent_gain_lower": {
+    "fraction": "4027446609/400000000000",
+    "decimal_display": 0.0100686165225
+  },
+  "common_record_predictability": {
+    "law": "mu(eta) gamma_eta(sigma1) gamma_eta(sigma2)",
+    "conditioning_set": [
+      2,
+      3
+    ],
+    "target": "q_pred=E[X1*X2]; s=E[X1^2]",
+    "ratio_identity": "q_pred/s=(t/(1-t+t^2))^2",
+    "ratio_upper_on_interval": "16/169",
+    "strict_margin_below_one_tenth": "9/1690",
+    "conditional_partitions": {
+      "(-1, -1)": {
+        "z": [
+          "4",
+          "4",
+          "0",
+          "4",
+          "4"
+        ],
+        "m1": [
+          "0",
+          "-8",
+          "-16",
+          "-8"
+        ]
+      },
+      "(-1, 1)": {
+        "z": [
+          "4",
+          "-4",
+          "0",
+          "-4",
+          "4"
+        ],
+        "m1": [
+          "0"
+        ]
+      },
+      "(1, -1)": {
+        "z": [
+          "4",
+          "-4",
+          "0",
+          "-4",
+          "4"
+        ],
+        "m1": [
+          "0"
+        ]
+      },
+      "(1, 1)": {
+        "z": [
+          "4",
+          "4",
+          "0",
+          "4",
+          "4"
+        ],
+        "m1": [
+          "0",
+          "8",
+          "16",
+          "8"
+        ]
+      }
+    },
+    "DG_gate_transfer_if_original_capture_holds": {
+      "required_q_over_s_max": "1/10",
+      "variance_ratio_max": "10/9",
+      "strict_gate_margin_in_free_variance_squared_units": "1/324",
+      "sharper_child_covariance_margin": "13/2160",
+      "sharper_one_ninth_capture_margin": "1/5120",
+      "one_third_capture_lowered_threshold_margin": "1/128",
+      "sharper_penalty_factor_for_lambda_one": "15/16",
+      "original_growing_source_capture_proved": false
+    },
+    "scope": "Actual finite square example; not a cubic-block capture certificate."
+  },
+  "endpoint_values": {
+    "critical_lower": {
+      "t": "101/500",
+      "effective_transmission": {
+        "fraction": "13140150500/62604060401",
+        "decimal_display": 0.20989294329845268
+      },
+      "original_square_gain": {
+        "fraction": "40490859263309670916844997/244954273668253517550062500",
+        "decimal_display": 0.16529966453309264
+      },
+      "corridor_lower": {
+        "fraction": "321925889797197/31250000000000000",
+        "decimal_display": 0.010301628473510304
+      },
+      "common_record_predictability_ratio": {
+        "fraction": "2550250000/43974509401",
+        "decimal_display": 0.05799382493945472
+      },
+      "same_record_cross_moment": {
+        "fraction": "1842305700500000/13128134070150101",
+        "decimal_display": 0.14033263909826418
+      }
+    },
+    "critical_upper": {
+      "t": "1/4",
+      "effective_transmission": {
+        "fraction": "68/257",
+        "decimal_display": 0.26459143968871596
+      },
+      "original_square_gain": {
+        "fraction": "85485/264196",
+        "decimal_display": 0.3235665944980242
+      },
+      "corridor_lower": {
+        "fraction": "165/8192",
+        "decimal_display": 0.0201416015625
+      },
+      "common_record_predictability_ratio": {
+        "fraction": "16/169",
+        "decimal_display": 0.09467455621301775
+      },
+      "same_record_cross_moment": {
+        "fraction": "800/3341",
+        "decimal_display": 0.23944926668662078
+      }
+    }
+  },
+  "analytic_inputs_not_reproved": [
+    "CJN Ursell monotonicity and RC12--RC14 positive response transport",
+    "Ising even-moment Gaussian pairing comparison",
+    "The corridor determinant theorem in corridor-response-reduction.md",
+    "The common-record transfer inequalities in boundary-predictability-transfer.md",
+    "The inherited rigorous enclosure of tanh(beta_c)"
+  ]
+}

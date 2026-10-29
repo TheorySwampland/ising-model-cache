@@ -1,6 +1,8 @@
-# Session 10: certified rectangle merges, original cut response and smooth covariance codes
+# Session 10: boundary predictability, corridor returns and free-surface gates
 
-Updated: 2026-10-28 (America/Los_Angeles).
+Updated: 2026-10-29 (America/Los_Angeles).
+Current continuation read baseline: `5a8bc8259e5afcd988be58adbaf1f8c40a8467b2`.
+Bounded publication synchronization: `fc79a57bdfffa2f19744fa361ed6b80da2e63ecf`.
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/ACACIA0047/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
 Second-batch baseline: `b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`;
@@ -37,7 +39,177 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: ninth batch, physical pin-response reduction
+## Latest results: boundary prediction, corridor return and free-surface gates
+
+The full non-Gaussian conformal-limit proposition and an all-scale
+Binder floor remain open. The complete `ENTRY.md` was read afresh.
+This continuation develops three new physical interfaces to the
+remaining scale problem and executes one new finite certificate.
+The earlier original-state Binder bounds through 64 spins remain
+unchanged. All new analytic statements are author derivations with
+their comparison inputs and remaining hypotheses explicit; no
+independent mathematical review is claimed.
+
+### Common-record boundary prediction pays a sharper merge error
+
+[boundary-predictability-transfer.md](../work/boundary-predictability-transfer.md)
+replaces the worst-case wired variance by the actual predictable part
+of the parent source. For the same source `S=X+Y`, let
+\[
+ s=E S^2,\qquad s_0=E_\Lambda^{\rm f}S^2,\qquad
+ q=E\big(E[S\mid\sigma_{\Lambda^c}]^2\big).
+\]
+The conditional covariance comparison and total variance give
+`0<=s-s_0<=q`. Crucially, `q=E[S^(1)S^(2)]` under two conditionally
+independent interior samples sharing the *actual same exterior
+record*. Thus `q<=rho s` is a linear target in that two-copy law.
+The note gives its exact Gibbs-constraint formulation; an arbitrary
+coupled replica law or two independent full states cannot replace it.
+
+Keeping the two child conditional-mean covariances improves the
+signed-gate payment. For `0<=lambda<=2`,
+\[
+ G_{b,\lambda}^{\rm original}
+ \ge G_{b,\lambda}^{\rm free}
+       -b(1-\lambda/16)(2s_0q+q^2).
+\]
+For the existing strict DG gate `G_(1/5,1)^free>s_0^2/20`, this
+gives the new exact acceptance rules:
+
+| Actual common-record capture | Transferred threshold | Strict gate margin in units of `s_0^2` |
+|---|---:|---:|
+| `q/s<=1/9` | `1/5` | `1/5120` |
+| `q/s<=1/10` | `1/5` | `13/2160` |
+| `q/s<=1/3` | `1/10` | `1/128` |
+
+The corresponding child Binder premise is still required. These are
+conditional transfer rules, not certified capture bounds for growing
+critical blocks. An FK conditional-expectation comparison bounds `q`
+by the squared source masses of clusters reaching outside the collar,
+in the same original free FK law. It identifies another concrete
+target without replacing that law by a worst boundary assignment.
+
+### Exact corridor contraction improves the collective return certificate
+
+[corridor-response-reduction.md](../work/corridor-response-reduction.md),
+CP1--CP28, selects paths with disjoint interiors inside each realized
+original current component. Their endpoints lie in the actual free
+complement `D`. Keeping all of `D` and deleting unused incident bonds
+gives a valid lower ferromagnetic graph. Integrating a selected path
+is exact and adds
+\[
+ \lambda_p=\operatorname{arctanh}\!\prod_{e\in p}\tanh J_e
+\]
+to its endpoint pair. Spin-independent interior partition factors
+cancel before the response cost is estimated.
+
+For the induced coupling matrix `L`, put
+`T=G_D^(1/2)L G_D^(1/2)` and `P=tr(T)/2`. The same original pure
+interaction gain `I_C` from RC2 obeys
+\[
+ I_C\ge
+ \frac{\sum_p\lambda_p\ell^D_{u_pv_p}(X_D)}
+ {16\max\{1,P+\|T\|_{\rm HS}\}}.
+\]
+The note proves a sharper determinant-integral version, a convex
+finite-certificate formulation, and an explicit weak-corridor family
+where this improves the earlier uncontracted relay by a factor
+proportional to the number of corridors. The symmetric `T` may have
+negative eigenvalues; no positive-semidefinite assumption is inserted.
+
+The physical source and component law are unchanged. No lower bound
+on the abundance or response amplitude of such corridors is proved.
+A separate ceiling shows that bounded corridor families still cannot
+carry the needed scale-normalized nonlinear signal.
+
+### The conditional covariance has an exact finite free-cube envelope
+
+[free-surface-response-gate.md](../work/free-surface-response-gate.md),
+FR1--FR22, applies arbitrary-field covariance domination on the same
+finite cube before the bulk infrared bound is used. If `Gamma_n` is
+the free-cube covariance on the full six-face occurrence frame, then
+\[
+ \sup_{S,a}\|C_{S,a}\|_{\rm op}
+   =\frac{\beta^2}{n}\lambda_{\max}(\Gamma_n),\qquad
+ \sup_{S,a}\operatorname{tr}(C_{S,a}^{\,k})
+   =\left(\frac{\beta^2}{n}\right)^k
+       \operatorname{tr}(\Gamma_n^k),\quad k\in\mathbb N.
+\]
+The supremum over the full finite-real-field class is attained by
+cancelling the exterior fields. The argument is entrywise/Perron,
+not a Loewner comparison, and includes edge/corner duplicates.
+
+Covariance positivity controls cross-face blocks from same-face
+data. In particular, the free half-space surface susceptibility
+`chi_partial(n)` gives
+\[
+ \sup_{S,a}\|C_{S,a}\|_{\rm op}
+       \le6\beta^2\chi_\partial(n)/n.
+\]
+A proved `chi_partial(n)=o(n)` would make the zero matrix a
+zero-information decoder with vanishing operator error. A rate
+`chi_partial(r)<=K r^alpha`, `alpha<1`, also makes the surface
+squared-correlation sum finite. The weighted fourth-moment target
+is then bounded for `alpha<=1-s`, with `1/2<s<1`.
+No required three-dimensional surface rate is established here.
+
+A positive-vector finite Perron certificate transfers directly to
+every original conditional Hessian without a wired/free variance
+correction. GKS monotonicity proves that its upper-coupling endpoint
+check covers the interval for this particular target. A fixed
+supercritical upper endpoint cannot be substituted for exact
+criticality in an all-scale argument. This new Perron target has
+not yet been executed.
+
+### New exact finite evidence
+
+[corridor-response-certificate.py](../work/corridor-response-certificate.py)
+and [its report](../work/corridor-response-certificate.json) enumerate
+the 16 spin configurations of an original cubic square. They prove
+the exact corridor contraction and a strictly positive degree-14
+Bernstein certificate on the whole inherited enclosure
+`101/500<=tanh(beta_c)<1/4`. Its uniform pure fourth-response lower
+bound is `4027446609/400000000000`.
+
+On that same finite cyclic example, exact conditional partition
+polynomials give
+\[
+ \frac{q}{s}=\left(\frac{t}{1-t+t^2}\right)^2
+       \le\frac{16}{169}<\frac1{10}.
+\]
+This checks the common-record observable in an actual finite law;
+it does not certify growing-block capture in the original critical
+state. The report also preserves the three new rational transfer
+margins and the exponential constant in the corridor bound.
+The final augmented checker passed. No unchanged earlier partition
+sum or certificate was rerun.
+
+Reproduce the new certificate from this unit with:
+
+```bash
+UV_CACHE_DIR=/tmp/ising-session10-uv uv run --offline --no-project python work/corridor-response-certificate.py
+```
+
+### Current continuation priorities
+
+1. Prove `q/s` capture for the actual growing rectangle/collar
+   sequence, using the common-record probability/DLR hierarchy or
+   the original FK boundary-cluster target. Retain the finite-free
+   gate premise and its criticality scope.
+2. Find a paid packing of two-terminal corridors under the original
+   current law, with actual free-complement response and determinant
+   budgets. The new contraction removes a partition cost but does
+   not create the missing response amplitude.
+3. Establish a critical free-surface return estimate, or propagate
+   the finite Perron certificate through a growing cube sequence.
+   Keep the stronger weighted norm requirement separate from
+   vanishing Euclidean operator error.
+4. Reuse the saved DG/AT data when testing these new targets.
+   The earlier variance-dressed pin code remains available if the
+   surface route does not close; no existing certificate needs a
+   repeat run without a changed input or a concrete new question.
+
+## Previous results: ninth batch, physical pin-response reduction
 
 The complete conformal-limit proposition and all-scale Binder floor
 remain open. This first ninth-batch commit records the completed
@@ -2081,4 +2253,5 @@ to the exact claims.
 Resume by rereading `ENTRY.md` in full and this status file. Consult
 other units at their current remote state as needed; their results may
 have advanced since the read baseline above.
+
 
