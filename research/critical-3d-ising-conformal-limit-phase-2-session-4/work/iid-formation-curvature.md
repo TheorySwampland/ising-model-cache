@@ -39,6 +39,31 @@ statements here are the formation-curvature stopping law, its paid
 full marked comparison, and its exact formation-energy moments. No
 positive response fraction within \(O(W_R)\) visits is proved.
 
+### Continuation — 2026-10-29 (UTC)
+
+[Response covariance levels](response-covariance-level.md), CL21--CL28,
+identifies this note's independent uniform threshold with the actual
+preterminal relative pair covariance, in an L1 coupling retaining the
+complete iid history, pair and selected index. CL10--CL20 also proves
+uniform source-variance and pair-covariance levels under the actual
+magnetic response. The latter is not a complete actual-history
+comparison, and atomic covariance levels are not claimed close in
+total variation to a continuous uniform variable.
+
+[Current survival clock](current-survival-clock.md), CS26--CS40,
+constructs a distinct original-current lift of the total covariance
+drop. Rare components with very small source mass carry its count
+mean. Its fractional count moments below order one vanish at scale
+\(W_R^2\); CS40 transfers those bounds here through FC's exact tail
+domination, rather than total variation of unbounded observables.
+The missing \(O(W_R)\) capture remains open.
+
+[Screened cluster susceptibility](screened-cluster-susceptibility.md),
+SC28--SC35, uses the same free set-formation functional to pay
+multi-site FK avoidance and its conditional fluctuation cost through
+a fixed-horizon posterior supermartingale. The count functional here
+retains its repeated-visit contribution \((n-|A_n|)\log2\).
+
 ## 2. Fixed source and the ordinary iid experiment
 
 Initially let \(\mu\) be a zero-field free ferromagnetic Ising law on
@@ -576,7 +601,7 @@ to nonlinear response retains that index and all its correlations.
 The annealed law in FC9--FC10 is explicitly different and is used
 only for the displayed exact entropy identity.
 
-The missing estimate remains positive mass for \(J\le C W_R\), for
+The missing estimate remains a fixed positive mass uniformly in R for \(J\le C W_R\), for
 some fixed \(C\), or a positive lower bound for the corresponding
 formation deficit FC29. Neither count concavity nor the exact global
 formation-energy moments supplies it. No higher discrete derivative
@@ -620,3 +645,76 @@ non-Gaussian conformal-limit proposition remains open.
 [IP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
 [CT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
 [PP]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
+
+## 10. Direct early-response transfer — 2026-10-29 (UTC)
+
+There is a useful pointwise comparison that preserves even a small
+early signal without subtracting the absolute error in FC24.
+Write \(a=(1+m_x^A)(1+m_y^A)\), \(C=C_{xy}^A\), and let
+\(C'=C_{xy}^{A+k}\le C\). The new denominator
+\(a'=(1+m_x^{A+k})(1+m_y^{A+k})\) is at least \(a\).
+Consequently
+
+\[
+ \begin{aligned}
+ \psi_{xy}(A)-\psi_{xy}(A+k)
+ &\ge \log(1+C/a)-\log(1+C'/a)\\
+ &=\int_{C'}^C\frac{ds}{a+s}
+ \ge\frac{C-C'}{a+C}
+ \ge\frac14(C-C').
+ \end{aligned}
+ \tag{FC35}
+\]
+
+The last denominator is exactly
+\(a+C=1+m_x^A+m_y^A+\mu_A(\sigma_x\sigma_y)
+=4\mu_A(\sigma_x=\sigma_y=+)\le4\). This also holds for repeated
+observed marks. Pinned or repeated arriving sites cause no exception.
+
+Thus the raw curvature-drop measure dominates one quarter of the
+raw total covariance-drop measure on the same complete iid history,
+selected index and pair space. The latter in turn dominates the
+compensated nonlinear response by the exact one-pin decomposition.
+If \(\mathscr I(n)\) is the expected sum of the pure compensated
+nonlinear variance drops in the first \(n\) ordinary iid visits, then
+
+\[
+ \boxed{\quad
+ \Pr_{\widehat{\mathcal C}}(J\le n)
+ \ge\frac{\mathscr I(n)}{4\kappa_*}.
+ \quad}
+ \tag{FC36}
+\]
+
+This is an exact finite-graph inequality, with the original raw source
+weights and finite \(\kappa_*\). It survives the usual free exhaustion.
+There is no total-variation or regression error subtraction in FC36.
+
+Session 3's new
+[pin-driver-onset, PO24--PO29](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md)
+was read in full, including its hypotheses and proof. For the original
+variance-one smooth source, put
+\(B_R=-\kappa_4(X_R)\) and \(M_R=\max_i\mu(X_R\sigma_i)\).
+PO29 proves, with the actual single-pin denominators retained,
+
+\[
+ \mathscr I_R(\lceil W_R\rceil)
+ \ge c_f\min\left\{B_R^{5/4},
+                    \frac{B_R^{5/2}}{M_R^2}\right\}.
+\]
+
+Combined with FC36 and \(\kappa_*\le1\), this is the same-order
+positive finite-scale lower bound for the FC stopping probability
+within \(\lceil W_R\rceil\) visits. In particular the inherited
+\(W_R^3\mathscr I_R(\lceil W_R\rceil)\to\infty\) transfers here.
+The original-current total-drop lift in CS inherits PO29 directly
+by positive thinning. These consequences preserve the small early
+signal even if it is below an absolute whole-time comparison error.
+
+The PO lower bound may vanish with \(R\). A fixed positive response
+fraction uniformly in \(R\) at bounded normalized time remains open.
+The whole-time uniform covariance levels in CL cannot be conditioned
+on this early event without paying their errors relative to its mass.
+FC35--FC36 are an additional elementary consequence of the formation
+potential; PO's forcing estimate and original-model inputs remain
+credited to the concurrent source above.

@@ -1,70 +1,122 @@
 # Research status — Phase 2, session 4
 
-Updated: 2026-10-28 (America/Los_Angeles). Task: exploration.
+Updated: 2026-10-29 (UTC). Task: exploration.
 Direction: magnetic pressure, finite scale, and ordinary FK boundary screening.
-Current mathematical baseline: main 03379889abc8a43153f23263f4d49e7928d4ee2e.
-Previous unit publication: 03379889abc8a43153f23263f4d49e7928d4ee2e.
+Current mathematical baseline: main 9d328408537c028a3687382f527a8eb20de97dbd.
+Previous unit publication: 9d328408537c028a3687382f527a8eb20de97dbd.
 Concurrent publications were preserved; exact publication parent is recorded
 by the commit containing this status.
 
 The complete [ENTRY.md](../ENTRY.md), [problem](../input/problem.md),
 input README and direction were read; ENTRY was reread in full for this
-continuation. This batch removes the independent birth compensator over
-the whole time axis, constructs an exact iid-history stopping law, pays
-an upper physical thermal response, and gives a two-channel certificate
-for free interaction deletion. This record describes exploratory author
-derivations, not independent review, formal verification, or literature
-novelty.
+continuation. This batch identifies uniform response-selected covariance
+levels, lifts independent response to one original current component,
+and pays its accumulated interaction clock. It also controls conditional
+FK screening through a free formation polynomial and gives a local
+distinct-cluster certificate for interaction deletion. This record
+describes exploratory author derivations, not independent review,
+formal verification, or literature novelty.
 
 ## 1. Strongest conclusion
 
-**The full Physics Atlas #13 proposition remains open.** For the original
-variance-one critical source, response weighting now pays growing
-pin-free neighborhoods around all three response marks. This removes
-the independent arriving-pin compensator over all times: the integral
-of the uncompensated conditional third response tends to one and is
-close in full variation to the compensated response. All three pair
-marginals tend to the original source-weighted two-point law. The
-conditional spin backgrounds in any fixed finite neighborhoods of the
-three marks tend to independent copies of the original critical local
-law. These are conditional background statements, not renormalized
-continuum insertions or a comparison of the complete actual and
-independent record laws.
+**The full Physics Atlas #13 proposition remains open.** The present
+frontier is still a uniformly positive nonlinear response at fixed
+normalized source time. The new results resolve several questions about the
+response law and conditional geometry without resolving that time scale.
 
-A logarithmic pair-formation potential gives an exactly positive
-curvature-drop law. Its complete iid history and observed pair are
-independent, while its selected visit is a genuine covariance-dependent
-quantile stopping time. The complete marked law is close to the
-independent nonlinear response over the entire count and time range.
-Its exact mean visit is asymptotic to `W_R^2 log(2)`, but almost all
-probability lies before the already proved `o(W_R^2)` prefix: a vanishing
-late tail carries the mean. These moments cannot establish positive
-capture within `O(W_R)` visits or fixed normalized time.
+For both the actual magnetic response and the independent nonlinear
+response, the conditional source variance selected by response tends
+to Uniform[0,1]. Each selected pair's conditional covariance divided
+by its original two-point function has the same limit, jointly with
+the original source-weighted pair law. An uncontracted ghost inequality
+pays squared relative jumps even when that original covariance is small;
+monotone covariance potentials pay the actual selection term. In the
+independent experiment, the level is close in an explicit coupling to
+FC's uniform threshold, retaining the complete iid input history and
+pair. This is convergence of levels, not total variation from an atomic
+level law to a continuous uniform law, or a bound on the selected time.
+See [response-covariance-level](../work/response-covariance-level.md),
+CL10--CL28.
 
-The physical FK screening response now has an upper bound as well as
-the earlier lower bound. Conditional wired-cluster association,
-preserved under negative vertex tilts, compares the displaced wired
-density to an actual negative spin field. DSS then pays the mixed free
-two-point cost. Every deterministic internal cooling profile, including
-bonds cooled to zero, has an explicit spatial upper cost while the
-ordinary exterior couplings stay fixed. The bound does not yet control
-the standardized boundary mean; its finer complementary-energy saving
-is retained as an unresolved estimate.
+An exact stopping construction now samples one original sourced-plus-
+vacuum current component, the entire ordinary iid list, and an
+exponential threshold independently. The unchanged complement
+likelihood determines the selected visit; averaging the original
+component gives the total conditional-covariance-drop law. Literal
+positive thinning gives compensated nonlinear response. The cumulative
+complement magnetization deficit and its predictable source-weighted
+version approach that same exponential threshold in an explicit
+whole-time L1 coupling. The clock rate has an exact positive physical
+cut-edge representation. These are [current-survival-clock](../work/current-survival-clock.md),
+CS5--CS25, and retain the actual random complement and source weights.
 
-For the unchanged source-current component, a new two-channel free-graph
-certificate pays both the cut and source partition functions. A positive
-average of its transmission-minus-bypass quantity would imply fixed-time
-variance response. That average is not proved. The certificate itself
-requires sufficiently large induced internal susceptibility, so mere
-connectedness or diameter cannot supply its premise.
+The stopping count has a more specific late-tail structure. With
+\(Y=W_Rs_C/v\) and \(Z=vJ/W_R^2\), its exact identity is
+\(E(YZ)=p_{\rm direct}\), where \(p_{\rm direct}\to0\), whereas
+\(1\le EZ\le2\). The finite old weighted-clock theorem makes \(Y\)
+near zero rare under the original component law. Such rare small-source
+components nevertheless carry essentially the whole count mean;
+inverse source mass is not uniformly integrable at zero. For every
+\(0<q<1\), \(E[(J/W_R^2)^q]\to0\), with an explicit rate. Domination
+transfers these fractional bounds to independent nonlinear response
+and FC, without transferring a first-moment lower bound by total
+variation. No \(O(W_R)\) count capture follows. See CS26--CS40.
 
-The preceding independent-birth horizon, vanishing Gaussian Schur energy,
-and nonlinear Schur slack tending to one remain in force. They still
-do not put a positive response fraction at fixed normalized time.
+For an ordinary physical FK box, the exact calibration
+\(p_x=1-e^{-h_x}\), \(u_x=\operatorname{arctanh}p_x\) compares negative
+screening to a physical negative spin field. Its remaining density
+factor is the free formation polynomial
+\(\mathcal R_D(p)=\mu_D\prod_x(1+p_x\sigma_x)\), bounded by
+\(\exp(\sum_{x<y}p_xp_yG_D(x,y))\). This pays variances at nonzero
+screening bases and after actual hard avoidance. Under independent
+Poisson marks conditioned on terminal avoidance, the corresponding
+conditional formation cost is a nonnegative supermartingale. It pays
+the covariance cost throughout every fixed normalized time window and
+at bounded revelation stopping times, without dividing by the
+avoidance probability. The ordinary wired mean and TU27's useful
+complementary-energy saving remain uncontrolled. See
+[screened-cluster-susceptibility](../work/screened-cluster-susceptibility.md),
+SC4--SC35.
 
-Concurrency from the preceding batch: session 3's complete
+For deletion of one unchanged original current component \(C\), a
+normalized FK comparison retains actual cut-edge merging of distinct
+free clusters in \(D=H\setminus C\). Even singleton connectors in \(C\)
+give a sufficient certificate, so this route needs no lower bound on
+\(C\)'s internal susceptibility. The missing first-contact mass splits
+exactly into exposure, free-row, and cluster-separation deficits;
+repeated contacts have a separate quadratic budget. The original row
+reference is comparable to \(\chi_R^2/R^3\). Session 6's newly read
+MD2/MD23 pays a fixed positive reference on dyadic sets of every
+prescribed lower density below \(2/3\). Contact retention and overlap
+remain unpaid on those scales. See
+[fk-cut-contact](../work/fk-cut-contact.md), KC8--KC35.
+
+A directly overlapping session-3 publication reached main during
+consolidation. Its PO29 proves the original finite-scale lower bound
+\[
+ \mathscr I_R(\lceil W_R\rceil)
+ \ge c_f\min\{B_R^{5/4},B_R^{5/2}/M_R^2\}
+\]
+for the pure compensated nonlinear iid response. This transfers to
+the current stopping lift by literal thinning. The new elementary
+comparison FC35 proves \(\Delta\psi_{ij}\ge\frac14\Delta C_{ij}\)
+pointwise, since the frozen denominator plus covariance is
+\(4\mu_A(\sigma_i=\sigma_j=+)\le4\). Thus FC36 preserves PO's
+small early signal as well, without an absolute-error subtraction.
+This is now a paid positive finite-scale response within
+\(\lceil W_R\rceil\) visits. Its possible decay with \(R\), rather
+than its positivity at a fixed scale, is the remaining amplitude gap.
+
+The previous whole-time birth-compensator removal, separated pin-free
+response neighborhoods, critical local backgrounds, and physical
+thermal upper bound remain in force. The FC stopping law's exact
+mean and its rare late tail also remain unchanged. None is asserted
+to identify the complete actual and independent record laws or to
+bound the coherent ordinary boundary load.
+
+Previously adopted concurrency: session 3's complete
 [independent-pin-flow at c2dee357](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md)
-was read in full after it reached main during this batch's publication.
+was read in full when it reached main during an earlier publication.
 The independent generator, whole-time budget, stochastic sandwich,
 growing horizon, observed-pair marginal, Gamma clock and uniform DSS
 kernel bound are **shared concurrent results**. Its sharper all-time
@@ -85,7 +137,7 @@ normalized source cost `sqrt(R^3/chi_R)`, improving the previous annular
 cost but still diverging. No positive Binder floor or upper boundary
 mean bound follows.
 
-Before publication, session 3's concurrent
+In an earlier publication, session 3's concurrent
 [pin-poissonization at 15b515e7](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
 was read in full. It proves the stronger complete-record entropy and
 full-spin total-variation realization for an explicit independent pin
@@ -121,9 +173,10 @@ now self-averages jointly with the retained component on compact time
 intervals. The direct source-removal part of its deletion pressure has
 expected cost at most `t^2 M_R^2`. The surviving fixed-time variance
 deficit is therefore the positive physical interaction-cut pressure,
-up to that paid error. DG now gives a sufficient two-point certificate;
-a positive average of that certificate or another lower cut-pressure
-bound remains open.
+up to that paid error. DG gives a sufficient two-point certificate;
+the newer KC certificate replaces its internal-susceptibility premise
+by actual distinct-cluster contact and overlap conditions. A positive
+original-current average of either certificate remains open.
 No non-Gaussian tangent, nonzero pressure tangent, fixed pure-power
 normalization, full-sequence limit, or complete Möbius covariance is
 claimed unconditionally.
@@ -147,6 +200,17 @@ Here `mu` is the infinite-volume critical free state. The plus measure
 is the ordinary box law; there is no extra fixed-plus inner shell.
 
 ### Current batch
+
+| Result | Status and exact scope | Derivation |
+| --- | --- | --- |
+| Uniform response-selected covariance levels | Conditional source variance and every pair ratio \(C_{ij}^A/G_{ij}\) tend to Uniform[0,1] under both actual magnetic and independent nonlinear response. Pair tests retain the original weighted two-point law. Relative squared jumps and actual selection are paid. In the independent experiment the level couples to FC's uniform threshold with the full iid history retained. No total variation to a continuous level or independence among the three levels is claimed. | [response-covariance-level.md](../work/response-covariance-level.md), CL10--CL28 |
+| Original-current stopping lift and an exponential interaction clock | One original current component, the entire iid list, and an exponential threshold have an exact initial product law. The unchanged complement likelihood gives the total covariance-drop stopping law; nonlinear response is literal thinning. Accumulated actual complement magnetization deficits, including the predictable version, approach the threshold in L1. The rate has a positive physical cut-edge formula. | [current-survival-clock.md](../work/current-survival-clock.md), CS5--CS25 |
+| Rare components carry the count mean; fractional moments vanish | For \(Y=Ws_C/v\) and \(Z=vJ/W^2\), \(E(YZ)=p_{\rm direct}\to0\) and \(1\le EZ\le2\). The finite old WC bound \(Q(Y\le\epsilon)\le e\epsilon\) makes the count-carrying component event rare. Every \(0<q<1\) fractional count moment at scale \(W_R^2\) vanishes; transfer uses domination and exact tails. No first-moment lower bound is transferred to thinned laws. | current-survival-clock, CS26--CS40; finite old WC1--WC9 explicitly adopted |
+| Conditional FK fluctuations paid by formation cost | \(\operatorname{Var}_{\psi_{A,h}}W_f\le\mathcal R_D(p^{A,h})C_{D\setminus A}(f,f)\), with \(\mathcal R_D(p)\le\exp(\sum_{x<y}p_xp_yG_D(x,y))\). Physical one-site bases retain the sharper spatial mixed kernel. Under terminal-avoidance conditioning, the revealed formation cost is a nonnegative supermartingale, paying all bounded revelation stopping times on a fixed horizon. | [screened-cluster-susceptibility.md](../work/screened-cluster-susceptibility.md), SC4--SC35 |
+| Local cut contacts and a paid positive-density reference | Normalized FK cut domination gives a sufficient singleton-contact certificate without an internal-C susceptibility requirement. Three nonnegative deficits isolate the first-contact loss; a quadratic budget pays repeated contacts. The original reference is comparable to \(\chi_R^2/R^3\) and is bounded below on dyadic lower density any \(\delta<2/3\) by adopted MD2/MD23. Retention and overlap remain premises. | [fk-cut-contact.md](../work/fk-cut-contact.md), KC8--KC35 |
+| Exact transfer of the new finite-scale early signal | Pointwise \(\Delta\psi_{ij}\ge\Delta C_{ij}/4\), so \(\Pr_{\widehat{\mathcal C}}(J\le n)\ge\mathscr I(n)/(4\kappa_*)\). This retains the newly adopted PO29 lower bound \(c_f\min\{B_R^{5/4},B_R^{5/2}/M_R^2\}\) within \(\lceil W_R\rceil\) visits without subtracting a TV error. The current lift inherits it directly by thinning. Uniform positive amplitude remains open. | [iid-formation-curvature.md](../work/iid-formation-curvature.md), FC35--FC36; concurrent PO29 at f76b3397 |
+
+### Retained whole-time compensator and formation batch
 
 | Result | Status and exact scope | Derivation |
 | --- | --- | --- |
@@ -720,6 +784,28 @@ The following attempts did not close the geometric bound:
   response is a lower bound on a short certified interval; reversing it
   to upper-bound the boundary load would be invalid.
 
+- Uniform response-selected covariance levels and an exponential
+  accumulated deficit clock do not constrain physical source time.
+  The exact count identity instead shows why a first-moment argument
+  is dominated by rare components with very small source mass.
+  Bounded negative source-mass moments below order one do not give
+  uniform integrability of the reciprocal mass.
+- The new cut-contact reference is positive on paid dyadic sets, but
+  this reference counts original row products. Deleting the sampled
+  component can remove exposure and row mass, and surviving endpoints
+  can already be in the same free FK cluster. KC's exact three-deficit
+  decomposition and quadratic overlap term cannot be discarded.
+- Hard avoidance of several wired vertices is not the same bond law
+  as fixing all their spins minus. The latter retains the factor
+  \(2^{-k_A}\), where \(k_A\) is the number of free clusters meeting
+  the avoided set. The calibrated formation factor pays this
+  difference, exactly without cost for a single site.
+- Conditional screened fluctuation bounds, including the fixed-window
+  supermartingale, do not locate the ordinary wired mean or supply
+  a positive fractional saving in the adjacent complementary-energy
+  term. A bound growing as \(e^{T^2/2}\) cannot silently be made
+  uniform over an unbounded capturing horizon.
+
 These failures do not refute the original Ising proposition or the
 averaged criterion. They locate the missing input in a coupled
 boundary-versus-bulk estimate with actual annular geometry.
@@ -776,7 +862,7 @@ Binder-controlled estimate and the resulting charge, radius, scalar-law
 overlap and actual free-box pressure rates. No extra conditional
 susceptibility floor or regular-variation premise is adopted.
 
-The current batch additionally read in full, at
+An earlier batch additionally read in full, at
 ad44e35149b82033b1705c47aabe30227b469c73 in the original repository:
 
 - The base unit's field-envelope-posterior-slack and schur-pinning-capacity:
@@ -858,19 +944,81 @@ homogeneous pressure comparison does not bound the finite-box Russo
 remainder here. No upper thermal response or strong-field comparison
 is adopted from that note beyond its stated scope.
 
+This continuation adopts two further results with their precise finite
+or original-model scope. The finite theorem WC1--WC9 of the old
+[weighted-clock-source-mass at 047b2744](https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md)
+was read with its proof. Original double-current clearing yields
+\(E_Qe^{-uWs_C/v}\le(1+u)^{-1}\), and hence the small-mass and
+fractional inverse-mass bounds used in CS32--CS38. Only that finite
+theorem is imported. The current note keeps free outer exhaustion at
+each fixed \(R\); it does not adopt an infinite-component construction
+or the later infinite-volume assertions of the old note.
+
+Session 6's
+[mass-record-density, MD2 and MD23](https://github.com/ACACIA0047/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md),
+read in full at commit 1b5a50ee7d692275cce2f1408241dd0b99da4908,
+blob 6a8fe833e166e06dbfb56d5fa54e2ded3726c8a6, strengthens the earlier
+SH4 susceptibility-density result for the same original critical free
+state. For \(1<s<3/2\), it supplies a finite-prefix lower density
+\(\delta_s=\frac43(3/2-s)/(2-s)\) of scales with a fixed positive
+\(\chi_R/R^{3/2}\) floor. KC35 uses precisely this theorem to pay the
+original row reference. It does not adopt a pointwise mass exponent,
+bounded gaps, an endpoint density \(2/3\) with a common threshold,
+or a contact-retention conclusion. The earlier SH source and its
+contribution remain credited in the KC ledger.
+
+The later session-3 batch at f76b3397dc11a6b3e66f22441d6054db5b4dd5e0
+was read at its directly relevant proofs before this publication:
+
+- [Pin driver onset](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md),
+  read in full, supplies PO24--PO29's positive early pure nonlinear
+  bound in the original source and iid convention. It is explicitly
+  adopted in CS and FC35--FC36. Its amplitude can vanish.
+- [Relative complement response](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md),
+  read in full, compares the entire soft-feedback-selected original
+  current law with its variance-loss-selected law, retaining arbitrary
+  labels and a possibly vanishing mass. Its pure-interaction relative
+  error is \(q(b_RT_R^2)+O_f(\eta_R^2)\) in the stated small-root
+  window. The hard-pin relative fluctuation remains unpaid; that
+  estimate is not assumed in CL or the current survival lift.
+- [Native screening geometry](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md),
+  read in full, proves strong local intersections, mesoscopic coverage
+  and hole bounds for the growing adaptive union. Its arbitrary-set
+  local-content inequality is a necessary geometric condition for
+  large deletion loss, not a positive contact lower bound. The
+  source-conditioned odd-current probe and collective union do not
+  pay KC32 for one unchanged original sourced-plus-vacuum component.
+- [Cascade field stability](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/cascade-field-stability.md),
+  read in full, removes the deletion-count factor from the actual
+  adaptive free-domain current-history comparison and includes its
+  variance-rate clocks. First-step projection controls one such
+  component under a small physical source, but gives no positive
+  deletion effect for it. The strong screening result still belongs
+  to a growing union. Its law and clock do not identify the ordinary
+  plus-FK mark-avoidance posterior in SC, whose conditional bound is
+  proved directly.
+
 Primary sources opened at the necessary scope:
 
+- Edwards--Sokal, [Phys. Rev. D 38, 2009 (1988)](https://doi.org/10.1103/PhysRevD.38.2009):
+  the joint spin/bond law and conditional cluster-sign representation,
+  read at this scope for KC. Its normalized cut comparison is proved
+  from the exact one-edge conditionals rather than an unnormalized
+  partition expansion.
 - van den Berg--Häggström--Kahn,
   [arXiv:math/0408176v1](https://arxiv.org/pdf/math/0408176v1),
   Theorem 2.1: conditional association of clusters in finite inhomogeneous
   FK graphs with `q>=1`. TU proves preservation under negative vertex
-  tilts and then the physical spin-field comparison. It does not assume
-  association for the entire screening-tilted bond law.
+  tilts and then the physical spin-field comparison. SC extends the
+  physical two-ghost comparison and derives the calibrated formation
+  correction and posterior supermartingale. Neither assumes association
+  for the entire screening-tilted bond law.
 - Lis, [arXiv:2009.12131v2](https://arxiv.org/pdf/2009.12131v2),
   Section 6, Proposition 20: the classical Gaussian/Wick spin-correlation
   upper bound on arbitrary finite graphs, with the Ising case credited
   there to Newman. DG derives its own cut determinant and two-channel
-  certificate from this bound, GKS and positive-source GHS.
+  certificate from this bound, GKS and positive-source GHS. SC15 uses
+  the same finite Wick bound for its matching-polynomial estimate.
 - Ding--Song--Sun, [arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3),
   Corollary 1.3/(1.4), for arbitrary-real-field entrywise covariance.
 - Duminil-Copin--Tassion,
@@ -929,78 +1077,80 @@ Primary sources opened at the necessary scope:
 
 ## 6. Continuation and publication
 
-The next investigation should target an order-one lower physical
-interaction-cut pressure `J_C(t)` at fixed normalized time for the
-retained original source-current component. QD now pays the direct
-source omission, direct hits, and joint pin-record dependence. DG28 is
-now a concrete sufficient test: lower-bound the original-current average
-of the two-channel transmission-minus-bypass certificate. Its internal
-free susceptibility must reach the displayed `R^3/chi_R` scale. A
-macroscopic disconnected-complement event would remove the bypass,
-but its probability and source weights must be paid in the original
-current law. Hard pinning and component diameter are insufficient
-substitutes for this free-deletion estimate.
+The most concrete geometric target is now KC32 for **one original
+source-current component**. On the dyadic scales supplied by MD23,
+the reference-size premise is paid. What remains is to retain a fixed
+fraction after the exact exposure, free-row and cluster-separation
+deficits, and to bound the quadratic repeated-contact budget relative
+to its first moment. KC31--KC34 then give a positive fixed-time
+interaction-pressure response with the source and cut partition
+functions already paid. The singleton connector comparison needs
+no internal-component susceptibility lower bound. DG remains a
+separate two-channel sufficient test and can be useful when its
+stronger geometric premise is available.
 
-A second specific route is positive capture of the exact FC14 stopping
-index by `C W_R` visits for some fixed `C`. The full iid history and
-observed pair have an explicit product law, while the actual stopping
-rule remains covariance dependent. FC23 and RI25 transfer bounded
-joint tests over all time, and RI31 pays the local conditional
-backgrounds. None controls the selected index at the desired scale.
-FC28--FC34 show why the exact first or second count moment does not
-supply that information: a rare late tail carries their leading size.
-The proved capturing prefix remains of order `W_R^2 sqrt(eta_R)`.
+The original-current clock is a second direct interface to the same
+uniform-amplitude problem. Its input component and entire iid list
+are exactly independent, and CS25 expresses its predictable deficit
+rate by the physical cut. A useful next bound would force a fixed
+positive chance that this clock reaches an order-one value within
+\(O(W_R)\) visits, or fixed normalized Poisson time. Equivalently,
+the original survival weight must lose a fixed amount by that prefix.
+PO29 already supplies the displayed, potentially vanishing, lower
+bound within that window, inherited without error subtraction.
+CS22--CS24 determine the clock's value at its eventual stopping time;
+they do not give a uniformly positive bounded-time fraction. CL's uniform intermediate covariance
+levels identify which levels have to be traversed, while preserving
+actual magnetic selection. Their relation to a bounded physical
+window still requires an additional estimate.
 
-For the ordinary boundary, the endpoint deficit and vanishing sequential
-regression are now both paid. What remains is a variance loss inside
-a source window whose normalized time is controlled. The sparse-face
-geometry reduces the cost but its Gaussian certificate is insufficient
-for the nonlinear subtraction. An additional actual nonlinear surplus
-would go beyond that method-specific limitation.
+The rare-component count identity rules out treating an order
+\(W_R^2\) mean as evidence for a typical delay of that size. Conversely,
+the new vanishing fractional moments at that scale do not give the
+desired \(O(W_R)\) capture. Further count bounds should retain the
+joint component mass and stopping law rather than assume reciprocal
+mass is uniformly integrable. Nonlinear thinning and FC tail
+domination pay the stated fractional moments only; the total-drop
+first-moment lower bound has not been transferred to those other laws.
 
-The former conditional-energy sign and the existence of an upper
-thermal response are both paid. The thermal route now needs a useful
-quantitative saving in TU27's free-complement energy subtraction, an
-improved deterministic cooling profile with smaller spatial cost, or
-flux localization into the smaller cooling region in TC4. TU4 allows
-any chosen internal profile to be cooled completely without changing
-the physical exterior. TF's local surgery does not itself move the
-whole flux into the prescribed smaller region. The current two-sided
-comparison does not bound `u_R`.
+For ordinary FK screening, SC now pays nonzero-base variance,
+multi-site avoidance and adapted revelation throughout any fixed
+normalized horizon. The exact formation cost can be used directly
+when exploring avoidance-conditioned geometry. The stopping time
+must belong to the revealed-mark filtration; a rule using the hidden
+FK cluster or future marks is not covered. The physical one-site
+identity also retains a sharper spatial mixed kernel. These results
+supply conditional fluctuation control, while an ordinary boundary
+mean bound and a useful fractional saving in TU27 remain open.
+A smaller-cost cooling profile or genuine localization of cut flux
+into the prescribed smaller cooling region remains another route.
 
-The averaged ordinary boundary load S4-1 and a genuine finite-size
-pressure-capture theorem remain alternative routes. Ordinary boundary
-variance removal is now proved on the stated positive-density scales;
-an upper mean bound, a nonlinear surplus at fixed normalized time, and the
-pressure amplitude are still missing. The earlier necessary pressure
-capture radius and its Gaussian-source-envelope limitation remain
-unchanged.
+The averaged boundary-load criterion S4-1 and finite-size pressure
+capture remain alternatives. Earlier ordinary boundary variance
+removal, sparse-face source costs and spatial pressure obstructions
+are unchanged. No existing fixed-horizon screening bound is silently
+continued to the growing response-capture horizon.
 
-This natural batch after `03379889` contains four new work notes,
-dated continuation pointers in independent-birth-response,
-quenched-deletion-pressure and thermal-screening-flow, and this status.
-Concurrent main publications through
-`d544628bd040d602f735c20fbd9ace3ccf9d4d3a` were observed and preserved;
-none changed this unit. Session 6's new fk-entropy-response-coercivity
-note at `69d1536a` was read in full for direct overlap: its positive
-free-FK source tilt is different from TU's negative wired-cluster
-screening tilt, and no transfer between them is assumed here.
-At the first publication attempt, concurrent session 3 reached main
-at `d544628b`. Its current-deletion-flow, pin-complement-scale and
-pin-synergy-scale were read in full. They provide a collective
-current-deletion pressure floor, a stronger polynomial-window
-complement-likelihood comparison, and sign-changing conditional-variance
-synergy. The current union is not one original component; the Doob
-formation compensator is not RI's birth factor; the signed variance
-synergy does not contradict FC's logarithmic curvature. These stronger
-scopes and distinctions are recorded in the relevant note pointers.
-Publication uses the current main tree and an expected-head update,
-preserving later parallel work as well. GitHub access was available;
-no cache reset was needed. The forum is reserved for a focused shared
-result, rather than routine progress messages.
+This natural batch after 9d328408 contains four new work notes:
+response-covariance-level, current-survival-clock,
+screened-cluster-susceptibility and fk-cut-contact. It also adds dated
+continuation pointers to response-site-isolation,
+iid-formation-curvature, thermal-source-comparison and
+two-channel-deletion, adds FC35--FC36's exact early-response transfer,
+and updates this status. Concurrent publications
+through 32083393201365103a4f30769edec0cf21c25e83 were observed and
+preserved; they changed other units only. The newly adopted session-6
+MD theorem, the subsequent session-3 PO/RR/SG/CF scopes, and their
+proof-reading record are given above. No other concurrent result is
+used without its relevant proof and hypotheses.
+Publication uses the latest main tree and an expected-head update;
+the containing commit records the exact parent. GitHub access was
+available, so no cache reset was needed. Forum use is limited to
+a focused result that can change other units' research choices.
 
 The complete original task is still the joint fixed-model proposition
-in input/problem.md. This batch reaches an explicit remaining geometric
-limit, not a resolution of that proposition. No fixed pure-power field
-normalization, all-real-mesh uniqueness, full OS package, smooth separated
-hierarchy or special conformal transformation law is supplied.
+in input/problem.md. This batch reaches explicit remaining geometric
+and time-localization limits, not a resolution of that proposition.
+No fixed pure-power field normalization, all-real-mesh uniqueness,
+full OS package, smooth separated hierarchy or special conformal
+transformation law is supplied.

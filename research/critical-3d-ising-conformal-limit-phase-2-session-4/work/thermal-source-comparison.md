@@ -5,6 +5,19 @@ Date: 2026-10-28 (America/Los_Angeles). Continuation baseline: main
 author derivations, not an independent verification or a claim of
 priority.
 
+**Continuation, 2026-10-29 (UTC).**
+[screened-cluster-susceptibility.md](screened-cluster-susceptibility.md),
+SC4--SC6, pays nonzero-screening and hard-avoidance variance bounds with
+the calibrated free-formation cost
+\(\mathcal R_D(p)=\mu_D^{\rm free}\prod_x(1+p_x\sigma_x)\),
+\(p_x=1-e^{-h_x}\); for hard avoidance of \(A\), this is
+\(2^{|A|}\mu_D^{\rm free}(\sigma_A=+)\). Its posterior-path
+supermartingale, SC33--SC35, pays conditional variances at bounded
+revealed-mark stopping times on each fixed normalized horizon.
+These results do not bound the ordinary wired mean or provide a
+positive fractional saving in the complementary-energy subtraction
+TU27.
+
 ## 1. Result and exact scope
 
 The nonnegative remainder in

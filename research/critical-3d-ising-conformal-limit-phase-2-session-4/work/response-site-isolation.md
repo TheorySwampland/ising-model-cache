@@ -40,6 +40,22 @@ The proof does not make response time tight. In particular, removing
 the local birth compensator does not remove the global partition-function
 factor or calibrated clock in the actual magnetic record.
 
+### Continuation — 2026-10-29 (UTC)
+
+[current-survival-clock.md](current-survival-clock.md) now realizes the
+covariance-drop response using an original marked current component,
+the complete ordinary iid history and an independent exponential
+threshold. The accumulated true complement magnetization deficit has
+that exponential clock, with a paid error; nonlinear response is a
+thinning with vanishing cost. For this covariance-drop stopping law,
+rare components with small original source mass carry the count's
+order-\(W_R^2\) mean. [response-covariance-level.md](response-covariance-level.md)
+also proves Uniform\([0,1]\) limits for the conditional variance and
+relative observed-pair covariance under both independent and actual
+magnetic-record nonlinear response, retaining the original pair law.
+These whole-time conclusions do not establish a fixed positive response
+fraction uniformly in R at bounded normalized time.
+
 ## 2. Original objects and inherited budgets
 
 Use the prescribed infinite critical zero-field free state `mu` on

@@ -600,6 +600,29 @@ DG14 bounds its certificate above by sqrt(2) times the full source-
 variance decrement. A large sum of decrements therefore does not itself
 pay one large step or the single-component average in DG28.
 
+### Continuation — 2026-10-29 UTC
+
+[FK cut contacts](fk-cut-contact.md), KC8--KC35, gives a stronger
+alternative to the internal-susceptibility requirement of DG29:
+normalized domination by the full FK law of independent internal
+free-FK configurations plus independent physical cut bonds of
+probability `tanh J_e`, followed by a
+singleton-connector certificate using distinct free clusters in
+the deleted complement. It requires no susceptibility lower bound
+inside `C`. The remaining geometric accounting separates three
+nonnegative losses—missing neighbor exposure, induced-domain source
+row loss, and failure of free-cluster separation—and a quadratic
+budget for repeated contacts with the same cluster pair.
+
+KC35, using session 6's newly read
+[mass-record-density, MD2/MD23](https://github.com/ACACIA0047/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md),
+pays the original-row reference floor on dyadic scales of lower
+index density at least any prescribed `0<delta<2/3`, with a fixed
+positive threshold depending on that choice and the source profile.
+Contact retention and the overlap budget remain unpaid on those
+scales; this continuation therefore supplies no unconditional
+fixed-time response floor.
+
 ### Sources and exact reading scope
 
 - [Own QD][QD], read in full at this continuation: QD17--QD23
