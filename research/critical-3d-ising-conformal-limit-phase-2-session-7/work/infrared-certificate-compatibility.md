@@ -1,5 +1,7 @@
 # Synchronizing separate infrared certificates through Ising
 
+**Sixteenth-batch continuation.** [IES](infrared-exponent-synchronization.md) allows separate fixed exponents as well as amplitudes and candidates. Actual candidate dilation covariance identifies the limiting exponent from synchronized laws; two-scale overlaps with an explicit logarithmic extrapolation budget also pay the fixed amplitude and the exponent-times-log-radius conversion on every real mesh. Homogeneous Gaussian examples show that summable unweighted overlap errors alone do not pay that budget.
+
 Date: 2026-10-29, America/Los_Angeles. Fifteenth exploration batch.
 Starting main: 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
 The complete [ENTRY.md](../ENTRY.md) was read.

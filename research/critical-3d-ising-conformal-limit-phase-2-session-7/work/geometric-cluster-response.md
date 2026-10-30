@@ -1,5 +1,7 @@
 # Positive opening flows for the complete geometric response
 
+**Sixteenth-batch continuation.** [TMT](two-sided-merger-transport.md) supplies separate exact head and mass-weighted predecessor densities against the static squared-mass law. Tail entropy controls both component environments; a fixed-order head density bound pays the auxiliary response-source Gaussian factor and the calibrated fourth-order entire-source bound. The actual critical estimates, velocity concentration and calibration mismatch remain separate.
+
 **Fifteenth-batch continuation.** [MPT](merger-palm-transport.md) identifies the merger law's exact head-cluster density against the static squared-mass law and gives finite convex entropy/density-moment certificates. A paid information budget transfers whole empirical environments and pays deletion of the selected edge; the two-component mass geometry, thermal amplification and actual density budget remain separate obligations.
 
 **Fourteenth-batch continuation.** [MRL](merger-response-localization.md) pays the normalized shape response of complete even spin-heatbath score directions \(H_\tau K_\tau\), with an explicit odd-drift projection rate and source contact. This response quotient complements the positive merger-flow representation; it keeps the actual critical path fixed and retains the residual's thermal and variance-normalization terms. The remaining merger covariance is not inferred to vanish.

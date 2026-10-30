@@ -607,3 +607,5 @@ The conditional covariance identities, block locality bounds,
 growing-block response reduction, exact shell representative
 and commutator accounting are derived above. No new external
 critical theorem or numerical exponent is used.
+
+**Sixteenth-batch continuation.** [ERC2--ERC25](exterior-response-channel.md) gives surface influence bounds, connected-collar insertion costs and larger paid blocks, then isolates the still-unpaid even exterior-source covariance.

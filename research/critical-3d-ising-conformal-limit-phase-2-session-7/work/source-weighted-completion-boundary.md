@@ -1,5 +1,7 @@
 # Source-weighted boundary transport for all-state completion hardening
 
+**Sixteenth-batch continuation.** [PTC](parameter-tube-completion.md), PTC1–PTC22, retains the complete radial density while allowing sitewise hardness/order variation and explicit edge-coupling errors. Arbitrary-field Ising covariance domination pays thermal errors through a quadratic covariance form or a source-specific bilinear form; a uniform error costs \(O(\epsilon L^{5/2})\). The optimized entire-source schedule \(\eta_n=e^{-\sqrt n\ell(n)}\), \(\ell(n)\to\infty\), covers every still-admissible fixed exponent \(1/2<\Delta\le3/4\); the original boundary modulus and the stated bounded-alphabet/free-limit state restrictions remain explicit.
+
 Date: 2026-10-29, America/Los_Angeles. Fifteenth exploration batch.
 Starting main: 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
 The complete [ENTRY.md](../ENTRY.md) was read.

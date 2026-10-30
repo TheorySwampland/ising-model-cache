@@ -1,5 +1,7 @@
 # The merger law as a density on static source-biased clusters
 
+**Sixteenth-batch continuation.** [TMT](two-sided-merger-transport.md) adds the exact mass-weighted predecessor density, which pays the two component errors under a tail information budget. A head density moment separately transfers ordinary Gaussian envelopes to the two-uniform-color response source, allowing conditional entire-source transport of marks on both clusters. Actual density budgets, velocity decorrelation and thermal amplification remain unpaid.
+
 Date: 2026-10-30 UTC. Fifteenth exploration batch.
 Pinned main: 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
 The complete [ENTRY.md](../ENTRY.md) was read.

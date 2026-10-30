@@ -1,5 +1,7 @@
 # Sparse infrared certificates and fixed-power hardening
 
+**Sixteenth-batch continuation.** [IES](infrared-exponent-synchronization.md) replaces an assumed common infrared exponent by separate model-wise exponents and quantitative two-scale compatibility. Its weighted overlap tail controls both a fixed amplitude and the moving-exponent diagonal factor; the actual infrared certificates and compatibility estimates remain unproved, and the fixed-model upper restriction on the exponent retains its original scope.
+
 **Fifteenth-batch continuation.** [ICC](infrared-certificate-compatibility.md) replaces the shared candidate and assumed amplitude limit by separate unit-bump infrared certificates with a summable overlap budget. The same Ising comparison controls candidate-law distances and logarithmic amplitude ratios, initially through the effective hardness \(c_j^2g_j\); ordered summable overlaps also imply all-real-mesh coverage. Explicit scalar and two-source examples show that merely vanishing adjacent overlap errors do not force amplitude or shape convergence.
 
 Date: 2026-10-29, America/Los_Angeles. Fourteenth exploration batch.
