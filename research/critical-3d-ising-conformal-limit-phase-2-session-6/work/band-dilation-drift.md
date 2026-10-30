@@ -589,3 +589,14 @@ All new operator, inverse-kernel, cutoff, tail and quadrature
 arguments are given above. No external Diophantine theorem,
 unproved critical differentiability, new Gibbs comparison,
 or asserted original-model exponent is used.
+
+## Sixteenth-batch continuation: finite increments without error derivatives
+
+[Band scale reconstruction](band-scale-reconstruction.md) uses this
+note's inverse measure to reconstruct \(u(t+s)-u(t)\) directly
+from a band of correlation values. It gives linear finite-window
+scale-ratio bounds with exponential collar loss, and a fixed-amplitude
+tail modulus under absolute band-error integrability alone. No measured
+scale derivative or smoothing parameter is needed for those conclusions.
+The stronger absolute unsmoothed-drift equivalence here is unchanged.
+Both actual correlation premises remain open.

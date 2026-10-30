@@ -434,3 +434,15 @@ softness dependence. The exact scalar determinant retains the
 uncontrolled first-color geometric marks. These critical-state
 estimates do not automatically pay the relative critical tube
 or the interaction response along the calibrated paths here.
+
+## Sixteenth-batch continuation: complete positive-pair source response
+
+[Quadratic thermal source control](quadratic-thermal-source-control.md)
+proves that a positive pair score's own quadratic magnetic response
+bounds its complete complex-source response and every fixed source
+derivative. The proof uses one free ghost and published fourth-Ursell
+coupling monotonicity. It also controls ordered normalized pair laws
+by a log variance ratio. This pays positive-pair coefficient precision,
+including session 9's thermal-source slot, while retaining the signed
+compensated response, critical-path stabilization and radial
+single-site hardening terms of the present note.

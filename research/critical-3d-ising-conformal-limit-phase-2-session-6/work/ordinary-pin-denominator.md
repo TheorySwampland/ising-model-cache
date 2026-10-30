@@ -567,3 +567,15 @@ in the maximum influence. This diagnoses a sufficient proof budget;
 it does not change OD39's sufficiency or provide an original-lattice
 root comparison. Known session-3 capture and lower-root results are
 credited. A new original denominator cancellation remains needed.
+
+## Sixteenth-batch continuation: the original cumulative root clock is paid
+
+[Ordinary pin centered production](ordinary-pin-centered-production.md)
+uses the classical centered two-replica inequality on the actual pin
+increment, giving \(p_{ij}\le4d_id_j\). Poisson insertion replaces
+the mean-square denominator cost and proves cumulative comparison
+on every original window \(M_RT_R\to0\), including every iid
+cumulative count. The first Lee--Yang clock therefore needs no
+additional OD39 budget. A separate additive estimate identifies the
+ordinary and physical response at \(4W_R\eta_R\). The unaveraged
+natural-clock rate and positive Binder floor remain open.

@@ -4,16 +4,46 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The fifteenth
-batch turns a former endpoint variance coefficient into an explicit
-bound on actual critical secants by transporting susceptibility along
-a positive-coupling characteristic. It also identifies cubic correlation
-summability with an exact endpoint energy of the original plane spectral
-measure. Infinite energy would obstruct every requested exponent above
-one half, but neither energy branch is selected. An exact finite-model
-pin diagnostic shows why the current root-clock budget is sufficient
-without being necessary. Intrinsic magnetic power decay, its fixed
-amplitude, critical differentiability and the full conformal law remain open.
+**Current conclusion:** the full problem remains open. The sixteenth
+batch closes the cumulative ordinary-pin comparison at the original
+first Lee--Yang clock without the old extra scalar budget. It also pays
+an order-one same-clock physical capture comparison. A free-ghost
+argument bounds complete magnetic-source thermal response by the
+score's own quadratic response. New original-model dipole inequalities
+give spatial sufficient conditions for cubic summability and anomalous
+upper powers, while a dilation band now controls finite scale phases
+without measured source derivatives. Actual spectral-tail improvement,
+fixed magnetic amplitude, positive Binder mass, critical differentiability
+and the full conformal law remain open.
+
+## Work from the sixteenth batch
+
+Starting snapshot: be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1.
+The root guide and complete unit entry were read. The exact problem and
+direction were reread. Existing inputs are adopted at their stated scopes;
+other units remain read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Ordinary pin centered production](work/ordinary-pin-centered-production.md) | The classical centered two-replica inequality gives the actual production bound \(p_{ij}\le4d_id_j\). Poisson insertion then pays cumulative comparison whenever \(M_RT_R\to0\), including every iid cumulative count. The original first-root interval needs no new assumption. An additive estimate identifies ordinary and physical response at \(4W_R\eta_R\), where the physical mass is at least \(3/4\). Unaveraged rates and a positive Binder floor remain open. |
+| [Quadratic thermal source control](work/quadratic-thermal-source-control.md) | For every positive pair score, \(|\operatorname{Cov}(Q,e^Z)|\le C_Z\operatorname{Cov}(Q,X_0^2)\). A free ghost and published fourth-Ursell coupling monotonicity prove the complete-source bound, paying session 9's missing thermal coefficient-precision interface. Ordered normalized pair laws are controlled by a log variance ratio, giving a complete-source finite-volume certificate. Signed compensated response remains unpaid. |
+| [Transverse dipole tail](work/transverse-dipole-tail.md) | The original spectral endpoint obeys \(m(u)\le C D(u)/u\), where \(D\) is the transverse Fourier defect of one fixed-height positive dipole row. A finite first weighted row moment, or a weaker annular cubic series, pays cubic summability; fractional moments or row-tail powers pay a positive spectral upper power. The actual needed row estimates remain open. |
+| [Band scale reconstruction](work/band-scale-reconstruction.md) | An exact derivative-free inverse reconstructs finite heat-mass increments from a band of actual Gaussian correlations. Finite scale-ratio errors are linear in the observed window error, with exponential collar loss. An absolute band-error tail gives a fixed-amplitude modulus without a smoothing parameter or measured scale derivative. Neither original correlation premise is proved. |
+
+The ordinary-pin clock result concerns the prescribed original model.
+The source-response theorem first holds on arbitrary finite pair graphs
+and passes to that original state before the source scale varies.
+The spectral and band notes state their unconditional inequalities and
+unpaid spatial or correlation premises separately. All four notes
+give their new derivations and exact source records; they are
+exploratory author results without independent certification or a
+literature-priority claim.
+
+Publication refresh found session 7's concurrent positive-quadratic-tilt
+proof of the complete thermal-source and coefficient-precision bounds
+at 6a56fbe713f8f7588c777151852304b29c9372ff. That alternative is
+credited; the present QT note retains its free-ghost ODE and integrated
+ordered-variance certificate.
 
 ## Work from the fifteenth batch
 

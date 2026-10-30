@@ -543,3 +543,14 @@ the weighted norm bridge CS14--CS16, and its finite and infinite
 spectral-energy consequences. These are analytic derivations.
 No simulation, exponent fit, new independent audit, or unstated
 spectral-tail premise enters the original-model comparisons.
+
+## Sixteenth-batch continuation: an original spatial tail criterion
+
+[Transverse dipole tail](transverse-dipole-tail.md) proves
+\(m(u)\le C D(u)/u\), where \(D\) is the transverse Fourier
+defect of the actual positive row \([G(0,z)-G(2,z)]/2\).
+A finite first weighted transverse moment, or the weaker cubic
+sum of weighted annular row masses, pays the cubic-energy branch.
+A fractional row moment or transverse tail power pays a positive
+endpoint upper power. The original required row estimates remain
+unproved; no magnetic amplitude or spectral branch is selected.

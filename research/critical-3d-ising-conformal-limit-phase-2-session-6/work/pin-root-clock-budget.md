@@ -383,3 +383,14 @@ the explicit finite Curie--Weiss construction with its elementary
 Laplace and tail estimates, and their combined counterexample to
 necessity of the sufficient root budget. Unchanged input proofs
 were not independently re-audited.
+
+## Sixteenth-batch continuation: a scaling-consistent original proof
+
+[Ordinary pin centered production](ordinary-pin-centered-production.md)
+now bounds actual positive production by \(4d_id_j\) and uses
+Poisson insertion to remove the denominator's global squared mean.
+Its sufficient error is \(\sqrt{M_RT_R+2M_R^2/K_R}\), invariant
+under this note's independent-block transformation. It pays the
+original cumulative first-root comparison without the scalar budget
+diagnosed here. The finite-model diagnostic remains valid; its
+identified limitation is overcome by a new original-model argument.
