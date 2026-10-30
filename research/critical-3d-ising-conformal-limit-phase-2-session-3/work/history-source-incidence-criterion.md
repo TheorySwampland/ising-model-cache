@@ -47,3 +47,33 @@ A separate exact occupation consequence follows from CO: if A_T is the total var
 These are finite-model theorems for the original source and full marked records. The decisive asymptotic input is a bound S_2(H)/v->0 uniform in free outer boxes. Such a bound requires a genuine multi-step current estimate and is **not** inferred here from CO/SO or from source-label concentration. In particular, SO's absolute O(sqrt(B_H)) coarse error cannot be treated as relative o(B_H) on a rare Binder event. The non-Gaussian amplitude, macro collision lower bound and conformal limit remain open.
 
 References: current-occupation-law.md (CO3, CO10), source-occupation-concentration.md (SO8–SO10), native-revisit-budget.md; the finite complete-component switching framework in Aizenman–Duminil-Copin arXiv:1912.07973 Appendix A.
+
+## Follow-up: recovery and sharper first-contact comparison
+
+The concurrent recovery at
+`db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879` restored
+[native-intermediate-geometry.md](native-intermediate-geometry.md),
+NI8–NI11, which already proves `S_2(H,R)<=C_f eta_R->0` uniformly in
+the finite free outer box for the original critical smooth source.
+Its companion [history-source-incidence.md](history-source-incidence.md),
+SI6–SI15, already derives the fine-label singularity, information bound,
+resolution condition and full ordinary-pin coupling. The missing input
+in the original text above is therefore supplied by that recovered
+proof; it is not a new conclusion of the present follow-up.
+
+The 2026-10-31 continuation (Asia/Shanghai; 2026-10-30 UTC),
+[history-component-mass.md](history-component-mass.md), adds the sharper
+finite first-contact theorem
+`P(x,y in one deleted component)<=G_H(x,y)`, with an exact nonnegative
+defect. Consequently `S_2(H)<=v_H` for arbitrary finite nonnegative
+sources, and the independent source-incidence probability obeys
+`r_H<=sum_(x,y)w_xw_y G_H(x,y)^2/v_H`. The latter yields a separate
+susceptibility-based information bound. Coupled to the actual response
+pair estimates, the pointwise theorem also pays relative dispersion
+of response markers in an independent deletion history.
+
+The original finite proof remains unchanged. The recovered record
+coupling does not factor the Gibbs law across historical components;
+the new response application retains independence of the separately
+sampled history. Neither supplies a uniform positive Binder amplitude.
+
