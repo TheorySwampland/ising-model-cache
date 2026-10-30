@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban edge integration](work/balaban-edge-integration.md) | A positive raw-edge lift integrates the complete real hard-face action into a small tau-only action, with the exact physical decoder retained |
+| [Bałaban chart transfer](work/balaban-chart-transfer.md) | The new face-risk chart remains rare on old-good records under actual gated signed/hard laws; complete residual masses, normalizers and information costs are paid |
+| [Bałaban mean profile](work/balaban-mean-profile.md) | Homogeneous far magnetic fields pay the unchanged exceptional flags and original boundary mean profile under the actual changed law, without a far-volume factor |
+| [Bałaban response lift](work/balaban-response-lift.md) | An exponentially finitary ordinary decoder realizes the complete adaptive response law over the exact stopping record, with compatible finite-range channels and paid error activities |
 | [Bałaban suppression continuation](work/balaban-suppression-continuation.md) | Retaining the edge skeleton gives an exact face product and finite-range strong reference; a new paid local chart supports the complete signed connected action through hard suppression |
 | [Bałaban truncation transport](work/balaban-truncation-transport.md) | Every truncated record state reconstructs to an explicit raw Ising perturbation, with complete finite-source entropy bounds and varying-geometry field comparisons |
 | [Bałaban resolution stopping](work/balaban-resolution-stopping.md) | Joint mixed-resolution depth tails pay graded complete submeasures and adaptive finite response codes with all-record source accuracy and subarea actual entropy |

@@ -1,8 +1,357 @@
 # Research status — Phase 2, session 2
 
-Updated: 2026-10-28 (America/Los_Angeles). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
+Updated: 2026-10-30 (Asia/Shanghai). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: hard face integration, physical transport and adaptive resolution
+## Latest direction-2 continuation: edge elimination, chart transfer and actual field laws
+
+This batch continues the unit publication
+e452aaf074acf517e4fafc26c3fc84aec0c2c291. Remote main at intake was
+976572e071455ab92ea5c0dc8cb0996f9274673a; the 39 intervening
+commits changed other units only. The complete ENTRY and root
+guide were reread. Other units remain read only. New arguments
+were developed and their added steps checked without rerunning
+the inherited mass certificate or commissioning an independent
+proof audit. The original conformal-limit proposition remains open.
+
+The main fixed-scale advance closes the real edge integral left
+by the preceding hard face action. A complementary chart theorem
+pays the new exceptional edge flags under the actual old hard
+law, with an explicitly changed threshold. Homogeneous magnetic
+fields also provide a genuine infinite-volume changed-law class
+where the previously unpaid boundary mean profile is controlled.
+
+| New note | Delivered object |
+|---|---|
+| [Edge integration](../work/balaban-edge-integration.md) | A complete real tau-only action and exact edge/face reconstruction after eliminating the retained edge skeleton. |
+| [Chart transfer](../work/balaban-chart-transfer.md) | Conditional transfer from the old interior chart to the face chart under all actual local gated signed/hard profiles; complete residual masses, normalizers and information costs. |
+| [Homogeneous-field mean profile](../work/balaban-mean-profile.md) | Original zero-source flags and boundary profiles controlled under the true infinite-volume homogeneous-field law, without a far-volume penalty. |
+| [Response lift](../work/balaban-response-lift.md) | A coherent local sampling channel from the exact stopping record to the complete adaptive response code, with explicit finite-range approximation and compatibility. |
+
+### The real edge integral has a complete local action
+
+The preceding BFC module conditioned on all open-cell interiors
+tau and the codimension-two edge skeleton zeta. It integrated
+independent faces with signed factors, including hard suppression,
+and obtained the complete small face action sum_C Phi_C(tau,zeta).
+The new BEI theorem controls its remaining exact expectation
+
+\[
+ Z^\tau=K_E^\tau\exp\left(\sum_C\Phi_C(\tau,\zeta)\right).
+\]
+
+The edge marginal is not assigned a pair-model inequality.
+Instead lift each bounded real Phi_C to the original ordinary
+massive separator:
+
+\[
+ e^{s\Phi_C}=e^{-s u_C}(1+h_{C,s}),\qquad
+ u_C=\|\Phi_C\|_\infty,\qquad
+ 0\le h_{C,s}\le e^{2u_C}-1,\quad 0\le s\le1.
+\]
+
+An activated coordinate carries all raw edge spins on its
+support. Overlapping activations agree on their shared pins.
+Given those pins, the remaining decoder is always the original
+ordinary pair kernel. A removal-before-addition comparison and
+a weighted column coupling control all generated potential
+supports simultaneously.
+
+Let A_C be the fixed enlarged coarse support, d_C its diameter,
+w_E=3n+1 the edge population per ownership cell, and
+epsilon_alpha=sup_x sum_(C:x in A_C) exp(alpha d_C)u_C.
+With the explicitly bounded ordinary pin-influence norm J_a,
+the sufficient contraction is
+
+\[
+ \kappa_{\rm edge}
+ =8w_Ee^{2\epsilon_\alpha}\mathcal J_a\epsilon_{a,2}<1,
+ \qquad
+ \epsilon_{a,2}\le
+   \sup_{r\ge0}(r+1)^3e^{-(\alpha-a)r}\epsilon_\alpha.
+\]
+
+There is no cutoff in component size. The contraction gives
+complete finite-output locality and unique auxiliary edge
+integration under arbitrary ordinary raw boundary values.
+Real pressure interpolation and a finite-patch telescope then
+give the exact full added action on tau. Its diameter norm is
+bounded by
+
+\[
+ \mathfrak N_b(\Psi)
+ \le C\left[
+   \epsilon_\alpha+n^2\epsilon_\alpha^2+
+             n\rho^{m-2}\epsilon_\alpha\right].
+\]
+
+The finite pressure error and the complete edge-output error
+are separately displayed. The physical reconstruction first
+uses the exact tilted edge marginal and then the original BFC
+hard face decoder. Ordinary auxiliary face spins used in the
+proof are never substituted for that physical output.
+
+At the original BFC balanced chart, fixed U and
+K=kappa_0 log n, kappa_0>2048 is a sufficient schedule. It pays
+the additional factor n in the edge contraction. This is a
+real interaction theorem; it supplies no complex zero-free
+domain after edge averaging. Its uniqueness is for the
+auxiliary weak-potential model, not every hard face boundary
+specification. The strong critical tau law remains exact.
+
+### New and old charts can be connected under hard weights
+
+Fix an old-good interior record with ell_x<=delta_0. Set
+theta=delta_0 exp(s_(n,r)), where s_(n,r) is the inherited
+exponentially small localization/factorization error. The
+new exact face risk is pi_x=K_F^(tau,zeta)(b_x), and its bad
+flag is hat c_x=1_{pi_x>delta_F}.
+
+On one coordinate-parity class the face product gives
+K_E prod pi_x=K(b_I). The old chart controls the latter
+by theta^|I|. Taking a largest of the eight classes proves
+
+\[
+ K_E^\tau(\widehat c_I=1)\le Q_E^{|I|},\qquad
+ Q_E=(\theta/\delta_F)^{1/8},\quad I\subset G(\tau).
+\]
+
+The conditional face rate is Q_F=sqrt(delta_F). Balancing
+these two integration layers requires
+
+\[
+ \delta_F=\theta^{1/5},\qquad
+ Q_E=Q_F=\theta^{1/10}
+       =n^{-\kappa_0/10240+o(1)}
+\]
+
+at the original delta_0=sqrt(q_0). The previous unconditional
+balance delta_F=sqrt(q_0) remains valid for BFC, but does not
+make theta/delta_F small on every old-good tau record.
+
+The BSI finite avoidance argument extends to local gates
+depending on any separator spin in the closed cell cube,
+including the edge risk. Their failure event is still a
+subset of the original b_x. The same 26-neighbor induction
+keeps every hard denominator positive and bounds b_x by p,
+where p_0=delta_0 exp(eta+2epsilon+27U) and
+p_0<=p(1-p)^26.
+
+Apply the original-pair positive-output cross-ratio to the
+12n edge spins controlling each risk. Split the actual
+positive and negative factors into the same local neighborhood
+and all remote factors. Only local positive amplitudes and
+the paid avoidance denominator cost enter. The resulting
+joint bound under every actual gated law is
+
+\[
+ K_g^\tau(\widehat c_I=1)
+ \le\overline Q_E^{|I|},\qquad
+ \overline Q_E=
+ e^{\kappa_E(n)+27U}(1-p)^{-27}Q_E,\qquad
+ \kappa_E(n)=1728\beta_c^2\chi n\rho^{m-2}.
+\]
+
+This includes the old full signed/hard law, its face-good
+restriction, and all intermediate chart masks. It has no
+total remote-volume factor. Complete positive output kernels,
+joint component selections and connected shape sums retain
+this bound. No multiplication of separate component laws
+is made.
+
+The exact residual is
+W_res=prod_x(1+z_x hat c_x b_x), with
+W_old=W_good W_res. Its complete coefficient masses are paid.
+Restoring factors one at a time gives the uniform real ratio
+
+\[
+ -C_-\le\log(Z_{\rm old}/Z_{\rm good})\le C_+,\qquad
+ C_-=\sum_{a_x<0}-\log(1-p s_x),\quad
+ C_+=\sum_{a_x>0}\log[1+p(e^{a_x}-1)].
+\]
+
+In particular hard negative amplitudes have a finite saturated
+cost. The complete conditional forward entropy is at most
+p sum_(a_x>0) a_x+C_-. Averaging any common actual interior
+reference adds at most (C_-+C_+)^2/8 by the retained entropy
+chain rule. Reverse entropy is not declared finite when a
+hard factor removes positive reference mass.
+
+With this conditional chart balance, the edge theorem's
+sufficient logarithmic threshold becomes kappa_0>10240,
+at fixed U and fixed local coefficient collar. This closes
+the gated integration and gives quantitative residual
+mass/pressure/information budgets. The residual's complete
+local connected logarithm is still open. So is the old-bad
+interior chart under arbitrary reweighting of its strong law.
+
+### Homogeneous far fields pay the boundary profile
+
+The public FSS Gaussian-domination theorem permits a general
+identical positive single-site measure; its setup explicitly
+allows a homogeneous magnetic tilt. The primary Section 2
+was opened during this batch. Use that theorem with
+rho_h(d sigma)=exp(h sigma)(delta_-1+delta_+1)(d sigma).
+For every periodic homogeneous-field limit mu_h, the original
+finite edge-flow exponential bound has the same constant.
+At h=0 the inherited critical uniqueness identifies mu_h
+with the prescribed original state.
+
+The original zero-source flags and conditional scores remain
+unchanged. On one of the 64 flow colors, compare the complete
+zero-source interior kernel with its actual h-sourced kernel
+only after conditional Jensen. This pays a field cost
+2|h|n^3 per target cell and proves
+
+\[
+ \mu_h e^{t\sum_{x\in I}\widetilde V_x}
+ \le
+ [e^{2|h|n^3}(1-2t)^{-1/2}]^{|I|},
+ \qquad 0\le t<1/2.
+\]
+
+The unchanged old retained chart is transferred through
+its finite source patch using a complete density comparison.
+This yields joint retained/composite exceptional tails
+under the true strong marginal of mu_h for arbitrary finite
+cell shapes. With |h|m^3 bounded, fixed patch radius and
+K=kappa_0 log n, the resulting composite parameter satisfies
+-log Q_h=K/65536+O(1)+o(1). Complete positive marked
+component sums are consequently paid.
+
+For the exact BTU profile
+M_(Omega,I)(xi)=||gamma_Omega^(xi,0)Y_I||^2, its zero-interior-
+source kernel remains in the definition. Average it against
+the actual h-field exterior Pi_h, not the old exterior.
+Conditional Jensen and the finite-domain field density give
+
+\[
+ \log\int e^{t\mathcal M_{\Omega,I}}\,d\Pi_h
+ \le2|h||\Omega|-\tfrac12|I|\log(1-2t).
+\]
+
+On Omega=C_(N_R(I)), this is a constant cost per target when
+|h|m^3 is bounded and R is fixed. It closes the previously
+unpaid mean-profile input for a genuine infinite homogeneous
+far-field family without a total far-volume penalty or a
+critical magnetization rate. Finite additional deviations
+retain their explicit total oscillation cost. Unrestricted
+spatially varying fields and far nonlinear weights remain
+outside this result.
+
+### The complete response law has a coherent local latent lift
+
+The BSG stopping record has rectangular raw-spin fibers and an
+ordinary massive hidden decoder, even when a hidden component
+is infinite. BRL now samples that decoder coherently on the
+whole lattice using shared product randomness.
+
+Use overlapping raw cubes of odd side ell, each updated by
+its exact ordinary block kernel at rate ell^(-3). A monotone
+block coupling and the inherited covariance row chi=105
+give the uniform temporal contraction
+
+\[
+ \sup_i\Pr(\sigma_i^{+,t}\ne\sigma_i^{-,t})
+ \le e^{-\gamma t},\qquad
+ \gamma=1-\frac{6\beta_c\chi}{\ell}>0.
+\]
+
+The inherited coupling certificate permits ell=323 and
+gamma>1/2. A backward causal-cone count, with b=6ell^2,
+has k-step path probability at most (bt)^k/k!. Taking
+t_k=k/(4eb) gives a spatial coding radius r_k=(k+1)ell
+and failure bound
+
+\[
+ \epsilon_k=e^{-\gamma t_k}+4^{-k}.
+\]
+
+The bounds hold on every admissible stopping record,
+uniformly in the hidden mask, component size and finite
+real one-spin fields. Exact coalescence produces the
+entire ordinary conditional law. A local truncation uses
+the same global seeds and fills a failed hidden spin
+with plus. Every visible spin stays fixed, so the entire
+output remains in the same rectangular stopping fiber.
+All adaptive response labels computed from it are
+globally compatible.
+
+A cell failure uses only a bounded noise neighborhood.
+Given the entire strong record, a finite residue coloring
+makes those seed neighborhoods disjoint. This pays
+complete joint failure submeasures and their connected
+shape sums under any retained law. The one-cell code
+failure parameter is p_k=min(1,6n^2 epsilon_k); no output
+alphabet factor enters the probability bound.
+
+Under the exact critical stopping law, the decoded
+configuration is the original mu and its adaptive code
+is exactly the BRS code. Coupling controls the complete
+joint record/code law. Its entropy difference is at most
+the binary error entropy plus 6n^2 log(2) times the error
+probability, since each code is a function of its six
+raw faces.
+
+Failure events and exact decoded depths are not declared
+independent. Cauchy--Schwarz pays their mixed products and
+gives the graded parameter
+
+\[
+ \widehat w_k(u)=\sqrt{w(2u)}
+       +e^{uD_{\max}}p_k^{1/(2c_k)},
+\]
+
+where c_k is the stated noise-color count. With the
+previous adaptive-code schedule and k=O(M_n log n),
+r_k=o(n), the coarse channel range is bounded,
+widehat w_k tends to zero, and the complete actual
+code entropy remains n^o(1)=o(n^2). The square-root
+loss in the original depth rate is explicit.
+
+Combining this local channel with any Gibbs state
+lambda_R of the finite-range BSG action gives a
+specified finite-range latent weight: the strong record,
+independent seed priors, and deterministic local raw/code
+constraints. BTT's physical comparison plus the new
+decoder coupling gives, on a finite raw target F,
+
+\[
+ \|\widehat\Pi_{R,k}|_F-\mu|_F\|_{\rm TV}
+ \le |F|m_+(\delta_R)+|F\cap\Sigma_m|\epsilon_k.
+\]
+
+The critical response modulus is still the original
+m_+; the sampler does not supply a power-law estimate.
+The exact source experiment tilts the same latent law
+and appends the actual sourced interior kernels.
+Noise independence is not reused after a source-dependent
+tilt without paying that change of measure.
+
+### Next interfaces
+
+The new face action can now be integrated through the
+edge skeleton in the real physical regime, with the
+true strong interior reference and full decoder kept.
+The new chart is paid even under the old conditional
+hard law, and its residual has full mass, pressure and
+information budgets. Its complete local connected
+logarithm remains the immediate fixed-scale weight
+problem.
+
+The mean-profile obstruction is closed for homogeneous
+far fields. Arbitrary far nonlinear reweighting and
+unrestricted inhomogeneous fields still need an actual
+exterior budget. The response-code law has a coherent
+local latent representation, while eliminating its
+strong record without losing local complete weights
+remains open.
+
+Critical retained-flow closure, a positive macroscopic
+nonlinear amplitude, fixed pure-power normalization,
+full-law convergence and the complete non-Gaussian
+conformal limit remain open.
+
+## Previous direction-2 continuation: hard face integration, physical transport and adaptive resolution
 
 This batch continues the unit publication
 5ac7ff843f664eb4213c0999b180b8ca491448d2. Remote main at intake was
