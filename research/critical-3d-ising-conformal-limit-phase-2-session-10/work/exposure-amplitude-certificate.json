@@ -1,0 +1,431 @@
+{
+  "status": "PASS",
+  "note": "exposure-amplitude-obstruction.md",
+  "baseline": "6a41cfee1244e2ca767db896370cc0484056e14f",
+  "arithmetic": "Exact fractions, integer polynomial coefficients and finite graph traversal.",
+  "algebra": {
+    "symbolic_identities": [
+      {
+        "identity": "EA9 after multiplying by z(z-1)",
+        "left_expanded_terms": 8,
+        "right_expanded_terms": 8,
+        "difference_nonzero_terms": 0
+      },
+      {
+        "identity": "6 sum y_i^2 - (sum y_i)^2 = sum_(i<j)(y_i-y_j)^2",
+        "left_expanded_terms": 21,
+        "right_expanded_terms": 21,
+        "difference_nonzero_terms": 0
+      },
+      {
+        "identity": "eigenvalue difference numerator for 2g/(1+1g)",
+        "left_expanded_terms": 2,
+        "right_expanded_terms": 2,
+        "difference_nonzero_terms": 0
+      },
+      {
+        "identity": "eigenvalue difference numerator for 2g/(1-1g)",
+        "left_expanded_terms": 2,
+        "right_expanded_terms": 2,
+        "difference_nonzero_terms": 0
+      },
+      {
+        "identity": "EA26 binary fourth-defect gain",
+        "left_expanded_terms": 3,
+        "right_expanded_terms": 3,
+        "difference_nonzero_terms": 0
+      },
+      {
+        "identity": "EA28 nonnegative decomposition",
+        "left_expanded_terms": 5,
+        "right_expanded_terms": 5,
+        "difference_nonzero_terms": 0
+      }
+    ],
+    "EA16": {
+      "lower_t": "2043/10000",
+      "pattern_probability_upper": "50/6179",
+      "uncontracted_charge_floor": "4173849/25000000",
+      "strict_margin": "24540212971/154475000000"
+    },
+    "isolated_pair_coefficient_14_sharp_in_limit": true
+  },
+  "original_star": {
+    "graph": "original induced seven-site star in Z3",
+    "states": 128,
+    "t": "2043/10000",
+    "source_weights": [
+      "2/7",
+      "1/3",
+      "2/5",
+      "3/7",
+      "4/9",
+      "5/11",
+      "6/13"
+    ],
+    "variance": "33862449597110107/20290520250000000",
+    "source_rows": [
+      "40092421/50050000",
+      "45333520879/93843750000",
+      "54750554081/100100000000",
+      "143727954999/250250000000",
+      "2655618887947/4504500000000",
+      "74978327407/125125000000",
+      "303267224913/500500000000"
+    ],
+    "mixed_defects": [
+      "119650759886416009/391406640625000000",
+      "813716202097661067/2505002500000000000",
+      "65385600122312667/195703320312500000",
+      "38273729890153609067/112725112500000000000",
+      "537146184241361061/1565626562500000000",
+      "4328586118262352663/12525012500000000000"
+    ],
+    "EA7_lower_bounds": [
+      "119650759886416009/391406640625000000",
+      "813716202097661067/2505002500000000000",
+      "65385600122312667/195703320312500000",
+      "38273729890153609067/112725112500000000000",
+      "537146184241361061/1565626562500000000",
+      "4328586118262352663/12525012500000000000"
+    ],
+    "reference": "31367597801434419248275500843517764363741/8482552089688481081026750000000000000000",
+    "local_budget": "129993739527818309009374626362954361/169651041793769621620535000000000000",
+    "contracted_charge_over_reference": "197924479147160735000000000/19514467119129943542822501",
+    "uncontracted_charge_over_reference": "381941330946427824731092194822416/260794077110271616741690412788307",
+    "scope": "Finite new check of the local algebra, not a source-scale theorem or current enumeration."
+  },
+  "exposure_geometry": {
+    "original_cube_vertices": 125,
+    "original_cube_edges": 300,
+    "all_unordered_neighbor_pairs": [
+      {
+        "terminals": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      },
+      {
+        "terminals": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "K_vertices": 123,
+        "K_edges": 288,
+        "spanning_tree_edges": 122,
+        "terminal_degrees_in_actual_complement": [
+          0,
+          0
+        ]
+      }
+    ],
+    "scope": "The CE all-K-connected preserving pattern, not every broad exposed-neighbor event."
+  },
+  "analytic_scope": {
+    "EA2_EA24": "Analytic component-variance bounds; require final connected components and valid physical reduction.",
+    "critical_consequence": "Uses inherited all-site M_R^2=o(B_R) with unchanged source weights and ordered exhaustion.",
+    "not_proved": [
+      "large actual row loss",
+      "failure of original neighbor exposure",
+      "small response for returns inside a large actual complement component",
+      "original-Q response amplitude",
+      "all-scale Binder floor or conformal limit"
+    ]
+  }
+}

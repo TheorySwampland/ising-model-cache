@@ -351,6 +351,14 @@ The executed free-prism angle below is not a proof of that gate for
 arbitrary exterior records or larger children. The next section instead
 uses the weaker universal BC21 and pays the resulting growing cost.
 
+Continuation (2026-10-30): [separator-scale-analysis.md](separator-scale-analysis.md)
+now proves that for growing original critical cubes split into central
+halves, `inf_tau c_R(tau)->1`, uniformly over all actual exterior
+records. Thus BC24 remains a conditional algebraic implication, but
+its scale-uniform angle premise is impossible for that geometry.
+The finite free-prism gate and the explicit growing-cost construction
+below remain valid. SA26--SA27 gives a source spectral-mass alternative.
+
 ## 6. An explicit surface-order conditional-projector construction
 
 Let Lambda be an original side-`L=2^n` cube. Recursively bisect its
@@ -633,8 +641,14 @@ Inputs and distinctions:
 The next useful hierarchy improvement is a separator-angle estimate
 that is quantitatively better than `tanh(beta times cut area)` in
 the actual conditional laws, together with a direct bound on BC8
-for a growing original source. The first would reduce the explicit
-surface-order cost; the second must control the exterior plateau.
-Neither follows from the successful free-prism certificate. The
-present results supply a finite, fully paid implementation and its
-necessary work budget while keeping those two missing inputs visible.
+for a growing original source. The continuation
+[SA](separator-scale-analysis.md) shows that any angle improvement
+for central half-cubes must still tend to one, and identifies the
+source weight on slow separator channels as a distinct target.
+[EP](exterior-plateau-geometry.md) supplies lower witnesses for the
+exterior plateau and, conditional on the requested two-point scaling,
+excludes several proposed capture thresholds in specified radial
+geometries. A useful source-specific bound must pay both its slow
+conditional channels and its actual exterior prediction. The present
+construction supplies a finite implementation with explicit cost;
+the growing original-source capture bound remains open.

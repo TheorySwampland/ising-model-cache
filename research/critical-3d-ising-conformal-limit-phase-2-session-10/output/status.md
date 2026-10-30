@@ -1,9 +1,10 @@
-# Session 10: ambient damping, paid block hierarchies and localized returns
+# Session 10: critical separator obstructions and cyclic return amplitudes
 
-Updated: 2026-10-29 (America/Los_Angeles).
-Current continuation read baseline: `e476d31912218c7b6f626411a95fdb46ad755a39`.
-Bounded publication synchronization: `6aa997da88f5d52d99ed8c0cf85285baad8deb34`.
-Previous continuation commit: [fda7cbce](https://github.com/ACACIA0047/ising-model-cache/commit/fda7cbce9b472820753016f19dd642be9f3b9b9c).
+Updated: 2026-10-30 (UTC).
+Current continuation read baseline: `6a41cfee1244e2ca767db896370cc0484056e14f`.
+Bounded publication synchronization: `4f83725711a122665629083ca7366454a7da5b99`.
+Previous continuation commit: [6a41cfee](https://github.com/ACACIA0047/ising-model-cache/commit/6a41cfee1244e2ca767db896370cc0484056e14f).
+Prior continuation commit: [fda7cbce](https://github.com/ACACIA0047/ising-model-cache/commit/fda7cbce9b472820753016f19dd642be9f3b9b9c).
 Nonlinear finite batch: [72fac8df](https://github.com/ACACIA0047/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
 Surface-spectrum and residual batch: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
 Boundary/return transfer batch: [d2d5525](https://github.com/ACACIA0047/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
@@ -43,7 +44,258 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: ambient payments, constructive hierarchies and bridge responses
+## Latest results: separator limits, exterior geometry and collective return amplitude
+
+The complete `ENTRY.md` was reread. This continuation proves that
+the original critical conditional separator angle approaches one
+for growing central half-cubes, uniformly over every exterior
+record. It also quantifies unavoidable exterior prediction in
+specified radial geometries, conditional on the requested
+two-point scaling. On the return side, articulation factorization
+localizes response transport to cyclic blocks and gives an original
+free-box execution with no selected bridge pairs. A separate
+consequence of unit 4's exact current identities rules out its
+displayed exposure-minus-row sufficient budget and identifies the
+source amplitude lost by its explicit singleton exposure pattern.
+
+Four new exact suites passed. Other units were read only, their
+current inputs are attributed at fixed commits, and unchanged
+checkers were not rerun. The full conformal-limit proposition,
+original two-point scaling, all-scale surface decay and Binder
+floor remain open. The radial asymptotic claims below are
+conditional; the separator and scalar-budget obstructions do not
+assume the proposed scaling limit.
+
+### Growing original critical separators have angle tending to one
+
+[separator-scale-analysis.md](../work/separator-scale-analysis.md),
+SA1--SA31, proves for an original critical cube split into its two
+central halves,
+
+\[
+                  \lim_{R\to\infty}\inf_\tau c_R(\tau)=1.
+\]
+
+The infimum covers **every actual exterior spin record**. The same
+limit holds for growing free parent cubes. The argument combines
+the primary Duminil-Copin--Panis lower bound with MMS, deriving
+`B_n=1+sum_(k<=n) k G(k e_1) >= const sqrt(n)`, without an
+exponent assumption. Aligned planar sums obey
+
+\[
+ V_L\ge L^2B_{\lfloor L/2\rfloor},\qquad
+ \operatorname{Var}(S_{L,0}-S_{L,h})\le2C_{\rm IR}hL^2.
+\]
+
+Infrared Gaussian domination supplies the second inequality.
+Critical uniqueness transfers fixed probes to finite parents
+uniformly over all boundary records, with the explicit comparison
+
+\[
+ c_R(\tau)\ge1-
+ \frac{C_{\rm IR}h+9L^2m_+(d)}{B_{\lfloor L/2\rfloor}}.
+\]
+
+The boundary depth d is chosen after the probe size L. No rate
+in parent radius R is claimed, because no decay rate for the
+critical plus-boundary magnetization `m_+(d)` was used. The
+`1-C h/sqrt(L)` correlation estimate first concerns the planar
+records in the original infinite law.
+
+The finite projection estimate strengthens to equality:
+
+\[
+ \|(P_BP_A)^k-P\|_{2\to2}=c_R(\tau)^{2k-1}.
+\]
+
+Therefore a fixed number of exact two-child sweeps cannot give a
+uniform contraction at growing scale. BC24's hypothetical fixed
+`c<=1/2` recursion is closed for this geometry; BC's finite
+free-prism certificate and paid growing-cost construction remain
+valid. The BC note now includes this continuation scope.
+
+SA26--SA27 gives the exact replacement for a specified source:
+its residual is `integral lambda^(2k-1) d nu_f(lambda)`, so the
+source mass near one must be controlled. This large-scale source
+estimate remains open. A new physical four-spin square calculation
+executes three distinct canonical channels and 36 exact scan
+identities; it is an illustration of the source-dependent gate,
+not a growing critical estimate.
+
+### Exterior witnesses constrain capture geometry under the target covariance
+
+[exterior-plateau-geometry.md](../work/exterior-plateau-geometry.md),
+EP1--EP26, begins with unconditional actual-law witnesses:
+
+\[
+ q_\Lambda\ge\frac{E(ST)^2}{ET^2},\qquad
+ q_\Lambda\ge2aE(ST)-a^2ET^2,
+ \qquad q_\Lambda=E[E(S\mid\Lambda^c)^2].
+\]
+
+Multiple exterior probes give `q>=b^T C^dagger b`. Thus proposed
+plateau upper bounds must satisfy explicit one-copy affine moment
+rows in the unchanged exterior law.
+
+Assume the **unproved integrated two-point target** with Riesz
+kernel `|x-y|^(-p)`, `1<p<2`. For the equal-spin radius-L ball
+source, exact rational bounds on 256 exponent cells give:
+
+| Update radius / source radius | Exterior annulus / source radius | Certified asymptotic lower fraction |
+| --- | --- | --- |
+| `7/5` | `[7/5,7/4]` | `liminf q/s > 1/9`; rational bound approximately `0.1169953157` |
+| `5/2` | `[5/2,25/8]` | `liminf q/s > 1/36`; rational bound approximately `0.0319035831` |
+
+For a source filling its update ball, the optimal **linear**
+exterior predictor is computed from fractional-Laplacian torsion.
+It gives, uniformly in the open exponent range,
+
+\[
+ \liminf q/s\ge1-R((3-p)/2)
+          >1-\pi^2/16>75/196>1/3.
+\]
+
+No Gaussian conditional-mean assumption is made: the full
+conditional predictor can only explain more variance. The special
+function inputs are attributed to Dyda and to
+Dyda--Kuznetsov--Kwasnicki, with primary formulas read directly.
+The full problem would imply the integrated covariance premise:
+exact full-mesh dilation excludes contact terms, and nonnegative
+smooth approximations recover the ball and annulus indicators.
+Only ordinary two-point moments are passed to the limit; convergence
+of conditional expectations is never assumed.
+
+These results constrain the stated radial geometries, not BP's
+rectangular finite anchor or a different source profile. Larger
+collars also change the free comparison problem and its merge
+data. An original critical plateau **upper** bound remains open.
+
+### Articulation blocks localize the cost of cyclic return responses
+
+[cyclic-block-return-response.md](../work/cyclic-block-return-response.md),
+CB1--CB30, decomposes the **final reduced support** into its
+articulation/biconnected blocks. Marked fourth-defect factorization
+and the inherited marked CJN theorem give
+
+\[
+       \partial_{J_f}\ell_e\ge0
+       \quad\text{when e and f belong to different blocks}.
+\]
+
+Edges inside those blocks may lie on cycles. Their mutual response
+within a block can still decrease, as BL's square example showed.
+The response at e pays only its own block normalizer:
+
+\[
+ \ell_e(J')\ge
+       \left[\frac{\mathcal Z_B(J_B)}{\mathcal Z_B(J'_B)}\right]^3
+                              \ell_e(J),\qquad e\in B.
+\]
+
+With `A_B=sum_(e in B)L_e ell_e^D` and
+`nu_B=Z_B(J_B+L_B)/Z_B(J_B)`, this yields the actual initial-law
+certificate
+
+\[
+ I_C\ge\sum_B A_B\frac{1-\nu_B^{-3}}{3\log\nu_B}.
+\]
+
+At most one update in each final block needs no normalizer loss
+and may retain its exact positive binary curvature. All original
+D bonds and the complete unchanged source remain present. If
+returns merge old blocks into one larger final block, that larger
+block must pay the cost.
+
+The new original free-box execution uses
+`H_m={0,...,m}^2 x {0,1}`. A connected C leaves a connected
+square-cactus D with m cycles. Four valid overlapping three-bond
+returns per cycle, with every vertical physical bond budget paid,
+give `I_C>m/32` throughout the coupling enclosure. **None of the
+selected pairs is a graph bridge.** The m=64 geometry has 8,450
+spins, 20,865 bonds, a 193-spin complement and 256 returns. A
+one-return-per-cycle variant gives `I_C>m/8`.
+
+The suite also checks 2,401 repeated-mark articulation identities,
+16 cross-block mixed signs and three finite cyclic transport
+experiments. The original-Q probability and diffuse normalized
+source amplitude remain unproved. These growing raw finite gains
+are not a Binder floor, and a typical giant final biconnected block
+may still have an expensive normalizer.
+
+### The exposure subtraction overpays; small components lose amplitude
+
+[exposure-amplitude-obstruction.md](../work/exposure-amplitude-obstruction.md),
+EA1--EA29, reads unit 4's CE and KC at the current baseline. CE's
+own exact one- and two-site current identities imply
+
+\[
+ d_{xy}\ge\frac{2g}{1-g^2}
+                 (c_x^2+c_y^2-2gc_xc_y),\qquad g=G_H(x,y).
+\]
+
+The two eigenvalues increase with g, so original nearest-neighbor
+`g>=t` can be substituted. A new explicit sum-of-squares identity
+over six neighbors then forces
+
+\[
+ \mathcal L_T\ge\frac{2t}{5}E_QR_T,
+       \qquad \frac{10}{t}\mathcal L_T\ge4E_QR_T.
+\]
+
+CE28's positive term is at most `p_beta E_QR_T` with `p_beta<=1`.
+Its displayed right side is therefore strictly negative for a
+nonzero reference. Even CE14's earlier uncontracted upper bound
+is at least `4t^2 E_QR_T`, larger than the explicit exposure
+coefficient on the coupling enclosure. This rules out those
+sufficient subtractions; it does not imply that the **actual**
+row loss is large or invalidate CE's exposure theorem.
+
+On CE's particular all-K-connected preserving modification, every
+physical neighbor of its two surviving terminals lies in C.
+They are thus isolated in the actual induced D and have distinct
+singleton free-FK clusters, but their retained source rows are
+only `w_y,w_z`. On the positive critical source core this loses a
+factor of order `chi_R^(-2)` in the row product. The broader
+exposure event itself does not force that isolation.
+
+For any valid physical pair-return reduction, if J runs over its
+updated **final connected components** and V_J is their final
+source variance,
+
+\[
+ I_{\rm red}\le2\sum_JV_J^2\le2v_H\max_JV_J.
+\]
+
+If all such components have at most m vertices, then
+`I_red<=2v_H min{m^2 w_*^2, m w_* M_H}`. The inherited all-site
+`M_R^2=o(B_R)` makes fixed m negligible at the original Binder
+scale, uniformly before original-current averaging. An exact
+isolated-pair formula also bounds any disjoint collection by
+`14w_*^2 v_H=o(B_R)`, even with arbitrary pair strengths.
+
+These bounds do not apply to bounded return patches inside a
+large actual complement component, and do not bound the full I_C
+by the selected reduced gain. CB's connected cactus can contain
+many small articulation blocks without violating the condition.
+The new suite checks six symbolic identities, a 128-state original
+star, all 15 exposure-pair geometries and an exact rational
+coefficient comparison.
+
+### Remaining interfaces after this continuation
+
+The practical capture target is now source-specific control of
+slow separator modes together with an original exterior plateau
+upper bound in a geometry consistent with EP. The return target
+must preserve collective free-complement source variance, or build
+a large connected return network with that variance, and then
+prove sufficient amplitude under the original current law.
+The cyclic-block certificate supplies a larger admissible class
+but does not supply its probability. APS's signed low-frequency
+precision correction remains a separate open route. None of the
+new obstructions is a claim that the requested critical conformal
+limit fails.
+
+## Previous results: ambient payments, constructive hierarchies and bridge responses
 
 The complete `ENTRY.md` was reread. This continuation finds a
 covariance determinant quantity that transfers pinned damping to
