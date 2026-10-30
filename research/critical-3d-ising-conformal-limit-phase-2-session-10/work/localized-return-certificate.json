@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "date": "2026-10-29 (America/Los_Angeles)",
+  "read_baseline": "e476d31912218c7b6f626411a95fdb46ad755a39",
+  "coupling_interval": [
+    {
+      "exact": "2043/10000",
+      "decimal": 0.2043
+    },
+    {
+      "exact": "1/4",
+      "decimal": 0.25
+    }
+  ],
+  "tree_quartet_identity": {
+    "states": 128,
+    "ordered_quartets": 2401,
+    "heterogeneous_source_defect": {
+      "exact": "66980039563547/250000000000",
+      "decimal": 267.920158254188
+    },
+    "passed": true
+  },
+  "arbitrary_port_block_transport": {
+    "full_states_per_law": 64,
+    "core_states": 16,
+    "distinct_core_ports": [
+      0,
+      2
+    ],
+    "initial_additive": {
+      "exact": "569455280524/6364556085",
+      "decimal": 89.47289848951029
+    },
+    "exact_gain": {
+      "exact": "525799052517830/5512978480827",
+      "decimal": 95.37476961799334
+    },
+    "orders": [
+      {
+        "order": [
+          4,
+          5
+        ],
+        "staged_first_response": {
+          "exact": "81793711024423/903766964070",
+          "decimal": 90.50309900250767
+        }
+      },
+      {
+        "order": [
+          5,
+          4
+        ],
+        "staged_first_response": {
+          "exact": "35128618751302/388237921185",
+          "decimal": 90.48219360973447
+        }
+      }
+    ],
+    "multiport_message_moments_match": true,
+    "passed": true
+  },
+  "homogeneous_original_ladder": {
+    "original_shape": [
+      1089,
+      2,
+      1
+    ],
+    "vertices": 2178,
+    "physical_bonds": 3265,
+    "actual_component_connected": true,
+    "actual_complement_connected_path": true,
+    "selected_three_bond_returns": 1088,
+    "maximum_physical_edge_budget_in_units_beta": {
+      "exact": "1",
+      "decimal": 1.0
+    },
+    "weakened_virtual_transmission": "t^3/4",
+    "protected_end_depth": 8,
+    "relative_bulk_response_loss": {
+      "exact": "13/32768",
+      "decimal": 0.000396728515625
+    },
+    "ratio_to_ceiling_for_all_simultaneous_weakenings": {
+      "exact": "919277457984018982305/655645425917539139584",
+      "decimal": 1.4020954339726255
+    },
+    "uniform_additive_certificate_lower_bound": {
+      "exact": "13971293907358277767694823/105186804789111578240000",
+      "decimal": 132.82363634268808
+    },
+    "claimed_lower_bound": {
+      "exact": "544/5",
+      "decimal": 108.8
+    },
+    "small_packet_states": 64,
+    "large_partition_sum_evaluated": false,
+    "passed": true
+  },
+  "homogeneous_square_actual_response_obstruction": {
+    "source": "sigma_0 + sigma_2/100 on opposite square corners",
+    "response_bonds": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "uniform_negative_magnitude_floor": {
+      "exact": "526807976468517189/1331320312805175781250",
+      "decimal": 0.0003957034016543318
+    },
+    "uniform_claim": "partial_Jf partial_Je D < -1/2700",
+    "new_source_states_per_endpoint": 16,
+    "endpoint_diagnostics": [
+      {
+        "t": {
+          "exact": "2043/10000",
+          "decimal": 0.2043
+        },
+        "actual_mixed_response": {
+          "exact": "-4224680138428049909214660287446123630777286258787223332240000/10069866368544815169107393504913562750929612162932709330240139201",
+          "decimal": -0.0004195368621399644
+        }
+      },
+      {
+        "t": {
+          "exact": "1/4",
+          "decimal": 0.25
+        },
+        "actual_mixed_response": {
+          "exact": "-2620860264/2726544000625",
+          "decimal": -0.0009612389396243837
+        }
+      }
+    ],
+    "passed": true
+  },
+  "scope": [
+    "The bridge theorem retains all bonds of the actual free complement.",
+    "The finite ladder component has no certified useful original-current probability.",
+    "The square counterexample concerns the actual mixed coupling derivative.",
+    "No all-scale Binder floor or conformal scaling limit is established."
+  ]
+}

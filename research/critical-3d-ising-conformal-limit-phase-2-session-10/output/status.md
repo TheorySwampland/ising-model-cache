@@ -1,9 +1,10 @@
-# Session 10: pinned damping, distributed corrections and capture depth
+# Session 10: ambient damping, paid block hierarchies and localized returns
 
 Updated: 2026-10-29 (America/Los_Angeles).
-Current continuation read baseline: `72fac8dfd3ce22046613bbb7708529c565556f4f`.
-Bounded publication synchronization: `b488475ddcf8af3bd41010a646d909d8e4ab5515`.
-Previous continuation commit: [72fac8df](https://github.com/ACACIA0047/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
+Current continuation read baseline: `e476d31912218c7b6f626411a95fdb46ad755a39`.
+Bounded publication synchronization: `6aa997da88f5d52d99ed8c0cf85285baad8deb34`.
+Previous continuation commit: [fda7cbce](https://github.com/ACACIA0047/ising-model-cache/commit/fda7cbce9b472820753016f19dd642be9f3b9b9c).
+Nonlinear finite batch: [72fac8df](https://github.com/ACACIA0047/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
 Surface-spectrum and residual batch: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
 Boundary/return transfer batch: [d2d5525](https://github.com/ACACIA0047/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
@@ -42,7 +43,243 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: explicit damping, scale requirements and sequential returns
+## Latest results: ambient payments, constructive hierarchies and bridge responses
+
+The complete `ENTRY.md` was reread. This continuation finds a
+covariance determinant quantity that transfers pinned damping to
+arbitrary ambient graphs, makes the growing conditional-projector
+cost explicit, executes a nonlinear separator gate for every
+centered finite-prism observable, and closes the initial-response
+amplitude on graph bridges. A separate translation average isolates
+the missing low-frequency precision correction, while an original
+square disproves generic monotonicity of the actual six-leg response.
+Four new exact computation suites passed. The full conformal-limit
+proposition, all-scale surface decay and Binder floor remain open.
+The explicitly inherited inputs retain their recorded assumptions;
+no independent review or rerun of unchanged checkers is claimed.
+
+### A positive damping payment survives arbitrary surrounding edges
+
+[ambient-pinned-damping.md](../work/ambient-pinned-damping.md),
+AP1--AP32, proves the exact identity
+\[
+ \Psi=-\log\det G-2\log(Z/2^{|V|}),\qquad
+ \partial_{J_{uv}}\Psi=\operatorname{tr}(P R^{uv})\ge0.
+\]
+Here G is the actual finite zero-field covariance, P its inverse,
+and R is NG's actual pinned remainder. Thus Psi is additive on
+independent components and monotone under adding arbitrary finite
+ferromagnetic ambient interactions. This scalar comparison is
+available even when PD's naive ambient matrix transplantation fails.
+
+The saved PG cube data give a new exact rational certificate
+`Psi_cube>1/20` at `t=2043/10000`. Deleting to disjoint original
+two-cubes and using the new monotonicity therefore gives
+\[
+ \Psi_H>\frac1{20}\lfloor L/2\rfloor^3,
+ \qquad
+ \liminf_{L\to\infty}\Psi_{H_L}/L^3\ge\frac1{160}.
+\]
+The first bound survives arbitrary finite zero-field ferromagnetic
+ambient additions, without an upper degree restriction, provided
+the retained cube bonds meet the lower coupling bound.
+
+A separate finite-energy path argument works directly in the
+actual ambient pinned laws. Under original degree-six and upper
+coupling bounds, an alternate three-bond plaquette gives
+`R_xx>1/100000` and hence `tr(P R)>1/100000`, uniformly in ambient
+size. Restoring its fourth original bond pays a relative precision
+determinant gain greater than `1/600000`. The exact finite identity is
+\[
+ \Psi_{\rm new}-\Psi
+  =\log\det P_{\rm new}-\log\det H
+  =-\log\det(I-\tau R^{1/2}PR^{1/2}),
+ \qquad P_{\rm new}\succeq H+\tau PRP.
+\]
+The measured trace is covariance-normalized. These results do not
+give a diagonal Loewner floor in ambient coordinates or identify the
+boundary overlap of the paid directions. All PSD consequences retain
+NG's expressly inherited fixed-pair theorem.
+
+### Translation averaging isolates the missing precision variation
+
+[averaged-precision-spectrum.md](../work/averaged-precision-spectrum.md),
+APS1--APS24, averages all eight translated basic two-cube lower
+precision matrices in one actual even-sided periodic law. The
+average and the physical precision are simultaneously diagonal in
+the Fourier basis, so this interface has no unestimated soft-to-hard
+cross block. Three new degree-20 polynomial certificates from saved
+child data give
+\[
+ \widehat H(q)>-\frac3{16}
+      +\frac25\sum_{j=1}^3(1-\cos q_j).
+\]
+Thus all modes with `sum_j(1-cos q_j)>=1` have true precision
+greater than `17/80`, throughout the coupling enclosure and at
+every even periodic side at least four.
+
+The original free cube is a lower graph of the comparison torus.
+A face-row Fourier sum and Perron comparison reduce its normalized
+surface norm to
+\[
+ c_M\le\frac{6\beta^2}{M^2}
+          \sum_{r=0}^{M-1}\widehat G_{T_M}(2\pi r e_1/M).
+\]
+The high-frequency contribution is explicitly `O(1/M)`. The
+remaining sufficient target is a low-frequency axis sum `o(M^2)`,
+including the actual torus susceptibility. With `W=P-H` and
+`w_M(q)=W^(q)>=0`, the exact axis identity is
+\[
+ \widehat P_{T_M}(qe_1)
+   =\chi_M^{-1}+d_1(1-\cos q)+w_M(qe_1)-w_M(0).
+\]
+It requires the signed variation of the correction; positivity,
+volume-order determinant payments and total trace bounds do not
+supply that variation. The note states a quantitative fractional
+power condition that would imply surface decay, but does not prove
+it. The torus is used only for comparison with the original free
+model. The operator norm and FR's weighted fourth-trace target remain
+distinct.
+
+A further conditional obstruction identifies an unsuitable closure:
+an exact massless translation-invariant precision with
+`sum_z |z|^2 |p(z)|<infinity` forces smooth-block source variance
+at least `const L^5`. It is incompatible with the problem's finite
+second-moment limit when `Delta_sigma>1/2`. This rules out that exact
+precision closure, not finite-range lower bounds or a growing
+sequence of patches whose precision corrections become nonlocal.
+
+### The growing conditional projector now has a fully paid implementation
+
+[block-capture-hierarchy.md](../work/block-capture-hierarchy.md),
+BC1--BC41, covers arbitrary deterministic ordered block heat-bath
+scans, retaining nonlinear intermediate observables. For
+`Q=P_(B_m)...P_(B_1)` and original source S, the captured variance
+is the exact positive sum of successive projection norm losses.
+If the residual fraction is at most rho, then the original-law
+cost obeys
+\[
+ \frac{\sum_j E\operatorname{Var}(S\mid B_j^c)}{E S^2}
+       \ge\frac{1-\sqrt\rho}{1+\sqrt\rho}.
+\]
+This cost always evaluates the original S, regardless of nonlinear
+evolution or additional updates outside its support. For r sweeps
+of disjoint ell-cube source tiles, BP's `rho=1/9` requires
+`r chi_ell^f/chi_L>=1/2`; NF's stricter `rho=1/36` requires `>=5/7`.
+The universal weaker constant in `capture<=4 cost` is sharp in
+two-spin examples as t tends to one, explicitly outside the current
+critical enclosure.
+
+Constructively, the maximal correlation across b original cut bonds
+is at most `tanh(b beta)`, uniformly over all actual exterior records.
+Recursive bisection, with every approximate child update paid, gives
+a deterministic word of original single-site updates satisfying
+\[
+ \|K_\Lambda-P_\Lambda\|_{2\to2}\le\frac16,
+ \qquad
+ W_L\le L^6\,5^{(7/3)(L^2-1)},\qquad L=2^n.
+\]
+A sharper product estimate has leading logarithm
+`(7/3) log(5/3) L^2`. This is an explicit surface-order exponential
+construction, not an optimal or polynomial mixing rate. Its word
+depends on geometry and the coupling enclosure, not the observable
+or exterior record. It avoids an unquantified full conditional
+Poisson solve.
+
+The distinction between implementation and actual capture is exact:
+with `q=E[E(S|Lambda^c)^2]` and `s=ES^2`, one complete routine
+leaves at most `q+(s-q)/36`. The exterior-predictable component q
+is unchanged. Repetition converts a supplied strict plateau bound
+into a finite witness with a weaker target and an explicit cost;
+it does not establish that plateau bound.
+
+The same note executes a much stronger finite angle. Two free
+eight-spin cubes joined across their four-bond interface form the
+original free `2 x 2 x 4` prism. Its exact 16-state face kernel has
+Dobrushin coefficient `<1/2` on the whole coupling enclosure. The
+120 row pairs are covered by 18 symmetry orbits with degree-32
+Bernstein certificates. Consequently **two ordered child sweeps
+capture at least 63/64 of every centered observable's variance**,
+including arbitrary nonlinear observables. The stricter angle is
+certified only in this free prism; the general exterior bound above
+approaches one with cut area. Neither an infinite-state exterior
+plateau nor a larger-scale 1/2 gate is silently substituted.
+
+### Bridges permit initial-law amplitudes; an original square shows the limit
+
+[localized-return-response.md](../work/localized-return-response.md),
+BL1--BL34, proves that the marked fourth defect is a polynomial
+with nonnegative coefficients in the transmissions of graph bridges.
+The blocks left after removing those bridges can have arbitrary
+internal loops. Their actual mixed moments at different attachment
+ports are retained explicitly. For valid CP/TT/FT returns whose
+pairs are bridges of the final reduced support,
+\[
+ I_C\ge\sum_e\frac{\tau_e}{1+\tau_e t_e}\,\ell_e^D.
+\]
+Every response on the right belongs to the one actual initial free
+complement D, with all its bonds present. This supplies a positive
+initial-law amplitude in a class where SR previously retained the
+updated responses. It requires no determinant normalization loss.
+The note provides exact multiport moment transport and a weighted
+forest selection interface for returns between actual D components.
+
+A homogeneous original `1089 x 2 x 1` ladder has 2,178 spins,
+connected C and D, and 1,088 admissible overlapping three-bond
+returns with the FT physical edge budgets paid. The new initial
+additive certificate is greater than `132.8236` uniformly on the
+coupling enclosure and exceeds `7/5` of a common upper ceiling for
+every one-initial-law determinant weakening on those same pairs.
+The large ladder is not enumerated. No useful original-current
+probability for this component, or isotropic diffuse-source
+amplitude, is proved.
+
+The new obstruction concerns the actual response itself. On the
+original homogeneous square, with opposite-corner source
+`X=sigma_u+sigma_v/100` and the two bonds e,f incident to u,
+\[
+       \partial_{J_f}\ell_e(X)<-\frac1{2700}
+\]
+throughout the coupling enclosure. Both individual first responses
+remain nonnegative. This directly disproves generic monotonicity of
+updated six-leg responses; it is stronger than CR's earlier negative
+auxiliary four-spin channel. Extending the bridge certificate to
+cyclic returns therefore needs a quantitative response-evolution
+estimate.
+
+### New records and the next missing estimates
+
+Four new exact suites passed:
+
+- [Ambient damping](../work/ambient-pinned-certificate.json):
+  finite-energy constants, saved-data cube determinant and exact
+  cycle identities; no spin enumeration.
+- [Averaged precision](../work/averaged-precision-certificate.json):
+  full-interval polynomial dispersion and 8,192 translated-matrix
+  entries; no physical torus enumeration.
+- [Block hierarchy](../work/block-capture-certificate.json):
+  complete face-kernel signs and orbit coverage, sharp two-spin
+  projection formulas and exact recursive costs through L=16.
+- [Localized returns](../work/localized-return-certificate.json):
+  repeated-mark tree identities, multiport transport, physical
+  ladder budgets and the new square response obstruction.
+
+All scripts use `uv` and standard-library exact arithmetic. The
+general author proofs, finite arithmetic certificates, and inherited
+physical inputs are distinguished in the notes. Other units remained
+read-only. The nonlinear finite contraction and critical enclosure
+from PG are unchanged.
+
+The useful next targets are the spatial distribution of the ambient
+damping payment, the correction variation in the low-frequency
+axis modes, a growing-source exterior plateau with an affordable
+conditional separator hierarchy, and enough bridge-localized
+response under the unchanged original component law. The new
+counterexample fixes a real boundary on extending the last mechanism.
+The all-scale Binder floor and complete exact conformal-limit
+proposition remain open.
+
+## Previous results: explicit damping, scale requirements and sequential returns
 
 The complete `ENTRY.md` was reread. This continuation pays an explicit
 part of the pinned-covariance remainder, proves that the basic
