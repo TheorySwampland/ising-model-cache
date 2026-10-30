@@ -5,6 +5,24 @@ Date: 2026-10-28 (America/Los_Angeles). Continuation baseline: main
 author derivations, not an independent verification or a claim of
 priority.
 
+**Continuation, 2026-10-29 (UTC), baseline 0c4af499.**
+[Screening transport potential](screening-transport-potential.md),
+ST13--ST15, retains the endpoint wired probabilities in TU19.
+For \(f=\mathbf1_{B_R}\), physical exterior coupling \(\beta_c\),
+all internal \(0\le J_e\le\beta_c\), and \(0\le r_e\le1\), it gives
+\[
+ 0\le\Lambda_{J,r}^{f}(t)-\sum_e r_e\mathcal R_{J,e}(t)
+ \le CtV_R\left[\varepsilon_\ell+
+                  \frac{\ell+1}{R^{1/3}}\right].
+\]
+Here \(\mathcal R_e\) is TF's original alternative-connection
+remainder and \(\varepsilon_\ell=\langle\sigma_0\rangle_{B_\ell}^+\to0\).
+Taking \(\ell=\lfloor R^{1/6}\rfloor\) pays the direct bridge term
+over the full physical box by \(o(tV_R)\). The estimate uses the
+already adopted reflected variance lower bound and infrared/MMS
+upper bound for the boundary-strip summation. It does not bound
+the remainder or the ordinary boundary mean.
+
 **Continuation, 2026-10-29 (UTC).**
 [screened-cluster-susceptibility.md](screened-cluster-susceptibility.md),
 SC4--SC6, pays nonzero-screening and hard-avoidance variance bounds with

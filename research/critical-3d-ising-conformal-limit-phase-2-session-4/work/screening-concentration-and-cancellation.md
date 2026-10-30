@@ -6,6 +6,19 @@ author derivations, not an independent verification or a priority claim.
 
 ## 1. Outcome and the original conditional family
 
+**Continuation, 2026-10-29 (UTC), baseline 0c4af499.**
+[Screening transport potential](screening-transport-potential.md),
+ST3--ST11, retains CC's nonnegative calibration-mean bias as a
+telescoping potential. Arbitrarily long further screens pay only
+the initial formation cost. In the actual terminal-avoidance
+posterior this bias is a nonnegative supermartingale, with an exact
+positive drift budget and bounded-stopping consequences. ST12
+shows why a deterministic derivative sign cannot replace that
+posterior argument. ST13--ST15 also make the full-box direct bridge
+term \(o(tV_R)\), uniformly through the stated physical cooling
+profiles; the nonnegative alternative-connection remainder and
+ordinary starting mean remain unbounded by these results.
+
 Two additional estimates hold in the physical screening family of
 [thermal-source-comparison.md](thermal-source-comparison.md) (TU) and
 [screened-cluster-susceptibility.md](screened-cluster-susceptibility.md)

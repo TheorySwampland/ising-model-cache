@@ -6,6 +6,22 @@ reread in full. The concurrent session-3 inputs MC, RP and FP were
 read in full at e04d90de706a4a82e89c797d242ee8eb73fbcca2.
 These are author derivations, not independent review or a priority claim.
 
+### Continuation — 2026-10-29 (UTC), baseline 0c4af499
+
+[Response-weighted profile](response-weighted-profile.md) develops
+a different retained-record comparison on bounded normalized
+windows: it controls absolute nonlinear-response-weighted variation
+between ordinary independent and actual magnetic count histories,
+with the same terminal three-mark kernel. The sufficient criterion
+\(M_R b_{s,R}/B_R\to0\) is paid on each fixed-threshold MD good set,
+and does not itself require \(B_R\to0\). This is not a claim that
+the unweighted histories become product laws after response selection.
+The concurrent session-6
+[ordinary scalar profile](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md)
+already settles the Poisson/iid scalar comparison on all scales.
+Neither addition changes the original-current lift and
+terminal-feedback interpretation proved below.
+
 ### Concurrent results — 2026-10-28 (America/Los_Angeles)
 
 Session 3 concurrently published [marked-pin-lift.md][ML48] at

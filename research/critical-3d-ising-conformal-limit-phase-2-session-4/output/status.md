@@ -2,20 +2,21 @@
 
 Updated: 2026-10-29 (UTC). Task: exploration.
 Direction: magnetic pressure, finite scale, and ordinary FK boundary screening.
-Current mathematical baseline: main 532eb5b89ce67638035da987d61f69cd41e5f202.
-Previous unit publication: 532eb5b89ce67638035da987d61f69cd41e5f202.
+Current mathematical baseline: main 0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12.
+Previous unit publication: 0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12.
 Concurrent publications were preserved; exact publication parent is recorded
 by the commit containing this status.
 
 The complete [ENTRY.md](../ENTRY.md), [problem](../input/problem.md),
 input README and direction were read; ENTRY was reread in full for this
-continuation. This batch pays local current exposure and a positive
-fraction of adjacent FK energy cancellation, improves screening
-fluctuations to logarithmic formation cost, and resolves the initial
-clock coefficients. It also develops the early marked-current law,
-crediting the concurrent stronger relative comparison. This record
-describes exploratory author derivations, not independent review,
-formal verification, or literature novelty.
+continuation. This batch develops a normalized thermal-surplus
+certificate for one original current component, an original-graph
+bound for repeated FK contacts, and a screening transport potential
+with an exact posterior budget. It also localizes the full-box thermal
+cost and develops response-weighted record comparisons, while adopting
+the concurrently completed ordinary scalar response profile.
+This record describes exploratory author derivations, not independent
+review, formal verification, or literature novelty.
 
 ## 1. Strongest conclusion
 
@@ -24,6 +25,136 @@ frontier is still a uniformly positive nonlinear response at fixed
 normalized source time. The earlier potentially vanishing onset bound is
 now strengthened to a Binder-proportional response by the adopted
 session-3 RP/FP results. The Binder amplitude itself can still vanish.
+
+### Current continuation
+
+[Physical star decimation](../work/current-star-decimation.md),
+CDS4--CDS16, integrates two retained original cut edges at each chosen
+deleted vertex. The resulting pair interaction has strength
+\(\lambda_\beta=\operatorname{arctanh}(\tanh^2\beta)\), and its entire
+normalized interpolation is the marginal of a physical subgraph.
+The published occurrence-wise mixed-fourth monotonicity of
+Camia--Jiang--Newman, including repeated spin slots, then gives
+CDS25--CDS28. For the actual free complement \(D=H\setminus C\), put
+\[
+ \mathfrak S_T(C)=\sum_{x\in C\cap T}
+ \max\!\left(\{0\}\cup
+ \{2c_u^Dc_v^D-d^H_{uv}:
+        u\ne v,\ u,v\in N(x)\cap D\}\right),
+ \qquad d^H_{uv}=-\kappa_{4,H}(X,X,\sigma_u,\sigma_v).
+\]
+Then
+\[
+ \lambda_\beta\mathfrak S_T(C)
+ \le\Delta_C^{\rm sur}\le v-v_D,\qquad
+ E_Q\mathfrak S_T\le\frac{K}{2v\lambda_\beta}.
+\]
+A lower bound for this original-current surplus average transfers to
+the original fixed-time magnetic response. It retains the full thermal
+covariance after actual complement-row loss, and requires no separate
+distinct-cluster or contact-overlap estimate. Its average floor is
+still open.
+
+CDS29--CDS33 also settle a limitation of the earlier coarse route:
+the original adjacent fourth budget satisfies
+\(\mathcal L_T\ge(2/5)\tanh^4\beta\,E_QR_T\). Combining CE's present
+coarse exposure constant with the coarse row and path-budget bounds
+therefore always gives a nonpositive gain certificate. This is a
+failure of that composition of estimates, not of the actual star gain.
+The next target retains the thermal cancellation inside
+\(\mathfrak S_T\), rather than requiring that unavoidable local
+fourth contribution to disappear.
+
+[Contact overlap diagrams](../work/contact-overlap-diagram.md),
+OD4--OD22, provides a separate route within KC's distinct-cluster
+experiment. Revealing one complete free FK cluster bounds the
+two-distinct-cluster product by original weighted three-point
+kernels. CE's exact joint-visit formula then pays the actual overlap
+budget without factoring it from the random complement:
+\[
+ E_Q\mathcal O_T\le2\Delta^4\mathcal D_T,\qquad
+ K\ge\frac{2v\,a_T^2}{a_T+2\Delta^4\mathcal D_T},
+ \quad
+ a_T=\frac{\tanh^2\beta}{9}E_QS_T,\quad\Delta=6 .
+\]
+The explicit \(\mathcal D_T\) uses only original spin correlations,
+including their mixed fourth deficits. On a critical positive source
+core, \(\mathcal D_{T_R}\le C_f\chi_R(1+\log R)\).
+A retained first-contact fraction would consequently give only
+\(B_R\ge c_f\chi_R^3/[R^6(1+\log R)]\) from this estimate.
+The first-contact fraction is not paid here, and even at
+\(\chi_R\asymp R^2\) this bound is not a uniform Binder floor.
+OD27--OD30 isolate a stronger weighted three-point premise that
+would improve the diagram. The corresponding FK triangle inequality
+is not imported from its Bernoulli counterpart.
+
+[Screening transport potential](../work/screening-transport-potential.md),
+ST3--ST11, keeps the nonnegative difference between the actual
+screened wired mean and the calibrated physical mean as a potential.
+Its increments telescope, so arbitrary further screens pay only an
+initial formation cost. Along the actual fixed-terminal avoidance
+posterior, the bias itself is a nonnegative supermartingale, with
+an exact nonnegative response integral paid by its initial value.
+The spatial and entropy estimates retain the actual shrinking free
+covariance reference and hold at bounded revealed-mark stopping times.
+A two-site physical example in ST12 shows why the same bias need not
+be monotone along a deterministic soft-screen line.
+
+ST13--ST15 sharpen the thermal conclusion over **all internal edges**
+of the ordinary \(B_{2R}\) box. For \(f=\mathbf1_{B_R}\), unchanged
+exterior coupling \(\beta_c\), internal \(0\le J_e\le\beta_c\), and
+\(0\le r_e\le1\),
+\[
+ 0\le\Lambda_{J,r}^{f}(t)-\sum_e r_e\mathcal R_{J,e}(t)
+ \le CtV_R\left[
+   \langle\sigma_0\rangle_{B_\ell,\beta_c}^{+}
+       +\frac{\ell+1}{R^{1/3}}\right].
+\]
+Taking \(\ell=\lfloor R^{1/6}\rfloor\) makes the direct bridge term
+\(o(tV_R)\), uniformly through those cooling profiles and all \(t\ge0\).
+The boundary strip uses the already adopted reflected variance lower
+bound and pointwise infrared/MMS upper bound. The remaining possible
+volume-order cost is TF's nonnegative alternative-connection sum
+\(\sum r_e\mathcal R_e\). No comparison of that sum with the paid
+posterior bias drift, and no ordinary starting-mean bound, is proved.
+
+[Ordinary pin asymptotics](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md)
+was published concurrently by session 6. Its full proof is adopted:
+OA3--OA4 compare the ordinary independent Poisson and iid nonlinear
+profiles with the actual magnetic profile, with error
+\(o(B_Rt)\) for rates and \(o(B_Rt^2)\) for cumulative mass,
+uniformly on each fixed normalized window and down to time zero.
+This holds for the full critical family. On a branch \(B_R\to0\),
+OA5 gives \(r_R(t)\sim B_Rt\) and
+\(\mathscr I_R^0(t)\sim B_Rt^2/2\). No additional
+positive-density premise is needed for these scalar statements.
+
+[Response-weighted profile](../work/response-weighted-profile.md)
+retains a stronger object in WP34/WP44: time, the full ordinary or
+actual count history through the selected time, and the common
+terminal pinned three-mark kernel.
+A two-layer ferromagnetic calculation bounds the full record
+likelihood in \(L^2\). A residual-current identity gives a one-pin
+third-cumulant modulus without a logarithm. Together they pay
+absolute response-weighted variation whenever
+\(M_Rb_{s,R}/B_R\to0\), in addition to the already paid
+\(M_R\to0\) and \(M_R^2/B_R\to0\).
+The critical source bounds pay that extra criterion on each
+fixed-threshold MD good set; for every prescribed lower dyadic
+density below \(2/3\), one such set is available.
+This retained-record comparison does not require \(B_R\to0\).
+That additional assumption is used only for the linear scalar
+profile and the rescaled selected-time density \(2u\,du\).
+The entrywise posterior generator WP35--WP39 separately pays
+projection from the actual terminal record to the magnetic
+three-mark law. Its integrated leakage is at most
+\(M_RB_Rt^3+M_R^2t^2\); divided by \(B_Rt^2\), it vanishes
+on every scale without the extra overlap condition or Binder
+vanishing. The ordinary-record comparison still needs its stated
+criterion. Neither step identifies IC's zero-field four-mark tensor
+over a fixed window.
+
+### Retained results and their updated scope
 
 For **one unchanged original sourced-plus-vacuum current component**,
 [current exposure](../work/current-exposure-budget.md) proves that a fixed
@@ -37,9 +168,11 @@ positive probability at that scale, for every large \(R\). On the
 previously paid dyadic sets of any lower density below \(2/3\), the
 exposed reference has a fixed positive threshold. Thus the **exposure
 premise is paid**. CE11--CE28 separately charge free-row loss to an
-original adjacent fourth-deficit budget. Its required smallness,
-distinct surviving free-FK-cluster separation, and repeated-contact
-control remain unproved; current exposure alone is not FK contact.
+original adjacent fourth-deficit budget. CDS now identifies the
+unavoidable local part of that budget and supplies the sharper
+thermal-surplus target. OD bounds repeated contacts by an original
+diagram; the retained first-contact fraction remains open.
+Current exposure alone is not FK contact.
 
 [Screening concentration and cancellation](../work/screening-concentration-and-cancellation.md)
 pays a **positive adjacent complementary-energy fraction** at every
@@ -55,9 +188,10 @@ screening and avoidance base. If \(a_e=I_xI_y\),
 Physical edge closing pays a uniform conditional-vacancy floor. In an
 ordinary critical \(B_{2R}\) box, the fraction for edges in \(B_R\)
 approaches \(\tanh\beta_c\), uniformly through added screening and
-avoidance. CC10 improves the actual thermal upper-bound constant but
-retains its spatial volume cost. A scale-improving cancellation or a
-bounded coherent boundary mean is still missing.
+avoidance. CC10 improves the actual thermal upper-bound constant.
+ST15 now pays the direct bridge term at a smaller spatial order;
+the alternative-connection remainder and bounded coherent boundary
+mean remain missing.
 
 The same note proves a centered convex-order comparison of the physical
 plus-cluster mass with its spin source, including arbitrary negative
@@ -295,6 +429,17 @@ Here `mu` is the infinite-volume critical free state. The plus measure
 is the ordinary box law; there is no extra fixed-plus inner shell.
 
 ### Current batch
+
+| Result | Status and exact scope | Derivation |
+| --- | --- | --- |
+| Positive thermal-surplus compression | Integrating one physical two-edge star per chosen deleted vertex gives a normalized simultaneous pair path. Occurrence-wise fourth-deficit order bounds its entire cancellation by the original graph. A positive surplus after actual free-row loss can be summed without a separate overlap denominator. Its original-current average floor remains open. The coarse adjacent-budget composition is proved nonpositive. | [current-star-decimation.md](../work/current-star-decimation.md), CDS25--CDS33 |
+| Original-graph contact-overlap bound | Reveal a complete free FK cluster before bounding the second cluster; combine with CE's exact joint visit law. This pays the actual quadratic contact budget by an explicit original spin diagram. The critical diagram is at most \(C\chi_R(1+\log R)\); a retained first-contact premise is still needed, and this bound gives no uniform Binder floor. | [contact-overlap-diagram.md](../work/contact-overlap-diagram.md), OD4--OD30 |
+| Screening transport and posterior bias budget | Mean increments telescope through the calibrated physical bias, giving long-screen entropy with an initial formation cost. In the actual fixed-terminal avoidance posterior, the bias is a nonnegative supermartingale and pays an explicit positive response integral at revealed stopping times. | [screening-transport-potential.md](../work/screening-transport-potential.md), ST3--ST12 |
+| Full-box direct bridge term is smaller than the variance budget | With exterior couplings fixed, all internal cooling profiles in the stated range satisfy direct bridge cost \(o(tV_R)\), uniformly for \(t\ge0\). The remaining possible volume-order term is exactly the nonnegative alternative-connection sum. No ordinary mean or remainder bound follows. | screening-transport-potential, ST13--ST15 |
+| Response-weighted full-record comparison | A full-record likelihood \(L^2\) estimate and a one-pin third-cumulant modulus pay absolute response-weighted variation with the terminal three-mark kernel when \(M_Rb_{s,R}/B_R\to0\). This criterion is paid on each fixed-threshold MD good set without assuming \(B_R\to0\). The actual terminal-record to magnetic three-mark projection is separately paid on every scale. | [response-weighted-profile.md](../work/response-weighted-profile.md), WP11--WP18, WP34--WP49 |
+| Adopted all-scale ordinary scalar profile | Session 6's OA3--OA5 identifies ordinary Poisson/iid nonlinear response with the actual magnetic profile on every bounded normalized window, relatively to the Binder mass. On a vanishing-Binder branch the rate is \((1+o(1))B_Rt\). This concurrent result supersedes the weaker scalar criterion explored here. | [ordinary-pin-asymptotics.md](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md), OA3--OA5 |
+
+### Retained exposure, concentration and early marked batch
 
 | Result | Status and exact scope | Derivation |
 | --- | --- | --- |
@@ -828,9 +973,40 @@ is `96 delta lambda sqrt(V_R)`. Thus an upper response is now proved,
 but a scale-improving adjacent cancellation and a bounded normalized
 boundary load remain missing. CC4--CC10 now pays a positive fraction of
 TU27's complementary-energy term and improves the upper constant. The
-summed spatial volume cost in this display is not removed.
+summed spatial volume cost in this display is not removed by CC.
+ST15 now improves its direct bridge part to \(o(tV_R)\) over the
+full box; the alternative-connection sum retains the unclosed cost.
 
 ## 4. Failure record
+
+The present continuation resolves or sharpens five specific limitations:
+
+- CDS31 identifies an unavoidable adjacent hard-spin fourth
+  contribution. With CE's explicit coarse exposure constant,
+  the composed lower certificate CDS32 is always nonpositive.
+  The original thermal surplus CDS27 retains the cancellation
+  that this coarse estimate lost; its average lower bound remains
+  a viable separate target.
+- OD's cluster-revelation comparison does not assume independence
+  of the current component and its random-complement FK law.
+  The available four-point bound leaves a logarithmic critical
+  cost. The stronger Bernoulli three-point inequality is not
+  silently transferred to FK.
+- ST12's ordinary two-site graph has a calibration bias that
+  rises and then falls along deterministic screening. Its derivative
+  cannot be dropped to obtain a pointwise covariance comparison.
+  ST10's supermartingale uses the actual avoidance posterior and
+  its compensating jump intensities.
+- ST15 compares the full direct bridge sum to \(tV_R\). It does
+  not imply that the alternative-connection remainder divided
+  by the actual thermal response tends to one, since that
+  response can itself be much smaller than \(tV_R\).
+- OA's signed weighted record comparison can use cancellation
+  and does not by itself control absolute variation of a
+  retained marked record. WP pays that stronger norm under
+  its explicit extra criterion. The ordinary all-scale scalar
+  profile is already settled and is not left as an open
+  positive-density consequence of WP.
 
 The following attempts did not close the geometric bound:
 
@@ -1303,91 +1479,154 @@ Primary sources opened at the necessary scope:
   new FK comparison pays thermal screening. The missing wired/free
   transfer and adjacent-pair sum are recorded explicitly.
 
+### Sources adopted in the present continuation
+
+- Camia--Jiang--Newman,
+  [arXiv:2207.12247v2](https://arxiv.org/html/2207.12247v2),
+  Theorem 1/(7), the nonnegative contraction (18), and Section 4:
+  the occurrence-wise signed Ursell monotonicity is on finite
+  zero-field ferromagnetic pair graphs, including repeated slots
+  and interacting endpoints. This is the actual mixed theorem;
+  no coefficient order is inferred from scalar polarization.
+  The pointer came from session 6's
+  [relative-fourth-deficit-certificates](https://github.com/ACACIA0047/ising-model-cache/blob/83b55f921701dceb94bec7b2797b804cd2b8f675/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-fourth-deficit-certificates.md),
+  blob 33cb3c07ebed69343fdbb5f4b0c07fe9ac720fe4, and session 10's
+  [physical-defect-anchors](https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/physical-defect-anchors.md),
+  blob 847e93126c2a1233aa90015e703dc692f336c22b.
+  Their relevant hypotheses and physical coupling argument, and
+  the primary theorem's endpoint/repeated-occurrence scope, were
+  read. CDS25--CDS33 are new applications to the actual deleted
+  component, not a new proof of the published theorem.
+- [arXiv:2510.23423v2](https://arxiv.org/html/2510.23423v2),
+  Section 4.6.1 and Proposition 4.11 with proof, was read for OD.
+  Its four-point FK bound follows from cluster parity and the
+  Lebowitz inequality at the finite scopes used here.
+  The text explicitly distinguishes the Bernoulli three-point
+  inequality from the unproved FK analogue. Proposition 2.14's
+  tree convolution and the source-conditioned current/FK coupling
+  in Lemma 5.11 were checked for scope; neither is substituted
+  for the stronger OD triangle premise or a general FK BK theorem.
+- ST uses the previously adopted finite two-ghost BHK and
+  arbitrary-real-field DSS bounds from SC/CC, retaining every
+  original exterior edge. Its exact transport, entropy, generator
+  and stopped-posterior calculations are given in the new note.
+  Only ST15 additionally uses session 2's already adopted
+  BL5--BL11 reflected variance and infrared/MMS estimates for
+  the full-box boundary strip. These inputs were not re-audited.
+- Session 6's
+  [ordinary-pin-asymptotics](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md),
+  blob 95d605e3d036ccf22b01aa50305e7b2de91ecd0a, was read in full.
+  OA3--OA5 and their finite variance-balance, mixed-cumulant,
+  record-comparison, and Poissonization proofs supply the
+  all-scale scalar result. The changed relative-pin-profile
+  file at that commit only adds its continuation pointer.
+  OA's signed weighted record comparison is distinguished
+  from WP's absolute response-weighted full-record variation.
+- WP's detailed source ledger identifies the adopted PM pin
+  modulus/variation identities, UP actual posterior drift and
+  denominator formulas, critical source estimates and MD23
+  fixed-threshold density theorem. Its full-record likelihood
+  bound, no-log single-pin derivation and absolute marked
+  comparison are supplied in that manuscript.
+  The two new session-6 replica-product and characteristic
+  notes were inspected only for scope: their \(L^2\) statements
+  concern field replicas or assume \(L^2\) observable bounds,
+  and do not supply the Poisson-record likelihood estimate.
+  No theorem from those notes is adopted here.
+
 ## 6. Continuation and publication
 
-The most concrete geometric target is CE28/KC32 for **one original
-source-current component**. The exposed reference now has a fixed
-positive probability at scale \(\chi_R^2/R^3\), and the absolute floor
-is paid on the MD23 dyadic sets. The remaining row estimate is
-smallness of
-\[
- \mathcal L_T=\frac1v\sum_{x\in T}c_x^2
-        \sum_{y:y\sim x}[-\kappa_4(X,X,\sigma_x,\sigma_y)]
-\]
-relative to that exposed reference. It is an adjacent mixed contraction,
-so the existing fully source-contracted Binder estimate does not
-immediately pay it. The distinct-free-FK-cluster separation deficit
-and the quadratic repeated-contact budget are separate requirements.
-A current modification isolating neighbors does not isolate them in
-the subsequently sampled free FK model. CE8's original joint-visit
-identity cannot be factored from that induced-domain FK observable.
-KC31--KC34 would then give positive fixed-time interaction pressure
-with no internal-component susceptibility lower bound. DG remains
-a separate sufficient two-channel test.
+The leading original-component target is now the positive thermal
+surplus CDS27--CDS28. Its physical star interpolation pays the
+normalizer and preserves the complete original current law and the
+actual free complement. A scale-uniform lower expectation of that
+surplus would give a positive fixed-time response directly.
+The raw adjacent fourth budget cannot simply be required to vanish:
+CDS31 identifies its unavoidable local contribution, and CDS33
+shows why the present coarse CE exposure/row composition is
+nonpositive. Any next use of that route must retain the original
+thermal cancellation or genuinely sharpen the row-loss estimate.
 
-The original-current clock is a second interface to the same amplitude
-problem. RP/FP already gives a pure \(cB_RT_R^2\) signal throughout the
-stated nearest-zero window. EM, and the shared stronger ML/PM result,
-identify its full marked current law relative to terminal feedback.
-In a smaller-root window it is comparable to the original
-variance-loss-selected current. The next gain must force a positive
-\(B_R\) amplitude, or establish a genuinely sufficient original-current
-geometric lower bound. Product sampling before selection does not
-make the selected history or exponential coordinate independent.
-The original first-moment and rare-component identities still do not
-turn an order-\(W_R^2\) mean into typical delay or \(O(W_R)\) capture.
+OD offers a distinct next step for the KC experiment. Its quadratic
+overlap budget is bounded in the original graph, with the
+component/FK dependence retained through cluster revelation.
+What remains is a retained first-contact fraction and a diagram
+bound strong enough for a uniform amplitude. The present
+four-point comparison leaves a logarithmic loss even in the
+largest susceptibility regime. A proved weighted FK three-point
+bound would improve that diagram, but is not assumed.
+The MD good-scale floor pays an original reference, not either
+of these missing geometric estimates. DG remains an independent
+sufficient two-channel criterion.
 
-IC's complete marked microscopic law is another concrete interface
-to the original fourth-deficit tensor. The new UP upper and the exact
-one-prior-arrival contribution now pay the relative remainder whenever
-\(W_Rt_R\to0\), with a joint \(2u\,du\) rescaled-time limit. This does
-not extend to fixed or growing time windows by the same argument.
-Its factor-three comparison also precludes equating the microscopic
-FC and total-drop laws using whole-time TV. The finite-time \(cB_R\)
-lower bound and two-sided bounded-window rate comparisons are paid
-by RP/FP/RC/UP, not inferred from an unbounded Taylor expansion.
+For ordinary FK screening, ST15 pays the whole direct bridge term
+by \(o(tV_R)\) for every stated internal cooling profile. The
+concrete thermal target is the remaining nonnegative
+alternative-connection sum. ST9 pays a different positive
+physical field/pin calibration defect. An identity or coupling
+linking those quantities, or a useful spatial sum of the actual
+shrinking free kernel in ST7/ST11, could advance the mean problem.
+No such relation is currently proved. The revealed stopping
+rule cannot inspect the hidden FK cluster or future marks.
+Transport and centered fluctuations do not locate the ordinary
+starting mean.
 
-For ordinary FK screening, CC pays the positive adjacent complementary
-fraction that TU27 retained. Its exact conditional-vacancy constants
-improve under additional screening; their behavior along thermal
-coupling changes is not silently identified with that flow. The
-remaining thermal target is a scale-improving cancellation or a
-lower-cost actual cooling profile. CC's centered convex order and
-logarithmic formation transfer can be used on the actual avoidance
-posterior, including bounded revealed-mark stopping times and its
-polynomial terminal-horizon cost. The stopping rule cannot inspect
-the hidden FK cluster or future marks. These estimates do not bound
-the ordinary boundary mean, and they do not identify that posterior
-with the response-selected current record.
+The response amplitude is still the common obstruction. Session
+6's adopted OA theorem settles the scalar ordinary Poisson/iid
+profile on bounded normalized windows at every scale. EM and
+concurrent ML retain the original marked-current/terminal-feedback
+law through their stated nearest-zero windows. WP adds absolute
+comparison of full ordinary and actual count records with a
+terminal three-mark kernel under an explicit relative criterion
+paid on MD good scales. None supplies a Binder floor.
+A further useful target is to pay that absolute record criterion
+on all scales, or to find a geometric property of the retained
+response-selected law that forces positive amplitude.
 
-The averaged boundary-load criterion S4-1 and finite-size pressure
-capture remain alternatives. Earlier ordinary boundary variance
-removal, sparse-face source costs and spatial pressure obstructions
-are unchanged. The final target still includes the all-scale
-amplitude, fixed pure-power normalization, full-sequence law and
-conformal-covariance requirements, not only one positive response
-on a selected set of scales.
+IC's microscopic four-mark identification remains separate.
+Its joint fourth-deficit tensor and \(2u\,du\) time law apply when
+\(W_Rt_R\to0\). The adopted fixed-window scalar theorem and WP's
+three-mark comparison do not extend that complete four-mark
+statement to fixed or growing horizons. Product sampling before
+selection also does not make a selected history or exponential
+coordinate independent. The original rare-component and
+first-moment identities still do not turn an order-\(W_R^2\)
+mean into typical delay or order-\(W_R\) capture.
 
-This natural batch after 532eb5b8 contains four new work notes:
-current-exposure-budget, screening-concentration-and-cancellation,
-early-marked-current and initial-response-clocks. It adds continuation
-pointers to fk-cut-contact, screened-cluster-susceptibility,
-thermal-source-comparison, current-survival-clock and
-iid-formation-curvature, and updates this status. Concurrent
-publications through 1561a78047895d1c7b1fb505cf9f956014ef1dc8 were
-observed and preserved; they changed other units only. The relevant
-new session-3 and session-6 scopes and their proof-reading record
-are given above. No other concurrent result is used without its
-relevant proof and hypotheses.
+The averaged boundary-load criterion S4-1 and finite-size
+pressure capture remain alternatives. The final target includes
+all-scale amplitude, fixed pure-power normalization, full-sequence
+law and conformal covariance, not only one positive response on
+a set of scales.
 
-Publication uses the latest main tree and an expected-head update;
-the containing commit records the exact parent. GitHub access was
-available, so no cache reset was needed. Forum use is limited to a
-focused result that can change other units' research choices.
+This natural batch after 0c4af499 adds current-star-decimation,
+contact-overlap-diagram, screening-transport-potential and
+response-weighted-profile. It adds continuation pointers to
+current-exposure-budget, fk-cut-contact,
+screening-concentration-and-cancellation,
+thermal-source-comparison, initial-response-clocks and
+early-marked-current, and updates this status. The fresh main
+through bdf7ba540c5ba530bb1db3799097986b972278f5 changed other
+units only; all concurrent work is preserved. The directly
+overlapping OA theorem is credited above and in WP.
+No other concurrent result is used without its relevant
+hypotheses and proof scope.
 
-The complete original task is still the joint fixed-model proposition
-in input/problem.md. This batch reaches explicit remaining geometric
-and amplitude limits, not a resolution of that proposition. No fixed
-pure-power field normalization, all-real-mesh uniqueness, full OS
-package, smooth separated hierarchy or special conformal
-transformation law is supplied.
+Publication resumed on 2026-10-30 after an interrupted commit request.
+The last published unit commit was still 0c4af499; all eleven prepared
+files matched the retained local hashes. Main was refreshed at
+976572e071455ab92ea5c0dc8cb0996f9274673a, with no intervening
+changes to this unit. The new parallel results are preserved and
+will be adopted in the next continuation according to their proofs.
+Publication uses the latest main tree and an expected-head
+update; the containing commit records the exact parent.
+GitHub access was available, so no cache reset was needed.
+Forum use is limited to a focused result that can change
+other units' research choices.
+
+The complete original task is still the joint fixed-model
+proposition in input/problem.md. This batch reaches explicit
+geometric and amplitude limits, not a resolution of that
+proposition. No fixed pure-power field normalization,
+all-real-mesh uniqueness, full OS package, smooth separated
+hierarchy or special conformal transformation law is supplied.

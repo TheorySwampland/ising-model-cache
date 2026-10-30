@@ -7,6 +7,20 @@ verification claim. Other units were read only.
 
 ## 1. Outcome
 
+**Continuation, 2026-10-29 (UTC), baseline 0c4af499.**
+[Contact overlap diagrams](contact-overlap-diagram.md), OD12--OD22,
+now bound this note's actual quadratic contact budget by an explicit
+diagram in the original graph. The finite Binder certificate then
+needs only the retained first-contact mass and the size of that
+diagram; the available critical bound still has a logarithmic loss
+and does not produce a uniform Binder floor.
+[Physical star decimation](current-star-decimation.md), CDS25--CDS28,
+is an alternative: it retains the full thermal covariance in
+KC17--KC19 and sums positive original thermal surplus after actual
+complement-row loss through a fully normalized physical path.
+This route does not need a separate distinct-cluster or overlap
+premise, but its original-current surplus average remains unpaid.
+
 The two-channel bound [DG][DG] weakens the entire physical cut to pay
 its partition function. Its resulting certificate requires a large
 susceptibility inside the induced deleted region. The present finite

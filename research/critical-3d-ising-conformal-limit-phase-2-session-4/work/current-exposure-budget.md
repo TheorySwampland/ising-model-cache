@@ -9,6 +9,22 @@ normalization.
 
 ## 1. Outcome
 
+**Continuation, 2026-10-29 (UTC), baseline 0c4af499.**
+[Physical star decimation](current-star-decimation.md), CDS25--CDS33,
+changes the next use of the adjacent budget. The published
+occurrence-wise mixed-fourth order transfers an entire normalized
+two-edge-star path to the original graph. Its positive thermal surplus
+after actual complement-row loss can be summed without a separate
+overlap denominator. The same comparison proves
+\(\mathcal L_T\ge(2/5)\tanh^4\beta\,E_QR_T\); combining CE's present
+coarse exposure constant with the coarse adjacent-budget bounds
+therefore cannot certify a positive gain. The sharper surplus average
+in CDS27--CDS28 remains open. Separately,
+[contact overlap diagrams](contact-overlap-diagram.md), OD12--OD22,
+bound KC's actual repeated-contact budget by original-graph spin
+correlations without factoring it from the random complement.
+The original exposure and row-loss identities below are unchanged.
+
 The missing-neighbor exposure term in [FK cut contacts][KC] can be
 paid. A fixed local modification of the two currents preserves a
 visited vertex while isolating two specified neighbors. After the

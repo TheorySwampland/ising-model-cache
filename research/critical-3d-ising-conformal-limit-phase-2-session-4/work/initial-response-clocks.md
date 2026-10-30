@@ -5,6 +5,20 @@ The unit ENTRY was reread in full. These are finite original-model
 derivations followed by ordered free exhaustion; no independence of
 response selection is assumed.
 
+**Continuation, 2026-10-29 (UTC), baseline 0c4af499.**
+The concurrent session-6
+[ordinary-pin-asymptotics.md](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md),
+OA3--OA5, now pays the ordinary Poisson and iid scalar response
+profile on every fixed normalized window. Its full proof was read.
+The comparison with the actual magnetic profile holds for the
+full critical family; on a branch \(B_R\to0\), this yields
+\(r_R(t)\sim B_Rt\) and \(\mathscr I_R^0(t)\sim B_Rt^2/2\),
+uniformly down to positive times approaching zero.
+[Response-weighted profile](response-weighted-profile.md)
+separately develops absolute response-weighted comparison retaining
+the complete record and its terminal three-mark kernel. It does not
+extend this note's complete four-mark identification to fixed horizons.
+
 ## 1. Outcome and why the distinction matters
 
 The FC curvature stopping law, the CS total covariance-drop law,
@@ -634,9 +648,10 @@ selected time of density \(2u\,du\) independent of those projected
 marks in the comparison law. The tensor itself may vary with
 \(R\); no unique spatial limiting tensor is asserted.
 This does not retain or factor the full response-selected history.
-The proof does not extend to \(W_Rt_R\not\to0\), to a fixed nonzero
-normalized horizon, or to a growing horizon. The ordinary fixed-window
-first-order profile and Binder floor remain open.
+The proof of this four-mark statement does not extend to
+\(W_Rt_R\not\to0\), to a fixed nonzero normalized horizon, or to a
+growing horizon. The later OA adoption above settles the ordinary
+scalar fixed-window profile. The Binder floor remains open.
 
 ## 7. Sources and retained limits
 
