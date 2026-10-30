@@ -17,6 +17,22 @@ transverse position. This relative limit is still open.
 separate restricted-source extension and the higher antisymmetric
 source terms that it leaves unresolved.
 
+**Fourteenth-batch continuation.** [Plane spectral response](plane-spectral-response.md),
+PS2, proves that zero plane spectral atom is equivalent to
+\(\chi(R)=o(R^2)\) and to the corresponding bubble deficit;
+PS16b then pays the existing fixed local-even field consequences.
+PS24--PS35 supplies finite same-plane covariance mass and a
+signed spectral density for the plane-averaged one-spin response.
+Its ratio converges in the positive-atom sector; the atomless
+sector retains an explicit averaged endpoint condition. Neither
+result proves the pointwise normal-height ratio of RB19.
+[The cubic reflected source](cubic-reflected-source.md), CR3--CR4,
+now bounds unrestricted fixed odd source order \(2k+1\) by
+\(O((1+\log R)^k)\), retaining the complete reflection-even
+source. CR22--CR23 pays the linear tangent comparison in the
+larger window \(s_R=o((\log R)^{-1/2})\). This is not a
+fixed-amplitude descendant theorem or a signed Ward cancellation.
+
 ## 1. Advance and precise scope
 
 This note pays a bound that the ordinary-current mark representation

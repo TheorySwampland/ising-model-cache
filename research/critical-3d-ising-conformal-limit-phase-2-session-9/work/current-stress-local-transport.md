@@ -728,3 +728,32 @@ non-Gaussian scaling law, or conformal-limit conclusion is established.
 [QM]: quasilocal-odd-matching.md
 [TC]: trace-current-avoidance.md
 [Panis]: https://arxiv.org/html/2406.15243v2
+
+## Fourteenth-batch continuation: the scalar collar diverges
+
+The earlier undecided status of `Theta_infinity` is superseded by
+[AC1--AC14b](axial-contact-response.md). Its two-sided comparison
+of every two fixed nonzero pair contact densities outside a fixed
+core, combined with nearest-neighbor nonsummability, proves
+**`Theta_L->infinity`**. CT29--CT39 retain their exact formulas;
+the growing scalar factor must now be treated as known to diverge.
+The finite-mesh magnetic factor next to it cannot be replaced by
+a limiting covariance without paying the multiplied error.
+
+[TR1/TR9](trace-contact-renormalization.md) use the negative axial
+exterior sign to show that the bare response to `Phi_a(f)^2` and
+every fixed nonzero real exponential source tends to negative
+infinity for the positive compact trace test specified there,
+at exact magnetic variance normalization. This needs only the
+fixed-collar order of limits, not the quantitative QSC adoption.
+
+TR20--TR27 extend the present collar argument to centered
+nearest-neighbor energy on its actual midpoint grid. The bounded
+running coefficient `kappa_L=Theta_L/S_L^nn` cancels the leading
+collar of `T_a^0(h)+kappa_L H_a(tr h)`; QSC pays the complete
+error at an explicit growing radius. In the residual, the thermal
+profile remains the exact `tr S_a(v)`. The signed calibrated
+exterior term survives in TR27. No limit of `kappa_L`, exterior
+Ward cancellation, conserved continuum tensor or conformal-limit
+conclusion follows from this collar subtraction. The historical
+proofs above are unchanged.

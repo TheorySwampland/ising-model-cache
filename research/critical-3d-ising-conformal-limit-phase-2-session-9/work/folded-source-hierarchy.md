@@ -528,3 +528,18 @@ relation and the non-Gaussian conformal-limit problem remain open.
 [LP]: https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications/jll.pub_101.pdf
 [KY]: https://www.csun.edu/~vcmth00m/correl.pdf
 [AZ]: https://arxiv.org/html/2509.02850v3
+
+## Fourteenth-batch continuation
+
+[The cubic reflected-source estimate](cubic-reflected-source.md),
+CR3--CR23, bounds every fixed unrestricted odd source order
+\(2k+1\) at the enhanced scale by \(O((1+\log R)^k)\), including
+the cubic \(O(\log R)\) bound, with the complete reflection-even
+exponential and all its fixed source derivatives retained. Its
+explicit count budget improves the shrinking-source tangent
+window to \(s=o((\log R)^{-1/2})\). A uniform bound for FS24's
+complete fixed-amplitude remainder remains unknown; the cubic
+coefficient bound alone does not establish it. The tail-only
+sharpness example in CR24 is an auxiliary probability example,
+not an Ising counterexample. The historical derivations and
+scope statements above are preserved.

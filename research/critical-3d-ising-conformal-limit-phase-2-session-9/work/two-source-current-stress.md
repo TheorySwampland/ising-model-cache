@@ -677,3 +677,33 @@ and the original full conformal-limit proposition remain open.
 [CB]: fk-color-retained-source.md
 [JW]: joint-retained-stress-source.md
 [RC]: https://www.unige.ch/~duminil/publi/2016EMS_proceedings.pdf
+
+## Fourteenth-batch continuation: divergent collars and thermal subtraction
+
+The complete collar extension [CT](current-stress-local-transport.md)
+replaces the endpoint-only coefficient by `Theta_L`. The subsequent
+[AC1--AC14b](axial-contact-response.md) prove a two-sided comparison
+of all fixed nonzero pair contact densities outside a fixed core,
+and hence **`Theta_L->infinity`**. AC applies published local
+current surgery separately to the two CW19 crossed terms, retaining
+the labelled remote sources and full avoidance; it does not take
+a global avoidance limit or assume rooted-current collision.
+
+[TR1/TR9](trace-contact-renormalization.md) show that the actual
+bare diagonal tensor has response tending to negative infinity
+against `Phi_a(f)^2` and every fixed nonzero real exponential
+source, for nonnegative compact `f` at exact variance normalization
+and `h=psi I`, with `psi>=0` equal to one on its support. The
+endpoint collision coefficient alone therefore does not describe
+the complete bare trace response. This is not a negative answer
+to the original spin-field conformal-limit proposition.
+
+TR20--TR27 construct a bounded running nearest-neighbor thermal
+addition with `kappa_L=Theta_L/S_L^nn`. It cancels the complete
+leading collar at QSC's explicit radius and leaves an exact signed
+calibrated exterior current term in the two-source Ward equation.
+No convergence of `kappa_L` or estimate forcing that exterior
+equation to vanish is proved. The original current identities and
+conditional diagnostic amplitudes above remain historical inputs;
+collar cancellation does not establish a conserved stress or the
+full magnetic-source hierarchy.

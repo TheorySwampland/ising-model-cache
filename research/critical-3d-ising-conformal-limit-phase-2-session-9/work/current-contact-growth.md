@@ -571,3 +571,32 @@ remain open.
 [MS]: matched-scalar-response.md
 [CW]: two-source-current-stress.md
 [RT]: rooted-current-transport.md
+
+## Fourteenth-batch continuation: axial divergence is resolved
+
+The axial-growth question left open in Sections 1, 7 and 8 is
+superseded by [AC1--AC14b](axial-contact-response.md). AC2 proves
+a two-sided comparison of `c_u(z)` and `c_v(z)` outside a fixed
+microscopic core for every two fixed nonzero pair displacements.
+It adopts the published Aizenman--Grimmett local current surgery
+and supplies a finite three-state summed-weight bound, retaining
+both remote source labels and complete avoidance. Together with
+CG1 this proves that every fixed pair contact mass is infinite;
+in particular **`Theta_L->infinity`**. Actual collar increments
+and ratios are controlled in AC13--AC14b, without a growth exponent
+or convergence of those ratios. The failed two-edge outside-wiring
+comparison CG32 remains valid and is not the mechanism used by AC.
+
+[TR1/TR9](trace-contact-renormalization.md) then prove that the
+bare trace response to `Phi_a(f)^2` and to every fixed nonzero
+real source `exp(t Phi_a(f))` tends to negative infinity, for
+nonnegative compact `f` at exact variance normalization and
+`h=psi I`, with `psi>=0` equal to one on its support.
+
+TR20--TR27 construct a bounded running nearest-neighbor thermal
+subtraction, `kappa_L=Theta_L/S_L^nn`, which cancels the complete
+leading collar, with the stated QSC error at its explicit radius.
+Its signed exterior sum remains in the Ward equation. Neither
+a limit of `kappa_L` nor the required exterior Ward estimate is
+proved. These continuations resolve axial nonsummability, not
+the continuum stress or the original conformal-limit problem.

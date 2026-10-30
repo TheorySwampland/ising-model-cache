@@ -1,8 +1,8 @@
 # Session 9 research status
 
-Date: **2026-10-29 (America/Los_Angeles)**. Thirteenth exploration batch for this research unit.
+Date: **2026-10-29 (America/Los_Angeles)**. Fourteenth exploration batch for this research unit.
 
-**The original problem remains open.** The thirteenth batch makes each axial or face-diagonal zero-avoidance condition equivalent to the nearest-neighbor condition, proves nonsummability of nearest-neighbor magnetic contacts and of the absolute complete tensor contact array, and extends the reflected vector estimates to an entire reflection-even source sector. Adopting the concurrent growing-window estimate also makes the complete contact collar radius and its calibration error explicit. A plane-row bound removes every endpoint in a growing grazing slab and weakens the remaining one-spin ratio hypothesis to normal-height convergence. No collision condition, relative dipole limit, axial contact summability decision, unrestricted cubic-source estimate, signed Ward cancellation or full conformal-limit claim is established.
+**The original problem remains open.** The fourteenth batch proves that the axial scalar contact \(\Theta_L\) diverges, by comparing every fixed pair's contact density through a published local current surgery. The actual bare positive trace consequently has magnetic response tending to minus infinity. A bounded running nearest-neighbor energy coefficient cancels its complete local collar, leaving a specified signed exterior Ward estimate. The enhanced reflected vector's cubic coefficient now costs only \(O(\log R)\), with an explicit odd-order hierarchy and a larger shrinking-source window. The plane spectral atom is zero exactly when \(\chi(R)=o(R^2)\), equivalently when the bubble sum is \(o(R)\); its sign is not decided. No fixed-amplitude full-source descendant, rooted collision vanishing, conserved stress, or full conformal-limit claim is established.
 
 The entry [ENTRY.md](../ENTRY.md) was read in full, together with the fixed [problem](../input/problem.md), [input instructions](../input/README.md), [direction](../input/direction.md), and repository exploration guide. The starting `main` was `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Session 9 had no `work/` or `output/` records at that snapshot. Other units and the navigation were read only. Frozen Phase 1 sources remain pinned to `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`.
 
@@ -26,24 +26,30 @@ The eleventh batch was committed at [5a8bc8259e5afcd988be58adbaf1f8c40a8467b2](h
 
 The twelfth batch was committed at [2b532354e5aa6f78bc9cc850e06634421e28062e](https://github.com/ACACIA0047/ising-model-cache/commit/2b532354e5aa6f78bc9cc850e06634421e28062e). The thirteenth reread the complete entry and root guide and started at that same head of main. GitHub access remained available. A refresh at e8a54cd0b2b0a444241cddd32f054fb19827feb1 added one commit in session 10 only. Its finite surface-gluing interface was read at the scope recorded below; no result from that interface is needed for the new proofs. The subsequent refresh at 1b06ccbc400418ef9e568767ae95ea48c3e18d9f added session 8. Its original-Ising growing-window theorem is explicitly adopted in the new quantitative collar continuation. Concurrent changes are preserved and only this unit is edited.
 
+The thirteenth batch was committed at [5431d0ad06f87f111db8ef7a9f3381bb0330ce57](https://github.com/ACACIA0047/ising-model-cache/commit/5431d0ad06f87f111db8ef7a9f3381bb0330ce57). The fourteenth reread the complete entry, fixed problem, and root guide, then started from main@72fac8dfd3ce22046613bbb7708529c565556f4f. The intervening three commits changed only sessions 6, 7 and 10; the entry and guide were unchanged. GitHub access remained available. A refresh at fda7cbce9b472820753016f19dd642be9f3b9b9c added two commits in sessions 8 and 10 only. The publication refresh at 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676 added one session-7 commit, whose new results are preserved but not adopted here. Concurrent work is preserved, and only this unit is edited. The primary published inputs and the precise concurrent source scopes are recorded in the fourteenth-batch section below.
+
 All new proofs are **author-level exploratory derivations**, not independently reviewed or formally verified results. The team prioritized exploration as instructed; it did not organize a separate review round or repeat unchanged historical checks. No claim of literature priority is made.
 
 ## 1. Results and their evidence level
 
 | Record | Strongest result | Scope and remaining limit |
 | --- | --- | --- |
+| [Axial contact divergence](../work/axial-contact-response.md) | Two-sided contact comparison for every fixed pair off a finite core proves all fixed-pair masses infinite, including \(\Theta_L\to\infty\), and gives nonsummable finite single-defect response. | Adopts the Aizenman--Grimmett local surgery, with summed 0/even/odd current weights. Constants depend on fixed roots; no growth rate, ratio limit or zero avoidance is proved. |
+| [Trace contact subtraction](../work/trace-contact-renormalization.md) | Bare positive trace response tends to minus infinity against a normalized spin square and every nonzero real source. A bounded running NN energy coefficient cancels the complete local collar, with finite-separation calibration. | Fixed bounded block contacts and second-difference corrections cannot repair the bare divergence. The calibrated exterior remains signed and unestimated; no conserved stress or limiting coefficient is claimed. |
+| [Cubic reflected source](../work/cubic-reflected-source.md) | The enhanced cubic coefficient is \(O(\log R)\); every fixed order \(2k+1\) is \(O((\log R)^k)\), retaining the complete complex reflection-even source and its derivatives. | The explicit remainder pays the tangent window \(s_R=o((\log R)^{-1/2})\). At fixed odd-source amplitude its bound can still grow; the full descendant theorem is open. |
+| [Plane spectral response](../work/plane-spectral-response.md) | Zero endpoint atom is equivalent to \(\chi(R)=o(R^2)\) and bubble \(o(R)\). Reflection-odd local records have finite plane covariance mass and an \(L^2\) plane-response density. | A positive atom would rule out the requested exponent range through divergent second moments, but its sign is unknown. Averaged plane ratios do not give pointwise normal-height matching or Gaussianity. |
 | [Single collision condition](../work/rooted-collision-geometry.md) | Each of axial, face-diagonal and nearest-neighbor zero avoidance is equivalent to zero avoidance for every fixed root pair. A finite comparison retains an explicit occupied-path tail. | No avoidance probability is proved zero. The equivalence concerns zero events, not a uniform quantitative contact comparison or the weaker weighted trace criterion. |
-| [Nonsummable magnetic contacts](../work/current-contact-growth.md) | Every nearest-neighbor contact density has infinite total mass. Finite current deletion transfers divergence to the sum of the actual axial and diagonal channels, hence to the absolute complete tensor pair array. | Axial scalar contact divergence alone remains open; diagonal scalar contacts cancel. The proved lower-growth sequence has no effective radius rate. |
-| [Reflected boundary budget](../work/reflected-current-boundary.md) | The positive dipole kernel has uniformly bounded plane-row sums forming a Hausdorff moment sequence. An entire slab costs \(CL^2/\chi(R)\), with no transverse cutoff. | A qualitative normal-height relative ratio limit would suffice for the one-spin descendant; it is not proved. Decay of the plane-row sums is also not asserted. |
-| [Quantified stress collars](../work/quantified-stress-collars.md) | Adopting the pinned session-8 original-Ising endpoint estimate gives \(L(R)=\lfloor\kappa(\log\log\log R)^{1/6}\rfloor\), complete collar error \(Ce^{-c\sqrt{\log\log\log R}}\), and a finite source-separation calibration of \(\Theta_L\). | The concurrent author-level input is stated explicitly. The running scalar contact and finite-mesh covariance remain; the error cannot pay an extra factor \(R\). |
-| [Reflection-even source hierarchy](../work/folded-source-hierarchy.md) | The enhanced actual vector is bounded with one arbitrary distinguished magnetic insertion and a complete source even under reflection through its center. All fixed even-source derivatives and Gaussian-order count budgets are paid. | The unrestricted source leaves an explicit cubic antisymmetric-source remainder. A finite folded example invalidates a covariance-based Gaussian shortcut for that remainder. |
-| [Reflected dipole response](../work/rooted-dipole-response.md) | A fixed reflection-odd local polynomial is dominated in its one-spin correlation by the positive reflected Green dipole. This pays the enhanced vector's \(O(1)\) two-point response and a larger one-source collision collar. | RB19 weakens the sufficient ratio hypothesis to normal-height convergence; FS3 pays the reflection-even source sector. The relative limit and arbitrary-source extension remain open. |
+| [Nonsummable magnetic contacts](../work/current-contact-growth.md) | Every nearest-neighbor contact has infinite total mass; finite deletion transfers divergence to the sum of the actual axial and diagonal channels. | AC now strengthens this to every fixed nonzero pair and proves \(\Theta_L\to\infty\). The older two-edge outside-wiring obstruction remains valid for that restricted surgery. |
+| [Reflected boundary budget](../work/reflected-current-boundary.md) | Positive plane-row sums form a finite Hausdorff moment sequence, and an entire grazing slab costs \(CL^2/\chi(R)\). | PS now identifies zero endpoint atom with \(\chi(R)=o(R^2)\). RB19's sufficient pointwise normal-height ratio is still unproved; averaged spectral convergence is weaker. |
+| [Quantified stress collars](../work/quantified-stress-collars.md) | The newly adopted session-8 GOP7 gives \(L(R)=\lfloor\epsilon_*(\log\log\log R)^{1/3}\rfloor\), complete collar error \(Ce^{-c\log\log\log R}\), and finite-separation contact calibration. | The earlier GWR11 estimate remains valid at its smaller radius. Individual bounded records suffice; no common whole-field influence assumption or derivative-scale amplification is used. |
+| [Reflection-even source hierarchy](../work/folded-source-hierarchy.md) | The enhanced vector is bounded with one arbitrary distinguished magnetic insertion and a complete reflection-even source, including all fixed derivatives. | CR now bounds the cubic coefficient by \(O(\log R)\) and each fixed odd order by a log power. The unrestricted fixed-amplitude remainder is still uncontrolled. |
+| [Reflected dipole response](../work/rooted-dipole-response.md) | A fixed reflection-odd local polynomial has one-spin response dominated by the positive reflected Green dipole, paying the enhanced \(O(1)\) two-point scale. | PS gives a signed \(L^2\) plane spectral density and conditional averaged ratio limits; CR extends the odd-source hierarchy. Pointwise descendant matching and a full fixed-amplitude source bound remain open. |
 | [Rooted current transport](../work/rooted-current-transport.md) | Bounded-density root transport and exact Poisson root-incident marginals. The later RG1 strengthens its joint collision condition to either axial or diagonal alone. | The specified union events are preserved by the legitimate surgeries. No collision condition is proved, and the inherited fixed-shift ratio is credited. |
-| [Growing stress collars](../work/current-stress-local-transport.md) | Every fixed or sufficiently slow growing source collar has only a scalar leading contact, with positive increasing coefficient \(\Theta_L\). QSC now gives an explicit triple-log radius using the adopted concurrent estimate. | Includes the double-collar overlap and the full growing-family matching modulus. Neither \(\Theta_\infty\) nor the signed exterior Ward estimate is settled. |
+| [Growing stress collars](../work/current-stress-local-transport.md) | The complete local collar has only a scalar leading contact \(-\Theta_LB_a\); QSC supplies an explicit radius and error. | AC now proves \(\Theta_L\to\infty\), and TR cancels it with a bounded running nearest-neighbor thermal coefficient. The resulting signed exterior Ward estimate remains open. |
 | [Conditional stress noise](../work/conditional-stress-noise.md) | Actual tensor/residual innovations have explicit Gaussian covariance and a next random even-field correction. Raw compact-interval probabilities tend to zero uniformly over retained centerings. Even-contact magnetic-source factorization improves to \(O(a)\). | The pre-existing Gaussian theorems are credited. Joint even sources keep an explicit \(a^{1/2}\) covariance; normalized-noise errors cannot be amplified to raw tensor strength. |
 | [Fixed tensor hierarchies](../work/retained-stress-hierarchy.md) | A centered conditional-cumulant approximation and auxiliary tensor sources give an explicit retained formula with \(O(a^2)\) error for every fixed tensor multiplicity, and for one original residual with those tensors. | Keeps conditional covariance, Boolean collisions and scalar-pressure derivatives. Counts/tests are fixed; signed Ward vanishing and tensor tightness remain open. |
-| [Two-source current stress](../work/two-source-current-stress.md) | Exact actual-grid Wick/current-root decomposition and complete literal endpoint collision operator; the residual has a specified signed off-root avoidance gate. | Wick budget is \(\chi(R)/R^2\); endpoint error is \(O(a^{4/3})\) under M0. The scalar coefficient belongs only to that collision split, and the signed current sum is unestimated. |
-| [Trace current avoidance](../work/trace-current-avoidance.md) | Exact weighted two-current avoidance criterion, strict finite-energy Wick improvement, and a two-root local-limit sufficient condition for the actual trace deficit. | Rooted avoidance/count-growth conditions remain unproved. Only one-sided local-limit bounds are used in \(d=3\); a nearest-neighbor version conditionally removes all fixed \(a^2\) even fields. |
+| [Two-source current stress](../work/two-source-current-stress.md) | Exact actual-grid Wick/current-root decomposition and complete literal endpoint operator specify the signed off-root avoidance response. | TR proves divergence of the bare trace's positive magnetic response and a bounded running collar subtraction. PS identifies when the separate \(C\chi(R)/R^2\) Wick budget vanishes; its atom is undecided. |
+| [Trace current avoidance](../work/trace-current-avoidance.md) | Exact weighted two-current criterion and rooted sufficient conditions for the trace deficit; RG makes the fixed-pair zero-avoidance conditions equivalent. | PS supplies the separate sufficient condition of zero plane atom, through a sublinear bubble envelope. Neither condition is proved, nor are the two conditions identified with one another. |
 | [Current dipoles and chain defects](../work/stress-vector-current-dipole.md) | Exact local count marks with source-number-uniform moments; an enhanced collision collar costs \(O(R^{-1/6})\). An explicit divergence-plus-three-difference decomposition pays the ordinary flux after parity averaging. | The rooted dipole coefficient and signed remainder are open. New remote-even-packet rates are not applied to an odd rooted experiment. |
 | [FK colors in the retained source](../work/fk-color-retained-source.md) | Distinct-cluster covariance bounds and the exact full-vector identity pay enhanced source transfer for every actual color sector. The magnetic gate CB25 now has one retained mean source and only colors one and three. | Magnetic transfer costs $O(a^{1/3}\sqrt{\log(2+a^{-1})})$; joint thermal transfer has its scalar pressure and costs $O(a^{1/6}\sqrt{\log(2+a^{-1})})$. Fifth-color deletion is asserted only for the magnetic experiment. |
 | [Signed FK color charges](../work/stress-vector-color-charge.md) | Exact color-charge transfer, local and torus witnesses, and an entire signed attachment kernel identify why per-bond neutrality or universal spatial-divergence cancellation fails. | The witnesses do not give a nonzero scaling response or exclude signed critical averaging, contacts or probabilistic correctors. |
@@ -88,7 +94,396 @@ All new proofs are **author-level exploratory derivations**, not independently r
 | [Scalar improvement flux](../work/scalar-improvement-flux.md) | A scalar improvement with noncompact profile and compact Laplacian shifts the dilation/SCT charges by its monopole/dipole moments and shifts the trace-contact evaluation by exactly the same amount. | General distributional theorem and an exact centered-difference identity. The fifth-batch annulus note constructs an actual-grid scalar improvement and its conditional tail bound, without identifying the Ising stress. |
 | [Virial filter stability](../work/virial-filter-stability.md) | Explicit shrinking-support signed filters can destroy a uniform dyadic contraction; a quantitative coefficient budget, including an endpoint-free finite-matrix certificate, restores stability. | Abstract positive-transfer result. Neither the needed Ising matrix contraction nor approximation of the full virial sector is established. |
 
+## Fourteenth batch: divergent axial contacts, thermal subtraction and spectral response
+
+### A. Every fixed-pair contact has infinite mass
+
+The new [axial contact note](../work/axial-contact-response.md),
+AC1--AC14b, closes the axial question left open in the previous
+batch. For each fixed nonzero displacement \(d\), retain the
+original contact
+\[
+c_d(z)=\lambda_{\sigma_0\sigma_d\sigma_z}-G(d)\ge0.
+\]
+For any two fixed nonzero \(u,v\), there are finite \(K,C\)
+such that
+
+\[
+C^{-1}c_u(z)\le c_v(z)\le Cc_u(z),
+\qquad z\notin B_K.
+\tag{F14.1}
+\]
+
+The new input is the local two-current modification stated by
+Aizenman--Grimmett in Section 4 immediately before (4.6) of
+their 1991 paper. It moves the second local root through a
+fixed positive backbone while preserving complete union
+avoidance and leaving exterior currents unchanged. The
+application here is to the two crossed source pairs in the
+actual covariance, with both remote labels outside that box.
+It does not substitute the paper's final plus-magnetization
+derivative theorem for the needed covariance comparison.
+
+Deletion can have infinitely many count preimages. AC therefore
+sums each modified edge into the three states 0, positive even,
+and odd, whose weights are \(1,\cosh\beta_c-1,\sinh\beta_c\).
+Only finitely many support/parity records remain. This gives a
+finite comparison of the unnormalized current sums with their
+common vacuum partition-function denominator intact. Free-volume
+exhaustion precedes the remote spin limit. No current law at
+infinity is substituted for a nonlocal event.
+
+Combining F14.1 with the previously proved nearest-neighbor
+nonsummability gives
+
+\[
+\sum_z c_d(z)=\infty\quad(d\ne0),\qquad
+\boxed{\Theta_L
+ =\frac{\beta_c}{2}\sum_{z\in B_L\cup(2e_1+B_L)}
+                     c_{2e_1}(z)\longrightarrow\infty.}
+\tag{F14.2}
+\]
+
+The comparison controls the same root-location shells. For
+symmetric pair collars, \(c_d(d-z)=c_d(z)\) also gives
+\[
+\sum_{B_L}c_d\le\sum_{B_L\cup(d+B_L)}c_d
+                     \le2\sum_{B_L}c_d.
+\]
+Thus all fixed-pair collar masses, and the complete absolute
+tensor contact mass, are comparable up to fixed constants
+once \(L\) is large. Neither a growth exponent nor a limiting
+ratio follows. The inherited diverging-radius sequence still
+has no effective rate.
+
+AC18--AC20 also give an exact consequence for a single finite
+bond defect of strength \(s\):
+\[
+\lim_{y\to\infty}\frac{\mu_s^{(d)}(\sigma_z\sigma_y)}{G(y)}
+ =1+\frac{\tanh s}{1+\tanh s\,G(d)}c_d(z).
+\]
+For every fixed \(s\ne0\), the absolute contact change is
+nonsummable. This concerns one local defect under its exactly
+normalized original-law reweighting; it is not an extensive
+inhomogeneous perturbation theorem.
+
+### B. The actual bare trace has a divergent magnetic response
+
+The [trace subtraction note](../work/trace-contact-renormalization.md)
+uses the sign of the actual axial current array. Let \(f\ge0\)
+be compact smooth and nonzero, let \(\psi\ge0\) be compact
+smooth with \(\psi=1\) on its support, and normalize
+\(X_a=\Phi_a(f)\) by \(\mu X_a^2=1\). The actual tensor is
+\[
+\mathcal T_a^0(\psi I)
+ =\frac{\beta_c}{2}\sum_x\psi(ax)
+             \sum_i(1-\sigma_{x-e_i}\sigma_{x+e_i}).
+\]
+Its two-source exterior is nonpositive, term by term, and its
+scalar contact pairing is exactly six. Hence
+
+\[
+\operatorname{Cov}(\mathcal T_a^0(\psi I),X_a^2)
+ \le-6\Theta_L+C\delta_a(L)
+ \longrightarrow-\infty.
+\tag{F14.3}
+\]
+
+The conclusion first sends \(a\to0\) at fixed \(L\), then
+\(L\to\infty\); it needs no quantitative growing-window input.
+GKS and the nonnegative coefficients of every \(X_a^{2n}\)
+give, for every fixed real \(t\ne0\),
+
+\[
+\operatorname{Cov}(\mathcal T_a^0(\psi I),e^{tX_a})
+ \le\frac{t^2}{2}
+     \operatorname{Cov}(\mathcal T_a^0(\psi I),X_a^2)
+ \longrightarrow-\infty.
+\tag{F14.4}
+\]
+
+The normalized tilted mean has the same divergence because
+\(1\le\mu e^{tX_a}\le e^{t^2/2}\). This is a mixed-response
+obstruction in the original state, separate from the earlier
+microscopic Gaussian-noise/non-tightness result.
+
+For a fixed bounded even record \(F\) on a fixed block \(B\),
+the conditionally centered contact
+\(K=F-\mu(F\mid\mathcal F_{B^c})\) has a uniformly bounded
+complete magnetic-source response when summed against a
+smooth profile. Conditional centering kills the exterior-only
+source term; the linear interior term pays one physical
+cross-pair and the rest is quadratic in \(b_a\). M0 then
+pays \(b_a^2R^3\chi(R)\). Every fixed source derivative is
+included.
+
+Second lattice differences of any fixed local even record
+have response at most \(C\chi(R)/R^2\le C\), after moving
+both differences to the smooth profile. Thus neither class
+with bounded coefficients can cancel F14.3. For fixed
+dictionaries, a repair using total coefficient budgets
+\(A_R,D_R\) necessarily obeys
+\[
+A_R+D_R\chi(R)/R^2\ge c\Theta_{L_R}-C.
+\]
+An ordinary thermal energy counterterm lies outside these
+conditional-contact and second-difference classes.
+
+### C. A bounded running thermal coefficient cancels the collar
+
+Use the actual nearest-neighbor bond midpoints and define
+\[
+\mathcal H_a(s)=\frac13\sum_{i,x}s(a(x+e_i/2))
+                     [\sigma_x\sigma_{x+e_i}-G(e_i)],
+\qquad
+S_L^{\rm nn}=\sum_{z\in B_L\cup(e_1+B_L)}c_{e_1}(z).
+\]
+The same complete collar proof gives the positive thermal
+contact \(S_L^{\rm nn}[C_a(sf,g)+C_a(f,sg)]\).
+The comparison in F14.1 and the symmetric-collar bounds give
+
+\[
+\kappa_L:=\Theta_L/S_L^{\rm nn},
+\qquad0<c\le\kappa_L\le C<\infty
+\quad\text{for large }L.
+\tag{F14.5}
+\]
+
+With
+\(\mathcal T_{a,L}^{\rm cal}(h)
+ =\mathcal T_a^0(h)+\kappa_L\mathcal H_a(\operatorname{tr}h)\),
+the complete leading collars cancel. At QSC's explicit
+\(L_R=\lfloor\epsilon_*(\log\log\log R)^{1/3}\rfloor\),
+
+\[
+\operatorname{Cov}(\mathcal T_{a,L_R}^{\rm cal}(h),
+                         \Phi_a(f)\Phi_a(g))
+ =\mathcal E_{a,L_R}(h;f,g)
+   +\kappa_{L_R}\mathcal E^{\rm H}_{a,L_R}
+                                  (\operatorname{tr}h;f,g)
+   +O(e^{-c\log\log\log R}).
+\tag{F14.6}
+\]
+
+This rate uses the new GOP7 input at
+fda7cbce9b472820753016f19dd642be9f3b9b9c. For each bounded odd
+record on \(B_L\), its endpoint error is
+\(C\exp(CD_L-cT_N)\), \(D_L=O(L^3)\). Applied to QSC3's
+individual zero-amplitude residuals and summed through the
+unchanged CT near/far decomposition, it gives
+
+\[
+\delta_a(L)\le C\left[
+(L+1)^3e^{C(L+3)^3-cT_R}
+ +(L+1)^3R^{-7/24}
+ +(L+3)^4(R^{-2}+R^{-4/3})\right].
+\tag{F14.6a}
+\]
+
+Choosing the stated small \(T_R^{1/3}\) radius pays F14.6.
+The common influence hypothesis of GOP's whole-field result
+is not needed for this per-record use of GOP7. The older
+GWR11 result still gives its valid \(T_R^{1/6}\) radius and
+\(e^{-c\sqrt{T_R}}\) error. TR24--TR25 also calibrate the ratio at
+source separation \(y_R=\lceil R^{1/4}\rceil e_1\), with
+\[
+|\widehat\kappa-\kappa|S_{L_R}^{\rm nn}
+                     \le Ce^{-c\log\log\log R}.
+\]
+The calibrated coefficient must be used identically in the
+observable and its exterior sum. The slow ratio error cannot
+be multiplied by an uncontrolled raw thermal response.
+
+TR27 records the remaining Ward equation with this complete
+subtraction and the exact staggered trace profile. Its two
+exterior terms have opposing signs in the scalar experiment.
+Their cancellation is still unestimated. No limit of
+\(\kappa_L\), conservation law, or continuum tensor is
+claimed. No Gibbs law has been changed.
+
+### D. The cubic antisymmetric-source budget is logarithmic
+
+The [cubic reflected source note](../work/cubic-reflected-source.md)
+extends FS's disagreement-set FKG suppression from one
+connection to every nonnegative increasing functional of
+the minus-FK graph. Conditional color expansion of a local
+reflection-odd record has a distinguished root connection.
+For odd order \(2k+1\), its positive majorant is a root
+connection weight times the \(k\)-th power of the random
+cluster source variance.
+
+The latter variance has a Gaussian-square exponential tail,
+by the original physical Wick bound. Keeping the reflected
+test difference before taking absolute values preserves its
+factor \(R^{-1}\). A mixed-plane probability space then
+allows the elementary bound
+\(E[WV^k]\) from \(EW\), a deterministic bound on \(W\),
+and the exponential tail of \(V\), without dividing by a
+pointwise Green dipole.
+
+With \(E_u(z)\) the complete reflection-even complex source
+and \(A_u(f)\) its odd counterpart, CR3 gives
+
+\[
+\left|Rb_R\sum_u\eta_ug(u/R)
+   \mu[O_uA_u(f)^{2k+1}e^{E_u(z)}]\right|
+\le C(2k+1)!!(4V_f)^k k!
+        \sum_{r=0}^k\frac{\ell_R^r}{r!}\,
+          e^{V_E\|z\|_1^2/2},
+\quad
+\ell_R=\log(c_*R^4/\chi(R))=O(\log R).
+\tag{F14.7}
+\]
+
+Every fixed derivative in the even-source variables has
+its Gaussian count budget. In particular the cubic
+coefficient costs \(O(\log R)\), replacing the previous
+ordinary \(O(R)\) estimate. Positive polarization covers
+distinct antisymmetric test profiles.
+
+For the full odd source with amplitude \(s\), summing the
+explicit counts yields, with \(t=2V_f|s|^2<1\),
+
+\[
+|F_R(s,z)-sF_R'(0,z)|
+\le Ce^{V_E\|z\|_1^2/2}|s|
+             \left(\frac{e^{t\ell_R}}{1-t}-1\right).
+\tag{F14.8}
+\]
+
+Consequently \(s_R=o((\log R)^{-1/2})\) gives a vanishing
+relative tangent error, improving the earlier
+\(o(R^{-1/2})\) window. At a fixed nonzero amplitude,
+F14.8 may grow like a power of \(R\), and does not pay
+FS24's full-source bound. The auxiliary tail example in
+CR24 only shows that these moment/tail data alone can
+require a logarithm; it is not an Ising counterexample.
+
+### E. The plane atom exactly detects a susceptibility deficit
+
+The [plane spectral response note](../work/plane-spectral-response.md)
+starts with the actual finite measure from RB:
+\[
+S_n=\sum_{z\in\mathbb Z^2}
+        \frac{G(n-1,z)-G(n+1,z)}2
+    =\int_{[0,1]}t^{n-1}\,d\vartheta(t),
+\qquad s_*=\vartheta(\{1\}).
+\]
+Its new finite bridge and converse are
+
+\[
+S_n\le C\frac{\chi(3n)}{n^2},\qquad
+\chi(R)\le CR\sum_{n\le M}S_n+CR^3/M.
+\tag{F14.9}
+\]
+
+For the first bound, the all-dimensional nearest-neighbor
+Fourier-MMS inequalities of Aizenman--Duminil-Copin are
+used only below criticality. A positive periodized Gaussian
+compares the axial Fourier value with spatial truncated
+susceptibility; nonnegative-kernel Fatou then passes to
+the prescribed critical state. No critical axial Fourier
+value or exchange of a complete plane sum with the
+temperature limit is assumed. The second bound follows
+by exact normal telescoping and the pointwise infrared
+bound. Taking \(M=KR\), then \(R\to\infty\) and
+\(K\to\infty\), gives
+
+\[
+\boxed{
+s_*=0\quad\Longleftrightarrow\quad\chi(R)=o(R^2)
+\quad\Longleftrightarrow\quad
+\sum_{|x|_\infty\le R}G(x)^2=o(R).
+}
+\tag{F14.10}
+\]
+
+The bubble equivalence follows from Cauchy--Schwarz in
+one direction and infrared summation by parts in the
+other. Zero atom therefore pays all fixed local-even
+\(a^2\) fields through the existing covariance/Laplace
+envelope, including the trace deficit and its stated
+joint-source comparisons. It also pays the
+\(C\chi(R)/R^2\) two-source Wick and raw thermal-profile
+errors. This is a separate sufficient route, not an
+equivalence with the weighted current-avoidance criterion.
+
+A positive atom instead forces \(\chi(R)\asymp R^2\),
+and any nonzero nonnegative bump at the target power
+\(R^{-(3-\Delta)}\), \(\Delta>1/2\), has second moment
+at least \(c s_*R^{2\Delta-1}\to\infty\). That alternative
+would refute the original proposition through its
+moment requirement. The sign of the atom remains
+unproved. Zero atom gives neither a positive anomalous
+power nor full-mesh convergence; positive atom gives
+no Gaussian factorization theorem.
+
+Finally every fixed local reflection-odd \(O\) has finite
+absolute covariance mass along its plane. A reversible
+layer calculation and a finite-volume order of limits
+give \(h_O\in L^2(\vartheta)\) with
+\[
+T_n(O):=\sum_z\mu(O\sigma_{(n,z)})
+       =\int t^{n-r}h_O(t)\,d\vartheta(t).
+\]
+Support up to one proves \(S_{n+k}/S_n\to1\) for each
+fixed shift. If \(s_*>0\), \(T_n(O)/S_n\to h_O(1)\)
+with the explicit PS34 modulus. In the atomless case
+PS35 states a remaining tail-\(L^2\) endpoint condition.
+These are complete-plane averaged responses. Arbitrary
+transverse macroscopic profiles and RB19's pointwise
+normal-height ratio still require another estimate.
+
+### F. Provenance and continuation boundary
+
+The Aizenman--Grimmett local assertion was checked in the
+[primary 1991 paper](https://www.statslab.cam.ac.uk/~grg1000/papers/jsp63-817.pdf),
+Section 4, page 834 before (4.6). Session 6's
+[critical-curve first-shift note](https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-curve-first-shift.md)
+supplied the source pointer; its softened-model conclusions
+are not used. The Fourier and spatial MMS inputs were
+checked in Aizenman--Duminil-Copin's
+[June 2020 author version](https://www.ihes.fr/~duminil/publi/20194dising.pdf),
+Propositions 4.2 and 4.7 and Corollary 4.8, with their
+subcritical and all-dimensional hypotheses retained.
+The paper's four-dimensional triviality theorem is not
+an input to the dimension-three conclusions.
+
+Session 10's nonlinear surface-gluing interface at the
+starting snapshot was consulted but is not needed for
+these proofs. QSC's original adoption of session 8 GWR11 remains
+pinned to 1b06ccbc400418ef9e568767ae95ea48c3e18d9f.
+The later [global growing odd projection](https://github.com/ACACIA0047/ising-model-cache/blob/fda7cbce9b472820753016f19dd642be9f3b9b9c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md),
+blob 2a0cd8a8d852e5859b06fc4aa0be5629fd021f31, was read
+through GOP7 and its bounded-record hypotheses. Its improved
+original-Ising endpoint estimate is explicitly adopted for
+F14.6/F14.6a and the finite-separation calibration. The new
+unquantified bare-trace divergence and plane atom equivalence
+do not depend on either concurrent rate.
+
+The same refresh's nonlinear-macroscopic-tilt and standardized
+block-response interfaces do not supply the rare-root-weighted
+reflected source-energy estimate in CR. Their ordinary physical
+covariance and bounded macroscopic derivative scopes are not
+silently promoted to the enhanced vector. No additional
+conclusion from those interfaces is adopted.
+No separate independent review or repetition of unchanged
+historical computations was performed.
+
+The next estimates are the signed calibrated exterior
+in F14.6/TR27, the limiting behavior of the bounded
+thermal ratio, root-conditioned source-energy control
+or a signed replacement for the fixed-amplitude
+antisymmetric remainder, and a determination of the
+actual plane atom or its atomless response density.
+The earlier rooted collision condition and pointwise
+normal-height descendant remain separate possible
+routes. All results refer to the original critical free
+nearest-neighbor hard-spin state.
+
 ## Thirteenth batch: collision equivalence, nonsummable contacts and reflected sources
+
+**Historical scope.** The axial-contact growth question left open in this section is resolved by F14.1--F14.2 above. F14.7--F14.8 improve the cubic-source budget, and F14.9--F14.10 identify the plane-atom criterion. The earlier proofs are retained with their original scopes; no fixed-amplitude source or signed exterior Ward conclusion has been added to them.
 
 ### A. Either actual distance-two collision condition suffices
 
@@ -2951,18 +3346,20 @@ The fixed-spin target and all its quantifiers are unchanged. In particular, a pr
 
 ## 11. Concrete continuation and remaining limits
 
-1. **Identify the signed thermal direction in the explicit even core.** Start from (TC3) and the now available coefficientwise bound (FC1), same-profile envelope (FC3), and finite perturbation comparison. Determine whether one common bounded coefficient makes $D_w+\kappa C_{E,w}$ obey the required small response, with all declared source derivatives and contacts. The positive $O(R^2)$ envelope alone cannot choose that coefficient. The designated degree-ten contact can now be subtracted with its response fully recorded; its extensive variance floor is microscopic and does not settle this signed direction. Fixed-local odd matching is paid, and (FC9) also handles precompact quasilocal families under the original law. The actual changed retained law in (FC10) remains a separate obligation. Do not rederive the quadratic noise, innovation, or already paid contact identities.
+1. **Estimate the signed thermal direction beyond the local collar.** TR20--TR27 now give the bounded coefficient \(\kappa_L=\Theta_L/S_L^{\rm nn}\), exact cancellation of the complete local collar, and the specified remaining exterior sum. Determine whether that sum has the needed signed limit, or whether the even-core formulation admits a common bounded coefficient with all declared source derivatives and contacts. Boundedness of \(\kappa_L\) is not its convergence; collar cancellation is not thermal matching or conservation. Keep the exact staggered trace profile unless PS2's susceptibility deficit or another paid estimate permits replacement. Do not rederive the quadratic noise, innovation, or already paid contact identities.
 
-2. **Decide the remaining scalar curvature criterion or pay its needed mixed response.** Formula (FC8) has removed the actual shear and orientation differences for fixed weights; the remaining unconditional question is $\chi_\square(R)=o(R)$. The target-power M0 premise with $\Delta>1/2$ would already pay this vanishing through (FC5), but that premise is not established for the full target. The unscaled relative-channel fusion response is still distinct. Section 3.2 now pays a uniform scalar-improvement response on expanding conformal annuli under that same target-power premise, with a separate whole-observable radius window. The raw signed stress still requires its own estimate. Smallness of the Wick term or a relative-channel-independent profile does not establish scalar irrelevance.
+2. **Decide the plane atom or a more specific scalar trace criterion.** PS2 proves \(s_*=0\iff\chi(R)=o(R^2)\iff B(R)=o(R)\). Zero atom pays all fixed local-even \(a^2\) fields through the existing covariance and Laplace envelopes, including the actual trace deficit and its stated mean-source consequences. Positive atom would rule out every target exponent \(\Delta>1/2\) through divergent bump second moments; neither alternative is decided. The weighted avoidance TC12, any one rooted zero-avoidance condition through RG1, and the narrower curvature criterion \(\chi_\square(R)=o(R)\) remain separate routes. Do not identify them with the atom criterion without another argument, or infer a positive anomalous exponent from a qualitative deficit.
 
-3. **Estimate the actual signed current response with its moving contact kept explicit.** CT35/CT38 keeps the compensated exterior sum \(\mathcal E_{a,L}-\Theta_LB_a\). QSC7--QSC11 now pays the explicit radius \(L=\lfloor\kappa(\log\log\log R)^{1/6}\rfloor\) and its finite source-separation contact calibration, adopting session 8 GWR11. CG27 now proves that the complete absolute tensor contact array is nonsummable; whether the axial scalar \(\Theta_L\) diverges remains open. Do not remove all contacts by an absolute summability assumption. For the enhanced vector, RB19's normal-height relative dipole limit would identify the one-spin descendant without an amplified rate; RB3 already pays the entire grazing slab. FS3 additionally controls one antisymmetric insertion with a complete reflection-even source, but the explicit cubic remainder FS24 is still the arbitrary-source obstacle. CB25 and CD20/CD32 retain their full-source scope. For the trace mean-source shortcut, estimate TC12's weighted avoidance or any one rooted collision condition: RG1 now makes axial, diagonal and nearest-neighbor zero avoidance individually equivalent. None is proved, and RG15 retains its occupied-path modulus for quantitative use. The fixed tensor hierarchy RH and normalized-noise formulas SN retain all conditional covariance and Boolean contacts; their errors cannot be amplified to raw tensor strength.
+3. **Control the enhanced reflected vector at a fixed source amplitude.** CR3--CR4 give \(O((\log R)^k)\) at every fixed odd order \(2k+1\), with complete reflection-even sources and their derivatives. CR22--CR23 pay only the shrinking window \(s_R=o((\log R)^{-1/2})\). A root-conditioned source-energy estimate or a signed cancellation is still required for FS24 at a fixed amplitude. RB19's pointwise normal-height ratio would identify the one-spin descendant; PS26--PS35 instead give a weaker complete-plane spectral formulation, with an unresolved endpoint condition in the atomless case. Arbitrary transverse profiles need their own bound. CB25 and CD20/CD32 retain their full-source scope.
 
-4. **Pay the remaining signed stress amplitude.** The original-source SF16 route asks for an actual selected-source stress quantity $\mathcal L_{a,R,K(a)}$ satisfying $\limsup_{a\to0}\mathcal L_{a,R,K(a)}\le C R^\kappa$, with $\kappa<2\Delta$, for every sufficiently large fixed radius. Preserve $\lim_{R\to\infty}\limsup_{a\to0}$, all source derivatives, the full recentered profile, and uniform-family quantifiers where required. This batch supplies no such bound.
+4. **Pay the remaining actual signed stress amplitude.** The bare trace response diverges by TR1/TR9, so fixed bounded block contacts and second-difference corrections cannot supply a finite response. The running thermal subtraction is an available concrete replacement, with its exterior and source terms retained. The original-source SF16 route still asks for an actual selected-source stress quantity satisfying its \(\kappa<2\Delta\) growth bound. Preserve the prescribed order of mesh and outer-radius limits, all source derivatives, the recentered profile, and uniform-family quantifiers. The fixed tensor hierarchy RH and normalized-noise formulas SN retain conditional covariance and Boolean contacts; their errors cannot be amplified to raw tensor strength.
 
-5. **Use a controlled operator space for virial exclusion.** A finite contraction certificate must be accompanied by coefficient/mixing control such as (S14)--(S16) and approximation in the same actual OS norm. Even bounded microscopic support does not preserve a blanket ratio; a full homogeneous limit can restore a conclusion only within a justified representation such as the bounded-degree theorem. Neither that representation nor coefficient control for every admissible Ising approximant has been proved. A CFT unitarity bound does not replace these inputs. The exponential interaction norm, connected-carrier even norm and conditional-noise separation control specified families; they do not approximate every admissible operator in the OS norm.
+5. **Keep the original scalar and source-law obligations explicit.** Fixed-local odd matching and precompact quasilocal matching under the original law are paid. The actual changed retained law remains a distinct obligation. The designated degree-ten contact and scalar-improvement annuli have their stated response and radius budgets, but no signed thermal fusion coefficient or full source-law uniqueness follows. A microscopic variance obstruction does not determine the number of continuum relevant scalars.
 
-6. **Keep improvement contacts and flux linked.** The actual-grid scalar improvement in (F5.4) retains the same linked-contact rule as (S9)--(S11). If it is used in a stress construction, preserve that complete identity. The translation residual is invariant under those exact staggered improvements. For a bulk trace with noncompact Laplacian, retain the complete compact-cutoff identity until the required limit is justified. Cancelling an exterior charge alone cannot establish conformal covariance.
+6. **Use a controlled operator space for virial exclusion.** A finite contraction certificate must come with coefficient/mixing control and approximation in the same actual OS norm. Even bounded microscopic support does not preserve a blanket ratio. The signed plane density in PS26 controls one reflection-odd response space; it does not approximate every admissible virial operator or establish a dimension bound. A CFT unitarity bound cannot replace the missing lattice representation and uniform approximation.
 
-The remaining limit is mathematical: the exact original model still lacks the signed stress/trace estimates and virial-sector control required for the joint target. The thirteenth batch unifies the microscopic collision hypotheses, proves a nonsummability obstruction to absolute tensor-contact removal, and extends the reflected vector bounds in both endpoint geometry and source order. The adopted concurrent local-current rate also makes the complete contact collar and its calibration quantitative. These results leave the relative reflected limit, actual collision probability, axial scalar contact growth, cubic antisymmetric-source response and compensated exterior Ward value unresolved. Every fixed tensor hierarchy still retains its finite conditional source representation with covariance and Boolean contacts. Earlier exact-critical exceptional sets and finite local/color obstructions keep their stated scopes. Fixed pure-power normalization, nonzero full-mesh convergence, all mixed moments, the complete OS requirements, non-Gaussianity and all-order conformal covariance remain separate obligations. Neither contact nonsummability nor the local Gaussian counterexample is a strict negative answer to the original proposition.
+7. **Keep improvement contacts and flux linked.** The actual-grid scalar improvement retains the complete linked-contact identity. The translation residual is invariant under exact staggered improvements. With a noncompact bulk profile, retain the compact-cutoff formula until its limit is justified. Cancelling an exterior charge alone cannot establish conformal covariance.
 
-On resumption, reread [ENTRY.md](../ENTRY.md) in full, then this status and the relevant working note. Check the current repository for new parallel-unit results before choosing the next estimate. Do not repeat the already completed finite-Hessian, local-score, or finite-Mobius derivations without a concrete new reason.
+The remaining limit is mathematical. This batch resolves axial contact divergence, identifies a bare magnetic-response obstruction and a bounded running thermal subtraction, improves the odd-source hierarchy to logarithmic budgets, and ties the plane endpoint atom exactly to susceptibility and bubble deficits. The atom sign, root collision probabilities, fixed-amplitude descendant, thermal-ratio limit and calibrated exterior Ward value remain unresolved. Fixed pure-power normalization, nonzero full-mesh convergence, every mixed moment, the full OS requirements, non-Gaussianity and all-order conformal covariance are still separate obligations. The bare-stress divergence is not a strict negative answer to the original spin-field proposition.
+
+On resumption, reread [ENTRY.md](../ENTRY.md) in full, then this status and the relevant working note. Check current parallel-unit results before choosing the next estimate. Do not repeat completed finite-Hessian, local-score, finite-Mobius or historical calculations without a concrete new reason.

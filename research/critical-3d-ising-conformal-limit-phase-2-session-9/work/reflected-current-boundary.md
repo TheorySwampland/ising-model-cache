@@ -6,6 +6,18 @@ The complete unit entry and problem were read. These are author-level
 exploratory derivations, not independently reviewed or formally
 certified results. No literature-priority claim is made.
 
+**Fourteenth-batch continuation.** [Plane spectral response](plane-spectral-response.md),
+PS2 and PS12--PS16b, identifies the previously unresolved atom:
+\(\vartheta(\{1\})=0\) is equivalent to \(\chi(R)=o(R^2)\)
+and to \(\sum_{|x|\le R}G(x)^2=o(R)\). The atom's sign remains
+unproved. Zero atom supplies the existing local-even field and
+trace-deficit consequences. PS24--PS35 gives a signed
+\(L^2(\vartheta)\) density for the complete plane response,
+fixed-height-shift stability of the row masses, and convergence
+of the averaged dipole ratio when the atom is positive. The
+atomless averaged response needs its stated spectral endpoint
+condition. The pointwise normal-height ratio RB19 remains open.
+
 ## 1. Advance and scope
 
 The positive dipole kernel in [DP] has finite, uniformly bounded

@@ -243,3 +243,231 @@ not a claim that a public theorem already states QSC8 or QSC9.
 [CG]: current-contact-growth.md
 [GWR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
 [UQR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
+
+## Fourteenth-batch continuation: an unbounded contact at the paid radius
+
+The statement in Section 5 that axial growth is unresolved is
+superseded by [AC1--AC14b](axial-contact-response.md). Its
+two-sided comparison for all fixed nonzero pair contact densities
+proves **`Theta_L->infinity`**. Consequently both `Theta_(L(R))`
+and its QSC10 finite-separation calibration diverge at the explicit
+QSC7 radius, while QSC8/QSC11 still pay their absolute errors.
+This does not supply an effective rate of divergence in `R`.
+
+[TR1/TR9](trace-contact-renormalization.md) prove negative-infinite
+bare trace magnetic responses for the specified nonnegative
+compact source and trace profile at exact variance normalization.
+Those divergences already follow by taking fixed-collar limits;
+the present quantitative adoption additionally gives TR7's
+explicit growing-collar bound.
+
+TR20--TR27 apply the same bounded-odd and overlap budgets to
+nearest-neighbor energy and construct the bounded running
+coefficient `kappa_L=Theta_L/S_L^nn`. Its leading thermal collar
+cancels the axial scalar collar with error `O(exp(-c sqrt(T_R)))`
+at the historical QSC7 radius. The new adoption below improves
+both that radius and its error.
+TR24--TR25 also pay the finite-separation coefficient calibration,
+provided the identical coefficient is retained in the observable
+and its exterior sum. No amplified error is discarded. Collar
+cancellation does not estimate that signed exterior Ward term,
+and no limit of `kappa_L` is established. The source pins and
+conditional scope of QSC2 remain unchanged.
+
+## New fourteenth-batch quantitative adoption: a larger complete collar
+
+This continuation adopts session 8's [global growing odd projection][GOP]
+at `main@fda7cbce9b472820753016f19dd642be9f3b9b9c`, blob
+`2a0cd8a8d852e5859b06fc4aa0be5629fd021f31`. Sections 1--4,
+including the original-Ising endpoint and GOP7, were read directly.
+This is a new repository-author input, not an independent review
+of its proof or a claim of a previously published theorem.
+QSC1--QSC11 remain valid historical estimates with their original
+source pin. The improvement here uses the distinct GOP7 estimate.
+
+### Individual bounded odd records
+
+Fix an accuracy exponent `0<gamma<1/2`, independently of the mesh.
+At the source's parameter `g=infinity`, the spin law is exactly
+the prescribed critical nearest-neighbor Ising law. For bounded
+odd records `O,P` supported on `B_ell`, with fixed sup-norm bound,
+GOP7 gives
+
+\[
+\sup_{|x|_\infty\ge N}
+\left|\frac{\mu[O\,\tau_xP]}{G(x)}
+                         -\lambda_O\lambda_P\right|
+ \le C\exp(C_\gamma D_\ell-\gamma T_N),
+\qquad
+\ell+2\le c(\log N)^{1/4}.
+\tag{QSC12}
+\]
+
+The corresponding one-insertion/spin estimate has the same form.
+The source coefficient agrees with the inherited `lambda` by the
+uniqueness of the fixed-record far-spin ratio. The old condition
+`D_ell^2<=c_0 T_N` is not required by QSC12. A small linear budget
+`D_ell<=c_gamma T_N` suffices to make this new error small.
+
+Apply QSC12 separately to the residuals QSC3. Their supports are
+`B_(L+2)`, their norms are at most four, and their coefficients
+vanish. The maximum in CT18 therefore satisfies
+
+\[
+\boxed{\quad
+\varepsilon_L(N)
+ \le C\exp(C_\gamma D_{L+2}-\gamma T_N),
+\qquad L+4\le c(\log N)^{1/4}.
+\quad}
+\tag{QSC13}
+\]
+
+Uniformity over individual bounded records pays this maximum.
+The collar sum still costs `O((L+1)^3)` below. GOP8's common
+influence-envelope condition concerns whole fields and is not
+needed for this application to individual CT residuals.
+
+### Full error, including the collar sum and overlap
+
+Keep M0 and `N=floor(R^(1/4))` exactly as in QSC5. At large `R`,
+`T_N=T_R+o(1)` and `D_(L+2)<=C(L+3)^3`. The square root in CT22
+only changes the fixed positive constants in the exponential.
+Inserting QSC13 in the complete CT30 budget gives
+
+\[
+\boxed{\begin{split}
+\delta_a(L)\le C\big[&
+(L+1)^3\exp\{C(L+3)^3-cT_R\}
+ +(L+1)^3R^{-7/24}\\
+&+(L+3)^4(R^{-2}+R^{-4/3})\big].
+\end{split}}
+\tag{QSC14}
+\]
+
+The near-pair power is still
+`N^(3/2)/sqrt(chi(R))<=C R^(-7/24)`. The last two powers pay
+the symmetric profile error and complete two-source overlap.
+All constants may depend on the chosen accuracy exponent and the
+fixed test families, but not on `L,R` in the displayed geometric
+range. No collar-cardinality or matching-amplitude factor is dropped.
+
+Choose a sufficiently small fixed `epsilon>0` and put
+
+\[
+\boxed{\quad
+L_R=\lfloor\epsilon T_R^{1/3}\rfloor,
+\qquad
+\delta_a(L_R)\le Ce^{-cT_R},
+\qquad T_R=\log\log\log R.
+\quad}
+\tag{QSC15}
+\]
+
+Indeed, the volume contribution `C(L_R+3)^3` is at most a small
+fixed fraction of the negative exponent in QSC14 for large `R`.
+The factor `(L_R+1)^3=O(T_R)` is absorbed by decreasing that
+exponent. The powers of `R` are smaller still. The geometric
+condition in QSC13 holds automatically at this radius.
+
+Consequently the actual-grid complete collar and exterior identities
+now hold in the stronger form
+
+\[
+\begin{split}
+\mathcal C^{\rm col}_{a,L_R}(h;f,g)
+ &=-\Theta_{L_R}B_a(h;f,g)+O(e^{-cT_R}),\\
+\operatorname{Cov}(\mathcal T_a^0(h),\Phi_a(f)\Phi_a(g))
+ &=\mathcal E_{a,L_R}(h;f,g)
+       -\Theta_{L_R}B_a(h;f,g)+O(e^{-cT_R}).
+\end{split}
+\tag{QSC16}
+\]
+
+The same substitution improves CT38's error to
+`O(exp(-c T_R)+a^2)`. AC1 gives `Theta_(L_R)->infinity`, while
+the available upper bound is now `Theta_(L_R)<=C T_R^(2/3)`.
+There is no effective lower growth rate in `R` here. Its finite-mesh
+magnetic factor must still be retained.
+
+### Absolute axial and nearest-neighbor calibration
+
+Use `y_R=ceil(R^(1/4))e_1`, QSC10's axial calibration, and the
+nearest-neighbor calibration from TR24:
+
+\[
+\widehat S^{\rm nn}_{L,y}
+ =\sum_{z\in K_{e_1}(L)}
+   \frac{\operatorname{Cov}(\sigma_0\sigma_{e_1},
+                              \sigma_z\sigma_y)}{G(y)},
+\qquad
+S_L^{\rm nn}=\sum_{z\in K_{e_1}(L)}c_{e_1}(z).
+\tag{QSC17}
+\]
+
+For either pair shape, the one-insertion record
+`sigma_0 sigma_d sigma_z-G(d)sigma_z` has norm at most two
+and support in `B_(L+2)`. Sum the one-insertion form of GOP7
+over the actual collar. Before selecting the radius, its error
+is at most `C(L+1)^3 exp(C(L+3)^3-cT_R)`. Thus
+
+\[
+\boxed{\quad
+|\widehat\Theta_{L_R,y_R}-\Theta_{L_R}|
+ +|\widehat S^{\rm nn}_{L_R,y_R}-S^{\rm nn}_{L_R}|
+ \le Ce^{-cT_R}.
+\quad}
+\tag{QSC18}
+\]
+
+These are absolute errors for infinite-volume, finite-source-
+separation experiments, not finite simulation-volume errors.
+Both contact masses diverge by AC1. TR2 bounds
+`kappa_L=Theta_L/S_L^nn` above and below, so the denominator
+in `kappahat_(L,y)=Thetahat_(L,y)/Shat_(L,y)^nn` is positive
+and comparable to `S_L^nn` at large `R`. In particular,
+
+\[
+\boxed{\quad
+|\widehat\kappa_{L_R,y_R}-\kappa_{L_R}|S_{L_R}^{\rm nn}
+ \le Ce^{-cT_R},
+\qquad
+0<c\le\widehat\kappa_{L_R,y_R}\le C.
+\quad}
+\tag{QSC19}
+\]
+
+To see the weighted error, write the numerator difference as
+`(Thetahat-Theta)-kappa(Shat-S)` and multiply by `S/Shat`.
+That ratio is bounded and QSC18 pays both differences. No rate
+for `S_L^nn` or limit of `kappa_L` is needed.
+
+The nearest-neighbor collar in TR20 has the same residual, support,
+profile and overlap budgets as QSC14. Therefore, for either
+`k=kappa_(L_R)` or `k=kappahat_(L_R,y_R)`,
+
+\[
+\boxed{\begin{split}
+&\operatorname{Cov}\bigl(
+ \mathcal T_a^0(h)+k\mathcal H_a(\operatorname{tr}h),
+                            \Phi_a(f)\Phi_a(g)\bigr)\\
+&\qquad=\mathcal E_{a,L_R}(h;f,g)
+       +k\mathcal E^{\rm H}_{a,L_R}
+                       (\operatorname{tr}h;f,g)+O(e^{-cT_R}).
+\end{split}}
+\tag{QSC20}
+\]
+
+The identical coefficient is retained in the observable and the
+exterior. For the calibrated coefficient its remaining collar is
+`(kappahat S_L^nn-Theta_L) B_a`, paid by QSC19 and M0.
+This does not assert that changing the coefficient in a complete
+raw response has small error after multiplication by the thermal
+response envelope. For a vector residual the thermal profile stays
+the exact `tr S_a(v)`, as in TR26--TR27.
+
+The new rate is `exp(-c T_R)=(log log R)^(-c)`. It does not
+survive an additional factor `R` or `R^2`. No full-source theorem,
+derivative-enhanced vector estimate, global avoidance limit, or
+signed exterior Ward cancellation is obtained from this adoption.
+
+[GOP]: https://github.com/ACACIA0047/ising-model-cache/blob/fda7cbce9b472820753016f19dd642be9f3b9b9c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md

@@ -25,6 +25,19 @@ field consequences below. The weighted trace condition remains a
 separate, potentially weaker sufficient target, and no rooted
 collision probability has been proved zero.
 
+**Fourteenth-batch continuation.** [Plane spectral response](plane-spectral-response.md),
+PS2 and PS16a--PS16b, provides a separate sufficient route:
+zero plane spectral atom is equivalent to \(\chi(R)=o(R^2)\)
+and to \(\sum_{|x|\le R}G(x)^2=o(R)\). The coefficientwise
+thermal envelope then gives the trace deficit and all fixed
+centered local-even \(a^2\)-field conclusions, including the
+previously stated moment and source comparisons. M0 is needed
+when magnetic sources are included. The atom is not proved zero,
+and no equivalence with the rooted collision conditions or a
+converse from the trace deficit is asserted. PS26--PS35 also
+records the distinct averaged spectral dipole response; the
+pointwise normal-height ratio remains open.
+
 ## 1. Outcome and inputs
 
 The actual axial trace in [JW](joint-retained-stress-source.md), JW25,
