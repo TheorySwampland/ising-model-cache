@@ -1,9 +1,10 @@
-# Session 10: nonlinear cube contraction, cubic capture and shared returns
+# Session 10: pinned damping, distributed corrections and capture depth
 
-Updated: 2026-10-29 (UTC).
-Current continuation read baseline: `1b06ccbc400418ef9e568767ae95ea48c3e18d9f`.
-Bounded publication synchronization: `c88650fd2aad76ea2ca740c555a978aa8f3e623d`.
-Previous continuation commit: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
+Updated: 2026-10-29 (America/Los_Angeles).
+Current continuation read baseline: `72fac8dfd3ce22046613bbb7708529c565556f4f`.
+Bounded publication synchronization: `b488475ddcf8af3bd41010a646d909d8e4ab5515`.
+Previous continuation commit: [72fac8df](https://github.com/ACACIA0047/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
+Surface-spectrum and residual batch: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
 Boundary/return transfer batch: [d2d5525](https://github.com/ACACIA0047/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
 First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/ACACIA0047/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
@@ -41,7 +42,199 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: nonlinear finite propagation with three executed gains
+## Latest results: explicit damping, scale requirements and sequential returns
+
+The complete `ENTRY.md` was reread. This continuation pays an explicit
+part of the pinned-covariance remainder, proves that the basic
+fixed-child precision approximation needs spatially distributed
+corrections, establishes a quantitative nonlinear capture-depth
+requirement, and removes a particular normalization loss by restarting
+return certificates in their actual updated laws. Four new exact
+computation suites passed. The original conformal-limit proposition
+and all-scale Binder floor remain open; no independent review of
+unchanged inherited inputs is claimed.
+
+### The pinned remainder has a certified positive matrix gap
+
+[pinned-damping-transfer.md](../work/pinned-damping-transfer.md),
+PD1--PD29, executes the remainder identified in NG. For the original
+free eight-spin cube with one edge uv deleted, with Pi projecting
+onto the six other sites, it proves throughout
+`2043/10000<=tanh(beta)<=1/4` that
+\[
+ R^{uv}\succeq\frac1{500}\Pi,
+ \qquad C^{+-}-C^{++}\succeq\frac1{250}\Pi.
+\]
+The finite matrix proof uses nine strictly positive Bernstein
+polynomials, of maximum degree 64. It does not infer this gap merely
+from the inherited PSD sign. Restoring the original deleted bond
+gives the quantitative improvement
+\[
+ G_{\rm cube}\preceq H_{\rm edge}^{-1}-\frac1{3000}\Pi,
+ \qquad
+ G_{\rm cube}^{-1}\succeq
+ H_{\rm edge}+\frac1{3000}H_{\rm edge}\Pi H_{\rm edge},
+\]
+where H_edge is the exact-initial-correlation precision from NG15.
+Thus the actual pinned remainder is now spent beyond the previously
+retained endpoint-correlation contribution.
+
+Two exact separator mechanisms extend the finite payment. Arbitrary
+zero-field pieces attached through single articulation vertices give
+`R_full=T R_core T^T` and localize the precision damping exactly:
+`P_full R_full P_full=E_core P_core R_core P_core E_core^T`.
+Pieces meeting only at the pinned pair give block-diagonal pinned
+covariance and transfer a core gap with the common factor
+`1-g_full^2`. Original cubic finite energy supplies a positive
+ambient-size-independent factor in that specified geometry.
+
+An original nine-spin pendant example has the exact null mode
+`sigma_z-t sigma_x` for the remainder. It disproves naïve
+transplantation of a core diagonal remainder floor to an arbitrary
+larger graph. A usable growing-cube argument must establish the
+separator structure or certify the actual mixed columns; deleting
+unwanted ambient edges does not provide that lower comparison.
+
+### A fixed number of modes cannot repair the basic fixed-child matrix
+
+[critical-mode-gluing.md](../work/critical-mode-gluing.md),
+CM1--CM32, studies the basic NG16 precision H built from exact free
+two-cube children in a physical side-2N box. The saved PG data imply
+a strictly negative coarse mass. Explicit compact integer packets
+then construct at least `floor(N/21)^3` negative directions, each
+with Rayleigh value below `-21/22100`, uniformly on the current
+coupling enclosure. For the true precision P and W=P-H,
+\[
+ W\succeq0,\qquad
+ \operatorname{rank}W\ge\lfloor N/21\rfloor^3,\qquad
+ \operatorname{tr}W>
+     \frac{21}{22100}\lfloor N/21\rfloor^3.
+\]
+These are instabilities of the stated lower approximation, not
+negative directions of the physical precision. W includes both
+improved edge correlations and the pinned remainder; the result is
+not a separate lower bound on Omega. The loop-improved PG matrix
+and an induction using larger children remain outside this no-go.
+
+The note also supplies a safe matrix interface for retaining selected
+modes. For an H-invariant split with hard precision gap eta, actual
+same-law bounds `U^T W U>=Delta` and `V^T W V<=M I` imply
+\[
+ S\succeq H_U+\frac{\eta}{\eta+M}\Delta
+\]
+for the soft Schur complement. Finite energy gives `M<12.341` in
+the stated geometry. A full-matrix version pays the cross block and
+retains the boundary overlap of the selected modes; the hard part
+already contributes `O(1/L)` to the normalized surface norm. The
+required growing-scale lower matrix Delta and boundary overlap
+estimate remain unproved.
+
+### Nonlinear Krylov capture needs increasing depth
+
+[multiscale-capture-certificate.md](../work/multiscale-capture-certificate.md),
+MC1--MC26, goes beyond LR's linear-residual obstruction and NF's
+fixed-time flow bound. For the original equal-spin side-L source,
+any finite update domain containing it, and arbitrary deterministic
+real coefficients in
+`F=sum_(j=1)^r alpha_j A_Lambda^j S_L`, it proves
+\[
+ L\ge32r^2
+ \quad\Longrightarrow\quad
+ \sup_{\Lambda,\alpha} E(2S_LF-F^2)
+       \le2^{1600r^3}|B_L|.
+\]
+The coefficients may depend arbitrarily on L; no spectral
+supremum bound or coefficient restriction is imposed. With
+`chi_L=E S_L^2/|B_L|`, a captured fraction theta therefore requires
+`r^3>=log_2(theta chi_L)/1600`. Every fixed r, and even
+`r=o((log chi_L)^(1/3))`, captures a vanishing critical variance
+fraction, uniformly over arbitrarily large collars.
+
+The new mechanism is a strictly positive fifth-degree heat-bath
+coefficient and noncancelling comb monomials of degrees `4j+1`.
+They form a uniformly controlled triangular coefficient matrix;
+finite energy on separated combs gives a nonlinear Gram lower bound,
+while finite propagation keeps the source overlaps proportional to
+volume. All required buffers lie inside the source cube, so no
+extra collar-width assumption is hidden in the result.
+
+The new finite record checks the exact coefficient identity and
+complete highest-degree channels through j=3; the analytic argument
+supplies arbitrary r. This result concerns scalar Krylov powers of
+the unit-rate single-site generator, not all nonlinear residual
+bases, growing block generators, or the true conditional variance.
+NF's successful finite cubic trial remains unaffected. A useful
+growing-source implementation must increase depth, change the block
+updates, or use a different quantitatively controlled basis.
+
+### Restarting in the actual laws avoids the initial-law return ceiling
+
+[sequential-return-certificates.md](../work/sequential-return-certificates.md),
+SR1--SR26, applies the inherited exact binary response identity to
+all valid CP/TT/FT reduced return matrices, including large aggregate
+virtual bonds. For any ordering of the selected pairs, with each
+response evaluated immediately before its own update,
+\[
+ S_L=\sum_j\alpha_j\ell_j\le I_{\rm red}(L)\le I_C,
+ \qquad
+ 0\le I_{\rm red}(L)-S_L
+       \le6\tau_*M_H^2v_H\le6M_H^2v_H.
+\]
+The gap is uniformly `o(B_R)` for the original normalized diffuse
+source, independently of the number of returns, their order and
+their finite induced strengths. The current component is sampled
+only once; the actual free complement and source are unchanged.
+The statement does not allow updated responses to be replaced by
+initial-law responses.
+
+A connected component in an original homogeneous `2 x 766 x 2`
+free prism admits 256 selected three-bond returns whose endpoint
+pairs are already adjacent in the complement. The new physical
+lower graph gives a sequential certificate exceeding `4/3` of
+the ceiling for every one-initial-law determinant certificate on
+those same pairs, including all simultaneous weakenings. It also
+captures more than 99 percent of the exact reduced gain throughout
+the coupling enclosure. The original 3,064-spin prism is not
+enumerated; the proof uses its verified geometry and exact pair
+response algebra. No useful probability for the component under
+the original current law is supplied.
+
+Restarting the CP determinant certificate along a finite mesh is
+also complete at fixed graph: the error is at most
+`61 W^4 A^2 |mesh|` when `A |mesh|<=1/4`, where W is the total
+source weight and A the total added pair coupling. Its growing cost
+is explicit. The original-current first-response lower amplitude
+is still missing, so this removes a specific normalization loss
+without establishing a Binder floor.
+
+### New records and next research targets
+
+Four new exact suites passed:
+
+- [Pinned damping](../work/pinned-damping-certificate.json):
+  the open-cube matrix gap, interval polynomials and pendant null mode.
+- [Critical modes](../work/critical-mode-certificate.json):
+  saved-data mass gap, integer packets, correction budget and finite
+  matrix examples; no old partition sum is rerun.
+- [Capture depth](../work/multiscale-capture-certificate.json):
+  exact local polynomial coefficients and growing comb channels.
+- [Sequential returns](../work/sequential-return-certificate.json):
+  connected prism geometry, full-interval dominance and exact
+  current-law refinements; no large spin partition sum is evaluated.
+
+All scripts run through `uv` with the standard library. The finite
+checks and author derivations retain their distinct scopes. Other
+units were read-only and no unchanged checker was rerun.
+
+The next useful work is to construct a distributed same-law precision
+correction with controlled boundary overlap, transfer the pinned
+gap beyond exact separators, build a capture hierarchy with its
+increasing depth or block size paid, and certify updated return
+responses under the original component law. The finite contraction
+and coupling enclosure from the preceding batch remain unchanged.
+The full exact conformal-limit proposition is still open.
+
+## Previous results: nonlinear finite propagation with three executed gains
 
 The complete `ENTRY.md` was reread. This continuation retains
 nonlinear information that the preceding batch identified as missing:

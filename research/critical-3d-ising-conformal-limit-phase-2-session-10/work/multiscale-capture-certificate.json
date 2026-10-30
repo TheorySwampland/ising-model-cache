@@ -1,0 +1,254 @@
+{
+  "status": "PASS",
+  "baseline": "72fac8dfd3ce22046613bbb7708529c565556f4f",
+  "scope": "New finite algebra/geometry record; the Gram and large-scale assertions are author derivations in the companion note.",
+  "coupling_interval": [
+    "1/5",
+    "1/4"
+  ],
+  "heat_bath_identity": {
+    "common_numerator_in_u": [
+      0,
+      0,
+      256,
+      256,
+      0,
+      0
+    ],
+    "a5": "16*t^5/[(1+6*t^2+t^4)*(1+15*t^2+15*t^4+t^6)]",
+    "uniform_exact_a5_lower": "16777216/9020253125",
+    "simple_a5_lower": "1/1000",
+    "uniform_finite_energy_lower": "729/16354",
+    "simple_finite_energy_lower": "1/25"
+  },
+  "new_top_degree_channels": [
+    {
+      "generator_degree": 1,
+      "spin_polynomial_degree": 5,
+      "number_of_distinct_top_monomials_from_one_spin": 6,
+      "sum_of_positive_update_counts": 6,
+      "comb_sites": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "bulk_translated_comb_coefficient": "1 * (-a5)^1",
+      "positive_integer_coefficient": 1
+    },
+    {
+      "generator_degree": 2,
+      "spin_polynomial_degree": 9,
+      "number_of_distinct_top_monomials_from_one_spin": 180,
+      "sum_of_positive_update_counts": 180,
+      "comb_sites": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "bulk_translated_comb_coefficient": "1 * (-a5)^2",
+      "positive_integer_coefficient": 1
+    },
+    {
+      "generator_degree": 3,
+      "spin_polynomial_degree": 13,
+      "number_of_distinct_top_monomials_from_one_spin": 2280,
+      "sum_of_positive_update_counts": 2556,
+      "comb_sites": [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          -1,
+          0
+        ],
+        [
+          2,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "bulk_translated_comb_coefficient": "1 * (-a5)^3",
+      "positive_integer_coefficient": 1
+    }
+  ],
+  "explicit_small_degree_constants": [
+    {
+      "degree": 1,
+      "minimum_source_side": 32,
+      "cell_spacing": 16,
+      "buffer_site_bound": 294,
+      "operator_sup_bound": "16",
+      "triangular_entry_bound": "1600",
+      "source_overlap_bound_per_site": "432",
+      "triangular_inverse_bound": "1000",
+      "explicit_capture_constant_bit_length": 1419,
+      "uniform_power_of_two_exponent": 1600
+    },
+    {
+      "degree": 2,
+      "minimum_source_side": 128,
+      "cell_spacing": 24,
+      "buffer_site_bound": 2352,
+      "operator_sup_bound": "16384",
+      "triangular_entry_bound": "13107200",
+      "source_overlap_bound_per_site": "3538944",
+      "triangular_inverse_bound": "52428800000000000000",
+      "explicit_capture_constant_bit_length": 11118,
+      "uniform_power_of_two_exponent": 12800
+    },
+    {
+      "degree": 3,
+      "minimum_source_side": 288,
+      "cell_spacing": 32,
+      "buffer_site_bound": 7938,
+      "operator_sup_bound": "80621568",
+      "triangular_entry_bound": "217678233600",
+      "source_overlap_bound_per_site": "58773123072",
+      "triangular_inverse_bound": "1279362961346836561920000000000000000000000000000000",
+      "explicit_capture_constant_bit_length": 37298,
+      "uniform_power_of_two_exponent": 43200
+    },
+    {
+      "degree": 4,
+      "minimum_source_side": 512,
+      "cell_spacing": 40,
+      "buffer_site_bound": 18816,
+      "operator_sup_bound": "1099511627776",
+      "triangular_entry_bound": "7036874417766400",
+      "source_overlap_bound_per_site": "1899956092796928",
+      "triangular_inverse_bound": "89202980794122492566142873090593446023921664000000000000000000000000000000000000000000000000000000",
+      "explicit_capture_constant_bit_length": 88158,
+      "uniform_power_of_two_exponent": 102400
+    }
+  ],
+  "analytic_result": {
+    "source": "S_L=sum_{x in {1,...,L}^3} sigma_x",
+    "update_domain": "any finite Lambda containing the source cube",
+    "trial": "F=sum_{j=1}^r alpha_j A_Lambda^j S_L, arbitrary deterministic real coefficients",
+    "source_side_requirement": "L >= 32*r^2",
+    "capture_ceiling": "sup_alpha E(2*S_L*F-F^2) <= 2^(1600*r^3) * L^3",
+    "critical_consequence": "fixed r, or r=o((log chi_L)^(1/3)), captures a vanishing source-variance fraction"
+  },
+  "limitations": [
+    "The theorem is for scalar Krylov polynomials of the original unit-rate single-site generator, not every local nonlinear residual basis.",
+    "It does not bound the true conditional variance or exclude growing-degree, growing-block, or non-Krylov capture trials.",
+    "No unchanged previous checker or finite Ising partition sum is rerun."
+  ]
+}

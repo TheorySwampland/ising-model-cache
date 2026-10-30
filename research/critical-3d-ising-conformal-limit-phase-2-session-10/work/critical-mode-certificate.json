@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "baseline": "72fac8dfd3ce22046613bbb7708529c565556f4f",
+  "input": {
+    "path": "precision-gluing-certificate.json",
+    "sha256": "08442a2d3bf04e20b7958eb248bc99bdfef3b4e3ef50552db3259fa4eaae9ef4",
+    "note": "Saved eight-spin data only; no earlier checker or spin sum rerun.",
+    "t0": "2043/10000",
+    "full_face_lambda": "6082948697885028316530584259386079819/1011643326553391915896815939064090000",
+    "physical_child_norm": "2027649565961676105510194753128693273/1011643326553391915896815939064090000"
+  },
+  "uniform_basic_precision_mass": {
+    "negative_mass_at_t0": "20280960566022918502584844953659819/2027649565961676105510194753128693273",
+    "negative_mass_decimal": 0.010002202010880534,
+    "uniform_negative_mass_lower": "1/100",
+    "interval": [
+      "2043/10000",
+      "1/4"
+    ],
+    "scope": "Basic repeated-mark NG16 precision built from two-cube children, not the loop-improved PG matrix."
+  },
+  "packet": {
+    "coarse_support_side": 20,
+    "coarse_packing_period": 21,
+    "one_dimensional_integer_profile": [
+      20,
+      38,
+      54,
+      68,
+      80,
+      90,
+      98,
+      104,
+      108,
+      110,
+      110,
+      108,
+      104,
+      98,
+      90,
+      80,
+      68,
+      54,
+      38,
+      20
+    ],
+    "one_dimensional_squared_norm": 136136,
+    "one_dimensional_dirichlet_energy": 3080,
+    "physical_packet_squared_norm": 20184079335067648,
+    "cut_offdiagonal_coefficient_upper": "4/15",
+    "dispersion_upper": "2/221",
+    "strict_negative_rayleigh_margin": "21/22100",
+    "rank_lower_for_physical_side_2N": "floor(N/21)^3",
+    "asymptotic_rank_density_per_physical_site": "1/74088",
+    "asymptotic_trace_lower_per_physical_site": "1/77968800",
+    "example_N": 42,
+    "example_physical_side": 84,
+    "example_disjoint_negative_packets": 8,
+    "example_trace_correction_lower": "42/5525"
+  },
+  "finite_energy_upper_budget": {
+    "one_spin_conditional_probability_floor": "729/16354",
+    "full_covariance_loewner_floor": "11390625/133726658",
+    "full_precision_loewner_upper": "133726658/11390625",
+    "positive_correction_loewner_upper": "140561033/11390625",
+    "positive_correction_upper_decimal": 12.340063253772291
+  },
+  "abstract_cross_block_examples": {
+    "qualification": "Linear-algebra examples, not Ising covariance data.",
+    "H": [
+      [
+        "-1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "unsafe_W": [
+      [
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "2"
+      ]
+    ],
+    "unsafe_soft_block_after_correction": "1",
+    "unsafe_full_determinant": "-1",
+    "safe_W": [
+      [
+        "6",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    "eta": "1",
+    "theta": "1/2",
+    "hard_correction_upper": "1",
+    "soft_correction_lower": "6",
+    "certified_precision_diagonal_lower": [
+      "1",
+      "1/2"
+    ],
+    "remainder_determinant": "5"
+  },
+  "limitations": [
+    "The missing correction W includes both better edge correlations and the pinned covariance remainder; the rank lower bound is not a separate lower bound on Omega.",
+    "No upper bound on the number of unstable modes for larger exact child blocks is proved.",
+    "The safe-deflation interface requires a same-law correction lower bound on its whole retained subspace; no growing-scale such bound is supplied."
+  ]
+}
