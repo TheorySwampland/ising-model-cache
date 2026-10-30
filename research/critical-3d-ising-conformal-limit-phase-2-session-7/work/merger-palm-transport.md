@@ -1,5 +1,7 @@
 # The merger law as a density on static source-biased clusters
 
+**Seventeenth-batch continuation.** [TMM](thermal-merger-moments.md) supplies an unconditional finite-Ising Gaussian thermal-merger source bound for every positive pair direction and every representing positive flow. The head density itself remains uncontrolled; the new source argument removes its moment hypothesis from endpoint decorated-source transport, while retaining the predecessor information budget and the amplified response conditions.
+
 **Sixteenth-batch continuation.** [TMT](two-sided-merger-transport.md) adds the exact mass-weighted predecessor density, which pays the two component errors under a tail information budget. A head density moment separately transfers ordinary Gaussian envelopes to the two-uniform-color response source, allowing conditional entire-source transport of marks on both clusters. Actual density budgets, velocity decorrelation and thermal amplification remain unpaid.
 
 Date: 2026-10-30 UTC. Fifteenth exploration batch.

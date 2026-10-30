@@ -1,5 +1,7 @@
 # Removing the complete source drift from critical response
 
+**Seventeenth-batch continuation.** [TEC](thermal-entire-calibration.md) uses [TMM](thermal-merger-moments.md)'s paid Ising thermal source envelope to extend variance-level coefficient stability to complete complex sources and bound the analytic remainder after a growing finite moment list. Its localized pair-direction scope does not remove the complete exterior-score response or identify a physical-quartic derivative with the positive-softness sign geometry.
+
 **Fifteenth-batch continuation.** [BRB](block-response-reduction.md), BRB19–BRB23, replaces the complete actual critical score in this ordered normalized integral by its exterior conditional expectations on growing blocks, with a paid error and the residual variance subtraction retained. BRB34 isolates the remaining exterior-response estimate; local conditional-tail decay alone does not control its extensive critical sum.
 
 **Fourteenth-batch continuation.** [MRL](merger-response-localization.md) permits subtracting complete local even heatbath scores \(H_\tau K_\tau\) from this ordered normalized response integral with a vanishing, explicitly bounded cost. The actual path and the residual's thermal and variance-normalization terms remain unchanged; the exact first-hardening energy corrector leaves a retained four/six-neighbor Walsh-star and boundary response, whose decay is still unpaid.

@@ -1,5 +1,7 @@
 # Positive opening flows for the complete geometric response
 
+**Seventeenth-batch continuation.** [TMM](thermal-merger-moments.md) proves an actual Gaussian envelope for the Ising thermal-merger source, all head-mass moments and bounded adaptive decorations, without a head-density hypothesis. [TEC](thermal-entire-calibration.md) pays complete-source coefficient stability and a quantified growing-moment certificate for localized Ising pair responses. Predecessor information, velocity decorrelation, amplification and the critical-path mismatch remain.
+
 **Sixteenth-batch continuation.** [TMT](two-sided-merger-transport.md) supplies separate exact head and mass-weighted predecessor densities against the static squared-mass law. Tail entropy controls both component environments; a fixed-order head density bound pays the auxiliary response-source Gaussian factor and the calibrated fourth-order entire-source bound. The actual critical estimates, velocity concentration and calibration mismatch remain separate.
 
 **Fifteenth-batch continuation.** [MPT](merger-palm-transport.md) identifies the merger law's exact head-cluster density against the static squared-mass law and gives finite convex entropy/density-moment certificates. A paid information budget transfers whole empirical environments and pays deletion of the selected edge; the two-component mass geometry, thermal amplification and actual density budget remain separate obligations.

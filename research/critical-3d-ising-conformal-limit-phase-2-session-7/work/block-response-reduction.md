@@ -1,5 +1,7 @@
 # Block resampling reduces the complete response to exterior scores
 
+**Seventeenth-batch continuation.** [EBR](even-boundary-response.md) uses finite ferromagnetic comparison and actual free-exterior averaging to square the local even boundary mean, and derives information and normalized-source bounds for each retained score. These estimates do not supply a volume-independent bound on the full exterior-score sum or extend automatically to signed higher interactions.
+
 Date: 2026-10-29, America/Los_Angeles. Fifteenth exploration batch.
 Starting main: 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
 The complete [ENTRY.md](../ENTRY.md) was reread.

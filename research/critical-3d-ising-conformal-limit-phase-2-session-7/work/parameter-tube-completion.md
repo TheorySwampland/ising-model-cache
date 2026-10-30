@@ -1,5 +1,7 @@
 # Parameter tubes and spatially nonuniform completion hardening
 
+**Seventeenth-batch continuation.** [RLT](radial-locality-transport.md) pays localized oscillations of the full bounded-field radial action and keeps unbounded physical exterior amplitudes in a separate surface-cost insertion. The resulting complete-density and source-sensitive comparisons replace the radial volume cost by a covariance quadratic bulk cost plus a surface hardness sum; homogeneous fixed-local buffers may grow like \(g^\theta\), \(\theta<1/2\), and the full-field cutoff becomes \(g\gtrsim L_n^2\min(\sqrt{L_n},n)/\eta_n\). The original Ising boundary modulus and the stated all-state scope remain explicit.
+
 Date: 2026-10-29, America/Los_Angeles. Sixteenth exploration batch.
 Starting main: 6a41cfee1244e2ca767db896370cc0484056e14f.
 The complete [ENTRY.md](../ENTRY.md) was read.

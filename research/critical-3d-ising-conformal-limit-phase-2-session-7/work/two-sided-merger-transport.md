@@ -1,5 +1,7 @@
 # Two-sided merger sampling and entire-source information costs
 
+**Seventeenth-batch continuation.** [TMM](thermal-merger-moments.md) pays the actual Ising thermal auxiliary-source Gaussian envelope without a head-density moment assumption, using fourth-Ursell monotonicity along a positive quadratic tilt. It pays all head-mass moments and bounded decorated-source tails, so the predecessor entropy budget alone conditionally transfers both component marks inside entire sources at this endpoint. Actual predecessor information, velocity decorrelation, thermal amplification and the positive-softness own-sign transfer remain unpaid.
+
 Date: 2026-10-29, America/Los_Angeles. Sixteenth exploration batch.
 Pinned main: 6a41cfee1244e2ca767db896370cc0484056e14f.
 The complete [ENTRY.md](../ENTRY.md) was read.

@@ -1,5 +1,7 @@
 # Surface carriers and the retained exterior-source response
 
+**Seventeenth-batch continuation.** [EBR](even-boundary-response.md) proves an actual Ising free-exterior improvement for fixed local even scores: their conditional \(L^1\) fluctuation is \(O(m_I^+(L)^2)\), with \(L^p\) cost \(O(m_I^+(L)^{1+1/p})\). The local spin record modulo a common flip has averaged TV \(O(m^2)\) and chi-square information \(O(m^3)\); one-score entire responses have a nearly quadratic boundary cost. The extensive sum and complete soft-action extension remain unpaid.
+
 Date: 2026-10-29, America/Los_Angeles. Sixteenth exploration batch.
 Starting main: 6a41cfee1244e2ca767db896370cc0484056e14f.
 The complete [ENTRY.md](../ENTRY.md) was reread.
