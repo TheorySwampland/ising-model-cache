@@ -4,15 +4,35 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The thirteenth
-batch narrows the actual critical hardening first-shift interval to less
-than half its previous width, extends ordinary pin comparison to a
-cubic-time budget with a logarithmic cost, and proves stability under
-spatially weighted sparse bond changes, including fixed infinite sets.
-It also gives a conditional quantitative Gaussian-amplitude modulus and
-a positive Gaussian covariance obstruction to unsmoothed absolute drift.
-The critical derivative, intrinsic magnetic correlation/amplitude,
-positive Binder floor, and full non-Gaussian conformal law remain unproved.
+**Current conclusion:** the full problem remains open. The fourteenth
+batch proves quantitative quenched higher-replica limits and, for ranks
+at least four, almost-sure convergence through every real radius with
+summable normalization drift. A new cumulative ordinary-pin comparison
+has the single window condition \((M_R^2/K_R)T_R^2\to0\). A band of
+actual Gaussian dilation correlations gives an exact criterion for
+unsmoothed absolute drift, and a sharp local path response improves the
+actual critical first-shift bound. The intrinsic magnetic correlation,
+fixed amplitude, positive Binder floor and full conformal law remain open.
+
+## Work from the fourteenth batch
+
+Starting snapshot: 72fac8dfd3ce22046613bbb7708529c565556f4f.
+The root guide and complete unit entry were read. Existing inputs are
+adopted at their stated scopes; other units remain read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Quenched replica normalization](work/quenched-replica-normalization.md) | Revealing any proper constituent subset leaves quantitative conditional white limits: fixed-moment errors are \(O((\log R)^{-1/8})\), or \(O(R^{-1/4})\) for ranks at least four. The latter have almost-sure whole-field and moment convergence along all real radii, and absolutely integrable conditional moment/normalizer drift under fixed amplitudes \(b_k^{-1/2}R^{-3/2}\). The stronger conclusion extends to all-cubic arrays if \(\sum G^3<\infty\). Complete revealed sets are exactly excluded. |
+| [Ordinary pin denominator](work/ordinary-pin-denominator.md) | Independent-pin leave-one-out control and integration in the terminal horizon give cumulative physical/ordinary comparison whenever \((M_R^2/K_R)T_R^2\to0\), including every iid cumulative count and shrinking relative-time averaged production. The actual mean-square response costs remain explicit. Pointwise production rates retain NP's stronger window. |
+| [Band dilation drift](work/band-dilation-drift.md) | Absolute logarithmic-radius integrability of both the actual correlation defect and its derivative, averaged over a compact band of dilation ratios, is equivalent to unsmoothed absolute exponent drift. An explicit exponentially localized inverse gives a tail modulus without a smoothing loss. An equivalent finite positive-probe certificate series is constructed; its convergence for original Ising remains unproved. |
+| [Critical tangent geometry](work/critical-tangent-geometry.md) | A sharp two-edge covariance comparison improves the weighted range-two response coefficient to \(10\coth(2a)\). Its nonlinear characteristic sharpens the actual hardening first-shift lower bound. Adopted IIC contact growth also pays a separate explicit endpoint variance response and thermal-response divergence; their limit order is retained. The original critical derivative remains open. |
+
+The new quenched results keep all underlying critical configurations.
+The pin theorem concerns cumulative response, while the band theorem
+retains its unproved original-correlation premise. None supplies the
+original one-replica non-Gaussian field or its magnetic amplitude.
+These are exploratory author derivations without independent
+certification or a literature-priority claim.
 
 ## Work from the thirteenth batch
 

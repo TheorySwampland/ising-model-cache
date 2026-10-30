@@ -726,3 +726,15 @@ does not suffice in the positive Gaussian covariance class.
 This limits that proposed inference; it does not alter the
 original-Ising signed-integral amplitude criterion, establish
 its hypothesis, or settle the conformal-limit problem.
+
+## Fourteenth-batch continuation: a band removes the smoothing loss
+
+[Band dilation drift](band-dilation-drift.md) replaces one fixed dilation
+ratio by a smooth compact band of actual Gaussian correlations.
+Absolute integrability of its defect and first logarithmic-radius
+derivative, averaged over that band, is equivalent to unsmoothed
+absolute exponent drift. An exponentially localized inverse gives a
+direct tail modulus, and a nonnegative finite positive-probe series
+characterizes the same condition. The original Ising condition remains
+unproved; the one-ratio Gaussian example above fails this stronger
+band criterion and therefore does not contradict it.

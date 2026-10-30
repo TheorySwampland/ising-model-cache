@@ -592,3 +592,15 @@ derivations on the original source and ordinary input.
 No numerical inference, independent review, field-law
 substitution, assumed critical exponent, or added
 Binder floor is used.
+
+## Fourteenth-batch continuation: a larger cumulative window
+
+[Ordinary pin denominator](ordinary-pin-denominator.md) integrates an
+independent-pin leave-one-out bound in the terminal horizon. The
+cumulative comparison, every iid cumulative count and shrinking
+relative-time averaged production now require only
+\((M_R^2/K_R)T_R^2\to0\). At a fixed multiple of the Lee--Yang root
+clock the additional condition is \(M_R^2/(K_Rb_R)\to0\).
+The actual mean-square costs are retained. These improvements concern
+cumulative response; NP's pointwise production theorem and its stronger
+window remain in force. No Binder or physical-capture floor is added.

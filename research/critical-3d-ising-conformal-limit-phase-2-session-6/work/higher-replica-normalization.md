@@ -844,3 +844,16 @@ covariance premise. All amplitudes \(b_k\), \(k\ge4\),
 are finite original correlation sums, but their
 existence does not determine the magnetic amplitude,
 the radial index, or the two-replica \(Q_R\) branch.
+
+## Fourteenth-batch continuation: quantitative quenched normalization
+
+[Quenched replica normalization](quenched-replica-normalization.md)
+uses the unchanged HR moment bounds and credits HR42--HR45's qualitative
+proper-subset factorization. It proves quantitative conditional moments
+after revealing any constituent set that misses at least one member of
+every observed label. For ranks at least four, exact Wick dilation
+cancellation pays almost-sure whole-field convergence through all real
+radii, fixed amplitudes and summable conditional normalization drift.
+For an all-cubic array the same stronger conclusion holds if
+\(b_3<\infty\), without any additional logarithmic tail assumption.
+That cubic premise and the original magnetic conclusions remain open.

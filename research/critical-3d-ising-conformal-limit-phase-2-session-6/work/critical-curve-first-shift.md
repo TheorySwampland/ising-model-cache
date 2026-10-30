@@ -506,3 +506,20 @@ snapshot. The new work consists of the strict enhanced interval,
 the error-accounted reduction CF8/CF19, and the finite-observable
 limit construction CF22--CF28. These are author derivations from
 the stated inputs, without a claim of literature novelty.
+
+## Fourteenth-batch continuation: the sharp two-edge response
+
+[Critical tangent geometry](critical-tangent-geometry.md) proves the
+sharp path covariance coefficient \(\coth(2a)\), improving CF's
+\((1+\coth a)/2\). Summing cubic multiplicities and integrating the
+nonlinear characteristic improves the actual first-shift lower bound
+to \(3\beta_I/8-(10\beta_I^2/8)\coth(2\beta_I)\), with the same
+complete soft-to-pair remainder. The strict enhancement upper bound
+and CF27's unresolved response-limit criterion remain unchanged.
+
+Using session 9's root-deletion and nonsummable-contact results, the
+same new note proves an explicit lower endpoint variance response
+after paying all magnetic-source contacts. The macroscopic thermal
+log-variance response diverges in its stated iterated limit. These
+finite variance-calibration slopes are kept separate from the actual
+critical secants and do not resolve CF27's uniform response limit.
