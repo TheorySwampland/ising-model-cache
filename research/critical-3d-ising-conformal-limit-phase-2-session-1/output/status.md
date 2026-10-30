@@ -1,8 +1,8 @@
 # 研究状态
 
-日期：2026-10-30（Asia/Shanghai）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
+日期：2026-10-31（Asia/Shanghai）。研究单元：`critical-3d-ising-conformal-limit-phase-2-session-1`。
 
-**原题仍开放。** 本单元已完成第二十六批，并恢复发布此前中断的第二十五批。新的有限 squarefree 界直接控制完整 Gaussian 坐标 predictor：真实幅值与符号分解支付实际归一化，全部重复坐标通道项先作重求和，剩下同一原源的互异站点 connected cumulant 预算。四阶接触项现已全部由二阶原信号支付；原临界网只剩四点互异及更高支持的空间估计。另证明原信号趋零时，完整非线性标量及任意固定秩有符号线性 Gaussian 记录的奇偶源信息也趋零，甚至允许显式慢增长时间。全部新增结论为作者层面探索推导。临界统一支持预算、全尺度正信号、固定纯幂场极限与完整共形命题仍未完成。
+**原题仍开放。** 本单元已完成第二十七批。新的严格星图障碍表明：即使原信号保持正值、观测源弥散且观察强度不退化，RS 的互异支持绝对求和也可能没有统一正半径，而实际完整偶响应仍趋零；RS11 的有限通道定理保持有效。另以完整似然证明星图隐藏符号与临界 Curie–Weiss quartic 幅值的集体通道极限，后者保留非零偶响应并取得显式正时间物理窗口。原四点互异 tensor 的路径项及全部源接触项已支付，临界网中接触项有趋零相对预算，剩余集中到六个互异原点的源插入。全部新增结论为作者层面探索推导。固定临界 cubic 的完整响应、全尺度正信号、固定纯幂场极限与完整共形命题仍未完成。
 
 **来源更正。** 第四批完整读取冻结 Phase 1 unit 3.3.2 原稿后，确认 full signed field-envelope Loewner 序、两端条件协方差序、定量 rooted 第四形式和 fourth-root Minkowski 均已在那里证明。第三批把核心 Loewner 序记为新增强化的归属已撤回；数学结论保持有效。早期两端符号“新关闭缺口”也改记为跨 unit 衔接。具体定位与保留增量见 [provenance-01.md](../work/provenance-01.md)，相关五份旧稿已同步更正。
 
@@ -4795,19 +4795,207 @@ RS 保留 WO 已有的原 squarefree 分子/密度、ER 的单点通道比较和
 原临界问题已被接到较明确的新对象：同一原源的互异站点 connected 系数及其加权支持和。RS 不再需要先假设统一最坏 posterior 范数，但该空间预算还未支付；AC 只关闭接触项，SM/FR 则证明固定秩压缩在信号坍缩分支不能提供替代。原全尺度正信号、非零物理亏损、固定纯幂归一化、全实格距场极限、全部 Schwartz 混合矩、完整 OS 与 Möbius/SCT 仍未完成。
 
 
+## 第二十七批：互异支持求和的严格障碍、集体似然重求和与六点源几何
+
+本批从 `d1e25d579a822913b0a8e4f9221e7c42dd119034` 接续；上一批已发布为 `dd15808b4f67f67dffdb8ea0bb2d49b7379f0ee0`。完整重读根指南与入口，保留原临界 cubic 题面及其全部量词。四条协作线分别推进真正四点互异响应、增长支持求和、实际集体似然和含环非零偶响应；以下均为作者层面探索推导，没有新增独立复核轮次。
+
+### 统一互异支持半径并非已付森林机制的必要条件
+
+完整证明：[overlap-support-26.md](../work/overlap-support-26.md)，SS1–SS21。
+
+RS11 对每个有限观察集仍成立，但其 RS15 充分条件不能仅由原分配、弥散观测源、正信号和增长 spin 模推出。取原零场自由星图，隐藏中心 0，观察全部 N 个叶；原源保持
+\[
+X_N=\sum_{i=1}^N\sigma_i,\qquad
+\tanh J_N=N^{-1/4},\qquad k_N=N^{-1/2}.
+\]
+令 \(B_N=1+(N-1)k_N\)、\(D_N=1+(N-1)k_N^2\)。实际叶 overlap 有精确表示 \(q_i=Q\eta_i\)，其中 Q 为公平隐藏符号，\(\eta_i\) 独立且均值 \(k_N\)。同一原方差和分配给出
+\[
+C_N=NB_N,\quad u_N^2=D_N^{-1}\to\tfrac12,\quad
+h_i=B_N/N\sim N^{-1/2},\quad
+A_N=B_N^2/(ND_N)\to\tfrac12,
+\]
+\[
+\|K_N\|<2,\qquad\|G_N\|=B_N\sim\sqrt N.
+\]
+也可用严格不依赖 N 的 \(u_i^2=1/2\)，结论不变。
+
+对 m 个互异叶，真实源 cumulant 的形式生成函数有精确表达
+\[
+\sum_m c_m\frac{z^m}{m!}
+=\frac{1-k_N}{C_N}
+\big[(1-k_N)k_Nz^2+2(N-1)k_Nz\tanh(k_Nz)\big]
+\pmod {z^{N+1}}.
+\]
+这只是 exchangeable 互异标签的有限系数编码，不是重复坐标的 Gaussian Taylor 级数。对偶数 \(m\ge4\)，
+\[
+c_m=\beta_Nm!k_N^m[z^{m-1}]\tanh z,
+\qquad \beta_N=2(N-1)(1-k_N)/C_N.
+\]
+每个固定偶阶 \(\mathcal J_m=O(N^{-1})\)，包括四点互异部分；但 \(\tanh\) 最近两个极点给出所有充分大偶数 N 上的严格下界
+\[
+\boxed{\quad
+\sum_{k\ge1}r^{2k}\mathcal J_{2k}^{(N)}
+\ge\frac1{16N}\left(\frac{2rN}{e^2\pi^2}\right)^N
+\longrightarrow\infty\quad(r>0\text{ 固定}).
+\quad}
+\]
+因此没有与尺寸无关的正半径。另一方面真实完整偶响应却满足
+\[
+\operatorname{Var}(E[F_N\mid Y_t])\le\operatorname{Var}F_N
+=\frac{2(N-1)(1-k_N)[1+(2N-3)k_N]}{NB_N^2}
+\sim4N^{-1/2},
+\]
+对全部 \(t\ge0\) 一致趋零。问题出在绝对平方累积项丢失了同一隐藏集体变量的归一化，而非实际物理响应发散。
+
+主例有增长中心度数、随尺寸变动的有限耦合，以及隐藏中心 \(h_0\to1\)；不是固定 critical cubic 反例。SS18–SS21 另取 M 个独立原星图并保留其总正源，精确得到 \(\mathcal J_n^{N,M}=\mathcal J_n^N/M\)、\(A_{N,M}=A_N/M\) 与全原图 \(\max_vh_v\le1/M\)。相同相对求和发散可与全图弥散同时存在，但此扩展失去正 A floor。两种适用范围没有混合。
+
+### 保留隐藏符号的完整似然给出可求解的集体重求和
+
+完整证明：[overlap-score-26.md](../work/overlap-score-26.md)，LS1–LS20。
+
+把上例推广为 \(k_N=\sqrt{\lambda/N}\)，\(\lambda>0\) 固定，则 \(A_N\to\lambda/(1+\lambda)\)、\(u_N^2\to1/(1+\lambda)\)。完整原源有显式 L2 逼近
+\[
+\operatorname{Var}F_N\to0,\qquad
+E(R_N-Q)^2=2(1-k_N)/B_N\to0.
+\]
+后者使任意观察的原奇 predictor 与隐藏 Q predictor 的平方范数差一致趋零。Q 没有被免费揭示；其推断仍使用全部真实叶输出。
+
+记 \(s_N=tu_N^2\)、\(b_s(y)=\tanh(\sqrt{s}y)\)，及公平单比特 Gaussian 通道的
+\[
+\eta(s)=E\tanh^2(s+\sqrt{s}Z).
+\]
+实际条件密度为 \(p_{s_N}(y)[1+Qk_Nb_{s_N}(y)]\)，所以完整有限记录的 posterior 恰为
+\[
+E[Q\mid Y]=\tanh L_N,
+\qquad L_N=\sum_i\operatorname{arctanh}(k_Nb_{s_N}(Y_i)).
+\]
+非线性总分 \(T_N=k_N\sum_i b_{s_N}(Y_i)\) 与 \(L_N\) 的差对每个输出均为 \(O_\lambda(N^{-1/2})\)。条件特征函数展开给出
+\[
+L_N\mid Q\Rightarrow\lambda\eta(s)Q+\sqrt{\lambda\eta(s)}Z,
+\qquad s=t/(1+\lambda).
+\]
+精确 sufficiency、该输出一致余项与原源 L2 逼近共同支付完整 predictor 的极限：
+\[
+\boxed{\quad
+\operatorname{Var}(E[F_N\mid Y])\to0,\qquad
+E(E[R_N\mid Y])^2\to\eta(\lambda\eta(s)),
+\qquad
+\Delta_N^{\rm G}(t)\to\eta(\lambda\eta(s))
+\ge\frac{t}{1+t}\frac{\lambda}{1+\lambda}>0.
+\quad}
+\]
+这里每个 \(t>0\) 固定，且 \(\delta_{X_N}\to1\)。不是从任意统计量的弱收敛直接推出条件期望收敛。
+
+普通线性平均 \(N^{-1/2}\sum_iY_i\) 的两种条件密度通过 Gaussian 卷积在 L1 中收敛，故其完整奇响应恰趋于
+\(\eta(\lambda s/(1+s))\)，严格小于完整记录的 \(\eta(\lambda\eta(s))\)。严格性来自 \(\eta(s)>s/(1+s)\)。这付出了非线性坐标预处理的具体信息增益；不把任意标量压缩赋予 PX 已否定的一般物理上比较。
+
+### 临界 Curie–Weiss 模型保留非零偶响应并取得完整正时间窗口
+
+完整证明：[retained-response-26.md](../work/retained-response-26.md)，CQ1–CQ21。
+
+取原 pair 耦合 \(J_{ij}=1/N\)、完整正源 \(X_N=\sum_i\sigma_i\)，观察全部原 overlap 坐标。Gaussian 完方给出精确潜变量密度
+\[
+\pi_N(a)\propto
+\exp\{N[\log\cosh(N^{-1/4}a)-a^2/(2\sqrt N)]\}
+\longrightarrow\pi(a)\propto e^{-a^4/12}.
+\]
+有限 N 尾部最终为 Gaussian；统一多项式矩已支付，没有使用虚假的有限 N 四次指数矩。令 \(c=E_\pi a^2\)、a,b 为独立的极限幅值，则
+\[
+C_N\sim cN^{3/2},\quad
+F_N-a^2/c\to0\ (L^2),\quad R_N-ab/c\to0\ (L^2),
+\]
+\[
+u_N^2\to(1+c^2)^{-1},\quad
+\max_i h_{i,N}\sim cN^{-1/2}\to0,\quad
+A_N\to A_\infty=\frac{c^2}{1+c^2}>0,\quad
+\|G_N\|\sim c\sqrt N.
+\]
+最优统一分配由原 K 的真实特征值给出。
+
+条件于 a,b 后，真实完整输出相对于公平单比特参考乘积律的似然为
+\[
+\prod_i[1+d_N(a,b)r_{s_N}(Y_i)],
+\quad d_N=\tanh(N^{-1/4}a)\tanh(N^{-1/4}b).
+\]
+在每个紧潜变量盒上，这个完整似然在 L1 中一致逼近
+\(\exp\{abS_N-\alpha a^2b^2/2\}\)，其中 \(S_N=N^{-1/2}\sum_i r_{s_N}(Y_i)\)、\(\alpha=\eta(t/(1+c^2))\)。有界损失变分式支付总变差替换，随后用统一多项式矩去掉潜变量和目标截断，证明的是完整两源 predictor 收敛。极限实验为
+\[
+W_\alpha=\sqrt\alpha\,ab+Z,\quad
+f=a^2/c-1,\quad r=ab/c.
+\]
+其完整偶响应满足显式界
+\[
+\boxed{\quad
+I_{\rm e}(\alpha)
+\le\frac{\alpha^2}{2}e^{\alpha c^2/2}
+\left[3(1-3\alpha)^{-2}+c^2(1-3\alpha)^{-3/2}\right]^2,
+\qquad0\le\alpha<1/3.
+\quad}
+\]
+证明先保留真实输出分母 \(D_\alpha(w)\ge e^{-\alpha c^2/2}\)，再由极限 quartic law 支付完整 numerator 的 Gaussian 积分；没有求和 RS 互异支持层级。与 \(I_{\rm o}\ge\alpha c^2/(1+\alpha c^2)\) 合并，CQ15–CQ16 给出显式 \(t_*>0\)，使
+\[
+\Delta_\infty(t)\ge tA_\infty/8>0\qquad(0<t\le t_*).
+\]
+每个这样的固定时间都传回充分大的有限原模型；没有声称收敛误差在 \(t\downarrow0\) 一致。
+
+这里偶响应确实非零，且
+\[
+I_{\rm e}(\alpha)=\tfrac12(3-c^2)^2\alpha^2+o(\alpha^2),
+\quad I_{\rm o}(\alpha)=c^2\alpha+o(\alpha).
+\]
+实际四点互异预算也保持
+\[
+\mathcal J_{4,N}\longrightarrow
+\frac{[18-18c^2+6c^4]^2}{24(1+c^2)^4}>0.
+\]
+因此新正窗口并非通过把高阶源响应消去取得。它是一族总相互作用与圈数增长的原铁磁完整图定理；仍不是固定三维临界模型的混合表示或普适性桥梁。
+
+### 真正四点互异张量的剩余项缩到六个互异原点
+
+完整证明：[overlap-distinct-26.md](../work/overlap-distinct-26.md)，DS1–DS18。
+
+对 \(S=\{i,j,k,l\}\)，记 \(G_S=E\sigma_S\)、\(D_{ab}=\operatorname{Cov}(X^2,\sigma_a\sigma_b)\)、\(g_i=EX\sigma_i\)，以及单副本第四 Ursell 的源导数
+\[
+H_S=\operatorname{Cov}(X^2,\sigma_S)-\sum_{\{a,b\}\subset S}D_{ab}G_{S\setminus\{a,b\}}.
+\]
+在真实六个真空减项之后，四点互异 overlap 源 cumulant 精确分解为
+\[
+c_S=\frac1C\sum_{\{a,b\}\subset S}
+D_{ab}G_{cd}(G_S-G_{ab}G_{cd})+\frac{G_S}{C}H_S.
+\]
+第一项非负，由十二条源端点 Hamilton 路径的两倍控制，分配后的完整 Frobenius 范数至多 \(24\sqrt A\)。这是对实际减法之后的一个已付部分，不是用 raw Wick 大项代替 connected 量。
+
+源导数进一步保留原 pair 插入：
+\[
+H_S=2\sum_{x<y}w_xw_y\partial_{J_{xy}}U_4(S)
+=\kappa_6(X,X,\sigma_S)+2\sum_{a\in S}g_a\kappa_4(X,\sigma_{S\setminus\{a\}}).
+\]
+本批精确处理源边的两个端点都在 S、或者恰有一个在 S 的项。令 \(\epsilon=\max_{i\in I}w_i/g_i\)，零分母的零源项按零计；GKS 的源腿运输与四点 Ursell 界把这些项的分配后范数付为 \(O(\epsilon\sqrt A)\)。在原 VG/MP 临界正源网，\(\epsilon=O_f(\chi_R^{-1})\)，所以这一部分平方预算为 \(O_f(\chi_R^{-2}A_R)\)。
+
+未付项仅余源边两个不同端点均在 S 以外的真实 \(\partial_{J_{xy}}U_4(S)\) 插入，即六个互异原点的 source-current 几何。没有赋予高阶 Ursell 源导数未经证明的符号，也没有从四阶已付部分推断 SS 排除的一般全阶求和半径。
+
+### 来源、路线调整与未完成量
+
+RS11 的有限完整通道定理、AC 的 repeated-label 预算和 GA 原源物理接口全部保留。SS 否定的是把 prior admissibility、弥散观测源和增长模式直接升级为 RS15 的一般一致半径；没有否定该充分条件在某些额外几何类成立的可能性。LS 与 CQ 给出两种真实集体变量重求和，分别保留隐藏符号和连续 quartic 幅值。四点线把真正未付的原源插入进一步定位为六个互异点。
+
+主攻顺序据此调整为：优先控制原 critical cubic 的六点源电流插入，或构造与原源相容、可证明完整 likelihood/预测子传递的集体描述。有限阶路径界继续作为输入，但不再把绝对互异 cumulant 求和当成所有已付模型都应满足的普遍机制。原 \(A_R\asymp Q_R\) 仍只有阶数，没有全实尺度正下界。固定纯幂振幅、全实格距唯一场极限、全部 Schwartz 混合矩、完整 OS 和 Möbius/SCT 继续逐项开放。
+
+本批只写入本单元，保留同时推进的其他单元提交；没有将其仅从提交摘要看到的结果作为数学输入。因 SS 的严格障碍直接限定上一批论坛公开的充分接口，本批仅就该跨单元障碍与实际集体重求和发布一次合并说明。
+
+
 ## 已有结果的衔接
 
 缓存中仍列为开放的 `u332-e-gap-weaker-one-leg-propagation`，已经由 Phase 1 unit 3.3.3 的 `work/exact-singleton-product-transport.md` Theorem 1 覆盖，包括任意奇数 occurrence list 及临界自由态传递。本次记录这个跨 unit 衔接，不把该不等式重新计作新定理，也不修改只读缓存。
 
 ## 下一项真正需要的估计
 
-第二十六批后的主攻顺序（方向 1）：
+第二十七批后的主攻顺序（方向 1）：
 
-* **先支付真正的四点互异 connected 源张量。** AC 已把全部 repeated-label 第四 cumulant 精确还原到已有二阶预算，并在原 MP 网付出 \(O(m^{-4}A)\) 的非 triple 接触余项。下一项是 \(\mathcal D_4=24\mathcal J_4\) 的原源相对界。必须在 AP 的六个真空减项之后建立路径/current 控制；未抵消的 Wick 上界会留下不受源信号控制的真空 trace。
-* **把互异支持预算接入完整 Gaussian 响应。** RS11 已处理真实输出归一化和全部重复坐标通道项，RS15 给明确充分条件：在某个尺寸一致的 \(r_0>0\) 支付 \(\sum r_0^{2k}\mathcal J_{2k}\le Lr_0^2A\)。继续利用 MP 的带源开路径、近标签和重合预算，但须同时控制实际 connected 系数、组合增长和空间求和。有限集合上终止不等于增长集合上的统一半径。
-* **在原临界真实 law 内保留集体信息和全尺度信号。** 仍以 VG/MP 的同一紧支源、固定正分配和最优稀疏网为主对象。其完整输出与独立输入有 TV 正间隙；不能用有限边缘近独立支付 RS 的全支持和。仍只有 \(A_R\asymp Q_R\)，全部充分大实尺度的正 floor 尚未证明。
-* **明确何种记录能帮助剩余问题。** SM/FR 证明 \(A\to0\) 时固定秩、预定线性 Gaussian 记录的完整奇偶源信息也趋零，甚至允许慢增长时间；因此非线性处理这些线性摘要不能救回信号坍缩。若 \(A\) 保持正，标量信息差仍要支付 PX20 的物理压缩成本。原完整坐标 RS 路线保留既有物理比较；不要把两类接口混用。
-* **保留已付结构范围和原题量词。** OP 的单端附着、BO 的 backbone 记录、QP 的已付 posterior 类仍可作机制来源，但各自结构、源捕获比例和端点 floor 不能自动赋给 cubic 图。原非零物理亏损、固定纯幂振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 与 Möbius/SCT 继续分别支付。
+* **先支付原六点互异源插入。** DS 已在真实四点 overlap cumulant 中付出路径项及全部源接触项；原临界网中后者只有 \(O_f(\chi_R^{-2}A_R)\) 平方预算。剩余对象是 \(R_S^{(0)}=(2G_S/C)\sum_{\{x,y\}\subset V\setminus S}w_xw_y\partial_{J_{xy}}U_4(S)\) 的原源相对 Frobenius 界，六个原点均互异。必须保留导数内的低阶减项；单独放大 raw 六点 moment 不会付出这一 cancellation。
+* **完整响应同时探索保留集体变量的真实似然。** SS 证明一般 RS15 绝对互异支持和可以在已付森林类发散，甚至正 A、统一正观察强度和观测源弥散同时成立。LS 的隐藏符号与 CQ 的 quartic 幅值表明，先保留集体变量再支付实际 denominator 可避免这种失败。下一项是原 critical cubic 上有原源 L2 控制、完整 likelihood/预测子传递和可付源矩的集体描述；不能只证明某个统计量的弱极限。
+* **RS 继续作为有条件工具，不能把有限阶成功当成统一半径。** RS11 对有限完整记录仍有效，RS15–RS16 的充分定理也保持不变；若主张原网的正半径，须额外支付其真实空间及组合结构。SS 中每个固定阶预算都趋零却全和发散，故 DS 的四阶推进或任意固定有限阶验证均不能补上全阶步骤。
+* **原全尺度信号单独推进。** VG/MP 的同一紧支源、固定正分配和最优稀疏网仍满足 \(A_R\asymp Q_R\)，全部充分大实 R 的正 floor 尚未证明。完整输出有集体依赖；不能用有限边缘近独立替换实际 law。FR 的固定秩线性记录坍缩定理与 PX 的物理压缩成本继续有效。
+* **保留模型范围和原题量词。** CQ 的完整图正窗口不是三维普适性定理，LS/SS 的星图也不是固定 cubic 反例；OP/BO/QP 等已付结构仍各有假设。原非零物理亏损、固定纯幂振幅、全实格距收敛、全部 Schwartz 混合矩、完整 OS 与 Möbius/SCT 继续分别支付。
 
 
 第十三批的跨路线接续记录（保留，非本方向首要任务）：
@@ -4898,6 +5086,8 @@ RS 保留 WO 已有的原 squarefree 分子/密度、ER 的单点通道比较和
 
 第二十六批将完整通道重求和与空间预算明确分开。RS 的互异支持和对每个有限观察集精确终止，但没有由此取得统一半径或允许无证交换无限观察极限；AP 原 repeated-slot 级数仍然发散。AC 的 triple contact 不能因网距增长而丢弃，已支付的接触范数也不控制四个互异站点的 connected 源项。SM/FR 给完整源信息的对数趋零模量，不能被改写为线性于 A 的偶响应界；它们的有限秩和预定线性记录条件均未解除。幅值虽与原潜变量独立，却在 RS 中被保留后平均，不能把该定理误读为只看符号的物理比较。原临界统一预算和全量词目标仍逐项开放。
 
-接续时先完整重读 ENTRY.md，再读本状态第二十六批及 retained-response-25.md（RS）、overlap-appell-25.md（AC）、overlap-scalar-25.md（SM）、overlap-compression-25.md（FR）。以 RS15 的原互异支持预算和 AC13 的四点互异张量为主攻对象，按需返回 MP/VG、AP/QG、CA/PX、WO/ER、OP/BD/UM/FC/QP 及冻结 Phase 1 原稿。不要再次以 Gaussian 重复坐标 Taylor 级数、固定边缘独立近似或未经支付的最坏 posterior 常数替代剩余空间估计。保留原源、原方差、全部原题量词和其他 unit 的并行自然批次。
+第二十七批进一步给出一般互异支持求和的严格失效范围。SS 的固定阶小量不能交换为一致全阶和；其星图与稀释森林的不同源弥散范围分别保留。LS/CQ 的完整 predictor 极限依赖精确条件似然、输出归一化和原源矩控制，不能从一个标量统计量的弱收敛或任意低秩压缩中自动得到。DS 对实际四阶剩余项的定位仍是六个互异原点的源导数；已付 source contact 不赋予外部源导数符号。以上三类进展均未支付原 critical cubic 的完整非高斯及共形极限。
+
+接续时先完整重读 ENTRY.md，再读本状态第二十七批及 overlap-support-26.md（SS）、overlap-score-26.md（LS）、retained-response-26.md（CQ）、overlap-distinct-26.md（DS）。优先推进原六点互异源插入与保留实际集体变量的完整响应；RS15 作为需额外几何证明的充分工具保留。按需返回 RS/AC/SM/FR、MP/VG/SG、AP/QG、CA/PX、WO/ER、OP/BD/UM/FC/QP 及冻结 Phase 1 原稿。不要以固定阶成功、有限边缘独立近似、未经支付的最坏 posterior 常数或模型变更替代剩余估计。保留原源、原方差、全部原题量词和其他 unit 的并行自然批次。
 
 
