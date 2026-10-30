@@ -1,11 +1,328 @@
-# Direction 8 status: standardized observations and nonlinear covariance closure
+# Direction 8 status: self-consistent actions and the temporal response quotient
 
-Updated: 2026-10-29, America/Los_Angeles, fifteenth exploration batch.
+Updated: 2026-10-29, America/Los_Angeles, sixteenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-72fac8dfd3ce22046613bbb7708529c565556f4f.
+63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
 
 ## Current verdict
+
+**The complete original-Ising conformal-limit target, full real-mesh
+convergence, fixed pure-power normalization and strict physical
+transverse contraction O1 remain open.**
+
+The sixteenth batch advances four parts of the observable/action
+interface. STA replaces an unshifted terminal mean by a
+self-consistent linear reference, removing the bounded-gradient
+restriction from conditional covariance closure. MIA applies this
+to a growing number of mesoscopic nonlinear interactions. SOC
+completes standardized block projection beyond analytic functions.
+TQ removes a growing temporal sector of the complete normalized
+thermal response and identifies the remaining filtered response.
+
+The terminal results adopt RT/HF's all-record/all-field
+fixed-period hidden-kernel premise, including its exploratory
+dependencies. TQ adopts unit 7's new MRL response theorem.
+Every new derivation was read for integration; none is an
+independent certification or a literature-priority claim.
+No theorem here identifies the generated microscopic critical
+action with the new block class or proves the remaining slow
+response small.
+
+| Sixteenth-batch note | Main result | Essential scope |
+| --- | --- | --- |
+| [STA1--STA28](../work/self-consistent-terminal-actions.md) | Unique self-consistent reference; complete variational action; gradient-independent all-field covariance; tangent-surrogate TV/entropy and feature/source bounds | Small active conditional curvature trace; actual original-Ising kernels; no unconditional changed-law moment envelope assumed |
+| [MIA1--MIA28](../work/mesoscopic-interaction-actions.md) | Increasingly many variance-normalized block/network interactions; polynomial block-radius schedule; complete action and physical source/field transport | \(9/13<\theta<1\); a specified mesoscopic action class; full retained law; critical microscopic action still outside the theorem |
+| [SOC1--SOC27](../work/standardized-observable-completion.md) | All odd \(C^1\) globally Lipschitz standardized observations; response-weighted completion; sharp clipping with averaged or selected thresholds | \(L_R=o(\log\log\log R)\); own actual prior and variance; a fixed sharp threshold needs the explicit response regularity condition |
+| [TQ1--TQ30](../work/thermal-response-quotient.md) | Complete interaction norm for growing-time correctors; actual normalized thermal-response quotient and hardening-path reduction | \(t_R=o((\log\log\log R)^{1/3})\); frozen actual heatbath; ordered ambient limit; filtered slow response remains unpaid |
+
+## Sixteenth-batch results and their model boundaries
+
+### A. Self-consistency removes the gradient-size restriction
+
+Let \(F_\tau(p)=\log K^\tau e^{\langle p,X\rangle}\), where the
+actual terminal kernel has
+\(0\preceq D^2F_\tau(p)\preceq S\) for all real p.
+For \(K=\operatorname{Lip}(DV)\), \(s=\|S\|\), and \(q=Ks<1\),
+the map \(\nabla F_\tau\circ DV\) is a contraction. Its unique
+fixed point m and reference \(Q_\tau\) satisfy
+\[
+ m=\nabla F_\tau(DV(m)),\qquad p_*=DV(m),\qquad
+ Q_\tau=e^{\langle p_*,X\rangle-F_\tau(p_*)}K^\tau .
+ \tag{S16.1}
+\]
+Under Q the noise \(Y=X-m\) is centered. The exact complete
+action is
+\[
+ \begin{split}
+ \log K^\tau e^{V(X)}&=T_\tau+r_\tau,\\
+ T_\tau&=F_\tau(p_*)+V(m)-\langle p_*,m\rangle
+        =\max_z\{V(z)-F_\tau^*(z)\},\\
+ -\delta/2&\le r_\tau\le\delta/[2(1-q)],\qquad
+ \delta=K\operatorname{Tr}S .
+ \end{split}
+ \tag{S16.2}
+\]
+The variational maximizer is unique, even though V need not
+be convex or concave and the base measure may be discrete.
+The exact residual potential obeys
+\(|V(X)-V(m)-\langle p_*,X-m\rangle|\le K\|Y\|^2/2\).
+NMT's Gaussian quadratic integral pays its density in L2.
+
+When \(\delta\le1/64\), the actual changed kernel has
+covariance at most \((1+C\delta)S\), uniformly in records
+and additional real linear fields. The same all-field
+Hessian gives its centered Gaussian bound. The actual
+full law \(\mu^V\) and the concrete tangent surrogate
+\(\widetilde\mu^V=\nu^{T_\tau}Q_\tau\) have
+\[
+ \|\mu^V-\widetilde\mu^V\|_{\rm TV}\le C\delta,\qquad
+ D_{\rm sym}(\mu^V,\widetilde\mu^V)\le C\delta^2,\qquad
+ |\log Z_V-\log Z_T|\le C\delta .
+ \tag{S16.3}
+\]
+Record-only common tilts preserve these estimates. The
+gradient can be large because its linear field and its
+partition function have been retained exactly.
+
+For \(V(X)=W(TX)+\langle\ell,X\rangle\), only
+\(\delta_B=\operatorname{Lip}(DW)\operatorname{Tr}(TST^*)\)
+is charged; put \(q_B=\operatorname{Lip}(DW)\|TST^*\|<1\).
+Covariance in the full X space still obeys
+\((1+C\delta_B)S\). For a full physical source f put
+\(t_f=\langle f,Sf\rangle\) and let \(n_\tau\) be the
+self-consistent full reference mean. Keeping the exact
+retained marginal \(\nu^A\) gives
+\[
+ \left|\log\mu^V e^{\langle f,X\rangle}
+      -\log\nu^A e^{\langle f,n_\tau\rangle}\right|
+ \le C\delta_B\sqrt{t_f}+\frac{t_f}{2(1-q_B)} .
+ \tag{S16.4}
+\]
+Replacing \(\nu^A\) by \(\nu^T\) adds \(O(\delta_B)\).
+Complete full-configuration source comparison costs
+\(O(\sqrt{t_f})\) in TV and \(O(t_f)\) in symmetric entropy
+under the same base \(\mu^V\), for \(t_f\le1\).
+The further tangent-surrogate
+replacement adds \(O(\delta_B)\) in TV; there is no entropy
+triangle claim.
+
+An arbitrary nonlinear response direction W still has the
+explicit weighted gradient term
+\(C\delta\sqrt{\langle DW(m),S DW(m)\rangle}\), in addition
+to its curvature-trace term. Likewise, global moment or
+uniform complex-source envelopes under a growing changed
+prior do not follow from this conditional theorem.
+Exact terminal composition uses the final budget.
+
+### B. The action class permits a diverging number of block interactions
+
+MIA uses \(m\asymp(R/r)^3\) disjoint r-cubes in an R-scale
+region of the original Ising model. Each block coordinate
+is \(Z_b=W_r^{-1/2}\sum_{x\in B_b}\sigma_x\), where
+\(W_r\asymp r^3\chi(r)\) is its actual critical variance.
+The earlier susceptibility lower bound \(\chi(r)\ge cr^{4/3}\)
+and the inherited hidden-kernel constant give
+\[
+ S_B\preceq H_L(r^3/W_r)I,\qquad
+ \delta=k\operatorname{tr}S_B
+       \le CkH_Lm/\chi(r)
+       \le CkH_LR^3r^{-13/3}.
+ \tag{S16.5}
+\]
+Here k bounds the Hessian of the full block potential.
+Independent block laws are never substituted.
+
+For \(V=\ell\cdot Z+\sum_bv_b(Z_b)+
+\sum_{bc\in\mathcal G}w_{bc}(Z_b,Z_c)\), bounded degree
+and bounded one- and two-block Hessians give a common k.
+Signed quadratic interactions are included, although their
+gradient is unbounded as a function on the feature space.
+The action itself can have a diverging number of terms.
+
+Fix \(r=\lfloor R^\theta\rfloor\), \(9/13<\theta<1\), and
+\(\gamma=13\theta/3-3\). The fixed-period constants permit
+one full-real-scale schedule with
+\[
+ L(R)\to\infty,\quad L(R)/r(R)\to0,\quad
+ H_{L(R)}\le R^{\gamma/2},\quad
+ \delta\le CkR^{-\gamma/2}.
+ \tag{S16.6}
+\]
+It follows by taking \(L_j=2^j\), a finite increasing
+envelope of \(L_j,H_{L_j}\), and selecting its last value
+below \(R^{\gamma/2}\). No polynomial upper bound on
+\(H_L\) is claimed. Full microscopic TV is
+\(O(R^{-\gamma/2})\), and symmetric entropy is
+\(O(R^{-\gamma})\). These are error schedules, not
+critical exponents.
+
+Including the physical Hilbert field as a second linear
+coordinate retains the off-diagonal Gram blocks. Its
+conditional trace is \(D_X\le CH_LR^{-4/3}\); curvature
+is still charged only to the active block trace.
+Complete physical-source log-normalizers satisfy S16.4.
+Conditional physical noise moments are \(O(D_X^{p/2})\),
+and the corresponding full-field bounded-Lipschitz
+comparison costs \(C(\sqrt{D_X}+\delta)\).
+This does not imply tightness or global moment bounds
+for arbitrary changed actions.
+
+This supplies an increasingly extensive mesoscopic class,
+but it is still specified by block sums. Adjacent and
+separated interior minus-spin pairs have the same block
+sum and different nearest-neighbor energy. The microscopic
+thermal energy cannot therefore be represented solely
+by these coordinates. Adding all microscopic spins
+makes the elementary active trace volume-sized.
+The exact record dependence and retained prior also
+prevent an automatic autonomous spatial action map.
+
+### C. Standardized projection extends beyond analytic observations
+
+SOC first approximates a bounded even uniformly continuous
+derivative by convolution with a positive sinc-fourth-power
+kernel. Its entire extension has a common absolute Taylor
+coefficient bound. SBR's fixed-degree sparse insertion
+estimate applies without a Fourier-measure premise.
+The real derivative bound separately pays complete sources;
+the polynomial approximants are never exponentiated.
+
+The additional completion step is a conditional FK-color
+martingale comparison. If odd Lipschitz functions obey
+\(|\psi'-\widetilde\psi'|\le b\), with b nonnegative and even,
+and \(H(s)=\int_0^s b(t)\,dt\), then
+\[
+ \mu_g\left|\sum_x w_x
+     (O_{p,\psi,x}-O_{p,\widetilde\psi,x})\right|^2
+ \le
+ \mu_g\left|\sum_x|w_x|O_{p,H,x}\right|^2 .
+ \tag{S16.7}
+\]
+The dominating Doob amplitudes are nonnegative. This
+retains arbitrary signed weights, overlapping blocks,
+radial averaging and the same whole-field space.
+The scalar cost is the actual response integral
+\(\int b\,d\nu_{g,p}\), not the ordinary block expectation.
+A smooth derivative cutoff outside \([-A,A]\) costs
+at most \(DA^{-2}\) by SBR's response second moment.
+
+Consequently every odd \(C^1\) globally Lipschitz \(\psi\)
+satisfies
+\[
+ L_R=o(T_R)\ \Longrightarrow\
+ \|\Phi_R^\psi-a_{g,p,\psi}\Phi_R^z\|_
+            {L^q(\mathscr H_{-6})}\to0,\qquad
+ T_R=\log\log\log(e^{e^e}+R),\quad q<\infty .
+ \tag{S16.8}
+\]
+Uniformity holds over the normalized family
+\(g\in[0,\infty]\), all positive kernels in \(B_{L_R}\),
+and globally derivative-bounded classes equicontinuous
+on each compact interval. No global derivative modulus
+is required. Complete real sources, compact complex
+generating functions and fixed derivatives follow from
+the actual uniform Lipschitz-source envelope.
+The exact coefficient remains in the comparison.
+
+For clipping \(C_K(s)=\max(-K,\min(s,K))\) at a prescribed
+\(K>1\), a sufficient additional condition is
+\[
+ \lim_{\epsilon\downarrow0}\limsup_{R\to\infty}
+ \nu_{g_R,p_R}\{s:||s|-K|\le2\epsilon\}=0 .
+ \tag{S16.9}
+\]
+Without it, threshold averaging pays the discontinuity:
+for every fixed \(I=[K_0,K_1]\subset(1,\infty)\),
+\[
+ \sup_{g,p}
+ \left[\frac1{|I|}\int_I
+  \mu_g\|\Phi_R^{C_K}-a_{g,p,C_K}\Phi_R^z\|_{-6}^q\,dK
+       \right]^{1/q}\to0,\qquad L_R=o(T_R).
+ \tag{S16.10}
+\]
+The supremum is outside the integral. The external threshold
+is retained in the complete experiment, with an exact
+normalizer conditional on that threshold. TV/log-normalizer
+error is controlled by its product-space L2 residual;
+symmetric entropy by the squared L4 residual.
+The positive coefficient and a finite-R covariance lower
+bound also pay the observation's own variance normalization.
+
+Each specified changing model/kernel path admits deterministic
+good thresholds. A diagonal choice can make \(K_R\to K_*>1\).
+It need not work at exactly \(K_*\), or simultaneously for
+every possible model/kernel path. Fixed threshold projection
+on GOP's smaller radius remains available. Sharp majority
+and polynomial-radius standardized blocks are not added.
+
+### D. A growing temporal sector is removed from complete thermal response
+
+TQ adopts unit 7's new MRL24--MRL28 at the starting snapshot.
+That theorem removes local even heatbath-generator images
+from the complete own-variance-normalized shape response.
+TQ constructs such an image from every interaction Q in
+a common exponential interaction ball, at a growing time.
+For the frozen actual heatbath \(P_t=e^{-tH}\),
+\[
+ K_t=\int_0^tP_sQ\,ds,\qquad HK_t=Q-P_tQ,\qquad
+ \|\Theta_t\|_\kappa\le C M t e^{a_\gamma t}.
+ \tag{S16.11}
+\]
+The norm is paid by a coupled-clock propagation estimate
+and a telescoping cylinder decomposition. The support
+factor and the number of centers give a summable
+\((n+1)^9e^{-(\gamma-2\kappa)n}\) series.
+There is no Dobrushin contraction or critical spectral-gap
+assumption, and every free-boundary term is retained.
+
+Let \(\mathscr C_G(F;z)\) be the exact finite shape response,
+including the variance derivative
+\(-\operatorname{Cov}(S_0^2,F)E[Ze^Z]/(2W_G)\). Then
+\[
+ \left|\lim_{G\uparrow\mathbb Z^3}
+   [\mathscr C_G(Q_G;z)-\mathscr C_G(P_{t,G}Q_G;z)]\right|
+ \le C M t e^{a_\gamma t}
+                [e^{-cT_R^{1/3}}+R^{-1}] .
+ \tag{S16.12}
+\]
+The difference has a thermodynamic limit even if the two
+responses do not separately have one. Every
+\(t_R\to\infty\) with \(t_R=o(T_R^{1/3})\) is admitted;
+\(t_R=T_R^{1/6}\) works for each fixed source compact and
+derivative order. Real log responses retain the exact
+normalizer. Complex statements concern entire generating
+functions, without a logarithm across zeros.
+
+The actual complete hardening score has the required
+common norm almost everywhere along the Lipschitz
+critical path. Its ordered response integral is now
+equivalent, up to the explicit vanishing error, to
+the integral of \(P_{t_R}^{(\tau)}\mathcal A_\tau\).
+The ambient limit stays after parameter integration.
+MRL's exact energy-corrected four-star/six-star/boundary
+residual can be filtered in the same way. No critical
+right derivative or algebraic thermal cancellation
+is supplied.
+
+The remaining finite-graph expression is a cross spectral
+Laplace transform \(\int e^{-t\lambda}\,d\nu_{Q,B}(\lambda)\).
+The measure may be signed or complex and its total
+variation can grow with volume. Finite-volume ergodicity
+therefore does not make the ordered response small.
+The next thermal gate is a direct bound on that filtered
+response, or on its near-zero cross spectral mass after
+actual thermal calibration.
+
+## Fifteenth-batch baseline and historical scope
+
+The following records the preceding publication's scope.
+STA supersedes NMT's bounded-gradient restriction for the
+new self-consistent construction, MIA admits increasingly
+many block interactions, SOC completes SBR's standardized
+observation class, and TQ adds a temporal response quotient.
+The earlier results and their original proofs are retained.
+
 
 **The complete original-Ising conformal-limit target, full real-mesh
 convergence, fixed pure-power normalization and strict physical
@@ -3088,62 +3405,59 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Connect the controlled interfaces to the true spatial action.**
-   GOP pays normalized all-hardness rates, larger physical windows
-   and effective weighted completion. SBR pays standardized-erf
-   observations for radius \(o(\log\log\log R)\), with nonzero
-   coefficients and own-variance calibration. NMT preserves
-   covariance under specified nonlinear macro potentials and pays
-   their actual density response. The next question is whether a
-   class containing the generated extensive critical interactions
-   admits such a controlled covariance/action description.
-   TPI's raw weighted-influence closure remains false; SBR also
-   gives explicit growing cylinders defeating a common sup norm.
-   A representative or covariance norm must retain the magnetic
-   coefficient, actual normalization, and changing critical action.
-   For standardized polynomial-radius blocks, SBR29 is the new
-   concrete packet-comparison gate. Full sourced-exterior mixing,
-   rooted tail triviality and SC's weak limiting excess atom remain
-   distinct structural questions.
+1. **Put the generated critical action into a paid class.**
+   STA closes conditional covariance and complete action under
+   small active curvature trace, with no gradient-size bound.
+   MIA includes increasingly many nonlinear block interactions.
+   The actual spatially rescaled critical action has not been
+   decomposed into this class plus a controlled residual.
+   Its retained prior and record dependence cannot be omitted.
+   TPI's raw weighted-influence closure remains false; replacing
+   it by conditional covariance alone does not prove O1.
 
-2. **Control the strong law under spatial rescaling.**
-   Exact terminal composition and the NMT macro-potential remainder
-   do not prove compactness or contraction of the strong original
-   retained law. Follow its nonlinear coarse observable, pressure
-   ratio and generated interactions. The remainder can depend on
-   the entire record; no exact finite-coordinate action closure
-   has been established.
+2. **Bound the filtered, thermally calibrated response.**
+   Unit 7 MRL and TQ remove the paid local/temporal generator
+   sector from the complete actual response. The remaining
+   ordered covariance with \(P_{t_R}\mathcal A_\tau\), including
+   its thermal and boundary components, still needs a bound.
+   This is a concrete slow-response gate, not a missing formal
+   Poisson identity. EC's phase cost, the actual critical-path
+   calibration and AF's mixed magnetic counterterm remain.
+   A new all-volume estimate on the relevant cross spectral
+   mass could address this gap; finite-volume mixing cannot.
 
-3. **Pay the thermally calibrated extensive even response.**
-   EC separates thermal cost from an actual phase cost. Critical
-   calibration alone does not erase the latter for arbitrary
-   multispin actions. The retained response and unit 7's extensive
-   bond-geometry covariance remain unpaid. PR/LD and the normalized
-   GWR extension pay local defects and bounded whole potentials on
-   growing boxes; their bound does not cover an extensive sum.
-   NMT's small macro quadratic potentials are not microscopic
-   nearest-neighbor thermal energy. MS and AF retain their exact
-   quadratic and mixed magnetic counterterms.
+3. **Extend standardized observations to spatially useful blocks.**
+   SOC now pays all odd \(C^1\) globally Lipschitz functions
+   for \(L_R=o(\log\log\log R)\), and sharp clipping at an
+   averaged/selected threshold. A prescribed sharp threshold
+   on this radius needs SOC19 response regularity.
+   SBR29's relative fixed-degree packet comparison and
+   susceptibility-ratio condition remain the concrete
+   polynomial-radius gate. A larger function class does
+   not remove the existing exponential insertion-path cost.
+   Full sourced-exterior mixing, rooted tail triviality and
+   SC's weak limiting excess atom remain separate questions.
 
 4. **Compare distinct actual critical priors.**
-   CIP/GOP now include the entire normalized hardness family,
-   with the interacting pure-quartic endpoint. UQR's hardening
-   amplitude correction remains quantitative in its original
-   units. These theorems project each law's observations to that
-   same law's physical field; the sign law at finite hardness
-   remains an interacting multispin law. Neither local parameter
-   continuity nor uniform within-model projection interchanges a
-   parameter limit with a diverging observation radius. The
-   previous hardening trajectory retains its admitted scale and
-   state-selection hypotheses.
+   CIP/GOP/SOC use the entire normalized hardness family,
+   including interacting pure quartic and original Ising.
+   Their projection remains within each own prior.
+   Neither uniform observation replacement nor MIA's
+   deliberately specified finite-region changed law proves
+   critical macroscopic universality or permits an
+   unrestricted interchange of hardness and infrared limits.
+   The previous hardening trajectory and TQ's ordered
+   response test retain their state and scale hypotheses.
 
-5. **Compare physical meshes of the same original model.**
-   No strict scale-Cauchy or physical O1 estimate has been proved.
-   A useful tangent class must contain the actual trajectory,
-   retain the constructed critical projections, have a uniform
-   strict transverse margin, and close its nonlinear remainder.
-   Existing real-mesh interpolation and exact conditional maps
-   do not supply convergence on a scale sequence by themselves.
+5. **Establish same-model spatial scale Cauchy convergence.**
+   The strong retained law must close under the actual
+   coarse map and physical rescaling, with constructed
+   critical projections, a strict transverse margin and
+   a controlled nonlinear remainder. STA's self-consistency
+   is a contraction inside one conditional reference, not
+   contraction between successive critical field laws.
+   Exact terminal composition and admitted full-real-scale
+   error schedules do not supply a convergent scale sequence.
 
 ## 7. Full target ledger
 
@@ -3492,6 +3806,81 @@ current exponential-in-radius cost. Retain the exact
 coefficient, variance, thermal calibration and state selection.
 Same-model scale uniqueness, cross-prior macroscopic comparison
 and the complete original conformal-limit target remain open.
+
+### Sixteenth-batch publication and continuation record
+
+The sixteenth batch began at main
+63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676, two concurrent commits
+after the own-unit fifteenth publication
+[b488475](https://github.com/ACACIA0047/ising-model-cache/commit/b488475ddcf8af3bd41010a646d909d8e4ab5515).
+Root AGENTS.md and the complete ENTRY.md were read remotely.
+All sixty-four previous work notes, README and status matched
+their remote blobs before editing. Historical local ENTRY/input
+formatting variants were untouched and excluded from publication.
+
+Three contributors developed the self-consistent terminal,
+standardized completion, and thermal response notes. The lead
+derived the growing mesoscopic interaction application, read
+the new notes for integration, and updated the current handoff.
+Only the four new notes, this status, and the unit README
+are included in this batch. All sixty-four earlier work notes,
+instructions, ENTRY, inputs, shared files and other units
+remain unchanged.
+
+The new direct cross-unit input is unit 7's complete normalized
+local-generator response theorem MRL24--MRL28 and its
+energy-corrected residual MRL30--MRL37, at source blob
+e6a41d93ee09e6c8fe283de2eefefb0732090c8f.
+The response contributor read that note in full, and the
+needed HF/GF action-norm and ordered-limit passages.
+The lead read MRL's setup, theorem, ordering and residual
+sections for integration. Unit 7 IHS and unit 10 CM were
+consulted for their new fixed-power and mode-correction
+frontiers; neither is substituted for a new scale-Cauchy
+estimate here.
+
+The prepublication refresh reached
+07f89df6b1f96a03b0dd039e9435ece75e874c98, three further commits
+from units 9, 6 and 7, with no changes inside this unit.
+The new unit 7 BRB setup and remaining-response sections were
+read as a complementary spatial continuation: whole-block
+resampling leaves an exterior-score response, whereas TQ
+uses the full site-heatbath semigroup. BRB is not an input
+to the present proofs. Unit 6 CT's improved critical-tangent
+interval was also consulted; its limiting tangent remains
+open, consistent with TQ's explicit thermal tangent parameter.
+All concurrent files are preserved in the publication tree.
+
+The primary Ding--Song--Sun Corollary 1.3 and
+Duminil-Copin--Panis Theorem 1.3/MMS/infrared scope were
+opened directly for the block-action source accounting.
+The hidden-kernel premise remains the inherited RT/HF
+exploratory input. SOC's color martingale, entire convolution,
+and threshold completion are derived explicitly; TQ's
+finite-time propagation and support-assigned interaction
+bound need no critical relaxation theorem.
+No unchanged prior proof was independently re-audited.
+
+Mechanical publication checks cover new equation sequences,
+mathematical delimiters, references, control characters and
+the exact six-file manifest. The lead's MIA integration
+check clarified zero coefficients outside the block union
+and distinguished the exact trace from its deterministic
+upper budget. Publication uses the latest nonconflicting
+main tree and an expected-head, non-forced update.
+GitHub access worked normally. One update of the existing
+Forum discussion communicates the cross-unit action and
+response results.
+
+On resumption, read ENTRY.md in full, then the current verdict.
+Continue from STA1--STA28, MIA1--MIA28, SOC1--SOC27 and
+TQ1--TQ30. The new mechanisms are complete within their stated
+classes; the remaining work is an actual critical-action
+decomposition, a bound on the filtered thermal response,
+a relative growing-packet estimate, and physical spatial
+contraction. Keep exact priors, coefficients, variances,
+normalizers, thermal terms and state selection explicit.
+The full fixed-model conformal-limit proposition remains open.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md

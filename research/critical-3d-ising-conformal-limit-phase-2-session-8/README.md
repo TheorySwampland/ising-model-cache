@@ -6,104 +6,88 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** The fifteenth batch supplies
-a covariance interface stable under specified nonlinear changes of
-the actual Ising prior, a nondegenerate standardized block-observation
-class, and larger physical observation windows over the full
-normalized hardness family. The evolving extensive critical action,
-same-model scale convergence and strict transverse contraction O1
-remain unresolved.
+**The complete target remains open.** The sixteenth batch removes
+the gradient-size restriction from a controlled nonlinear terminal
+action class, admits a growing number of mesoscopic interactions,
+completes standardized block projection beyond analytic observations,
+and removes a growing temporal sector from complete thermal response.
+The generated microscopic critical action, the remaining slow thermal
+response, and strict spatial contraction O1 are still unresolved.
 
 These are author derivations with explicit inherited inputs, without
-independent review or a literature-priority claim.
+independent review or a literature-priority claim. In particular,
+the terminal-action results retain RT/HF's exploratory fixed-period
+all-record, all-field covariance premise.
 
-The nonlinear action result concerns the actual original Ising field
-\(X\), its conditional mean \(M\) given \(L\mathbb Z^3\), and the
-inherited trace-class conditional covariance bound \(S\). Put
-\(D=\operatorname{Tr}S\le C H_Lc_a^2a^{-3}\). Tilting the actual law
-by any globally \(G\)-Lipschitz potential \(V(X)\) preserves an
-all-record, all-additional-linear-field covariance majorant
+For a conditional observation X with all-linear-field covariance
+majorant S, the self-consistent reference
 \[
- \operatorname{Cov}_{K_h^{\tau,V}}(X)
- \preceq \kappa(G\sqrt D)S,\qquad
- \kappa(\rho)=1+C\rho e^{C\rho^2+\rho}.
+ m=E_{K_{DV(m)}}X
 \]
-The conditional mean shifts by \(O(GD)\) for bounded \(G\sqrt D\).
-If \(V\) also has globally Lipschitz derivative, its complete
-terminal action is \(V(M)+O(D)\), uniformly over records.
-Complete source log-normalizers and nonlinear density-score
-responses have error \(O(D)\). Full microscopic TV/symmetric
-entropy cost \(O(\sqrt D)/O(D)\), while retained-law costs are
-\(O(D)/O(D^2)\). Exact composition uses one terminal budget.
-This is a class of macroscopic potentials; it does not contain
-an uncontrolled extensive thermal interaction.
+exists uniquely when \(q=\operatorname{Lip}(DV)\|S\|<1\).
+It retains the complete linear-field partition function, leaving
+an action residual \(O(\delta/(1-q))\), where
+\(\delta=\operatorname{Lip}(DV)\operatorname{Tr}S\).
+For small delta, the actual changed covariance is at most
+\((1+C\delta)S\), and its full microscopic law is within
+\(O(\delta)\) in TV and \(O(\delta^2)\) in symmetric entropy
+of the explicit tangent surrogate. No bound on the gradient
+or unconditional moment envelope of the changed law is assumed.
+If only features TX enter the nonlinear potential, only their
+conditional trace is charged.
 
-For positive block averages \(M_p\), with their actual variance
-\(v_p\), a canonical positive endpoint response probability
-\(\nu_{g,p}\) gives
+For \(m\asymp(R/r)^3\) disjoint block sums, each normalized by its
+actual critical standard deviation, a uniformly bounded Hessian
+costs
 \[
- \ell_g\!\left(\sqrt{v_p}\,\psi(M_p/\sqrt{v_p})\right)
-       =\int\psi'(s)\,\nu_{g,p}(ds),\qquad
- \int s^{2k}\nu_{g,p}(ds)\le(2k-1)!! .
+ \delta\le C k H_L R^3r^{-13/3}.
 \]
-Thus standardized erf saturation at strength \(a\) has coefficient
-in \([e^{-a^2},1]\), for every block size. Clipping at \(K>1\)
-standard deviations has coefficient at least \(1-K^{-2}\).
-For symmetric box averages this supplies explicit bounded odd
-cylinders whose suprema vanish but whose magnetic coefficients
-stay positive; the endpoint functional's sup-norm operator
-bound grows at least as \(c\sqrt L\).
+Consequently \(r=R^\theta\), \(9/13<\theta<1\), admits a
+growing retained-period schedule with vanishing complete-action
+and full-configuration error, while the number of interacting
+blocks diverges. Signed quadratics and bounded-degree nonlinear
+block networks are included. These actions need not be critical;
+the microscopic thermal energy is not represented by block sums.
+The retained marginal and its full record dependence are kept.
 
-Fixed-degree block monomials need current insertion paths of
-length \(O_k(L)\), rather than all \(O(L^3)\) block coordinates.
-Fourier truncation and the earlier Wick/Gaussian-rotation bound
-therefore give standardized-erf whole-field and complete-source
-projection for
+The standardized observation theorem now covers every odd
+\(C^1\) globally Lipschitz function on blocks of radius
 \[
                   L_R=o(\log\log\log R).
 \]
-The coefficient may vary with the block, hardness and scale.
-Its positive lower bound permits normalization by the
-observation's own variance, without requiring the coefficient
-itself to converge. Polynomial block radii at standardized
-strength remain a distinct unresolved packet-comparison problem.
+It is uniform over bounded-derivative classes equicontinuous on
+compact intervals and the full normalized quartic-to-Ising family,
+within each actual prior. A conditional-color martingale bound
+controls approximation through the endpoint response measure.
+Sharp clipping has the same larger radius after averaging a
+retained external threshold, or at a deterministic good threshold
+chosen along the specified model/kernel path. A prescribed fixed
+threshold requires the stated response no-atom condition. The
+coefficient or observation's own variance remains explicit.
 
-Session 7's positive-real-cube deconvolution is now adopted with
-its full normalized current input package. A count window of
-dimension \(d\) has endpoint error
-\(e^{C_ad}(\log\log N)^{-a}\), every \(a<1/2\).
-Physical odd insertions with a bounded or linear radial envelope
-inherit exponential volume cost. Controlled whole-field and
-source arrays thus admit radius
-\(c(\log\log\log R)^{1/3}\), improving the preceding \(1/6\)
-power. The normalized family includes the interacting
-pure-quartic endpoint and original Ising; every comparison
-remains within its own actual critical prior.
+For an extensive even score Q in the actual critical interaction
+class, the heatbath corrector
+\(K_t=\int_0^t e^{-sH}Q\,ds\) has a paid complete interaction
+norm \(CMte^{at}\). Unit 7's MRL normalized-response theorem
+then removes \(Q-e^{-t_RH}Q\) whenever
+\(t_R\to\infty\) and \(t_R=o((\log\log\log R)^{1/3})\).
+This applies to the complete actual hardening score and its
+energy-corrected star/boundary residual. The filtered slow
+response, its thermal component, exact normalizers and ordered
+thermodynamic limit remain; finite-volume ergodicity does not
+make that remaining response small.
 
-A new GKS bridge also gives the common correlation bound
-\[
- \frac{\widehat G_g(y-u)}{\widehat G_g(y)}
- \le\frac{S_*}{\widehat G_g(u)}
- \le C(1+|u|)^2 .
-\]
-Together with a spatial interpolation of coordinate oscillations,
-this yields explicit quasilocal rates. Write
-\(T_R=\log\log\log R\) and
-\(\Omega_s(O)=\sum_u(1+|u|)^s\delta_u(O)\).
-Translated observables, or arrays with one common weighted
-influence envelope, have field/source error
-\(T_R^{-s^2/[3(s+3)]}\) for every \(s>0\).
-Endpoint ratios uniformly over the full \(\Omega_s\)-ball have
-error \(T_N^{-s(s-2)/[3(s+3)]}\) for every \(s>2\).
-Unrelated sitewise choices require the separate \(s>3\)
-envelope condition. Fixed finite \(\Omega_2\) already suffices
-for an endpoint interpretation; these thresholds are sufficient,
-not claimed necessary.
+Read [output/status.md](output/status.md) for the exact budgets,
+source experiments, assumptions, lineage, and next gates.
 
-The earlier algebraic weak-block theorem, bounded local-defect
-stability, and terminal weighted-influence obstruction remain
-active dependencies. Read [output/status.md](output/status.md)
-for exact scopes, lineage, source normalizers, and next gates.
+## Sixteenth-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Self-consistent terminal actions](work/self-consistent-terminal-actions.md) | Gradient-independent all-field covariance closure; complete variational action; full tangent-surrogate TV/entropy; active-feature and real-source bounds | Small conditional curvature trace; inherited RT/HF kernels; global changed-law moments and arbitrary nonlinear score sizes are not assumed |
+| [Mesoscopic interaction actions](work/mesoscopic-interaction-actions.md) | Growing networks of actual variance-normalized block interactions; \(9/13<\theta<1\) radius schedule; joint physical field/source transport | Original Ising base; increasingly many specified mesoscopic interactions; full record-dependent retained prior; no critical-action identification |
+| [Standardized observable completion](work/standardized-observable-completion.md) | Odd \(C^1\) Lipschitz completion; response-weighted martingale domination; averaged sharp clipping and deterministic threshold selections | Radius \(o(\log\log\log R)\); fixed sharp threshold needs response regularity; no majority or polynomial-radius theorem |
+| [Thermal response quotient](work/thermal-response-quotient.md) | Uniform interaction norm for a temporal corrector; growing-time removal from complete normalized even response; actual hardening-path application | Frozen actual heatbath; source response quotient; ordered limits; the filtered low-frequency response remains unpaid |
 
 ## Fifteenth-batch proof notes
 
@@ -308,7 +292,10 @@ The fourteenth started at
 2b532354e5aa6f78bc9cc850e06634421e28062e and is committed at
 [1b06ccb](https://github.com/ACACIA0047/ising-model-cache/commit/1b06ccbc400418ef9e568767ae95ea48c3e18d9f).
 The fifteenth started at
-72fac8dfd3ce22046613bbb7708529c565556f4f.
+72fac8dfd3ce22046613bbb7708529c565556f4f and is committed at
+[b488475](https://github.com/ACACIA0047/ising-model-cache/commit/b488475ddcf8af3bd41010a646d909d8e4ab5515).
+The sixteenth started at
+63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
 Each proof note records its date and timezone.
 
 The complete unit entry was read at the start of each batch.
@@ -340,7 +327,11 @@ norm do not remove the actual thermal zero mode; EC pays it and
 gives a necessity example.
 
 On resumption, reread ENTRY.md in full, then the current status.
-Continue from GOP1--GOP24, SBR1--SBR29 and NMT1--NMT27.
+Continue from STA1--STA28, MIA1--MIA28, SOC1--SOC27 and TQ1--TQ30.
+GOP1--GOP24, SBR1--SBR29 and NMT1--NMT27 remain dependencies,
+with STA broadening NMT's action scope and SOC completing SBR's
+standardized observation class. Unit 7's MRL24--MRL28 is the
+adopted complete normalized local-generator response input.
 UQR1--UQR26, GWR1--GWR20, MBO1--MBO26 and TPI1--TPI32
 remain dependencies at their stated scopes.
 QE1--QE28, AO1--AO41, OSC1--OSC39 and CQ1--CQ34 remain
@@ -362,17 +353,19 @@ growing-depth retained comparison.
 
 The next work is closure of an action class containing the actual
 extensive critical interactions under spatial rescaling, the
-thermally projected retained response, comparison of distinct
-critical priors, and a same-model scale-Cauchy estimate. NMT
-closes a specified macro-potential covariance interface and
-pays its nonlinear response; it does not put the critical
-microscopic action inside that class.
+time-filtered thermally calibrated response, comparison of distinct
+critical priors, and a same-model scale-Cauchy estimate. STA/MIA
+close a conditional curvature interface for growing block networks,
+but do not put the critical microscopic action inside that class.
+TQ pays the temporal corrector and leaves a concrete slow response.
+The exact retained law, normalization, and state selection persist.
 
 GOP pays full-hardness quantitative projection in normalized
-units and the stated larger growing/quasilocal regimes. SBR
-pays standardized analytic blocks on a slowly growing radius
-and isolates the fixed-degree packet input needed for polynomial
-radius. Its exact coefficient need not have a limit. The raw
+units and the stated larger growing/quasilocal regimes. SBR/SOC
+pay standardized smooth Lipschitz blocks and the stated clipping
+completion on a slowly growing radius. SBR29's relative fixed-degree
+packet input is still needed for polynomial radius. The exact
+coefficient and endpoint response measure need not have a limit. The raw
 terminal predictor still fails every fixed positive weighted
 influence class, and an endpoint functional cannot be uniformly
 bounded by the microscopic sup norm on growing blocks.
