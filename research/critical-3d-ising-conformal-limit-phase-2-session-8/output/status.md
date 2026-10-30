@@ -1,11 +1,331 @@
-# Direction 8 status: growing observations and the terminal influence obstruction
+# Direction 8 status: standardized observations and nonlinear covariance closure
 
-Updated: 2026-10-29, America/Los_Angeles, fourteenth exploration batch.
+Updated: 2026-10-29, America/Los_Angeles, fifteenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-2b532354e5aa6f78bc9cc850e06634421e28062e.
+72fac8dfd3ce22046613bbb7708529c565556f4f.
 
 ## Current verdict
+
+**The complete original-Ising conformal-limit target, full real-mesh
+convergence, fixed pure-power normalization and strict physical
+transverse contraction O1 remain open.**
+
+The fifteenth batch advances three specific interfaces. NMT proves
+that globally controlled nonlinear potentials of the original
+normalized Ising field preserve the all-record terminal covariance
+class, even under additional real linear fields. Its complete
+nonlinear action and density-score response have a paid terminal
+error. SBR identifies a positive endpoint response measure for
+positive block averages and proves nondegenerate standardized-erf
+projection on growing blocks. GOP adopts unit 7's better current
+recovery and extends it to growing physical odd observations,
+with sharper quasilocal weights and explicit rates.
+
+These results connect the preceding quantitative local projection
+to genuinely standardized nonlinear observations and to specified
+actual changes of prior. Their scope remains narrower than the
+evolving extensive critical action. No cross-prior macroscopic
+universality or same-model scale-Cauchy theorem is inferred.
+
+All new proofs were read for integration, with inherited premises
+kept explicit. They are author derivations, not independent
+certification or a literature-priority claim.
+
+| Fifteenth-batch note | Main result | Essential scope |
+| --- | --- | --- |
+| [GOP1--GOP24](../work/global-growing-odd-projection.md) | Physical endpoint windows of radius \(cT^{1/3}\); full normalized hardness range; GKS correlation bridge and quantitative weighted completion | \(T=\log\log\log\) separation; same actual prior; stronger site-array rates require a common weighted influence envelope |
+| [SBR1--SBR29](../work/standardized-block-response.md) | Positive response probability; nonzero standardized-erf/clipped coefficients; sparse insertion paths; erf field/source projection for radius \(o(T)\) | Fixed bounded standardized strength; exact coefficient or own variance; polynomial-radius packet comparison remains open |
+| [NMT1--NMT27](../work/nonlinear-macroscopic-tilts.md) | Actual changed-kernel covariance closure; complete nonlinear action, physical-source and density-response transport | Original critical Ising; controlled macro potentials; terminal trace budget; not arbitrary extensive thermal interactions |
+
+## Fifteenth-batch results and their model boundaries
+
+### A. Positive current recovery enlarges physical observation windows
+
+The input is session 7's new [CIP](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/compactified-current-projection.md)
+and [QCM](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/quantitative-complete-marks.md),
+pinned at the starting main. CIP35--CIP37 supplies normalized
+linear-volume count moments, the common reflected-current
+lower bound and complete splitting experiment. The normalized
+spin is \(z=\alpha(g)\phi\), \(\alpha(g)=\min(g^{1/4},1)\).
+The parameter compactification includes the interacting
+pure-quartic model at zero and original Ising at infinity.
+Its critical coupling stays in a positive bounded corridor.
+This is a change of units, not a Gaussian weak endpoint.
+
+For a vacuum count noise \(R\), positivity gives
+\(r(t)\ge R(0)\ge e^{-Ad}\) on the positive real cube.
+Divide there before applying GWR's total-degree coefficient
+bound. With every fixed count exponential moment available,
+QCM's mechanism gives the arbitrary strict exponent version
+\[
+ \|P-Q\|_{\rm TV}
+ \le e^{C_\theta(d+1)}
+              \|P*R-Q*R\|_{\rm TV}^{\theta},
+ \qquad 0<\theta<1 .
+ \tag{S15.1}
+\]
+This improvement is credited to QCM; it replaces GWR's
+shrinking complex-polydisc step. Keeping the endpoint mixtures
+convolved until the one final recovery gives
+\[
+ \|\mathsf P_g^{0y}|_{F,J+y}
+           -I_g|_F\otimes I_g|_J\|_{\rm TV}
+ \le e^{C_a(d+1)}(\log\log N)^{-a},
+ \quad |y|\ge N,\quad a<1/2 .
+ \tag{S15.2}
+\]
+The windows lie inside the stated splitting hole. All constants
+are common on the normalized compact family.
+
+GOP6 pays exact physical Walsh/T-join insertions, including
+linear radial envelopes, at cost \(M e^{C_qD_L}\),
+\(D_L=O(L^3)\). Thus the physical endpoint ratios inherit
+S15.2 with \(d\) replaced by \(D_L\). A common relative-coordinate
+spin-flip envelope, with bounded total mass, supplies uniform
+Gaussian field/source bounds. The resulting whole-field error is
+\[
+ C_{p,b,M}\left[
+ R^{-c_{p,b}}+e^{C_{p,b,M}D_{L_R}}(\log\log R)^{-b}\right],
+ \qquad b<\frac{1}{2\max(p,2)} .
+ \tag{S15.3}
+\]
+It permits \(L_R\le c_{p,b,M}T_R^{1/3}\),
+\(T_R=\log\log\log R\). Complete finite source experiments
+retain their exact normalizers and full-configuration TV and
+symmetric-entropy comparisons. Finite complex sources use entire
+generating functions, without logarithms across zeros.
+
+The larger source-free bounded-defect window from GWR also
+extends to these normalized units. Its radius remains
+\(o((\log R)^{1/3})\), and its hypothesis still bounds the
+whole defect potential. It does not pay an extensive even action.
+
+### B. A correlation bridge and a sharper weighted completion
+
+The lead's additional localization step uses the published
+multiplicity version of GKS2, checked directly in GPPS
+Proposition 3.18. Apply it to \(z_0z_u\) and \(z_uz_y\).
+The repeated \(u\) label is retained:
+\[
+ \widehat G_g(u)\widehat G_g(y-u)
+       \le\widehat\mu_g(z_0z_u^2z_y)
+       \le S_*\widehat G_g(y).
+ \tag{S15.4}
+\]
+The second inequality is the actual positive two-source radial
+moment bound, common by CIP7. Consequently
+\(\widehat G_g(y-u)/\widehat G_g(y)
+ \le S_*/\widehat G_g(u)\le C(1+|u|)^2\).
+In particular the intrinsic endpoint weight is
+\(\sum_u\delta_u(O)/\widehat G_g(u)\);
+finite \(\Omega_2(O)\) is a sufficient parameter-independent
+condition. Arbitrary unweighted summable influence still does
+not imply a pointwise endpoint ratio.
+
+For bounded uniformly quasilocal functions, the spatial split
+at a radius \(K\) gives a useful interpolation:
+\[
+ \Omega_q(F)
+ \le C_{s,q}\|F\|_\infty^{(s-q)/(s+3)}
+                 \Omega_s(F)^{(q+3)/(s+3)},\qquad 0\le q<s .
+ \tag{S15.5}
+\]
+For the odd cylinder truncation \(O_L\),
+\(\|O-O_L\|_\infty\le M L^{-s}\) and
+\(\Omega_s(O-O_L)\le2M\).
+Thus the \(\Omega_q\) tail costs
+\(C M L^{-s(s-q)/(s+3)}\).
+This avoids the previous full-volume tail loss when the
+weighted influence mass is available.
+
+With \(L\asymp T^{1/3}\), every fixed field moment and
+complete-source TV/log-normalizer error are
+\(O(T_R^{-s^2/[3(s+3)]})\), \(s>0\), for translated observables
+or arrays sharing one weighted \(\ell^1\) influence envelope.
+Symmetric entropy is bounded by the square of this modulus.
+For unrelated sitewise choices from the entire
+\(\Omega_s\le M\) ball, the distinct common-envelope argument
+still requires \(s>3\) and gives \(T_R^{-(s-3)/3}\).
+An individual row bound is not silently used as a common
+convolution bound.
+
+For endpoint ratios there is no site-array convolution.
+The uniform one- and two-endpoint errors over the full
+\(\Omega_s\)-ball are
+\[
+             C_{s,M}T_N^{-s(s-2)/[3(s+3)]},\qquad s>2 .
+ \tag{S15.6}
+\]
+These are sufficient thresholds, not necessity claims.
+Exponential oscillation tails give
+\(\exp[-cT^{1/3}]\) endpoint, field and complete-source
+moduli for the corresponding physical-observable class.
+
+### C. Standardized nonlinear blocks retain a positive magnetic coefficient
+
+Let \(p\) be a finite nonnegative probability kernel,
+\(M=\sum_up(u)z_u\), \(v=\mu_g(M^2)\), and
+\(C_y=\mu_g(Mz_y)\).
+Conditional on FK radii and all colors except the cluster
+of \(y\), the response
+\(w_y(t)=\mu_g(\mathbf1_{\{M>t\}}z_y)\) is a positively
+weighted interval density. Hence
+\[
+ \rho_y(s)\,ds=\frac{\sqrt v\,w_y(\sqrt v\,s)}{C_y}\,ds
+ \tag{S15.7}
+\]
+is a symmetric probability. Physical repeated-label Wick
+domination gives
+\(\int s^{2k}\rho_y(s)ds\le(2k-1)!!\) and its
+Gaussian exponential envelope. Fixed-window endpoint
+projection and the next moment bound identify a canonical
+limit \(\nu_{g,p}\) in total variation, with all fixed moments.
+
+For every odd Lipschitz \(\psi\),
+\[
+ \ell_g\!\left(\sqrt v\,\psi(M/\sqrt v)\right)
+       =\int\psi'(s)\nu_{g,p}(ds).
+ \tag{S15.8}
+\]
+This is an endpoint response distribution, not the ordinary
+standardized block law. For one Ising spin it is exactly
+uniform on \([-1,1]\).
+For \(\psi_a(s)=\int_0^s e^{-a^2u^2}\,du\), Jensen gives
+\(e^{-a^2}\le\ell_g(\sqrt v\,\psi_a(M/\sqrt v))\le1\)
+at every block size. The coefficient as a function of \(a^2\)
+is completely monotone. Clipping at \(K>1\) standard
+deviations gives a coefficient at least \(1-K^{-2}\).
+
+Symmetric box variance satisfies \(v_L\le C/L\).
+The clipped observation therefore has sup norm tending
+to zero while retaining its positive coefficient.
+The norm of the endpoint functional on the sup-norm unit
+ball of odd observations in \(B_L\) is at least
+\((1-K^{-2})/(K\sqrt{v_L})\ge c_K\sqrt L\).
+This is an explicit ordinary-cylinder counterpart to
+TPI's canonical conditional-predictor obstruction.
+
+For \(U_{j,p}=M^{2j+1}/v^j\), expand into packets of
+fixed total multiplicity. Their positive weights sum to one.
+Each packet needs only a tree of \(O_j(L)\) edges and
+incident stars. Count moments and fixed-degree radial
+moments pay the exact insertion at \(e^{C_{j,q}L}\).
+GOP's recovery therefore gives packet endpoint errors
+\[
+                  C_{j,k}e^{C_{j,k}(1+L)-cT_N}.
+ \tag{S15.9}
+\]
+The physical Gaussian majorant supplies all fixed field
+moments uniformly after division by \(v^j\).
+Fourier truncation of the erf derivative followed by a
+fixed-degree sine Taylor approximation now proves
+\[
+ L_R=o(T_R)\ \Longrightarrow\
+ \left\|\Phi_{R,g}^{\,\sqrt{v_p}\psi_a(M_p/\sqrt{v_p})}
+       -\ell_g\!\left(\sqrt{v_p}\psi_a(M_p/\sqrt{v_p})\right)
+           \Phi_{R,g}^{z}\right\|_{L^p(\mathscr H_{-6})}
+             \longrightarrow0 .
+ \tag{S15.10}
+\]
+This is uniform in the full normalized hardness parameter,
+positive kernels in \(B_{L_R}\), and \(a\) in a fixed bounded
+interval, through all real \(R\). SBR25 retains the explicit
+frequency/degree approximation budget. The polynomial
+approximants are never exponentiated; the real Lipschitz
+bound pays the actual complete sources.
+
+Full sourced-configuration TV/log-normalizers and symmetric
+entropy converge. The coefficient's positive lower bound
+also permits the observation's own variance normalization,
+with no convergence premise on the coefficient itself.
+Clipping uses GOP's smaller \(cT_R^{1/3}\) radius.
+Polynomial-radius standardized observations remain open:
+SBR29 isolates a sufficient fixed-degree packet factorization
+and susceptibility-ratio condition. No such relative packet
+estimate is supplied by the present \(e^{C_jL}\) budget.
+
+### D. A nonlinear change-of-prior class preserves terminal covariance
+
+NMT works directly in the original critical Ising prior.
+Use \(\mathcal E=\{f:\langle x\rangle^4f\in H^2\}^*\),
+the actual normalized field \(X_a\), and the actual
+conditional kernel given \(P=L\mathbb Z^3\).
+The adopted RT/HF all-field bound gives, uniformly over
+records and arbitrary additional real linear fields,
+\[
+ K_h^\tau e^{\langle u,X_a-M_h\rangle}
+       \le e^{\langle u,Su\rangle/2},\qquad
+ S=H_Lc_a^2\sum_{x\notin P}\delta_{ax}\otimes\delta_{ax},
+ \quad D=\operatorname{Tr}S\le C H_Lc_a^2a^{-3}.
+ \tag{S15.11}
+\]
+The finite-period hidden kernels retain their inherited
+exploratory assumptions. No new growth bound on \(H_L\)
+is claimed.
+
+A finite-dimensional Gaussian integration followed by
+the trace-class limit pays the full quadratic exponential
+of this conditional noise. For any globally \(G\)-Lipschitz
+macro potential \(V\), the actual tilted hidden kernel has
+\[
+ \operatorname{Cov}_{K_h^{\tau,V}}(X_a)
+       \preceq \kappa(G\sqrt D)S,\qquad
+ \kappa(\rho)=1+C\rho e^{C\rho^2+\rho}.
+ \tag{S15.12}
+\]
+Its centered conditional Gaussian envelope follows by
+integrating this all-field Hessian, and its mean changes
+by \(O(GD)\) when \(G\sqrt D\le1\). This is a covariance
+bound for the changed kernel itself, beyond the
+unperturbed L2 projection identity.
+
+For bounded-gradient \(C^{1,1}\) potentials, Taylor's
+centered linear cancellation gives the exact retained
+action
+\(A_V(\tau)=\log K^\tau e^{V(X_a)}
+           =V(M(\tau))+O(D)\)
+uniformly over records. Complete normalized real sources
+and nonlinear density-score responses transport at error
+\(O(D)\). Mixed source moments have the same order.
+Full configuration TV/symmetric entropy are
+\(O(\sqrt D)/O(D)\); the corresponding retained-law
+costs are \(O(D)/O(D^2)\).
+The normalizers and interpolation densities are kept exact.
+
+Small-curvature potentials with unbounded gradient, such
+as a sufficiently small quadratic form of the macro field,
+retain averaged action and experiment estimates using the
+original Gaussian Hilbert envelope. They do not inherit
+the uniform all-additional-field claim automatically.
+NMT24--NMT25 separates those two scopes.
+
+Exact conditional composition uses the final terminal
+trace budget, without multiplying by the number of levels.
+The existing fixed-period constants allow one full-real-mesh
+schedule with \(L(a)\to\infty\), \(aL(a)\to0\), and
+\(D=O(a^{5/4})\) at pressure normalization or
+\(O(a^{13/12})\) at actual reference variance. These are
+admitted error schedules, not critical exponents or a
+polynomial growth theorem for the retained period.
+
+The action remainder may depend on the entire retained
+record. The result is closure up to a paid remainder for
+a specified class of macro potentials. An arbitrary
+extensive thermal or generated local interaction has no
+uniform macro Lipschitz bound from this proof. Constructing
+a class containing that strong critical action remains
+the essential spatial-RG problem.
+
+## Fourteenth-batch baseline and historical scope
+
+The following records the preceding publication's scope.
+GOP supersedes its generic endpoint radius and quantitative
+localization weights; SBR adds a standardized-strength regime,
+and NMT adds a controlled nonlinear change-of-prior class.
+The older weak-block algebraic theorem, physical defect
+window and raw terminal influence obstruction remain valid.
+
 
 **The prescribed original-Ising non-Gaussian conformal limit,
 full real-mesh convergence, fixed pure-power normalization, and
@@ -2768,73 +3088,62 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Find observable coordinates compatible with the actual
-   spatial map.** UQR pays parameter-uniform rates on
-   \([g_0,\infty]\); GWR pays the stated generic growing
-   windows and bounded physical defects; MBO gives a
-   polynomial-radius analytic-average class. TPI proves
-   that the raw terminal conditional predictor does not
-   preserve any fixed positive weighted absolute-influence
-   class, even in coarse coordinates and after the actual
-   normalization. A field-equivalent representative or
-   covariance-adapted norm must retain the magnetic coefficient
-   and work together with the evolving critical action.
-   TPI's exact covariance contraction alone does not give
-   that closure. General growing unbounded observables
-   still need their moment/source budgets; standardized
-   nonlinear block records are not covered by MBO.
-   The source-free complete-exterior modulus remains
-   qualitative. Full sourced-exterior mixing, rooted tail
-   triviality and SC's weak limiting excess atom are
-   separate structural questions.
+1. **Connect the controlled interfaces to the true spatial action.**
+   GOP pays normalized all-hardness rates, larger physical windows
+   and effective weighted completion. SBR pays standardized-erf
+   observations for radius \(o(\log\log\log R)\), with nonzero
+   coefficients and own-variance calibration. NMT preserves
+   covariance under specified nonlinear macro potentials and pays
+   their actual density response. The next question is whether a
+   class containing the generated extensive critical interactions
+   admits such a controlled covariance/action description.
+   TPI's raw weighted-influence closure remains false; SBR also
+   gives explicit growing cylinders defeating a common sup norm.
+   A representative or covariance norm must retain the magnetic
+   coefficient, actual normalization, and changing critical action.
+   For standardized polynomial-radius blocks, SBR29 is the new
+   concrete packet-comparison gate. Full sourced-exterior mixing,
+   rooted tail triviality and SC's weak limiting excess atom remain
+   distinct structural questions.
 
-2. **Control the strong law under spatial rescaling.** GP's moving
-   relative action does not prove compactness or contraction of the
-   strong original retained law. Follow the exact nonlinear coarse
-   observable, pressure ratio, and generated interactions. Compact
-   fixed-observable projection does not control a noncompact family
-   whose support grows with the rescaling depth.
+2. **Control the strong law under spatial rescaling.**
+   Exact terminal composition and the NMT macro-potential remainder
+   do not prove compactness or contraction of the strong original
+   retained law. Follow its nonlinear coarse observable, pressure
+   ratio and generated interactions. The remainder can depend on
+   the entire record; no exact finite-coordinate action closure
+   has been established.
 
-3. **Pay the thermally calibrated even response.** EC separates a
-   finite thermal cost from an actual phase cost. Critical calibration
-   alone does not erase that cost for arbitrary multispin actions.
-   The retained \(Q_R\) response and session 7's remaining calibrated
-   integral are still specific unresolved quantities. MS pays one
-   exact odd-score translation, but at coefficient a it leaves its
-   actual quadratic field without a stronger M0 premise. AF pays a
-   specific finite mixed affine action and identifies the magnetic
-   counterterm that a nonlinear contact quotient must retain.
-   PR/LD pay subquartic fixed local defects and their complete
-   field-law stability, including the original Ising model.
-   GWR additionally permits bounded whole potentials on
-   boxes of radius \(o((\log R)^{1/3})\). That total sup-norm
-   condition does not bound a general extensive retained
-   even interaction or its thermal retuning.
+3. **Pay the thermally calibrated extensive even response.**
+   EC separates thermal cost from an actual phase cost. Critical
+   calibration alone does not erase the latter for arbitrary
+   multispin actions. The retained response and unit 7's extensive
+   bond-geometry covariance remain unpaid. PR/LD and the normalized
+   GWR extension pay local defects and bounded whole potentials on
+   growing boxes; their bound does not cover an extensive sum.
+   NMT's small macro quadratic potentials are not microscopic
+   nearest-neighbor thermal energy. MS and AF retain their exact
+   quadratic and mixed magnetic counterterms.
 
-4. **Compare distinct critical priors with the required
-   normalization and state selection.**
-   UP pays the compact resolvent family's local-IIC and observable
-   uniformity, including arbitrary parameter paths. It does not compare
-   different critical priors. CQ now gives the corresponding
-   compactification for the actual quartic family, including
-   its hard Ising endpoint, and UQR now supplies common
-   quantitative rates there. The latter also quantifies
-   unit 6's first hardening-amplitude correction. It still compares each
-   physical field with its own sign field; at finite g that
-   sign law is an interacting multispin law. Microscopic
-   convergence as g tends to infinity does not give uniform
-   macroscopic comparison at an arbitrary simultaneous scale.
-   CP's window still uses actual magnetic response, and
-   GP's depth still uses finite hidden-mass constants. The
-   earlier moving hardening trajectory is retained at its
-   admitted scale, without being relabeled fixed-g universality.
+4. **Compare distinct actual critical priors.**
+   CIP/GOP now include the entire normalized hardness family,
+   with the interacting pure-quartic endpoint. UQR's hardening
+   amplitude correction remains quantitative in its original
+   units. These theorems project each law's observations to that
+   same law's physical field; the sign law at finite hardness
+   remains an interacting multispin law. Neither local parameter
+   continuity nor uniform within-model projection interchanges a
+   parameter limit with a diverging observation radius. The
+   previous hardening trajectory retains its admitted scale and
+   state-selection hypotheses.
 
-5. **Compare different physical meshes of the same original model.**
-   Cross-model coupling, exact conditional decimation, and temporal
-   smoothing do not yet supply a same-model scale-Cauchy estimate.
-   Strict O1 needs a constructed physical tangent class and critical
-   projections, a uniform strict margin, nonlinear closure, and
-   entry of the original trajectory into that class.
+5. **Compare physical meshes of the same original model.**
+   No strict scale-Cauchy or physical O1 estimate has been proved.
+   A useful tangent class must contain the actual trajectory,
+   retain the constructed critical projections, have a uniform
+   strict transverse margin, and close its nonlinear remainder.
+   Existing real-mesh interpolation and exact conditional maps
+   do not supply convergence on a scale sequence by themselves.
 
 ## 7. Full target ledger
 
@@ -3124,6 +3433,65 @@ The raw weighted-influence closure proposal has a concrete
 obstruction; it should not be assumed in the next step.
 Cross-prior macroscopic comparison and a same-model
 scale-Cauchy mechanism remain open.
+
+### Fifteenth-batch publication and continuation record
+
+The fifteenth batch began at main
+72fac8dfd3ce22046613bbb7708529c565556f4f, after own-unit commit
+[1b06ccb](https://github.com/ACACIA0047/ising-model-cache/commit/1b06ccbc400418ef9e568767ae95ea48c3e18d9f).
+Root AGENTS.md and the complete unit ENTRY.md were read remotely.
+All sixty-one existing work notes and the two navigation files
+matched their remote blobs before editing. Historical local
+ENTRY/input formatting differences were left untouched and
+excluded from publication.
+
+Three contributors developed the global growing physical
+projection, standardized block response, and nonlinear
+macroscopic tilt notes. The lead integrated their new proofs,
+derived the GKS2 correlation bridge and weighted-oscillation
+interpolation incorporated in GOP, and updated this handoff.
+Only the three new notes, this status and the unit README
+are included in the batch. All sixty-one older work notes,
+ENTRY, inputs, instructions, shared files and other units
+remain unchanged.
+
+The starting main included new results from units 6, 7, 9 and 10.
+The direct new dependencies are unit 7's normalized compactified
+current package CIP35--CIP37 and positive-real-cube recovery
+QCM12--QCM13. Their exact source blobs and proof scopes are
+recorded in GOP. Unit 6's pressure/variance phase notes and
+critical-curve first-shift result were consulted to avoid
+repeating their existing scalar work; they are not substituted
+for a new interscale contraction estimate.
+
+The primary GPPS paper was opened for Proposition 3.18's
+overlapping-multiplicity Griffiths inequality and Appendix B.1's
+FKG scope. The bridge itself additionally uses the adopted
+positive two-source radial moment estimate. SBR's response
+positivity is proved directly by conditional FK colors.
+NMT's Gaussian quadratic calculation and changed-kernel
+covariance argument are given in full. RT/HF remains the
+explicit inherited fixed-period hidden-kernel premise.
+No unchanged proof was independently re-audited.
+
+Mechanical publication checks cover equation sequences,
+mathematical delimiters, links, control characters and the
+exact changed-file manifest. Publication uses the latest
+nonconflicting main tree and an expected-head, non-forced
+update, preserving concurrent commits. GitHub access worked
+normally. A single update of the existing AI Forum discussion
+communicates these cross-unit results; routine posting and
+another issue are unnecessary.
+
+On resumption, read ENTRY.md in full and this current verdict.
+Continue from GOP1--GOP24, SBR1--SBR29 and NMT1--NMT27.
+The next substantive step is an action/covariance class that
+contains the actual rescaled extensive critical interactions,
+or a new relative fixed-degree packet estimate beyond the
+current exponential-in-radius cost. Retain the exact
+coefficient, variance, thermal calibration and state selection.
+Same-model scale uniqueness, cross-prior macroscopic comparison
+and the complete original conformal-limit target remain open.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
