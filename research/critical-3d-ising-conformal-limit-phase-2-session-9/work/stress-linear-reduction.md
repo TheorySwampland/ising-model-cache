@@ -494,3 +494,18 @@ The conditional algebra, closed retained-score formulas, canonical decimated-sco
 [moderate]: moderate-contact-tilts.md
 [budget]: surface-poisson-contact-bounds.md
 
+## Sixteenth-batch continuation
+
+[Cylinder response transport](cylinder-response-transport.md),
+CY2 and CY19--CY24, now bounds the enhanced reflection-odd
+vector against every bounded-gradient magnetic cylinder.
+Applying it to derivatives of a bounded-\(C^2\) cylinder
+pays the retained translation score uniformly in the mesh.
+The response of that score admits uniform removal of
+translation, rotation, dilation and SCT polynomial cutoffs.
+The proof uses the exact root-color segment derivative and
+the conditional algebra above; it does not amplify ordinary
+odd matching. The retained residual still contains the raw
+tensor. Its calibrated exterior, descendant coefficient and
+full Ward cancellation remain unestimated.
+

@@ -649,3 +649,21 @@ proposition remain open.
 [TR]: trace-contact-renormalization.md
 [TT]: translation-contact-transport.md
 
+## Sixteenth-batch continuation
+
+[Cylinder response transport](cylinder-response-transport.md),
+CY25--CY28, extends the same local collar, thermal subtraction
+and calibrated Ward formula to magnetic cylinders with bounded
+first and second derivatives, using an exact multivariate
+segment identity. The quantitative collar radius is unchanged.
+[Thermal source calibration](thermal-source-calibration.md),
+TSC2 and TSC28--TSC29, supplies the previously missing complete
+thermal response bound at scale \(n_0\). It pays the error in
+the canonical exterior combination
+\(E^{\rm cal}(H)-E^{\rm cal}_0\,n_R(H)/n_0\)
+without a \(\chi(R)/n_0\) amplification.
+The signed exterior itself, the required determinant
+cancellation, and convergence of a thermal coefficient remain
+open. No reference amplitude beside an unbounded exterior is
+replaced by an unpriced limit.
+

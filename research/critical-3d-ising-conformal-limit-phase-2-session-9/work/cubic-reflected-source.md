@@ -575,3 +575,20 @@ and integrated excess-variance criterion for an \(O(1)\)
 upgrade. That criterion is still unproved; neither the
 subpolynomial bound nor slab deletion establishes a matching
 limit, descendant coefficient or Ward cancellation.
+
+## Sixteenth-batch continuation
+
+[RSG2--RSG6](reflected-source-response-geometry.md) give a uniform
+all-frequency bound for the complete imaginary magnetic source
+and a real-part-dependent complex tube of width O((log R)^(-1/2)).
+Fixed odd-source derivatives keep explicit logarithmic costs;
+the earlier cubic and tangent estimates retain their scopes.
+[The cylinder transport theorem](cylinder-response-transport.md)
+also gives uniform enhanced response for bounded-gradient cylinders.
+
+RSG12--RSG18 reduce the imaginary-sector full odd-source slab
+budget to (L^2/chi(R)) times O(sqrt(log R)), retaining the full
+even source and stating the derivative costs separately. These
+results do not prove a uniform fixed-real-source O(1) bound or
+descendant matching; the rooted graph-covariance condition in
+RSG22 remains unproved quantitatively.

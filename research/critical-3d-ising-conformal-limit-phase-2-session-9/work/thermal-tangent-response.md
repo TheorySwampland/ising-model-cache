@@ -663,3 +663,24 @@ remain open.
 [QSC]: quantified-stress-collars.md
 [EC]: even-core-thermal-envelope.md
 [PS]: plane-spectral-response.md
+
+## Sixteenth-batch continuation: complete-source calibration
+
+[Thermal source calibration](thermal-source-calibration.md),
+TSC2--TSC18, closes the full-source domination gap left after TT34:
+for \(|H|\le Mf_0\),
+\(|\operatorname{Cov}(N_R,e^{\Phi_a(H)})|\le B(M)n_0\),
+with every fixed complex-source derivative controlled at the same
+reference-response scale. The proof uses the finite fourth-Ursell
+coupling monotonicity of Camia--Jiang--Newman, a ghost-spin identity,
+and the original zero-field magnetic envelope, with the finite-volume
+and summable-score limits explicitly ordered.
+
+TSC19--TSC24 extends the raw determinant criterion and reciprocal
+precision \(o(1/n_0)\) to complete sources when the reference variance
+probe is included; a normalized shape quotient alone does not give
+that necessity. TSC28--TSC29 gives the stable canonical exterior
+\(E^{\rm cal}(H)-E_0^{\rm cal}n_R(H)/n_0+O_M(\delta_R)\),
+including all fixed derivatives and without a \(\chi(R)/n_0\)
+amplifier. Signed determinant cancellation, convergence of the
+coefficient, and the exterior Ward limit remain open.

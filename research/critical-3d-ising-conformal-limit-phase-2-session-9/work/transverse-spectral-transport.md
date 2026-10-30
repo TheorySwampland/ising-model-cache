@@ -677,3 +677,28 @@ and the signed calibrated exterior Ward value remain open.
 [DP]: rooted-dipole-response.md
 [ADC]: https://www.ihes.fr/~duminil/publi/20194dising.pdf
 
+
+
+## Sixteenth-batch continuation: joint scaling and weak cancellation
+
+[Dipole spectral scaling](dipole-spectral-scaling.md), DSS4--DSS10,
+proves compactness of the positive joint measures at
+\((\xi,\lambda)=(Rp,-R\log t)\), normalized by \(R^2/\chi(R)\),
+and \(O(R^{-1})\) transport from a fixed reflected root of normal
+height \(a\) to \(a\) unit roots in smooth transverse packets.
+DSS11--DSS22 gives an Abelian theorem: a distributional bulk
+two-point profile determines the positive joint spectral limit
+and all normal-height derivatives of such packets away from
+height zero. A radial power profile, still an assumption, gives
+the explicit spectral cone \(\lambda\ge|\xi|\).
+
+DSS24--DSS34 supplies a weaker sufficient one-spin descendant
+criterion than TS23: weak cancellation of the complex residual
+joint measures weighted by \((1+\lambda)^{-2}\), with locally
+bounded variation, on the energy line compactified at infinity.
+The reflected source difference pays this weight; the value at
+infinite energy retains a possible contact term, and the truly
+microscopic tail costs \(C\delta^{-2}/\chi(R)\). This condition
+allows spectral cancellation and has no endpoint \(L^2\) trace
+requirement. It remains unproved for the actual vector. Neither
+the atom sign nor a full magnetic-source descendant is settled.

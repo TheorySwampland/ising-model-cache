@@ -587,3 +587,29 @@ Gaussian moment envelope without a further argument.
 [VD]: stress-vector-chain-defect.md
 [VC]: stress-vector-color-reduction.md
 [QM]: quasilocal-odd-matching.md
+
+
+## Sixteenth-batch continuation: cylinder bounds and spectral root rigidity
+
+[Lipschitz magnetic cylinders](cylinder-response-transport.md),
+CY2--CY3, extends the present absolute one-spin response bound
+to every finite magnetic cylinder with bounded first derivatives,
+including all real characteristic-function frequencies. Its
+constants are uniform in bounded masks and fixed test seminorms.
+This is a response bound, with the complete reflected even
+source retained; it does not identify a descendant coefficient
+or prove tightness of the vector insertion.
+
+[Dipole spectral scaling](dipole-spectral-scaling.md), DSS10,
+proves that a fixed reflected root at normal height \(a\) has
+\(a\) times the unit-root response in smooth transverse packets,
+up to \(O(R^{-1})\) at macroscopic normal heights. The conditional
+cluster mark in DP31 still requires control. DSS11--DSS22
+transfers an assumed distributional bulk profile to the positive
+dipole spectral profile; DSS24--DSS33 separately gives a rate-free
+sufficient condition for the arbitrary local odd observable's
+one-spin descendant. That condition is weak cancellation of a
+source-weighted complex joint spectral measure, with infinite
+energy retained as a possible contact contribution. It is not
+deduced from the bulk two-point profile or the bounded-gradient
+cylinder theorem, and remains open for the actual stress vector.

@@ -574,3 +574,21 @@ source-conditioned rooted law remain distinct objects.
 [DP]: rooted-dipole-response.md
 [RB]: reflected-current-boundary.md
 
+## Sixteenth-batch continuation
+
+[RSG2--RSG6](reflected-source-response-geometry.md) sharpen the
+source geometry: the complete purely imaginary magnetic response
+is uniformly bounded by a linear function of all frequencies,
+and the complex-source loss depends only on the real odd-source
+parameters. A tube of real width O((log R)^(-1/2)) is uniformly
+controlled; odd-source derivatives retain their stated logarithmic
+costs. [The cylinder transport theorem](cylinder-response-transport.md)
+extends the uniform response to bounded-gradient cylinder tests.
+
+RSG12--RSG18 improve the full odd-source slab error in the imaginary
+sector to (L^2/chi(R)) times O(sqrt(log R)), with explicit frequency
+and derivative budgets and the complete even source retained.
+RSG22--RSG23 give a fixed-center nonnegative graph-covariance
+criterion and the remaining variance decomposition. A uniform
+fixed-real-source O(1) bound and descendant matching remain open;
+RSE's unrestricted complex-source estimate remains valid.

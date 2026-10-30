@@ -564,3 +564,20 @@ the complete reflection-even source is retained. RSE24--RSE25
 identify the remaining rooted partition-ratio criterion for
 a uniform \(O(1)\) source bound. It remains open, together
 with descendant matching and the signed Ward estimate.
+
+## Sixteenth-batch continuation
+
+[RSG2--RSG6](reflected-source-response-geometry.md) now control the
+complete imaginary magnetic source at every frequency by a linear
+frequency bound, with no exponential frequency loss. They also
+give a real-part-dependent complex tube of width O((log R)^(-1/2));
+odd-source derivatives retain explicit logarithmic costs.
+[The cylinder transport theorem](cylinder-response-transport.md)
+extends the uniform bound to bounded-gradient cylinder tests.
+
+RSG12--RSG18 sharpen deletion of the complete odd source in a slab
+to an imaginary-sector budget (L^2/chi(R)) times O(sqrt(log R)),
+with the complete even source retained and derivative-dependent
+windows stated explicitly. The original one-odd-insertion sector
+and exact remainder identity remain valid. Uniform O(1) control
+at a fixed real source and descendant matching remain open.

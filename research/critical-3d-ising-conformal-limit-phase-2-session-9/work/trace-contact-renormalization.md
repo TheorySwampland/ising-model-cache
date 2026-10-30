@@ -554,3 +554,25 @@ coefficient on both sides. CS29 records the resulting
 single-tensor Ward formula. The signed exterior response remains
 unestimated; neither the coefficient selection nor the full-source
 collar identity proves Ward vanishing or a continuum stress.
+
+## Sixteenth-batch continuation: complete-source global calibration
+
+[Thermal source calibration](thermal-source-calibration.md),
+TSC2--TSC18, proves the complete-source reference-scale envelope
+\(|\operatorname{Cov}(N_R,e^{\Phi_a(H)})|\le B(M)n_0\)
+for \(|H|\le Mf_0\), including every fixed complex-source
+derivative. TSC19--TSC24 consequently extends the one-coefficient
+raw determinant criterion and the accuracy \(o(1/n_0)\) to complete
+sources when the reference variance response is among the probes.
+The coefficient remains the actual midpoint calibration
+\(\kappa_R^{\rm var}=a_0/n_0\).
+
+TSC28--TSC29 combines this bound with the complete-source collars
+to obtain the stable canonical exterior quotient
+\(E^{\rm cal}(H)-E_0^{\rm cal}n_R(H)/n_0+O_M(\delta_R)\),
+using the identical collar coefficient in its observable and
+exterior. There is no \(\chi(R)/n_0\) loss. The signed quotient
+is not shown to vanish, and neither coefficient convergence nor
+an exterior Ward limit follows. Finite-separation contact precision
+still needs its actual reference-response cost; no bound on
+\(n_0/S_L^{\rm nn}\) is asserted.
