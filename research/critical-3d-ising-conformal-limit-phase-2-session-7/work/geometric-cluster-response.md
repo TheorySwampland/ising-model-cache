@@ -1,5 +1,7 @@
 # Positive opening flows for the complete geometric response
 
+**Fifteenth-batch continuation.** [MPT](merger-palm-transport.md) identifies the merger law's exact head-cluster density against the static squared-mass law and gives finite convex entropy/density-moment certificates. A paid information budget transfers whole empirical environments and pays deletion of the selected edge; the two-component mass geometry, thermal amplification and actual density budget remain separate obligations.
+
 **Fourteenth-batch continuation.** [MRL](merger-response-localization.md) pays the normalized shape response of complete even spin-heatbath score directions \(H_\tau K_\tau\), with an explicit odd-drift projection rate and source contact. This response quotient complements the positive merger-flow representation; it keeps the actual critical path fixed and retains the residual's thermal and variance-normalization terms. The remaining merger covariance is not inferred to vanish.
 
 Date: 2026-10-29, America/Los_Angeles. Thirteenth exploration batch.

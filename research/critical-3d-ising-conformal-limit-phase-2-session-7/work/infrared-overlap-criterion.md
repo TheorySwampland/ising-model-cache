@@ -1,5 +1,7 @@
 # A quantitative infrared overlap criterion for the exact critical family
 
+**Fifteenth-batch continuation.** [ICC](infrared-certificate-compatibility.md) derives the common infrared law and finite nonzero amplitude limit from separate unit-bump certificates whose simultaneous Ising/infrared overlap costs are summable, with a more general comparison-graph criterion. The actual certificates remain unproved. A Gaussian construction satisfies favorable scale coverage and vanishing adjacent errors while its amplitudes oscillate, so coverage alone does not remove the normalization hypothesis.
+
 **Fourteenth-batch continuation.** [IHS](infrared-hardening-selection.md) derives the fixed-model smeared-tightness restriction \(\Delta\le3/4\), quantitative entire-source and mixed-moment conversion from a law-only infrared estimate, and an all-real-mesh coverage criterion for sparse certified hardnesses. The actual infrared estimate and finite nonzero amplitude limit remain unproved; the selection criterion does not require an onset theorem at every hardness.
 
 Date: 2026-10-29 (UTC), fifth exploration batch. Status: author derivations, not independently reviewed. The central theorem is explicitly conditional on an infrared estimate that has not been proved for the three-dimensional quartic family. The window algebra, transfer argument, counterexample to an exchange of limits, and cutoff scaling identity are complete.

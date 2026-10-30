@@ -1,5 +1,7 @@
 # Whole cluster-environment transport and adaptive local marks
 
+**Fifteenth-batch continuation.** [MPT](merger-palm-transport.md) transfers this static empirical theorem to a specified bias with an explicit entropy or density-moment cost, identifies the exact finite merger head-cluster density, and pays the selected bond deletion by a root-local estimate. The merged cluster's two predecessor environments are controlled only as their source-weighted mixture; the actual merger information budget and extensive geometry response remain unproved.
+
 Date: 2026-10-29, America/Los_Angeles. Fourteenth exploration batch.
 Starting main: 72fac8dfd3ce22046613bbb7708529c565556f4f.
 The complete [ENTRY.md](../ENTRY.md) was reread.

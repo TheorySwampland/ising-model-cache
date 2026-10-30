@@ -1,5 +1,7 @@
 # Static hardening with a linear-volume cost for every completion state
 
+**Fifteenth-batch continuation.** [SCB](source-weighted-completion-boundary.md), SCB1–SCB30, retains the exact radial comparison and pays boundary transport through its weighted plus/minus mean. Its all-state cutoff needs \(m_I^+(L_n-K_n-1)\le\eta_n/(Cn)\) and \(g\ge C\max\{|\Lambda_{L_n}|/\eta_n,n^2/\eta_n^2\}\), giving fixed-\(L^p\) full-field transport, common Gaussian marginal envelopes and entire sources without a small Gaussian norm of the difference. Under the still-unproved boundary power hypothesis, \(g\ge e^{C_\kappa n}\) pays every fixed pure-power entire source; SCH's cheaper law-and-moment band remains distinct.
+
 Date: 2026-10-29, America/Los_Angeles. Fourteenth exploration batch.
 Starting main: 72fac8dfd3ce22046613bbb7708529c565556f4f.
 The complete [ENTRY.md](../ENTRY.md) was read.

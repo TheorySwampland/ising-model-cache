@@ -1,5 +1,7 @@
 # An all-order, all-state hardening bridge with an explicit Ising boundary budget
 
+**Fifteenth-batch continuation.** [SCB](source-weighted-completion-boundary.md), SCB19–SCB30, replaces the rare sitewise boundary budget for field and entire-source comparison by a weighted boundary-mean budget. It obtains common Gaussian marginal envelopes and small fixed-\(L^p\) field differences for all completion orders and states; a vanishing Gaussian norm of the difference is not asserted. A conditional boundary power then gives a single-exponential-in-radius universal pure-power entire-source band, while the actual dimension-three boundary power remains open.
+
 **Fourteenth-batch continuation.** [SCH](static-completion-hardening.md), SCH16–SCH38, replaces the finite heatbath cost by the static all-order, all-state term \(C|\Lambda_L|/g\), retaining the original Ising boundary term \(|\Lambda_K|m_I^+(L-K-1)\). Its common per-site coupling removes the extra \(|\Lambda_K|\) inside the mismatch probability used for weighted transport. A separate cheaper band pays field laws and all fixed moments through the same Ising boundary modulus; its conditional quasipolynomial form assumes an explicit boundary power bound and does not automatically carry the stronger entire-source or tilted-law conclusions.
 
 Date: 2026-10-29, America/Los_Angeles. Thirteenth exploration batch.

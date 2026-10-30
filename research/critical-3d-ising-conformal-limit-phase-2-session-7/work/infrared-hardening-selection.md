@@ -1,5 +1,7 @@
 # Sparse infrared certificates and fixed-power hardening
 
+**Fifteenth-batch continuation.** [ICC](infrared-certificate-compatibility.md) replaces the shared candidate and assumed amplitude limit by separate unit-bump infrared certificates with a summable overlap budget. The same Ising comparison controls candidate-law distances and logarithmic amplitude ratios, initially through the effective hardness \(c_j^2g_j\); ordered summable overlaps also imply all-real-mesh coverage. Explicit scalar and two-source examples show that merely vanishing adjacent overlap errors do not force amplitude or shape convergence.
+
 Date: 2026-10-29, America/Los_Angeles. Fourteenth exploration batch.
 Starting main: 72fac8dfd3ce22046613bbb7708529c565556f4f.
 The complete [ENTRY.md](../ENTRY.md) was read.

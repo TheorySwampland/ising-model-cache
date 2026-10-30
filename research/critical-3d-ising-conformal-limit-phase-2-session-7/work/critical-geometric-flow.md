@@ -1,5 +1,7 @@
 # Removing the complete source drift from critical response
 
+**Fifteenth-batch continuation.** [BRB](block-response-reduction.md), BRB19–BRB23, replaces the complete actual critical score in this ordered normalized integral by its exterior conditional expectations on growing blocks, with a paid error and the residual variance subtraction retained. BRB34 isolates the remaining exterior-response estimate; local conditional-tail decay alone does not control its extensive critical sum.
+
 **Fourteenth-batch continuation.** [MRL](merger-response-localization.md) permits subtracting complete local even heatbath scores \(H_\tau K_\tau\) from this ordered normalized response integral with a vanishing, explicitly bounded cost. The actual path and the residual's thermal and variance-normalization terms remain unchanged; the exact first-hardening energy corrector leaves a retained four/six-neighbor Walsh-star and boundary response, whose decay is still unpaid.
 
 Date: 2026-10-29, America/Los_Angeles. Twelfth exploration batch.

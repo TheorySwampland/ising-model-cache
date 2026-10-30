@@ -1,5 +1,7 @@
 # A local heatbath quotient for the complete geometric response
 
+**Fifteenth-batch continuation.** [BRB](block-response-reduction.md) pays complete block-resampling scores directly, without a Poisson inverse, at radii growing as a small multiple of \((\log\log\log R)^{1/3}\). The actual complete critical score is reduced to its exact exterior conditional expectations; at the Ising endpoint local hardening densities become boundary-shell functions with a faster error. The residual exterior response and every global-generator boundary commutator remain explicit.
+
 Date: 2026-10-29, America/Los_Angeles. Fourteenth exploration batch.
 Starting main: 72fac8dfd3ce22046613bbb7708529c565556f4f.
 The complete [ENTRY.md](../ENTRY.md) and current status were read.

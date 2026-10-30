@@ -1,656 +1,698 @@
 # Research status — Phase 2, session 7
 
-Updated: 2026-10-29, America/Los_Angeles. Fourteenth exploration batch.
-The complete [ENTRY.md](../ENTRY.md) was reread, together with the
-exact problem and direction documents. The original nearest-neighbor
-critical free Ising model, all-real-mesh quantifiers, Schwartz tests
-and fixed pure-power target are unchanged.
+Updated: 2026-10-30 UTC. Fifteenth exploration batch.
+The complete [ENTRY.md](../ENTRY.md) was reread, together with
+the exact problem and direction documents. The specified
+nearest-neighbor critical free Ising model, all-real-mesh
+quantifiers, Schwartz tests and fixed pure-power target
+are unchanged.
 
-**The full non-Gaussian conformal-limit proposition remains open
-and has not been refuted.** Four new manuscripts advance the
-response, hardening and infrared interfaces:
+**The full non-Gaussian conformal-limit proposition remains
+open and has not been refuted.** Four new manuscripts make
+the remaining interfaces more concrete:
 
-- An extensive even spin-heatbath generator image has vanishing
-  variance-normalized shape response, with an explicit common
-  error. Its scalar variance drift is retained before cancellation.
-  An energy corrector replaces the first hardening tangent by
-  explicit thermal, four-star, six-star and boundary terms.
-- Exact integration of the completion radii replaces the previous
-  exponential-volume comparison by a static \(C|\Lambda_L|/g\)
-  cost, uniformly over all quadrature orders and all completion
-  critical states. A separate cheaper band pays precisely the
-  original field-law and all-fixed-moment comparison.
-- The selected cluster's whole empirical environment measure
-  converges in TV on a growing window and in transport on the
-  product space. This permits adaptive marks chosen once per
-  cluster and growing sampled-root experiments. Full-environment
-  TV remains exactly one at the Ising endpoint.
-- A finite running-variance bound shows that tightness of one
-  positive bump at a fixed pure power requires \(\Delta\le3/4\).
-  A quantitative law-to-entire conversion and a sparse-hardness
-  coverage theorem reduce what an infrared construction must
-  supply; that construction remains an unproved input.
+- The complete even score can be replaced, in its ordered
+  normalized response, by its exact exterior conditional
+  expectations outside slowly growing blocks. The whole
+  conditional fluctuation has a paid response, including
+  the matching variance contact. At Ising the retained
+  local score is an exact boundary-shell function.
+- A source-weighted plus/minus coupling and a weighted
+  exact radial density replace exponentially small
+  sitewise mismatch budgets by a boundary-mean budget.
+  The new all-state completion cutoff gives small fixed
+  \(L^p\) field errors, common Gaussian marginal envelopes
+  and entire-source comparison.
+- Separate normalized infrared certificates can synchronize
+  their candidates and initially uncontrolled amplitudes
+  through quantitative Ising overlap comparisons.
+  Summable overlap errors imply a common candidate and a
+  finite nonzero fixed amplitude, with all-mesh coverage
+  for ordered onsets. The certificates remain unconstructed.
+- The finite merger-response law has an exact head-cluster
+  density against the static squared-mass law. An explicit
+  entropy or density-moment budget transfers empirical
+  environments and pays the selected bond deletion.
+  That actual information budget and the two-component
+  geometry remain unproved.
 
-These are author derivations with the inherited and published
-inputs identified in each note. They are not independent review,
-formal certification or priority claims. The inherited Phase-1
-reflected-current input retains its recorded status; unchanged
-proofs were not re-audited.
+These are author derivations with the inherited and
+published inputs stated in each note. They are not an
+independent review, formal certification or a priority
+claim. Unchanged proofs were not re-audited.
 
-The preceding unit commit is
+The preceding fourteenth-batch commit is
+[63f1f2ec](https://github.com/ACACIA0047/ising-model-cache/commit/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676).
+Its MRL/SCH/CET/IHS results remain in force, with their
+recorded scopes. The preceding thirteenth-batch record is
 [c88650fd](https://github.com/ACACIA0047/ising-model-cache/commit/c88650fd2aad76ea2ca740c555a978aa8f3e623d).
-Its GCR, QCM, CIP and UCH manuscripts remain the thirteenth-batch
-record. The preceding IM/GF/CH/GT handoff is
-[32a5e3ad](https://github.com/ACACIA0047/ising-model-cache/commit/32a5e3ad757b3f2c81a0ae6167d41b1ad91a4268).
 
-## 1. A paid local-generator quotient of the complete response
+## 1. Block resampling removes the complete conditional fluctuation
 
 The new
-[merger-response-localization.md](../work/merger-response-localization.md)
-(MRL1–MRL37) works with the exact sign marginal along the actual
-critical hardening path. Its spin heatbath operator
-\(H_\tau=\sum_x(I-E_x)\) is distinct from GCR's bond-opening
-flow and from its hard-endpoint bond heatbath.
+[block-response-reduction.md](../work/block-response-reduction.md)
+(BRB1–BRB34) uses the exact critical sign law and complete
+exponential interaction from MRL. Let \(a_{\tau,x,G}\)
+be a bounded even score density with a common exponential
+locality and summed-influence budget \(A\). For
+\(B_x=B_L(x)\cap G\), define
+\[
+ Q_{L,G}=\sum_x(a_x-E_{B_x}a_x),\qquad
+ \mathcal B_{L,G}=\sum_xE_{B_x}a_x .
+ \tag{S15.1}
+\]
+The operator \(I-E_B\) resamples an entire block.
+It is not the sum of its single-site heatbath projections.
 
-Let \(K\) be an extensive even interaction with a common
-exponential locality norm at most \(M\). Put
+Conditional covariance gives an exact source identity.
+With \(Z=\sum_y t_ys_y\), set
 \[
- q_x=E[s_x\mid s_{\ne x}],\qquad
- D_xF=\tfrac12(F(s^{x,+})-F(s^{x,-})),\qquad
- v_x=(1-q_x^2)D_xK .
+ c_{x,y}=\operatorname{Cov}_{B_x}(s_y,a_x),\qquad
+ v_{L,y}=\sum_{x:y\in B_x}c_{x,y},\qquad
+ V_j=W^{-1/2}\sum_yw_{j,y}v_{L,y}.
 \]
-The exact finite identity is
+The drift is odd and exterior measurable in each summand.
+For \(n_L=|B_L|\), its common locality budget is
 \[
- \operatorname{Cov}(F,HK)=\sum_xE[v_xD_xF].
- \tag{S14.1}
+ M_L\le CA(1+L)^9e^{C_0L}.
 \]
-The drift \(v_x\) is bounded, odd, independent of \(s_x\),
-and exponentially localized in both supremum and summed
-sign-influence norms. The complete sign action remains
-inside \(q_x\).
+The exact entire-source contact and the matching
+conditional centered-square variance contact both cost
+\(CA n_L^2/R\) after the graph limit. In particular
+\[
+ \frac{\operatorname{Cov}(S_0^2,Q_{L,G})}{2W}
+ =E[Y_0V_0]
+  +\frac1{2W}\sum_xE\operatorname{Cov}_{B_x}
+      ((T_{0,x}-E_{B_x}T_{0,x})^2,a_x).
+ \tag{S15.2}
+\]
+The contact is retained before normalization.
 
-For sources \(Y_j=W_R^{-1/2}\sum_xf_j(x/R)s_x\) and
-\(V_j=W_R^{-1/2}\sum_xf_j(x/R)v_x\), the needed odd
-projection is paid separately:
-\[
- \|V_j-c_\tau(K)Y_j\|_2
-       \le CM\,\mathfrak r_c(R)S_4(f_j),\qquad
- \mathfrak r_c(R)=
- e^{-c[\log\log\log(e^{e^e}+R)]^{1/3}}.
- \tag{S14.2}
-\]
-MRL9 uses QCM's improved current-window recovery together
-with session 8's GWR10 bounded odd insertion moments.
-It does not mistake an odd spin function for a color-linear
-bond mark. Complete odd tails are paid by their summed
-influence norm.
-
-For \(Z=\sum_jz_jY_j\), exact one-site source differences
-give
-\[
- \operatorname{Cov}(e^Z,HK)=E[e^ZV_z]+\mathcal E^K,
- \qquad |\mathcal E^K|\le CM R^3/W_R .
-\]
-The second-order term involving \(q_xh_x\sinh h_x\) is
-retained in this contact. The variance derivative has
-the exact matching contact
-\[
- \frac{\operatorname{Cov}(S_0^2,HK)}{2W_R}
-   =E[Y_0V_0]-W_R^{-1}\sum_xw_{0,x}^2E[q_xv_x]
-   =c_\tau(K)+O(M[\mathfrak r_c(R)+R^{-1}]).
- \tag{S14.3}
-\]
-Thus the scalar drift is computed before normalization,
-and cancels from the normalized shape.
-
-If
+Apply MRL's odd-observable projection to the new drift.
+For its normalized response functional
 \[
  \mathscr C_G(Q;z)
-   =\operatorname{Cov}(e^Z,Q)
-      -\frac{\operatorname{Cov}(S_0^2,Q)}{2W}E[Ze^Z],
+  =\operatorname{Cov}(e^Z,Q)
+    -\frac{\operatorname{Cov}(S_0^2,Q)}{2W}E[Ze^Z],
 \]
-MRL24–MRL28 proves
-\[
- \left|\lim_{G\uparrow\mathbb Z^3}\mathscr C_G(H_\tau K;z)\right|
-       \le CM[\mathfrak r_c(R)+R^{-1}],
-\]
+BRB18–BRB20 proves
 \[
  \left|\lim_{G\uparrow\mathbb Z^3}
-       \int_0^T\mathscr C_G(H_\tau K_\tau;z)\,d\tau\right|
-       \le CTM[\mathfrak r_c(R)+R^{-1}]\longrightarrow0 .
- \tag{S14.4}
+          \int_0^T\mathscr C_G(Q_{L,G};z)\,d\tau\right|
+ \le C_{z,f}T\{M_L\mathfrak r_c(R)+An_L^2/R\}.
+ \tag{S15.3}
 \]
-All fixed source derivatives and normalized mixed-moment
-responses are included. The limit is defined through the
-source-local formula, not an infinite extensive random
-score. Integration and graph/source-scale limits keep
-GF's order. No inverse heatbath operator or gap estimate
-is used.
+Here
+\(\mathfrak r_c(R)=
+ e^{-c[\log\log\log(e^{e^e}+R)]^{1/3}}\).
+Choose
+\(L_R=\lfloor a_*[\log\log\log(e^{e^e}+R)]^{1/3}\rfloor\)
+with \(a_*>0\) sufficiently small. The right side then
+tends to zero at the same stretched triple-logarithmic
+rate. All fixed entire-source derivatives are included.
 
-A complete critical score can therefore be replaced by
-\(\mathcal A_\tau-H_\tau K_\tau\). The path stays unchanged,
-and the residual retains its actual variance normalization.
-Corrector norms may grow with \(R\) only when
-\(M_R[\mathfrak r_c(R)+R^{-1}]\to0\).
-
-### An explicit energy corrector
-
-At the Ising endpoint, let \(E\) be nearest-neighbor energy,
-\(L_x\) the sum of the actual neighboring signs, and
-\(P_k=\sum_x\sum_{A\subset N(x),\,|A|=k}\prod_{y\in A}s_y\).
-Then
+For the actual complete critical score, distribute each
+interaction derivative equally among its sites:
 \[
- HE=2E-\sum_xL_x\tanh(\beta L_x).
+ a_{\tau,x,G}
+ =\sum_{S\ni x}\frac{
+     \partial_\tau\Phi_{\tau,b(\tau),G,S}
+       +b'(\tau)\partial_\beta\Phi_{\tau,b(\tau),G,S}}
+                         {|S|}.
 \]
-For degree six, put \(u=\tanh(2\beta)\). The nonconstant
-Walsh coefficients of \(L\tanh(\beta L)\) are
-\[
- b_2=\frac{u(1+2u^2)}{(1+u^2)(1+3u^2)},\quad
- b_4=-\frac{u^3}{(1+u^2)(1+3u^2)},\quad
- b_6=\frac{3u^5}{(1+u^2)(1+3u^2)} .
-\]
-With \(d_\beta=\beta^2/(8b_2)\) and
-\(t_\beta=-3\beta/8+\beta^2/(4b_2)\), the actual first
-softness score and arbitrary thermal tangent \(h\) have
-the exact free-graph representative
-\[
- \begin{split}
- A_\beta+hE={}&(h+t_\beta)E-d_\beta HE\\
- &+\frac{\beta^2u^2}{8(1+2u^2)}P_4
-  -\frac{3\beta^2u^4}{8(1+2u^2)}P_6
-  -d_\beta B_{\partial}+\text{constant}.
- \end{split}
- \tag{S14.5}
-\]
-The boundary term is explicit and retained. The \(HE\)
-response is now paid by S14.4. No \(b'(0)\) is assumed.
-These microscopic Walsh stars are distinct from SX's
-already cancelled high FK-color sectors.
-
-At positive softness, MRL37 uses the exact complete
-heatbath kernel and \(K_\tau=-d_{b(\tau)}E\).
-This subtracts a frozen score, so no derivative of
-\(d_{b(\tau)}\) is added. The remaining complete residual
-response is unproved.
-
-## 2. Static hardening removes the exponential-volume bottleneck
-
-The new
-[static-completion-hardening.md](../work/static-completion-hardening.md)
-(SCH1–SCH38) improves UCH for every positive radial
-quadrature order \(N\ge1\) and every critical Gibbs state,
-without translation or spin-flip assumptions.
-
-Write \(u=r-1\). Exact quadrature of the first moment gives
-\(Qu=O(g^{-1})\), while the prior Gaussian radial envelope
-has width \(g^{-1/2}\). Consequently, for arbitrary real
-\(a\) and bounded \(v\),
-\[
- \left|\log Q e^{au+vu^2}\right|
-           \le C(1+a^2)/g .
- \tag{S14.6}
-\]
-This is a complete exponential estimate, not a truncated
-hardening expansion.
-
-Fix a finite box \(D=\Lambda_L\) and its physical exterior.
-The latter gives fields
-\(h_x=\beta_{g,N}\sum_{y\sim x,\,y\notin D}\phi_y\)
-on the outermost layer. Integrating all interior radii
-exactly bounds the sign log-weight discrepancy from
-critical Ising with these same boundary-layer fields by
-\[
- \sup_s|V_D(s;h)|
-       \le C(|D|+\sum_xh_x^2)/g.
-\]
-A bounded log-weight oscillation has a linear TV cost.
-Averaging \(\sum h_x^2\) uses the established all-state
-moments. Conditioning the comparison Ising law's
-outermost spins removes the arbitrary fields and leaves
-the usual critical Ising specification one layer inside.
-
-Therefore
+The complete differentiated action bounds give the
+required common density budget. Therefore
 \[
  \boxed{
- \|\nu_s|_{\Lambda_K}-\mu_I|_{\Lambda_K}\|_{\rm TV}
- \le \frac{C|\Lambda_L|}{g}
-       +|\Lambda_K|m_I^+(L-K-1),\qquad L>K+1 .}
- \tag{S14.7}
+ \lim_G\int_0^T\mathscr C_G(\mathcal A_{\tau,G};z)\,d\tau
+ =
+ \lim_G\int_0^T\mathscr C_G(\mathcal B_{\tau,L_R,G};z)\,d\tau
+  +O(TA\mathfrak r_{c_*}(R)).}
+ \tag{S15.4}
 \]
-This replaces UCH's
-\(C|\Lambda_L|e^{C|\Lambda_L|}/\sqrt g\) bulk cost.
-No exterior-radii truncation, completion FK ordering
-or dynamical inverse is used.
+The finite integral is taken first, the graph limit
+second, and the source-scale limit last. The residual
+integral exists by subtraction from GF's original one.
+No random infinite extensive score is defined.
 
-A single complete-configuration coupling gives, at every
-site in \(\Lambda_K\),
+There is no derivative of the conditional projection
+in this formula: it is a frozen score decomposition.
+The actual critical path and residual variance
+subtraction remain unchanged. The residual need not
+inherit a positive GCR bond-flow representation.
+
+### The endpoint is an exact shell response
+
+For nearest-neighbor Ising and an even density supported
+inside \(B_L(x)\),
 \[
- \Pr(s_x\ne\sigma_x)
- \le b_{K,L,g}
- :=1\wedge[C|\Lambda_L|/g+m_I^+(L-K-1)].
- \tag{S14.8}
+ E_{B_L(x)}a_x=b_{x,L}(s_{\partial^+B_L(x)})
+   =\left.\partial_t\log Z_{B_L}^{(t,x)}
+                  (s_{\partial^+B_L(x)})\right|_{t=0}.
+ \tag{S15.5}
 \]
-For coefficients supported there, with
-\(A(h)=\sum_x\|h_x\|\), it gives
+The shell has \(O(L^2)\) sites. This includes the actual
+first-hardening density with any specified thermal
+tangent, and MRL's local four/six-star residual after
+its energy corrector. Actual free-boundary degrees
+are retained. No value of \(b'(0)\) is inferred.
+
+At this finite-range endpoint, the conditional drift
+has finite support; BRB28 improves the paid error to
+\(Ce^{-b\log\log\log(e^{e^e}+R)}\).
+The complete positive-softness action generally
+retains the slower S15.3 rate.
+
+BRB30 also records why a block Poisson shortcut would
+need an extra term:
 \[
- \left\|\sum_xh_x(\phi_x-\sigma_x)\right\|_p
- \le C A(h)[\sqrt p\,g^{-1/2}+b_{K,L,g}^{1/p}],
+ H_GK_B=(I-E_B)a+\sum_{y\notin B}(I-E_y)K_B.
 \]
-\[
- \left\|\left\|\sum_xh_x(\phi_x-\sigma_x)\right\|\right\|_{\psi_2}
- \le C A(h)\left[g^{-1/2}
-       +\{\log(1+1/b_{K,L,g})\}^{-1/2}\right].
- \tag{S14.9}
-\]
-The boundary probability in this coupling has no extra
-factor \(|\Lambda_K|\). The global-TV union bound does.
+The new proof bypasses that inverse and its commutator.
+Qualitative conditional-tail decay of one density
+does not control the extensive exterior covariance.
+The remaining task is precisely the vanishing of the
+second ordered integral in S15.4 as \(R\to\infty\).
 
-For fixed \(K\), any polynomial buffer
-\(L=\lfloor g^\theta\rfloor\), \(0<\theta<1/3\), is now
-admissible, with bulk error \(Cg^{3\theta-1}\) and the
-retained original Ising boundary error.
-
-### Two distinct full-field bands
-
-SCH24 improves the strong prescribed-accuracy cutoff:
-choose the local mismatch budget \(\delta_n\) and buffer
-using \(m_I^+(L_n-K_n-1)\le\delta_n/2\), then require
-\(g\ge2C|\Lambda_{L_n}|/\delta_n\) and the stated radial
-Gaussian budget. The old exponential-volume condition
-and the extra inner-volume factor in the boundary
-probability disappear.
-
-That strong band retains full-field \(\psi_2\) coupling,
-own second-moment or centered-variance normalization,
-entire sources and derivatives, and admissible magnetic
-or quadratic tilted laws. Taking \(\eta_n=e^{-n}\) still
-pays every fixed target \(ca^{3-\Delta}\) simultaneously.
-
-A separate, cheaper schedule targets only laws and all
-fixed moments. For \(R=1/a\), take
-\[
- H_R=e^{(\log R)^2},\quad
- K_R=\lceil4RH_R\rceil,\quad
- \epsilon_R=e^{-(\log R)^2},
-\]
-choose \(L_R>K_R+1\) with
-\(m_I^+(L_R-K_R-1)\le\epsilon_R/2\), and require
-\[
- g\ge\mathcal G(R)
- :=\max\{g_0,e^{2(\log R)^2},
-                       2C|\Lambda_{L_R}|/\epsilon_R\}.
- \tag{S14.10}
-\]
-For all orders and critical states, one coupling then has
-\[
- \|\Phi_{\nu,R}-\Phi_{I,R}\|_{L^p(H_{-5})}
- \le C_{p,c}R^\Delta
-          e^{-(\log R)^2/\max(p,2)}
- \tag{S14.11}
-\]
-at every real radius. The same schedule works for every
-fixed \(c>0\), \(\Delta\in(1/2,1)\), and \(p<\infty\).
-All mixed-moment differences tend to zero, using the
-elementary marginal bound \(C_{p,c}R^\Delta\); no bounded
-target variance is assumed.
-
-Only under the additional, unproved hypothesis
-\(m_I^+(r)\le C_\kappa r^{-\kappa}\) does SCH38 give the
-explicit sufficient band \(g(R)\ge e^{C_\kappa(\log R)^2}\).
-Without that hypothesis S14.10 retains the inverse
-original-Ising boundary modulus. The cheaper band does
-not inherit the strong entire-source or tilted-law
-conclusions.
-
-The actual-quartic HH and SW comparison windows remain
-separate. Their efficient conditions have not been
-extended to every completion critical state.
-
-## 3. Whole empirical environments and adaptive marks
+## 2. A cheaper all-state completion cutoff for entire sources
 
 The new
-[cluster-environment-transport.md](../work/cluster-environment-transport.md)
-(CET1–CET32) retains IM's exact static squared-source-mass
-bias
+[source-weighted-completion-boundary.md](../work/source-weighted-completion-boundary.md)
+(SCB1–SCB30) treats every finite positive quadrature order
+and every completion critical Gibbs state, without
+translation or spin-flip assumptions. The infinite-order
+notation includes only the designated actual continuous
+critical free state.
+
+### Boundary disagreement is paid at its source scale
+
+In a finite box, attractively couple the plus/minus
+critical Ising laws, any sign-boundary law, and the
+restriction of the infinite critical free Ising state.
+For nonnegative weights \(w\), put
 \[
- \mathbb Q_{g,w}(d\omega,C)
- =V_{g,w}^{-1}W_C^2\mathbb P_g(d\omega),\qquad
- \eta_{C,w}=W_C^{-1}\sum_{x\in C}w_x\delta_{\tau_x\omega}.
+ T_w=\tfrac12\sum_xw_x(\sigma_x^+-\sigma_x^-)\ge0,\qquad
+ B_D(w)=\sum_xw_xm_{D^-}^+(x),\qquad
+ V_I(w)=\sum_{x,y}w_xw_yG_I(x,y).
 \]
-Let \(F_L\) be the bonds incident to \(B_L\), and let
-\(\eta_L,\nu_{g,L}\) be the empirical and IIC laws on
-their finite patterns.
-
-A bounded collision kernel controls the sum of all
-pattern-coordinate variances at once. Combining it
-with QCM37 gives
+Ordinary Ising covariance domination at nonnegative
+fields and Cauchy--Schwarz prove
 \[
- E_{\mathbb Q_{g,w}}
-       \|\eta_L-\nu_{g,L}\|_{\rm TV}^2
- \le e^{C(L+1)^3}
-       \left[\frac{(1+D)^2}{\chi_{g,w}}
-                          +(\log\log D)^{-1/4}\right].
- \tag{S14.12}
+ \boxed{ET_w=B_D(w),\qquad
+ Ee^{tT_w}\le
+       \exp\{tB_D(w)+t^2V_I(w)/2\},\quad t\ge0.}
+ \tag{S15.6}
 \]
-No union bound over the doubly exponential class of
-all functions on the pattern space is used.
-
-Put \(T(x)=\log\log\log(e^{e^e}+x)\) and
-\(L(x)=\lfloor a_0T(x)^{1/3}\rfloor\), with a small
-common \(a_0>0\). Then, for every fixed \(p\),
-\[
- \left\|\|\eta_{L(\chi)}-\nu_{g,L(\chi)}\|_{\rm TV}
-                              \right\|_{L^p(\mathbb Q_{g,w})}
-       \le C_p e^{-b_pT(\chi)} .
- \tag{S14.13}
-\]
-This is simultaneous convergence over all bounded
-functions on a growing window, uniformly over the
-normalized \(g\in[0,\infty]\) family and arbitrary
-nonnegative summable sources with \(\chi\to\infty\).
-
-Equip the whole bond space with the ultrametric
-\(d_\kappa(\omega,\omega')=e^{-\kappa j}\), where \(j\)
-is the first window radius on which they differ.
-A maximal finite-window coupling gives
-\[
- \mathcal W_\kappa(\mu,\nu)
-       \le\|\mu_L-\nu_L\|_{\rm TV}+e^{-\kappa(L+1)}.
-\]
-Consequently
-\[
- \|\mathcal W_\kappa(\eta_{C,w},\nu_g)\|_{L^p(\mathbb Q_{g,w})}
-       \le C_p e^{-c_pT(\chi)^{1/3}}.
- \tag{S14.14}
-\]
-
-### Adaptive choices, sampled roots and complete fields
-
-The transport inequality bounds
-\(\sup_f|\eta(f)-\nu_g(f)|\) pathwise over a common bounded
-\(d_\kappa\)-Lipschitz class, equivalently a common
-exponential-locality class. Thus a rule may observe
-\((\omega,C)\) and then choose one function \(f_{\omega,C}\).
-Its discrepancy still obeys S14.14 without a selection
-independence assumption.
-
-The same chosen function must be used at every root in
-that cluster. Its IIC mean \(\nu_g(f_{\omega,C})\) can be
-random. It is not replaced by a deterministic scalar.
-Independent adaptive choices at each root and unrestricted
-cluster-membership labels are outside the conclusion.
-
-Conditional on the selected cluster, sample \(k\) roots
-independently with probabilities \(w_x/W_C\). Their law
-is \(\eta^{\otimes k}\), so growing-window product error
-is bounded by \(C_pk e^{-b_pT(\chi)}\). This permits a
-growing number of sampled roots. It is a conditional
-sampling experiment under the original squared-mass bias,
-not an asserted \(k\)-source current theorem.
-
-For a bond-measurable function choice once per cluster,
-CET21–CET29 compares
-\[
- (V_{R,g}^s)^{-1/2}
-       \sum_xu(x/R)s_x f_{\omega,C(x)}(\tau_x\omega)
-\]
-with the field retaining
-\(\nu_g(f_{\omega,C(x)})\) on each cluster. The residual
-is \(O(e^{-c_pT(R)^{1/3}})\) in every fixed
-\(L^p(H_{-5})\), with Gaussian marginal field envelopes.
-Entire Schwartz sources, all fixed derivatives and
-actual magnetic reweighting TV/log-normalizer differences
-inherit the rate. Conditional fair coloring is retained;
-the choices may use bonds but not cluster colors.
-
-### An exact limit on the topology
-
-At the original Ising endpoint the rooted FK IIC law
-is nonatomic. CET30–CET31 proves this from the ordinary
-FK one-edge probabilities: infinitely many prescribed
-closed edges have exponentially small cylinder
-probability; a pattern with only finitely many closed
-edges contains arbitrarily many open plaquettes, whose
-redundant distinguished edges also give an exponentially
-small cylinder probability.
-
-Every empirical measure \(\eta_{C,w}\) has countable
-support. Therefore
-\[
- \boxed{\|\eta_{C,w}-\nu_I\|_{\rm TV}=1}
- \tag{S14.15}
-\]
-at every scale. The growing-window and product-metric
-claims are compatible with this exact obstruction.
-
-None of these static empirical theorems identifies
-GCR's response-weighted merger law with \(\mathbb Q\).
-Its extra response bias and possibly nonlocal velocity
-remain a separate problem.
-
-## 4. A sharper infrared input and scale-coverage criterion
-
-The new
-[infrared-hardening-selection.md](../work/infrared-hardening-selection.md)
-(IHS1–IHS31) first records a necessary fixed-model
-tightness test. With \(s=3-2\Delta\in(1,2)\), set
-\[
- A_{g,s}(R)=\sup_{1\le r\le R}\chi_g(r)/r^s .
-\]
-MMS and the common reflected lower estimate CIP36 imply
-\[
- A_{g,s}(R)\ge c_sR^{2\Delta-3/2}.
- \tag{S14.16}
-\]
-The same bound holds for the running variance of a
-positive bump at normalization \(r^{-(3-\Delta)}\).
-GHS and Paley–Zygmund turn tightness of that one bump
-over all radii of a fixed model into a uniform variance
-bound. Hence any such fixed-power tight family must have
-\[
- \boxed{\Delta\le3/4.}
- \tag{S14.17}
-\]
-No pointwise two-point exponent or moment limit is
-assumed. This is a smeared-law consequence of the
-published reflected inequality, not a determination
-of the exponent. Tightness only along a moving
-\(g(R)\) does not control the required same-model
-running envelope.
-
-### A quantitative conversion from laws to sources
-
-For finite real source vectors \(X,Y\) with BL distance
-at most \(\epsilon\) and a common Gaussian envelope,
-IHS13–IHS14 proves
-\[
- \sup_{\|z\|_1\le H}
-       |Ee^{z\cdot X}-Ee^{z\cdot Y}|
- \le C\epsilon e^{C\sqrt{\log(e/\epsilon)}},
-\]
-\[
- |Ep(X)-Ep(Y)|
-       \le C_k\epsilon[\log(e/\epsilon)]^{k/2}
- \tag{S14.18}
-\]
-for each fixed degree-\(k\) monomial. Fixed entire-source
-derivatives have the corresponding bound.
-
-The source envelope does not have to be imposed as an
-extra IR hypothesis. A sufficiently accurate law
-certificate at one positive bump, together with the
-actual soft GHS inequality and Paley–Zygmund, bounds
-its variance. The usual positive-source cube argument
-then supplies common Gaussian envelopes for all
-Schwartz tests, and passes them to the candidate limit.
-
-### The unproved infrared hypothesis remains explicit
-
-Suppose only a sequence \(g_j\uparrow\infty\) is
-certified, with onsets \(L_j\), fixed amplitudes
-\(c_j\to c_\infty\in(0,\infty)\), and a common candidate
-field \(\Phi_*\). The needed law-only estimate is
-\[
- d_{\rm BL}\left(
- \mathcal L\left(c_jR^{-(3-\Delta)}
-        \sum_x\phi_xF(x/R)\right),\,
- \mathcal L(\Phi_*^F)\right)
-       \le C_F\rho(L_j/R),\qquad R\ge L_j,
- \quad \rho(u)\to0 .
- \tag{S14.19}
-\]
-**This estimate is not proved for the actual family.**
-It retains the exact critical free state and a fixed
-amplitude for each model. It is not supplied by local
-prior convergence or within-model physical/sign projection.
-
-SW's actual-quartic comparison and the soft-side
-variance bootstrap then give the finite comparison
-cost
-\[
- (R^s/g_j)^{1/6}
-   +|c_j/c_\infty-1|+C_F\rho(L_j/R)
- \tag{S14.20}
-\]
-for the law. S14.18 supplies explicit entire-source
-and all fixed moment versions without a separate
-infrared moment-convergence premise.
+No independence of sitewise disagreements is assumed.
+For arbitrary signed sources, their coupled difference
+is bounded by \(2T_{|w|}\).
 
 Define
 \[
- \mathcal G(L)=\sup\{g_j:L_j\le L\}.
+ \Theta_p(\epsilon)
+  =\epsilon^{1/p}
+       [\log(e/\epsilon)]^{(p-1)/(2p)}.
 \]
-IHS21–IHS22 proves the exact window-selection equivalence
+If \(\sqrt{V_I(w)}\le B\) and \(B_D(w)\le\epsilon B\),
+then \(\|T_w\|_p\le C_pB\Theta_p(\epsilon)\).
+This follows by combining its small first moment
+with its Gaussian upper tail.
+
+### The complete radial density has a weighted estimate
+
+Keep the physical exterior coordinate \(\psi\) in SCH's
+exact radial comparison. If \(r_\psi\) is the complete
+sign-density ratio against its Ising law with the same
+boundary-layer fields, and \(\alpha=|\Lambda_L|/g\le1\),
+the all-state radial exponential bound gives
 \[
- \mathcal G(R)/R^s\to\infty
- \quad\Longleftrightarrow\quad
- \exists j(R):\
-    g_{j(R)}/R^s\to\infty,\quad L_{j(R)}/R\to0 .
- \tag{S14.21}
+ \boxed{\|r_\psi-1\|_{L^2(\Pi)}\le C\alpha,\qquad
+          E_\nu e^{2A_D(\psi)}\le C.}
+ \tag{S15.7}
 \]
-This concerns coverage by the stated SW/IR method, not
-a necessary condition for every possible proof.
+The proof averages the unbounded exterior amplitudes
+without truncation. Conditioning the outer sign layer
+leaves an ordinary Ising boundary specification.
 
-For increasing onsets the criterion becomes
-\(L_{j+1}/g_j^{1/s}\to0\), retaining the gaps between
-certified models. It yields an increasing stepwise
-hardening path valid on every real mesh. When
-\(\rho(u)\le Cu^\omega\), balanced switch radii are
+In the conditional maximal coupling, the unmatched
+source moment is weighted by \(|r_\psi-1|\).
+Cauchy--Schwarz now costs an Ising-scale Gaussian source
+moment, instead of the deterministic absolute coefficient
+sum. Gluing to the monotone boundary coupling and
+recovering the actual radii yields
 \[
- T_j=g_j^{1/(s+6\omega)}
-                     L_{j+1}^{6\omega/(s+6\omega)} .
- \tag{S14.22}
+ \boxed{
+ \left\|\sum_xq_x(\phi_x-\sigma_x)\right\|_p
+ \le C_p\left[
+ B\{\alpha^{1/p}+\Theta_p(\epsilon)\}
+       +g^{-1/2}\sum_x|q_x|\right],}
+ \tag{S15.8}
 \]
-A fixed multiplicative hardness grid is enough if its
-individual onset ratios vanish. An explicit numerical
-onset example shows that arbitrarily sparse favorable
-individual windows need not cover all radii.
+when \(B\ge\sqrt{V_I(|q|)}\) and \(B_D(|q|)\le\epsilon B\).
+Both marginal sources have common Gaussian envelopes
+at this scale. A small Gaussian norm of their difference
+is not asserted.
 
-Under S14.19 and the coverage/amplitude hypotheses,
-the original Ising laws and all mixed Schwartz moments
-transfer to \(\Phi_*\). Nonzero normalization,
-non-Gaussianity, OS, smooth off-diagonal functions and
-full conformal covariance of that candidate still
-require their own proof.
+### The new full-field schedule
 
-## 5. Retained interfaces and the next substantive targets
+Let \(n=\lceil1/a\rceil\), choose \(\eta_n\to0\), and set
+\(K_n=\lceil4n/\eta_n\rceil\).
+Choose \(L_n>K_n+1\) with
+\[
+ m_I^+(L_n-K_n-1)\le\frac{\eta_n}{C_0n}.
+\]
+A sufficient running-maximum hardness cutoff is
+\[
+ \boxed{
+ g\ge G_n,\qquad
+ \widetilde G_n\ge C\max\left\{
+     g_0,n,\frac{|\Lambda_{L_n}|}{\eta_n},
+                    \frac{n^2}{\eta_n^2}\right\},\qquad
+ G_n=\max_{2\le j\le n}\widetilde G_j.}
+ \tag{S15.9}
+\]
+This retains the inverse of the original Ising boundary
+modulus. It no longer asks for an exponentially small
+sitewise mismatch budget.
 
-| Record | Current role and limitation |
+At common original-Ising variance normalization,
+SCB21–SCB24 gives
+\[
+ \|\Psi_{\nu,a}(f)-\Psi_{I,a}(f)\|_1
+                        \le C\eta_nS_4(f),
+ \qquad
+ \|\Psi_{\nu,a}-\Psi_{I,a}\|_{L^p(H_{-5})}
+        \le C_p\Theta_{\max(p,2)}(\eta_n),
+ \tag{S15.10}
+\]
+together with Gaussian marginal envelopes in \(H_{-19/4}\).
+These are uniform over every allowed state and order.
+They also hold after own second-moment normalization,
+centering, or own centered-variance normalization,
+with the recorded rates.
+
+For every fixed finite Schwartz source family and
+complex source radius \(H\),
+\[
+ \sup_{\|z\|_1\le H}
+   |E_\nu e^{z\cdot Y_\nu}-E_Ie^{z\cdot Y_I}|
+ \le C_fH\Theta_2(\eta_n)e^{C_fH^2}.
+ \tag{S15.11}
+\]
+Fixed entire-source derivatives and all mixed moments
+follow. This proof uses small \(L^2\) coupling and
+Gaussian marginal envelopes, without first proving
+small Gaussian norm of the difference.
+
+Choose the single schedule \(\eta_n=e^{-n}\).
+For every fixed target amplitude \(c>0\) and
+\(\Delta\in(1/2,1)\), the conversion to pure powers
+costs \(d_a\le C_ca^{1/2-\Delta}\). Consequently
+\[
+ \|\Phi_{\nu,a}-\Phi_{I,a}\|_{L^p(H_{-5})}
+ \le C_{p,c}a^{1/2-\Delta}
+       e^{-n/q}(1+n)^{(q-1)/(2q)},\quad q=\max(p,2),
+\]
+and the fixed pure-power entire-source error is bounded by
+\[
+ C_{f,H}d_a e^{-n/2}(1+n)^{1/4}e^{C_{f,H}d_a^2}
+                       \longrightarrow0 .
+ \tag{S15.12}
+\]
+Here \(d_a^2=O(n^{2\Delta-1})=o(n)\).
+No bounded target-variance premise is needed.
+These comparisons transfer limits; they do not create them.
+
+Only under the separate hypothesis
+\(m_I^+(r)\le C_\kappa(1+r)^{-\kappa}\) does this give the
+explicit universal sufficient entire-source band
+\[
+ \boxed{g\ge e^{C_\kappa n}.}
+ \tag{S15.13}
+\]
+For polynomial \(\eta_n\), the variance-normalized
+entire-source cutoff is polynomial under that same
+unproved boundary hypothesis.
+SCH's cheaper quasipolynomial law-and-fixed-moment band
+remains separate.
+
+The 2025 paper of van Engelenburg, Garban, Panis and
+Severo explicitly leaves polynomial one-arm upper
+bounds in \(d=3\) open, both in infinite volume and in
+a wired box. Its Proposition 2.5 supplies the ordinary
+Ising covariance inequality used above; its
+higher-dimensional boundary rates do not supply
+S15.13's premise.
+
+## 3. Synchronization from separate infrared certificates
+
+The new
+[infrared-certificate-compatibility.md](../work/infrared-certificate-compatibility.md)
+(ICC1–ICC29) improves what a hypothetical infrared
+construction must provide.
+
+Let \(s=3-2\Delta\), \(g_j\uparrow\infty\),
+\(X_{R,j}=R^{-(3-\Delta)}\sum_x\phi_x\delta_{x/R}\),
+and let \(X_{R,I}\) denote the same Ising normalization.
+Assume separate candidates \(\Theta_j\), fixed
+amplitudes \(c_j>0\), and onsets \(L_j\), with
+\[
+ E\Theta_j(f_0)^2=1,\qquad
+ d_{\rm BL}\bigl(\mathcal L(c_jX_{R,j}^{F}),
+                      \mathcal L(\Theta_j^{F})\bigr)
+       \le C_F\rho(L_j/R),\quad R\ge L_j.
+ \tag{S15.14}
+\]
+The constants and modulus are common; the candidates
+and amplitudes need not initially be common, bounded,
+or convergent. **These actual infrared certificates
+are not constructed in this batch.**
+
+The common unit-bump second moment first supplies
+tightness of that bump. The law certificate, actual
+soft GHS, and Paley--Zygmund then give common Gaussian
+source envelopes before any hardening comparison.
+
+The effective hardness must retain the amplitude:
+\[
+ G_j^{\rm eff}=c_j^2g_j,\qquad
+ h_j(R)=\left(\frac{R^s}{c_j^2g_j}\right)^{1/6},
+ \qquad
+ D_j(R)=h_j(R)+m(\rho(L_j/R)),\quad
+ m(t)=t\log(e/t).
+ \tag{S15.15}
+\]
+The \(m\) term is IHS's law-to-second-moment cost.
+SW supplies a common Ising overlap comparison at this
+effective hardness.
+
+At any simultaneous sufficiently good radius,
+\[
+ \boxed{
+ |\log(c_j/c_k)|
+  +d_{\rm BL}(\mathcal L(\Theta_j^F),
+                          \mathcal L(\Theta_k^F))
+       \le C_F[D_j(R)+D_k(R)].}
+ \tag{S15.16}
+\]
+Indeed the common Ising bump standard deviation \(q_R\)
+satisfies \(|c_jq_R-1|\le CD_j(R)\). This controls the
+amplitude ratio and compares both candidates with the
+same variance-normalized Ising field.
+
+If adjacent overlap radii \(R_j\) obey
+\[
+ e_j=D_j(R_j)+D_{j+1}(R_j),\qquad
+ \sum_j e_j<\infty,\qquad E_j=\sum_{n\ge j}e_n,
+ \tag{S15.17}
+\]
+then
+\[
+ |\log(c_j/c_\infty)|\le CE_j,\qquad
+ d_{\rm BL}(\mathcal L(\Theta_j^F),
+                       \mathcal L(\Theta_\infty^F))
+                   \le C_FE_j
+\]
+for a common random tempered distribution and
+\(0<c_\infty<\infty\).
+Common Gaussian envelopes give all mixed moments
+and entire-source convergence.
+One sums the law errors first and applies IHS's analytic
+conversion once to \(E_j\); summability of the larger
+edgewise analytic errors is not required.
+
+A more flexible comparison graph may replace the chain:
+vanishing weighted tail diameter in the graph metric
+is sufficient for the same synchronization.
+
+If \(L_j\uparrow\infty\) are ordered, the summable chain
+also implies
+\[
+ L_{j+1}/g_j^{1/s}\to0.
+\]
+Thus IHS's increasing stepwise choice covers all large
+real radii, and
+\[
+ d_{\rm BL}\bigl(\mathcal L(c_\infty X_{R,I}^F),
+                           \mathcal L(\Theta_\infty^F)\bigr)
+ \le C_F[h_j(R)+\rho(L_j/R)+E_j]
+ \tag{S15.18}
+\]
+at every good scale using index \(j\).
+The full \(\mathcal S'\) law, all mixed moments and
+entire-source versions follow from the common envelopes
+and the stated analytic conversion. Non-Gaussianity
+and conformal properties of the candidate require
+additional established inputs.
+
+If \(\rho(u)\le Cu^\omega\), define
+\[
+ \xi_j=
+ \frac{L_{j+1}}{\min(c_j^2g_j,c_{j+1}^2g_{j+1})^{1/s}},
+ \quad
+ \alpha=\frac{s\omega}{s+6\omega},\quad
+ \beta=\frac{s}{s+6\omega}.
+\]
+An explicit sufficient condition is
+\[
+ \sum_j\xi_j^\alpha[\log(e/\xi_j)]^\beta<\infty .
+ \tag{S15.19}
+\]
+The amplitudes cannot be dropped from this test before
+their synchronization is proved.
+
+ICC24–ICC29 supplies two abstract Gaussian counterexamples.
+Favorable coverage and merely vanishing adjacent
+comparisons can coexist with oscillating amplitudes;
+even fixed amplitudes can coexist with oscillating
+two-source covariances. These are counterexamples to
+an abstract inference, not Gibbs-model counterexamples.
+The actual overlap budgets are substantive hypotheses.
+
+## 4. The merger law has an exact static density
+
+The new
+[merger-palm-transport.md](../work/merger-palm-transport.md)
+(MPT1–MPT30) retains GCR's complete positive flow and
+its bounded velocity \(r=J_A/J_B\).
+
+Open a merger arrow and record its head configuration
+\(\eta\) and joined cluster \(C\). For each bridge \(e\)
+of that cluster, deletion splits its source mass
+\(M_C=a_e+d_e\). With
+\[
+ j_B^\uparrow(\eta,e)
+    =J_B(\eta^{e,0},e)/\pi(\eta),\qquad
+ \ell_C=\sum_{e\in\operatorname{Br}(C)}
+            \frac{2a_ed_e}{M_C^2}j_B^\uparrow(\eta,e),
+\]
+the exact head-cluster density is
+\[
+ \boxed{
+ \frac{d\mathbb M^\uparrow}{d\mathbb Q}
+          =D=\frac{\ell_C}{\Gamma},\qquad
+ E_{\mathbb Q}\ell_C=\Gamma=\Theta/W.}
+ \tag{S15.20}
+\]
+The selected bridge is then drawn from the normalized
+summands. Including the same bridge kernel on the
+reference side costs no further relative entropy.
+
+At fixed finite law and source, both
+\[
+ h=E_{\mathbb Q}D\log D,\qquad
+ A_q=\|D\|_{L^q(\mathbb Q)},\quad q>1,
+ \tag{S15.21}
+\]
+are convex functions on GCR's compact common-flow
+polytope, and minima are attained. This provides
+concrete finite certificates; no critical-scale
+smallness of their values has been proved.
+
+At Ising with the canonical FK heatbath flow,
+\(j_B^\uparrow=(1-q_\beta)\Delta_eu_B\),
+\(q_\beta=p/(2-p)\), \(p=1-e^{-2\beta}\).
+Thus the density is a weighted bridge activity times
+an integrated disagreement count. Static IIC results
+do not bound that dynamical factor.
+
+### Information budgets transfer the empirical theorem
+
+If \(P\ll Q\), \(h=D(P\|Q)\), \(0\le X\le1\),
+and \(E_QX^2\le\epsilon\), define
+\[
+ \mathcal U(h,\epsilon)
+   =1\wedge\inf_{t>0}
+       \frac{h+\log[1+(e^t-1)\epsilon]}{t}.
+\]
+An exponential tilt and the convex chord bound give
+\[
+ \|X\|_{L^p(P)}
+       \le\mathcal U(h,\epsilon)^{1/\max(p,2)},\qquad
+ \mathcal U(h,\epsilon)
+       \le1\wedge
+          \frac{2h+2\sqrt\epsilon}{\log(1/\epsilon)}.
+ \tag{S15.22}
+\]
+CET's growing-window squared error is \(Ce^{-cT}\),
+\(T=\log\log\log(e^{e^e}+\chi)\).
+Thus \(h=o(T)\) suffices for growing-window TV and
+whole product-space transport under this bias.
+A bounded entropy alone generally gives a power of
+\(1/T\), not CET's faster stretched-exponential rate.
+A suitable fixed-order density bound
+\(A_q\le e^{aT}\), with sufficiently small \(a>0\),
+retains that faster rate.
+
+Deleting the selected edge is independently inexpensive.
+Couple its two empirical measures using the same root.
+The one-edge change gives, pathwise,
+\[
+ \mathcal W_\kappa(\eta_{C,w},\eta_{C,w}^{e,0})
+       \le1\wedge C_\kappa\|w\|_\infty/M_C,
+ \quad
+ E_{\mathbb Q}\mathcal W_\kappa
+       \le1\wedge
+          \frac{C_\kappa\|w\|_\infty\|w\|_1}{W}.
+ \tag{S15.23}
+\]
+For a fixed bump at radius \(R\), this last bound is
+\(O(R^{-1})\), using \(W_R\ge cR^4\).
+The same entropy inequality pays its change of bias.
+
+The pre-merger measure controlled in this way is
+exactly
+\[
+ \eta_{C,w}^{e,0}
+  =\frac{a_e}{M_C}\eta_{C_e^-,w}^{e,0}
+       +\frac{d_e}{M_C}\eta_{C_e^+,w}^{e,0}.
+ \tag{S15.24}
+\]
+It is a weighted mixture. Its convergence does not
+imply convergence of each component.
+
+All actual merger statements keep the finite graph
+and then the ordered limsup. MPT23 uses conditional
+coloring to pass the static collision trace to the
+infinite law; it does not assert a separate infinite
+flow or merger process.
+Adaptive common marks and products of sampled roots
+are covered once the corresponding density budget
+is paid.
+
+The density budget itself, the two-component mass
+geometry, and multiplication by the actual thermal
+amplification \(\Gamma\) remain separate obligations.
+The entire two-uniform-color source from GCR is not
+identified with a bounded Lipschitz functional of one
+empirical environment. The MPT30 three-vertex example
+has bounded density but nonzero calibrated fourth
+response, illustrating this distinction.
+
+## 5. Retained interfaces and next substantive targets
+
+| Record | Current role and remaining scope |
 | --- | --- |
-| [GCR](../work/geometric-cluster-response.md) | Positive merger-response flow for the original complete score, with the actual critical/calibration mismatch. MRL removes paid generator directions from its response, without claiming positivity for the residual. |
-| [GF](../work/critical-geometric-flow.md) | Complete source drift cancels and its common rate is paid by QCM40. The ordered residual extensive geometry is still open. |
-| [QCM/CIP](../work/compactified-current-projection.md) | Global normalized IIC and quantitative within-model projection through pure quartic and Ising. CET strengthens static empirical environments and adaptive choices. |
-| [CH/GT](../work/global-completion-transport.md) | Global relative threshold approximation and qualitative alphabet cutoffs. SCH improves the separate all-order hardness branch. |
-| [UCH/SCH](../work/static-completion-hardening.md) | All-state completion hardening. The exponential-volume Poisson cost is removed; the original Ising boundary modulus and radial/source costs remain. |
-| [HH/SW](../work/susceptibility-adaptive-window.md) | Efficient actual-quartic comparison and susceptibility-adaptive windows. IHS supplies sparse-certificate selection and quantitative law-to-source conversion. |
-| [CK](../work/conditional-completion-transport.md) | Explicit finite calibrated-box alphabet control. An effective infinite own-critical alphabet-versus-scale rate is still absent. |
-| [RP](../work/reflection-positive-pair-family.md) | Exact Gaussian resolvent reference and its separate comparison window. |
-| [QB](../work/quartic-boundary-capture.md) | Actual-critical free-box capture, retaining its inherited proof status. |
+| [BRB/MRL](../work/block-response-reduction.md) | Local-generator directions and now whole block conditional fluctuations have paid normalized response. The complete exterior-score response remains. |
+| [GCR/MPT](../work/merger-palm-transport.md) | Exact positive merger representation, head density and information certificates. Actual density control, two-component geometry and thermal amplification remain. |
+| [SCB/SCH](../work/source-weighted-completion-boundary.md) | All-state completion hardening with source-weighted boundary means and exact radial densities. The inverse original-Ising boundary modulus is retained. |
+| [ICC/IHS](../work/infrared-certificate-compatibility.md) | Separate IR certificates can synchronize shape/amplitude under quantitative overlap. Actual certificates and compatibility budgets are still missing. |
+| [CET/QCM/CIP](../work/cluster-environment-transport.md) | Uniform actual-family static empirical transport and within-model projection are retained. Full-environment TV is still exactly one at Ising. |
+| [CH/GT](../work/global-completion-transport.md) | Global relative threshold and qualitative alphabet cutoffs are retained; these do not construct an IR limit. |
+| [HH/SW](../work/susceptibility-adaptive-window.md) | Efficient actual-quartic hardness/susceptibility windows remain distinct from arbitrary completion-state estimates. |
+| [CK](../work/conditional-completion-transport.md) | Finite calibrated-box alphabet estimates are retained; an effective infinite own-critical alphabet-versus-scale rate is still absent. |
 
 The next substantive targets are:
 
-1. **The complete residual response after MRL37.** Bound the
-   normalized source covariance of the remaining thermal,
-   nonlinear-star and complete finite-softness terms, or
-   construct further local correctors with the allowed norm
-   growth and a separately controlled residual. A large finite
-   Poisson inverse without that norm control is insufficient.
-2. **An efficient completion bridge with the boundary paid.**
-   SCH removes the volume-exponential obstacle. Quantify the
-   original Ising boundary modulus or find a source-weighted
-   comparison that pays less than a sitewise boundary error.
-   The weaker law/moment band and stronger entire band must
-   remain distinct.
-3. **An actual homogeneous infrared certificate.** Construct
-   S14.19 with fixed amplitudes and favorable onsets satisfying
-   S14.21. The necessary exponent range is now
-   \((1/2,3/4]\) for any successful pure-power tight candidate,
-   but its exponent, amplitude and limiting law remain unknown.
+1. **The exterior response in S15.4.** Estimate the
+   extensive covariance of the complete conditional
+   exterior scores, or identify a further controlled
+   reduction. A single-density tail estimate or a
+   boundary-shell cardinality bound is insufficient.
+2. **Actual merger information and geometry.** Bound
+   the new convex density certificate or its Ising
+   disagreement-time representation, then retain the
+   extra two-component and thermal response factors.
+   Static empirical concentration alone does not pay
+   these factors.
+3. **An actual infrared construction with compatible
+   overlaps.** Produce S15.14 and S15.17 or the more
+   flexible comparison-graph criterion. The common
+   candidate and amplitude would then follow; they
+   do not have to be assumed independently.
+4. **The original critical Ising boundary cost.**
+   Quantify its weighted mean or inverse modulus.
+   SCB substantially reduces the required accuracy,
+   but a polynomial boundary rate is still an open
+   input rather than a theorem supplied by this batch.
 
-The original non-Gaussian full conformal-limit target is not
-closed by any of these reductions.
+The original Ising non-Gaussian, full Möbius-covariant
+all-mesh limit remains unproved. The fixed-model
+pure-power tightness restriction \(\Delta\le3/4\)
+from IHS remains a necessary condition, not an
+identification of the exponent.
 
 ## 6. Provenance, concurrency and publication
 
 The batch started at
-72fac8dfd3ce22046613bbb7708529c565556f4f.
-All 63 existing own-unit files matched that remote tree.
-The comparison from preceding own commit c88650fd contained
-only session-10 nonlinear gluing, capture and terminal-return
-work. Its paths and commit summary were inspected; no theorem
-was imported and there was no own-unit overlap.
+63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
+All 67 existing own-unit files matched the remote
+blob hashes before the new working mirror was made.
+The root instructions were read and unchanged.
 
-A late refresh to b488475ddcf8af3bd41010a646d909d8e4ab5515
-added only session-8 global growing odd projection,
-standardized block response and nonlinear macroscopic tilt
-work. Its paths and commit summary were inspected. The
-present MRL odd projection is derived from the already
-pinned GWR insertion moments and QCM37; no unexamined result
-from that later refresh is imported. Other units remain
-read-only.
+A refresh to e476d31912218c7b6f626411a95fdb46ad755a39
+added only session-9 axial-contact, thermal-subtraction,
+reflected-source and plane-spectral work.
+Its changed paths and commit summary were inspected;
+there was no own-unit overlap. No theorem from that
+new work is imported in this batch.
 
-A final refresh to fda7cbce9b472820753016f19dd642be9f3b9b9c
-added only session-10 pinned damping, capture-depth,
-critical-mode and sequential-return work. Its comparison
-paths and commit summary were inspected; no theorem was
-imported. All 63 existing own-unit blobs and the root
-instructions remained unchanged, with no own-unit overlap.
+A further refresh to a8e038ba512e804786b6aa2262eeffcd5655df91
+added only session-6 quenched normalization, cumulative
+pin, dilation-drift and critical-tangent work. Its
+changed paths and commit summary were inspected; no
+theorem was imported. All 67 existing own-unit blobs
+and the root instructions remained unchanged, and the
+new manuscript paths had no concurrent collision.
 
 The root read all four new manuscripts for integration.
-The response researcher read the relevant complete local
-sign-action, heatbath, odd-insertion and critical-response
-inputs, and session 6's first-shift note in full. The static
-researcher read the retained UCH/CH radial and all-state
-scopes. The infrared researcher read IO/HH/SW and the
-pointwise reflected source. The environment result uses the
-exact IM empirical identities and QCM's complete window
-estimate. Detailed read scopes are recorded in the notes.
+The response researcher read the complete MRL and
+relevant HF/GF action and response inputs. The boundary
+researcher read SCH in full and the relevant all-state
+radial and full-field conventions. The infrared
+researcher read IHS/IO and the required SW/HH amplitude
+accounting. The new merger note reads GCR in full and
+uses CET's collision and transport estimates directly.
+The detailed read scopes are recorded in the notes.
 
-The primary Duminil-Copin--Panis model, MMS footnote and
-Theorem 1.3 were opened directly, including by the root
-for integration. The new smeared running-envelope inference
-is derived from those inputs and CIP's previously recorded
-uniform parameter accounting. No new critical-exponent
-value or priority claim is made.
+The primary
+[van Engelenburg–Garban–Panis–Severo paper](https://arxiv.org/html/2510.23423v1)
+was opened directly, including by the root: the
+discussion after Theorem 1.12 records the dimension-three
+boundary-rate obstacle, and Proposition 2.5 states
+the ordinary Ising covariance domination used in SCB.
+No higher-dimensional result is extrapolated.
 
-The payload comprises four new manuscripts, ten single-line
-continuation pointers and this handoff. Lightweight equation,
-delimiter, local-link, text and exact-payload checks accompany
-publication. MRL's finite Walsh coefficients also have an
-exact 64-state rational calculation. These checks do not
-constitute formal certification of an infinite critical theorem.
+The intended payload is four new manuscripts, eight
+single-line continuation pointers and this handoff.
+Lightweight equation-tag, delimiter, local-link, text,
+pointer-preservation and exact-payload checks accompany
+publication. The actual model hypotheses and unpaid
+conditions remain explicit; these document checks do
+not formally certify an infinite critical theorem.
 
 Publication uses a fresh main tree and a non-forced
 expected-head update, preserving concurrent work.
 GitHub access worked; no cache reset was needed.
-One consolidated Forum notice is reserved for these major
-cross-unit results after the commit and remote contents
-are verified.
+One consolidated Forum notice is reserved for the
+major cross-unit results after commit and remote
+content verification.
 
-On resumption, reread ENTRY.md in full and refresh main.
-Continue from the complete response modulo paid local
-generator directions, the original-Ising boundary cost,
-or a homogeneous infrared construction meeting the sparse
-coverage criterion. Do not reopen the static environment
-mean, the complete-mark rate or the old exponential-volume
-Poisson cost as unpaid gaps without new evidence.
+On resumption, reread ENTRY.md in full and refresh
+main. Continue from the exterior-score covariance,
+the merger density/geometry budget, the improved
+source-weighted boundary cost, or actual compatible
+IR certificates. Do not reopen already paid local
+conditional fluctuations, static empirical means
+or the old exponential-volume hardening cost without
+new evidence.
