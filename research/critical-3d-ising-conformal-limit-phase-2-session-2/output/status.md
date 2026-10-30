@@ -1,8 +1,303 @@
 # Research status — Phase 2, session 2
 
-Updated: 2026-10-30 (Asia/Shanghai). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
+Updated: 2026-10-31 (Asia/Shanghai). Task type: exploration. Lead: Lacia. The complete unit [ENTRY.md](../ENTRY.md) was read before research and on continuation. This record reports written derivations; it does not claim a complete independent proof audit, Lean verification, or literature novelty.
 
-## Latest direction-2 continuation: edge elimination, chart transfer and actual field laws
+## Latest direction-2 continuation: hard seed actions, smooth sources and spatially graded references
+
+This batch continues the unit publication
+d1e25d579a822913b0a8e4f9221e7c42dd119034, which was also remote
+main at intake. The complete ENTRY and root guide were reread.
+New derivations were checked at their added steps; the adopted
+ordinary mass and sampler inputs were not independently audited
+again. Other units remain read only. The original conformal-limit
+proposition remains open.
+
+Four complementary results improve the complete local-action
+and actual-source interfaces. A finite-radius independent-seed
+model has the full old hard connected action, with paid transport
+to the original law on growing windows. Smooth inhomogeneous
+sources now pay the original exceptional geometry. The decoder
+comparison is performed under the actual source-tilted seed law.
+Finally, a spatially graded strong reference has a globally
+bounded density error, removing the unknown critical response
+modulus at the explicit cost of a nonuniform global range.
+
+| New note | Delivered object |
+|---|---|
+| [Finitary polymers](../work/balaban-finitary-polymers.md) | Complete complex/hard action for the finite-radius original separator sampler; actual old-law transport with its hard normalizer and rare positive moments. |
+| [Field-profile transfer](../work/balaban-field-profile-transfer.md) | Actual Schwartz-source mean profiles, slice-selector rarity, exceptional crossing bounds and paid full-core truncation inside a collared physical window. |
+| [Response locality](../work/balaban-response-locality.md) | Actual tilted-seed error bounds, complete normalizer and two-sided latent entropy control, and one consistent local source experiment. |
+| [Source uniformity](../work/balaban-source-uniformity.md) | Source-uniform physical transport from a balanced ghost; an autonomous spatially graded reference with whole-law/source bounds independent of a critical response rate. |
+
+### A complete hard action for the finite-radius seed model
+
+At each fixed original interior record tau, use BRL's common
+independent seed prior and coherent radius-k separator output.
+The original Boolean flag evaluated on that output is
+tilde b_x=b_x(S^[k]). It uses a seed collar of radius a_k, and
+its prior probability is at most p_b+p_E, where
+p_b=e^eta delta_0 and p_E=6n^2 epsilon_k. Disjoint seed collars
+are exactly independent at fixed tau.
+
+With c_k=(2a_k+1)^3 and D_k=(4a_k+1)^3-1, the complete insertion
+polynomial is an exact hard-core polymer gas on the overlap
+graph. For amplitudes bounded above by U, including arbitrarily
+negative and hard amplitudes, put
+
+\[
+ t=\max(1,e^U-1)(p_b+p_E)^{1/c_k}.
+\]
+
+The sufficient complex criterion is
+t exp(1+2a_k alpha)<1/(D_k^2+D_k+1). It gives the full
+connected logarithm, an exponentially summable retained-spin
+action, a zero-free neighborhood through hard suppression,
+and canonical complete seed/output marginals. The output
+satisfies every designated original hard flag exactly.
+
+Transport to the actual old law uses the original stronger
+positive moments, rather than the weaker seed-color rarity.
+For a candidate window of N cells, let
+Q=(delta_0 exp(s_(n,r)))^(1/8), q_E=p_E^(1/c_k), and retain
+the BSI hard-normalizer lower bound (1-p)^N. Cauchy--Schwarz
+and a common unnormalized submeasure give
+
+\[
+ \|P_{\rm old}-P_{\rm seed}\|_{\rm TV},\quad
+ \left|\frac{Z_{\rm seed}}{Z_{\rm old}}-1\right|
+ \le {\cal R}_N\sqrt{Np_E},\qquad
+ \log{\cal R}_N=O_U(N(p+Q+q_E)).
+\]
+
+The manuscript retains the exact moment envelope and target
+decoder-failure term. Both normalizers and any common actual
+interior law are integrated before normalization. No product
+replacement of the strong interior law is made.
+
+For N=O(n^s), K=kappa_0 log n, kappa_0>8192s and k=O(log n),
+one can pay arbitrary polynomial error with a fixed coarse
+seed collar. For a bounded physical window,
+s=3(1-zeta)/zeta when n is comparable to a^(-zeta).
+A stronger schedule Delta<d<zeta<1, k_a=ceil(a^(-d))
+pays full fixed Schwartz source cubes and every fixed sourced
+moment without a response modulus. This is a conditional
+decoder/action approximation with the exact strong law kept.
+
+The exact fixed-n infinite-radius action remains separate.
+A radius-R correction has an available bound of the form
+poly(n,R) exp(-cnR), whereas a volume-based KP allowance for
+its overlap with a positive density q of small activities
+costs exp(c_1 q R^3). Their product is not summable for fixed
+n and q>0. This disproves that proposed sufficient majorant,
+not locality of the old Ising hard action. Exponential coding
+volume or another paid sparse-support mechanism is still needed.
+
+### Genuine inhomogeneous sources pay the exceptional geometry
+
+For a homogeneous periodic reference mu_h and an absolutely
+summable field v, keep the actual normalized tilt
+mu_(h,v)=exp(sum v_i sigma_i)mu_h/mu_h(exp(sum v_i sigma_i)).
+The finite ordinary-pair DSS input passes to this precise law
+and to all additional finite real detail tilts. Translation
+covariance of the reference and source interpolation give
+
+\[
+ |m_{i+e}(h,v)-m_i(h,v)|
+ \le L(v):=C_{\rm IR}\sup_i\max_e
+       \sum_j\frac{|v_{j+e}-v_j|}{1+\|i-j\|_\infty}.
+\]
+
+For v_(a,j)=a^(3-Delta)f(aj), f Schwartz,
+L(v_a)=O(a^(2-Delta)). Zero-sum detail coordinates then obey
+the new mean estimate
+
+\[
+ \|\mu_{h,v}Y_I\|^2
+ \le C n^3 2^{-3J}L(v)^2|I|.
+\]
+
+The complete covariance trace is at most T_0|I|. An absolute
+row estimate, not a signed Loewner promotion of DSS, bounds
+its operator norm by C 2^(-J) R(I), where
+R(I)=sup_(x in I) sum_(y in I)(1+||x-y||_infinity)^(-1).
+For at most one cell per coordinate slice, R(I) is at most
+1+2 log(M+1), independently of transverse wandering.
+The BTU trace/operator exponential lemma now applies under
+the actual source law. Local density comparisons pay both
+the unchanged zero-source score and the original exterior
+mean profile under its actual changed exterior marginal.
+
+The BPC retained-chart transfer uses eight parity classes.
+For these slice selections the composite original bad flag
+d=c vee b has joint rate Q=n^(-kappa_0/8192+o(1)). Every
+connected crossing contains a selection with one cell per
+consecutive slice. Hence, on the full actual law,
+
+\[
+ \Pr\{\exists\ d\text{-bad component in }W_M
+                 \text{ of diameter}\ge R\}
+ \le3(2M+1)[(2M+1)^2Q]^{R+1}.
+\]
+
+For n comparable to a^(-zeta), the sufficient source schedule
+is zeta<(3-Delta)/3 and
+kappa_0>16384(1-zeta)/zeta. For every desired P, a fixed
+coarse diameter cutoff R_P makes the event O(a^P) in a fixed
+physical window, uniformly on bounded finite Schwartz source
+cubes. Use an outer collar to control full-lattice cores
+meeting the target: a core exiting the outer box already
+contains a paid large induced path there. Complete exceptional
+submeasures and polynomially bounded outputs retain the bound.
+
+This is a crossing/core estimate with explicit selector entropy.
+It is not a volume-uniform joint activity norm for dense
+animals. General far nonlinear weights need not preserve the
+ordinary-pair covariance input and remain outside this result.
+
+### The local decoder is paid under its actual sourced law
+
+On the common record/seed space let P and Q_k be the exact
+and approximate physical source tilts, respectively. At fixed
+record, far approximate source factors are independent of a
+chosen local failure event. Their cancellation leaves only
+the near-source oscillation B_k. With p_k the prior local
+failure parameter and c_k seed colors, define
+r=p_k exp(B_k), q=r^(1/c_k). The new theorem proves
+
+\[
+ Q_k(E_I=1)\le q^{|I|},\qquad Q_k(E_x=1)\le r,
+\]
+
+uniformly in the actual strong record marginal. It does not
+reuse the independent seed prior after a source tilt.
+If the likelihood discrepancy is bounded by
+epsilon+sum_x A_x E_x, the positive failure expansion gives
+L(t)=sum_x log[1+q(exp(tA_x)-1)]. The full log-normalizer
+error is at most epsilon+L(1), and both directed latent KL
+divergences are at most
+
+\[
+ \tfrac12 e^{2\epsilon+B_0+L(1)}
+       [(\epsilon+L'(1))^2+L''(1)],\qquad
+ B_0=r\sum_x A_x.
+\]
+
+The differentiated positive expansion is proved term by term;
+no arbitrary upper bound is differentiated. Different raw
+output maps are compared by a separate coupling term. No
+raw-output KL assertion is inferred through two different maps.
+
+For separator-grouped Schwartz sources,
+A_*=O(a^(3-Delta)n^2), sum A_x=O(a^(-Delta)/n), and
+sum A_x^2=O(a^(3-2Delta)n). At any 0<zeta<1,
+n comparable to a^(-zeta) and k=O(log^2(1/a)) give
+superpolynomial normalizer error, full raw TV error on each
+fixed physical window, and error in every fixed sourced
+Schwartz moment. All source laws are tilts of one fixed
+approximate zero-source law. The result is uniform over
+the chosen strong record input law, whose approximation
+requires the separate step below.
+
+### Uniform source transport and a graded autonomous reference
+
+On a finite ordinary ferromagnetic graph, couple a ghost
+spin g to the sites with strengths u_i>=0 and choose its
+field b=half log[Z(h-u)/Z(h+u)]. The two ghost sectors are
+balanced. Applying the adopted DSS covariance comparison
+on this enlarged graph proves
+
+\[
+ 0\le\tfrac12[m_x(h+u)-m_x(h-u)]\le m_x(u).
+\]
+
+In the original critical model, this compares every signed
+inhomogeneous-field plus/minus boundary gap with the
+homogeneous positive-field gap. At zero added field it
+also proves uniqueness for every deterministic sitewise
+finite real background field, using inherited critical
+zero-field uniqueness. At added field delta it bounds
+the gap by the original magnetization modulus m_+(delta).
+
+BTT's simultaneous endpoint coupling therefore controls
+every soft tail perturbation of odds size 2delta at every
+real source by the same per-site mismatch m_+(delta).
+The full source-normalizer error is at most
+2||v||_1 m_+(delta); kth sourced moments and source jets
+cost O(a^(-k Delta)m_+(delta)). The old exponential
+total-source amplification is removed. A uniform-radius
+reference still needs a sufficiently fast response modulus
+to make its physical range vanish.
+
+There is a different construction without that modulus.
+For BSG's exact prefix pressure g_x and its local version
+g_(x,L), use ||g_x-g_(x,L)||<=C_0 rho^(L-1). If z is the
+coarse ownership cell, choose
+
+\[
+ R_z=R_0+\left\lceil
+       \frac p{-\log\rho}\log(2+\|z\|_\infty)\right\rceil,
+ \qquad p>3.
+\]
+
+The sum V of all deleted-pressure errors converges uniformly,
+with ||V||_infinity<=epsilon_gr=C_0 w_n rho^(R_0-1)S_p and
+S_p=sum_z(2+||z||_infinity)^(-p). Every fixed site has only
+finitely many incident retained pressure terms. The unchanged
+local canonical terms and timed constraints define an
+autonomous locally finite specification. Its unique state
+is nu_gr=exp(V)nu_stop/nu_stop(exp(V)), by the two-way
+bounded-tilt Gibbs correspondence. The reconstructed raw
+law has the same exact bounded density ratio.
+
+For any common complete measurable weight F>=0 with finite
+positive original normalizer, including rare events and
+nonlinear weights, both directed whole-law KL errors are
+at most epsilon_gr^2/2, TV is at most epsilon_gr/2, and
+the log-normalizer ratio is at most 2epsilon_gr. These
+are comparison bounds, not conditional mixing claims.
+
+With n comparable to a^(-zeta), any 0<zeta<1, fixed stopping
+parameters, and epsilon_gr=exp[-log^2(1/a)], one can take
+R_0=O(log^2(1/a)). All dependence ranges meeting each fixed
+physical compact vanish. The maximal range over the entire
+lattice is unbounded and the construction breaks translation
+invariance. That cost is essential to the claimed theorem.
+
+Composing this graded reference with BRY's local decoder
+gives one autonomous latent source experiment with
+superpolynomial normalizer and physical-window raw errors,
+and vanishing error in every fixed sourced Schwartz moment.
+It keeps the strong record; it does not integrate that
+critical law into a code-only Gibbs action or prove a limit.
+
+### Next interfaces
+
+1. Replace the failed radius/volume majorant for the exact
+   old hard action by a paid coding-volume or sparse explored-
+   support estimate, or another controlled complete logarithm.
+2. Turn the actual-source crossing/core bounds into the
+   needed complete integration with all strong correlations
+   and normalizers retained. Dense-animal norms and general
+   far nonlinear profile budgets are still separate.
+3. Determine which critical retained-flow arguments can use
+   the graded locally finite reference. Translation-invariant
+   uniform-range approximations still require a paid response
+   rate; the present construction does not supply one.
+
+The displayed physical schedules have different scopes:
+BFP's direct full-source hard-window transport uses
+Delta<d<zeta<1, BFT's local field payment uses
+zeta<(3-Delta)/3, while BRY/BSU's graded source experiment
+allows any 0<zeta<1. They have not been combined into a
+single common parameter theorem for every Delta.
+
+The fixed pure-power normalization, nonzero macroscopic
+nonlinear amplitude, full-mesh uniqueness and conformal
+covariance remain open. No claim of an original theorem
+solution, independent full-proof audit or Lean validation
+is made.
+
+## Previous direction-2 continuation: edge elimination, chart transfer and actual field laws
 
 This batch continues the unit publication
 e452aaf074acf517e4fafc26c3fc84aec0c2c291. Remote main at intake was

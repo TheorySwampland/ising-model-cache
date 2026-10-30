@@ -8,6 +8,10 @@ Start with [current research status](output/status.md). The full proposition rem
 
 | Note | Main purpose |
 |---|---|
+| [Bałaban finitary polymers](work/balaban-finitary-polymers.md) | Independent finite-radius seeds give the complete old hard connected action, with rare-moment transport to the actual law on growing windows |
+| [Bałaban field-profile transfer](work/balaban-field-profile-transfer.md) | Actual inhomogeneous Schwartz fields pay the original mean profile, exceptional crossings and collared full-core truncation through slice-selector bounds |
+| [Bałaban response locality](work/balaban-response-locality.md) | Actual tilted-seed failure bounds pay complete source normalizers, two-sided latent entropy and local physical reconstruction from one fixed zero-source law |
+| [Bałaban source uniformity](work/balaban-source-uniformity.md) | A balanced ghost makes physical transport source-uniform; a spatially graded autonomous reference pays whole-law/source error without a critical response rate |
 | [Bałaban edge integration](work/balaban-edge-integration.md) | A positive raw-edge lift integrates the complete real hard-face action into a small tau-only action, with the exact physical decoder retained |
 | [Bałaban chart transfer](work/balaban-chart-transfer.md) | The new face-risk chart remains rare on old-good records under actual gated signed/hard laws; complete residual masses, normalizers and information costs are paid |
 | [Bałaban mean profile](work/balaban-mean-profile.md) | Homogeneous far magnetic fields pay the unchanged exceptional flags and original boundary mean profile under the actual changed law, without a far-volume factor |
