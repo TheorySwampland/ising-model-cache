@@ -1,9 +1,10 @@
-# Session 10: critical separator obstructions and cyclic return amplitudes
+# Session 10: retained-contact surgery and source-specific separator limits
 
-Updated: 2026-10-30 (UTC).
-Current continuation read baseline: `6a41cfee1244e2ca767db896370cc0484056e14f`.
-Bounded publication synchronization: `4f83725711a122665629083ca7366454a7da5b99`.
-Previous continuation commit: [6a41cfee](https://github.com/ACACIA0047/ising-model-cache/commit/6a41cfee1244e2ca767db896370cc0484056e14f).
+Updated: 2026-10-29 (America/Los_Angeles).
+Current continuation read baseline: `be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1`.
+Bounded publication synchronization: `0b35017f27eac97fd89be654ee2716306f672ca7`.
+Previous continuation commit: [438ce1d](https://github.com/ACACIA0047/ising-model-cache/commit/438ce1d237924f5d2d249395914f540f336ea438).
+Ambient/hierarchy batch: [6a41cfee](https://github.com/ACACIA0047/ising-model-cache/commit/6a41cfee1244e2ca767db896370cc0484056e14f).
 Prior continuation commit: [fda7cbce](https://github.com/ACACIA0047/ising-model-cache/commit/fda7cbce9b472820753016f19dd642be9f3b9b9c).
 Nonlinear finite batch: [72fac8df](https://github.com/ACACIA0047/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
 Surface-spectrum and residual batch: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
@@ -44,7 +45,257 @@ repository were treated as read-only. The complete entry was reread on
 continuation. The new files contain author derivations with explicit
 hypotheses; no independent mathematical review is claimed.
 
-## Latest results: separator limits, exterior geometry and collective return amplitude
+## Latest results: preserving contact amplitude and resolving the slow source sector
+
+The complete `ENTRY.md` was reread. This continuation develops a
+protected current modification that exposes ports while preserving
+the entire old complement, and pays the transfer of existing
+distinct-free-FK source mass through those ports. A separate
+two-spin-separator calculation retains full conditional source
+packets, localizes the cost of source-free tails, and gives a
+uniform all-length return bound inside one large biconnected
+complement. The capture work resolves two previously separate
+questions: slow directions have unbounded rank, and specified
+positive sources can carry substantial weight on them.
+
+Four new exact suites passed; the additional analytic profile
+improvement used only its new rational acceptance path, preserving
+the earlier finite-boundary computations. No unchanged checker was
+rerun and other units were read only. The original conformal-limit
+proposition and all-scale Binder floor remain open. The isotropic
+source result below assumes the requested two-point moments; the
+protected-current theorem, two-port algebra, planar-source result
+and rank obstruction do not assume a scaling limit.
+
+### Protected exposure retains collective free-complement source mass
+
+[retained-contact-amplitude.md](../work/retained-contact-amplitude.md),
+RA1--RA21, replaces CE's all-cube pattern by a modification inside
+the old marked current component. Write `U=C intersect B` and
+`K_U=U\{y,z}` for two candidate neighboring ports of a retained
+marked connector x. If the ports were in C, neither is an original
+mark, and the physical graph on K_U is connected, parity-correct
+positive tree currents give exactly
+
+\[
+                  C'=C\setminus\{y,z\},\qquad
+                  D'=D\cup\{y,z\}.
+\]
+
+Every old D vertex, physical edge, current and source coefficient
+survives. Summing complete current tails pays the conditional
+modification at
+`pi_U=exp(-2 beta |E(U)|) min{1,cosh beta-1}^(2(|K_U|-1))`.
+The output component determines the input one, so no preimage
+factor is lost when both ports started in C. The theorem is an
+inequality of expectations under the **unchanged original Q**,
+not a successful-exposure sampling law.
+
+If old retained vertices u,v neighbor the new ports, close the
+unwanted new FK edges and open the two pendant edges. The
+conditional old-D marginal is exactly its normalized free FK law,
+and all old cluster masses survive. This gives
+
+\[
+ A_{D\cup\{y,z\}}(y,z)\ge\alpha_D A_D(u,v),
+                   \qquad\alpha_D\ge t^2e^{-16\beta},
+\]
+\[
+ E_Q[\mathbf1_{\rm exposed}A_D(y,z)]
+       \ge E_Q[\mathbf1_G\pi_U\alpha_D A_D(u,v)].
+\]
+
+It does not assert monotonicity of distinct-cluster contact under
+edge addition. The event and its normalization are paid explicitly.
+The remaining input, RA17, is the **joint** original-Q mass of
+bypass-safe ports carrying two distinct free-FK source masses.
+KC's repeated-contact overlap cost also remains open. Neither of
+EA's impossible scalar row-loss subtractions is used.
+
+Global collective retention has a separate exact statement. For
+deterministic positive subprofiles `alpha+gamma<=w`, set
+`c_AB=E_H(X_A X_B)` and `K=-kappa_4(X)`. CE's mixed identity gives
+
+\[
+ E_Q[c_{AB}-E_D(X_A^DX_B^D)]\le K/(4v),\qquad
+ Q(E_D(X_A^DX_B^D)<c_{AB}/2)\le K/(2vc_{AB}).
+\]
+
+Thus a hypothetical vanishing Binder deficit with nonvanishing
+normalized cross-covariance preserves that global covariance with
+high probability. This does not localize it at bypass-safe ports
+and counts same-cluster mass, whereas RA15 needs distinct clusters.
+
+The new ten-vertex induced-lattice experiment uses
+`exp(beta)=5/4`, hence `t=9/41`, and sums all ordered/repeated
+marks and all integer-current tails exactly. Both exposed ports
+have zero bare source weight. Nevertheless the actual exposed
+contact is approximately `0.02448772698`, with fully paid lower
+bound `0.000001633638877`. A positive-Q ordered-mark example
+proves that exact preservation of old D can be impossible without
+the bypass predicate. This is a mechanism test, not a critical
+frequency estimate.
+
+### Two-spin source packets give returns beyond articulation blocks
+
+[two-terminal-block-response.md](../work/two-terminal-block-response.md),
+TB1--TB32, gives exact two-spin separator gluing. If A and B meet
+only at p,q, their zero-field normalizer is
+`Z_G=Z_A Z_B(1+g_A g_B)`. A **source-free** B integrates exactly
+to the coupling `k_B=atanh g_B` in A. Its independent interior
+normalizer cancels, and response transport pays only the change
+in k_B, or the exact effective-A partition ratio.
+
+With source in B, two boundary sectors each need their conditional
+source moments through degree four. These packets give exact
+four-state transfer along chains of loopy pieces, with every
+source weight and physical bond retained. Zero-field boundary
+correlations alone are insufficient. New homogeneous six-spin
+examples with strictly positive full sources disprove both
+cross-side response monotonicity and the source-free boundary
+normalizer rule, with exact interval certificates throughout the
+coupling enclosure. The latter failure also has a finite update
+using fully budgeted original physical return paths.
+
+For an actual `2 x m` ladder complement, restore every rung
+through a disjoint three-bond path in C. Each selected pair is
+a nonbridge, and the whole ladder is one biconnected block.
+Two- and three-column source windows have response greater than
+50 and 100, respectively, by exact Bernstein certificates.
+After the explicit positive-source restriction to each window,
+each exterior tail is source-free and has effective coupling
+at most `atanh(t^2)`. Paying those local boundary costs yields
+
+\[
+                        I_C>m/2-2/5\qquad(m\ge2)
+\]
+
+on the entire critical enclosure. The source restriction belongs
+only to this analytic lower estimate. The separate full-source
+transfer drops no coefficients: for m=64 it gives gain
+`108.4486313` at the lower enclosure endpoint, versus the
+analytic lower bound `31.6`.
+
+The same actual 128-spin D, all 190 original D bonds and all
+64 return paths embed unchanged in a free `64^3` cube with
+connected C. No partition sum over its 262,144 spins is needed.
+The original-Q event has positive support, but its useful frequency
+and diffuse normalized source amplitude remain unproved.
+
+### Positive sources have substantial slow separator weight
+
+[source-separator-capture.md](../work/source-separator-capture.md),
+SSC1--SSC37, turns approximately common retained observables into
+a source-specific residual bound. For actual projections, a
+centered source S, and witnesses `P_A V=V`, `P_B U=U`, define
+`r=|Corr(S,V)|` and
+`delta=||V-P_B V||^2/Var(V)<=Var(U-V)/Var(V)`. Then
+
+\[
+ \frac{\|(P_BP_A)^kS\|^2}{\operatorname{Var}(S)}
+       \ge[r-\sqrt{(2k-1)\delta}]_+^2.
+\]
+
+The unchanged exterior plateau is explicitly subtracted to bound
+genuine conditional residual. A spectral version bounds the
+source's mass near the unit eigenvalue. For the specified positive
+planar source itself, Jensen gives the stronger residual fraction
+`Corr_tau(U,V)^(4k-2)`. SA's actual critical plane estimates
+therefore give almost complete persistence for bounded sweeps in
+sufficiently deep parents, with vanishing exterior plateau. This
+planar-source statement is unconditional.
+
+Assume now the **requested, unproved two-point moment limit**
+with Riesz exponent `alpha=2 Delta_sigma`. MMS and SA's weighted
+axis growth force `1<alpha<=3/2`. Fixed smooth slabs approaching
+the separator plane after the lattice limit have vanishing
+contrast but positive overlap with every nonzero positive diffuse
+source. For the isotropic Gaussian **test profile**, the explicit
+overlap calculation and a new analytic beta-integral bound give
+
+\[
+ \rho_\alpha^2
+   =\frac{2H_\alpha^2}{B(1-\alpha/2,1/2)}
+   \ge\frac{\pi}{4(1+1/\sqrt2)}>\frac7{16}.
+\]
+
+Thus any bounded number of exact two-child sweeps leaves more
+than `7/16` of its original variance. The field itself is not
+assumed Gaussian. The result survives overlap width `w_L=o(L)`.
+For every fixed threshold below `7/16`, a fixed sufficiently large
+smooth radial truncation also works uniformly over the exponent
+range; the note records `5/12>1/3` for a compact source.
+
+The total residual might be exterior-predictable. SSC27 pays this
+explicitly, while sufficiently deep finite parents make the
+plateau vanish and isolate the conditional obstruction uniformly
+over every exterior record. No rate for the required parent size
+is proved. Macroscopic overlap escapes this witness and remains
+to be assessed as a constructive capture route.
+
+The new finite suite covers 625 actual boundary-field classes of
+an embedded original square, representing all 65,536 exterior
+records. It checks 1,875 source bounds and 1,875 witness-source
+Jensen inequalities, together with exact rational continuum
+overlap enclosures. Only the added analytic profile-bound path
+was executed for the final `7/16` sharpening.
+
+### The number of slow channels also grows
+
+[separator-rank-obstruction.md](../work/separator-rank-obstruction.md),
+RK1--RK23, strengthens SA's largest-angle result to every fixed
+canonical-correlation index:
+
+\[
+              \lim_{R\to\infty}\inf_\tau c_N(R,\tau)=1
+                         \quad\text{for every fixed }N.
+\]
+
+N widely separated translated planar patches have a well-conditioned
+covariance matrix, while SA's all-weight normal contrast controls
+their whole N-dimensional space. Critical uniqueness pays
+decorrelation and finite-parent errors uniformly over exterior
+records; min-max retains every direction. The order of geometry
+choices is explicit, with no claimed rate in parent radius R.
+
+For k full-child sweeps the complete singular-value list is
+`c_j^(2k-1)`. Consequently every fixed-rank correction Z obeys
+
+\[
+ \lim_{R\to\infty}\inf_\tau
+    \inf_{\operatorname{rank}Z\le r}
+       \|(P_BP_A)^k-P-Z\|=1
+                   \quad\text{for fixed }r,k.
+\]
+
+The corresponding infinite half-space conditional-expectation
+operator has essential norm one. This restricts a fixed span
+of feature functions; one coarse variable with a growing state
+space can have growing rank and is not excluded. A new original
+eight-spin ladder calculation certifies `c_2>1/5` throughout the
+enclosure using four exact degree-10 Bernstein certificates from
+1,024 high-temperature edge subsets. It illustrates the matrix
+gate and is not substituted for the analytic critical argument.
+
+### Remaining targets
+
+The return route now has a direct complement-preserving contact
+mechanism and a two-spin transfer mechanism. It still needs the
+joint original-current geometric/source estimate in RA17, KC's
+overlap payment, or useful original-Q frequencies for a broader
+transfer family. Global retained covariance alone does not supply
+the required distinct-cluster alignment.
+
+For capture of isotropic positive sources, a bounded number of
+central two-child sweeps with submacroscopic overlap cannot simply
+discard the slow sector under the target covariance. A growing
+representation, growing work, or macroscopic overlap must be paid,
+together with the actual exterior plateau. APS's signed
+low-frequency precision correction remains a separate open
+interface. None of these conclusions proves or refutes the full
+critical conformal-limit proposition.
+
+## Previous results: separator limits, exterior geometry and collective return amplitude
 
 The complete `ENTRY.md` was reread. This continuation proves that
 the original critical conditional separator angle approaches one

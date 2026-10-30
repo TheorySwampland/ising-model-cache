@@ -600,3 +600,16 @@ witness does not force a near-unit angle, while paying the cost of
 any overlap or additional variables. A quantitative depth estimate
 for SA6 would sharpen the parent-size obstruction and sweep cost,
 but would not restore a scale-uniform angle for the central split.
+
+Continuation (2026-10-29, America/Los_Angeles):
+[RK](separator-rank-obstruction.md) now proves that every fixed
+canonical-correlation index tends to one uniformly over exterior
+records; a fixed-rank correction therefore cannot repair bounded
+sweeps in operator norm. [SSC](source-separator-capture.md) gives
+actual source-overlap inequalities and proves persistence of a
+specified positive planar source unconditionally. Under the requested
+two-point limit, it also finds substantial slow mass for positive
+isotropic profiles, after explicitly paying the exterior plateau.
+Thus the slow sector cannot generally be treated as irrelevant to
+the source. Growing overlap or a growing representation remains a
+different, still unproved capture route.

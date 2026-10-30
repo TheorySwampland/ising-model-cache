@@ -547,6 +547,16 @@ BL's bridge class to controlled cyclic blocks while preserving the
 actual initial complement and source; it does not prove the needed
 distribution of those blocks under the original current measure.
 
+Continuation: [TB](two-terminal-block-response.md) treats a distinct
+separator mechanism inside one giant biconnected block. Source-free
+two-spin sides reduce exactly to boundary couplings; source-bearing
+sides require degree-four conditional source packets. Its original
+ladder return construction gives `I_C>m/2-2/5` through paid local
+windows and tail boundary laws, while its full-source transfer
+retains all amplitudes. Generic cross-side monotonicity and the
+source-free normalizer rule both fail with source on the eliminated
+side. The original-Q frequency gap remains in force.
+
 Sources and dependency boundaries:
 
 * [RC](collective-response-certificate.md), RC12--RC14: the marked

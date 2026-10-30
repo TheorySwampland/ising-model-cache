@@ -313,6 +313,15 @@ Outside the positive core a weight can even vanish. We do not
 assert that other configurations in the broad exposure event
 have the same loss.
 
+Continuation: [RA](retained-contact-amplitude.md) constructs a
+different current modification on an explicit bypass event. It
+gives exactly `C'=C\{y,z}` and preserves the whole old D, then
+transports existing distinct-free-FK contact through two paid
+pendant edges. Its multiplicative estimate avoids both failed
+subtractions above. The original-law mass of the required joint
+bypass/contact event remains open; RA also proves a positive-weight
+countergeometry to unconditional exact-complement preservation.
+
 ## 5. A variance budget for the final connected return components
 
 Fix one realized C and its actual D. Keep all original D bonds

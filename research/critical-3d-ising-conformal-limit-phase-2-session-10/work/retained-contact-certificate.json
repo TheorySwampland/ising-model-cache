@@ -1,0 +1,1190 @@
+{
+  "status": "PASS",
+  "scope": "New exact finite induced-lattice experiment under the unchanged original Q; not a critical-scale probability theorem.",
+  "graph": {
+    "vertices": {
+      "x": [
+        0,
+        0,
+        0
+      ],
+      "y": [
+        1,
+        0,
+        0
+      ],
+      "z": [
+        -1,
+        0,
+        0
+      ],
+      "a": [
+        0,
+        1,
+        0
+      ],
+      "b": [
+        1,
+        1,
+        0
+      ],
+      "c": [
+        -1,
+        1,
+        0
+      ],
+      "u": [
+        2,
+        0,
+        0
+      ],
+      "v": [
+        -2,
+        0,
+        0
+      ],
+      "r": [
+        3,
+        0,
+        0
+      ],
+      "s": [
+        -3,
+        0,
+        0
+      ]
+    },
+    "edges": [
+      [
+        "x",
+        "y"
+      ],
+      [
+        "x",
+        "z"
+      ],
+      [
+        "x",
+        "a"
+      ],
+      [
+        "y",
+        "b"
+      ],
+      [
+        "y",
+        "u"
+      ],
+      [
+        "z",
+        "c"
+      ],
+      [
+        "z",
+        "v"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "u",
+        "r"
+      ],
+      [
+        "v",
+        "s"
+      ]
+    ],
+    "source": {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "a": 1,
+      "b": 1,
+      "c": 1,
+      "u": 1,
+      "v": 1,
+      "r": 2,
+      "s": 2
+    },
+    "block": [
+      "x",
+      "y",
+      "z",
+      "a",
+      "b",
+      "c",
+      "u",
+      "v"
+    ],
+    "ports": [
+      "y",
+      "z"
+    ],
+    "carriers": [
+      "u",
+      "v"
+    ]
+  },
+  "coupling": {
+    "exp_beta": "5/4",
+    "tanh_beta": "9/41",
+    "current_edge_categories": {
+      "zero": "1",
+      "positive_even": "1/40",
+      "odd": "9/40"
+    },
+    "FK_open_parameter": "9/25"
+  },
+  "exact_method": {
+    "subsets": 1024,
+    "current_component_identity": "v_S Z0(S)^2=sum_nonempty_C_subset_S k_C Z0(S\\C)^2",
+    "all_integer_current_tails_summed": true,
+    "all_ordered_and_repeated_marks_included": true,
+    "Q_normalization": "PASS",
+    "all_site_visit_identity": "PASS",
+    "FK_rows_match_spin_rows": "PASS",
+    "positive_good_component_records": 5
+  },
+  "source_variance": {
+    "exact": "36936234078500/2005724554321",
+    "decimal": 18.415407040277305
+  },
+  "bounds": {
+    "Q_good": {
+      "exact": "229772226656696943329280/249070110918199821040003357",
+      "decimal": 0.0009225202727442445
+    },
+    "exposed_contact_LHS": {
+      "exact": "6099160876187421966336000/249070110918199821040003357",
+      "decimal": 0.024487726984593998
+    },
+    "exposed_rows_LHS": {
+      "exact": "6336758084683688796672000/249070110918199821040003357",
+      "decimal": 0.025441664041193694
+    },
+    "old_contact_on_good": {
+      "exact": "799837120991962059729223680/418686856453493899168245643117",
+      "decimal": 0.0019103468586690751
+    },
+    "old_rows_on_good": {
+      "exact": "799837120991962059729223680/418686856453493899168245643117",
+      "decimal": 0.0019103468586690751
+    },
+    "augmented_contact_on_good": {
+      "exact": "104841842346475657620377518080/703812605698323244501820926079677",
+      "decimal": 0.0001489627231703978
+    },
+    "paid_exact_contact_transport_RHS": {
+      "exact": "178850886946552961136997570496671235702784/13424160112348999872242373010247745513916015625",
+      "decimal": 1.3323059725876369e-05
+    },
+    "paid_FK_contact_RHS": {
+      "exact": "21930229855898526648210791857106435702784/13424160112348999872242373010247745513916015625",
+      "decimal": 1.6336388773942528e-06
+    },
+    "paid_row_RHS": {
+      "exact": "53540588906776509269510650120351235702784/13424160112348999872242373010247745513916015625",
+      "decimal": 3.988375321710001e-06
+    },
+    "isolated_port_contact": "0"
+  },
+  "countergeometry": {
+    "C": [
+      "x",
+      "y",
+      "z",
+      "b"
+    ],
+    "C_minus_ports": [
+      "x",
+      "b"
+    ],
+    "ordered_marks": [
+      "x",
+      "b"
+    ],
+    "original_Q_pair_mass": {
+      "exact": "8599633920000000/88142667026050618237",
+      "decimal": 9.756493886732941e-05
+    },
+    "original_Q_component_mass": {
+      "exact": "30305109934080000000/148167823270791089256397",
+      "decimal": 0.0002045323287141397
+    },
+    "retaining_all_old_D_and_exposing_ports_is_feasible": false,
+    "reason": "x and b lie in distinct physical components of H[C minus {y,z}]; the fixed two-source parity cannot be realized there."
+  },
+  "records": [
+    {
+      "C": [
+        "x",
+        "y",
+        "z"
+      ],
+      "D": [
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "r",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "8599633920000000/88142667026050618237",
+        "decimal": 9.756493886732941e-05
+      },
+      "Q_after_C": {
+        "exact": "4088281717309952000/88142667026050618237",
+        "decimal": 0.046382550644872796
+      },
+      "current_price": {
+        "exact": "256/625",
+        "decimal": 0.4096
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_contact": {
+        "exact": "2661612939648/7984925229121",
+        "decimal": 0.33332972611203737
+      },
+      "old_row_product": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_row_product": {
+        "exact": "7985139089796943281/22563490300366186081",
+        "decimal": 0.35389644879840915
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a"
+      ],
+      "D": [
+        "b",
+        "c",
+        "u",
+        "v",
+        "r",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "12383472844800000000000/249070110918199821040003357",
+        "decimal": 4.971882334314698e-05
+      },
+      "Q_after_C": {
+        "exact": "2083377070080000000/88142667026050618237",
+        "decimal": 0.023636419686101133
+      },
+      "current_price": {
+        "exact": "64/390625",
+        "decimal": 0.00016384
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_contact": {
+        "exact": "810000/2825761",
+        "decimal": 0.2866484462061724
+      },
+      "old_row_product": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_row_product": {
+        "exact": "810000/2825761",
+        "decimal": 0.2866484462061724
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b"
+      ],
+      "D": [
+        "c",
+        "u",
+        "v",
+        "r",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "44603111560318156800000/249070110918199821040003357",
+        "decimal": 0.00017907853895390448
+      },
+      "Q_after_C": {
+        "exact": "566750446387200000/88142667026050618237",
+        "decimal": 0.006429921688433781
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_contact": {
+        "exact": "477900/2825761",
+        "decimal": 0.16912258326164173
+      },
+      "old_row_product": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_row_product": {
+        "exact": "477900/2825761",
+        "decimal": 0.16912258326164173
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "c"
+      ],
+      "D": [
+        "b",
+        "u",
+        "v",
+        "r",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "44603111560318156800000/249070110918199821040003357",
+        "decimal": 0.00017907853895390448
+      },
+      "Q_after_C": {
+        "exact": "566750446387200000/88142667026050618237",
+        "decimal": 0.006429921688433781
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_contact": {
+        "exact": "477900/2825761",
+        "decimal": 0.16912258326164173
+      },
+      "old_row_product": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_row_product": {
+        "exact": "477900/2825761",
+        "decimal": 0.16912258326164173
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "c"
+      ],
+      "D": [
+        "u",
+        "v",
+        "r",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "103882020545847509729280/249070110918199821040003357",
+        "decimal": 0.0004170794326259592
+      },
+      "Q_after_C": {
+        "exact": "67851111628800000/88142667026050618237",
+        "decimal": 0.000769787367663229
+      },
+      "current_price": {
+        "exact": "1024/95367431640625",
+        "decimal": 1.073741824e-11
+      },
+      "FK_price": {
+        "exact": "81/1681",
+        "decimal": 0.04818560380725759
+      },
+      "old_contact": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_contact": {
+        "exact": "281961/2825761",
+        "decimal": 0.09978232412436862
+      },
+      "old_row_product": {
+        "exact": "3481/1681",
+        "decimal": 2.070791195716835
+      },
+      "after_row_product": {
+        "exact": "281961/2825761",
+        "decimal": 0.09978232412436862
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "r"
+      ],
+      "D": [
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/625",
+        "decimal": 0.4096
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "53910302976/194754273881",
+        "decimal": 0.2768119122712584
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "163147486544838441/550329031716248441",
+        "decimal": 0.29645444296487317
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "r"
+      ],
+      "D": [
+        "b",
+        "c",
+        "u",
+        "v",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "64/390625",
+        "decimal": 0.00016384
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "16200/68921",
+        "decimal": 0.2350517258890614
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "16200/68921",
+        "decimal": 0.2350517258890614
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "r"
+      ],
+      "D": [
+        "c",
+        "u",
+        "v",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "8100/68921",
+        "decimal": 0.1175258629445307
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "8100/68921",
+        "decimal": 0.1175258629445307
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "c",
+        "r"
+      ],
+      "D": [
+        "b",
+        "u",
+        "v",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "9558/68921",
+        "decimal": 0.13868051827454622
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "9558/68921",
+        "decimal": 0.13868051827454622
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "c",
+        "r"
+      ],
+      "D": [
+        "u",
+        "v",
+        "s"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "1024/95367431640625",
+        "decimal": 1.073741824e-11
+      },
+      "FK_price": {
+        "exact": "81/1681",
+        "decimal": 0.04818560380725759
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "4779/68921",
+        "decimal": 0.06934025913727311
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "4779/68921",
+        "decimal": 0.06934025913727311
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "s"
+      ],
+      "D": [
+        "a",
+        "b",
+        "c",
+        "u",
+        "v",
+        "r"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/625",
+        "decimal": 0.4096
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "53910302976/194754273881",
+        "decimal": 0.2768119122712584
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "163147486544838441/550329031716248441",
+        "decimal": 0.29645444296487317
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "s"
+      ],
+      "D": [
+        "b",
+        "c",
+        "u",
+        "v",
+        "r"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "64/390625",
+        "decimal": 0.00016384
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "16200/68921",
+        "decimal": 0.2350517258890614
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "16200/68921",
+        "decimal": 0.2350517258890614
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "s"
+      ],
+      "D": [
+        "c",
+        "u",
+        "v",
+        "r"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "9558/68921",
+        "decimal": 0.13868051827454622
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "9558/68921",
+        "decimal": 0.13868051827454622
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "c",
+        "s"
+      ],
+      "D": [
+        "b",
+        "u",
+        "v",
+        "r"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "8100/68921",
+        "decimal": 0.1175258629445307
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "8100/68921",
+        "decimal": 0.1175258629445307
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "c",
+        "s"
+      ],
+      "D": [
+        "u",
+        "v",
+        "r"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "1024/95367431640625",
+        "decimal": 1.073741824e-11
+      },
+      "FK_price": {
+        "exact": "81/1681",
+        "decimal": 0.04818560380725759
+      },
+      "old_contact": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_contact": {
+        "exact": "4779/68921",
+        "decimal": 0.06934025913727311
+      },
+      "old_row_product": {
+        "exact": "59/41",
+        "decimal": 1.4390243902439024
+      },
+      "after_row_product": {
+        "exact": "4779/68921",
+        "decimal": 0.06934025913727311
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "r",
+        "s"
+      ],
+      "D": [
+        "a",
+        "b",
+        "c",
+        "u",
+        "v"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/625",
+        "decimal": 0.4096
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_contact": {
+        "exact": "1090433664/4750104241",
+        "decimal": 0.2295599440930248
+      },
+      "old_row_product": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_row_product": {
+        "exact": "3332844922255209/13422659310152401",
+        "decimal": 0.24829989685682993
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "r",
+        "s"
+      ],
+      "D": [
+        "b",
+        "c",
+        "u",
+        "v"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "64/390625",
+        "decimal": 0.00016384
+      },
+      "FK_price": {
+        "exact": "20736/1050625",
+        "decimal": 0.019736823319452708
+      },
+      "old_contact": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_contact": {
+        "exact": "324/1681",
+        "decimal": 0.19274241522903035
+      },
+      "old_row_product": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_row_product": {
+        "exact": "324/1681",
+        "decimal": 0.19274241522903035
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "r",
+        "s"
+      ],
+      "D": [
+        "c",
+        "u",
+        "v"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_contact": {
+        "exact": "162/1681",
+        "decimal": 0.09637120761451518
+      },
+      "old_row_product": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_row_product": {
+        "exact": "162/1681",
+        "decimal": 0.09637120761451518
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "c",
+        "r",
+        "s"
+      ],
+      "D": [
+        "b",
+        "u",
+        "v"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "256/6103515625",
+        "decimal": 4.194304e-08
+      },
+      "FK_price": {
+        "exact": "1296/42025",
+        "decimal": 0.030838786436644856
+      },
+      "old_contact": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_contact": {
+        "exact": "162/1681",
+        "decimal": 0.09637120761451518
+      },
+      "old_row_product": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_row_product": {
+        "exact": "162/1681",
+        "decimal": 0.09637120761451518
+      }
+    },
+    {
+      "C": [
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "c",
+        "r",
+        "s"
+      ],
+      "D": [
+        "u",
+        "v"
+      ],
+      "Q_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "Q_after_C": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "current_price": {
+        "exact": "1024/95367431640625",
+        "decimal": 1.073741824e-11
+      },
+      "FK_price": {
+        "exact": "81/1681",
+        "decimal": 0.04818560380725759
+      },
+      "old_contact": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_contact": {
+        "exact": "81/1681",
+        "decimal": 0.04818560380725759
+      },
+      "old_row_product": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "after_row_product": {
+        "exact": "81/1681",
+        "decimal": 0.04818560380725759
+      }
+    }
+  ],
+  "not_proved": [
+    "A lower bound for bypass-safe retained contact at the original critical reference scale.",
+    "A replacement of retained free-FK contact by the original-graph row product.",
+    "A quadratic repeated-contact bound or any all-scale Binder floor."
+  ]
+}
