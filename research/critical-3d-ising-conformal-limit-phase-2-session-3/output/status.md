@@ -2318,3 +2318,8 @@ PM 的早时上界及 IP 的全时间尾积分；未把自身全时间集中列�
 第十批将这几个接口推进到单历史集中、三点空间分离和实际
 几何检查费用；完整证明以本批四稿为准，未另发例行进度公告。
 
+
+
+## Continuation: fine source-pair incidence (2026-10-30)
+
+[history-source-incidence-criterion.md](../work/history-source-incidence-criterion.md) proves a finite exact incidence/entropy/resolution criterion for the actual complete-component deletion history, and a full-record ordinary pin collision coupling. The critical asymptotic remains conditional on a new uniform bound for the sum of squared component source masses; no Binder floor is claimed. Other units unchanged.
