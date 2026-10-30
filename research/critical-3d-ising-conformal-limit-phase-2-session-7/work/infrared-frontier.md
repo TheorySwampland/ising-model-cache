@@ -1,5 +1,7 @@
 # Local Phi4_3: what is available, and what the hard-spin bridge must add
 
+**Fourteenth-batch continuation.** [IHS](infrared-hardening-selection.md) gives a fixed-\(g\) smeared-tightness gate \(\Delta\le3/4\), pays quantitative entire-source and moment conversion from a law-only infrared certificate, and identifies when sparse favorable hardnesses cover all observation scales. The homogeneous infrared construction and convergent positive amplitude remain unproved; within-model projection or isolated favorable windows do not supply those premises.
+
 Date: 2026-10-28 (America/Los_Angeles).
 
 Status: source-backed exploration memorandum. The algebraic matching result and the probability example below have complete derivations. Published results are imported with their stated scope; this note is not an independent review of their proofs. No critical Ising scaling-limit theorem is claimed.

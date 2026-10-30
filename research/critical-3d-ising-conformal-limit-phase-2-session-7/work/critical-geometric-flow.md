@@ -1,5 +1,7 @@
 # Removing the complete source drift from critical response
 
+**Fourteenth-batch continuation.** [MRL](merger-response-localization.md) permits subtracting complete local even heatbath scores \(H_\tau K_\tau\) from this ordered normalized response integral with a vanishing, explicitly bounded cost. The actual path and the residual's thermal and variance-normalization terms remain unchanged; the exact first-hardening energy corrector leaves a retained four/six-neighbor Walsh-star and boundary response, whose decay is still unpaid.
+
 Date: 2026-10-29, America/Los_Angeles. Twelfth exploration batch.
 Starting main: 40a552f42f1e9cab3f39244c310d57bcc18f3796.
 The complete ENTRY.md and repository AGENTS.md were read.

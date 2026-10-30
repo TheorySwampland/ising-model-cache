@@ -1,5 +1,7 @@
 # IIC identification of complete cluster marks and degree frequencies
 
+**Fourteenth-batch continuation.** [Whole cluster-environment transport](cluster-environment-transport.md) strengthens IM15 to total variation on an explicit growing window and Wasserstein transport of the complete empirical environment law, uniformly over the normalized family. It pays simultaneous adaptive marks chosen once per selected cluster and many sampled-root experiments; at the original Ising endpoint the full-environment total variation remains exactly one. The static squared-source-mass bias is retained.
+
 **Thirteenth-batch continuation.** [QCM](quantitative-complete-marks.md) gives explicit rates for common bounded exponentially localized mark families, their source-mass empirical laws and full-field projections, uniformly over the normalized compactified hardness family and retaining the full remainder. [Compactified current projection](compactified-current-projection.md) includes the pure-quartic IIC endpoint, identifies the weak-endpoint limit of \(g^{1/4}c_g\), and gives uniform within-model physical/own-sign field comparison.
 
 **Date:** 2026-10-29, America/Los_Angeles. Twelfth exploration batch.

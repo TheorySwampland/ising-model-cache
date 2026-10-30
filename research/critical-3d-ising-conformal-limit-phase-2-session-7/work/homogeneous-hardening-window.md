@@ -1,5 +1,7 @@
 # An explicit homogeneous infinite-volume hardening window
 
+**Fourteenth-batch continuation.** [SCH](static-completion-hardening.md) gives a separate static bridge for every quadrature order and every completion critical state, with bulk cost \(C|\Lambda_L|/g\), a common per-site coupling and an explicit original-Ising boundary modulus. Its cheaper field-law and all-fixed-moment band is distinct from its stronger Gaussian/entire-source band; a quasipolynomial hardness formula requires the stated additional boundary-decay hypothesis. The efficient \(a^2g\to\infty\) window below retains its actual-quartic free-state scope.
+
 **Thirteenth-batch continuation.** [UCH](uniform-completion-hardening.md) proves a separate original-Ising field bridge for every quadrature order and every completion critical Gibbs state, using one qualitative hardness cutoff specified through the actual critical Ising plus-boundary magnetization modulus and a finite Ising heatbath budget. It also identifies the exact order-one rescaled-Ising subclass. The efficient \(a^2g\to\infty\) window in the present note retains its actual-quartic free-state scope.
 
 Date: 2026-10-28 (America/Los_Angeles), fourth exploration batch. Status: complete author derivations with the dependencies identified below; not independently reviewed, formally certified, or a novelty claim.

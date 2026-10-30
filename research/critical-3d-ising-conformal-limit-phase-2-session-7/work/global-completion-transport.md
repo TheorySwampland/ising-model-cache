@@ -1,5 +1,7 @@
 # Global own-critical completion transport with a prescribed field accuracy
 
+**Fourteenth-batch continuation.** [SCH](static-completion-hardening.md) improves the all-order, all-state hardness branch by an exact static cost \(C|\Lambda_L|/g\) and a common per-site coupling, with the original Ising boundary modulus \(m_I^+(L-K-1)\) still explicit. Its stronger cutoff preserves the full-field and entire-source transport used here; its separate cheaper cutoff transfers field laws and all fixed moments without automatically transferring those entire-source or tilted-law bounds. No efficient actual-quartic hardening window is assigned to arbitrary completion states.
+
 **Thirteenth-batch continuation.** [UCH](uniform-completion-hardening.md), UCH12–UCH29, gives a hardness-only cutoff valid for every alphabet order and every completion critical state, with an explicit local DLR budget involving the original critical Ising plus-boundary magnetization. Combined with GT, its joint approximation condition is \(N\ge N_n\) or \(g\ge G_n\); the hard branch permits bounded alphabets. The cutoff remains qualitative, and the actual-quartic \(a^2g\to\infty\) window retains its separate scope.
 
 Date: 2026-10-29, America/Los_Angeles. Twelfth exploration batch.

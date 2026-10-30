@@ -1,5 +1,7 @@
 # An all-order, all-state hardening bridge with an explicit Ising boundary budget
 
+**Fourteenth-batch continuation.** [SCH](static-completion-hardening.md), SCH16–SCH38, replaces the finite heatbath cost by the static all-order, all-state term \(C|\Lambda_L|/g\), retaining the original Ising boundary term \(|\Lambda_K|m_I^+(L-K-1)\). Its common per-site coupling removes the extra \(|\Lambda_K|\) inside the mismatch probability used for weighted transport. A separate cheaper band pays field laws and all fixed moments through the same Ising boundary modulus; its conditional quasipolynomial form assumes an explicit boundary power bound and does not automatically carry the stronger entire-source or tilted-law conclusions.
+
 Date: 2026-10-29, America/Los_Angeles. Thirteenth exploration batch.
 Starting main: 2b532354e5aa6f78bc9cc850e06634421e28062e.
 The complete [ENTRY.md](../ENTRY.md) was read.

@@ -1,5 +1,7 @@
 # A quantitative infrared overlap criterion for the exact critical family
 
+**Fourteenth-batch continuation.** [IHS](infrared-hardening-selection.md) derives the fixed-model smeared-tightness restriction \(\Delta\le3/4\), quantitative entire-source and mixed-moment conversion from a law-only infrared estimate, and an all-real-mesh coverage criterion for sparse certified hardnesses. The actual infrared estimate and finite nonzero amplitude limit remain unproved; the selection criterion does not require an onset theorem at every hardness.
+
 Date: 2026-10-29 (UTC), fifth exploration batch. Status: author derivations, not independently reviewed. The central theorem is explicitly conditional on an infrared estimate that has not been proved for the three-dimensional quartic family. The window algebra, transfer argument, counterexample to an exchange of limits, and cutoff scaling identity are complete.
 
 **Seventh-batch refinement.** [susceptibility-adaptive-window.md](susceptibility-adaptive-window.md), SW27–SW37, uses the proposed soft law's own tightness to enlarge the sufficient onset range to \(L_{\rm IR}(g)=o(g^{1/(3-2\Delta)})\), with the same exact family, fixed exponent and amplitude limit as IO1–IO4. A polynomial infrared error has an overlap window when \(\omega>(3-2\Delta)\kappa\). The required uniform infrared approximation remains unproved. The older \(o(\sqrt g)\) criterion below remains a sufficient exponent-independent statement.

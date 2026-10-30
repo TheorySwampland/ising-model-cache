@@ -1,5 +1,7 @@
 # Explicit rates for complete exponentially localized bond marks
 
+**Fourteenth-batch continuation.** [Whole cluster-environment transport](cluster-environment-transport.md) uses QCM37 in a collision-trace estimate to compare the entire empirical environment measure on growing windows, with a simultaneous complete-locality-class bound. It permits a bond-dependent mark choice once per cluster, retains each chosen function's random IIC mean, and pays the corresponding complete fields and magnetic source experiments. It does not replace GCR's response-weighted merger law by the static cluster bias.
+
 Date: 2026-10-29, America/Los_Angeles. Thirteenth exploration batch.
 Starting main: 2b532354e5aa6f78bc9cc850e06634421e28062e.
 The complete [ENTRY.md](../ENTRY.md) was read.
