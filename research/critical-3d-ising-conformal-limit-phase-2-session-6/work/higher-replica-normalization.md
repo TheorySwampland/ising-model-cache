@@ -857,3 +857,15 @@ radii, fixed amplitudes and summable conditional normalization drift.
 For an all-cubic array the same stronger conclusion holds if
 \(b_3<\infty\), without any additional logarithmic tail assumption.
 That cubic premise and the original magnetic conclusions remain open.
+
+## Fifteenth-batch continuation: an original spectral criterion for cubic mass
+
+[Cubic spectral mass](cubic-spectral-mass.md) absorbs the terminal-plane
+remainder using HR7 and identifies \(b_3<\infty\) exactly with finite
+logarithmic triple energy of session 9's original plane measure. It gives
+finite-scale norm comparisons for every \(3/2<p\le3\), including the
+double spectral energy of the bubble. Every target magnetic exponent
+\(\Delta>1/2\) requires the stronger positive endpoint power bound.
+Actual infinite cubic energy would obstruct the requested second moments;
+neither original energy branch has been selected. The existing HR/QR
+field conclusions are adopted at their unchanged scopes.

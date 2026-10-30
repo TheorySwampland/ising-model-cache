@@ -668,3 +668,15 @@ CT26--CT35 give the new explicit source-contact accounting,
 thermal response divergence, and endpoint variance-calibration
 consequences. All such endpoint consequences retain their
 distinct limit order.
+
+## Fifteenth-batch continuation: the actual critical secant is now paid
+
+[Critical susceptibility characteristics](critical-susceptibility-characteristics.md)
+extends root deletion to positive range-two coupling, pays the added
+finite-range responses with constants uniform as \(q\downarrow0\), and
+integrates a finite correlation inequality. A susceptibility contradiction
+then gives \(a_c(q)\le\beta_I-\coth(\beta_I)q+O(q^2)\) for the actual
+critical threshold. Thus the explicit upper endpoint formerly restricted
+to CT35's finite variance slopes also bounds actual hardening secants,
+by this new proof. No interchange of those calibration derivatives is
+used. Convergence of the secants remains unproved.

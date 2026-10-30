@@ -556,3 +556,14 @@ inference, independent review, or assumed critical exponent is
 used. The pointwise natural-clock production problem, a positive
 Binder amplitude, intrinsic magnetic normalization and the full
 conformal-limit target remain open.
+
+## Fifteenth-batch continuation: the root budget is not a necessary scalar law
+
+[Pin root-clock budget](pin-root-clock-budget.md) derives exact
+independent-block transformations and gives a finite ferromagnetic
+Curie--Weiss construction where root-clock comparison holds although
+\(M^2/(Kb)\to\infty\), while \(M^2/K\to0\). All sites are included
+in the maximum influence. This diagnoses a sufficient proof budget;
+it does not change OD39's sufficiency or provide an original-lattice
+root comparison. Known session-3 capture and lower-root results are
+credited. A new original denominator cancellation remains needed.

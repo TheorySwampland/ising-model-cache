@@ -4,15 +4,37 @@ This research unit studies the exact critical three-dimensional Ising model
 in [input/problem.md](input/problem.md). Read [ENTRY.md](ENTRY.md) in full
 on every continuation, then [output/status.md](output/status.md).
 
-**Current conclusion:** the full problem remains open. The fourteenth
-batch proves quantitative quenched higher-replica limits and, for ranks
-at least four, almost-sure convergence through every real radius with
-summable normalization drift. A new cumulative ordinary-pin comparison
-has the single window condition \((M_R^2/K_R)T_R^2\to0\). A band of
-actual Gaussian dilation correlations gives an exact criterion for
-unsmoothed absolute drift, and a sharp local path response improves the
-actual critical first-shift bound. The intrinsic magnetic correlation,
-fixed amplitude, positive Binder floor and full conformal law remain open.
+**Current conclusion:** the full problem remains open. The fifteenth
+batch turns a former endpoint variance coefficient into an explicit
+bound on actual critical secants by transporting susceptibility along
+a positive-coupling characteristic. It also identifies cubic correlation
+summability with an exact endpoint energy of the original plane spectral
+measure. Infinite energy would obstruct every requested exponent above
+one half, but neither energy branch is selected. An exact finite-model
+pin diagnostic shows why the current root-clock budget is sufficient
+without being necessary. Intrinsic magnetic power decay, its fixed
+amplitude, critical differentiability and the full conformal law remain open.
+
+## Work from the fifteenth batch
+
+Starting snapshot: 6a41cfee1244e2ca767db896370cc0484056e14f.
+The root guide and complete unit entry were read. The exact problem and
+direction were reread. Existing inputs are adopted at their stated scopes;
+other units remain read-only.
+
+| Note | Result and scope |
+| --- | --- |
+| [Critical susceptibility characteristics](work/critical-susceptibility-characteristics.md) | A finite-current inequality uniform at positive range-two coupling integrates to \(a_c(q)\le\beta_I-\coth(\beta_I)q+O(q^2)\). The complete soft-action reduction therefore gives an explicit upper endpoint for actual critical hardening secants. Source contacts, periodic localization and the subcritical sharpness passage are paid. No critical derivative is asserted. |
+| [Cubic spectral mass](work/cubic-spectral-mass.md) | For \(3/2<p\le3\), the original \(\sum_{|x|\le R}G(x)^p\) is comparable to a weighted norm of the actual plane moments. In particular \(\sum G^3<\infty\) is equivalent to finite logarithmic triple spectral energy. Every target exponent \(\Delta>1/2\) requires the stronger endpoint power bound \(m(\epsilon)\le C\epsilon^{2\Delta-1}\). Actual infinite cubic energy would refute the target moment convergence; its finiteness remains undecided. |
+| [Pin root-clock budget](work/pin-root-clock-budget.md) | Exact independent-block scaling and an explicit critical Curie–Weiss construction show that the ordinary/physical root-clock comparison can hold while \(M^2/(Kb)\) diverges. The maximum influence is taken over every site. This is a finite ferromagnetic diagnostic of the sufficient budget, not a theorem or counterexample for the original nearest-neighbor lattice. Existing session-3 capture results are credited. |
+
+The new critical bound uses the full range-two action and its unchanged
+complete hardening remainder. The spectral criterion uses the prescribed
+original correlations and session 9's actual positive plane measure.
+The pin construction concerns a deliberately different finite model.
+All three notes give their derivations and remaining obligations;
+they are exploratory author results without independent certification
+or a literature-priority claim.
 
 ## Work from the fourteenth batch
 

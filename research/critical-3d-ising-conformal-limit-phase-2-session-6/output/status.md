@@ -1,9 +1,9 @@
 # Research status — Phase 2, session 6
 
 Updated: 2026-10-29 (America/Los_Angeles). Task: exploration. Current
-interface: **quenched replica limits and summable random normalization
-drift, a larger cumulative ordinary-pin window, an exact band-correlation
-criterion for unsmoothed drift, and sharper critical tangent bounds**.
+interface: **explicit actual critical secants from susceptibility
+transport, original plane-spectral criteria for cubic mass and anomalous
+power bounds, and an exact diagnostic of the pin root-clock budget**.
 The first batch started at main
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` and was committed as
 `609dcd27b09e449c92d9cd2d36d73b4b8522454b`.
@@ -48,6 +48,9 @@ The thirteenth batch started at
 It was committed as 9df8e943326902fb7a5396b40bead7db0d6cf62f.
 The fourteenth batch started at
 72fac8dfd3ce22046613bbb7708529c565556f4f.
+It was committed as a8e038ba512e804786b6aa2262eeffcd5655df91.
+The fifteenth batch started at
+6a41cfee1244e2ca767db896370cc0484056e14f.
 
 The complete [ENTRY.md](../ENTRY.md), exact [problem](../input/problem.md),
 input README and direction were read; ENTRY.md was reread in full for this
@@ -131,6 +134,12 @@ identity and integrated horizon bound, inverts a band-averaged Gaussian
 correlation operator without a smoothing loss, and sharpens the actual
 critical comparison by a two-edge agreement/disagreement argument.
 Section 18 records the new statements and their retained premises.
+The fifteenth batch extends the current deletion to positive range-two
+couplings and integrates a correlation inequality before passing to a
+subcritical contradiction. It absorbs the terminal-plane remainder to
+obtain finite correlation-mass/spectral-energy comparisons. Exact
+independent-block scaling then distinguishes a sufficient root-clock
+budget from the comparison itself. Section 19 gives the new results.
 Other units were not edited. This record
 describes exploratory proofs, not independent
 audits, proof-assistant verification, or claims of literature novelty.
@@ -138,23 +147,24 @@ audits, proof-assistant verification, or claims of literature novelty.
 ## 1. Strongest conclusion and the four unresolved gates
 
 **The full Physics Atlas #13 proposition is not proved or refuted.**
-The latest batch proves quantitative quenched white limits for every
-proper revealed constituent subset of higher-replica products. For
-ranks at least four, all-real-scale convergence and absolutely summable
-conditional normalization drift hold for almost every environment.
-The larger cumulative ordinary-pin window only needs
-\((M_R^2/K_R)T_R^2\to0\); unaveraged production retains its stronger
-requirements. A band of actual Gaussian dilation defects and their
-derivatives characterizes unsmoothed absolute drift, with an explicit
-tail estimate and finite certificate series. A sharp local path
-comparison further narrows the actual critical first-shift interval.
-Section 18 gives the full scopes. None establishes the intrinsic
-magnetic correlation, magnetic amplitude, Binder floor or conformal law.
+The latest batch proves an explicit bound on actual critical secants,
+\(a_c(q)\le\beta_I-\coth(\beta_I)q+O(q^2)\), by a finite
+correlation characteristic and a susceptibility contradiction.
+The former endpoint-only coefficient is now available on the actual
+critical curve by this new argument, while differentiability remains open.
+A finite-scale norm bridge identifies cubic summability with logarithmic
+triple energy of the original plane measure and turns the target's positive
+anomalous exponent into a necessary spectral power bound. Neither
+spectral branch is selected. A finite ferromagnetic construction shows
+that the pin root-clock budget can diverge while the desired comparison
+holds, identifying a limitation of that sufficient estimate. Section 19
+gives the precise scope and credits. The original magnetic amplitude,
+positive Binder floor and full conformal law remain unproved.
 
 Earlier batches establish unconditional joint white-noise limits
 for every finite array of products of at least three original replicas.
 For four or more replicas, the pure-power amplitude is the finite
-original sum \(\sum G^k\); cubic summability remains undecided.
+original sum \(\sum G^k\); cubic summability remains undecided and is now exactly a logarithmic triple-energy condition on the original plane measure.
 Ordinary pin response now matches the actual magnetic derivative on
 explicit algebraic growing windows, still at relative Binder precision.
 Using session 8's new endpoint theorem, all bounded quasilocal marks
@@ -181,7 +191,7 @@ beyond every radius o(ell_P) is necessary in the decimation-preserving
 window; a temperature change small compared with ell_P^(-2) is sufficient
 for the new thermal comparison. Neither statement identifies ell_P with
 the actual correlation length. Section 6 records the second-batch
-conclusions; Sections 7--18 extend their scope and specify the remaining
+conclusions; Sections 7--19 extend their scope and specify the remaining
 estimates.
 
 Keep the following statements separate:
@@ -3610,7 +3620,194 @@ at the natural clock, calibrated critical response stabilization, and
 the non-Gaussian magnetic law. The completed transfer and conditional
 results should be used at their exact scopes rather than re-audited.
 
-## 19. Best next research targets
+## 19. Fifteenth batch: actual secants, spectral mass and the root-clock budget
+
+Starting main: 6a41cfee1244e2ca767db896370cc0484056e14f.
+The root guide and complete entry were read, together with the exact
+problem and direction. The new notes retain their original-model and
+finite-model scopes and provide complete author derivations.
+
+### 19.1 Susceptibility turns the endpoint coefficient into an actual secant
+
+[Critical susceptibility characteristics](../work/critical-susceptibility-characteristics.md)
+uses the full pair family \(aE_1+qP_2\), including all axial and
+face-diagonal multiplicities. The preceding CT comparison at \(q=0\)
+could not by itself control critical secants. The new argument handles
+the additional range-two edges in finite-current root deletion at
+positive \(q\).
+
+The local Aizenman--Grimmett surgery, at its published separately
+sourced full-avoidance scope and with session 9's summed-count
+implementation, compares the auxiliary finite-range responses with
+nearest-neighbor response. Its constants stay bounded as \(q\downarrow0\):
+insertions use only the positive nearest-neighbor backbone, while
+vanishing-coupling edges are unchanged or deleted. A fixed source core
+costs a constant times the same two-point function. The full auxiliary
+displacement multiplicity is 180.
+
+On every sufficiently large finite torus, this yields
+\[
+ \partial_qG_L(z,w)
+ \ge\coth(a)(1-\Lambda q)\partial_aG_L(z,w)-B G_L(z,w),
+\]
+with fixed finite \(\Lambda,B\), independent of the volume and sources.
+The finite exterior parity and union-connectivity record justifies
+localizing the surgery on a torus; no critical periodic state is identified.
+Along
+\[
+ A(q)=\operatorname{arcosh}
+       [\cosh\beta_I\,e^{-q+\Lambda q^2/2}],
+\]
+the integrated inequality is
+\(G_L(A(q),q)\ge e^{-Bq}G_L(\beta_I,0)\).
+If \(A(q)<a_c(q)\), the previously paid CT17 comparison places the
+endpoint strictly below the critical temperature of its homothetic
+interaction family. Sharpness gives finite susceptibility and uniqueness
+there. Pass to that state, bound the starting torus correlation below by
+each original critical free box, and exhaust those boxes. The endpoint
+would then dominate the original divergent critical susceptibility,
+a contradiction. Hence
+\[
+ \boxed{\quad a_c(q)\le A(q)
+             =\beta_I-\coth(\beta_I)q+O(q^2).\quad}
+\]
+All differentiation and integration precede the thermodynamic passage.
+The source-contact term is integrated multiplicatively; it need not
+vanish relative to an infinite-volume thermal derivative.
+
+Together with CT's opposite bound and CF's complete \(O(\tau^2)\)
+soft-action reduction, the actual hardening secants satisfy
+\[
+ \frac{3\beta_I-10\beta_I^2\coth(2\beta_I)}8-C\tau
+ \le \frac{\beta_c(1/\tau)-\beta_I}{\tau}
+ \le \frac{3\beta_I-\beta_I^2\coth\beta_I}8+C\tau.
+\]
+The upper endpoint is explicit in \(\beta_I\). The older positive
+enhancement constant remains a valid alternative; no unproved numerical
+comparison with it is asserted. This closes the endpoint-to-actual-secant
+gap for the displayed coefficient. Existence of a limiting secant and
+CF's calibrated response stabilization remain open.
+
+### 19.2 The original plane measure controls cubic mass and power gates
+
+[Cubic spectral mass](../work/cubic-spectral-mass.md) adopts session 9's
+actual positive plane measure \(\vartheta\), with
+\(S_n=\int t^{n-1}d\vartheta(t)\), and writes
+\(m(\epsilon)=\vartheta([1-\epsilon,1])\).
+The original sliding infrared bound improves the terminal-plane
+remainder in the exact normal telescoping identity to
+\(C(R/M)\chi(R)\). Choosing \(M=KR\) with one fixed large \(K\)
+absorbs that remainder, giving
+\[
+ \frac{\chi(R)}{R^2}\le\frac C R\sum_{n\le KR}S_n.
+\]
+This and the paid reverse plane estimate yield, for \(3/2<p\le3\),
+\[
+ \sum_{|x|_\infty\le R}G(x)^p
+ \asymp_p1+\sum_{j\le\log_2R}2^{(3-p)j}S_{2^j}^{\,p}.
+\]
+The restriction \(p>3/2\) is the exact summability condition for
+the weighted convolution used here. Fixed endpoint scale shifts are
+paid; the comparison holds through all real radii.
+
+In particular,
+\[
+ B_{2,R}\asymp1+\int_{1/R}^{1/2}m(\epsilon)^2
+                                      \frac{d\epsilon}{\epsilon^2},
+ \qquad
+ B_{3,R}\asymp1+\int_{1/R}^{1/2}m(\epsilon)^3
+                                      \frac{d\epsilon}{\epsilon}.
+\]
+The corresponding exact spectral kernels are the truncated geometric
+sum and truncated logarithm in the products of two or three spectral
+variables. Thus \(b_3<\infty\) is equivalent to finite logarithmic
+triple spectral energy. This is an original-model equivalence, not an
+assumed continuum covariance. It supplies the precise remaining input
+to the existing fixed-amplitude and quenched cubic theorems.
+
+The same bridge proves
+\(\vartheta(\{1\})=0\iff B_{3,R}=o(\log R)\).
+A positive atom forces cubic mass comparable to \(\log R\).
+The known logarithmic bubble lower bound separately forces divergent
+double spectral energy. Positive-measure examples with
+\(m(\epsilon)\asymp[\log(e/\epsilon)]^{-\alpha}\) satisfy that
+double-energy constraint but have finite cubic energy exactly when
+\(\alpha>1/3\). They are explicitly not Ising examples.
+
+There is a stronger necessary gate for the actual target. Bounded
+second moments of just one target-power nonnegative bump with
+\(\Delta>1/2\) imply
+\[
+ \chi(R)\le CR^{3-2\Delta},\quad
+ G(x)\le C(1+|x|)^{-2\Delta},\quad b_3<\infty,
+ \quad m(\epsilon)\le C\epsilon^{2\Delta-1}.
+\]
+This follows from an inner-box variance lower bound, the original MMS
+estimate and the plane-moment comparison. For \(0<\eta<1\), the
+endpoint power upper bound, \(S_n=O(n^{-\eta})\),
+\(\chi(R)=O(R^{2-\eta})\), and
+\(G(x)=O(|x|^{-1-\eta})\) are equivalent upper-bound conditions.
+They are not asymptotic identities or amplitude assertions.
+
+Consequently **actual infinite cubic spectral energy would refute the
+requested finite second-moment convergence for every \(\Delta>1/2\)**,
+even in the atomless case. No branch has been selected, so this is an
+exact conditional obstruction, not an achieved refutation. Conversely,
+finite cubic energy alone does not give any positive anomalous power,
+fixed magnetic amplitude, non-Gaussian law or conformal covariance.
+
+### 19.3 The current root-clock budget is sufficient without being necessary
+
+[Pin root-clock budget](../work/pin-root-clock-budget.md) records the
+unsuccessful attempt to pay the remaining original-lattice condition
+\(M_R^2/(K_Rb_R)\to0\), and an exact diagnostic of that condition.
+Existing session-3 all-time cumulative capture and first-root lower
+comparison are credited rather than republished.
+
+For a normalized source on any finite ferromagnetic block, take \(N\)
+independent blocks and normalize their sum by \(\sqrt N\). Exactly,
+\[
+ K^{(N)}=K/N,\quad b^{(N)}=b/N,\quad
+ M^{(N)}=M/\sqrt N,\quad W^{(N)}=\sqrt N W.
+\]
+The ratio \(M^2/K\) is unchanged, whereas \(M^2/(Kb)\) is multiplied
+by \(N\). Both the physical cumulative response and ordinary pin
+cumulative response are unchanged after \(t\mapsto t/\sqrt N\),
+so their complete relative root-clock error is unchanged.
+
+The note realizes the mismatch with critical Curie--Weiss blocks of
+\(n\) spins, using an elementary binomial/Stirling limit. All sites
+are equivalent, so the global maximum is retained:
+\(M_n\asymp n^{-1/4}\), \(K_n\to K_*>0\), and \(b_n\) stays
+between fixed positive constants. The already paid finite-graph pin
+bound gives block root-clock comparison. Taking \(N_n=n\) copies
+then makes \(M^2/K\to0\) but \(M^2/(Kb)\asymp\sqrt n\to\infty\),
+while the same root-clock comparison holds. The root-scale physical
+mass stays nonzero. No source site or hidden hub is omitted from \(M\).
+
+This is a finite ferromagnetic construction with a different graph
+and varying interactions. It does not prove or refute any original
+nearest-neighbor Ising conclusion. It shows that a proof seeking only
+this sufficient scalar budget can impose unnecessary requirements;
+the desired comparison has an exact block-scaling invariance that the
+budget lacks. The original denominator cancellation and its spatial
+payment remain the unresolved research target.
+
+### 19.4 Scope and source handoff
+
+The three notes modify only this unit. Concurrent session-7, session-8,
+session-9 and session-10 work is preserved. SC adopts the precise local
+AG geometry and the original switching identity; its uniform weights,
+periodic localization, contact payment and characteristic are new.
+CS adopts the original plane measure and spatial estimates, and proves
+the absorbed norm bridge and target implications. The pin note separates
+known original capture from the new finite-model budget diagnostic.
+
+None asserts critical differentiability, selects the spectral branch,
+or solves the original full conformal proposition. The completed
+estimates are to be used at these scopes rather than broadly re-audited.
+
+## 20. Best next research targets
 
 The new continuity and transfer bounds are adequate for their stated roles;
 do not repeat them without a new issue. Concentrate the next batch on one
@@ -3678,9 +3875,13 @@ of the following substantive missing estimates:
    root clock cumulatively, or a positive Binder/capture floor.
    Pointwise production retains NP28's stronger conditions.
    OD25--OD26 keep the exact \(F'\), \(J\), \(H\) and mean-square
-   costs; \(M_RT_R\to0\) alone does not pay them. Relative finite
-   certificates already pay approximation, while intrinsic mass
-   remains uncontrolled. Changed adaptive histories retain their costs.
+   costs; \(M_RT_R\to0\) alone does not pay them. Section 19.3 now
+   shows by exact finite-model block replication that OD39 is a
+   sufficient budget rather than a necessary scalar condition for
+   root-clock comparison. Seek the missing original denominator
+   cancellation or an estimate respecting that scaling. Existing
+   session-3 capture and first-root lower bounds should not be
+   republished as new. Changed adaptive histories retain their costs.
 7. **Control the calibrated critical interaction, using the
    completed compact endpoint input.** Section 16.3 selects
    complete cluster means, the hard-limit degree law and the
@@ -3692,8 +3893,11 @@ of the following substantive missing estimates:
    first-shift interval, now with the sharp two-edge covariance
    coefficient and its nonlinear characteristic. CF27's finite
    ordinary range-two response limit remains the derivative question.
-   Prove stabilization and the required joint limit uniformity;
-   endpoint variance slopes alone do not determine critical secants. The other main comparison is
+   Section 19.1 now pays a positive-q characteristic and transports
+   divergent susceptibility, turning the coefficient coth(beta_I)
+   into an explicit actual critical-secant bound. The remaining task
+   is stabilization inside the explicit interval, not another transfer
+   of an endpoint derivative. The other main comparison is
    macroscopic and cross-prior: the evolving sign law versus the
    original Ising field. The paid uniform own-model rate does not
    supply that comparison. Retain the complete Ward remainder, calibrated
@@ -3714,8 +3918,14 @@ of the following substantive missing estimates:
    Assuming cubic summability, the same stronger statement now holds
    for all-cubic arrays by two disjoint contractions and actual-covariance
    centering. Use these random-environment results to seek original
-   covariance information or a proof of the remaining cubic premise. The full-reveal
-   obstruction is exact, and the unmultiplied magnetic law is still open.
+   covariance information. Section 19.2 now identifies the cubic
+   premise exactly with logarithmic triple energy of the actual plane
+   measure and gives finite-scale double/triple norm comparisons.
+   Prove the endpoint spectral-tail estimate that selects a branch.
+   Actual infinite cubic energy would refute the requested second
+   moments; finite energy still falls short of the positive endpoint
+   power required by every target \(\Delta>1/2\). The full-reveal
+   obstruction is exact, and the magnetic law remains open.
 9. **Use the improved spatial cost where it reaches a real
    obstruction.** Section 17.3 now handles arbitrary weakening of
    \(o(R)\) bonds, fixed infinite defect sets of growth below one,
@@ -3732,7 +3942,7 @@ There is no claim that these outstanding estimates are routine. They are
 the mathematical limit reached in this batch, rather than a missing
 interpolation or an unexamined change of normalization.
 
-## 20. Source ledger and continuation notes
+## 21. Source ledger and continuation notes
 
 The following baseline manuscripts were read where relevant, without a new
 independent audit:
@@ -4128,6 +4338,27 @@ is an unchanged prefix, followed only by its axial-contact and running
 thermal-subtraction continuation. CT continues to cite the exact
 earlier contact input it uses. Publication changes only this unit's
 four new notes, four append-only pointers, README and status record.
+
+The fifteenth batch starts at
+6a41cfee1244e2ca767db896370cc0484056e14f. All 63 own-unit blobs
+matched the prior publication when the new workspace was materialized.
+SC reads session 9's axial-contact-response.md, blob
+60a98a49c7267b620c75f460e44c6d5a80711e87, AC4--AC10, and directly
+checks the primary Aizenman--Grimmett local assertion on printed
+pp. 833--834 and Duminil-Copin--Tassion's general coupling convention
+and Theorem 2.1(2). It retains the exact scopes and supplies the new
+positive-q and thermodynamic argument. The paper's weak derivative
+bounds are not read as a differentiability theorem.
+
+CS adopts session 9's plane-spectral-response.md, blob
+7e4d0bcbb9e394661fb6d3b39492c29e14dc20d8, PS1/PS12/PS13,
+and the unchanged HR6--HR7 spatial bounds. It does not assume
+critical Fourier-axis convergence. The original bubble lower and
+existing HR/QR field results are used only at their stated scopes.
+The pin note records its exact session-3 input slots and proves the
+finite-model tensorization and Curie--Weiss construction directly.
+Only new arguments received author integration and artifact checks;
+unchanged source proofs were not independently re-audited.
 
 Each work note contains its full new derivation and exact applicability
 conditions. The repository task continues to use the same fixed model and
