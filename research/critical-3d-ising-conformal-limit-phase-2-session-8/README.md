@@ -6,85 +6,99 @@ The full task and research rules are in [ENTRY.md](ENTRY.md).
 
 ## Current state
 
-**The complete target remains open.** The seventeenth batch closes
-conditional covariance for exact auxiliary actions under an operator
-budget, admits signed microscopic pair and block quadratic actions,
-and combines growing resampling blocks with a growing-time thermal
-response quotient. It also proves an actual-Ising obstruction to
-uniform fixed-threshold response regularity.
+**The complete target remains open.** The eighteenth batch proves
+conditional auxiliary entropy contraction, reconstructs complete
+quadratic retained actions by finite sweeps, restores spatial
+locality for geometric signed-pair networks, and determines the
+centered clipping half jump at the previously constructed atoms.
 
-These are author derivations with explicit inherited inputs, without
-independent certification or a literature-priority claim. AGA/MPA
-retain RT/HF's exploratory all-record, all-field hidden covariance
-premise. TBS uses unit 7's BRB/MRL source-transfer and odd-projection
-inputs. ERR uses the already adopted original-Ising endpoint and
-remote even-packet comparison.
+These are author derivations with explicit inherited inputs,
+without independent certification or a literature-priority claim.
+Sparse-terminal results retain RT/HF's exploratory all-record,
+all-field covariance/locality premise. The exact checkerboard
+product specializations need no hidden-mass premise. The clipping
+argument uses the inherited actual-Ising endpoint and source-FK
+comparisons, with the endpoint limit taken first.
 
-If every linear tilt of X has covariance at most S, a positive
-latent-integral action with auxiliary potential \(D^2U\succeq D>0\)
-and coupling L preserves all-field covariance whenever
+Under AGA's operator budget \(q<1\), the exact changed conditional
+kernel satisfies variance and entropy mixture factorizations
+with factor \((1-q)^{-1}\). Its exact auxiliary Gibbs sweep
+contracts directed relative entropy toward equilibrium by q.
+Base Poincare constants transfer to the actual changed single-site
+conditionals. Entropy tensorization is paid for the checkerboard
+product base; the sparse-period version remains separate.
+These statements do not contract the retained critical law.
+
+For a quadratic action with trace \(\delta=\operatorname{Tr}(AS)\),
+k sweeps and N thermodynamic integration points reconstruct the
+complete record-dependent action with error
 \[
- q=\|D^{-1/2}LSL^*D^{-1/2}\|<1,\qquad
- S_{\rm new}=S+SL^*(D-LSL^*)^{-1}LS\preceq S/(1-q).
+ \alpha_{k,N}\le C\delta(\sqrt{e_k}+e_k)+C\delta^2/N,\qquad
+ e_k=\delta q^k/[2(1-q_0)],\quad q\le q_0<1.
 \]
-The complete auxiliary integral and changed retained law are kept.
-No small curvature trace is required. The class includes positive
-quadratics and specific nonlinear convex log-Laplace block networks.
-A small operator alone does not justify replacing the full law by
-one tangent kernel; an explicit product-spin example separates
-those statements.
-
-For actual Ising spins, \(\sigma_x^2=1\) permits an exact diagonal
-shift of any signed microscopic pair matrix J. The sufficient
-budget is \(2H_L\|J_{\rm hid}\|<1\), or an optimized diagonal
-completion. It includes the actual thermal direction with
-\(12H_L|\epsilon|<1\). Applying the shift in microscopic
-coordinates also admits every signed bounded-norm quadratic form
-of disjoint variance-normalized blocks, with
+Changing the retained prior by that full approximate action gives
 \[
- q\le CkH_L/\chi(r).
+ D(\widehat\mu\Vert\mu^V)\le\alpha_{k,N}^2/2+e_k,\qquad
+ d_{\rm TV}(\widehat\mu,\mu^V)
+       \le\min\{1,\alpha_{k,N}/2+\sqrt{e_k/2}\}.
 \]
-Thus every \(r=R^\theta\), \(0<\theta<1\), admits a growing
-terminal-period schedule with vanishing conditional physical
-noise and exact-mean source reconstruction, while the number of
-interacting blocks diverges. The prior need not be critical.
-STA/MIA's stronger small-TV tangent approximation retains its
-separate small-trace requirement.
+No small trace is required. At every polynomial block radius
+\(r=R^\theta\), \(0<\theta<1\), finitely many full sweeps and
+a polynomial grid give arbitrary prescribed polynomial accuracy.
+A more costly choice also pays one surrogate's complete compact
+real/complex source experiments and all fixed mixed moments.
+The construction retains the original retained prior and does
+not claim efficient evaluation or a critical limit.
 
-The block-dynamics response quotient uses the same actual complete
-critical law and its exact block conditional expectations. A
-variable spatial exponential weight pays the interaction of its
-time corrector. Both block radius and time may increase when
+For an all-field entrywise base majorant G and a microscopic
+completion \(A=J+D\succeq0\), a weighted absolute budget gives
 \[
- (L_R+1)^4t_R=o(T_R^{1/3}),\qquad
- T_R=\log\log\log(e^{e^e}+R).
+ |\operatorname{Cov}_{K_h^{\tau,J}}(\sigma_i,\sigma_j)|
+       \le[(I-G|A|)^{-1}G]_{ij}.
 \]
-For example \(L_R=t_R=T_R^{1/18}\), with the radius rounded down,
-gives a removed-response error \(O(e^{-cT_R^{5/18}})\).
-The score has a translation-covariant bulk interaction; all finite
-boundary terms, variance derivatives, exact normalizers and the
-ordered thermodynamic limit remain. The filtered slow response
-is still unpaid; no critical relaxation rate or spectral gap is
-claimed.
+The exact original and added cross-pair fields then pay pin
+response, joint local TV, hidden uniqueness and retained log-odds
+locality. Geometrically local signed block networks admit a halo
+of radius \(O(r\log R)=o(R)\), with physical reconstruction error
+\(O_p(R^{-(2-\theta)/3}+R^{-7/6})\) under the exact changed prior.
+Bounded degree without control of edge lengths does not imply
+this locality, and retained uniqueness is not inferred.
 
-For positive kernels \(p_n=ar+(1-a)q_n\), with r a fixed local
-anchor and \(q_n\) a receding diffuse cube average, the actual
-original-Ising endpoint response has the full limit
+The action boundary is concrete: a scalar continuous latent
+variable cannot reproduce the exact checkerboard six-star
+factor by a pure scalar linear log-Laplace transform. An exact
+smooth vector lift does exist, but its optimized full-lattice
+operator budget is \(144\beta_c^2\ge4\) over the product
+retained reference, outside the admitted contraction regime.
+This diagnoses that specified construction, not every possible
+critical decomposition.
+
+For the anchored average \(M_n=aA+(1-a)B_n\), with
+\(A=(\sigma_0+\sigma_d)/2\) and \(1/2<a<1\), the new
+FK convex-kink estimate proves
 \[
- \nu_{p_n}\Longrightarrow
- a\nu_r+(1-a)\operatorname{Law}_\mu
-       \left(M_r/\sqrt{\mu M_r^2}\right).
+ \ell(C_a(M_n))\longrightarrow
+       1-\frac{(1-a)(1+G(0,d))}{4}.
 \]
-The second term has atoms. Every prescribed clipping threshold
-\(K>1\) can be made an atom location along an allowed
-\(L_R=o(T_R)\) kernel path. Thus SOC's no-atom assumption is
-false uniformly over all positive kernels. Smooth, averaged and
-selected-threshold projection remain valid; fixed clipping itself
-is not disproved. Diffuse cube kernels without an anchor and
-the critical response boundary layer remain useful next questions.
+At a fixed standardized threshold, the actual variance shift
+leaves an explicitly identified shrinking central-response
+mass. Its vanishing remains open. Complete field/source and
+own-variance projection is nevertheless paid on
+\(n_R^3=o(T_R)\), keeping the exact coefficient. No extension
+to all \(n_R=o(T_R)\) is claimed.
 
-Read [output/status.md](output/status.md) for exact statements,
-source experiments, assumptions, lineage and next gates.
+Read [output/status.md](output/status.md) for full statements,
+assumptions, provenance and the remaining critical-action,
+calibrated-response and scale-Cauchy gates.
+
+## Eighteenth-batch proof notes
+
+| Note | Main contribution | Essential scope |
+| --- | --- | --- |
+| [Auxiliary functional inequalities](work/auxiliary-functional-inequalities.md) | Conditional entropy/variance factorization, exact sweep contraction, actual spectral gap and checkerboard entropy tensorization | All-field covariance premise; retained entropy persists; sparse-period tensorization and critical dynamics remain separate |
+| [Finite-sweep action reconstruction](work/finite-sweep-action-reconstruction.md) | Trace-scaled remainder moments, full retained action, full-law TV/one-way entropy and complete sources; exact generated-star lift and budget failure | Large trace allowed; exact linear base kernels and retained law remain; no efficiency, critical calibration or general multispin closure |
+| [Quadratic spatial locality](work/quadratic-spatial-locality.md) | Entrywise spatial resolvent, complete pin response, retained quasilocality and mesoscopic halo predictor | Weighted absolute budget; geometric graph condition; no retained contraction |
+| [Clipping response boundary layer](work/clipping-response-boundary-layer.md) | Positive FK kink bound, exact centered half jump and fixed-threshold diffuse central-response formula | Centered theorem; fixed standardized scalar needs a remaining central-mass estimate; field path \(n_R^3=o(T_R)\) |
 
 ## Seventeenth-batch proof notes
 
@@ -313,7 +327,10 @@ The sixteenth started at
 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676 and is committed at
 [6aa997d](https://github.com/ACACIA0047/ising-model-cache/commit/6aa997da88f5d52d99ed8c0cf85285baad8deb34).
 The seventeenth started at
-6a41cfee1244e2ca767db896370cc0484056e14f.
+6a41cfee1244e2ca767db896370cc0484056e14f and is committed at
+[14498d1](https://github.com/ACACIA0047/ising-model-cache/commit/14498d1dd732da587d4f1fb170b9e32a9ef8da6e).
+The eighteenth started at
+14498d1dd732da587d4f1fb170b9e32a9ef8da6e.
 Each proof note records its date and timezone.
 
 The complete unit entry was read at the start of each batch.
@@ -345,13 +362,16 @@ norm do not remove the actual thermal zero mode; EC pays it and
 gives a necessity example.
 
 On resumption, reread ENTRY.md in full, then the current status.
-Continue from AGA1--AGA27, MPA1--MPA27, TBS1--TBS31 and ERR1--ERR26.
-STA1--STA28, MIA1--MIA28, SOC1--SOC27 and TQ1--TQ30 remain
-dependencies. AGA/MPA add operator-budget action classes with
-exact auxiliary integrals; STA/MIA retain their stronger small-TV
-tangent comparison under a small trace. TBS combines block and
-time filtering; ERR shows that SOC19 is false uniformly over
-all positive kernels, while SOC's conditional theorem is intact.
+Continue from AFI1--AFI30, FSA1--FSA32, QSL1--QSL29 and
+CRB1--CRB30. AGA1--AGA27, MPA1--MPA27, TBS1--TBS31 and
+ERR1--ERR26 remain dependencies. AFI contracts the changed
+conditional equilibrium; FSA pays the complete retained
+correction; QSL adds geometric locality; CRB resolves the
+centered clipping boundary layer. STA1--STA28, MIA1--MIA28,
+SOC1--SOC27 and TQ1--TQ30 retain their original scopes.
+The stronger finite-sweep surrogate does not invalidate
+STA's small-trace condition for one tangent kernel. The
+clipping result does not restore SOC19's all-kernel premise.
 GOP1--GOP24, SBR1--SBR29 and NMT1--NMT27 remain dependencies.
 Unit 7's MRL and BRB are the adopted complete normalized
 local-generator and whole-block response inputs.
@@ -374,16 +394,17 @@ QF/TE/RA/RT conclusions remain active dependencies. NF32 remains
 paid in the explicit hardening band, and GP supplies the admitted
 growing-depth retained comparison.
 
-The next work is a decomposition of the actual generated critical
-action into an admitted pair/latent part and a paid complete
-remainder, the block/time-filtered thermally calibrated response,
-comparison of distinct critical priors, and a same-model
-scale-Cauchy estimate. AGA/MPA remove a small microscopic trace
-as a covariance obstruction for the specified action classes.
-They do not close the generated higher-spin terms or the
-record-dependent critical action. TQ/TBS pay explicit correctors
-and leave genuine slow responses. The exact retained law,
-normalization, thermal calibration and state selection persist.
+The next work is a paid decomposition of the actual generated
+critical action and retained law, a bound on the block/time-filtered
+thermally calibrated response, a spatial multispin extension,
+comparison of distinct critical priors, and same-model scale
+Cauchy convergence. Conditional covariance, entropy contraction,
+an accurate complete-action surrogate and a local halo do not
+settle any of those critical comparisons. FSA's exact smooth
+checkerboard star lift exposes a concrete operator-budget
+failure at criticality. TQ/TBS still leave genuine slow responses.
+Exact priors, normalization, thermal calibration and state
+selection remain part of every proposed next step.
 
 GOP pays full-hardness quantitative projection in normalized
 units and the stated larger growing/quasilocal regimes. SBR/SOC
@@ -392,8 +413,10 @@ completion on a slowly growing radius. SBR29's relative fixed-degree
 packet input is still needed for polynomial radius. The exact
 coefficient and endpoint response measure need not have a general
 limit. ERR constructs one full explicit response limit with atoms:
-fixed-threshold regularity needs a restricted kernel geometry or
-another treatment of its boundary layer. The raw terminal
+CRB resolves its centered kink and isolates the fixed-threshold
+shrinking central mass. Its paid-path own-variance projection
+does not require that mass to vanish. A larger sharp-clipping
+field radius and diffuse response regularity remain open. The raw terminal
 predictor still fails every fixed positive weighted
 influence class, and an endpoint functional cannot be uniformly
 bounded by the microscopic sup norm on growing blocks.
