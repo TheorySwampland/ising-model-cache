@@ -1,11 +1,404 @@
-# Direction 8 status: conditional entropy, complete actions and spatial locality
+# Direction 8 status: complete multispin stability, latent actions and response density
 
-Updated: 2026-10-29, America/Los_Angeles, eighteenth exploration batch.
+Updated: 2026-10-29, America/Los_Angeles, nineteenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-14498d1dd732da587d4f1fb170b9e32a9ef8da6e.
+be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1.
 
 ## Current verdict
+
+**The complete original-Ising conformal-limit target, full real-mesh
+convergence, fixed pure-power normalization and strict physical
+transverse contraction O1 remain open.**
+
+The nineteenth batch advances four concrete interfaces. CSA
+extends signed-pair spatial control to a complete small multispin
+interaction and preserves the useful conditional covariance
+scale. CLA reconstructs the full retained action for non-Gaussian
+strongly convex latent laws, with large trace allowed. LCI proves
+that a subextensive number of linear conditioned features cannot
+convexify the specified critical checkerboard auxiliary posterior.
+DRA controls the actual endpoint-response density, resolves
+every prescribed atomic clipping threshold above one for an
+explicit sparse family, and enlarges the unanchored sparse
+sharp-clipping field path.
+
+Sparse-terminal CSA/CLA applications retain RT/HF's exploratory
+all-field/further-pin covariance and locality premises.
+Checkerboard product-base specializations are exact without
+that premise. LCI and DRA do not use hidden mass. DRA keeps
+the inherited endpoint, source-FK and Wick inputs and takes
+the endpoint limit before enlarging the observation.
+New derivations were read for integration, not independently
+certified. No literature-priority claim is made.
+
+| Nineteenth-batch note | Main result | Essential scope |
+| --- | --- | --- |
+| [CSA1--CSA35](../work/coupled-spatial-action-stability.md) | Simultaneous pair coupling, complete multispin perturbation, hidden uniqueness, pin/retained-response locality and all-field covariance with no block-volume loss | Complete weighted interaction norm, original cross fields and all retained/exterior terms; actual generated critical membership remains unpaid |
+| [CLA1--CLA26](../work/convex-latent-action-reconstruction.md) | Fixed-center non-Gaussian coupling path, complete finite-sweep action, full-law directed entropy/TV and compact source comparison at large trace | Strongly convex latent representation and exact base; original retained law remains; no efficient implementation or arbitrary physical-quartic representation asserted |
+| [LCI1--LCI23](../work/latent-conditioning-index.md) | Exact isotropic negative index and sharp linear-conditioning threshold; robust extensive anisotropic obstruction | Specified independent Gaussian-smoothed checkerboard stars and linear conditioning; no general representation or dynamics no-go theorem |
+| [DRA1--DRA38](../work/diffuse-response-anti-concentration.md) | Endpoint-response density, sparse fixed atomic half jumps, unanchored sharp clipping at SOC radius and solid-cube FK criterion | Prescribed K and finite anchor fixed first; anchored and unanchored paths differ; solid-cube cluster geometry remains open |
+
+## Nineteenth-batch results and their model boundaries
+
+### A. A complete small multispin action preserves spatial control
+
+For QSL's actual signed pair law, complete the microscopic
+matrix as \(A=J+D\succeq0\), retain its exact Ising diagonal
+constant, and write
+\[
+ Q=(I-G|A|)^{-1}G,\qquad
+ \Pi=Q|W|,\qquad
+ s=\|\Pi\|_{\kappa}^{\rm rc}.
+ \tag{S19.1}
+\]
+G is the all-field, all-further-pin base covariance majorant;
+W includes the original and added physical cross-pair fields.
+The weighted absolute budget \(q=g_\kappa a_\kappa<1\)
+is unchanged. A common-noise mobility-A posterior diffusion,
+followed by a monotone sandwich coupling of the base laws,
+gives one coupling with
+\[
+ {\mathbb P}(\sigma_i\ne\sigma_i')
+       \le\tfrac12[Q|h-h'|]_i
+ \quad\hbox{for every i simultaneously}.
+ \tag{S19.2}
+\]
+This strengthens the previous covariance and sequential local
+TV comparisons. Singular A follows by an exact diagonal
+regularization and a finite coupling-simplex limit.
+
+Let the complete multispin family, including all physical
+retained and exterior dependence, satisfy
+\[
+ \epsilon=\sup_x\sum_{S\ni x}|S|
+      e^{\lambda\operatorname{diam}_1S}\|\Phi_S\|_\infty .
+ \tag{S19.3}
+\]
+Choose
+\[
+ \ell\ge\max\{2,\lceil16s/\kappa\rceil\},\qquad
+ \alpha=\min\{\kappa/2,\lambda,1/(6\ell)\},\qquad
+ \epsilon\ell^3(1+s)\le1/32.
+ \tag{S19.4}
+\]
+Every translated full cube updates its intersection with the
+free graph at rate \(\ell^{-3}\). Thus every free site has
+coverage exactly one, even near a boundary or a further pin.
+An exact common-part reweighting of the simultaneous pair
+coupling pays every nonaffine pin term. The resulting weighted
+row and column influence norm is less than \(1/2\), giving a
+block gap \(\gamma>1/2\), hidden uniqueness, joint local
+comparison and a full pin-response matrix P with
+\[
+ \|P\|_\alpha^{\rm rc}\le4(s+1).
+ \tag{S19.5}
+\]
+The argument counts all labelled supports, with no bounded
+arity or sign restriction.
+
+The block Poincare inequality is applied to a linear spin
+functional before comparing inside each block. Using the
+pair covariance and coverage one yields
+\[
+ \operatorname{Cov}_{K_h^{\tau,J,\Phi}}(\sigma)
+       \preceq H_{\rm full}I,\qquad
+ H_{\rm full}\le3H_{\rm pair},\qquad
+ H_{\rm pair}=\frac{g_\kappa}{1-q}.
+ \tag{S19.6}
+\]
+There is no \(\ell^3\) loss in this covariance bound.
+It is uniform in real fields, records and further pins and
+can supply a new exact base to AGA/CLA. This does not by
+itself prove microscopic entropy tensorization.
+
+With \(E^\Phi_{xy}=\sum_{S\ni x,y}\|\Phi_S\|_\infty\) and
+\(F=|W|+E^\Phi\), interpolation between the two actual retained
+spin values gives the complete retained log-odds influence
+\[
+ C^{\rm ret}=F_{PP}+F_{P\Omega}P_{\Omega P},\qquad
+ \|C^{\rm ret}\|_\alpha^{\rm rc}
+       \le(b_\kappa+\epsilon)\,[1+4(s+1)].
+ \tag{S19.7}
+\]
+This norm need not be below one. The exact retained law is
+not declared unique or contracting.
+
+For every \(0<\theta<1\), set \(r=R^\theta\) and choose
+\(\eta=\min\{\theta/3,(1-\theta)/8\}>0\).
+An admitted slowly growing base period with envelope
+\(H_L,\alpha_L^{-1},L\le R^\eta\) allows
+\(\ell=O(R^{\theta+\eta})=o(R)\) and
+\(\epsilon\le cR^{-3\theta-4\eta}\).
+This includes disjoint four-spin interactions whose total
+oscillation diverges with volume. A halo of radius
+\(O(H_Lr\log R)=o(R)\) gives conditional reconstruction
+error \(O_p(R^{-2/3+\eta/2}+R^{-13/6})\), with the complete
+fixed-source normalizers and the same changed retained
+prior. No estimate shows that the actual generated
+critical remainder satisfies S19.3--S19.4.
+
+### B. Non-Gaussian latent actions admit full finite-sweep reconstruction
+
+For an exact base disintegration \(\nu(d\tau)K^\tau\), use
+\[
+ V_\tau(X)=c_\tau+b_\tau\cdot X+\psi(LX),\quad
+ \psi(u)=\log\rho_Ue^{y\cdot u},\quad D^2U\succeq D>0,
+\]
+with all-linear-tilt covariance of X at most S. Put
+\[
+ B=D^{-1/2}LSL^*D^{-1/2},\qquad
+ q=\|B\|\le q_0<1,\qquad \delta=\operatorname{Tr}B.
+ \tag{S19.8}
+\]
+Brascamp--Lieb gives \(D^2\psi\preceq D^{-1}\).
+The fixed point in whitened latent coordinates gives one
+reference \(Q_\tau=K^\tau_{b_\tau+L^*\bar y_\tau}\), with
+\(m_\tau=Q_\tau X\) and
+\(\bar y_\tau=\nabla\psi(Lm_\tau)\).
+The complete tangent action is
+\[
+ T_\tau^{\rm act}
+  =c_\tau+F_\tau(b_\tau+L^*\bar y_\tau)
+       +\psi(Lm_\tau)-\bar y_\tau\cdot Lm_\tau .
+ \tag{S19.9}
+\]
+All affine and microscopic diagonal constants are retained.
+
+Let \(\bar\rho_\tau\) be the law of \(y-\bar y_\tau\)
+under the latent tilt at \(Lm_\tau\), and let \(Y=X-m_\tau\).
+The path scales the coupling:
+\[
+ R_s=\log\bar\rho_\tau e^{s z\cdot LY},\qquad
+ H=\tfrac12Y^TL^*D^{-1}LY,\qquad
+ 0\le R_s\le s^2H,\qquad
+ r(s)=\log Q_\tau e^{R_s}.
+ \tag{S19.10}
+\]
+Its endpoint is the exact changed kernel and
+\(\mathcal A_\tau=T_\tau^{\rm act}+r(1)\).
+The center is fixed for all s. No fractional-power latent
+representation is assumed.
+
+The exact auxiliary sweep at s has AFI entropy contraction
+factor \(s^2q\). Starting from \(Q_\tau\), k sweeps have
+directed relative entropy at most
+\[
+ e_k=\frac{\delta q^k}{2(1-q_0)}
+ \tag{S19.11}
+\]
+uniformly in s and \(\tau\). A convex-increment estimate
+gives a uniform exponential moment of \(H/\delta\), even
+when the trace grows. With \(W_s=\partial_sR_s\),
+\(0\le W_s\le2sH\) and \(0\le\partial_sW_s\le2H\).
+Consequently,
+\[
+ r(1)=\int_0^1\mu_sW_s\,ds,\qquad
+ \frac d{ds}\mu_sW_s
+   =\mu_s\partial_sW_s+\operatorname{Var}_{\mu_s}W_s
+   \le C_{q_0}(\delta+\delta^2).
+ \tag{S19.12}
+\]
+The first term is essential for a non-Gaussian coupling path.
+
+Replacing each exact mean on an N-point integration grid
+by its k-sweep mean gives
+\[
+ \begin{split}
+ \|\widehat{\mathcal A}-\mathcal A\|_\infty
+     &\le\alpha_{k,N}
+       =C\delta(\sqrt{e_k}+e_k)+C(\delta+\delta^2)/N,\\
+ |\log\widehat Z-\log Z|&\le\alpha_{k,N},\\
+ D(\widehat\mu\Vert\mu^V)&\le\alpha_{k,N}^2/2+e_k,\\
+ d_{\rm TV}(\widehat\mu,\mu^V)
+       &\le\min\{1,\alpha_{k,N}/2+\sqrt{e_k/2}\}.
+ \end{split}
+ \tag{S19.13}
+\]
+The full surrogate uses the approximate complete action
+to tilt the original retained prior, then the k-sweep
+conditional law. No reverse full KL bound is inferred.
+Trace need not be small. Exact expectations, conditional
+draws and the original retained prior remain in the
+construction.
+
+Examples include bounded-degree block networks whose
+latent coordinates have densities proportional to
+\(\exp(-d y^2/2-\lambda y^4)\), \(d\ge d_*>0\),
+\(\lambda\ge0\), together with the exact signed-pair
+diagonal completion. These are specific physical
+log-Laplace interactions, not arbitrary physical quartics.
+Every polynomial block radius \(R^\theta\), \(0<\theta<1\),
+admits any prescribed polynomial accuracy with finitely
+many full sweeps and a polynomial grid. The costlier
+choice \(k_R=\lceil R\rceil\), \(N_R=\lceil e^R\rceil\)
+pays one fixed surrogate's compact real tilted laws,
+complex moment generating functions and all fixed mixed
+moments, using the deterministic physical-field envelope.
+Stacking independent latent components must satisfy one
+combined operator budget. Replacing an exact base by an
+approximate one needs its own error argument.
+
+### C. Convexifying the specified critical lift needs extensively many features
+
+LCI keeps the exact normalizers of the bipartite Ising
+law and its Gaussian-smoothed star representation.
+With N retained and N hidden spins on a regular even
+torus, the auxiliary space has dimension 6N and
+\(L^*L=6I\). Its posterior negative log density is
+\[
+ W(y)=\sum_x U_x(y_x)-\sum_{i\in P}\log\cosh((L^*y)_i).
+ \tag{S19.14}
+\]
+For isotropic star variances \(v_x>6\beta_c^2\),
+the Hessian at zero is \(D-LL^*\), where D is the exact
+prior Hessian minimum. The elementary bound
+\(\beta_c\ge\operatorname{atanh}(1/6)>1/6\) implies
+negative curvature on \({\rm range}(L)\); on
+\(\ker L^*\) the Hessian is positive. Thus it has exactly
+N negative and 5N positive directions.
+
+For linear conditioning \(a=Ty\) of rank r, the exact
+conditional density is the posterior restricted to
+the affine fiber, with its coarea normalizer. If \(r<N\),
+the zero fiber retains at least \(N-r\) negative
+directions. Continuity gives nonconvex fibers for an
+open, positive-probability set of nearby records.
+This is not merely a statement at one null-probability
+record. No dimension-uniform lower bound on that
+probability is asserted.
+
+Conditioning on all N effective fields \(L^*y\) is
+sufficient: the spin factor is constant on each
+fiber and the conditional prior is strongly convex.
+The marginal law of these N fields still contains
+the extensive critical action. The minimal linear
+conditioning rank is therefore exactly N for this
+isotropic representation.
+
+For independent stars with arbitrary admissible diagonal
+Gaussian smoothing, a compressed trace bound gives
+\[
+ {\rm index}_-(D-LL^*)\ge N/6,
+ \qquad
+ \#\{\hbox{negative directions of curvature at most }-1/2\}
+       \ge\lfloor N/11\rfloor .
+ \tag{S19.15}
+\]
+Rank-r conditioning removes at most r of these directions.
+Free boxes retain the same extensive bounds up to a
+boundary-order error. Non-diagonal smoothing does not
+preserve the star factor without extra pair counterterms.
+The result excludes subextensive linear convex repair
+within the declared class; it says nothing against all
+other auxiliary representations, nonlinear conditioning,
+or dynamics outside the convex-posterior method.
+
+### D. Actual endpoint-response density resolves sparse fixed-threshold clipping
+
+Let \(D\) contain N distinct sampled sites,
+\(B_D=N^{-1}\sum_{u\in D}\sigma_u\), and optionally
+condition a fixed anchor on an aligned event I.
+For the FK cluster \(C_y\) of the remote endpoint,
+write \(m=|C_y\cap D|\) and
+\(S=\sum_{u\in D\setminus C_y}\sigma_u\).
+The exact response-biased bond law has density
+\[
+ \frac{m}{N\,\mu^I(B_D\sigma_y)}
+ \tag{S19.16}
+\]
+relative to the actual aligned-anchor FK law. Under it,
+the unstandardized response variable is
+\((S+mU)/N\), with U independent uniform on \([-1,1]\).
+Conditioning on the entire root vertex set leaves an
+ordinary Ising complement. Conditional checkerboard
+finite energy bounds its sampled atom probabilities
+by \(C/\sqrt N\); convolving with the root interval gives
+\[
+ \left\|\frac{d\eta_D^I}{dt}\right\|_\infty
+       \le C\sqrt N,\qquad
+ \left\|\frac{d\rho_D^I}{ds}\right\|_\infty
+       \le C\sqrt{Nw_D^I}.
+ \tag{S19.17}
+\]
+These bounds hold before the endpoint limit and pass
+to the limiting response measure. They apply to the
+actual size-biased response, not just the ordinary
+spin distribution.
+
+The explicit sparse cubes
+\[
+ D_k=3k^3e_1+k^2\{1,\ldots,k\}^3,\qquad N=k^3
+ \tag{S19.18}
+\]
+have variance \(w_k\asymp1/N\), fixed-anchor covariance
+\(O(1/N)\), and support radius \(O(k^3)\), by the
+inherited infrared bound. Their variance-induced
+physical clipping shift is \(O(1/N)\), so S19.17
+makes its response mass \(O(N^{-1/2})\).
+
+For every prescribed \(K>1\), ERR supplies a fixed
+positive finite anchor \(A_r\) with variance \(K^{-2}\).
+Let \(\pi_r=\mu(A_r=1)=\mu(A_r=-1)>0\).
+Choose \(a<1\) close enough to one that only the outer
+anchor levels meet the clipping boundary, and put
+\(b=1-a\), \(M_k=aA_r+bB_{D_k}\), \(v_k=\mu M_k^2\).
+A new bounded-odd-anchor/even-Lipschitz endpoint estimate
+controls the remaining kink, yielding
+\[
+ \ell\!\left(\sqrt{v_k}\,
+             C_K(M_k/\sqrt{v_k})\right)
+       \longrightarrow 1-b\pi_r .
+ \tag{S19.19}
+\]
+The limiting response has outer boundary atoms of total
+mass \(2b\pi_r\); S19.19 assigns exactly half that jump.
+K and the anchor are fixed before k grows. The anchored
+whole-field, complete-source and own-variance conclusions
+use the GOP path \(k_R^9=o(T_R)\). Their atomic response
+still violates SOC19's no-atom premise.
+
+Separately, an unanchored uniform sampled kernel with
+\(Nw_D\le C_1\) has uniformly bounded standardized
+response density. It therefore pays SOC19 and gives,
+for every fixed K>1, the sharp-clipping projection
+\[
+ \|\Phi_R^{\sqrt{w_D}C_K(B_D/\sqrt{w_D})}
+       -\gamma_{R,K}\Phi_R^\sigma\|_{L^p(H_{-6})}
+          \longrightarrow0,\qquad
+ 1-K^{-2}\le\gamma_{R,K}\le1,
+ \tag{S19.20}
+\]
+on the larger support-radius range \(L_R=o(T_R)\).
+For S19.18 this requires only \(k_R^3=o(T_R)\).
+The exact coefficient need not converge; complete
+sources, fixed mixed moments and own-variance projection
+use the existing SOC comparison. This larger path is
+not transferred to the anchored atomic mixture.
+
+For a solid cube of side order n, the physical response
+window has unscaled width \(H_n\le C_0n^2\).
+Conditional on bonds, a root-uniform bound and a Sperner
+bound for the other cluster signs give
+\[
+ {\mathbb P}(|S+mU|<H_n\mid\omega)
+ \le\min\{1,H_n/m,C/\sqrt{1+K_{H_n}}\},
+ \tag{S19.21}
+\]
+where \(K_{H_n}\) counts other clusters with sampled
+mass above \(H_n\). It suffices to rule out, in the
+endpoint response-biased law, simultaneous root mass
+at most \(Ln^2\) and at most \(L^2\) other clusters
+above the \(C_0n^2\) scale, then let L grow.
+That growing-source cluster-volume estimate is open.
+Ordinary finite-energy anti-concentration alone does
+not resolve it.
+
+## Eighteenth-batch baseline and historical scope
+
+The following verdict and results retain their eighteenth-batch
+publication scope. CSA/CLA/LCI/DRA extend the stated interfaces;
+the old proof notes are unchanged.
 
 **The complete original-Ising conformal-limit target, full real-mesh
 convergence, fixed pure-power normalization and strict physical
@@ -4115,70 +4508,68 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Pay an actual generated critical action beyond the admitted class.**
-   AFI/FSA now contract and approximate exact conditional
-   quadratic actions even with large trace. QSL pays geometric
-   signed-pair locality. The original critical retained prior
-   still has to be controlled. FSA's exact smooth checkerboard
-   star lift fails its operator budget at criticality, so
-   existence of a latent representation alone is insufficient.
-   A conditioned decomposition must pay every higher-spin
-   remainder, record dependence, thermal term and state choice.
-   STA/MIA remain useful for a trace-small nonlinear residual.
+1. **Place the actual generated critical remainder in a paid class.**
+   CSA admits a complete multispin family with an explicit
+   weighted local norm; CLA reconstructs complete convex
+   latent actions at large trace. A decomposition of the
+   original generated critical action must now prove its
+   remainder satisfies such a budget, including all retained
+   and exterior terms. Every thermal term, record normalizer
+   and state choice stays explicit. A stable conditional
+   class is not a membership theorem for critical decimation.
 
-2. **Bound the block/time-filtered, thermally calibrated response.**
-   TQ/TBS remove paid single-site and whole-block dynamical
-   sectors of the complete normalized response. The remaining
-   ordered filtered-score response or low-frequency cross
-   spectral mass needs an estimate. AFI's hidden Poisson
-   inverse is not an inverse for that full critical operator,
-   nor is it a spatial interaction bound. Unit 7 BRB's
-   exterior-score formula remains a separate representative.
-   EC's phase cost, the critical path and AF's mixed magnetic
-   counterterm remain explicit.
+2. **Control the extensive critical retained law.**
+   The accurate complete-action surrogate still contains
+   the original retained prior. LCI rules out subextensive
+   linear convexification of the specified Gaussian-smoothed
+   checkerboard lift, even under arbitrary admissible
+   diagonal anisotropy. Conditioning on all effective fields
+   leaves an extensive critical marginal. A useful alternative
+   must pay that marginal or introduce a genuinely different
+   mechanism, rather than assume latent convexity from the
+   existence of a representation.
 
-3. **Resolve the diffuse central response and useful sharp-clipping paths.**
-   CRB determines the centered half jump and reduces fixed
-   standardized clipping to
-   \(\rho_n^I((-z_n^*,z_n^*))\to0\), \(z_n^*=O(n^{-1/6})\).
-   Its fixed-threshold own-variance and complete-source
-   projection is already paid on \(n_R^3=o(T_R)\), without
-   assuming that central mass vanishes. A larger field radius
-   needs an additional uniform argument; SOC19 stays false
-   for the anchored kernels. The polynomial-radius gate is
-   still SBR29's relative fixed-degree packet comparison and
-   susceptibility-ratio condition. Full sourced-exterior
-   mixing, rooted tail triviality and SC's weak limiting
-   excess atom remain distinct.
+3. **Bound the block/time-filtered, thermally calibrated response.**
+   TQ/TBS remove paid dynamical sectors of the complete
+   normalized response. The ordered filtered-score response
+   or low-frequency cross spectral mass remains unpaid.
+   AFI's hidden Poisson inverse and CSA's block gap do not
+   invert the full critical operator or supply a local
+   interaction representation of that inverse. Unit 7 BRB's
+   exterior-score formula, EC's phase cost, the critical path
+   and AF's mixed magnetic counterterm retain their scopes.
 
-4. **Extend the spatial conditional class with a paid multispin remainder.**
-   QSL's covariance, pin and retained log-odds bounds require
-   a weighted absolute budget and complete physical pair
-   cross fields. A non-affine change of a multispin base,
-   a record-dependent interaction, or a nongeometric block
-   graph is not covered automatically. The finite halo is
-   a concrete conditional predictor, not an identified
-   critical coarse observable. Sparse-period entropy
-   tensorization also remains separate from AFI's paid gap.
+4. **Pay the remaining growing-source geometry and observation paths.**
+   DRA resolves every fixed atomic threshold above one for
+   its sparse anchored family and pays unanchored sparse
+   sharp clipping on SOC's larger radius. Solid cubes need
+   DRA26's response-biased root-or-many-large-clusters estimate.
+   The anchored larger-radius path remains open; SOC19 stays
+   false for those atomic kernels. SBR29's relative fixed-degree
+   packet and susceptibility-ratio conditions still govern
+   the polynomial-radius route. Full sourced-exterior mixing,
+   rooted tail triviality and SC's weak limiting excess atom
+   remain distinct questions.
 
 5. **Compare distinct actual critical priors.**
-   Uniform odd projection across the normalized hardness
-   family remains an own-prior theorem. FSA's accurate
-   complete-action surrogate retains the original retained
-   law; QSL's local predictor retains its exact changed
-   prior. Neither compares different critical theories.
-   The complete hardening path keeps its ordered limits,
-   thermal calibration and state hypotheses.
+   Uniform odd projection throughout the normalized hardness
+   family remains an own-prior theorem. CSA's local predictor
+   keeps its exact changed prior; CLA's surrogate keeps the
+   original retained reference and complete action. Neither
+   compares different critical theories. The complete
+   hardening path keeps its ordered limits, thermal
+   calibration and state hypotheses. Sparse-period entropy
+   tensorization remains separate from the available gaps.
 
 6. **Establish same-model spatial scale Cauchy convergence.**
    The true coarse action and physical rescaling need
    constructed critical projections, a strict transverse
    margin, a controlled nonlinear remainder and trajectory
-   entry. Conditional entropy contraction, a hidden gap,
-   halo locality and arbitrarily accurate reconstruction
-   of each separately specified law do not compare successive
-   critical field scales. The full-real-mesh error schedules
-   are not the missing scale-Cauchy estimate.
+   entry. Conditional entropy contraction, hidden uniqueness,
+   complete-action reconstruction and local halos do not
+   compare successive critical field scales. Full-real-mesh
+   error schedules do not supply the missing scale-Cauchy
+   estimate or fixed pure-power amplitude.
 
 ## 7. Full target ledger
 
@@ -4734,6 +5125,77 @@ shrinking diffuse central-response gate, and a spatially
 controlled multispin extension. Do not repeat the paid
 conditional trace, entropy or halo estimates without a
 new mathematical reason. The full fixed-model
+conformal-limit proposition remains open.
+
+### Nineteenth-batch publication and continuation record
+
+The nineteenth batch began at the eighteenth own-unit
+publication be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1.
+Root AGENTS.md and the complete unit ENTRY.md were read
+remotely. All seventy-six prior work notes, README and
+status matched their published blobs before editing.
+Historical local ENTRY/input formatting variants remain
+untouched and excluded from publication.
+
+Three contributors developed the simultaneous spatial
+coupling and complete multispin extension, the extensive
+latent-conditioning obstruction, and the endpoint-response
+density with its sparse and geometric applications.
+The lead developed the fixed-center non-Gaussian complete
+action reconstruction and integrated the scopes. The
+general finite-anchor clipping extension was developed
+after identifying the need to go beyond the two-anchor
+center. All four new notes were read for integration.
+Only these notes, this status and the unit README are
+included in this batch.
+
+Primary analytic references include Bauerschmidt's
+Brascamp--Lieb/spin-system notes and Bubley--Dyer's
+path-coupling paper. Chang's ordinary Ising
+Littlewood--Offord theorem supplies context; DRA derives
+its own exact response-biased density estimate. The
+non-Gaussian path keeps its derivative term, the full
+normalizer and the directed entropy comparison. CSA
+counts every physical multispin pin term. LCI keeps
+the coarea normalizer, the conditional fiber and the
+positive-probability record qualification. DRA keeps
+the endpoint bias and order of limits.
+
+Scoped checks cover new equation labels, mathematical
+delimiters, references, encoding, whitespace, the
+general-anchor clipping identity and the six-file
+publication manifest. All seventy-six earlier work
+notes and all instruction/input/shared/other-unit
+blobs are preserved. Unchanged earlier proofs were
+not independently re-audited. These are forward
+author derivations awaiting independent review.
+
+Concurrent unit 7 commit
+6a56fbe713f8f7588c777151852304b29c9372ff was observed
+through main and tree metadata. Its new thermal-merger,
+radial-locality and calibration proofs are not adopted
+without reading them; their files are preserved.
+Publication refreshes main and uses an expected-head,
+non-forced update. GitHub access worked normally;
+no cache reset was needed.
+
+One update to the existing Forum discussion is warranted
+for the complete multispin/latent-action interface, the
+extensive convex-conditioning obstruction, and the
+actual fixed-threshold response results. Routine
+progress remains in this unit.
+
+On resumption, reread ENTRY.md in full and then this
+current verdict. Continue from CSA1--CSA35, CLA1--CLA26,
+LCI1--LCI23 and DRA1--DRA38. AFI/FSA/QSL/CRB and
+AGA/MPA/TBS/ERR remain dependencies at their stated
+scopes. Prioritize actual critical remainder membership,
+the retained critical marginal, calibrated filtered
+response, solid-cube response geometry and scale
+comparison. Do not repeat the completed conditional
+trace, spatial coupling, finite-sweep, sparse density
+or linear-conditioning calculations without a new
+mathematical reason. The full fixed-model
 conformal-limit proposition remains open.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
