@@ -757,3 +757,29 @@ exterior term survives in TR27. No limit of `kappa_L`, exterior
 Ward cancellation, conserved continuum tensor or conformal-limit
 conclusion follows from this collar subtraction. The historical
 proofs above are unchanged.
+
+## Fifteenth-batch continuation: the complete magnetic-source collar
+
+[Complete-source stress collars](complete-source-stress-collars.md),
+CS2 and CS15--CS21, extends the present one-tensor collar to
+complete complex magnetic sources and every fixed source derivative.
+Its additional argument retains the full exponential in the
+two-local-source remainder and pays the overlap by
+\(C(L+1)^6/\chi(R)\). A sufficiently slow qualitative diagonal
+may lie below \(R^\gamma\), \(0<\gamma<2/9\), after paying the
+actual matching modulus; this does not assert a matching rate at
+the power radius itself.
+
+The explicit GOP7 schedule \(L=\lfloor\epsilon_*T_R^{1/3}\rfloor\)
+and error \(Ce^{-cT_R}\) also pay the new overlap. The same bounded
+running thermal coefficient, or its finite-separation calibration
+used identically in the exterior, cancels the entire leading
+source collar. CS29 gives the corresponding single-tensor Ward
+formula with all source contacts retained.
+
+[Thermal tangents](thermal-tangent-response.md), TT8--TT16, permits
+adaptive collars within \(O((\log M)^2)\) of the admitted cap and
+gives the selected-radius bound
+\(\limsup\kappa_L\le\beta_c\coth(2\beta_c)\).
+Neither this selection nor the complete-source collar proves
+fixed-coefficient thermal matching or an exterior Ward limit.

@@ -552,3 +552,26 @@ conformal-limit proposition.
 [DP]: rooted-dipole-response.md
 [FS]: folded-source-hierarchy.md
 [CD]: stress-vector-current-dipole.md
+
+## Fifteenth-batch continuation
+
+[The exact cluster partition estimate](root-conditioned-source-energy.md),
+RSE2--RSE5, now supplies an upper bound on **every fixed compact
+complex source domain**, without CR22's small-amplitude restriction:
+\(\exp(O_K(\sqrt{\log R}))=R^{o(1)}\), including every fixed
+mixed source derivative and bounded outer masks. It keeps
+\(\prod_C\cosh(t a_C)\) before using Hölder, rather than first
+bounding that product by an exponential of the random variance.
+This supersedes the former absence of an arbitrary fixed-amplitude
+upper bound. The present fixed-order logarithmic hierarchy and
+shrinking-source tangent estimates remain valid.
+
+RSE15--RSE23 also remove the entire reflection-odd source in
+a slab of width \(L=R^\alpha\), \(0<\alpha<2/3\), from the
+complete fixed-amplitude exponential, with error
+\(R^{2\alpha-4/3+o(1)}\). The reflection-even source remains
+in place. RSE24--RSE25 give an exact rooted partition-ratio
+and integrated excess-variance criterion for an \(O(1)\)
+upgrade. That criterion is still unproved; neither the
+subpolynomial bound nor slab deletion establishes a matching
+limit, descendant coefficient or Ward cancellation.

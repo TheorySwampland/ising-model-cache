@@ -471,3 +471,29 @@ derivative-enhanced vector estimate, global avoidance limit, or
 signed exterior Ward cancellation is obtained from this adoption.
 
 [GOP]: https://github.com/ACACIA0047/ising-model-cache/blob/fda7cbce9b472820753016f19dd642be9f3b9b9c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md
+
+## Fifteenth-batch continuation: full sources and adaptive radii
+
+[Complete-source stress collars](complete-source-stress-collars.md),
+CS2/CS15--CS21, supplies the additional exponential-overlap argument
+needed beyond QSC's two-source theorem. The complete complex-source
+one-tensor collar, including every fixed source derivative, has the
+extra remainder \(C(L+1)^6/\chi(R)\). Its qualitative slow-radius
+construction allows the cap \(R^\gamma\), \(0<\gamma<2/9\), with the
+matching modulus still paid separately. QSC15's explicit
+\(T_R^{1/3}\) radius pays that term without changing the
+\(Ce^{-cT_R}\) error.
+
+The bounded running thermal coefficient cancels the complete source
+collar; finite-separation calibration retains its identical
+coefficient in the exterior. CS29 records the resulting Ward
+formula. These are consequences of the added complete-source
+argument, not a derivative-scale amplification of GOP7.
+
+[Thermal tangents](thermal-tangent-response.md), TT13--TT16, uses
+the uniformly calibrated nearest-neighbor contact masses to select
+a collar within \(O((\log M)^2)\) of the admitted cap. The same
+error survives, and the selected coefficients satisfy
+\(\limsup\kappa_L\le\beta_c\coth(2\beta_c)\), also for their
+finite-separation calibration. No coefficient limit, fixed-coefficient
+thermal matching, or signed exterior Ward limit is established.

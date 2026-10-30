@@ -615,3 +615,27 @@ Schwartz, OS, and Möbius requirements are unchanged.
   temperature before the explicit Fatou passage PS12.
 
 [ADC]: https://www.ihes.fr/~duminil/publi/20194dising.pdf
+
+## Fifteenth-batch continuation: transverse spectra and profile transport
+
+[Transverse spectral transport](transverse-spectral-transport.md),
+TS3--TS11, extends the present zero-momentum measure to a weakly
+continuous positive family \(\vartheta_p\), with
+\(\mathsf S_n(p)\le C/[1+n^2\omega_\perp(p)]\).
+Every nonzero transverse momentum has zero endpoint atom; the
+sign of the \(p=0\) atom in PS2 remains unresolved. TS19--TS21
+also give complex \(L^2(\vartheta_p)\) response densities and
+bounds for actual transverse packets. The critical signed-row
+limits use absolute summability in the original critical law.
+
+TS22--TS28 supplies the previously missing sufficient bridge
+from a spectral endpoint condition to smooth transverse tests:
+a uniform small-momentum tail-\(L^2\) condition gives the
+one-spin descendant, with band-limited error
+\(C[\epsilon(\delta)+\delta^{-2}/\chi(R)]\), followed by
+Schwartz approximation. Uniformity in small \(p\) is an
+additional hypothesis, still unproved. Separately TS15--TS17
+removes entire thin normal cylinders and weakens the geometric
+ratio condition to simultaneous escape in normal height and
+transverse distance. These are one-spin results and criteria;
+they do not establish a full magnetic-source theorem.

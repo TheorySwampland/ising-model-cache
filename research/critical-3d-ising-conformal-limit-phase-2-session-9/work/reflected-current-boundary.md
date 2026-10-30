@@ -413,3 +413,25 @@ from the present plane-row argument.
 [A]: https://arxiv.org/html/2509.02850v3
 [FSS]: https://math.caltech.edu/SimonPapers/65.pdf
 [ADCS]: https://arxiv.org/abs/1311.1937
+
+## Fifteenth-batch continuation: long cylinders and transverse screening
+
+[Transverse spectral transport](transverse-spectral-transport.md),
+TS3--TS15, adds the positive transverse spectral family, its
+off-zero-momentum screening, and the pointwise estimate
+\(k(n,z)\le k(n,0)\le Cn^{-2}\). An entire normal cylinder
+of transverse radius \(L\), with no normal-height cutoff,
+therefore costs
+\(CL^2[1+\log(R/L)]/\chi(R)\) in the enhanced one-spin pairing.
+Together with RB3's slab, this permits TS16's weaker sufficient
+ratio hypothesis: convergence only when both normal height and
+transverse distance tend to infinity. That hypothesis remains
+unproved for the actual vector.
+
+TS19--TS28 gives complex response densities at every transverse
+momentum and a distinct uniform small-momentum endpoint
+condition that pays all Schwartz transverse profiles. Neither
+that endpoint condition nor the zero-momentum atom's sign is
+settled. Screening away from zero momentum does not remove the
+remaining zero-momentum question, and these one-spin estimates
+do not imply complete magnetic-source control or Ward cancellation.

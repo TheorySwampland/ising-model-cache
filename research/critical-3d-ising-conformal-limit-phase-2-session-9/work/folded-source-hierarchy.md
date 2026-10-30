@@ -543,3 +543,24 @@ coefficient bound alone does not establish it. The tail-only
 sharpness example in CR24 is an auxiliary probability example,
 not an Ising counterexample. The historical derivations and
 scope statements above are preserved.
+
+## Fifteenth-batch continuation
+
+[RSE2--RSE5](root-conditioned-source-energy.md) now bound the
+complete fixed-amplitude reflected magnetic source by
+\(\exp(O_K(\sqrt{\log R}))=R^{o(1)}\) on every fixed compact
+complex source domain, with all fixed mixed derivatives.
+Thus FS24's full remainder has a subpolynomial upper bound;
+the former lack of an arbitrary fixed-amplitude estimate is
+superseded at this strength. The one-odd-insertion \(O(1)\)
+sector, the exact remainder identity, and the later cubic/log
+and tangent bounds retain their original scopes.
+
+RSE15--RSE23 extend FS20a's distinguished insertion collar to
+deletion of **all reflection-odd source couplings** in a growing
+slab inside the full exponential. Every fixed
+\(L=R^\alpha\), \(0<\alpha<2/3\), gives vanishing error;
+the complete reflection-even source is retained. RSE24--RSE25
+identify the remaining rooted partition-ratio criterion for
+a uniform \(O(1)\) source bound. It remains open, together
+with descendant matching and the signed Ward estimate.

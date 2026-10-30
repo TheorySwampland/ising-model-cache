@@ -465,3 +465,27 @@ remains open.
 [CW]: two-source-current-stress.md
 [QSC]: quantified-stress-collars.md
 [CF]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-curve-first-shift.md
+
+## Fifteenth-batch continuation: a sharp bracket for the running ratio
+
+[Thermal tangents](thermal-tangent-response.md), TT8--TT16,
+adds the finite two-edge response inequality from session 6:
+\[
+c_{2e_1}(z)\le\coth(2\beta_c)
+                 [c_{e_1}(z)+c_{e_1}(z-e_1)].
+\]
+It gives a sharp finite-system coefficient in the upper contact
+comparison, logarithmically sparse overshoots of the corresponding
+ratio bracket, and a finite-separation rule selecting large
+collars with \(\limsup\kappa_L\le\beta_c\coth(2\beta_c)\).
+AC's nonsummability and lack of a proved ratio limit are unchanged.
+
+TT20 uses AC10 with explicitly paid near-source terms to compare
+global axial and nearest-neighbor variance responses. TT25--TT32
+then supplies the localized variance tangent and the determinant
+criterion for a common thermal coefficient, retaining the exterior.
+[Complete-source collars](complete-source-stress-collars.md),
+CS2/CS15--CS21/CS29, carries the same scalar contact through
+entire magnetic sources and their fixed derivatives into the
+single-tensor Ward equation. It does not make the signed exterior
+vanish or identify a critical-curve tangent.

@@ -527,3 +527,30 @@ non-Gaussian conformal-limit proposition are still open.
 [EC]: even-core-thermal-envelope.md
 [CD]: stress-vector-current-dipole.md
 [SN]: conditional-stress-noise.md
+
+## Fifteenth-batch continuation: coefficient selection and complete sources
+
+[Thermal tangents](thermal-tangent-response.md), TT1--TT16, gives
+the explicit endpoint \(\kappa_*=\beta_c\coth(2\beta_c)\) and
+\(\kappa_L\le\kappa_*S_{L+1}^{\rm nn}/S_L^{\rm nn}\).
+Finite-separation calibration selects radii within
+\(O((\log M)^2)\) of the permitted cap, preserving the complete
+collar error and giving \(\limsup\kappa_L\le\kappa_*\) along
+that selection. This is not an upper bound at every radius or
+a coefficient-limit theorem.
+
+TT19--TT32 constructs a localized reference-variance tangent,
+gives a determinant criterion for one coefficient to cancel
+multiple two-source probes, and identifies the necessary
+accuracy \(o(1/n_0)\), where the reference thermal response
+\(n_0\) diverges. Its exact comparison with \(\kappa_L\) retains
+the calibrated reference exterior.
+
+[Complete-source collars](complete-source-stress-collars.md),
+CS2 and CS15--CS21, now extends the scalar collar and its bounded
+thermal subtraction to entire magnetic sources and every fixed
+source derivative, using the same limiting or finite-separation
+coefficient on both sides. CS29 records the resulting
+single-tensor Ward formula. The signed exterior response remains
+unestimated; neither the coefficient selection nor the full-source
+collar identity proves Ward vanishing or a continuum stress.
