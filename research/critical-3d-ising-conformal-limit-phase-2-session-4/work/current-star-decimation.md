@@ -3,6 +3,15 @@
 Date: 2026-10-29 (UTC).
 Continuation baseline: main@0c4af499. The unit ENTRY was read in full.
 
+
+Continuation (2026-10-30): [Current thermal Palm identities](current-thermal-palm.md),
+CTP4--CTP18, gives the exact visit-Palm law and compensated row formulas,
+keeps the restricted source in the mixed cumulant envelope, and improves
+the surplus bound to the pure interaction loss. CTP19--CTP30 pays a
+normalized current-count score for existing positive physical bonds.
+Its lower-transfer terms and the zero-bond creation measure remain open;
+the original-current surplus floor is not asserted.
+
 This note retains one component of the original sourced-plus-vacuum
 current law and the actual free induced complement. It supplies an
 alternative to KC's distinct-free-cluster contact certificate.

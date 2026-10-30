@@ -7,6 +7,21 @@ not an independent review or a literature-priority claim.
 
 ## 1. Outcome and concurrent scalar closure
 
+**Continuation, 2026-10-30 (UTC).**
+[Absolute response transfer](absolute-response-transfer.md),
+AT15--AT34, now removes this note's extra ratio
+\(M_R\mathfrak b_R/B_R\to0\) and its associated dyadic-scale
+restriction. A monotone likelihood-shortfall covariance argument
+retains the full record and proves an all-scale relative error
+\(O_{f,T}(\sqrt{\mathfrak b_R+M_R}+M_R^2/B_R)\) on every fixed
+normalized window. The denominator and magnetic three-mark
+projection remain paid. No \(B_R\to0\) assumption is required.
+WP's finite likelihood bound, no-log modulus and entrywise
+posterior proof are unchanged inputs to that stronger theorem.
+The new source ledger separately credits session 6's completed
+growing scalar cumulative comparison and positive-mass capture;
+AT does not yet extend the full record to those growing clocks.
+
 The ordinary Poisson and iid scalar profiles are already paid by
 the concurrently published session-6
 [ordinary-pin-asymptotics.md][OA], read in full at

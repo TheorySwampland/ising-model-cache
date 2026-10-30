@@ -6,6 +6,21 @@ derivations, not an independent review or a priority claim.
 
 ## 1. Outcome and conventions
 
+**Continuation, 2026-10-30 (UTC).**
+[Bond-score concentration](bond-score-concentration.md) develops
+a lower-tail concentration bound for the actual FK coupling score.
+The exponential tilt of that score is a genuine internal cooling,
+so its variance is bounded using ordinary nonnegative-field spin
+laws. It bounds the full thermal response, including the
+alternative-connection sum left in ST15, by \(o(tV_R)\) at the
+original critical box, uniformly for all \(t\ge0\) and the stated
+active-edge profiles. The note also proves why ST9's calibration
+defect alone cannot pay that thermal sum.
+[Cooling mean envelope](cooling-mean-envelope.md) gives a
+complementary finite-endpoint comparison through zero couplings,
+with the ordinary mean difference and an explicit quadratic
+source error. Neither result bounds the ordinary starting mean.
+
 The calibrated physical comparison from SC/CC has a useful
 nonnegative **mean bias**. Keeping this bias as a potential, rather
 than bounding it separately at every endpoint, gives spatial
@@ -17,9 +32,9 @@ Its drift pays an explicit positive response integral.
 A separate observation retains the wired endpoint probabilities in
 TU's bridge-flux bound. In the critical bulk, this makes the direct
 bridge contribution small relative to the volume-scale free-variance
-budget. The unclosed thermal cost is then concentrated in TF's
-nonnegative alternative-connection remainder. Neither result bounds
-the ordinary boundary mean.
+budget. This direct-bridge argument leaves TF's nonnegative
+alternative-connection remainder; the continuation above now
+bounds that term as well. The ordinary boundary mean remains open.
 
 Use the original finite physical graph of
 [SC](screened-cluster-susceptibility.md) and
