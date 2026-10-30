@@ -1,11 +1,341 @@
-# Direction 8 status: self-consistent actions and the temporal response quotient
+# Direction 8 status: operator action closure and block-dynamical response
 
-Updated: 2026-10-29, America/Los_Angeles, sixteenth exploration batch.
+Updated: 2026-10-29, America/Los_Angeles, seventeenth exploration batch.
 The complete unit ENTRY.md and root guide were reread.
 Starting research snapshot: main
-63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676.
+6a41cfee1244e2ca767db896370cc0484056e14f.
 
 ## Current verdict
+
+**The complete original-Ising conformal-limit target, full real-mesh
+convergence, fixed pure-power normalization and strict physical
+transverse contraction O1 remain open.**
+
+The seventeenth batch adds two exact conditional action classes
+without a small total curvature trace, extends the paid thermal
+quotient to growing block resampling over growing time, and
+constructs actual endpoint response atoms in the original model.
+
+AGA preserves all-field covariance for positive auxiliary-integral
+actions under a dimension-independent operator budget. MPA uses
+the exact Ising diagonal identity to admit signed microscopic
+pairs, actual thermal perturbations and signed block quadratic
+networks. TBS removes a growing block-dynamical sector of complete
+normalized response. ERR proves that SOC19's fixed-threshold
+regularity cannot hold uniformly over all positive kernels, even
+at the original Ising endpoint.
+
+AGA/MPA retain RT/HF's exploratory terminal covariance premise.
+TBS adopts unit 7's BRB/MRL conditional-source and odd-projection
+inputs. ERR retains the already established SBR/PR/LD endpoint
+and even-packet comparisons and needs no RT/HF input. New
+derivations were read for integration, not independently certified.
+No theorem here supplies critical calibration, a bound on the
+remaining slow response, or an autonomous spatial action map.
+
+| Seventeenth-batch note | Main result | Essential scope |
+| --- | --- | --- |
+| [AGA1--AGA27](../work/auxiliary-gaussian-actions.md) | Sharp all-field covariance transfer for positive quadratic and uniformly convex latent-integral actions; full auxiliary/retained action and exact-mean source transport | Operator budget below one; no small trace; auxiliary integral cannot generally be replaced by one tangent kernel |
+| [MPA1--MPA27](../work/microscopic-pair-action-closure.md) | Signed pair and thermal actions through exact microscopic diagonal completion; signed block quadratics at every positive polynomial radius | Original Ising spins; exact retained law; no exponential spatial mixing or critical-state identification from covariance alone |
+| [TBS1--TBS31](../work/thermal-block-semigroup.md) | Complete growing-block/time corrector, variable-weight locality and normalized-response quotient | Translation-covariant bulk score and compatible finite boundaries; actual critical law; remaining block-dynamical response unpaid |
+| [ERR1--ERR26](../work/endpoint-response-regularity.md) | Actual anchored/diffuse endpoint-measure limit; atoms at every prescribed threshold above one; failure of common density/no-atom bounds | Original critical Ising; a counterexample to uniform response regularity, not to fixed-clipping projection or the full target |
+
+## Seventeenth-batch results and their model boundaries
+
+### A. A covariance operator budget replaces the small trace for exact auxiliary actions
+
+Let every real linear tilt of an actual terminal observation X
+have covariance at most S. For a finite-dimensional latent
+variable with probability density \(\rho_U\propto e^{-U}\), assume
+\(D^2U\succeq D>0\), and set
+\[
+ V(X)=\log\int e^{\langle y,LX\rangle}\rho_U(dy),\qquad
+ q=\|D^{-1/2}LSL^*D^{-1/2}\|<1 .
+ \tag{S17.1}
+\]
+Under the exact augmented law, the conditional spin law at y
+is the original kernel with added linear field \(L^*y\).
+The auxiliary posterior Hessian is
+\(D^2U-LCL^*\), where C is that actual conditional covariance.
+Applying the inverse-Hessian Brascamp--Lieb variance inequality,
+then total covariance, gives
+\[
+ \operatorname{Cov}_{K^{V+p}}X
+ \preceq S_L=S+SL^*(D-LSL^*)^{-1}LS
+ \preceq S/(1-q)
+ \quad\text{for every further real source }p.
+ \tag{S17.2}
+\]
+The matrix step is justified even for singular S and C by
+\[
+ \langle u,[C+CL^*(D-LCL^*)^{-1}LC]u\rangle
+ =\sup_y\{\langle u+L^*y,C(u+L^*y)\rangle-\langle y,Dy\rangle\}.
+\]
+Increasing C increases this expression pointwise. The proof
+keeps the variable covariance inside the auxiliary Hessian
+before combining the two conditional variance terms.
+
+At each record the complete action remains
+\(\mathcal A_\tau(p)=\log\int e^{F_\tau(p+L^*y)}\rho_U(dy)\).
+Both the posterior mixture and the retained marginal
+\(\nu^{\mathcal A}\) are exact. The quadratic case has
+\(L=A^{1/2}\), \(D=I\), \(V=\langle X,AX\rangle/2\).
+Its self-consistent mode decomposition has a remainder
+\[
+ 0\le\mathcal A-T
+       \le-\tfrac12\log\det(I-A^{1/2}SA^{1/2}).
+ \tag{S17.3}
+\]
+This remainder may be extensive. AGA's independent-spin-pair
+example has \(q_n\to0\) but TV from the single tangent kernel
+tending to one whenever \(n\kappa_n^2\to\infty\). The positive
+operator theorem therefore complements STA's small-trace
+approximation without removing its stronger hypothesis.
+
+The admitted nonquadratic class includes sums of log-Laplace
+functions of latent variables with density proportional to
+\(\exp(-d_0y^2/2-\lambda y^4)\), \(d_0>0,\lambda\ge0\).
+Bounded-norm vertex/edge maps can generate increasingly many
+nonlinear block interactions. This is a specific positive
+latent representation, not a theorem for every bounded-Hessian
+physical potential. Stacked representations add within one
+operator budget.
+
+For the exact changed conditional mean \(n_\tau=K^{\tau,V}X\),
+physical sources retain their exact normalizers:
+\[
+ 0\le\log\mu^V e^{\langle f,X\rangle}
+          -\log\nu^{\mathcal A}e^{\langle f,n_\tau\rangle}
+       \le\tfrac12\langle f,S_Lf\rangle .
+ \tag{S17.4}
+\]
+The same-base full source experiments have symmetric entropy
+at most \(\langle f,S_Lf\rangle\) and TV at most its square
+root divided by \(\sqrt2\), capped at one. Conditional Hilbert
+noise moments have the corresponding trace bound. These
+statements do not require a uniform unconditional moment
+envelope for the changing prior. They do not supply one.
+
+### B. Exact Ising diagonals admit signed microscopic and block pair actions
+
+At a fixed retained record, a finite microscopic pair action
+has the exact form
+\(\sigma_B^{\mathsf T}J\sigma_B/2+b_\tau\cdot\sigma_B+c_\tau\).
+For a diagonal D with \(A=J+D\succeq0\),
+\[
+ \tfrac12\sigma_B^{\mathsf T}J\sigma_B
+       =\tfrac12\sigma_B^{\mathsf T}A\sigma_B
+                                      -\tfrac12\operatorname{Tr}D,
+ \qquad q=H_L\|A\|<1 .
+ \tag{S17.5}
+\]
+The identity uses \(\sigma_x^2=1\); the constant and the
+complete Gaussian auxiliary integral are retained. Conditional
+covariance is at most \(H_L(I-H_LA)^{-1}\), embedded in the
+full hidden coordinate space, and hence at most \(H_L/(1-q)\).
+No spin count or curvature trace enters.
+
+The choice \(D=\|J\|I\) gives \(q\le2H_L\|J\|\).
+MPA also defines the finite semidefinite budget
+\(d_*(J)=\min\{t:0\preceq J+D\preceq tI,\ D\text{ diagonal}\}\).
+For a zero-diagonal bipartite pair matrix it proves
+\(d_*(J)=2\|J\|\), using the bipartition involution.
+Thus a finite-region actual thermal action
+\(\epsilon\sum_{x\sim y}\sigma_x\sigma_y\) is admitted under
+\[
+                       12H_L|\epsilon|<1 .
+ \tag{S17.6}
+\]
+Retained-hidden edges are exact record-dependent linear fields;
+retained-only edges are exact retained potentials. The result
+permits both signs of the pair perturbation. It controls
+conditional covariance and does not prove spatial decay or
+hidden uniqueness for arbitrary new infinite-range actions.
+
+For disjoint r-cubes use \(Z=T\sigma\), with each block sum
+normalized by its actual original critical variance \(W_r\).
+Then \(\|T\|^2=r^3/W_r\), \(W_r\asymp r^3\chi(r)\).
+For every signed symmetric block matrix B with \(\|B\|\le k\),
+the exact microscopic matrix \(T^*BT\) satisfies
+\[
+ q\le2kH_Lr^3/W_r\le CkH_Lr^{-4/3}.
+ \tag{S17.7}
+\]
+The diagonal shift is made in microscopic spin coordinates,
+not in Z, since \(Z_b^2\) is not constant. Arbitrary dense
+bounded-norm B and bounded-degree signed quadratic networks
+are included. AGA covers positive quadratic and the stated
+nonquadratic latent networks directly.
+
+For every \(0<\theta<1\), take \(r=\lfloor R^\theta\rfloor\).
+An increasing envelope of the finite constants \(L_j,H_{L_j}\)
+selects a full-real-scale schedule with
+\[
+ \begin{split}
+ L(R)&\to\infty,\quad L(R)/r(R)\to0,\quad H_{L(R)}\le R^{2\theta/3},\\
+ q_R&\le CkR^{-2\theta/3},\quad m\asymp R^{3(1-\theta)}\to\infty,\\
+ D_X^{\rm changed}&\le C R^{-4/3+2\theta/3}.
+ \end{split}
+ \tag{S17.8}
+\]
+The physical field is reconstructed from its exact changed
+conditional mean with \(L^p\)/BL error
+\(O(R^{-2/3+\theta/3})\); complete real-source log-normalizer
+and symmetric-entropy errors are \(O(R^{-4/3+2\theta/3})\).
+No prescribed polynomial rate for the retained period is claimed.
+
+Microscopic pair and block actions combine within the same
+operator budget. Additional arbitrary smooth nonlinear block
+potentials can then use STA under their separate small active
+trace, with \(H_L/(1-q)\) as the base constant. This puts the
+actual thermal pair direction inside a conditional covariance
+neighborhood, but does not tune a critical state or bound
+its retained energy response. The exact changed record law
+still contains the long-wavelength problem.
+
+### C. Growing block resampling and growing time share a paid response budget
+
+TBS adopts unit 7 BRB's exact conditional-source transfer and
+MRL's quantitative odd projection. It uses the actual complete
+critical sign law on finite free graphs, and a translation-covariant
+bulk even score with compatible finite boundary corrections.
+With \(B_{x,G}=B_L(x)\cap G\), \(n_L=|B_L|\),
+\[
+ \mathcal H_{L,G}=\frac1{n_L}\sum_{x\in G}(I-E_{B_{x,G}}),\qquad
+ K_{t,L,G}=\int_0^t e^{-s\mathcal H_{L,G}}Q_G\,ds .
+ \tag{S17.9}
+\]
+Every conditional expectation is for the complete same law.
+Interior site coverage has rate one; missing exterior centers
+at the finite graph boundary are not inserted. The exact
+identity is \(\mathcal H_{L,G}K_{t,L,G}=Q_G-e^{-t\mathcal H_{L,G}}Q_G\).
+It uses no conditional Poisson inverse.
+
+Coupled whole-block updates have a propagation row norm
+\(C_J(L+1)^3\) at weight \(\lambda_L\asymp(L+1)^{-1}\).
+A support-assigned cylinder decomposition pays the complete
+interaction of the time corrector:
+\[
+ \|\Theta_{t,L}\|_{\kappa_L}
+       \le CMt(L+1)^{10}e^{C_J(L+1)^3t},
+ \qquad \kappa_L\asymp(L+1)^{-1}.
+ \tag{S17.10}
+\]
+Assigning to each block only interaction terms that meet it
+expresses the generator image exactly as a sum
+\((I-E_B)a_B\) in BRB's form. The associated odd conditional
+drift has an explicit tail cost
+\(C\|\Theta\|(L+1)^9 e^{-cD/(L+1)}\).
+This pays the variable exponent instead of hiding it in a
+fixed-exponent constant. Bulk translation covariance gives
+one common scalar drift, which cancels in the complete
+own-variance-normalized shape response. Arbitrary
+inhomogeneous score families are outside that cancellation.
+
+Keeping the quadratic conditional source contact and the
+variance derivative gives the full response bound
+\[
+ \begin{split}
+ &\left|\lim_G[\mathscr C_G(Q_G;z)
+       -\mathscr C_G(e^{-t\mathcal H_{L,G}}Q_G;z)]\right|\\
+ &\ \le CMt(L+1)^{19}e^{C_J(L+1)^3t}
+ \left\{e^{-cD/(L+1)}+R^{-1/4}
+             +e^{C(D+1)^3}(\log\log R)^{-1/16}\right\}.
+ \end{split}
+ \tag{S17.11}
+\]
+The difference has a thermodynamic limit even if its two
+extensive responses do not separately have one. Take
+\(D=\lfloor\eta T_R^{1/3}\rfloor\) with small fixed eta.
+Every joint schedule \(L_R,t_R\to\infty\) with
+\((L_R+1)^4t_R=o(T_R^{1/3})\) is then paid.
+The concrete \(L_R=\lfloor T_R^{1/18}\rfloor\),
+\(t_R=T_R^{1/18}\) gives \(O(Me^{-cT_R^{5/18}})\).
+Complex generating functions and fixed source derivatives
+are covered on compact sets; real log responses retain
+their exact normalizer.
+
+The actual complete hardening score, including its critical
+tangent and the energy-corrected star/boundary representative,
+can be replaced in its ordered path response by its block
+semigroup evolution. The ambient limit remains after parameter
+integration. The remaining block-dynamical cross spectral
+response is still unpaid. Finite-volume ergodicity, the
+conditional source identity and auxiliary log-concavity from
+AGA do not estimate that slow spectral mass.
+
+### D. Actual response atoms rule out a uniform fixed-threshold regularity shortcut
+
+ERR stays in the original critical Ising prior. Fix a finite
+positive anchor kernel r with \(A=M_r\), variance \(v_r>0\).
+Let \(q_n\) be the uniform probability on a cube of diameter
+order n at distance order n from the anchor, \(B_n=M_{q_n}\).
+The infrared bound gives \(\mu B_n^2=O(n^{-1})\), while
+the endpoint functional satisfies \(\ell(B_n)=1\) for every n.
+For \(p_n=ar+(1-a)q_n\), \(0<a<1\), ERR proves
+\[
+ \boxed{\quad
+ \nu_{p_n}\Longrightarrow
+        a\nu_r+(1-a)\operatorname{Law}_\mu(A/\sqrt{v_r}).
+ \quad}
+ \tag{S17.12}
+\]
+The proof expands each fixed odd polynomial around \(aA\).
+PR26/LD7's remote even-packet comparison pays the term with
+one diffuse insertion. Wick pairings pay every higher term
+by \(O(\mu B_n^2+\max_{x\in\operatorname{supp}r}\mu(\sigma_xB_n))\).
+Each fixed even response moment converges at \(O(n^{-\eta})\),
+\(\eta<1/3\). Common compact support then identifies the
+full weak limit. The remote endpoint limit is taken first
+at each fixed n; this is not a two-growing-block theorem.
+
+For \(r=(\delta_0+\delta_d)/2\), let \(c=G(0,d)\) and
+\(K_*=\sqrt{2/(1+c)}\). Then
+\[
+ \nu_{p_n}\Longrightarrow
+ a\,\operatorname{Unif}[-K_*,K_*]+(1-a)
+ \left\{\tfrac{1+c}{4}(\delta_{-K_*}+\delta_{K_*})
+                   +\tfrac{1-c}{2}\delta_0\right\}.
+ \tag{S17.13}
+\]
+Every finite-n response measure has a density, but this
+limit has positive boundary atoms. More generally any
+prescribed \(K>1\) admits a fixed finite positive r with
+\(v_r=K^{-2}\) and all-plus/all-minus probability
+\(\pi_r>0\). Mix it with the same diffuse component.
+Choosing \(n(R)=\lfloor\sqrt{T_R}\rfloor\) gives an admitted
+\(L_R=o(T_R)\) kernel path satisfying
+\[
+ \lim_{\epsilon\downarrow0}\limsup_{R\to\infty}
+ \nu_{p_R}\{s:||s|-K|\le2\epsilon\}
+                          =2(1-a)\pi_r>0 .
+ \tag{S17.14}
+\]
+Thus no common absolute-continuity modulus or \(L^p\)
+density bound with \(p>1\) can hold over the full positive
+kernel class. Ordinary zero-bias densities are instead
+bounded by \(1/2\); they average responses to spins inside
+the block and cannot replace the remote endpoint measure.
+Nearby threshold sequences approaching the same K can
+retain a positive coefficient gap.
+
+SOC's smooth, averaged-threshold and selected-threshold
+results remain unchanged. Its conditional fixed-threshold
+statement remains valid, but the hypothesis fails on these
+paths. Fixed clipping itself is not disproved. The useful
+next question is response regularity for a declared diffuse
+kernel class, or a direct treatment of the kink boundary
+layer. SBR29's polynomial-radius packet gate remains separate.
+
+## Sixteenth-batch baseline and historical scope
+
+The following retains the preceding publication's scope and
+derivations. AGA/MPA add operator-budget covariance classes
+while preserving full auxiliary actions; they do not erase
+STA/MIA's trace requirement for a tangent-surrogate TV bound.
+TBS adds growing block dynamics to the response quotient.
+ERR makes SOC19's all-kernel obstruction concrete without
+changing SOC's conditional fixed-threshold conclusion.
 
 **The complete original-Ising conformal-limit target, full real-mesh
 convergence, fixed pure-power normalization and strict physical
@@ -3405,59 +3735,56 @@ exploration and deliberately not repackaged as a new result.
 
 ## 6. The next actual-model gates
 
-1. **Put the generated critical action into a paid class.**
-   STA closes conditional covariance and complete action under
-   small active curvature trace, with no gradient-size bound.
-   MIA includes increasingly many nonlinear block interactions.
-   The actual spatially rescaled critical action has not been
-   decomposed into this class plus a controlled residual.
-   Its retained prior and record dependence cannot be omitted.
-   TPI's raw weighted-influence closure remains false; replacing
-   it by conditional covariance alone does not prove O1.
+1. **Decompose the generated critical action into an admitted class.**
+   AGA/MPA preserve conditional covariance under positive latent
+   actions and signed microscopic pairs with a small operator
+   budget, even when the trace is large. The actual thermal
+   pair direction and signed block quadratics are included.
+   The generated higher-spin terms, its full record dependence
+   and spatially rescaled critical marginal remain uncontrolled.
+   A decomposition into an admitted part and a paid residual
+   must retain actual state selection and calibration. STA/MIA
+   remain useful for a trace-small nonlinear residual.
 
-2. **Bound the filtered, thermally calibrated response.**
-   Unit 7 MRL and TQ remove the paid local/temporal generator
-   sector from the complete actual response. The remaining
-   ordered covariance with \(P_{t_R}\mathcal A_\tau\), including
-   its thermal and boundary components, still needs a bound.
-   This is a concrete slow-response gate, not a missing formal
-   Poisson identity. EC's phase cost, the actual critical-path
-   calibration and AF's mixed magnetic counterterm remain.
-   A new all-volume estimate on the relevant cross spectral
-   mass could address this gap; finite-volume mixing cannot.
+2. **Bound the block/time-filtered, thermally calibrated response.**
+   TQ and TBS remove paid single-site and whole-block dynamical
+   sectors of the actual complete normalized response. The
+   remaining ordered response of the filtered score, or its
+   low-frequency cross spectral mass, still needs an estimate.
+   Unit 7 BRB's exterior-score formula remains another exact
+   representative. None of these remainders is silently
+   identified with another. EC's phase cost, the actual
+   critical path and AF's mixed magnetic counterterm persist.
 
-3. **Extend standardized observations to spatially useful blocks.**
-   SOC now pays all odd \(C^1\) globally Lipschitz functions
-   for \(L_R=o(\log\log\log R)\), and sharp clipping at an
-   averaged/selected threshold. A prescribed sharp threshold
-   on this radius needs SOC19 response regularity.
-   SBR29's relative fixed-degree packet comparison and
-   susceptibility-ratio condition remain the concrete
-   polynomial-radius gate. A larger function class does
-   not remove the existing exponential insertion-path cost.
+3. **Resolve standardized observations at useful kernel geometries.**
+   SOC pays odd smooth Lipschitz observations and averaged or
+   selected clipping thresholds for \(L_R=o(T_R)\). ERR proves
+   that SOC19's no-atom input is false uniformly over all
+   positive kernels at every prescribed K>1. Further regularity
+   must restrict the kernel geometry, or fixed clipping must
+   be treated directly through its response boundary layer.
+   The larger spatial gate remains SBR29's relative fixed-degree
+   packet comparison and susceptibility-ratio condition.
    Full sourced-exterior mixing, rooted tail triviality and
    SC's weak limiting excess atom remain separate questions.
 
 4. **Compare distinct actual critical priors.**
-   CIP/GOP/SOC use the entire normalized hardness family,
-   including interacting pure quartic and original Ising.
-   Their projection remains within each own prior.
-   Neither uniform observation replacement nor MIA's
-   deliberately specified finite-region changed law proves
-   critical macroscopic universality or permits an
-   unrestricted interchange of hardness and infrared limits.
-   The previous hardening trajectory and TQ's ordered
-   response test retain their state and scale hypotheses.
+   Uniform odd projection across the normalized hardness
+   family remains an own-prior theorem. Exact conditional
+   action/source closure in AGA/MPA does not estimate the
+   changed retained critical law. The complete hardening
+   path and its TQ/TBS response tests retain their ordered
+   limits, thermal calibration and state hypotheses.
 
 5. **Establish same-model spatial scale Cauchy convergence.**
-   The strong retained law must close under the actual
-   coarse map and physical rescaling, with constructed
-   critical projections, a strict transverse margin and
-   a controlled nonlinear remainder. STA's self-consistency
-   is a contraction inside one conditional reference, not
-   contraction between successive critical field laws.
-   Exact terminal composition and admitted full-real-scale
-   error schedules do not supply a convergent scale sequence.
+   The true coarse action and physical rescaling must admit
+   constructed critical projections, a strict transverse
+   margin, a controlled nonlinear remainder and trajectory
+   entry. Conditional self-consistency, strong auxiliary
+   convexity and exact block dynamics do not themselves
+   compare consecutive critical field laws. Full-real-scale
+   reconstruction error schedules are not a scale-Cauchy
+   estimate.
 
 ## 7. Full target ledger
 
@@ -3881,6 +4208,74 @@ a relative growing-packet estimate, and physical spatial
 contraction. Keep exact priors, coefficients, variances,
 normalizers, thermal terms and state selection explicit.
 The full fixed-model conformal-limit proposition remains open.
+
+### Seventeenth-batch publication and continuation record
+
+The seventeenth batch began at main
+6a41cfee1244e2ca767db896370cc0484056e14f, one unit-10 commit after
+the own-unit sixteenth publication
+[6aa997d](https://github.com/ACACIA0047/ising-model-cache/commit/6aa997da88f5d52d99ed8c0cf85285baad8deb34).
+Root AGENTS.md and the full ENTRY.md were read remotely.
+All sixty-eight previous work notes, README and status matched
+their remote blobs before editing. Historical local ENTRY/input
+formatting variants were untouched and excluded from publication.
+
+Three contributors developed the auxiliary-action theorem, the
+block/time response quotient, and the endpoint-atom construction.
+The lead derived the signed microscopic/block-pair application,
+read all four new notes for integration, and updated this handoff.
+Only these four new notes, this status and the unit README are
+included. All sixty-eight earlier work notes, instructions, inputs,
+shared files and other units remain unchanged.
+
+The new directly used cross-unit input is unit 7's BRB
+whole-block conditional-source transfer, read fully by the
+response contributor at the starting snapshot, source blob
+8f416e650ce1764543d0d1876d688b7f9c245fe1. MRL's finite-window
+projection and coefficient-continuity passages were also read,
+source blob 3835ff876d47e57b71b8ab975bd4c64b4355e9f8.
+The lead read BRB's setup, transfer, contacts, locality and
+response statement, and MRL's hypotheses/projection section.
+The inherited bulk translation-covariance condition is explicit
+in TBS; finite boundary corrections remain complete.
+
+The starting concurrent unit-10 update was identified by its
+commit/file metadata and is preserved; its new proofs are not
+adopted as inputs. The terminal action results retain the same
+RT/HF exploratory covariance premise. The inverse-Hessian
+Brascamp--Lieb inequality was read directly in primary sources.
+The standard fixed-spin diagonal/Hubbard--Stratonovich identity
+was checked in Bauerschmidt's spin-system notes and derived
+explicitly in MPA. ERR uses the primary infrared estimate with
+the already adopted local endpoint/even-packet results.
+No unchanged prior proof was independently re-audited.
+
+New-note integration distinguishes the exact auxiliary posterior
+from its mode, a covariance operator budget from small tangent-TV,
+microscopic diagonal constants from nonconstant block squares,
+bulk translation covariance from arbitrary score inhomogeneity,
+and response atoms from failure of fixed-clipping projection.
+Mechanical checks cover new equation sequences, mathematical
+delimiters, references, control characters and the six-file
+publication manifest. The publication uses the latest
+nonconflicting main tree and an expected-head, non-forced update.
+GitHub access worked normally.
+
+One major-results update of the existing Forum discussion is
+appropriate: the no-small-trace action interface and the actual
+response-atom obstruction affect the action and observable
+routes of other units. The response extension is credited to
+BRB/MRL and keeps its remaining spectral gate explicit.
+
+On resumption, read ENTRY.md in full, then the current verdict.
+Continue from AGA1--AGA27, MPA1--MPA27, TBS1--TBS31 and ERR1--ERR26,
+with STA/MIA/SOC/TQ and their inherited inputs unchanged.
+The next tasks are the actual higher-spin action remainder,
+the calibrated block/time-filtered response, geometrically
+specified response regularity or its boundary-layer replacement,
+relative growing-packet estimates and physical spatial
+contraction. The full fixed-model conformal-limit target remains
+open and the new derivations await independent review.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
