@@ -89,3 +89,26 @@ X=\sum_K a_K b_K,\qquad A=\sum_K a_K^2,\qquad M=\sum_{K:a_K>0} b_K.
 这是开放路径的递增事件，可由边界单调性转回真实的条件外域。也可保留除根簇出口块以外全部已诱导的 wiring，在这个较弱划分的商图上使用零场自由 Ising，再恢复根簇 wiring；公式中的三个二点量须一起改成该商图中的量。在比较模型中 \(M\) 只计各真实出口能触及的簇，恢复根簇后的总质量至少为 \(M\)。
 
 取 \(g\) 为环带指示函数。若在已条件于单臂的样本里，能以固定正概率找到 \(f\) 使 \(r\) 有正下界、同时比较模型的 \(V_g\gtrsim V_R\)，就直接得到所需的条件环带质量。这比两臂合并更直接；尚缺的是实际边界分割下的这两个量级比较，不是上面的六点估计。
+
+### 只估平均出口响应，不需要估外域环带方差
+
+给定一条已穿出的内域记录 \(\eta\)，在比较外域拆开根块 \(T\)（也可只拆成几个子块），其余 induced wiring 保留。令 \(G\) 为远环带自旋和。记比较测度中的
+\[
+m_T=\mathbb E_\eta[G\mid \sigma_T\equiv+].
+\]
+固定根块为 \(+\) 后，FK 边缘恰恢复原根块 wiring。若其它诱导块均保留，则 \(m_T=\mathbb E[Z\mid\eta]\)；若也丢掉了部分非根 wiring，则由单调性 \(m_T\le\mathbb E[Z\mid\eta]\)。
+
+对任意 \(\sigma_T\)-可测函数 \(F\)，铁磁边界单调性与自旋翻转给 \(|\mathbb E_\eta[G\mid\sigma_T]|\le m_T\)。零场下 \(\mathbb E_\eta G=0\)，故
+\[
+|\mathbb E_\eta GF|\le m_T\,\mathbb E_\eta|F|
+ \le \mathbb E[Z\mid\eta]\sqrt{\mathbb E_\eta F^2}.
+\tag{4}
+\]
+特别地，令 \(\rho(\eta)=\sup_{f\ge0}\mathbb E_\eta[GS_f]/\sqrt{V_R\,\mathbb E_\eta S_f^2}\)，其中 \(S_f=\sum_{t\in T} f_t\sigma_t\)、\(f\ne0\)。若在好尺度上 \(\mathbb E[\rho(\eta)\mid H]\ge\delta>0\)，则
+\[
+ C_R/|B_R|=\mathbb E Z\ge \sqrt{V_R}\,p_R\,\delta
+ \quad\Longrightarrow\quad p_R\lesssim_\delta\sqrt{V_R}/|B_R|.
+\]
+这已支付自由侧，之后用[环带单臂](annular-arm.md)的三阶矩转回条件质量。与上节的逐记录概率判据相比，这里只需一个平均，不必先证明比较外域的 \(V_g\asymp V_R\)，也不必先找到占固定比例的优质记录。由 MR2 亦可得到带 \(\sqrt3/2\) 常数的加权线性版本；(4) 更直接且允许非线性出口探针。若允许任意 \(F\)，归一化上确界就是 \(\|\mathbb E_\eta[G\mid\sigma_T]\|_2/\sqrt{V_R}\)（条件正交投影）。
+
+若仅把根块拆成 \(k\) 个子块，记其代表自旋为 \(\sigma_1,\ldots,\sigma_k\)。逐个加 \(+\) pin 的 GHS 上界给 \(m_T\le\sum_i\mathbb E_\eta[G\sigma_i]\)；用 \(F=\sum_i\sigma_i\) 且 \(\sqrt{\mathbb E_\eta F^2}\le k\)，此部分拆分的 \(\rho\) 介于 \(m_T/(k\sqrt{V_R})\) 和 \(m_T/\sqrt{V_R}\)。这说明可选少数真实粗块，不必完全丢掉根块的内部连通。但只拆成一个块时等价于原条件均值，不能视为已付几何输入。目标仍是有信息量的拆分下证明该平均正下界，且未处理 wired/free 放大。
