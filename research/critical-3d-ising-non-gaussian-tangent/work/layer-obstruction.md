@@ -24,4 +24,4 @@ V_R=(2R+1)V_R^{(2)}\asymp R^{19/4}.
 
 不能仅从 AV 的协方差增长假设加上通用 Ising 不等式推出 [边界与质量比较](annular-arm.md#质量比较的等价形式)。例如，无垂直耦合时，层内两点函数衰减 \(r^{-1/4}\)，不满足目标模型点态三维的 infrared 上界，跨层连通更是严格为零。下一条估计必须用到排除这类层分解的三维输入。仅改善 AV 的常数或者提高好尺度密度没有作用。
 
-平面输入：[Chelkak–Hongler–Izyurov，Annals 2015](https://annals.math.princeton.edu/2015/181-3/p05) 的中心磁化及临界自旋关联标度（全文固定边界结果与二维全平面二点事实，见 §1.2）；其余是上述独立层计算。不声明文献优先权。
+平面输入：[Chelkak–Hongler–Izyurov，Annals 2015](https://annals.math.princeton.edu/2015/181-3/p05) 的有界方盒中心加号磁化；全平面二点输入见 [Chelkak–Izyurov–Mahfouf](https://arxiv.org/abs/2104.12858)。其余是上述独立层计算。不声明文献优先权。
