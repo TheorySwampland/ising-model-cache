@@ -1,6 +1,6 @@
 # 外移空腔与权重障碍
 
-**结论。** 可以把普通加号盒边界外移，并在明确的正密度尺度集上使用 \(u_{2R}\) 或 \(u_{3R}\) 检验。对原来的 \(B_{2R}\) 空腔和均匀环带，单独优化非负内源，不能在 \(u_{3R}\to\infty\) 的尺度上挽救 MR4 给出的证书。两个结论都不证明 Binder 本身消失或不消失。
+**结论。** 可以把普通加号盒边界外移，并在明确的正密度尺度集上使用 \(u_{2R}\) 或 \(u_{3R}\) 检验。对原来的 \(B_{2R}\) 空腔，即使同时优化非负内源和固定宏观环带中的非负外源，也不能在 \(u_{3R}\to\infty\) 的尺度上挽救 MR4 给出的证书。两个结论都不证明 Binder 本身消失或不消失。
 
 ## 外移空腔的好尺度
 
@@ -22,18 +22,26 @@ V_{R'}\le K^3((2L+1)^3V_R+C_R^{[L]}),\qquad V_{R'}\le K^6V_R
 
 若要更大的固定 \(L\)，可取足够大的偶数 \(k\)。也可用 [sliding-scale infrared bound](https://arxiv.org/html/1912.07973v4#S5.SS3) 与 MMS 推出的 \(V_{R'}/V_R\le C(R'/R)^5\) 取代 \(K^6\)：写 \(g(t)=\mu(\sigma_0\sigma_{te_1})\)，\(t g(t)\lesssim r g(r)\) 对 \(t\ge r\)，故由轴向比较及壳层求和 \(\chi_{R'}\lesssim (R'/R)^2\chi_R\)，再用 \(V_R\asymp R^3\chi_R\)。于是 \(b=2\log k+O(1)\)，在固定 \(L\)、大 \(k\) 时，上述密度证书趋于 \(2/3\)。这不替换前两个无隐藏常数的数值。
 
-## 只改内源不能挽救原证书
+## 同时优化内外源也不能挽救原证书
 
-保持原 \(B_{2R}\) 加号盒，取上面任意固定均匀外环带 \(G\)，以及非负内源 \(F=\sum_{x\in B_R} f_x\sigma_x\not\equiv0\)。记
+保持原 \(B_{2R}\) 加号盒。令 \(F=\sum_{x\in B_R}f_x\sigma_x\)、\(G=\sum_{y\in B_{\lceil A R\rceil}\setminus B_{3R+1}}h_y\sigma_y\) 非零，\(f,h\ge0\)，\(A>4\) 固定。两个权重均可随尺度变化。记
 \[
 r=\frac{\operatorname{Cov}(F,G)}{\sqrt{\operatorname{Var}F\operatorname{Var}G}},
 \quad u(F)=\frac{E_{B_{2R},+}F}{\sqrt{\operatorname{Var}F}},
 \quad q=\frac{\sum f_x}{\sqrt{\operatorname{Var}F}} .
 \]
-对 \(x\in B_R\)，外环带协方差的行和 \(\operatorname{Cov}(\sigma_x,G)\le\chi_{cR}\lesssim V_R/|B_R|\)，其中 \(c\) 固定，见[有限倍数比较](annular-arm.md)。而 \(G\) 至少含一个完整平移块，故 \(\operatorname{Var}G\ge V_R\)；因此 \(r\le Cq\sqrt{V_R}/|B_R|\)。另一方面 \(B_{2R}\subset x+B_{3R}\)，故 \(u(F)\ge q m_{3R}\)，其中 \(m_s=E_{B_s,+}\sigma_0\)。对归一化为单位方差的 \(F,G\)，MR4 右端满足
+设 \(g_*=G_{\rm spin}(2Re_1)\)，其中 \(G_{\rm spin}(z)=\mu(\sigma_0\sigma_z)\)。由 [MMS 比较](https://arxiv.org/html/1912.07973v4#S5.SS1)，内外点距至少 \(2R\)（取 \(\ell^\infty\)），故
+\(\operatorname{Cov}(F,G)\le g_*\|f\|_1\|h\|_1\)。
+将外源所在大盒分为 \(N_A=O_A(1)\) 个 \(\ell^1\) 直径不超过 \(2R\) 的小盒，盒内任意点对的关联至少 \(g_*\)。保留同盒项并对各盒质量用 Cauchy–Schwarz，得
+\[
+\operatorname{Var}G\ge g_*\sum_j\left(\sum_{y\in Q_j}h_y\right)^2
+\ge g_*\|h\|_1^2/N_A,\qquad
+r\le \sqrt{N_A g_*}\,q.
+\]
+同样，在 \(B_R\) 内取一个含 \(\gtrsim |B_R|\) 个点且 \(\ell^1\) 直径不超过 \(2R\) 的小盒，有 \(V_R\gtrsim |B_R|^2g_*\)。这一步用到实际各向同性模型的点态比较，不能用层反例中仍成立的积分上界替代。另一方面 \(B_{2R}\subset x+B_{3R}\)，故 \(u(F)\ge q m_{3R}\)，其中 \(m_s=E_{B_s,+}\sigma_0\)。对归一化为单位方差的 \(F,G\)，MR4 右端满足
 \[
 \frac32\,\frac{r^3}{u(F)^2}\le C\frac{V_R}{|B_R|^2m_{3R}^2}\le \frac{C'}{u_{3R}^{\,2}}.
 \]
-第一步用 \(r\le 1\)；第二步用 \(u_{3R}\le |B_{3R}|m_{3R}/\sqrt{V_{3R}}\)（对 \(x\in B_{3R}\)，\(x+B_{3R}\subset B_{6R}\)）和 \(V_{3R}\ge V_R\)。权重可依赖 \(R\)。若 \(u_{3R}\) 沿某尺度集发散，在原空腔仅改内权重得不到 MR4 的正下限。此结论不控制真正的四阶累积量或任意非均匀外权重。
+第一步用 \(r\le 1\)；第二步用 \(u_{3R}\le |B_{3R}|m_{3R}/\sqrt{V_{3R}}\)（对 \(x\in B_{3R}\)，\(x+B_{3R}\subset B_{6R}\)）和 \(V_{3R}\ge V_R\)。若 \(u_{3R}\) 沿某尺度集发散，则在原空腔上，即便同时优化两端非负权重，也得不到该表达式的正下限。此结论不控制真正的四阶累积量、离内块更近的外源、支持半径／\(R\) 无界的外源或有符号权重。
 
-同一组 \(k=128,L=3\) 好尺度上，若 \(u_{3R}\) 有界于一子列，就用外移空腔；若没有这样的子列，原空腔的上述权重优化不能奏效。它提供路线取舍，不是已证哪一种情况发生。
+同一组 \(k=128,L=3\) 好尺度上，若 \(u_{3R}\) 有界于一子列，就用外移空腔；若没有这样的子列，原空腔的上述双端权重优化不能奏效。它提供路线取舍，不是已证哪一种情况发生。
