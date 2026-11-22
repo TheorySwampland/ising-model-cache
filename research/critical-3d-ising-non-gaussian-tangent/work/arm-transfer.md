@@ -46,3 +46,27 @@ E_{D,(A\cup\{t\})+}\sigma_z-E_{D,A+}\sigma_z
 设 \(\ell_R=\sqrt{V_R}/|B_R|\)。因此若只保留 \(|T|=o(1/\ell_R)\) 个出口，这个下比较得到宏观质量的概率趋零；单出口包括在内，因为 \(\chi_R\lesssim R^2\)。这是限制**下比较模型**的上界，不能拿来界原始条件律。能绕过它的尝试必须保留更多根簇出口、利用其它诱导边界块，或取不同的粗粒化记录。
 
 下一步优先查验是否有可闭合的宏观合并估计，或能保留多个真实出口及其连通关系的粗粒化记录，而不是用固定窗口 IIC 或单出口近似替代。
+
+## 保留两组出口时的容量合并下界
+
+在任意有限自由零场铁磁 Ising 外域 \(D\)，取两组根簇出口 \(T,U\)，其非负标记权重分别为 \(f_t,g_u\)。记 \(S_f=\sum_t f_t\sigma_t\)、\(S_g=\sum_u g_u\sigma_u\)，并用该外域的**自由态**定义 \(V_f=\langle S_f^2\rangle_D,V_g=\langle S_g^2\rangle_D,C=\langle S_f S_g\rangle_D\)。则
+\[
+\phi_D^{\rm free}(T\leftrightarrow U)
+\ge\frac{C}{\sqrt{9 V_f V_g+6C^2}}
+\ge\frac{1}{\sqrt{15}}\frac{C}{\sqrt{V_f V_g}} .
+\tag{3}
+\]
+假设两组权重非零；\(C=0\) 时右端为零。
+
+证明：设 \(X=\sum_{t,u} f_tg_u\,\mathbf 1_{\{t\leftrightarrow u\}}\)，Edwards–Sokal 给 \(\mathbb E X=C\)。展开 \(X^3\)：三个指定配对若都连通，每个 FK 簇必含偶数个标记（计重数）；由独立公平簇符号，该事件的概率不超过对应六自旋矩。故 \(\mathbb E X^3\le \langle S_f^3 S_g^3\rangle_D\)。由 [Wick 上界](https://arxiv.org/html/1912.07973v4#S6.SS3)（式 (6.44) 左侧，重复标签仍成立），六自旋矩用配对和上界：一个跨组配对有 \(3\cdot3=9\) 种，三个跨组配对有 \(3!=6\) 种，故 \(\mathbb E X^3\le9 V_f V_g C+6C^3\)。对 \(X\) 用 Hölder 得第一不等式，\(C^2\le V_fV_g\) 给第二条。
+
+对于两个已揭示的互不相交内域，只要 \(T,U\) 是真实根簇抵达且可供外域续接的出口，外域里的新增 \(T\)-\(U\) 连通就足以合并两根。含诱导边界划分的条件 FK 态支配自由外域，所以 (3) 是该探索记录给定后的逐点下界；不是把真实分割替换成独立样本。权重可依赖已揭示信息。有限盒亦可耗尽到无限自由外域，条件支配可先对有限边集应用再取极限。
+
+若某两组出口间的**自由外域**两点核统一至少 \(g_*>0\)，对非负权重取最优进一步给
+\[
+\phi_D^{\rm free}(T\leftrightarrow U)
+\ge \frac{g_*}{\sqrt{15}}\sqrt{\operatorname{Cap}_D(T)\operatorname{Cap}_D(U)},\qquad
+\operatorname{Cap}_D(T)=\sup_{f\ge0,\,\operatorname{supp}f\subset T,\,f\ne0}
+\frac{(\sum f_t)^2}{V_f}.
+\]
+不必要求点态统一下界才能用 (3)，也可以直接控制加权的 \(C/\sqrt{V_fV_g}\)。后续可尝试证明：在两臂事件上，该比值可以用真实出口选权做到常数量级，其配置有固定正条件概率。应先支付**带孔自由外域**的跨组连接，不能在这里直接使用无孔全空间的两点下界。两臂条件下的真实出口几何和 wired/free 放大均未支付。
