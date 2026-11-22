@@ -54,3 +54,21 @@ L_x(\xi)=\log(q(x)/p_\xi(x)),\qquad q(x)=\phi^{\rm wired}(A_x)
 ## 维度检查
 
 仅用空间 Markov、FKG、(1) 或 (3) 的维度无关结论不可能自动给比值有界：[van Engelenburg 等](https://arxiv.org/html/2510.23423v2#S1.SS1) 的定理 1.2 和 1.7 给 \(d>6\) 的临界最近邻同类模型里 wired 单臂为 \(R^{-1}\) 量级、无限自由单臂为 \(R^{-2}\) 量级。该模型的代价至少在相关尺度上真实增长。这不是三维反例，而是对下一步必须使用的模型信息的限制。
+
+## 只比较实际穿越质量的边缘律
+
+在原始无限自由 Edwards–Sokal 联合律中，令 \(K_B\) 是与真实外邻层 \(B\) 相交的**完整** FK 簇数，\(W\) 是内块中经物理内域到达 \(B\) 的根数。给定自由 FK，边界全加事件的概率为 \(2^{-K_B}\)。条件边界全加以后，内域自旋是普通加号盒（最近邻 Gibbs 性质），内域物理边的边缘是同一个盒的 fully wired；故
+\[
+\mathbb E^{+}F(W)=
+\frac{\mathbb E^{\rm free}[F(W)2^{-K_B}]}{\mathbb E^{\rm free}[2^{-K_B}]}
+\tag{5}
+\]
+对任意有界 \(F\) 成立。边界点之间在原始无限图中经内域或外域连通都可减少 \(K_B\)，不能用单一侧的物理块数代替它。
+
+令 \(\nu,\nu^+\) 为自由／wired 的 \(W/\sqrt{V_R}\) 两个边缘律，\(d=u_R-p_R/\ell_R\ge0\) 为均值差。若沿某组尺度两律的 Hellinger affinity \(\sum_z\sqrt{\nu(z)\nu^+(z)}\) 有固定正下界，则 \(d\) 有界；配合自由侧的有界 \(p_R/\ell_R\) 即付清 wired 放大。定量地，对充分大的 \(d\)：
+\[
+\sum_z\sqrt{\nu(z)\nu^+(z)}
+\le e^{-c d\sqrt{\log d}}+e^{-c d^2}.
+\tag{6}
+\]
+证明：按两均值中点将质量轴切两半，分别用 Cauchy–Schwarz 界 affinity 为自由高尾概率的平方根加 wired 低尾概率的平方根。自由用 [穿越质量 (4)](crossing-mass.md)，Chernoff 取 \(t=\sqrt{\log d}\)；wired 用 [WM2](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/wired-mass.md) 的次高斯低尾。这里不声称均值差有界蕴含 affinity 有正下界，也不需控制整张 FK 图的重叠。由 (5)，边缘似然比恰是 \(\mathbb E[2^{-K_B}\mid W]/\mathbb E2^{-K_B}\)；若采用此路线，应研究其在真实 \(W\) 典型值上的变化，而不是证明全边界条件事件本身有大概率。
