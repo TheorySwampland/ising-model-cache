@@ -22,20 +22,17 @@ n=|B_R|,\quad s=\sqrt{V_R},\quad C_R=\operatorname{Cov}_\mu(S_R,\sum_{y\in D_R}\
 V_R\asymp R^3\chi_R,\qquad \chi_{\lceil aR\rceil}\le C_a\chi_R.
 \tag{2}
 \]
-证明：对每个位移 \(y\in B_R\)，\(B_R\cap(B_R-y)\) 至少有 \((R+1)^3\) 个点，所以 \(V_R\ge (R+1)^3\chi_R\)。另一方面 \(V_R\le n\chi_{2R}\)。为比较 \(\chi_{\lceil aR\rceil}\) 与 \(\chi_R\)，也可直接用 [sliding infrared bound](https://arxiv.org/html/1912.07973v4#S5.SS3) §5.3 的轴线比较加 MMS；以下给出一个只需正定性的积分比较。对任意 \(z\in\mathbb Z^3\)，方差正定给出
-\(\sum_{x,y\in B_R}G(z+x-y)\le V_R\)。
-以至多 \(C_a\) 个 \(B_R+z\) 覆盖 \(B_{\lceil aR\rceil}\)，并在每个平移求和中保留 \(|x-y|_\infty\le R\) 的项，可得
-\(\chi_{\lceil aR\rceil}\le C_a V_R/R^3\)。
-为得到反向的 \(V_R\lesssim R^3\chi_R\)，应用 [MMS 比较](https://arxiv.org/html/1912.07973v4#S5.SS1)：记 \(g(j)=G(je_1)\) 非增，则 \(g(3j)\le G(y)\le g(j)\) 对 \(|y|_\infty=j\) 成立。将轴线壳层按固定倍数 \(3\) 分组（\(j<6\) 的有限项由 \(\chi_R\ge1\) 吸收），得 \(\chi_{2R}\lesssim\chi_R\)。明确地，对 \(6\le j\le 2R\) 取 \(k=\lfloor j/3\rfloor\ge2\)，则 \(g(j)\le g(3k)\)、\(j^2\le C k^2\)，且 \(k\le R\)。因此 \(\sum_{j\le2R}(1+j)^2g(j)\le C \sum_{k\le R}(1+k)^2g(3k)\lesssim\chi_R\)。这证明 (2)。
+证明：对每个位移 \(y\in B_R\)，\(B_R\cap(B_R-y)\) 至少有 \((R+1)^3\) 个点，所以 \(V_R\ge (R+1)^3\chi_R\)。另一方面 \(V_R\le n\chi_{2R}\)。固定 \(a\)，取 \(r=\lfloor R/2\rfloor\ge 1\)，用有界数量（依赖 \(a\)）的 \(B_r+z\) 覆盖 \(B_{\lceil aR\rceil}\)。由 Cauchy–Schwarz，
+\(\sum_{x,y\in B_r}G(z+x-y)\le V_r\)；每个 \(\|y-x\|_\infty\le r\) 的位移至少出现 \((r+1)^3\) 次，故 \(\sum_{v\in B_r+z}G(v)\le V_r/(r+1)^3\lesssim\chi_R\)，最后一步用 \(2r\le R\)。这给出 (2)；有限小尺度由常数吸收。
 
 Edwards–Sokal 给出 \(\mathbb E Z=C_R/n\)。对固定 \(x\)，将 [van Engelenburg–Garban–Panis–Severo, Prop. 4.11](https://arxiv.org/html/2510.23423v2#S4.SS6.SSS1) 对 \(y,z,t\in D_R\) 求和。四点同簇概率由三个二点配对上界控制，允许标签重合；或者先由 Edwards–Sokal 将其界于四自旋矩，再直接用 Lebowitz。三个配对的求和相同，因此
 \[
 \mathbb E[Z^3\mid x]\le 3\Big(\sum_{y\in D_R}G(y-x)\Big)
- \Big(\sum_{z,t\in D_R}G(t-z)\Big)
+ \operatorname{Var}_\mu\!\Big(\sum_{z\in D_R}\sigma_z\Big)
  \le C V_R\,\mathbb E[Z\mid x].
 \tag{3}
 \]
-最后一步由 \(|D_R|\le C R^3\)、\(\chi_{2\widehat R}\lesssim\chi_R\) 与 (2)。平均根的位置后用 Hölder：
+最后一步亦可直接用有限平铺和 \(L^2\) 三角不等式：\(D_R\) 由固定数目的 \(B_R\) 平移组成。平均根的位置后用 Hölder：
 \[
 \Pr(Z>0)\ \ge\ \frac{(\mathbb E Z)^{3/2}}{(\mathbb E Z^3)^{1/2}}
  \ \ge\ c\frac{C_R}{ns}.
