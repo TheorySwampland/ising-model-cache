@@ -301,3 +301,115 @@ Two conclusions identify the remaining scale condition.
 Here \(\mu(Y_\tau M_R)\gtrsim1/R\) uniformly is where the positive Coulomb branch is used. Pick a dyadic \(s_-\to\infty\) small enough for \(e^{Cs_-}\varepsilon_a(R)\to0\), and pick a dyadic \(s_+\asymp R D_{\rm root}^{\alpha}\), \(0<\alpha<1/3\). The repeated-site lower bound ensures \(s_+\to\infty\); it is \(o(R)\) and \(\overline D_{s_+}\lesssim D_{\rm root}^{1-3\alpha}\to0\). We can also impose \(s_-\le s_+/4\) by reducing its growth. Thus on this branch the complete signed transition energy is concentrated, up to \(o(1)\), in the mesoscopic interval between \(s_-\) and \(s_+\), with both boundaries diverging and the upper boundary's relative size going to zero. This is a precise obstruction to obtaining an order-one scale gap from the sign (18) alone, not a proof that this branch actually occurs.
 
 The same comparison (18)–(19) holds for nested actual face-tile readouts at finite lattice size. On the positive Coulomb branch their fixed-ratio term also goes to zero: the [known plane-trace approximation](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#trace-passage) applies with \(G(x)\lesssim (1+|x|)^{-1}\), \(\chi_R\asymp R^2\), and the classical Gaussian law. For a finite set of macroscopic tiles or orientations, thicken each plane in its own normal direction at fixed small relative width and then send that width to zero. The variance estimates are individual plane-versus-slab comparisons; mixed moments follow by \(L^2\) approximation and uniform higher moments. Tile indicators are approximated by smooth tangential sources using the integrable two-dimensional kernel \(|z-w|^{-1}\); the same diagonal bound handles planes at converging normal offsets. No independence of tiles is needed. Thus actual coarse many-spin readouts and the exact sibling sign are compatible with a vanishing fixed-ratio gap. To obtain strict attenuation one needs a new upper bound on the unresolved near-diagonal energy in conclusion 1, not just better representation of the same far-normalized pair.
+
+## 9. Averaging translations gives an exact signed spectrum, but no fixed-ratio mass
+
+Keep the physical near cube \(A_R\) of side \(L\asymp R\), opposite probe \(M_R\), and crossed geometry of §8. For each physical \(x\in A_R\), let \(v_x\) be the DSS vector of the single normalized spin \(\sigma_x/F_x\), \(F_x=\mu(\sigma_xM_R)>0\), in the Hilbert form \(Q/2\). Then \(\|v_x\|=1\), and \(K_{xy}:=\langle v_x,v_y\rangle\in[0,1]\) as in (20). The following construction is in the original infinite-volume measure; the finite discrete torus is merely a labeling of these vectors.
+
+On each coordinate extend the indices \(0,\ldots,L-1\) by even folding into \(0,\ldots,2L-1\), with \(\pi(j)=j\) for \(j<L\) and \(\pi(j)=2L-1-j\) otherwise, periodically. In three dimensions use the coordinate product and write \(u_z=v_{\pi(z)}\), \(z\in\mathbb T=(\mathbb Z/(2L)\mathbb Z)^3\), translated to the actual cube. Every physical vector appears exactly eight times; any cyclic nearest-neighbor step maps to an actual physical internal edge or to the same physical site, including across both folding seams. In particular no physical long jump was glued in. Let \(N=|\mathbb T|\), use frequencies \(\xi\in (2\pi/(2L))\mathbb Z^3\) represented in \([-\pi,\pi)^3\), and define the probability weights
+\[
+ \widehat u(\xi)=N^{-1}\sum_z u_z e^{-i\xi\cdot z},\qquad
+ p(\xi)=\|\widehat u(\xi)\|^2,\qquad
+ D_*=\left\|L^{-3}\sum_{x\in A_R}v_x\right\|^2 .
+\]
+Parseval for the complexified Hilbert space gives \(\sum_\xi p(\xi)=1\). The nonnegative entries \(K_{xy}\) imply \(0\le p(\xi)\le p(0)=D_*\), by expanding the squared norm and taking absolute values. Thus \(p\) is a spectrum of the signed actual fourth-cumulant test, not the physical spin structure factor. \(D_*\) uses the uniform weights in this folded cube; under \(F_x\) comparability it agrees with \(D_{\rm root}\) of §8 up to fixed multiplicative constants by entrywise nonnegativity.
+
+Let \(\mathcal A_s\) be the average over every starting point \(z\) of the squared DSS norm of the normalized window with vertices \(z+[0,s-1]^3\), folded into \(A_R\):
+\[
+ \mathcal A_s=N^{-1}\sum_z
+      \left\|s^{-3}\sum_{y\in[0,s-1]^3}u_{z+y}\right\|^2
+      =\sum_\xi p(\xi)|B_s(\xi)|^2,\qquad
+ B_s(\xi)=\prod_{j=1}^3 s^{-1}\sum_{a=0}^{s-1}e^{ia\xi_j}.
+\tag{22}
+\]
+Each summand corresponds precisely to the actual near linear source \(s^{-3}\sum_y\sigma_{\pi(z+y)}/F_{\pi(z+y)}\), with crossed response one to the *same* \(M_R\), and keeps repetitions as coefficients. If \(s\) divides \(2L\), this is also the average over translations of the block-square intensity for the partition into cubes of side \(s\). In particular for dyadic \(L\) these are genuine nested averaged partitions from singletons to the whole folded cube. Cubic lattice rotations and reflections preserve the multiplier's squared modulus, so averaging over those allowed rotations gives no additional frequency factor. Arbitrary continuous rotations are not operations on the specified lattice cells.
+
+For \(2s\le2L\), the sign and its whole scale dependence are exact:
+\[
+ \mathcal A_s-\mathcal A_{2s}
+   =\sum_\xi p(\xi)|B_s(\xi)|^2
+                \left[1-\prod_{j=1}^3\cos^2(s\xi_j/2)\right]\ge0,
+ \qquad \mathcal A_1=1,\quad \mathcal A_{2L}=D_* .
+\tag{23}
+\]
+The \(|B_s|^2\) term is a product of the usual one-dimensional squared Dirichlet averages, not a heat-kernel approximation. To control its unresolved tail, put
+\[
+ \mathcal E=L^{-3}\sum_{\substack{\{x,y\}\subset A_R\\x\sim y}}
+                      \|v_x-v_y\|^2
+   =\sum_\xi p(\xi)\left(4\sum_{j=1}^3\sin^2(\xi_j/2)\right).
+\tag{24}
+\]
+For the equality, count the \(+e_j\) oriented edges of the folded torus; every internal physical unoriented edge appears exactly eight times in the sum over its normal coordinate direction and the other two coordinates. The seams contribute zero. For distinct neighboring spins the integrand satisfies the exact far-readout identity
+\[
+ \|v_x-v_y\|^2=
+ \frac{\operatorname{Cov}(\sigma_x\sigma_y,M_R^2)}{F_xF_y}.
+\]
+Use reflection Cauchy–Schwarz across the plane between the supports as in (21). The centered bond's reflected norm is at most \(CR^{-1}\sqrt{\varepsilon_a(R)}\) by the actual pointwise energy decay, while the reflected far square has norm at most \(C h_R\) whenever its self-reflected crossed two-point functions and the near-to-far functions are comparable to \(h_R\). This holds on the stated SQ geometry if its bounded support diameters are chosen inside the SQ record envelope; it holds on the positive Coulomb branch with \(h_R\asymp R^{-1}\). Thus
+\[
+ \mathcal E\le C\min\{1,\sqrt{\varepsilon_a(R)}/(Rh_R)\}.
+\tag{25}
+\]
+In particular \(\mathcal E=o(1)\) on \(A_c>0\), with the quantitative bound \(C\sqrt{\varepsilon_a(R)}\). It is **not** inferred to tend to zero on all unconditional SQ sequences, where \(Rh_R\) can be small. The finite-cube heat-kernel tradeoff in [the earlier Gram response](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/gram-response.md#finite-cube-estimate) is an antecedent for pointwise-energy arguments; (22)–(24) identify the exact different physical-size averaged partition and its signed bandpass.
+
+For \(0<t\le\pi\), counting torus frequencies and applying (24) give the complementary bounds
+\[
+ \sum_{|\xi|_\infty\le t}p(\xi)\le C D_*(1+Lt)^3,\qquad
+ \sum_{|\xi|_\infty>t}p(\xi)\le C\mathcal E/t^2 .
+\tag{26}
+\]
+Choosing \(t\) a sufficiently large multiple of \(\sqrt{\mathcal E}\) when this is small recovers the order \(D_*\gtrsim(1+L\sqrt{\mathcal E})^{-3}\) of the earlier heat-kernel uncertainty estimate; this optimization does not give a positive constant. Also
+\[
+ 1-\mathcal A_s\le C s^2\mathcal E,\qquad
+ \mathcal A_s\le D_*(2L/s)^3\quad(1\le s\le2L).
+\tag{27}
+\]
+The lower-retention estimate uses \(1-|B_s|^2\le Cs^2\sum_j\sin^2(\xi_j/2)\), by writing each one-dimensional squared average as the mean of \(\cos((a-b)\xi_j)\) and using the telescoping bound for \(|1-e^{i(a-b)\xi_j}|\); the upper bound uses \(p(\xi)\le D_*\) and the exact squared window Parseval sum \(\sum_\xi|B_s(\xi)|^2=N/s^3\). On the positive Coulomb branch (27) permits averaged thin widths with \(s^2\sqrt{\varepsilon_a(R)}\to0\), a power of the actual decay modulus instead of the logarithmic construction in (21). This is an averaged rather than a uniform-in-cell statement.
+
+On the hypothetical positive Coulomb branch \(D_*\to0\) by the same actual Gaussian theorem as in §8: \(F_x\asymp R^{-1}\) uniformly and hence \(D_*\lesssim D_{\rm root}\). Then (26) excludes any positive mass at \(O(R^{-1})\) frequencies; (25)–(26) also exclude any mass at fixed nonzero lattice frequencies. For example \(t_-=(L D_*^\alpha)^{-1}\), \(0<\alpha<1/3\), and \(t_+=\mathcal E^\zeta\), \(0<\zeta<1/2\), leave \(1-o(1)\) mass in \(t_-<|\xi|_\infty\le t_+\); here \(Lt_-\to\infty\), \(t_+\to0\), and \(D_*\gtrsim L^{-3}\) by the diagonal. Both errors in (26) vanish. Thus (23) at every fixed \(s/R>0\) still tends to zero by (27), even after all translations and cubic rotations, while its telescoped total tends to one. A genuinely new signed spectral lower bound putting mass at \(O(1/R)\), or ruling out concentration at intermediate frequencies, would be needed to turn this averaging step into attenuation. No auxiliary spin countermodel is used in this test.
+
+## 10. What the remote DSS anchor controls in the signed band
+
+Keep the folded near cube of §9 and write the common far readout \(M_R=\sum_a w_a\sigma_a\), \(w_a\ge0\), finite. Set \(Q(a,b,x,y)=-\kappa_4(\sigma_a,\sigma_b,\sigma_x,\sigma_y)\) and \(F_x=\sum_a w_aG(a-x)\). Before summing the far marks, put \(g_{ab}(x)=\sqrt{G(a-x)G(b-x)}\) and let \(v_x^{ab}\) be the unit vector of the fixed-\((a,b)\) DSS matrix, with inner product \(K_{ab}(x,y)=Q(a,b,x,y)/(2g_{ab}(x)g_{ab}(y))\). Positivity of all entries and positive semidefiniteness apply to this original slice, including repeated labels. A direct-sum realization of exactly the shared-\(M_R^2\) Gram of §9 is
+\[
+ v_x=\bigoplus_{a,b}\sqrt{w_aw_b}\frac{g_{ab}(x)}{F_x}v_x^{ab}.
+\]
+Indeed \(\sum_{a,b}w_aw_b g_{ab}(x)^2=F_x^2\), and the mixed inner product is the normalized contraction in (20). The direct sum is important: one cannot insert a common anchor *after* summing far marks and still use separately chosen \(z(a,b)\).
+
+For each pair \((a,b)\) choose one \(z=z(a,b)\) common to all near points, and define the nonnegative anchor profile
+\[
+ H_{ab,z}(x)=\frac{Q(a,b,x,z)}{2F_xg_{ab}(z)}
+        =\frac{g_{ab}(x)}{F_x}\langle v_x^{ab},v_z^{ab}\rangle.
+\]
+Fourier hats here use precisely the fold and the average \(N^{-1}\sum\) of (22). Projecting the complexified Fourier vector of each slice onto the unit real direction \(v_z^{ab}\) proves the genuine signed inequality
+\[
+ p(\xi)\ \ge\ \sum_{a,b}w_aw_b\,|\widehat H_{ab,z}(\xi)|^2 .
+\tag{28}
+\]
+At zero frequency this is the fixed far-mark square of the [original remote-anchor argument](ope-heat.md#多源对称性的检验), now with uniform near weights and an explicit \(F_x^{-1}\) factor. If \(F_x\asymp h_R\) across the near cube it has the same positivity and fixed-relative geometry as the mixed near-window test with unit mass near source. The exact switch representation is
+\[
+ H_{ab,z}(x)=\frac{G(a-x)}{F_x}
+ \sqrt{\frac{G(b-z)}{G(a-z)}}\
+ \mathbb P^{ax,bz}(\text{\(a,b\) connect in the native union})
+\]
+for distinct source positions. For fixed \(R\), the source sets are finite. One can choose a common far sequence for each \((a,b)\), use the fixed-window IIC transfer and covariance ratio from the earlier argument, and then increase the finite window. The finite native-to-augmented meeting/capacity estimate is still only a **pointwise nonnegative lower bound** at the level of this profile. It may be summed at \(\xi=0\); inserting it under a signed Fourier sum at \(\xi\ne0\) need not give a lower bound for the modulus.
+
+There is a sharp limitation of the **one-anchor certificate** on any fixed macroscopic band. Since \(H_{ab,z}\ge0\), \(|\widehat H_{ab,z}(\xi)|\le\widehat H_{ab,z}(0)\). Even if \(z(a,b,\xi)\) is selected anew for each frequency, the total right side of (28) over \(|\xi|\le C/R\) is at most a constant depending on \(C\) times
+\[
+ \mathcal B_0:=\sum_{a,b}w_aw_b\sup_z \widehat H_{ab,z}(0)^2\le D_*.
+\tag{29}
+\]
+The last inequality follows from (28) at \(\xi=0\), optimizing \(z\) separately in each of the finitely many far-mark summands; the lattice supremum can be approached. Conversely a band including zero admits \(\mathcal B_0\) as its zero-mode lower certificate. Thus for this specific projection method a low-band lower bound containing zero is equivalent, up to the finite frequency count, to the old positive anchor test; restricting the band to nonzero modes can only lose that lower guarantee. This is not an equivalence between the actual spectrum and the capacity of a particular random-current subcomponent.
+
+The actual local regularity of the normalized hit direction falls short of a fixed-relative comparison. On the positive Coulomb branch take near sites \(x,y\) adjacent on one side of the mirror and both far marks \(a,b\) strictly on the other, with the same positive-depth, comparable distance geometry as §8. Cross arithmetic–geometric mean gives
+\[
+ \|v_x^{ab}-v_y^{ab}\|^2
+ \le \frac{\operatorname{Cov}(\sigma_x\sigma_y,\sigma_a\sigma_b)}
+                 {g_{ab}(x)g_{ab}(y)}
+ \le C\sqrt{\varepsilon_a(R)} .
+\tag{30}
+\]
+In the first inequality the excess of the crossed Wick sum over its geometric two-term bound is subtracted, not added. In the second use reflected Cauchy–Schwarz: the near bond has reflected norm \(O(R^{-1}\sqrt{\varepsilon_a(R)})\), while the far actual pair (even when its internal length is bounded) has reflected norm \(O(R^{-1})\) by Lebowitz and the geometry. The denominator is comparable to \(R^{-2}\). In particular the unit-profile variation across \(r\) near lattice steps is at most \(C r\,\varepsilon_a(R)^{1/4}\), uniformly in the anchor \(z\), by Hilbert-space Cauchy–Schwarz and the triangle inequality. The prefactor \(g_{ab}(x)/F_x\) in \(H\) is bounded and, by the uniform Coulomb asymptotic and fixed separation geometry, varies by at most \(C r/R+o(1)\) there. So this gives a genuine conditional comparison over \(r=o(\varepsilon_a(R)^{-1/4})\) (and \(r=o(R)\)), not an order-one signed contrast or a small error at fixed \(r/R\). It makes no upper estimate on the Fourier modulus of a *difference of two independently chosen random currents*. Only comparisons of actual anchored Gram profiles are involved.
+
+Several anchors replace the scalar projection in (28) by \(b(\xi)^*K_Z^\dagger b(\xi)\) on each far-mark slice, where \(K_Z\) is their unit Gram matrix and \(b(\xi)\) is the vector of their anchor Fourier coefficients. There is no uniformly conditioned multiple-anchor inversion in the simplest genuine remote geometry. For fixed \(R,a,b\), let two anchors \(z,z'\) tend to infinity at comparable distances \(T\) in the same axial half-cone with depths comparable to \(T\). Place a coordinate mirror between the finite pair and both anchors at distance comparable to \(T\) from each side. The fixed-local-even little-o from [the actual fusion theorem](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md#decay-for-every-fixed-local-even-observable) gives \(o(T^{-1})\) for the near pair's reflected norm; Lebowitz gives \(O(T^{-1})\) for the far pair's, even if \(z,z'\) have a fixed relative separation. The comparison uses reflection of whole support for each pair. On \(A_c>0\) their crossed Wick sum is \(2g_{ab}(z)g_{ab}(z')(1+o(1))\), since \(a,b\) are held fixed before the remote limit. Hence \(K_{ab}(z,z')\to1\). Their contrast direction has Gram eigenvalue \(1-K_{ab}(z,z')\to0\), so a multi-anchor gain would have to control the Fourier projection of contrasts at exactly this vanishing normalization, not just collect many ordinary positive hit bounds. This proof makes no claim for anchors at unrelated remote scales or for a whole remote shell after taking \(R\) large.
+
+In particular, on the actual hypothetical Coulomb branch (29) gives \(\mathcal B_0\to0\). Fixed-window finite-native–IIC lower bounds can therefore not put order-one mass into this one-anchor band without a contradiction to that branch. No fixed-relative native capacity lower bound has been added. The precise new alternative would be a normalized signed contrast among several remote anchors or a direct positive mass estimate not passing through one anchor; local comparison (30) does not pay either.

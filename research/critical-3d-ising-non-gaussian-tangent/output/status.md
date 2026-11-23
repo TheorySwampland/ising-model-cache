@@ -8,14 +8,12 @@
 
 * [热核融合](../work/ope-heat.md)：Coulomb 二点与所有真次宏观幂窗口上的单源融合仍不足。实际 DSS 的逐对四点正性可用同一个远端锚点，把一个双近对的平均下界化为原有限带源电流与一条 IIC 电流的碰撞；先固定三个有限点再送锚点到无穷。
 * [交叉电流](../work/ope-current.md)：条件于同一条原生奇边分量，分离环带的 Green 容量可以相加。假设正 Coulomb 分支，必经路径已给 \(r=R^\gamma\)（固定 \(\gamma<1\)）的正碰撞下界；固定 \(r/R>0\) 时这个路径证书仍差对数。需找真实原生簇的额外容量；完整奇偶细节下仅有双穿越不能证明统一黏合率。
-* [偶通道尺度流](../work/ope-even-flow.md)：真实低能谱中，有界绝对系数、位移紧的粗块平方近似不够。周期精确粗粒化能保住归一化 OPE 商，但仍是双局部因子；嵌套边界投影精确保留反射向量，不能在该谱上产生严格收缩。
-
-
-* [调和传递与自适应记录](../work/ope-even-flow.md#6-non-isometric-harmonic-compression-a-crossed-fourth-moment-error-that-retains-the-two-scales)：在 SQ 尺度、固定 OPE 比例下，真实调和网格在间距 \(b=o(R^{3/4})\) 时保住归一化交叉四阶缺陷，但不产生缺陷。若只保留按过去读数选点的 \(k=o(1/h_R)\) 个原始自旋，两项偶变量的预测协方差反而是 \(o(h_R^2)\)。
+* [偶通道粗粒化](../work/ope-even-flow.md)：周期精确粗粒化仍是双局部因子；嵌套边界投影精确保留反射向量。[调和网格](../work/ope-even-flow.md#6-non-isometric-harmonic-compression-a-crossed-fourth-moment-error-that-retains-the-two-scales)在 SQ 尺度、固定比例下以 \(b=o(R^{3/4})\) 保住归一化缺陷；只读按过去读数选点的 \(k=o(1/h_R)\) 个原始自旋则会把两项偶变量的预测协方差压到 \(o(h_R^2)\)。
 * [交叉电流的容量限制](../work/ope-current.md#same-color-even-completion-does-not-repair-a-thin-native-arm)：单条原电流的独立偶边补全不能把细奇边臂抬到 Coulomb 涨落尺度。加第一圈真实无源奇边分量后，现有 \(G^2\) 界既不给收缩，也不给正容量增益；填满立方体的 Hausdorff 极限本身仍允许容量 \(o(R)\)。
 * [面块压缩](../work/ope-even-flow.md#7-face-tile-compression-of-the-same-two-scale-ope-readout)：同一批实际格面块磁化能在固定远端读出下保住 \(r\) 与 \(2r\) 的归一化缺陷之差至显式误差。正 Coulomb 分支、固定比例与精度时摘要数可与 \(R\) 无关；一般 SQ 序列允许随尺度增长。保真不确定差值的符号。
-* [兄弟块符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)：固定同一个远源平方时，跨兄弟块响应大于等于两个块内响应的平均，差值是正的 DSS 二次型。正 Coulomb 分支上，累计差值可以集中于 \(s\to\infty\)、\(s/R\to0\) 的窗口；需把一部分保在固定相对尺度才交付 Binder 正下界。
+* [兄弟块符号与谱定位](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)：固定同一个远源平方时，跨兄弟块响应大于等于两个块内响应的平均，差值是正的 DSS 二次型。[平移平均](../work/ope-even-flow.md#9-averaging-translations-gives-an-exact-signed-spectrum-but-no-fixed-ratio-mass)把平均薄块控制由对数扩到衰减模量的幂；正 Coulomb 分支上，谱仍集中在 \(R^{-1}\ll|\xi|\ll1\)。
 * [无源奇边接点](../work/ope-current.md#collective-revelation-of-complete-odd-components)：单接点的长臂成本趋零。顺序揭示整簇后，仍可用原删域的未条件命中率，并以 \(G^2*G^2\) 控制重叠损失；给出不假设独立的首次命中下界。仍缺合格接点的命中率、被真实原生簇吸收的代价，以及固定比例的近点对能量。
+* [接点保留](../work/ope-current.md#protected-plaquette-fibre-the-exact-exterior-law)：预定兼容 plaquette 族的规范外部律恰好把对边匹配的耦合加倍。稀疏径向匹配保留原重叠界；找到合格分量后以固定正概率接回。即使锚边是桥，只要分别扣除共享外簇事件即可。仍缺兼容接点在原律下的供给和足够的孤立好分量命中率。
 
 三条路线中优先合接前两条：远端锚点移掉一条有限长腿，剩下在固定比例三点窗内控制真实原生簇上试探荷的近点对能量。窄管逃逸和已有质量下尾尚不能支付该能量。偶通道若再推进，应选择能比较两种真实配对尺度的非等距操作。
 
