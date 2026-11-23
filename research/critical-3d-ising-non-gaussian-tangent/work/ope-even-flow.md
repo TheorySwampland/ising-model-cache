@@ -197,3 +197,46 @@ Here \(\mathscr F\) is the entire transcript, including any external independent
 Clip each normalized coordinate to \([-L,L]\) and multiply to approximate \(U_{ij}\). The clipped product has both Lipschitz coefficients \(L\). Uniform subGaussian tails of the normalized magnetic sources follow from the original pairing bound for the nonnegative sources and \(\operatorname{Var}M_i\lesssim\gamma_i\). Thus the squared \(L^2\) error from clipping is \(O(e^{-c L^2})\), by Cauchy–Schwarz with a uniform higher moment and the union tail. Conditional expectation contracts \(L^2\), and choosing \(L^2\asymp \log(1/\eta_{ij})\) proves (13).
 
 At fixed positive OPE ratio on the unconditional SQ subsequence, \(\gamma_i\lesssim_\rho h_R\) and \(W\asymp h_R^2\). Therefore replacing both centered pair products by their conditional expectations on one such raw record with \(k h_R\to0\) leaves their predicted covariance \(o(W)\), by (13) and Cauchy–Schwarz in the transcript. This is **erasure**, not a preserved deficit: it also prevents such a record from preserving a nonzero Wick-sized even response on the positive Coulomb branch. It is a restriction on reconstructing the two actual even variables from predictable raw point records, not on predicting a known deterministic covariance or on recording coarse real-valued block magnetizations.
+
+## 7. Face-tile compression of the same two-scale OPE readout
+
+There is a many-spin compression between the full microscopic harmonic-grid record and raw point queries. Retain the actual unweighted magnetization of each square tile on the grid planes. The comparison is for deterministic smooth probes; no claim is made that this record specifies the whole coarse action or its conditional kernel. The neutral face-flow estimate behind the construction already occurs in [the boundary-mode theorem, BM5–BM10](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-boundary-mode.md) for a single cube's faces. The additions here are the incoming harmonic-flux envelope on the union of planes, a joint flow realization across the complete grid, and its two-scale crossed application.
+
+Let the harmonic plane spacing be \(b\), and tile each plane of each orientation into squares of integer side \(1\le\ell\le b\). For a nonnegative finitely supported coefficient array \(a\), split \(\mathcal R_b a=\sum_{i=1}^3 w^{(i)}\), with \(w^{(i)}\) on planes normal to \(e_i\). Assign any original coefficient on a union-of-planes intersection to one of the incident plane orientations, once. The harmonic flux from interior sites can hit only the relative interior of one plane face at its first nearest-neighbor step to the grid: starting in the open cell, a single step changes only one coordinate. Equivalently, inside each cell \(u\) solves \(\mathscr Lu=a\) with Dirichlet grid value zero, and the outgoing boundary flux is a sum of at most two adjacent \(u\) values per orientation. The one-coordinate barrier
+\[
+ u(x)\le \|a\|_\infty x_i(b-x_i)/2
+\]
+in cell coordinates (the discrete Laplacian of the quadratic factor is one and its boundary values are nonnegative) gives \(u(x)\le Cb\|a\|_\infty\) next to an \(i\)-face. Positivity and preservation of total mass therefore imply
+\[
+ \sum_i\|w^{(i)}\|_2^2\le
+ \big(\max_i\|w^{(i)}\|_\infty\big)
+ \sum_i\|w^{(i)}\|_1
+ \le Cb\|a\|_\infty\|a\|_1 .
+\tag{14}
+\]
+For the tile average projection \(P_\ell^{(i)}\) in each two-dimensional plane, replace \(w^{(i)}\) by \(P_\ell^{(i)}w^{(i)}\). Overlapping orientation tiles may now use the same intersection spin in two or three separate summaries; these are occurrences of the **same actual spin**, not independent replicas. The sum of projected arrays remains nonnegative and mass-preserving.
+
+Here is a direct check of the signed error budget, including all intersections. For a residual \(\delta\) with zero sum on a single \(\ell\times\ell\) tile, start at its own plane and take a prism of thickness \(\ell\) in the \(+e_i\) direction. Along each disjoint column send the mass \(\delta\) into \(\ell\) equal masses \(\delta/\ell\), keeping the first share on the plane. The column flux at any step is at most the modulus of its original mass; total energy is at most \(\ell\|\delta\|_2^2\). On each of the \(\ell\) parallel layers, solve the two-dimensional tile Neumann Laplacian with zero-mean source \(\delta/\ell\). Its first positive eigenvalue is at least \(c\ell^{-2}\), by the product cosine modes; thus the sum of their energies is at most \(C\ell\|\delta\|_2^2\). Their divergence restores the mass removed by the columns (with signs fixed so the total divergence is precisely \(\delta\) on the plane). The prism uses no edges leaving a tangential tile, and prisms from different planes of the same orientation have disjoint edge sets because \(\ell\le b\) and the last layer is at distance \(\ell-1\). Thus orientation-by-orientation the energies sum. Edge overlap between different orientations costs at most a factor three by \((F_1+F_2+F_3)^2\le 3\sum_iF_i^2\); no separate corner or codimension-two source is omitted. For \(\ell=1\) the residual is zero.
+
+Apply the original-state signed gradient-flow Gaussian domination SP2 to the sum of these finite edge flows. The film is just a deterministic construction of the flow; no finite-volume Ising law or artificial boundary field is introduced. For actual spins, if \(\widetilde X(a)=S(\sum_i P_\ell^{(i)}w^{(i)})\),
+\[
+ \|S(\mathcal R_ba)-\widetilde X(a)\|_4
+ \le C\left(\ell\sum_i\|(I-P_\ell^{(i)})w^{(i)}\|_2^2\right)^{1/2}
+ \le C\sqrt{b\ell\,\|a\|_\infty\|a\|_1}.
+\tag{15}
+\]
+The first term is a joint Laplace estimate before taking its fourth moment; one must not sum absolute per-tile fourth-root errors. Combining it with HG12, for a source of radius \(s\), mass \(O(1)\) and \(\|a\|_\infty=O(s^{-3})\), gives
+\[
+ \|S(a)-\widetilde X(a)\|_4
+ \le C(b+\sqrt{b\ell})s^{-3/2}.
+\tag{16}
+\]
+The formula covers the signed difference even though both endpoint coefficient arrays in the crossed comparison are nonnegative.
+
+Now apply (12) with (16), using the original variance and crossed-covariance envelopes and leaving the four positions and the far readout fixed. On SQ radii the error in the normalized deficit is at most \(C(b+\sqrt{b\ell})/(r^{3/2}\sqrt{h_R})\) when this bound is small: the far-leg terms are smaller by \((r/R)^{3/4}\). In particular the rate is bounded by \(C(b+\sqrt{b\ell})R^{3/4}/r^{3/2}\). On the positive Coulomb branch the error is at most \(C(b+\sqrt{b\ell})\sqrt R/r^{3/2}\), with the far-leg terms smaller by \(r/R\). The estimates are uniform in a bounded set of source translations and regular smooth shapes, including both close scales \(r,2r\) at the **same** far readout. Thus their OPE deficits' difference is preserved to the sum of the two displayed errors, by the very same score law on a common set of grid tile variables. No comparison between the resulting two different quadratic coefficient tensors, or sign for the difference, follows.
+
+A probe originally supported on a radius-\(s\) ball uses at most
+\[
+ O\!\left((1+s/b)(1+s/\ell)^2\right)
+\]
+actual tile averages, because harmonic transport moves only across a cell and subsequent coefficient averaging only inside its tile. For all probes in a compact \(O(R)\) observation window the common record has this count with \(s=R\). With \(r=\rho R\), \(b=\ell=\lfloor\epsilon R\rfloor\) in the Coulomb case, this is \(O(\epsilon^{-3})\) real summaries independent of \(R\), and the normalized error is \(O(\epsilon/\rho^{3/2})\). Each summary still averages \(O((\epsilon R)^2)\) original, correlated spins; the summaries' complete joint law may depend on \(R\) and is not a fixed-alphabet or independent-cell RG law. On the unconditional SQ sequence, for a fixed positive ratio and target accuracy \(\epsilon\), one may instead take \(b=\ell\) of order a sufficiently small constant times \(\epsilon r^{3/2}\sqrt{h_R}\) and no larger than \(r\); the resulting number of real summaries is \(O_\rho(\epsilon^{-3}(Rh_R)^{-3/2})\), allowing \(O_\rho(\epsilon^{-3}R^{3/4})\) by SQ's lower envelope. A bounded number at this accuracy is not paid unconditionally when \(Rh_R\to0\). This is a finite family of scale-sensitive measurements on one actual surface record, not attenuation or a proof of an interacting fixed point.

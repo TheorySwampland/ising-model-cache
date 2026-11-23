@@ -175,3 +175,51 @@ In the Coulomb case, let \(R\) be integer and choose integer \(m_R\to\infty\) wi
  \operatorname{Cap}_G^+(T_R)\le C(m_R+1)^2\,R/\log R=o(R).
 \]
 The same upper bound holds for any shell-restricted subset. Thus even a macroscopic set limit filling a whole cube cannot by itself pay the shell capacity in (3): subscale concentration of trial charges still matters. This is a deterministic geometry guard, not a statement that these meshes are admissible two-source parity records or typical native geometries.
+
+## An adjacent marked edge does not renew a large exterior loop
+
+Test the actual exterior-loop attachment of [the plaquette fibre theorem](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-spreading-response.md). Reveal the full original native record first, so the outside odd graph is sourceless on its actual deleted domain \(D\). On a finite free graph, for a proposed outside edge \(e=uv\), let \(t=\tanh\beta_c\), \(g_e=G_{D\setminus e}(u,v)\), and put \(q_e=P_D^{\rm odd}(\eta_e=1)\). High-temperature parity weight with the \(e\)-factor extracted gives
+\[
+ q_e=\frac{t g_e}{1+t g_e},
+ \qquad
+ \mathcal L_D(\eta\setminus\{e\}\mid\eta_e=1)
+       =P_{D\setminus e}^{uv,{\rm odd}} .
+ \tag{9}
+\]
+If \(g_e=0\), the conditioning is unavailable. On the event \(\eta_e=1\), deleting \(e\) does not change the vertex set of its component: in an even graph every edge of a nonempty connected component lies on a cycle. Write \(L_e(r)\) for the conditional probability that the resulting \(u\)-component has a vertex at sup-norm distance at least \(r\) from \(u\).
+
+There is a uniform upper bound on the exact **product** cost:
+\[
+ \boxed{\quad q_e L_e(r)\le\tfrac12\pi_{\rm FK}^{\rm w}(r),\quad
+ \pi_{\rm FK}^{\rm w}(r)=\phi_{\mathbb Z^3,\beta_c}^{\rm w}
+                            (0\leftrightarrow\partial\Lambda_r)
+                          \longrightarrow0 .\quad}
+ \tag{10}
+\]
+Here the Bernoulli field used to compare spin models is an independent edge addition of parameter \(t\) to a *sourceless parity*, not the physical even-count field \(p_0\) in (6)–(8). Indeed, augment \(\eta\) by iid Bernoulli\((t)\) edges, writing \(\omega\) for the positive union. The joint weight for an even \(\eta\subseteq \omega\) is proportional to \(t^{|\omega|}(1-t)^{|E(D)\setminus\omega|}\), independent of the choice of even subgraph of \(\omega\). Summing over the \(2^{|\omega|-|V(D)|+k(\omega)}\) choices gives the free FK law with \(q=2\) and \(p=2t/(1+t)=1-e^{-2\beta_c}\). Conditional on \(\omega\), \(\eta_e\) vanishes for a closed edge or a bridge; otherwise toggling a cycle containing \(e\) shows \(P(\eta_e=1\mid\omega)=1/2\). The extension event implies \(u\)'s FK arm. Domain monotonicity gives the wired whole-lattice upper bound, and three-dimensional [critical magnetization continuity](https://arxiv.org/abs/1311.1937) implies that the wired FK state has no infinite cluster, giving the limit in (10). All finite estimates are uniform in the deleted free domain; for an infinite actual complement exhaust after fixing the native record, \(e\), and the arm radius. No conditioning on a growing observation window is passed to an IIC law.
+
+If a length-\(\ell\) alternative detour for the edge survives in \(D\setminus e\), with \(\ell\) fixed independently of \(r\), then \(g_e\ge t^\ell\) by GKS and the exact chain correlation. Thus \(L_e(r)\to0\) *uniformly* on these locally well-conditioned attachments. This condition requires a detour in the unused domain itself, not a square containing deleted native sites. If the conditioning was cheap enough to occur with fixed positive probability, it has not produced a macroscopic branch with fixed positive probability. A rare edge may have a large conditional \(L_e\); e.g. a long isolated even cycle has that property and pays an exponentially small \(q_e\). The unconditioned birth of a long component touching \(u\), whether the designated \(e\) was used or not, is also at most \(\pi_{\rm FK}^{\rm w}(r)\) by the same coupling without the factor \(1/2\).
+
+For integer \(r\ge2\), take the guard \(A=\Lambda_{r-1}(u)\cap D\). The [native confinement comparison](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#source-and-inherited-confinement-identity) yields
+\[
+ q_e\left(1-\frac{G_{D[A]\setminus e}(u,v)}
+                    {G_{D\setminus e}(u,v)}\right)
+ \le q_e L_e(r)\le\tfrac12\pi_{\rm FK}^{\rm w}(r).
+ \tag{11}
+\]
+Thus the adjacent-pair domain response in this particular proposed renewal has no order-one product amplitude, even before applying a native plaquette toggle. At a fixed length transverse scale a toggle still transfers an already available component as the fibre theorem says; it does not supply the component.
+
+The hit-law tilt is exact: if a source-preserving policy first chooses \(e\) with probability \(\kappa_e(S)\) given only the native record, then the law of \((S,e)\) on seeing \(\eta_e=1\) is proportional to \(Q(dS)\kappa_e(S)q_e(D_S)\). It is not the original native mark law. The bound also applies for an unexplored edge after revealing complete disjoint exterior odd components, insofar as the remaining exterior is again a genuinely sourceless deleted graph. A bounded number of such fresh seeds per tested scale cannot pay a macroscopic extension by the individual-arm test (10). Selection after partial exterior reveals need not retain a sourceless law, and pooling a growing family of overlapping candidates need not behave like independent trials. Neither possibility is ruled out here. The product obstruction is for the tested one-edge renewal, not for genuine many-seed odd-loop attachment or for the final fixed-ratio energy target.
+
+
+A finite deterministic candidate family \(P\) in the remaining domain, or one chosen measurably from the native record alone, can be tested jointly without assuming independence. Write \(N_r^{\rm odd}\) for its count of occupied odd edges whose odd component exits radius \(r\) around the designated endpoint. Conditional on the native record,
+\[
+ \mathbb P(N_r^{\rm odd}>0\mid D)\le E[N_r^{\rm odd}\mid D]
+ \le \tfrac12 E_{\phi_D^{\rm f}}
+       \#\{e=uv\in P:e\text{ lies on an open cycle and }u\text{ has an FK arm to radius }r\}
+ \le \tfrac12 |P|\pi_{\rm FK}^{\rm w}(r).
+ \tag{12}
+\]
+There is also a nonovercounting form. In each FK sample let \(P_r(\omega)\) be the open proposed edges with an FK arm at the designated endpoint, and let \(k_r(\omega)\) be the rank of the restriction of the even cycle space of \(\omega\) to those edges. Then the exact conditional probability that some edge in \(P_r(\omega)\) is odd is \(1-2^{-k_r(\omega)}\), since the restriction is uniform on its image. This bounds the odd extension event above; it is not the probability of a long odd path. The rank equals \(|P_r(\omega)|+k(\omega)-k(\omega\setminus P_r(\omega))\), with \(k\) the number of components, by subtracting the two cycle-space dimensions. In particular, cycles concentrated around the same ports may drastically reduce the effective count. If all designated endpoints lie in a ball of radius \(\ell<r/2\), there is a different bound by one FK annular arm from that ball to distance \(r-\ell\) from its center, since any candidate extension implies this event. This bound needs no candidate count. For a cover by multiple such balls the corresponding annular arm probabilities can be summed. These tests exclude a fixed gain when the displayed cyclic-arm budget or cover probability vanishes; neither is shown to vanish for a growing family along a real length-\(R\) native arm.
+
+The reverse implication fails on a simple fixed FK support even after requiring the arm's edges to be nonbridges. For a complete two-rail ladder with \(m\) unit plaquettes, every edge lies on a cycle. The uniform sourceless parity is the XOR of independent fair plaquette bits. Conditioning the first top edge to be odd fixes the first bit to one. For each subsequent cell, if its bit vanishes then both horizontal edges across that cell are absent, obstructing the odd arm. If every bit is one the entire top rail is an odd path. The conditional probability of reaching the last column is exactly \(2^{-(m-1)}\), even though the FK arm reaches it with certainty on this support. This is the one-vacuum, edge-conditioned variant of the earlier [two-source ladder test](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#5-a-fixed-endpoint-ladder-check). It excludes a support-uniform FK-to-odd lower bound of that kind, not a distributional estimate for critical FK on the actual deleted domain. A collective attachment proof still needs a lower bound on sufficiently spread long **odd** components after revealing the real native arm and honoring the selection tilt.

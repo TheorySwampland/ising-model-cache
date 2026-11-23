@@ -13,6 +13,8 @@
 
 * [调和传递与自适应记录](../work/ope-even-flow.md#6-non-isometric-harmonic-compression-a-crossed-fourth-moment-error-that-retains-the-two-scales)：在 SQ 尺度、固定 OPE 比例下，真实调和网格在间距 \(b=o(R^{3/4})\) 时保住归一化交叉四阶缺陷，但不产生缺陷。若只保留按过去读数选点的 \(k=o(1/h_R)\) 个原始自旋，两项偶变量的预测协方差反而是 \(o(h_R^2)\)。
 * [交叉电流的容量限制](../work/ope-current.md#same-color-even-completion-does-not-repair-a-thin-native-arm)：单条原电流的独立偶边补全不能把细奇边臂抬到 Coulomb 涨落尺度。加第一圈真实无源奇边分量后，现有 \(G^2\) 界既不给收缩，也不给正容量增益；填满立方体的 Hausdorff 极限本身仍允许容量 \(o(R)\)。
+* [面块压缩](../work/ope-even-flow.md#7-face-tile-compression-of-the-same-two-scale-ope-readout)：同一批实际格面块磁化能在固定远端读出下保住 \(r\) 与 \(2r\) 的归一化缺陷之差至显式误差。正 Coulomb 分支、固定比例与精度时摘要数可与 \(R\) 无关；一般 SQ 序列允许随尺度增长。保真不确定差值的符号。
+* [无源奇边接点](../work/ope-current.md#an-adjacent-marked-edge-does-not-renew-a-large-exterior-loop)：给定真实删域，强制一条边为奇后确实得到邻点带源律，但「该边为奇且产生长臂」的联合成本至多为临界 FK 单臂概率的一半。缺口改为整批接点在同一实际奇边分量律中的集体贡献。
 
 三条路线中优先合接前两条：远端锚点移掉一条有限长腿，剩下在固定比例三点窗内控制真实原生簇上试探荷的近点对能量。窄管逃逸和已有质量下尾尚不能支付该能量。偶通道若再推进，应选择能比较两种真实配对尺度的非等距操作。
 
