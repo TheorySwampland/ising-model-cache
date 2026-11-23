@@ -1,139 +1,156 @@
 # 状态
 
-**最小待证命题仍是：存在先固定的 \(\rho>0\)、\(0<\lambda\le1/4\) 和 \(\epsilon_0>0\)，使同一原生有限响应满足**
+**精确临界点的非高斯标度子列仍未闭合。** 最小待证命题仍为同一个 BT27：存在先固定的 \(\rho>0\)、\(0<\lambda\le1/4\)、\(\epsilon_0>0\)，使
 \[
 \boxed{\quad
-\overline{(\mathcal T_{\lambda,\tau}(\rho R,R))_+}
-\ge\epsilon_0
-\quad\text{在无穷多个精确临界 SQ 尺度上。}\quad}
-\tag{BT27}
+\overline{(\mathcal T_{\lambda,\tau}(\rho R,R))_+}\ge\epsilon_0
+\quad\text{在无穷多个临界 SQ 尺度上。}\quad}
 \]
-**本轮没有证明这个下界，非高斯标度子列仍未闭合。** 接续 [d38e7b95ac57b4ece5559d5adc81fa557352fe3d](https://github.com/ACACIA0047/ising-model-cache/commit/d38e7b95ac57b4ece5559d5adc81fa557352fe3d)，直接尝试从正对角耗散、原生 Green 放大及精度矩阵的导通率比较得到它。本轮的实质结果是一个匹配的接触引理与一个实际三维最近邻模型的精确符号检验：前者量化这一正项为何不足，后者否定继续使用所需的一条导通率单调性前提。
+源、出口律和平均方式都沿用 [tilt-binder-transfer](../work/tilt-binder-transfer.md)。本轮接续 [7f6b75c](https://github.com/ACACIA0047/ising-model-cache/commit/7f6b75cc1df1bea19122320afa1ada1b9484ea09)，直接尝试用条件方差损失控制剩余的非局部混合响应，未更换验收判据。
 
-## 固定对象
+本轮证明了一个可用于混合边界场的协方差比较，并实际用它解决了任意双端口块的条件响应符号；另证明了所有顶点度数下的单点热方差单调性。向多端口厚块推广的两个具体步骤已经过精确检验，其中一个被有限模型反例否定，另一个被连通齐次图族否定。
 
-沿用原远源 \(M=M_R\)，\(v=\langle M^2\rangle_0\)、\(F_x=\langle\sigma_xM\rangle_0\)、\(s=\lambda/v\)，以及有限倾斜
+## 新引理及本轮用途
+
+[conditional-variance-loss](../work/conditional-variance-loss.md) 完整证明：对任意有限铁磁 Ising 图，
 \[
-\langle f\rangle_s=
-\frac{\langle f e^{sM^2/2}\rangle_0}{\langle e^{sM^2/2}\rangle_0}.
+H_i\ge |h_i|\quad\forall i
+\quad\Longrightarrow\quad
+C_h(i,j)\ge C_H(i,j)\quad\forall i,j.
 \]
-原生游走 \(P(x,z)=F_z/\sum_{w\sim x}F_w\)、均匀近块源 \(U_\tau\)、三倍缓冲域的出口源 \(U_{{\rm out},\tau}\) 全部冻结在原状态，且两源对 \(M\) 的增益都为一。待证响应仍为
+这里是逐项自旋协方差比较，允许对两个指标作正线性组合；未声称任意有符号方向上的矩阵序。
+
+实际增加的工具是**两个副本的颜色分解及其占据集上的 FKG**。混合场 \(h\) 与非负场 \(H\) 的两份系统，变成场分别为 \(h+H\)、\(H-h\) 的两个正场颜色系统。正文用连续占据参数证明顶点集配分函数的对数超模性，处理了缺席自旋的模因子，再由 FKG 控制两色均值的交叉协方差。全过程只使用有限模型的 GKS、FKG；没有在混合场中误用正场定理。
+
+这一工具已用于真实的块积分。若一个连通近块与外部仅经两个自旋端口 \(a,b\) 相连，其内部可以有分支和回路。记
+\[
+v_+=\operatorname{Var}(U\mid\sigma_a=1,\sigma_b=1),
+\qquad
+v_-=\operatorname{Var}(U\mid\sigma_a=1,\sigma_b=-1)
+\]
+为固定端口赋值下的方差。新引理给 \(v_-\ge v_+\)。对同一正远源 \(M\) 的平方倾斜，
+\[
+E_0\operatorname{Var}(U\mid\mathscr F)
+-E_s\operatorname{Var}(U\mid\mathscr F)
+=\frac{v_--v_+}{2}
+\left[\langle\sigma_a\sigma_b\rangle_s-
+      \langle\sigma_a\sigma_b\rangle_0\right]\ge0.
+\]
+更强的逐项平均条件协方差单调性也已证明，且允许增强任意外部铁磁边。
+
+当全图、远源和均匀近起点具有交换两端口的对称性时，真实条件均值恰好等于原生出口源：
+\[
+E[U\mid\mathscr F]=U_{\rm out}
+=\frac{\sigma_a+\sigma_b}{2F_a}.
+\]
+于是同一个原生有限响应满足
+\[
+\boxed{\quad
+\mathcal T_\lambda
+=\frac{v_--v_+}{2s}
+\left[\langle\sigma_a\sigma_b\rangle_s-
+      \langle\sigma_a\sigma_b\rangle_0\right]\ge0.
+\quad}
+\]
+这解决了上述非路径块的方向性符号。它没有给出随块尺寸统一的严格正因子，三维立方体的边界也不能直接当成这两个端口。
+
+## 单点热项的符号现已付清
+
+[thermal-variance-sign](../work/thermal-variance-sign.md) 证明：保持与 \(x\) 相连的耦合不变，增强任何外部铁磁边都会使
+\[
+E A_x,\qquad
+A_x=1-\tanh^2\!\left(\sum_zJ_{xz}\sigma_z\right)
+\]
+不增。因此对任何不含 \(x\) 的正远源，
+\[
+\operatorname{Cov}_s(A_x,M^2)\le0
+\]
+沿整个正平方倾斜成立，包括原来不能判号的六邻居情形。
+
+证明只展开外部 FK 边。给定其簇划分，内部自旋为均匀二元变量，各外部簇给出条件独立的二元观测。簇合并后的观测可以通过正文的显式随机核生成合并前的观测，所以平均条件方差下降。再用从边条件概率直接推出的 FK 单调耦合，回到原 Ising 测度。内部自旋的先验在比较前后相同，外部配分函数没有被漏掉。
+
+实际应用到原生有限响应后，得到精确的一侧估计
 \[
 \mathcal T_{\lambda,\tau}
-=-\frac1s\left[
-\langle(U_\tau-U_{{\rm out},\tau})U_\tau\rangle_s
--\langle(U_\tau-U_{{\rm out},\tau})U_\tau\rangle_0
-\right].
-\]
-目标场始终是未扰动的精确 \(\beta_c\)、零场、无限体积自由态。
-
-## 新引理：接触放大的准确强度
-
-完整推导在 [contact-coercivity-test](../work/contact-coercivity-test.md)。在一个临界 SQ 记录中固定 \(M_R\)，令 \(\mu_\tau\) 为边长 \(r\) 的近块上的均匀概率，\(\Omega_\tau\) 为其三倍缓冲域，\(G_\Omega=(I-P_\Omega)^{-1}\)。对真实原生游走定义
-\[
-H_\tau(x,y)=\mathbb P_x(T_y<T_{\Omega^c}),
-\qquad H_\tau(y,y)=1.
-\]
-本轮证明，对同一记录内从格距一到 \(cR\) 的全部 dyadic 近尺度，统一地有
-\[
-\boxed{\quad
-\sum_{x,y}\mu_\tau(x)\mu_\tau(y)H_\tau(x,y)
-\asymp \mu_\tau^{\mathsf T}G_\Omega\mu_\tau
-\asymp r^{-1}.\quad}
-\]
-没有舍弃重复点，也没有把真实游走换成简单随机游走。
-
-本次实际加入并使用的工具是 **Dirichlet 逆型的 Rayleigh 变分下界**。可逆质量与导通率分别为
-\[
-m_x=F_x\sum_{z\sim x}F_z\asymp h_R^2,
-\qquad c_{xz}=F_xF_z\asymp h_R^2,
-\qquad G_\Omega=L_c^{-1}D_m.
-\]
-取在近块上等于一、在缓冲域外等于零的线性截断函数，其能量至多 \(Ch_R^2r\)。Rayleigh 商因此给 \(c/r\) 的下界；三维对角 Green 有界与傅里叶能量给匹配的上界。这确认了原生 Green 放大的准确量级，排除了原先 \(O(1/r)\) 上界只是粗估而漏掉额外幂次的可能。
-
-它直接作用于固定 \(\lambda\) 的待证响应。已有有限缺口核
-\[
-K^{(\lambda)}_{xy}
-=\frac{(1-\lambda)E_s(\sigma_x,\sigma_y)}{sF_xF_y}
-\in[0,1],\qquad K^{(\lambda)}_{xx}=1
-\]
-在先击中 \(y\) 或退出缓冲域的分解中，完整出口差的显式接触项恰为
-\[
-H_\tau(x,y)
-\left[1-\mathbb E_yK^{(\lambda)}_{X_{T_{\Omega^c}},y}\right]
-\in[0,H_\tau(x,y)].
-\]
-因此它对 \(\mathcal T_{\lambda,\tau}\) 的贡献至多 \(C/[(1-\lambda)r]\)。这里没有先令 \(\lambda\to0\)，也没有另减一个扰动误差。匹配下界属于 \(H\) 的包络；有限出口接触中的额外方括号可能消失，未对它声称匹配下界。
-
-## 所有近层的物理权重仍不足
-
-令 \(g_R(x)=R^{-3}g(x/R)\)，\(V_g=\operatorname{Var}X_R(g)\asymp h_R\)。在有正平台的近父块内，直接用原系数定义接触包络的真实方差归一化贡献
-\[
-\mathcal C_R(r)=\frac1{V_g^2}
-\sum_\tau\sum_{x,y\in\tau}
-2g_R(x)g_R(y)F_xF_yH_\tau(x,y).
-\]
-这是原始系数逐项求和，没有反向使用 Binder 传递不等式。约 \((R/r)^3\) 个近块、每块 \(r^6\) 对点、平均击中概率 \(\asymp r^{-1}\)，给出
-\[
-\boxed{\qquad
-\mathcal C_R(r)\asymp\frac{r^2}{R^3},
+=-\frac{\langle B_GU\rangle_s-\langle B_GU\rangle_0}{s}
++I_{\lambda,\tau},
 \qquad
-\sum_{2^j\le cR}\mathcal C_R(2^j)=O(R^{-1})\longrightarrow0.
-\qquad}
+\boxed{\quad
+0\le I_{\lambda,\tau}\le\frac{C}{(1-\lambda)r}.
+\quad}
 \]
-全部层使用同一个 \(M_R\)。即使容许同一构形在不同层重复计数，仍只有这个上界；固定 \(r/R=\rho>0\) 的单层为 \(\asymp\rho^2/R\)。有限 \(E_s/s\) 的接触贡献至多为上述包络的 \(1/[2(1-\lambda)]\) 倍。
+全部 Green 权重、源系数和增益都固定在原状态；中间积分准确为 \(s/(1-\lambda)\)。没有加性 \(O(\lambda)\) 预算。旧的热修正现在有确定符号，但在固定 \(r/R=\rho>0\) 下仍为消失的接触量，不能承担 BT27 的正下界。
 
-因此，单位对角缺口加上原生 Green 放大，连同任意多近层的累计，都不能独自给 BT27。这一结论只针对显式接触项；**剩余的带符号、非局部 Green 势没有被证明为小量，也没有被舍弃。** 它正是这次直接下界尝试尚未控制的部分。
+## 多端口推广的实际失败
 
-## 精度比较的精确检验
-
-为继续控制非局部部分，实际检验了一个更强的可用前提：远端铁磁倾斜能否使近端精度算子增加非负导通率，从而允许 Dirichlet 比较。完整计算在 [precision-obstruction](../work/precision-obstruction.md)。
-
-记 \(C_s\) 为真实自旋协方差，\(\mathcal K_s=C_s^{-1}\)。已有 DSS 方程只给
+第一项检验针对“先固定其余端口，再逐个合并”的方法。六自旋模型中，固定其余两个端口为异号后，合并剩余端口使平均条件方差增加
 \[
-\mathcal K_s'=-ww^{\mathsf T}
-+\tfrac12\mathcal K_sQ_s\mathcal K_s,
-\qquad M=w^{\mathsf T}\sigma,\quad Q_s\succeq0.
+\frac9{13}-\frac{33}{49}=\frac{12}{637}>0.
 \]
-远源支持外的主块为正半定。增加非负导通率还要求非对角增量非正；这条附加前提可以在真正的最近邻 Ising 测度中直接判定。
-
-取自由边界、统一 \(\tanh\beta=1/5\) 的诱导 \(3\times3\times2\) 三维方块，以 \(6i+2j+k\) 编号。远源为中央竖边的 \(M=\sigma_8+\sigma_9\)，倾斜只增强这条实际最近邻边；近端为 \(x=1\)、\(y=17\)。两个近端局部星都不含远源支持。全构形精确算术给
+正文还给出十顶点齐次最近邻诱导树的实现：对每个 \(0<t=\tanh\beta<1\)，该增加量为
 \[
-\boxed{\qquad
-\frac1{10^9}
-<\left.\partial_s(\mathcal K_s)_{1,17}\right|_{s=0}
-<\frac{11}{10^{10}}.
-\qquad}
+\frac{4t^{10}(1-t^2)}
+     {(1+t^4)(1+2t^2+3t^4)}>0.
 \]
-两个对角导数相等且大于这个正非对角导数。因此该近端 \(2\times2\) 增量正定，但不具有增加非负导通率所需的符号。一个有效精度耦合确实减弱了。正文另给九点方格的非局部精度条目及有限倾斜的严格分数证书，分别否定与原生局部算子的直接同一化及有限步导通率单调性。
+所有中间顶点均在被积分的近块内。这精确否定了该条件化步骤。保留其余端口在真实零场测度下的分布时，六自旋例子的完整平均仍下降 \(656/3185\)；没有把它误报成完整平均单调性的反例。总方差分解明确显示，非线性条件均值的方差变化抵消了一部分已知协方差损失。
 
-这一检验使尝试有了可判定的失败位置。它不否定精度矩阵本身可能具有 M-matrix 性质，不否定仅依靠二次型的 Rayleigh 比较，也没有构造负的原生 \(\mathcal T\)。这些有限模型不是临界体态反例；临界特定几何是否能控制剩余混合项，仍未解决。
+第二项检验针对“用小 Binder 支付非线性条件均值误差”。[conditional-mean-obstruction](../work/conditional-mean-obstruction.md) 构造了连通、同耦合、诱导于 \(\mathbb Z^3\) 的梳状树族，含 \(N\) 个六度中心。其全协方差精度为 M-matrix，最优外部线性预测有正系数，并且恰好等于同一远源下、均匀起点的原生出口预测。所有这些前提和常增益归一化均已明确证明。
 
-## 已付清的传递与唯一待证项
+然而在固定 \(t=1/5\) 下，每个中心的非线性条件均值误差为
+\[
+d=\frac{964}{384605}>0.
+\]
+平均后的相对误差保持不消失，而原正源及包含近远两源的正包络均满足
+\[
+\frac{\|E[U_N\mid\mathscr F]-W_N\|_2^2}
+     {\operatorname{Var}U_N}\ge\frac d{C_t}>0,
+\qquad
+B(S_N)=O(N^{-1})\longrightarrow0.
+\]
+这里 \(U_N\) 是中心自旋的均匀平均，\(W_N\) 是其最优线性外部预测，\(C_t=1+2t^8/(1-t^4)\)。全尺寸 Binder 界从树的四点累积量逐项求和证明，包含重复标签；没有以中心极限定理代替所需估计。
 
-前次已闭合的 [tilt-binder-transfer](../work/tilt-binder-transfer.md) 保持有效：
+这个例子的**原生有限响应还精确等于零**：条件于整条远源所在的主链，
+\[
+E[(U_N-W_N)U_N\mid\text{主链}]
+=\frac{1-6bt}{N}
+\]
+为常数，其中 \(b=t/(1+5t^2)\)，故任意远源平方倾斜都不改变它。这说明持久的静态非线性误差本身也不能充当正响应。
+
+该族的近域由孤立中心组成，缺少增长的厚缓冲；所选宽主链读出与近源在重标度后重合。它没有三维体密度。真正相隔宏观距离的子窗口则有指数消失的归一化 Wick 权重。正文区分了这两种情况，没有对宽主链读出错误声称其总交叉权重消失。
+
+## 最关键的剩余项
+
+对真实临界多端口块，令
+\[
+V=E[U\mid\mathscr F],\qquad
+v_\Omega=\operatorname{Var}(U\mid\mathscr F).
+\]
+原生响应中的两个部分仍为
+\[
+\mathcal T_\lambda
+=\frac{E_0v_\Omega-E_sv_\Omega}{s}
+-\frac{E_s[(V-U_{\rm out})V]-E_0[(V-U_{\rm out})V]}s.
+\]
+这只是指出本轮尝试停在哪里，不另计为一项结果：一般相互作用厚块的完整平均条件方差单调性尚未证明；其非线性均值项也不能由已证正性或小 Binder 直接控制。即使仅取得第一项的非负号，仍不足以得到固定的正下界。
+
+**唯一保留的目标不等式是开头的 BT27。** 前次传递
 \[
 B_R(g)\ge c_*\rho^{9/2}
-\overline{(\mathcal T_{\lambda,\tau}(\rho R,R))_+},
-\qquad 0<\lambda\le1/4.
+\overline{(\mathcal T_{\lambda,\tau})_+}
 \]
-它没有固定的加性 \(\lambda\) 损失。正 Binder 下界到固定分离正权重构形、去恒等偶通道相对 Wick 缺口，以及利用已继承紧性和矩收敛抽取非高斯子列的传递，也已在该文证明。这些结论仍以 BT27 为条件。
+及从正 Binder 下界抽取固定分离、正归一化权重 Wick 缺口的步骤保持有效。这些传递已付清；真实临界窗口中的不消失正响应尚未付清。
 
-本轮没有提出另一份等价判据。**最关键的剩余不等式就是开头的 BT27。** 已付清的是正对角项经完整原生传播后的量级、全部近层的实际物理权重，以及所尝试精度比较的确切失效位置；尚未付清的是能在真实临界厚窗口中保留固定正量的完整原生混合响应。
+## 物理边界与核验
 
-## 边界
+所有局部和双端口符号定理都在各温度成立。精确 \(\beta_c\) 用在无限大 SQ 记录的统一近增益、远方差、外包络方差及 Green 预算；有限图的符号不能替代该临界尺度上的严格性。固定 \(\beta<\beta_c\)、\(R\gg\xi_\beta\) 的分离物理权重仍受指数截断，允许 \(r,R\ll\xi_\beta\) 的近临界行为。
 
-- **精确临界性。** \(\beta_c\) 用在继承的 SQ 输入：任意大记录中，整个放大近窗的 \(F_x\)、远方差及外包络方差与 \(h_R\) 统一可比。因此一个记录可同时承载任意多近层，而无需假设每个小尺度也为 SQ 记录。Dirichlet 代数和 DSS 正号本身不提供临界严格收缩。
-- **亚临界对照。** 固定 \(\beta<\beta_c\)、\(R\gg\xi_\beta\) 时，直接使用 \(H\le1\)、宏观分离的指数衰减及 \(V_g\ge cR^{-3}\)，得到全层接触权重至多 \(C_\beta R^6e^{-2c_\beta R}\)。没有在该区间假定近窗导通率统一可比。点态单位对角仍成立，其物理权重却被截断；允许 \(r,R\ll\xi_\beta\) 的近临界行为，未使用有序侧。
-- **同一读出。** 本轮逐层比较和累计始终固定 \(M_R\)。整组 \((r,R)\mapsto(2r,2R)\) 会更换远源，尚未得到该变换下非局部剩余响应的严格复制或收缩。有限模型反例仅检验普适代数前提。
-- **OPE 与验收。** 恒等项已通过连通偶响应与四累积量扣除；固定 \(\rho>0\)、\(\lambda\) 后才令 \(R\to\infty\)。微观接触及其全层总和此次被实际证明不足。没有用数值共形谱、现成 CFT、临界指数、消失近对窗口或排除正 Coulomb 分支替代验收条件。
+本轮固定同一个 \(M_R\) 和原生出口律。没有得到整组 \((r,R)\mapsto(2r,2R)\) 更换远源后的严格迭代。目标仍先固定正 \(\rho\) 再令 \(R\to\infty\)，恒等项仍在原连通偶响应中扣除；未使用数值共形谱、已有 CFT、临界指数或有序混合态。
 
-## 核验与来源
+两份新精确程序均已运行通过：
 
-已运行并通过 [verify_precision.py](../script/verify_precision.py)：在本 unit 执行
+- [verify_conditional_loss.py](../script/verify_conditional_loss.py)：颜色协方差恒等式、全部占据集超模不等式与均值排序、真实双端口环块的原生退出和有限响应、六自旋分数表、齐次十自旋反例。
+- [verify_conditional_mean.py](../script/verify_conditional_mean.py)：128 状态六邻居星的精确误差、条件于连接自旋的零响应恒等式、\(N=1,2,4\) 的诱导树几何与精度、常增益及重复标签四累积量。一般 \(N\) 的界在正文证明。
 
-    uv run python script/verify_precision.py
+在本 unit 使用 uv run python script/对应文件名.py。全部断言使用整数和有理数；实际倾斜参数保留正确函数关系。
 
-它对九点图的 512 个状态和十八点图的 262144 个状态作整数求和，使用 Fraction 解逆协方差列方程，逐行验证每个方程，并认证正文的精确分数、有限步增量和严格有理区间。接触引理的一般证明在正文，有限枚举不替代临界估计。
-
-临界输入仍只取固定 backend **963928ab8445ebc76d2e48413411afc271d107d8** 及既定 field-interface；主仓给定 ref 无法访问的边界不变。没有采用另一会话的新 backend 推导。本次提交只包含本 unit 的两份新推导、一份验证脚本及本状态页；入口、input 与所有旧 unit 均未修改。
+临界输入仍固定于 backend **963928ab8445ebc76d2e48413411afc271d107d8** 及既定 field-interface。主仓给定 ref 无法访问的限制不变，未导入并行会话的新 backend 推导。本轮仅提交本 unit 的三份推导、两份验证程序及本状态页；入口、input 与所有旧 unit 均未修改。
