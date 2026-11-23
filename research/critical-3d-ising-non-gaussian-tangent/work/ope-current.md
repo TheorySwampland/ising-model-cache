@@ -390,3 +390,45 @@ Cauchy–Schwarz and the physical original-current comparison now yield on this 
 The pointwise physical comparison is applied only given the original four marks and then averaged; the auxiliary augmentation never changes the law of the native arm. Because the four source regions are disjoint and all crossed \(G\)'s are \(\asymp h_R\), a fixed positive outer envelope transfers this deficit to its variance-normalized Binder with fixed constants. If desired, place \(b,d\) by fixed dyadic offsets smaller than one tenth the separation of the selected cube centers and refine all four cube widths by a further fixed dyadic factor; this realizes a small positive near/far ratio sector, not convergence only at a vanishing ratio. The physical scale here remains comparable to the original record scale \(R\) by fixed constants. All marked comparisons can be taken in the actual complete-record free state by fixed-\(R\) free exhaustion: first take the fixed Gaussian law and its complete-record facts at that width, then restrict to the fixed endpoint sector and use finite-window switching bounds. No rate of exhaustion uniform in \(R\) is needed.
 
 Only the upper \(\mathcal B_s\lesssim\log R\) is used for (62); the Hardy lower in (61) diagnoses the precise size of the old \(\ell_s\), not a premise of the collision bound. Compared with NMT30 this puts the same logarithmic bound into an actual separated four-source fixed-ratio sector. It remains vanishing: it does not yield a non-Gaussian subsequence. No stopped-spin, Green forcing, or cross-readout comparison is used.
+
+## Testing a short-distance split of the localized native charge
+
+At bounded SQ height, let \(A=S\cap\Omega(b,d)\) in the sector of (62). The same broad-mark exclusion shows
+\[
+ P\bigl(S\subset Q_{Ms},\ |A|\ge cR^{3/2}/\log R\bigr)\ge c'
+\]
+for fixed \(c,c'>0\): condition on a good native record and use Markov on the removed fraction, whose mean is at most \(C\gamma^3\). Call this event \(E\) and let \(\nu_A\) be the uniform probability charge on \(A\). Here both source laws and broad \(b,d\) distributions are exactly as in (62). The one-region case of (3), with \(g\asymp h_R\), turns a bounded quantile of \(\nu_A^\mathsf T G\nu_A/h_R\) into its reciprocal scale for the physical collision. A quantile of order \((\log R)^2\) would remove one logarithm.
+
+For a deterministic split \(1\le L\le c_0R\), with \(c_0\) smaller than a quarter of the fixed \(a,c\) gap, the endpoint-sensitive two-visit estimate in (62), now used only on the original native arm for an upper bound, gives
+\[
+ E\!\sum_{\substack{v,v'\in A\\ |v-v'|_\infty\le L}}
+     G(v,v')
+ \ \le\ C R^3h_R\,\mathcal B_{\le L},\qquad
+ \mathcal B_{\le L}=\sum_{|q|_\infty\le L}G(q)^2 .
+\]
+Indeed one of the two endpoint legs in every product is \(O(h_R)\), canceling \(G(a,c)\) in the two-visit denominator, and the remaining source leg sums to \(O(R^3h_R)\). The other kernel factor is the explicit charge energy. On \(E\) this implies
+\[
+ E\!\left[1_E\frac{(\nu_A^\mathsf T G\nu_A)_{\le L}}{h_R}\right]
+ \le C(\log R)^2\mathcal B_{\le L},
+ \qquad
+ 1_E\frac{(\nu_A^\mathsf T G\nu_A)_{>L}}{h_R}
+ \le C(R/L)^{3/2}.
+ \tag{63}
+\]
+The latter bound is deterministic from the SQ past envelope and the probability charge. The two logs multiplying the short energy are from the squared lower mass in its denominator, not from differentiating any source normalization.
+
+To get an \(O((\log R)^2)\) guarantee from the stated far upper itself requires \(L\gtrsim R/(\log R)^{4/3}\). At such a cutoff the paid short upper still includes \(\mathcal B_{\le L}\asymp\log R\), by the critical Hardy lower and the SQ upper; bounding that factor uniformly would instead require bounded \(L\). Applying the same averaged two-visit bound to the complementary band rather than the deterministic far upper simply partitions the original squared kernel, whose full cost is logarithmic. The older [NMT27–28](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) gives a fractional moment of normalized short energy only after paying its \(K_s\asymp(\log R)^3\); it does not improve (63). Hence this short/far splitting of the uniform native charge, using the available estimates, does not remove any logarithm. This is not a lower bound on native energy: a genuinely better energy estimate on the good mass event or a nonuniform, provably better charge could still remove one.
+
+## Combined lower bound without a bounded-height hypothesis
+
+The sector transfer of (62), unlike its identification (61) of the exact mass scale, requires no bound on \(A_R=R^{3/2}h_R\). Keep \(M,\delta\) fixed as there. For \(s=\delta R\), \(\lambda_s\asymp R^3h_R\), and both the Gaussian bubble \(\mathcal B_s\) and the finite-window bubble needed for the second moment are at most \(C A_R^2\log(2+R)\). Indeed the SQ past envelope gives the shell sum \(CA_R^2/(1+k)\) up to the record margin, and the Gaussian tail past that margin is \(O(A_R^2)\) by monotonicity; for the finite-window bubble there is no tail. Combining the past envelope with the infrared bound would improve the displayed upper to \(CA_R^2[1+\log_+(R/A_R^2)]\), but is not needed here. The lower-tail probability in NMT5 is uniform at the deterministic scale \(\lambda_s/\mathcal B_s\), not only at bounded height. CT's containment probability is likewise uniform, and the close-endpoint estimate cancels \(h_R\) between its numerator and \(\lambda_s\). Thus the same subsequence pigeonhole and broad mark exclusions work whether or not \(A_R\) stays bounded.
+
+In (62) the first moment is consequently at least \(c/\log(2+R)\). The near-pair part of the second moment is at most \(C A_R^4\log(2+R)\), and its separated part at most \(CA_R^4\). This gives the sector mean lower \(c/[A_R^4\log(2+R)^3]\). On the **same** sector one can also use (60): take the cubes and near-mark offsets sufficiently small compared to the separation of the selected \(a,c\) centers, then center a shell at \(b\) at, for example, a radius between one quarter and two fifths of that separation. The \(ac\) path crosses it; the distances to \(b,d\) are \(\asymp R\) with fixed constants, and all needed displacements fit the SQ margin by the choice of \(\delta\). The lower from (60) is at least \(c A_R R^{-1/2}/\log(2+R)\), using \(A_R\lesssim R^{1/2}\) by infrared. The maximum of the two lower bounds is at least their weighted geometric mean with weights \(1/5\) and \(4/5\), respectively:
+\[
+ \boxed{\quad
+ \mathbb E_{\rm broad\ sector}P^{ac,bd}(a\leftrightarrow b)
+ \ \ge\ cR^{-2/5}[\log(2+R)]^{-7/5}
+ \quad}
+ \tag{64}
+\]
+on an unbounded subsequence of actual SQ records. Here the exponent \(1/5\) is assigned to the \(A_R^{-4}\) term and \(4/5\) to the \(A_R\) term, so \(A_R\) cancels. As in (62), the same crossed weights and fixed outer plateau allow this as a lower on a normalized fixed-shape fourth deficit. This is an unconditional finite-size baseline, not an order-one bound.
