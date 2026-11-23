@@ -343,3 +343,50 @@ Choose broad positive separated near and far source windows of fixed shapes: \(a
 The first displayed expression is bounded above by a fixed constant since \(Rh_R\lesssim1\). The second inequality follows by putting \(A=R^{3/2}h_R\gtrsim1\), because \(A/[1+\log_+(A^2)]\) has a positive infimum in that range. This proves a lower bound on an actual fixed-ratio crossed law without assuming the Coulomb branch or using two independently augmented arms. Positive broad averaging preserves (60) by pointwise uniformity and the crossed weights \(G(a,c)G(b,d)\asymp h_R^2\), but does not turn it into an order-one floor.
 
 There is a sharper distinction at bounded SQ height \(A=R^{3/2}h_R\asymp1\). The selected linear traversal then has \(\operatorname{Cap}^+_G\asymp R\): (59) gives the lower and the diagonal gives the upper \(\operatorname{Cap}^+_G(S)\le|S|\). To pay (3) even in this regime, a shell-supported optimized native charge must have at least \(c/h_R\asymp R^{3/2}\) eligible vertices. That count is already the order of the *augmented* one-visit mean in the shell, \(R^3h_R\asymp R^{3/2}\). Thus a small extra gain over linear length cannot suffice here: success would require recovering a nonvanishing share of the augmented mass scale **in the native law**, plus controlling its energy. On the other extreme \(h_R\asymp R^{-1}\), the same guaranteed charge gives \(1/\log R\), as in the Coulomb benchmark, rather than a fixed lower constant. Neither observation bounds the true native shell from above. The crossover bound is a finite-size baseline; the required native geometry remains open.
+
+## Low SQ height: transfer of the Gaussian native lower tail to a separated window
+
+Suppose along an SQ subsequence \(R^{3/2}h_R\asymp1\). The Gaussian lower-tail scale in [NMT1 and NMT5](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) is \(\ell_s=\lambda_s/\mathcal B_s\), **not** \(h_R^{-1}\). Fix a large constant \(M\) and then choose a fixed small \(s/R=\delta>0\), so \(Q_{Ms}\) and a surrounding margin lie well inside the SQ record. For this Gaussian width \(s\), one has
+\[
+ \lambda_s\asymp_\delta R^{3/2},\qquad
+ \mathcal B_s\asymp_\delta\log R,\qquad
+ \ell_s\asymp_\delta R^{3/2}/\log R.
+ \tag{61}
+\]
+For the upper bounds, sum the SQ \(3/2\) envelope inside the record (\(G^2\) contributes a logarithm); beyond the record use axial monotonicity and MMS to bound \(G\) by \(C h_R\), then sum Gaussian tails. The lower bound on \(\lambda_s\) follows from the SQ lower on \(Q_s\), and the lower bound on the actual \(\mathcal B_s\) is [SQ5](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md). The missing logarithm is intrinsic to the lower-tail scale furnished by NMT, not to the transfer below.
+
+Let the native \(a,c\) source law initially be the **full** NMT Gaussian mixture \(\pi_s(a,c)=w_s(a)w_s(c)G(a,c)/V_s\), followed by its original one-current odd source component \(S\). Choose the constants in this order: first \(M\) so that containment failure is below \(1/8\) by NMT4; then \(\delta\) to fit the SQ margins; then a small constant \(t_0\) so that \(P(|S|<t_0\ell_s)<1/8\) by NMT5. Both endpoints belong to \(S\). Finally the source coincidence and close-source restriction can discard at most \(1/8\) by taking a fixed \(\epsilon>0\) small enough: Gaussian convolution, \(V_s\asymp s^3\lambda_s\), and the SQ past envelope give
+\[
+ \pi_s(|a-c|_\infty\le\epsilon R)
+ \le C\lambda_s^{-1}\sum_{|v|_\infty\le\epsilon R}G(v)
+ \le C_\delta(\epsilon+R^{-1})^{3/2}.
+\]
+Thus containment, the native mass event, and source separation have positive joint probability independent of \(R\). No containment theorem for the conditioned source-sector law is needed.
+
+Partition the containing box into finitely many fixed rescaled small cubes of side less than \(\epsilon/20\). Pigeonhole the positive joint probability by the \(a,c\) cubes; one ordered pair works on a subsequence with a positive lower bound. Their separation is \(\asymp R\), and on that sector the Gaussian coefficients are bounded above and below by constants and \(G(a,c)\asymp h_R\). Hence the lower probability of the good event transfers to broad independent \(a,c\) distributions, for example the uniform law on the selected cubes, using pointwise upper domination of the restricted Gaussian pair probability by the uniform product. The cube partition can be refined by any further fixed factor to permit a chosen smaller positive OPE ratio. Choose independent broad marks \(b,d\) in two small cubes near the respective \(a,c\) cubes, disjoint from them and each other, so the two near-pair separations and the two crossed separations all lie in their assigned fixed positive ranges. All marks remain inside the available SQ margins.
+
+Use one original native \(S\) and, *conditional on the endpoints only*, the independent \(bd\) source-plus-vacuum component \(K\) of (3). In \(Q_{Ms}\) remove the balls of radius \(\gamma R\) around \(b,d\), calling the resulting region \(\Omega(b,d)\). For any fixed good native record, the chance over \(b,d\) that a given vertex is removed is at most \(C(\gamma+R^{-1})^3\), by the upper density \(CR^{-3}\) of these broad marks. Choose \(\gamma>0\) small enough that the expected remaining mass is at least \(|S|/2\). At each retained vertex the augmented one-visit probability \(G(b,v)G(v,d)/G(b,d)\) is at least \(c h_R\). For \(Z=|S\cap K\cap\Omega(b,d)|\), the good-event lower thus gives \(E Z\gtrsim h_R\ell_s\gtrsim1/\log R\).
+
+For the second moment use the **unconditioned** actual currents given the endpoints, never currents conditioned on the good event. The \(bd\) two-visit bound is \(C h_R G(v,v')\) on \(\Omega\). The native upper from augmentation is instead the endpoint-sensitive bound
+\[
+ \frac{C G(v,v')}{G(a,c)}
+       [G(a,v)G(c,v')+G(a,v')G(c,v)].
+\]
+Multiplying the bounds cancels \(h_R/G(a,c)\) up to a constant. If \(|v-v'|\le |a-c|/4\), at least one of \(G(a,v),G(c,v')\) is \(O(h_R)\) by the SQ margins, and similarly for the other product. Thus summing the close part gives
+\[
+ C h_R
+ \left(\sup_{a}\sum_{v\in Q_{Ms}}G(a,v)\right)
+ \left(\sup_{v}\sum_{v'\in Q_{Ms}}G(v,v')^2\right)
+ \lesssim R^3h_R^2\log R.
+\]
+For the remaining pairs, \(G(v,v')^2\le C h_R^2\), so summing the two source factors separately gives \(C R^6h_R^4\). Include repeated \(v=v'\) in the close bound with \(G(v,v)=1\): the one-visit identity is then precisely one of the two terms for each upper. These endpoint-sensitive estimates require no exclusion of neighborhoods of \(a,c\), which could remove more expected mass than NMT supplies. Since \(R^{3/2}h_R\asymp1\), they give \(E Z^2\lesssim\log R\).
+
+Cauchy–Schwarz and the physical original-current comparison now yield on this subsequence of bounded-height SQ scales
+\[
+ \boxed{\quad \mathbb E_{\rm broad\ sector}\,P^{ac,bd}(a\leftrightarrow b)
+       \ \gtrsim\ (\log R)^{-3} .\quad}
+ \tag{62}
+\]
+The pointwise physical comparison is applied only given the original four marks and then averaged; the auxiliary augmentation never changes the law of the native arm. Because the four source regions are disjoint and all crossed \(G\)'s are \(\asymp h_R\), a fixed positive outer envelope transfers this deficit to its variance-normalized Binder with fixed constants. If desired, place \(b,d\) by fixed dyadic offsets smaller than one tenth the separation of the selected cube centers and refine all four cube widths by a further fixed dyadic factor; this realizes a small positive near/far ratio sector, not convergence only at a vanishing ratio. The physical scale here remains comparable to the original record scale \(R\) by fixed constants. All marked comparisons can be taken in the actual complete-record free state by fixed-\(R\) free exhaustion: first take the fixed Gaussian law and its complete-record facts at that width, then restrict to the fixed endpoint sector and use finite-window switching bounds. No rate of exhaustion uniform in \(R\) is needed.
+
+Only the upper \(\mathcal B_s\lesssim\log R\) is used for (62); the Hardy lower in (61) diagnoses the precise size of the old \(\ell_s\), not a premise of the collision bound. Compared with NMT30 this puts the same logarithmic bound into an actual separated four-source fixed-ratio sector. It remains vanishing: it does not yield a non-Gaussian subsequence. No stopped-spin, Green forcing, or cross-readout comparison is used.
