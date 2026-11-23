@@ -15,7 +15,9 @@ Astra Pro 的停尺度与 Green 余项在独立 unit 持续推进。本 unit 不
 * [原生真空补偿](../work/native-vacuum-compensator.md)的[无限外域](../work/native-vacuum-exterior.md)：已用任意删边图上的局部热模量和有限 crossing 因子积，证明紧块带长茎的对数阶有效指数在真实无限自由外域中仍成立；低 SQ 高度子列上还推广到边界比例至多 \(c/\log R\) 的全部目标质量记录。它们在每个固定尺度有正概率，不表示其总概率非消失。
 * [同一固定源的温度比较](../work/native-source-attenuation.md)：不要求低 SQ 高度，令 \(A_R=R^{3/2}h_R\)、\(\mathscr L_R=1+\log_+(R/A_R^2)\)，每一对实际分离源均有 \(G_{\beta(u)}(a,c)/G_c(a,c)\le C[h_R\mathscr L_R/u+(h_R/u)^2]\)。在交接指定的 \(u=Lh_R\log R\) 可付固定衰减；质量下尾直接统一到各源对，但低高度时仍只到 \((h_R\log R)^{-1}\)，没有得到 \(h_R^{-1}\) 的目标质量。
 * [真实原生记录的边界尾](../work/native-boundary-tail.md)：对完整分量的全边界 \(b(S)\)，已证 \(P(S\subset W_R,N\ge n,b(S)\le N/\ell)\le CR^{3/2}/(n\ell^{3/2})\)，覆盖所有形状。低高度、同一 \(u=Lh_R\log R\) 下，局域小质量 \(N\le b_0/h_R\) 且 \(b(S)\le\varepsilon N/\log R\) 的整个类对有效指数正部均值的贡献至多 \(C(1+\log\log R)/\sqrt{\log R}=o(1)\)。因此这类逐记录反例已从有正概率条件事件的均值账本中排除；没有假设目标质量带存在。
-* **当前唯一补偿卡点**：[同源无限法](../work/native-compensated-law.md)已精确保留 \(e^{-X_u}=r_u\,dQ_{\beta(u)}/dQ_c\)，包括加权耗尽；剩余只需检验该文 **CL13** 的较大边界局域小记录正指数矩。已证 \(p_R\log(p_R/r_u)\le J_R+o(1)\)，尚无所需的 \(J_R\) 常数上界。条件相对熵代入 Jensen 会精确抵消同源比例，不能闭合此缺口。即使质量步骤闭合，现有能量估计仍留一重对数，未达到固定比例常数碰撞判据。
+* [有限树状空洞](../work/native-vacuum-cavity.md)：填入补集的森林分量完全不改变真空补偿。已构造带密集 dimer 空洞的实际 Hamiltonian 奇边记录，\(b(S)/|S|\to5/23\)，但有效指数仍为正的对数阶；它确实落入较大边界的小质量类。其稠密部分已由下一项的实际均值估计支付，不能据此声称平均补偿失败。
+* [稠密部分的完整补偿比较](../work/native-sparse-compensator.md)：在所有二倍半径 \((\log R)^2\le r\le cR\) 删除密度至少 \((\log R)^{-1/4}\) 的原顶点，期望删除量至多 \(CR^{3/2}(\log R)^{-11/4}\)。相对删域恒等式给 \(0\le C_u(S)-C_u(T)\le Cu\log(2/u)|S\setminus T|\)，故同一原律下完整有效指数可用 \(uM_T-C_u(T)\) 替代，\(L^1\) 误差为 \(O((\log R)^{-3/4})\)。这控制的是补偿指数，不是旧重盒剪枝尚缺的容量增益。
+* **当前唯一补偿卡点**：[同源无限法](../work/native-compensated-law.md)精确保留 \(e^{-X_u}=r_u\,dQ_{\beta(u)}/dQ_c\)；CL13 的剩余矩现已化到[稀疏保留集](../work/native-sparse-compensator.md)的 **SP13**。负指数部分由精确似然支付至 \(r_u/e\)，所缺是该实际保留集的有符号热损失下界。尚无所需的常数上界；条件相对熵代入 Jensen 仍会抵消同源比例。即使质量步骤闭合，现有能量估计仍留一重对数，未达到固定比例常数碰撞判据。
 
 ## OPE 与跨尺度推进
 
