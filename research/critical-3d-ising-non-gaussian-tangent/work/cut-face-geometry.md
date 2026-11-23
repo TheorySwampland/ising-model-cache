@@ -42,3 +42,20 @@ C^k k^7(\log(2+R))^{k-1}(\chi_R/R^3)^2.
 E\!\left[\frac{Q_F}{W^2};W>0\right]\asymp u_{\mathrm f}^{-2} .
 \]
 下界把 \(Q_F\ge cV_R\) 与 \(W\le L EW\) 以 Markov 相交，取固定大 \(L\)。上界把 \(W<EW/2\) 用自由态低尾界控制为 \(e^{-u_{\mathrm f}^2/8}\)，其余用 \(EQ_F\le V_R\)；好尺度已有 \(u_{\mathrm f}\gtrsim1\)。因此真实面片输入确实支付了一个局域化的穿越根配对量，却不能把随 \(u_{\mathrm f}\) 发散而衰减的成功概率擅自换成常数。尚未支付的是限制全部穿越质量、或使许多有质量的根在同一簇合并的三维信息。
+
+## 根对偏置下一个完整簇的质量
+
+先在 \(I_R\times F_R\) 均匀取根对，再条件其在原始 FK 中相连。所得簇质量分布（期望记 \(E_*\)）按 \(a_Cb_C\) 加权，即 \(E_* f(a,b)=E\sum_C a_Cb_C f(a_C,b_C)/ET\)。这是按截面连接点对而非按实际穿越根均匀取样。记 \(s_I=\sqrt{V_R},\ s_F=\sqrt{R\chi_R}\)，则 \(ET\asymp s_I s_F\)。再在记录好尺度内保留 \(a(\lfloor R/4\rfloor)\lesssim p_R\) 的正下密度子集，其中 \(a(r)\) 是原始中心自由单臂。[固定倍数比值的望远镜论证](local-sprinkling.md#单个均衡平面割上的独立补边为何不够)只需母集有正下密度，可直接用于这里的记录尺度。
+
+对第一种截断，将 \(a_C<c s_I/u_{\mathrm f}\) 的项从 \(T\) 去掉，其期望至多 \((c s_I/u_{\mathrm f})E\sum_{C:a_C>0} b_C\)；后一因子至多 \(|F_R|a(\lfloor R/4\rfloor)\lesssim u_{\mathrm f}s_F\)，因为连接 \(I_R\) 要有宏观单臂。对 \(b_C<c s_F/u_{\mathrm f}\) 同理，用 \(\sum_{C:b_C>0}a_C\le W\)。两种截断总共只损失 \(O(c)ET\)。另一方面，奇数个内点和一个面点若全在同一簇，便会对相应偶自旋矩作正贡献；Wick 中唯一面点必须配一个内点，所以
+\[
+ E_*a^{2k}\le (2k+1)!!\operatorname{Var}(S_{I_R})^k,\qquad
+ E_*b^{2k}\le (2k+1)!!\operatorname{Var}(S_{F_R})^k \quad(k\ge1).
+\]
+故在根对偏置下，以固定正概率，所选**一个**簇的两端质量分别落在 \([c s_I/u_{\mathrm f},C s_I]\)、\([c s_F/u_{\mathrm f},C s_F]\)。两边只取协方差的总量，并没有给端点质量矩一个常数归一化下界。
+
+一个具体缺口是 \(T\) 本身的相对方差。在有限自由图，把 \(E\sum_{C\ne D}a_Cb_Ca_Db_D\) 的前一因子展开为一个已连通根对，再揭示该完整簇。剩余子图严格是自由 FK；它在余下顶点的配对总质量被原图的 \(T\) 随机支配。于是不同簇项至多 \((ET)^2\)，从而
+\[
+ \operatorname{Var}(T)\le E\sum_C a_C^2b_C^2=ET\ E_*[ab].
+\]
+固定尺度可自由耗尽（有限标记的簇等价收敛）。若能在同批尺度证明 \(\operatorname{Var}(T)\gtrsim(ET)^2\)，就有 \(E_*[ab]\gtrsim s_I s_F\)；上述四次矩和 Cauchy–Schwarz 给 \(E_*[(ab)^2]\lesssim s_I^2s_F^2\)。再用 Paley–Zygmund 和边际上尾，即能把一个簇的两端下界同时提高到 \(c s_I,c s_F\)。目前没有这个方差下界：好的均值和 Wick 二阶**上**界不能证明它，独立层模型中配对总质量反而相对集中。即使得到一个涨落量级的簇，它在 \(u_{\mathrm f}\) 大时也未必含固定比例的 \(W\)；也不能不控制簇方差的抵消而直接推出 Binder 下界。
