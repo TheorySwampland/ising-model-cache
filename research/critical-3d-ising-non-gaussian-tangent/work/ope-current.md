@@ -130,3 +130,48 @@ The direct existing two-visit argument does not supply (5). On comparable macros
  \lesssim s^3 g_s\chi_u,\qquad \chi_u=\sum_{|z|_\infty\le u}G(z).
 \]
 For a two-sided power with \(1\le p<3/2\), the upper bound at coarse \(u\asymp s\) is of order \(s^{6-2p}\), already larger than \(s^{2p}\), the squared mass from the scale of the only unconditional NMT lower-tail input even if it were localized to this shell and transferred to these endpoints. This checks the concrete failure of dividing the known close-pair upper budget by the known lower mass, not the law of the actual optimized charge. [Earlier stopped-band estimates](native-energy.md) constrain full containment in a prelisted family, or require a partly cooled Green-function estimate to constrain missed mass. Neither gives (5). In the Coulomb case, the previously documented filled tube of polynomial submacroscopic width can escape the paid narrow corridor while retaining only order \(s/\log s\) capacity; one transverse branch or more confinement exclusions therefore cannot substitute for a multi-radius bound on the weighted pair counts. No fixed-ratio shell capacity was obtained by either attempt.
+
+## Same-color even completion does not repair a thin native arm
+
+A local enlargement was tested after the [remote anchor](ope-heat.md) reduced the second current to one IIC. In the *first* finite-source current, reveal its complete odd graph. The positive counts on all parity-even edges are independent conditional on this graph, with parameter \(p_0=1-\operatorname{sech}\beta_c\). They can be embedded in independent Bernoulli edges of parameter \(p_0\) on the whole lattice, using arbitrary auxiliary independent indicators on odd edges, which are already occupied. Keep the actual native odd component \(S\), and add just the independent open components of this field meeting \(S\); call the result \(W(S)\). This is an occupied subconfiguration of the same original current, not its full occupied source component: it deliberately does not use additional odd edges of the other parity components. Since \(\beta_c<1/3\), \(5p_0<1\).
+
+Under fixed two-sided \(G(z)\asymp(1+|z|_\infty)^{-p}\), conditional on a nonempty \(S\),
+\[
+ E\!\left[\operatorname{Cap}_G^+(W(S))\mid S\right]
+ \lesssim \operatorname{Cap}_G^+(S)
+       \left[1+\log\!\frac{|S|}{\operatorname{Cap}_G^+(S)}\right]^p .
+ \tag{6}
+\]
+For its local version on a deterministic finite set \(A\), before optimization, one has for \(h\ge1\)
+\[
+ E[\operatorname{Cap}_G^+(W(S)\cap A)\mid S]
+ \lesssim (1+h)^p\operatorname{Cap}_G^+(S\cap A^{+h})
+          +C |A|e^{-ch}.
+ \tag{7}
+\]
+Here \(A^{+h}\) is the sup-norm \(h\)-neighborhood. To prove this, a positive unit charge on the distance-\(h\) neighborhood of any set \(T\) can be pushed to nearest sites in \(T\). The old energy is at least \(c(1+h)^{-p}\) times the pushed energy by the two-sided kernel comparison and the triangle inequality. Thus the neighborhood costs at most \(C(1+h)^p\operatorname{Cap}_G^+(T)\) in capacity. A point of \(W(S)\cap A\) farther than \(h\) from \(S\cap A^{+h}\) can only be supplied by a self-avoiding Bernoulli path of length at least \(h\) starting at that point. Its probability is at most \(C(5p_0)^h\). Capacity is subadditive for this nonnegative kernel: split a normalized charge between the two sets, drop cross terms, and minimize the sum of the resulting two squared mass fractions divided by the separate capacities. Also \(\operatorname{Cap}_G^+(D)\le |D|\) by the diagonal \(G(0)=1\). This proves (7). In the global calculation, the same path count from vertices of \(S\) bounds the conditional expected number of added points outside its \(h\)-neighborhood by \(C|S|e^{-ch}\). Optimizing between this term and the near capacity proves (6).
+
+For a path of \(O(R)\) vertices with Coulomb capacity of order \(R/\log R\), (6) gives only \(O(R\log\log R/\log R)\) after the even enlargement. More generally if \(S\) is contained in a polynomial-submacroscopic tube of radius \(R^\alpha\), \(0<\alpha<1\), about a path of length \(O(R)\), then at \(h=C\log R\) the sharper deterministic capacity bound for the widened tube gives the same \(O(R/\log R)\) order, with a negligible expected capacity contribution from outside. This uses the old [Coulomb tube estimate](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md) on the resulting tube of radius \(R^\alpha+h\), not just the uniform projection bound. These are conditional restrictions on this particular enlargement, not evidence that typical native paths lie in such tubes. Even completion alone therefore cannot convert an effectively one-dimensional backbone into the fixed-ratio Coulomb shell charge needed at the remote anchor. A genuinely new conditional-branch gain must use the distribution of the other odd components or new angular spread of \(S\) itself. The geometric rate for either remains unpaid.
+
+The next actual alternating layer makes the limitation explicit. After revealing the full native odd record, the other odd components have the sourceless parity law on the deleted graph \(D=\mathbb Z^3\setminus S\) with its original normalizer, as in [native exterior-loop attachment](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-spreading-response.md). The artificial-use Bernoulli indicators above are independent of this law, conditional on the record. Let \(W_1\) additionally include every actual odd component \(C_u^{\rm odd}\) in \(D\) whose root \(u\) is in \(W(S)\). On a finite free graph, label switching for a pair of independent vacuum currents gives
+\[
+ P_D^{\rm odd}(u\leftrightarrow v)
+ \ \le\ P_D^{\varnothing,\varnothing}(u\leftrightarrow v
+          \text{ in the positive union})=G_D(u,v)^2 .
+\]
+The first inequality only adds a second vacuum for an upper bound. Thus with \(\psi(z)=C e^{-c|z|_\infty}\) an upper bound on Bernoulli connectivity,
+\[
+ P(v\in W_1\setminus W(S)\mid S)
+ \le \sum_{u\in D}P(u\in W(S)\mid S)\,G_D(u,v)^2
+ \le \sum_{s\in S}\sum_u\psi(u-s)G(u-v)^2.
+ \tag{8}
+\]
+For fixed \(S\), conditional independence for the first sum is valid precisely because the selection \(W(S)\) has not revealed any other odd component. These upper bounds can be proved on finite boxes and passed for fixed native records and observation windows by exhaustion, then a nonnegative countable sum. On the Coulomb branch the last convolution is bounded by \(C\sum_{s\in S}(1+|s-v|_\infty)^{-2}\), not an exponentially decaying kernel. Its available per-seed bound summed over a ball of radius \(R\) is of order \(R\). So this actual first layer no longer has the perturbative tail of (7), and the inherited squared-kernel bound provides neither a contraction for repeating the exploration nor a positive capacity gain. No replacement of \(S\) by \(W(S)\) or \(W_1\) in (3) is justified by (6)–(8); to use the enlargement in a positive lower bound would also require a comparison valid for that changed geometry. Earlier augmentation-relay estimates compare whole meeting laws on specified serial or forest graphs; they do not give these conditional geometric estimates.
+
+## A volume-filling Hausdorff limit does not control capacity
+
+In the Coulomb case, let \(R\) be integer and choose integer \(m_R\to\infty\) with \(m_R^2=o(\log R)\). In the cube \([0,R]^3\), take the connected nearest-neighbor mesh \(T_R\) made up of the axis-parallel line segments whose two fixed coordinates belong to \(\{\lfloor jR/m_R\rfloor:0\le j\le m_R\}\), each extending across the entire cube. Every point of the cube is within \(O(R/m_R+1)\) of the mesh, so \(R^{-1}T_R\) converges in Hausdorff distance to \([0,1]^3\). There are at most \(3(m_R+1)^2\) line segments. The old Coulomb line-capacity upper bound \(CR/\log R\), and capacity subadditivity established above, give
+\[
+ \operatorname{Cap}_G^+(T_R)\le C(m_R+1)^2\,R/\log R=o(R).
+\]
+The same upper bound holds for any shell-restricted subset. Thus even a macroscopic set limit filling a whole cube cannot by itself pay the shell capacity in (3): subscale concentration of trial charges still matters. This is a deterministic geometry guard, not a statement that these meshes are admissible two-source parity records or typical native geometries.
