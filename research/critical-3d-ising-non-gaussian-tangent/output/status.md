@@ -12,6 +12,8 @@ Astra Pro 的停尺度与 Green 余项在独立 unit 持续推进。本 unit 不
 * 偶通道优先：[已知精确符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)，目标是[同一读出的定量谱定位](../work/coulomb-deficit-audit.md#5-a-direct-scale-test-for-the-same-far-readout)。[环带传递](../work/annular-cut-response.md)在弱耦合或两个接点时有精确乘法形式；逐边恢复时可分出有负号的真正合并项，另有带源奇偶扇区的权重重分配。后者还未能在 \(r\) 和 \(2r\) 之间比较。
 * 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。两大簇的带权尾仍未控。[第二次切换](../work/odd-component-multihit.md#the-marked-overlap-retains-a-four-point-subtraction)把独立记录的带标记重叠压到原始四点缺陷；[固定形状几何平均](../work/odd-component-multihit.md#averaging-the-four-point-subtraction-at-fixed-shape)在正 Coulomb 分支上给固定守卫盒内 \(O_\rho(R^{-1}(B_R^{2/3}+R^{-2}))\)，仍差所需 \(R^{-2}\) 的量级，也不代替真实联合律。[交换揭示顺序](../work/odd-component-multihit.md#staggered-chronology-leaves-a-symmetric-cut-term)不能消掉真实的对称删域项；逐截面固定电流后再强制两簇不同，会破坏条件反射正性。长臂、环面和热谱副线暂停。
 
+* [原生真空补偿](../work/native-vacuum-compensator.md)：逐记录无损抵消失败，有限自由盒内的紧块带长茎仍需付整重对数；但实际分离源律下，这类稠密块在固定护栏内的概率至多 \(O(R^{-3/4})\)。典型记录的补偿及真实无限外域仍未付清。
+
 ## OPE 与跨尺度推进
 
 检验尺度：先固定一个小但正的近远距离比 \(r/R\)，再让 \(R\to\infty\)。目标是扣除同对 Wick 项后，在有正源权重的构形上仍不能饱和两项交叉 Wick 收缩。
