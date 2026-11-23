@@ -127,3 +127,65 @@ For example, on \(A_c>0\) choose \(r=\lceil K n\rceil\) with large fixed \(K\), 
 No available estimate pays this gate. In fact it is not deterministic in the actual two-color event. Prescribe two straight open axial paths at transverse positions \(0\) and \(r e_\perp\), of opposite \(\eta\)-colors, with all their other incident \(\omega\)-edges closed. This finite admissible record has positive probability, by the same original finite-energy weight, and on it \(\mathcal E\) holds while the two complete through clusters stay distance \(r\) apart. A local overlap sign change forced along the segment between the sources can belong to unrelated clusters. This record is not a bound on the probability of such separation, but prevents replacing the simultaneous proximity gate by a path-color wall identity. Equation (6) lowers the price of the local completion **conditional on the two through clusters**, not the probability of that geometric input.
 
 A separate deterministic-path shortcut also fails in conditional proofs: although \(\sigma_a\sigma_b\) is a product of neighboring bond variables along a path, those variables cannot be assumed associated after external pins. In the actual cubic Gibbs state choose a plaquette and pin its exterior neighbors so that each of its four net boundary fields is zero (two plus and two minus pins per vertex, with these exterior neighbors distinct). This finite-energy fiber is the free four-cycle at \(\beta_c\). For bond signs \(b_1,\ldots,b_4\), its law on \(\prod b_i=1\) has weights proportional to \(\exp(\beta_c\sum b_i)\) with normalizer \(Z=e^{4\beta_c}+e^{-4\beta_c}+6\). The increasing tests \(\mathbf1_{\{b_1=b_2=1\}}\) and \(\mathbf1_{\{b_3=1\ \mathrm{or}\ b_4=1\}}\) have covariance \(-4/Z^2\), by summing the eight sign configurations. Thus a conditional Lipschitz covariance comparison relying on bond-variable association is not a substitute for the through-cluster gate. This does not rule out an unconditioned inequality from an additional property of the full critical model.
+
+## 7. A smaller deterministic terminal scale from an averaged near pair
+
+On the hypothetical positive Coulomb branch there is an actual alternative to proving proximity for the long transverse point pair in §6. Use an averaged short *near* pair and one broad far probe as a low-energy witness. The two color transfer can then be carried out at a smaller deterministic pad width. This gives an improved stretched lower bound, in terms of the original outer fourth deficit. It does not give polynomial avoidance or the §6 proximity probability for the original point pair.
+
+Fix nonzero nonnegative smooth compact profiles \(h,\varphi\) in a strictly positive normal half-space, with bounded rescaled depths and supports. At physical scale \(n\), let \(p_n(x)\) denote the normalized sampled center weight from \(h(x/n)\), so \(\sum p_n=1\), \(p_n\le Cn^{-3}\). Let \(a_r\) be a nonnegative translated cubic average at scale \(r\), supported in a box of radius \(Cr\) with unit mass and \(a_r\le Cr^{-3}\). Let \(M_{\varphi,n}\) be the positive far magnetic source with unit mass formed from the sampled \(\varphi(\cdot/n)\). Define the actual centered even variables in the same site-OS space:
+\[
+ L_{r,x}=\sum_y a_r(y-x)\sigma_y,\qquad
+ E_{n,r}=\sum_x p_n(x)(L_{r,x}^2-\mu L_{r,x}^2),
+ \quad V_n=M_{\varphi,n}^2-\mu M_{\varphi,n}^2 .
+\]
+For \(r=o(n)\), all supports before reflection are strictly positive. Reflection of the near probe and positive translation of the far probe by lag \(n\) give pair supports at crossed distances \(\asymp n\); the same fixed geometry also covers the relevant half-lag and double-lag supports. Choose one fixed smooth nonnegative outer \(g\) with a positive plateau on a neighborhood of all those rescaled supports (and their reflections), and use its original raw fourth normalization
+\[
+ d_n=\frac{-\kappa_4\left(\sum_x g(x/n)\sigma_x\right)}{n^{10}}.
+\]
+The [classical field theorem and quantitative fusion response](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#original-observable-and-one-fixed-deficit) give \(d_n\to0\) for every such fixed profile at the actual critical state. This uses classical normalization, not an assumed nonzero anomalous scaling law.
+
+The decisive coefficient comparison applies **before** any estimates on signs or phases: a near quadratic coefficient satisfies
+\[
+ \sum_x p_n(x)a_r(y-x)a_r(z-x)
+ \le \|p_n\|_\infty\|a_r\|_\infty
+       \sum_x a_r(y-x)
+ \le C n^{-3}r^{-3}.
+\]
+The broad far quadratic coefficient is \(O(n^{-6})\). Relative to the original positive unit-order outer weights \(n^{-3}g(\cdot/n)\) in each slot, the *one* near quadratic costs \(C(n/r)^3\); the far quadratic costs only a constant. \(-U_4\) is entrywise nonnegative, including repeated labels. Therefore the total crossed fourth deficit of the physical mixed response is at most \(C(n/r)^3 d_n n^{-2}\), with the factor \(n^{-2}\) coming from \(n^{-12}(-\kappa_4)=d_n n^{-2}\). On \(A_c>0\) the crossed Wick sum in this same response is at least \(c n^{-2}\) by the uniformly positive Coulomb covariance at separated distances of order \(n\). Taking
+\[
+ r=\left\lceil K n\, d_n^{1/3}+\log n\right\rceil
+\]
+with a sufficiently large fixed \(K\) (allowed to depend on the actual branch amplitude and profiles) makes the deficit at most half that Wick lower. Since \(d_n\to0\), these pads have width \(o(n)\) and the required positive-half support placement holds for all large \(n\). Hence
+\[
+ \langle E_{n,r},\mathcal T^n V_n\rangle_\theta\ge c n^{-2}.
+\tag{7}
+\]
+
+Let \(s>0\) be small and choose \(n\) to be an integer of order \(A/s\), with \(A\) a sufficiently large fixed constant. At times \(\lfloor n/2\rfloor\) and \(2n\), the two separate self-moments of \(E_{n,r}\) and \(V_n\) are bounded above by \(Cn^{-2}\) by Lebowitz: the complete reflected supports are at normal separation at least a fixed positive multiple of \(n\), and all quadratic coefficient masses are at most one. In the mixed moment (7), the part with normal energy \(\lambda>s/2\) is bounded in absolute value by \(C e^{-ns/4}n^{-2}\), splitting the transfer into two outer quarters and one middle half and using spectral Cauchy–Schwarz (rounding costs only a fixed factor). For large \(A\) this is less than half the lower in (7). The low-energy part is at most \(\|\mathbf1_{\{\lambda\le s/2\}}E_{n,r}\|_\theta\|\mathcal T^n V_n\|_\theta\), with \(\|\mathcal T^n V_n\|_\theta\le C/n\). Thus the actual moving even vector satisfies
+\[
+ \mu_{E_{n,r}}([0,s/2])\ge c n^{-2}.
+\tag{8}
+\]
+This step does not infer a lower for a projector from the unsigned thermal tail, nor require a separate Wick-square limit for a single thin block.
+
+To transfer (8) to the fixed bond, compare \(\langle E_{n,r},\mathcal T^N E_{n,r}\rangle_\theta\) termwise at a later lag \(N\) using the actual two-color thin-region repair (2). Each pair in the sum is now in a deterministic pad of diameter \(O(r)\) about its own center, not the full outer support of the averaged vector. The coefficient masses still sum to one in each quadratic. The original near center is reflected and the other positively shifted: after choosing longitudinal bonds at both centers, their normal displacement is at least \(N\), and the tangential displacement is eliminated by the same commuting-translation Cauchy–Schwarz as in §6. This gives a bound \(Ce^{Cr} H_{\rm b}(N)\) for the full tested self-moment when \(N\) is large. The local surgery uses the actual opposite-color through event, with both terminal marks in their own deterministic small patches; no independence of overlap colors or movable-port selection is being assumed. For any fixed \(s,n,r,N\), first use finite free covariance comparisons and exhaust before the transfer and spatial limits.
+
+Use (8) to lower the same self-moment by \(c n^{-2}e^{-Ns/2}\). The high part of the bond moment \(H_{\rm b}(N)\) above \(s\) is at most \(M e^{-(N-1)s}\), so the second-time cutoff of §3 with \(N\asymp s^{-1}(r+\log n)\) and sufficiently large constant gives
+\[
+ \boxed{\quad
+ \mu_{\rm b}([0,s])
+ \ge \exp\left[-C\left(n d_n^{1/3}+\log n\right)\right],
+ \qquad n\asymp A/s,\quad A_c>0 .
+ \quad}
+\tag{9}
+\]
+This is an \(\exp[-o(1/s)]\) lower with the true original \(d_n\), versus \(\exp[-C/s]\) in (4). Constants are fixed for the chosen geometry and branch. There is still a cost exponential in the **smaller** terminal width \(r\).
+
+For completeness, the outer repeated-near-label contribution yields \(d_n\gtrsim n^{-3}\) on this branch, sharper here than the all-four-label contact \(n^{-7}\). For the unnormalized outer source \(M_g=\sum g(x/n)\sigma_x\), its two far-slot fourth Gram has diagonal \(2(\mu M_g\sigma_x)^2\); all its entries are nonnegative. Summing the diagonal against \(g(x/n)^2\) on any plateau gives \(\gtrsim n^3(n^2)^2=n^7\) because the separated Coulomb lower yields \(\mu M_g\sigma_x\gtrsim n^2\). The normalization is \(n^{10}\). Write \(D_N=\sup_{m\in\mathbb N,\ m\ge N}d_m\), so \(D_N\to0\). At remote separation \(T\), choose \(n\) of order \(\sqrt T\,D_{\lceil\sqrt T\rceil}^{-1/6}\), rounded up so that \(n\ge\lceil\sqrt T\rceil\), and take \(s=A/n\). The Laplace lower \(e^{-sT}\mu_{\rm b}([0,s])\) and (9) then give for the actual canonical bond, and via §5 for the actual single-vacuum bulk odd connection,
+\[
+ H_{\rm b}(T),\quad P^{\rm odd}(0\leftrightarrow Te_0)
+ \ \ge\ \exp[-C\sqrt T\,D_{\lceil\sqrt T\rceil}^{1/6}]
+       =\exp[-o(\sqrt T)]\quad(A_c>0).
+\tag{10}
+\]
+The logarithms in (9) are absorbed here: the repeated-label bound gives \(D_{\lceil\sqrt T\rceil}\gtrsim T^{-3/2}\), which also ensures \(n=O(T^{3/4})\) and \(\sqrt T D_{\lceil\sqrt T\rceil}^{1/6}\gtrsim T^{1/4}\). This improves only the conditional bulk stretched rate, not the unconditional bound in §5. No fixed-ratio OPE floor, polynomial thermal lower or confined odd connection is inferred.
