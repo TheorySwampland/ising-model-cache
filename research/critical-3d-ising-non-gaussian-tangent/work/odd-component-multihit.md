@@ -189,3 +189,32 @@ with a small constant and integer rounding. It tends to infinity, respects \(h\l
       \min\{1,\ u^2\sup_{u\le|z-w|<2u}\Lambda_D(R;z,w,h)\}.
 \]
 A relative \(O(1/[R(1+u)])\) upper in (45), or an energy-summed substitute, would pay the fixed-ratio charge. The available \(\alpha_D(z,h)/R\) upper, even with a qualitative vanishing tail, is not enough: the earlier \(G(z,w)^2\) term can remain the better estimate for logarithmically many separations. No arm-rate project is needed to state this missing marked estimate, and neither the conditional mass nor the one-component hit normalization has been paid.
+
+## Subcritical cutoff in the same marked normalization
+
+Write \(G_{D,\beta}\) and \(p_{1,D,\beta}(w)=G_{D,\beta}(x,w)G_{D,\beta}(y,w)/G_{D,\beta}(x,y)\), with all correlations in their actual graph. For \(D'=D\setminus C_z\), let \(\nu_{D',\beta,w}\) be the law on \(C_w\) with density proportional to \(\mathbf1_{M_w}\widetilde D_w\) relative to the deleted double vacuum. Its normalizer is \(p_{1,D',\beta}(w)-p_{0,D',\beta}(w)\). Vanishing deleted denominators or normalizers give zero contribution before taking ratios. With positive original \(p_{1,D,\beta}(w)\), exact cancellation gives
+\[
+\begin{split}
+\frac{\Lambda_{D,\beta}}{p_{1,D,\beta}(w)}
+  &=E_{00,D,\beta}\!\left[
+      \mathbf1_{\{M_z,w\notin C_z,\operatorname{rad}_z C_z>h\}}
+      \frac{G_{D',\beta}(x,w)G_{D',\beta}(y,w)}
+           {G_{D,\beta}(x,w)G_{D,\beta}(y,w)}
+      \left(1-\frac{p_{0,D',\beta}(w)}{p_{1,D',\beta}(w)}\right)
+      \nu_{D',\beta,w}(\operatorname{rad}_w C_w>h)
+     \right].
+\end{split}
+\tag{46}
+\]
+The deleted source-to-observer legs and tilt both matter; the \(\nu\) tail is not an ordinary vacuum tail. Dropping the three factors in \([0,1]\) and applying two-vacuum switching on the first crossed cubic shell gives
+\[
+ \frac{\Lambda_{D,\beta}}{p_{1,D,\beta}(w)}
+ \le A_\beta(h):=\min\left\{1,\sum_{|a-z|_\infty=h+1} G_{\infty,\beta}(z,a)^2\right\}
+ \le \min\left\{1,C C_\beta^2 (1+h)^2 e^{-2m_\beta(h+1)}\right\}.
+\tag{47}
+\]
+Here \(G_{\infty,\beta}(z,a)\le C_\beta e^{-m_\beta|a-z|_\infty}\) is any subcritical exponential bound, with inverse length \(m_\beta>0\); no uniform prefactor as \(\beta\uparrow\beta_c\) is used. Also \(\Lambda_{D,\beta}\le A_\beta(h)^2\): bound both densities by one and apply the shell bound in the actual deleted graph inside the first record. On a fixed-ratio shell with \(h=\lfloor cu\rfloor\asymp R\), (47) cuts off the term beyond the correlation length **relative to a visit**. The bound in the original conditioned single-component kernel is instead \(\varepsilon_\beta^{-1}\min\{p_{1,D,\beta}(w)A_\beta(h),A_\beta(h)^2\}\), with \(\varepsilon_\beta=q_\beta/G_{D,\beta}(x,y)^2\). There is no implied uniform lower bound on \(\varepsilon_\beta\).
+
+One can remove the polynomial shell prefactor by using the actual axial inverse length \(m_\beta=-\lim_{n\to\infty}n^{-1}\log G_{\infty,\beta}(ne_1)\). In the positive normal spin transfer measure this is the bottom of the spectral support. Therefore \(G_{\infty,\beta}(ne_1)\le e^{-m_\beta(n-\lfloor n/2\rfloor)}G_{\infty,\beta}(\lfloor n/2\rfloor e_1)\). Monotonicity in \(\beta\) and the critical pointwise infrared bound bound the last factor by \(C/(1+n)\), and the Messager–Miracle-Solé inequality extends the estimate to sites at sup-norm distance \(n\). Squaring and summing over the shell gives \(A_\beta(h)\le \min\{1,C e^{-m_\beta h}\}\) with \(C\) independent of \(\beta\le\beta_c\). This cutoff is still relative to \(p_1\), not to the actual hit probability \(q_\beta\).
+
+At exact criticality on the Coulomb branch the shell sum is only \(O(1)\): the \(h^2\) shell count cancels the squared \(h^{-1}\) kernel. For the mesoscopic contribution in (43)–(45), use the smaller \(h\) optimized there, not a fixed fraction of \(u\). The missing critical counterpart is \(O((1+u)^{-1})\) on the expectation in (46), or its energy-summed version, since \(p_{1,D,\beta_c}(w)\asymp R^{-1}\) on that branch. This requires the joint large-radius cost after source-route attenuation and the one-mark miss tilt, in the genuine critical deleted law. The subcritical bound gives no such power at \(m_{\beta_c}=0\).

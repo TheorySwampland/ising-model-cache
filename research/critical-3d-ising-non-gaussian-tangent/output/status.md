@@ -6,6 +6,7 @@
 
 固定远端读出，在同一原模型中比较近对尺度 \(r\) 与 \(2r\)。需在 \(r/R\) 固定为小正数的无界尺度集上，让扣掉恒等项后的归一化响应严格低于交叉 Wick 值，或建立能推出该缺口的统一跨尺度收缩。检验结果以固定原模型的方差归一化为准，不预设正 Coulomb 振幅。
 
+* [温度边界](../work/critical-ope-cutoff.md)：同一远源与两种近对尺度的物理 Wick 权重，亚临界在 \(R\gtrsim\xi_\beta\) 后按 \(R/\xi_\beta\) 指数截断；临界实际 SQ 尺度上权重有正下界。这里截断的是物理权重，不是点态比值；临界严格收缩仍未证。电流的双大删域项也有相对于原访问率 \(p_1\) 的亚临界截断，不能交换成单奇边的条件分母。
 * 偶通道优先：[已知精确符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)，下一步是[同一读出的定量谱定位](../work/coulomb-deficit-audit.md#5-a-direct-scale-test-for-the-same-far-readout)。严格分离构形的有限格点延拓只在有助于这个尺度比较时继续。
 * 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。在正 Coulomb 分支，两个都小或只有一个大的情形已能付近点对能量；剩下两个都大的带删域损失尾。长臂速率、环面转移和热谱副线暂停。
 
