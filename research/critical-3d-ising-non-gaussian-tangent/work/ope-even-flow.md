@@ -240,3 +240,64 @@ A probe originally supported on a radius-\(s\) ball uses at most
  O\!\left((1+s/b)(1+s/\ell)^2\right)
 \]
 actual tile averages, because harmonic transport moves only across a cell and subsequent coefficient averaging only inside its tile. For all probes in a compact \(O(R)\) observation window the common record has this count with \(s=R\). With \(r=\rho R\), \(b=\ell=\lfloor\epsilon R\rfloor\) in the Coulomb case, this is \(O(\epsilon^{-3})\) real summaries independent of \(R\), and the normalized error is \(O(\epsilon/\rho^{3/2})\). Each summary still averages \(O((\epsilon R)^2)\) original, correlated spins; the summaries' complete joint law may depend on \(R\) and is not a fixed-alphabet or independent-cell RG law. On the unconditional SQ sequence, for a fixed positive ratio and target accuracy \(\epsilon\), one may instead take \(b=\ell\) of order a sufficiently small constant times \(\epsilon r^{3/2}\sqrt{h_R}\) and no larger than \(r\); the resulting number of real summaries is \(O_\rho(\epsilon^{-3}(Rh_R)^{-3/2})\), allowing \(O_\rho(\epsilon^{-3}R^{3/4})\) by SQ's lower envelope. A bounded number at this accuracy is not paid unconditionally when \(Rh_R\to0\). This is a finite family of scale-sensitive measurements on one actual surface record, not attenuation or a proof of an interacting fixed point.
+
+## 8. A signed sibling comparison and where its scale energy escapes
+
+Here the far readout is **one fixed nonnegative magnetic source \(M_R\), used twice**. This applies, for example, to an actual far face-block average or a smooth bulk probe. It is not asserted for two distinct far sources with a summed crossed normalization: for that case the two crossed gains of a near block need not be proportional, so the unit-response normalization below no longer makes both mixed Wick terms identical.
+
+For a nonnegative near source \(X\), let \(F_X=\mu(XM_R)>0\), and let \(U_X=X/F_X\), so \(\mu(U_XM_R)=1\). In the real DSS Hilbert space with form \(Q(U,V)=-\kappa_4(U,V,M_R,M_R)\), write \(w_X\) for the class of \(U_X\) with inner product \(Q/2\), and put \(D_X=\|w_X\|^2\). For positive sources the entries obey \(0\le \langle w_X,w_Y\rangle\le1\), because GKS, Lebowitz, and the exact common crossed Wick normalization give
+\[
+ C(X,Y):=\frac{\operatorname{Cov}(U_XU_Y,M_R^2)}2
+       =1-\langle w_X,w_Y\rangle\in[0,1].
+\tag{17}
+\]
+For two children \(X_i,X_j\) of a larger source the signed comparison is exactly
+\[
+ C(X_i,X_j)-\frac{C(X_i,X_i)+C(X_j,X_j)}2
+     =\frac12\|w_{X_i}-w_{X_j}\|^2
+     =\frac14 Q(U_{X_i}-U_{X_j},U_{X_i}-U_{X_j})\ge0.
+\tag{18}
+\]
+Thus switching from same-child square to cross-sibling pair has a sign for these normalized tests with the **same far readout**. This is not a comparison between arbitrary centered four-point configurations at prescribed distances \(r,2r\). Even in adjacent sibling tiles, individual sites can be close to their common boundary.
+
+For a parent that is a sum \(X_{\rm p}=\sum_i X_i\) of disjoint occurrences of nonnegative coefficients, set \(\omega_i=F_{X_i}/F_{X_{\rm p}}\). When a coarse face record uses occurrence weights, sum them with their multiplicity in the physical array, without identifying them as distinct spins. The form is linear in the sources, so \(w_{\rm p}=\sum_i\omega_iw_i\) and
+\[
+ E_{\rm p}:=\sum_i\omega_iD_i-D_{\rm p}
+            =\frac12\sum_{i,j}\omega_i\omega_j\|w_i-w_j\|^2\ge0 .
+\tag{19}
+\]
+The normalized **parent averaged pair** is \(C(X_{\rm p},X_{\rm p})=\sum_{i,j}\omega_i\omega_j C(X_i,X_j)\); it includes the cases \(i=j\). Only the distinct terms form a cross-sibling average. Eq. (18) compares that cross average to the same-child responses with the corresponding induced marginals; it does not identify it with the parent average. The exact identity (19) is a within-parent signed Haar energy, not a statement that every refinement-local diagonal loss contributes at fixed physical scale.
+
+For a quantitative test of its usefulness, take a full dyadic lattice cube \(A_R\) of side \(L_R^{\rm box}\asymp R\) in one strict half-space, at normal depth at least \(aR\), and a fixed smooth nonnegative far source \(M_R\) supported in the other strict half-space, also at depth at least \(aR\). Both supports have bounded diameter after \(R^{-1}\) rescaling, all crossed distances are comparable to \(R\), and \(M_R\) has total mass bounded above and below by positive constants. Let \(X_{\rm root}\) be the uniform unit-mass near average on \(A_R\). A child source inherits the **actual parent coefficients** in its dyadic subcell, rather than rescaling the coefficient mass before defining the parent. Put
+\[
+ p_x=\frac{a_{\rm root}(x)\mu(\sigma_xM_R)}{F_{X_{\rm root}}},
+ \qquad p(\tau)=\sum_{x\in\tau}p_x,\qquad
+ \overline D_s=\sum_{\tau:\,\mathrm{side}(\tau)=s}p(\tau)D_{X_\tau}.
+\]
+A positive plateau would give the same argument only if the partitioned source has weights between fixed multiples of \(R^{-3}\) throughout the partitioned cube; mere positivity somewhere without that cell-mass condition is insufficient. Suppose the crossed spin responses \(\mu(\sigma_x M_R)\) are uniformly comparable across \(A_R\), as on SQ radii for the indicated bounded separation geometry, or on the positive Coulomb branch at all large radii. Then \(p_x\asymp R^{-3}\) and \(p(\tau)\asymp(s/R)^3\) uniformly across full cells. Writing \(K_{xy}=Q(\sigma_x,\sigma_y)/(2\mu(\sigma_xM_R)\mu(\sigma_yM_R))\in[0,1]\), the true hierarchy obeys
+\[
+ \begin{split}
+ \overline D_s-\overline D_{2s}
+   &=\sum_{\tau:\,\mathrm{side}(\tau)=2s}p(\tau)E_\tau,\qquad
+      \overline D_1=1,\\
+ \overline D_s
+   &=\sum_{\tau:\,\mathrm{side}(\tau)=s}
+       \frac1{p(\tau)}\sum_{x,y\in\tau}p_xp_yK_{xy}
+       \le C(R/s)^3D_{\rm root},
+ \qquad D_{\rm root}=\sum_{x,y\in A_R}p_xp_yK_{xy}.
+ \end{split}
+\tag{20}
+\]
+The upper bound uses all entries nonnegative. The exact singleton identity is the repeated-site cumulant formula \(Q(\sigma_x,\sigma_x)=2\mu(\sigma_xM_R)^2\). In particular \(D_{\rm root}\ge\sum_xp_x^2\gtrsim R^{-3}\). Total accumulated Haar energy is \(1-D_{\rm root}\).
+
+Two conclusions identify the remaining scale condition.
+
+1. A positive lower bound on one averaged Haar term at fixed \(s/R>0\), or on any fixed finite collection of relative-scale terms, forces \(D_{\rm root}\gtrsim1\) by (20). It would be enough to bound the total unresolved fine-scale energy \(\sum_{s<s_0}(\overline D_s-\overline D_{2s})=1-\overline D_{s_0}\) away from one at some fixed relative \(s_0/R\). Merely showing that the terms are nonnegative does not do so. Also, at fixed ratio, a positive \(\overline D_s\) cannot be a zero-separation artifact: within every subcell its points at distance \(<\delta s\) have total pair weight \(O(\delta^3)+O(s^{-3})\), since \(K\le1\) and the cell-conditioned weights are \(O(s^{-3})\). Removing that near diagonal and using \(K\ge0\) retains a positive deficit for separated near pairs. For ordinary bulk smears, \(D_{\rm root}\gtrsim1\) at SQ radii already gives the original Binder floor by putting the near and far supports under one smooth nonnegative macroscopic envelope. Nonnegative \(-U_4\) compares the mixed numerator to that envelope's fourth defect, and both crossed gains and its variance are comparable to \(h_R\) at those radii.
+2. On the hypothetical branch \(A_c>0\), \(D_{\rm root}\to0\) by the actual classical Gaussian field theorem, so every fixed-relative-scale term goes to zero by (20), although total energy tends to one. The use of a box indicator is permitted by smooth approximation: on a boundary layer of relative width \(\delta\), the scaled Coulomb upper bound controls the \(L^2\) error by \(C\delta\) in squared norm, and the positive-source moment envelope upgrades approximation to each needed moment. At small scales, §2 and reflected Cauchy–Schwarz give a stronger actual constraint: for a unit-mass child \(Y_\tau\) of side \(s\), the squared source has absolute quadratic coefficient mass \(O(1)\) and displacements at most \(Cs\). The \(\theta\)-norms of its centered square and the reflected far centered square are at most \(CR^{-1}(e^{Cs}\varepsilon_a(R))^{1/2}\) and \(CR^{-1}\), respectively, so by (17)
+\[
+ 1-\overline D_s\le C(e^{Cs}\varepsilon_a(R))^{1/2}.
+\tag{21}
+\]
+Here \(\mu(Y_\tau M_R)\gtrsim1/R\) uniformly is where the positive Coulomb branch is used. Pick a dyadic \(s_-\to\infty\) small enough for \(e^{Cs_-}\varepsilon_a(R)\to0\), and pick a dyadic \(s_+\asymp R D_{\rm root}^{\alpha}\), \(0<\alpha<1/3\). The repeated-site lower bound ensures \(s_+\to\infty\); it is \(o(R)\) and \(\overline D_{s_+}\lesssim D_{\rm root}^{1-3\alpha}\to0\). We can also impose \(s_-\le s_+/4\) by reducing its growth. Thus on this branch the complete signed transition energy is concentrated, up to \(o(1)\), in the mesoscopic interval between \(s_-\) and \(s_+\), with both boundaries diverging and the upper boundary's relative size going to zero. This is a precise obstruction to obtaining an order-one scale gap from the sign (18) alone, not a proof that this branch actually occurs.
+
+The same comparison (18)–(19) holds for nested actual face-tile readouts at finite lattice size. On the positive Coulomb branch their fixed-ratio term also goes to zero: the [known plane-trace approximation](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#trace-passage) applies with \(G(x)\lesssim (1+|x|)^{-1}\), \(\chi_R\asymp R^2\), and the classical Gaussian law. For a finite set of macroscopic tiles or orientations, thicken each plane in its own normal direction at fixed small relative width and then send that width to zero. The variance estimates are individual plane-versus-slab comparisons; mixed moments follow by \(L^2\) approximation and uniform higher moments. Tile indicators are approximated by smooth tangential sources using the integrable two-dimensional kernel \(|z-w|^{-1}\); the same diagonal bound handles planes at converging normal offsets. No independence of tiles is needed. Thus actual coarse many-spin readouts and the exact sibling sign are compatible with a vanishing fixed-ratio gap. To obtain strict attenuation one needs a new upper bound on the unresolved near-diagonal energy in conclusion 1, not just better representation of the same far-normalized pair.
