@@ -72,3 +72,31 @@ L_x(\xi)=\log(q(x)/p_\xi(x)),\qquad q(x)=\phi^{\rm wired}(A_x)
 \tag{6}
 \]
 证明：按两均值中点将质量轴切两半，分别用 Cauchy–Schwarz 界 affinity 为自由高尾概率的平方根加 wired 低尾概率的平方根。自由用 [穿越质量 (4)](crossing-mass.md)，Chernoff 取 \(t=\sqrt{\log d}\)；wired 用 [WM2](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/wired-mass.md) 的次高斯低尾。这里不声称均值差有界蕴含 affinity 有正下界，也不需控制整张 FK 图的重叠。由 (5)，边缘似然比恰是 \(\mathbb E[2^{-K_B}\mid W]/\mathbb E2^{-K_B}\)；若采用此路线，应研究其在真实 \(W\) 典型值上的变化，而不是证明全边界条件事件本身有大概率。
+
+## 同一物理振幅不能用软边界代替硬边界
+
+对任意已有外部划分 \(\xi\)，给实际边界点 \(b\in B\) 加非负无量纲场 \(h_b\)，令 \(H=\sum_B h_b\)。每个边界商点的场为其原点场之和。给定物理 FK 边，簇 \(C\) 的权重是 \(2\cosh H_C\)，其中 \(H_C=\sum_{b:[b]\in C}h_b\)；根簇的条件自旋均值是 \(\tanh H_C\)。根簇有边界点，当且仅当有物理首次抵达事件 \(A_x\)：任何商点识别都只能在首次抵达后使用。于是
+\[
+ 0\le \langle\sigma_x\rangle_{\xi,h}
+       \le \tanh(H)\,\phi_{\xi,h}(A_x)
+       \le \tanh(H)\,q(x).
+\]
+最后一步见条件单边比：若当前端点属于两个不同物理商簇，开边相对关边的簇权重因子为 \((1+\tanh H_C\tanh H_D)/2\)。两簇都触边时全 wired 已识别二者，因子为 1；否则原因子为 \(1/2\)，也不超过 wired 因子。已连通时因子为 1。递增的全 wired 条件开率因此支配软场的物理边律。
+
+在当前盒几何中 \(|B|\lesssim R^2\)，而已有 \(V_R\gtrsim R^{13/3}\)（见[割面记录尺度](cut-face-geometry.md#同一批好尺度上的平面方差)）。所以任意 \(0\le h_b\le T/\sqrt{V_R}\) 的非均匀边界场，求和后都满足
+\[
+ \sum_{x\in B_R}\langle\sigma_x\rangle_{\xi,h}
+    \ \le\ C T R^{-1/6} M_R^+ .
+\]
+这是精确目标模型里的振幅障碍：把体内方差归一化的源原样放到表面，软磁化至多是硬边界磁化的消失份额。调整同一总场预算的空间分配不能改变该界。它不约束用更大总场的实验，或单独重加权的随机硬 pin。
+
+
+还有绝对响应界。设 \(h\) 固定，或由外域记录选择但满足固定包络 \(0\le h_b(\Xi)\le g_b\)。先按原自由律抽实际外域划分 \(\Xi\)，只在给定划分的内域加场，不改变外域权重。GHS 积分给
+\(\langle \sigma_x\rangle_{\Xi,h}\le\sum_b g_b\langle\sigma_x\sigma_b\rangle_{\Xi,0}\)。
+由空间 Markov 性，右侧对 \(\Xi\) 平均还原全空间二点函数。对 \(x\in B_R,b\in B\)，距离至少 \(R\)，由 MMS 和固定比例的 \(\chi_R\) 比较有 \(G(x-b)\lesssim\chi_R/R^3\)。因此
+\[
+ \frac{\mathbb E_\Xi \sum_{x\in B_R}\langle\sigma_x\rangle_{\Xi,h}}
+       {\sqrt{V_R}}
+    \lesssim \frac{\sqrt{V_R}}{R^3}\sum_b g_b .
+\]
+对确定性场，全空间真正加场后直接用全空间 GHS，也得同一上界，不需比较被重新加权的外域划分。若 \(g_b=T/\sqrt{V_R}\)，该归一化信号至多 \(CT/R\)；若想得到常量级信号，固定总预算须至少达 \(R^3/\sqrt{V_R}\) 量级。这里不能把固定包络换成随外域选择的总预算：选择的点会与条件二点函数相关。
