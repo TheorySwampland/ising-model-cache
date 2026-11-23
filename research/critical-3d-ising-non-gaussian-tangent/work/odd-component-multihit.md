@@ -218,3 +218,44 @@ Here \(G_{\infty,\beta}(z,a)\le C_\beta e^{-m_\beta|a-z|_\infty}\) is any subcri
 One can remove the polynomial shell prefactor by using the actual axial inverse length \(m_\beta=-\lim_{n\to\infty}n^{-1}\log G_{\infty,\beta}(ne_1)\). In the positive normal spin transfer measure this is the bottom of the spectral support. Therefore \(G_{\infty,\beta}(ne_1)\le e^{-m_\beta(n-\lfloor n/2\rfloor)}G_{\infty,\beta}(\lfloor n/2\rfloor e_1)\). Monotonicity in \(\beta\) and the critical pointwise infrared bound bound the last factor by \(C/(1+n)\), and the Messager–Miracle-Solé inequality extends the estimate to sites at sup-norm distance \(n\). Squaring and summing over the shell gives \(A_\beta(h)\le \min\{1,C e^{-m_\beta h}\}\) with \(C\) independent of \(\beta\le\beta_c\). This cutoff is still relative to \(p_1\), not to the actual hit probability \(q_\beta\).
 
 At exact criticality on the Coulomb branch the shell sum is only \(O(1)\): the \(h^2\) shell count cancels the squared \(h^{-1}\) kernel. For the mesoscopic contribution in (43)–(45), use the smaller \(h\) optimized there, not a fixed fraction of \(u\). The missing critical counterpart is \(O((1+u)^{-1})\) on the expectation in (46), or its energy-summed version, since \(p_{1,D,\beta_c}(w)\asymp R^{-1}\) on that branch. This requires the joint large-radius cost after source-route attenuation and the one-mark miss tilt, in the genuine critical deleted law. The subcritical bound gives no such power at \(m_{\beta_c}=0\).
+
+## An annular screen is too sparse in the reference law
+
+Test a finite-annulus way to pay the source-leg factors of (46), at exact \(\beta_c\) on the same positive Coulomb branch. Use full boxes \(D\) large enough for both original source–observer legs to be bounded below by \(c/R\), and for the shells below to lie in \(D\). For \(u=|z-w|_\infty\) well below the source–observer distances, fix an integer \(a\in[u/8,u/4]\) and let \(N_a\) count edges of \(D\setminus C_z\) crossing from \(B_a(w)\) to its complement. For either source \(s=x,y\), the finite-volume Simon–Lieb inequality on the **actual** deleted graph, with the interior correlation in \(D'\cap B_a(w)\), gives
+\[
+ \frac{G_{D'}(w,s)}{G_D(w,s)}
+ \le \min\{1, C N_a/a\}.
+ \tag{48}
+\]
+Indeed every crossing term has an interior leg at distance \(a\) and an exterior leg at distance \(\asymp R\), both bounded by the full-space critical Coulomb kernel. The crossing couplings are at most \(\beta_c\). If \(w\) or \(s\) is removed, the corresponding numerator is zero. The two-leg product in (46) is thus at most \(C/u\) if any such shell has \(N_a\le\sqrt{a}\).
+
+This favorable annular restriction is not typical in the sampling law of (46). For each \(a\) there are \(\asymp u^2\) crossing edges before deletion; their endpoints are at distance \(\asymp u\) from \(z\). By the exact double-vacuum switching identity, every such endpoint belongs to \(C_z\) with probability \(G_D(z,v)^2\le C/u^2\). The expected number of deleted crossing edges is therefore \(O(1)\), uniformly over all these shells. Markov gives probability \(O(u^{-2})\) that a given shell has \(N_a\le\sqrt a\); even choosing the shell adaptively among the \(O(u)\) radii costs only a union bound \(O(u^{-1})\). Since the complete integrand of (46) is bounded by one, this shows the screened records already contribute at most \(O(u^{-1})\) to \(\Lambda/p_1\), and hence are energy-summable in the Coulomb geometry. It gives no bound on the unscreened records. In particular, replacing the deleted annulus by an imposed sparse-port boundary would be a change of law unless its complement is independently controlled. The true \(q\) normalization is untouched.
+
+## Weighted annular flux and its interior loss
+
+Let \(B=B_a(w)\), \(t_c=\tanh\beta_c\), and \(\phi_T=t_c\sum_{b\in B,c\notin B:b\sim c,\ b,c\notin T}G_{B\setminus T}(w,b)\), where \(T=C_z\). Let \(\phi_\varnothing\) be the homogeneous free-interior flux. Simon–Lieb gives the upper \(\min(1,C\phi_T)^2\) for the two-leg attenuation in (46), with no replacement of its actual exterior. A true \(\phi_T\lesssim u^{-1/2}\) would suffice. The decomposition
+\[
+ \phi_\varnothing-\phi_T =
+ t_c\sum_{\substack{b\in B,c\notin B:b\sim c\\ b\in T\ {\rm or}\ c\in T}}G_B(w,b)
+ +t_c\sum_{\substack{b\in B,c\notin B:b\sim c\\ b,c\notin T}}
+       [G_B(w,b)-G_{B\setminus T}(w,b)]
+ \tag{49}
+\]
+separates the bare weighted crossing loss from the interior change of boundary weights. For \(1\ll a\le u/4\), switching bounds the expectation of the first term by \(C\phi_\varnothing/u^2\), regardless of how concentrated the original boundary weights are. This is an unconditioned bound under the exact outer law in (46), hence also an upper after multiplying by any of its factors in \([0,1]\). Bare degree- or flux-weighting of the surface count cannot make the removed boundary weight a substantial fraction on a typical outer record.
+
+In the second term, weaken bonds incident to \(T\cap B\) and apply first-derivative Lebowitz with the full-space Coulomb envelope \(k(v)=(1+|v|_\infty)^{-1}\). For fixed \(b\),
+\[
+ E_{00,D}[G_B(w,b)-G_{B\setminus T}(w,b)]
+ \le \frac{C}{u^2}\sum_{v\in B} k(w-v)k(v-b)
+ \le C a/u^2 .
+\]
+The first inequality uses \(P(v\in T)=G_D(z,v)^2\le C/u^2\) and comparability for neighboring bond endpoints; the second uses Cauchy–Schwarz over the two squared kernels. It also covers removal of \(w\) by weakening its incident bonds. Hence the available averaged interior-loss upper is \(C a^3/u^2\) after summing over the surface. At \(a\asymp u\) this is \(O(u)\), not a small comparison with \(\phi_\varnothing\), for which critical Simon–Lieb guarantees only \(\phi_\varnothing\ge1\).
+
+There is a related control that does not count boundary weights at all. Put \(T_a=T\cap B_a(w)\). Applying the same deletion estimate directly to the original full-box leg with \(s=x\) or \(y\), its second leg is \(O(1/R)\) from every deleted vertex, which cancels against \(G_D(w,s)\gtrsim1/R\):
+\[
+ E_{00,D}\left[1-\frac{G_{D\setminus T_a}(w,s)}{G_D(w,s)}\right]
+ \le \frac{C}{u^2}\sum_{v\in B_a(w)} k(w-v)
+ \le C(a/u)^2 .
+ \tag{50}
+\]
+Thus inside \(a=\lfloor\sqrt u\rfloor\) a loss of order one has outer probability \(O(u^{-1})\), and those exceptional records are already summable in (46). This says nothing comparable about deleting **all** of \(T\); at proportionate radii even (50) gives only order one. Equations (49)–(50) do not imply a flux lower on the tilted double-large records or an attenuation upper for them. The outstanding mechanism would have to couple the interior correlation loss (or the remainder of the full deletion) to the other component's miss tilt at \(h=h(u,R)\). Neither a bound on removed boundary mass nor the critical \(\phi_\varnothing\ge1\) supplies that coupling.
