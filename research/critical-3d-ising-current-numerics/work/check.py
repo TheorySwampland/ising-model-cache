@@ -100,6 +100,17 @@ def test_switching():
     print(f"Union completion + switching confirms exact collision probability {collision}")
 
 
+def test_sign_integration():
+    mass = (F(3, 2), F(7, 4), F(1, 5), F(1, 7))
+    v = sum(x*x for x in mass)
+    s4 = sum(x**4 for x in mass)
+    samples = [sum(c*x for c,x in zip(e,mass)) for e in product((-1,1),repeat=len(mass))]
+    assert sum(x*x for x in samples)/len(samples) == v
+    assert sum(x**4 for x in samples)/len(samples) == 3*v*v-2*s4
+    print("FK sign integration agrees with exact second and fourth spin moments")
+
+
 if __name__ == "__main__":
     test_weighted_fk()
     test_switching()
+    test_sign_integration()

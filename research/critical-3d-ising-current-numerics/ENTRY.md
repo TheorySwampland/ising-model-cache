@@ -27,6 +27,7 @@
 - [复跑命令](work/pilot.sh)
 - [结果与限制](output/result.md)
 - [原始计数](output/pilot.csv)
+- [直接体场 Binder 对照](output/binder.md)及[原始分块矩](output/binder-block.csv)
 
 ## 结束与报告
 
