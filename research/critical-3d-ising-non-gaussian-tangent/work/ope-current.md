@@ -1,0 +1,109 @@
+# Annular collision in the crossed current channel
+
+Exploration note, 2026-11-23. This gives an annealed criterion from actual critical-current laws, not a Binder lower bound. The point is to separate the needed native mass from the amount of two-point overlap supplied by the scale geometry. A uniform conditional glue step based only on crossings of the two annular arms is false.
+
+## Crossed channel
+
+Take \(a,b\) near \(0\), \(c,d\) far away, for example in two small pairs at distance \(R\) from one another. All four marks are distinct. Use the original homogeneous critical free state and first work on a finite free graph. The weighted avoidance identity of [TC2–3](../../critical-3d-ising-conformal-limit-phase-2-session-9/work/trace-current-avoidance.md) gives for the \(ac\mid bd\) channel
+\[
+ P_{\rm phys}:=\mathbb P^{ac,bd}(a\leftrightarrow b)
+   =\frac{D_4(a,b,c,d)}{2G(a,c)G(b,d)}.
+\]
+Here \(D_4\) is the positive Wick-minus-four-point difference, and the probability uses only the two indicated currents. A positive lower bound, uniform in macroscopic four-window geometries with the required crossed weight, gives a mixed four-point deficit. For a Binder conclusion the geometry and weight must retain a positive fraction of the original normalized four-source measure, as for fixed nonzero separations in the earlier OPE criterion.
+
+Let \(S\) be the native odd-edge source component for \(ac\). Let \(K\) independently have the \(bd\) sourced-plus-vacuum union component law. The fixed-endpoint comparison [§2, (9)–(10)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md) gives
+\[
+ P_{\rm phys}\ge \tfrac12\mathbb P(S\cap K\ne\varnothing).
+\]
+This comparison requires only one native arm and does not replace the physical currents by two independent augmented components.
+
+## Annealed annular estimate
+
+Let \(A_i=\{x:5s_i/4\le|x|_\infty\le7s_i/4\}\), where \(s_{i+1}\ge8s_i\), \(s_1\ge 8(1+|a|_\infty+|b|_\infty)\). Around the near pair take the following explicit two-point gates, with common constants:
+\[
+ G(a,x),G(b,x)\asymp g_i>0,\qquad
+ \frac{G(x,c)}{G(a,c)},\ \frac{G(x,d)}{G(b,d)}\asymp1
+ \quad (x\in A_i),\qquad
+ \sup_{x\in A_i,\ y\in A_j}G(x,y)\le Cg_j,\quad g_j\le Cg_i\quad (i<j).
+\tag{1}
+\]
+For instance the first and last gates hold if the selected annuli are comparable on the full shell \([s_i,2s_i]\), since \(x-a,x-b\) and \(y-x\) are there at the appropriate radii. The far-leg gate is separate. The local relative-gradient estimate in [GWI §1, (3)–(6)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md) pays it on sufficiently small power windows, not on every fixed fraction of remote distance. One can also impose it on selected regular-direction geometries; no macroscopic family or universal regular variation is asserted here.
+
+Write
+\[
+ B_i=\sum_{|u|_\infty\le 4s_i+2}G(u)^2,\quad
+ \lambda_i=\frac{s_i^3g_i^2}{B_i},\quad
+ \alpha_i=\frac{\mathbb E|S\cap A_i|}{s_i^3g_i},\quad
+ L=\sum_i\lambda_i.
+\]
+Then
+\[
+ \boxed{\displaystyle
+ P_{\rm phys}\ \ge\
+ c\frac{(\sum_i\lambda_i\alpha_i)^2}{L+L^2}.}
+\tag{2}
+\]
+The constants depend only on the comparison constants in (1), and not on the number of shells. This is a sufficient original-law OPE criterion. It uses no fresh-current restart, no approximation of a native mass from below by an augmented mass, and no independence between shells.
+
+Indeed, set \(Z_i=|S\cap K\cap A_i|/(s_i^3g_i^2)\). Independence of the sampled records, and \(\mathbb P(x\in K)=G(b,x)G(x,d)/G(b,d)\), give \(\mathbb E Z_i\ge c\alpha_i\). For either the augmented law \(K\), or an *upper* bound for \(S\) obtained by independently augmenting \(ac\), the two-visit inequality (13) of the fixed-endpoint comparison gives, for \(x\in A_i,y\in A_j\),
+\[
+ \mathbb P(x,y\text{ visited})\le C G(x,y)(g_i+g_j).
+\]
+This includes \(x=y\) through \(G(x,x)=1\). On one shell the product bound for the independent records gives
+\[
+ \mathbb E Z_i^2\le
+ \frac{Cg_i^2 |A_i|B_i}{s_i^6g_i^4}\le C/\lambda_i.
+\]
+For \(i<j\), (1) gives each record \(\mathbb P(x,y\text{ visited})\lesssim g_j(g_i+g_j)\lesssim g_i g_j\). The required \(g_j\le Cg_i\) holds for \(g_i=G(s_ie_1)\) by axial monotonicity. Thus \(\mathbb E Z_i Z_j\lesssim1\). Summing with deterministic weights \(\lambda_i\), the first moment is at least \(c\sum_i\lambda_i\alpha_i\), and the second is at most \(C(L+L^2)\). Cauchy–Schwarz on the event of positive count and the physical comparison prove (2). Finite-box formulas pass for fixed marks and fixed shells by fixed-source complete-record free exhaustion as used in the fixed-endpoint note; the upper bounds and comparisons are on the infinite-volume spin coefficients. No simultaneous window/exhaustion limit is used.
+
+Thus it would suffice to pay \(L\gtrsim1\) and a weighted mean native mass fraction \(\sum_i\lambda_i\alpha_i/L\gtrsim1\), on the same original fixed-relative-scale OPE sector. The present estimate does not pay either there. Conversely for \(L\gtrsim 1\), a vanishing crossed deficit forces this weighted native mass fraction to zero on the tested configurations. The known bubble divergence is not such an attached native mass bound, and the lower bound on two independently augmented IIC meetings in [BI](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md) leaves the \(\alpha_i\) unpaid. In particular replacing a native arm by an augmented one on the first-moment side would remove exactly the remaining input. The forced path provides only \(\mathbb E|S\cap A_i|\gtrsim s_i\) on shells crossed by a guaranteed source path; this may be a vanishing fraction of \(s_i^3g_i\). GWI's existing small-power windows do not capture any fixed-relative-separation near pair. As recorded in [HR §5–6](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hit-conditioned-iic-total-law-and-restart-boundary.md), replacing a short sourced factor by a fresh vacuum after a hit is not available.
+
+## Conditional capacity over separated shells
+
+The first-moment sufficient condition in (2) discards the geometry of an individual native record. There is a less restrictive condition retaining that record. Center all shells on the *augmented* root \(b\). Require only its half of (1): \(G(b,x)\asymp g_i\) and \(G(x,d)/G(b,d)\asymp1\) for \(x\in A_i\), together with the same cross-shell bounds. There is no lower bound on \(G(a,x)\), and no requirement that \(a\) be in the inner ball. The native arm must actually reach a shell to contribute. Set
+\[
+ S_i=S\cap A_i,\qquad
+ H_i(S)=g_i\operatorname{Cap}_G^+(S_i)
+       =g_i\sup_{\nu_i\in\mathcal P(S_i)}
+                 \frac{1}{\sum_{x,y}G(x,y)\nu_i(x)\nu_i(y)},\qquad
+ H_*=\sum_i H_i(S),
+\]
+with \(H_i=0\) for an empty shell. The original-law estimate is
+\[
+ \boxed{\displaystyle P_{\rm phys}\ge c\,E\frac{H_*}{1+H_*}.} \tag{3}
+\]
+For its proof fix the actual sampled \(S\). On each nonempty \(S_i\) take arbitrary nonnegative probability weights \(\nu_i\) on \(S_i\), and set \(Y_i=g_i^{-1}\sum_x\nu_i(x)\mathbf1_{\{x\in K\}}\). The one-hit formula gives \(E_KY_i\ge c_0\). With \(h_i=g_i/\sum_{x,y}G(x,y)\nu_i(x)\nu_i(y)\), the already paid two-hit estimate gives \(E_K Y_i^2\le C/h_i\) and \(E_K Y_iY_j\le C\) for separated shells. The latter holds pointwise for arbitrary \(S_i,S_j\), because the two-hit upper bound at \(x\in A_i,y\in A_j\) is at most \(C g_i g_j\), and each set of weights sums to one. Use weights \(h_i\) conditional on \(S\), ignoring empty shells. The weighted count has conditional first moment at least \(c_0\sum_i h_i\) and second moment at most \(C(\sum_i h_i+(\sum_i h_i)^2)\). Cauchy–Schwarz and optimization over each \(\nu_i\) give the displayed bound for the augmented meeting probability conditional on \(S\). The fixed-endpoint comparison and the expectation over \(S\) give (3), with zero assigned when all shells are empty. At fixed shells there are finitely many possible vertex sets and optimization is measurable; each nonempty set's simplex is compact and energy is strictly positive by its positive diagonal and nonnegative entries. Uniform weights yield the explicit lower certificate \(H_i\ge g_i|S_i|^2/\sum_{x,y\in S_i}G(x,y)\), but are not required.
+
+This is an aggregation of the fixed-endpoint capacity test (14), not a replacement for the latter. In contrast to an unrestricted density lower bound in (2), (3) can be paid by a much smaller native set spread well in the covariance kernel, or by multiple individual shell capacities that are small but have a sum of order one. For a fixed OPE ratio, a bounded number of shells with radii comparable to \(R\) can be used; because the shells are now centered at \(b\), there are additionally strictly smaller shells, but a lower bound on their actual native reach from \(a\) is required. First-arrival conditioning is not part of (3). To advance, prove that \(H_*\) has a fixed positive lower quantile in the original crossed law at fixed OPE ratio, or find useful localization of sufficient capacity on a native approach to \(b\).
+
+## Compatibility and the native mass gap
+
+This uses the one-box mass second moment already in [Native and augmented collision, §Square-root native mass, (15)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md), but adds the separated-annulus summation with fixed crossed marks for OPE use. The positivity comparisons, one-/two-visit inputs and single-denominator capacity are all credited to the old fixed-endpoint note. In (3) the aggregation estimate is deterministic once the one native component has been sampled. No proof of the native input follows from the deterministic cross-shell cost.
+
+For perspective, if \(G(z)\asymp(1+|z|)^{-p}\) uniformly, \(1\le p<3/2\), \(g_i\asymp s_i^{-p}\) and \(B_i\asymp s_i^{3-2p}\), so \(\lambda_i\asymp1\). The far-leg ratios are uniformly comparable as long as all shells stay a fixed fraction short of the remote port. In particular on the hypothetical \(A_c>0\) branch of [native momentum](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md), the proved uniform directional asymptotic \(G(z)\sim A_c/|z|\) supplies every two-point gate. At the same scales (2) still requires expected native mass of order \(s_i^2\) in a shell, not the linear mass supplied by a forced path. The strongest directly relevant [native mass lower tail, NMT5 and NMT31](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) only reaches total mass scale \(\ell_s\asymp s^p\) for the complete Gaussian source mixture (also \(\ell_s\asymp s\) on the Coulomb branch from NMT1); it is not a statement of adequate \(s^{3-p}\) mass on a prescribed shell or after a fixed-pair conditioning. This mismatch remains even granting localization and the source transfer for free. The weighted thermal decomposition [NT8](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-thermal-response-and-even-remainder.md) does give an old lower bound on native shell edge mass by the positive local bond response (for fixed marks, replace the source variance with \(G(a,c)\) in the same finite parity derivative). Its nonnegative remainder consists of deleted-domain even-population loss. Neither term is proved to supply the required shell density.
+
+There is a converse on the \(A_c>0\) branch that warns against aiming for this density on two-point grounds alone. Fix four independent nonnegative smooth mark profiles on separated OPE windows at fixed nonzero ratios, with common shell about the first pair at \(s=\rho R\) obeying (1) uniformly through these windows. With just this shell, (2) implies \(D_4(a,b,c,d)\gtrsim R^{-2}\alpha_1(a,c)^2\). The classical mixed-moment limit is Gaussian on this branch by [classical field limit, (4)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md). In its fourth-moment deficit, the normalization is exactly \(R^{-10}\) for the four unscaled mark profiles. Summing the lower bound over the two independent \(b,d\) windows (weight of order \(R^6\)) gives \(R^{-6}\sum_{a,c} f_a(a/R)f_c(c/R)\alpha_1(a,c)^2=o(1)\). Thus the original fixed-source native shell mean is \(o(R^2)\) after averaging over \(a,c\) against the fixed profiles. This does not prove the Coulomb branch occurs. It shows that (2) cannot extract positive shell density purely from those two-point gates, which already hold in that branch. The smaller-capacity test (3) is the more direct remaining geometric target.
+
+## Path payoff at mesoscopic separation on the Coulomb branch
+
+Still on the \(A_c>0\) branch, suppose \(r=1+|a-b|_\infty\), and the two far ports satisfy \(\min\{|c-b|_\infty,|d-b|_\infty\}\ge R\), with \(r<R/80\). Take separated shells centered at \(b\) with \(8r\le s_i\le R/8\). The augmented-leg ratio is comparable throughout them: both \(|x-d|_2\) and \(|b-d|_2\) are comparable on each shell, with uniform constants. The covariance asymptotic supplies \(g_i\asymp 1/s_i\) and the cross-shell estimates. Any native \(a\)-to-\(c\) path crosses all these shells. It traverses \(c_1s_i\) integer sup-norm levels in each shell. Pick one site per level. The sup-norm radius is 1-Lipschitz, so sites at levels \(k\) apart have sup-norm distance at least \(k\). Thus the uniform probability weights on these selected sites have energy at most \(C\log(2+s_i)/s_i\) by the upper Coulomb bound including \(G(0)=1\). These are genuine fixed-source paths in every record, and they give \(H_i\ge c/\log(2+s_i)\).
+
+Inserting this deterministic estimate in (3) yields an actual conditional-branch crossed-current bound:
+\[
+ P_{\rm phys}\ge c\min\left\{1,\
+       \sum_{8r\le s_i\le R/8}\frac{1}{\log(2+s_i)}\right\}.
+ \tag{4}
+\]
+For a geometric progression of ratio eight, \(r\le R^\delta\) with fixed \(0<\delta<1\) gives an order-one collision probability for all large \(R\), uniformly in the displayed far-port geometry. For example there are at least \(c_\delta\log R\) shells and each contributes at least \(c/\log R\). If \(r=\rho R>0\) with fixed small \(\rho\), the *certificate* in (4) is only of order \(\log(1/\rho)/\log R\). This is a concrete distinction between two orders of OPE limits: the original two crossed currents can collide at order one on a mesoscopic OPE geometry even in the hypothetical Gaussian classical branch, while fixed-relative separations are the ones needed for a Binder floor. It is not an upper estimate on the actual fixed-relative collision probability. The underlying path-energy argument is the one-shell transversal of the old fixed-endpoint note; (4) sums its actual shell capacities against a harmonic weight tied to the nearby second root. The unweighted native-path capacity tested against a smooth bulk probe is a different criterion, with the Coulomb tube obstruction recorded in [Coulomb capacity and decorated native paths](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md).
+
+## Annular crossing alone does not glue
+
+The geometric obstruction is within TC6's exact two-current completion. Fix complete parity backgrounds consisting only of the two paths \((0,0,j)\), \((r,0,j)\) for \(0\le j\le R\) in the respective colors, with \(1\ll r\ll R\) or fixed \(r/R\) sufficiently small. Each is a legal parity background of positive probability in every finite free box containing the paths. Both parity paths cross every concentric annulus in the range \(4r\le s\le R/2\) with outer radius \(2s\). The two paths' separation is \(r\), and there is no other parity component transmitting a connection. Conditional on the backgrounds the remaining edges open at \(p=\tanh^2\beta_c\) independently. By the coupling bound \(\beta_c<1/3\) in [even current components §Critical coupling bound](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md), \(5p<1\).
+
+Any connection must contain a self-avoiding all-completion bridge from the last vertex on the first path to the first subsequent vertex on the second, of length at least \(r\). Counting even paths in the whole cubic lattice gives
+\[
+ \mathbb P(\text{connect}\mid\text{specified parities})\le
+ (R+1)\sum_{n\ge r}6\,5^{n-1}p^n
+ \le C(R+1)(5p)^r .
+\]
+One can restrict to an annulus to obtain the same upper bound for its local glue. Since even global connection is exponentially unlikely for fixed \(r/R>0\), optimization over every possible independent completion opportunity in TC19 cannot supply a uniform positive conditional hazard on this parity information. This does not show that separated conductors are typical and does not rule out a history with less information, an average under the original parities, or a mechanism exploiting source-free parity loops. Those are genuine geometric inputs that the two-crossing condition omits.
