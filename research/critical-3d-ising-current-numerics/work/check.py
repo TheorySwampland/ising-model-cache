@@ -110,7 +110,45 @@ def test_sign_integration():
     print("FK sign integration agrees with exact second and fourth spin moments")
 
 
+def test_rooted_worm():
+    # Root relocation or one of six direction slots, each branch chosen with probability 1/2.
+    # Unused slots are explicit holding probability.
+    physical = boundary(0,5)
+    states = { (v,a,b): bw(v) for v,a,b in product(range(1<<M), range(N), range(N))
+               if PARITY[v] == physical ^ boundary(a,b) }
+    rows = {}
+    for x in states:
+        v,a,b = x
+        out = defaultdict(F)
+        if a==b:
+            for c in range(N):
+                out[v,c,c]+=F(1,2*N)
+        else:
+            out[x]+=F(1,2)
+        for j,(s,d) in enumerate(EDGES):
+            if b not in (s,d):
+                continue
+            c=s^d^b
+            w=v^(1<<j)
+            out[w,a,c]+=F(1,12)*min(F(1),bw(w)/bw(v))
+        out[x]+=1-sum(out.values())
+        assert out[x]>=0
+        assert sum(out.values())==1 and all(y in states for y in out)
+        rows[x]=out
+    for x in states:
+        for y,p in rows[x].items():
+            assert states[x]*p == states[y]*rows[y].get(x,0)
+    closed = defaultdict(F)
+    for (v,a,b),w in states.items():
+        if a==b:
+            closed[v]+=w
+    scale=sum(closed.values())
+    assert {v:w/scale for v,w in closed.items()}==dict(bm(physical))
+    print(f"Rooted worm: detailed balance on all {len(states)} states; closed trace has exact target parity law")
+
+
 if __name__ == "__main__":
     test_weighted_fk()
     test_switching()
     test_sign_integration()
+    test_rooted_worm()

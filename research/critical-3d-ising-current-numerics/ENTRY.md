@@ -28,6 +28,7 @@
 - [结果与限制](output/result.md)
 - [原始计数](output/pilot.csv)
 - [直接体场 Binder 对照](output/binder.md)及[原始分块矩](output/binder-block.csv)
+- [多点接触与二阶矩](output/contact.md)及[链级计数](output/contact-block.csv)
 
 ## 结束与报告
 
