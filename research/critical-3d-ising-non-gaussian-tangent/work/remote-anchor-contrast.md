@@ -198,3 +198,5 @@ Even the zero-momentum response on this one time line only gives a different spe
 \tag{11}
 \]
 This is a convergent sum of genuine coupling derivatives, not a derivative of an infinite perturbed specification. It fixes an inverse first moment, not a lower in each \([0,s]\); positivity alone supplies no reverse inequality for the required \(s^4\) mass. The available magnetic IR response, local contact sum rule, and this integrated thermal response therefore do not yield the requested one-vector lower. The new precise obstruction is (8) on the actual Coulomb branch; no such commutator lower is claimed without the spin soft lower mass.
+
+The subsequent [bond spectral gap test](bond-spectral-gap.md) proves directly that the actual critical longitudinal bond has mass arbitrarily close to zero, even without the Coulomb hypothesis, and gives weak exponential lower bounds on that mass. They do not reach the polynomial lower required in (35).
