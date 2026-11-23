@@ -77,3 +77,65 @@ The remainder is the expected \(p_f\) when \(A\) holds and \(f\) touches \(C_x\)
 A finite cubic theta graph shows the sign failure for that proposed step. Take three internally disjoint paths between \(a=(0,0,0)\) and \(b=(2,0,0)\): the straight two-edge path and the two four-edge rectangular detours through the planes \(x_2=1\) and \(x_2=-1\), retaining only these edges at the actual coupling. Let \(x\) be internal to the straight path, \(y\) internal to the upper path, and \(f\) an edge of the lower path. The even support can use either no paths or exactly two entire paths, since each internal vertex has degree two. The event \(x\leftrightarrow y\) uses precisely the straight and upper paths; \(\eta_f=1\) is incompatible with it. Both events have positive probability, so the covariance in (38) is strictly negative. This is a counterexample on an allowed finite retained graph, not a statement of a negative derivative at the homogeneous critical instance.
 
 The usable outputs are the exact normalized triple and the quantified overshoot and close-pair gaps. They do not demonstrate a large confined-capacity component after a distant hit. Any advance there must retain the one-component hit normalization and either control the overshoot relative to it, or use a confinement-respecting joint charge estimate in place of the diagrams above.
+
+## The all-four correction is a two-component cut interaction
+
+One can localize the term that blocks an improved four-mark upper, rather than applying the crude \(A\)-even upper in (36). Keep all four vertices distinct and work in a finite free graph with \(G(x,y)>0\). Let \(p_j(z,w)\) be the probability that **both** \(z,w\) attach to \(x\)'s union under \(j=0,1,2\) copies with sources \(xy\) among the two currents. Write \(p_j(z)\), \(p_j(w)\) for the corresponding one-hit probabilities. Ordinary switching, on the event that all four actually share one component, gives
+\[
+ Q^{0,0}(x,y,z,w\text{ in one component})=G(x,y)^2p_2(z,w).
+ \tag{39}
+\]
+Under the reference \(Q^{0,0}\), let \(M_z,M_w\) be the miss events \(x\notin C_z,x\notin C_w\). For a set \(T\) avoiding \(x\) write \(R_T=G_{D\setminus T}(x,y)/G_D(x,y)\), with zero if \(y\in T\), and \(D_T=1-R_T\) for the normalized two-point loss. On a miss, the complete missed component has density \(R^j\) as before. On a double miss, revealing \(U=C_z\cup C_w\) gives density \(R_U^j\) irrespective of whether the two missed components coincide. All internal currents are vacuum, since \(x\) is outside; if \(y\) is inside the record is simply forbidden under a sourced law. Inclusion–exclusion yields the exact signed correction
+\[
+ \begin{split}
+ p_2(z,w)-2p_1(z,w)+p_0(z,w)
+   ={}& E_{00}[\mathbf1_{M_zM_w}D_U^2]\\
+      &-E_{00}[\mathbf1_{M_z}D_{C_z}^2]
+       -E_{00}[\mathbf1_{M_w}D_{C_w}^2].
+ \end{split}
+ \tag{40}
+\]
+For exactly one miss the correction is nonpositive, and it is nonpositive on a double miss with \(C_z=C_w\). Only two *distinct* missed components contribute positively.
+
+The naive subadditive two-hit comparison in (40) fails, even by an unbounded factor at the same coupling \(\beta_c\). Take the retained perimeter of a square of side \(m\), with \(x,y\) its opposite corners and \(z,w\) the midpoints of its two length-\(2m\) paths from \(x\) to \(y\). The two \(xy\)-sourced parity choices are those paths with equal weights, so under \(Q^{xy,xy}\) their odd paths alone give \(p_2(z,w)\ge1/2\). Under \(Q^{xy,0}\), the vacuum parity uses the whole cycle with probability \(t^{4m}/(1+t^{4m})\). Otherwise, the missing midpoint must attach from one end along at least \(m\) consecutive even-parity edges, independently completed with probability \(t^2\) per edge for the two colors. Thus \(p_1(z,w)\le2t^{2m}+t^{4m}\). This is the joint two-mark event, not the one-mark visit. It rules out \(p_2(z,w)\le C p_1(z,w)\) on arbitrary retained graphs. It does not rule out an additional crossed-path product.
+
+Indeed a crossed-path product can already be isolated. On \(M_zM_w\) with \(C_z\ne C_w\), put \(a=D_{C_z}\), \(b=D_{C_w}\). In the real deleted graph \(D'=D\setminus C_z\), let \(\widetilde D_w=1-G_{D'\setminus C_w}(x,y)/G_{D'}(x,y)\) whenever the denominator is positive. Then \(D_U=a+R_{C_z}\widetilde D_w\); set the product to zero if \(R_{C_z}=0\). Hence the contribution in (40) there equals
+\[
+ 2a R_{C_z}\widetilde D_w
+     +(R_{C_z}\widetilde D_w)^2-b^2 .
+\]
+Conditional on the actual complete \(C_z\) under \(Q^{0,0}\), the exterior has two independent vacuum currents in \(D'\). On \(w\notin C_z\), the one-mark density on misses in \(D'\) gives
+\[
+ E_{00,D'}[\mathbf1_{\{x\notin C_w\}}\widetilde D_w]
+     = p_{1,D'}(w)-p_{0,D'}(w)
+     \le G_{D'}(x,w)G_{D'}(y,w)/G_{D'}(x,y).
+\]
+Multiplying by \(R_{C_z}\) cancels the deleted-domain denominator, and GKS bounds the result above by \(p_1(w)\) in \(D\). Averaging \(a\mathbf1_{M_z}\) gives \(p_1(z)-p_0(z)\le p_1(z)\). The first contribution is therefore at most \(2p_1(z)p_1(w)\). The remaining signed difference of squares is bounded above by twice the positive part of the normalized cut interaction
+\[
+ \mathcal I(C_z,C_w)=
+ \frac{G_{D\setminus C_z}(x,y)+G_{D\setminus C_w}(x,y)
+             -G_D(x,y)-G_{D\setminus U}(x,y)}{G_D(x,y)},
+\]
+where every deleted correlation is zero if a mark is removed. This is because \(R_{C_z}\widetilde D_w-b=\mathcal I\), and the two nonnegative terms being squared are at most one. We obtain
+\[
+ \boxed{\quad
+ p_2(z,w)
+ \le 2p_1(z,w)-p_0(z,w)+2p_1(z)p_1(w)
+   +2E_{00}[\mathbf1_{M_zM_w,\,C_z\ne C_w}\mathcal I_+].
+ \quad}
+ \tag{41}
+\]
+This upper retains no dominant \(z,w\) pairing outside the cut-interaction term.
+
+The sign of \(\mathcal I\) is not fixed, and a positive cut interaction need not just be a small \(\tanh\) saturation error at small \(G_D(x,y)\). Here is a finite retained cubic check. Index the \(3\)-by-\(3\) planar sites by \(3i+j\), \((i,j)\in\{0,1,2\}^2\), and retain the edges \(01,03,12,25,34,36,45,47,67\), all at the same \(t\). Choose \(x=6,y=5,z=3,w=7\). For singleton missed components the four two-point coefficients are
+\[
+ G_D=\frac{2t^3+t^5+t^7}{1+t^4+t^6+t^8},\qquad
+ G_{D\setminus z}=t^3,\qquad
+ G_{D\setminus w}=\frac{t^3+t^5}{1+t^6},\qquad
+ G_{D\setminus\{z,w\}}=0 .
+\]
+The first denominator is the cycle polynomial of the two basis cycles of lengths \(4,6\), with symmetric difference of length \(8\); toggling them against the length-\(3\) source path gives the displayed numerator. The remaining graphs reduce to the indicated serial and parallel paths. The numerator of
+\(\tanh(\operatorname{arctanh}G_{D\setminus z}+\operatorname{arctanh}G_{D\setminus w})-G_D\)
+over its positive denominator is \(t^7(1-t^4)(1-t^6)>0\). Thus even passing to effective coupling does not give the needed deterministic sign. Attaching a common bridge tail to \(x\), and making its other end the new source mark, multiplies all four \(G\)'s by the same power of \(t\), leaving the positive normalized \(\mathcal I\) unchanged as \(G_D(x,y)\to0\). Both missed singleton records have fixed positive probability in \(Q^{0,0}\) on the base graph, unaffected by adding that tail. These are tests on retained graphs, not counterexamples to a scale-specific averaged estimate in the homogeneous state.
+
+To see the exact gain still possible in the Coulomb geometry of (36), for \(x,y\) and both observer ports at mutual source-observer separations \(\asymp r\) use [Aizenman–Duminil-Copin, Proposition A.3 (A.11)](https://arxiv.org/html/1912.07973v4#S5.SS2) for \(p_1(z,w)\). It gives \(p_1(z,w)\lesssim G(z,w)/r\), and \(p_1(z)p_1(w)\lesssim r^{-2}\). The first three terms of (41), after switching and dividing by the actual single-component \(q\), then contribute at most \(C\varepsilon^{-1}[G(z,w)/r+r^{-2}]\), with \(\varepsilon=q/G(x,y)^2\). This is summable in the energy calculation (37): \(\sum_{|u|\le Cr}G(u)^2/r=O(1)\). Thus an estimate on the last term of (41) with the same \(\lesssim G(z,w)/r+r^{-2}\) bound (or an energy-summed version) would remove the logarithmic proximity cost without a change of source law. It requires the averaged positive cut interaction of two disjoint **missed** reference components, not the deterministic sign ruled out above. That estimate and the conditional mass and hit-normalization inputs remain open. The upper comparisons for the original single odd events still pass by fixed-window exhaustion as in (34); this localized bound makes no use of a two-current lower.

@@ -20,7 +20,8 @@
 * [纵向键无谱隙](../work/bond-spectral-gap.md)：临界真纵向键的法向谱无正谱隙，\(\mu_{\rm b}([0,s])\ge\exp[-Cs^{-2}\log^2(1/s)]\)；强度还不到所需的 \(s^4\)。结合[热响应的完整奇边分量分解](../work/odd-component-thermal.md)，全空间单无源奇边连接沿轴也没有正指数衰减率，但还未得到角盒限制或容量下界。
 * [支撑面重根](../work/odd-component-reroot.md)：沿一列趋于无穷的尺度，可将全空间完整奇簇以次指数概率重根到支撑面，并保在同阶半盒。真实轨迹的一个全局极值接点能接回该簇；宽度给 \(R/\log R\) 容量证书，固定比例需要的 \(R\) 量级和足够概率仍未得到。
 * [近端换线](../work/bond-spectral-gap.md#6-a-smaller-surgery-cost-if-the-two-through-colors-come-close)：若实际两色长连通簇在两端分别进入同一个半径 \(d\) 的盒，局部换线只付 \(e^{Cd}\) 及盒位、入口计数，不再按源距离指数付费。固定 \(d\) 的接近事件若有统一正概率，会在正 Coulomb 分支给纵向键的 \(T^{-4}\) 下界；事件尚未证。
-* [平均近对与条件多点](../work/bond-spectral-gap.md#7-a-smaller-deterministic-terminal-scale-from-an-averaged-near-pair)：平均近对中心后，只需宽度 \(O(n d_n^{1/3}+\log n)\) 的换线域，正 Coulomb 分支的全空间奇边连接下界因此加强为 \(\exp[-o(\sqrt T)]\)。另一方面，[条件于远点命中的多点访问](../work/odd-component-multihit.md)仍缺相对越界控制；四点能量的近对预算仍有对数，不能倒用双电流命中率作为单条条件分母。
+* [平均近对与定量缺陷](../work/bond-spectral-gap.md#7-a-smaller-deterministic-terminal-scale-from-an-averaged-near-pair)：平均近对降低换线费用；[同一源函数的单尺度版本](../work/coulomb-deficit-audit.md)只用 \(d_{\lceil\sqrt T\rceil}\) 就给正 Coulomb 分支上的下界 \(\exp[-C\sqrt T d_{\lceil\sqrt T\rceil}^{1/8}]\)。实际 Coulomb 振幅漂移给严格分离的格点 Laplacian 误差，离全四阶缺陷仍缺定量延拓。
+* [条件近点对](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)：用四点同簇而非仅偶划分，已控项改进到 \(G(z,w)/R+R^{-2}\)，能量不再产生对数。余下是两个不同且未命中源的真空分量的正删域交互；仍缺它在实际模型里的平均上界、原单簇命中率和相对越界控制。
 
 三条路线中优先合接前两条：远端锚点移掉一条有限长腿，剩下在固定比例三点窗内控制真实原生簇上试探荷的近点对能量。窄管逃逸和已有质量下尾尚不能支付该能量。偶通道若再推进，应选择能比较两种真实配对尺度的非等距操作。
 

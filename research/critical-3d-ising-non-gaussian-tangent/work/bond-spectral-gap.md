@@ -189,3 +189,5 @@ For completeness, the outer repeated-near-label contribution yields \(d_n\gtrsim
 \tag{10}
 \]
 The logarithms in (9) are absorbed here: the repeated-label bound gives \(D_{\lceil\sqrt T\rceil}\gtrsim T^{-3/2}\), which also ensures \(n=O(T^{3/4})\) and \(\sqrt T D_{\lceil\sqrt T\rceil}^{1/6}\gtrsim T^{1/4}\). This improves only the conditional bulk stretched rate, not the unconditional bound in §5. No fixed-ratio OPE floor, polynomial thermal lower or confined odd connection is inferred.
+
+The [classical-deficit audit](coulomb-deficit-audit.md) obtains a companion one-scale lower \(\exp[-C\sqrt T\,d_{\lceil\sqrt T\rceil}^{1/8}]\) on the same branch, and identifies the missing finite-mesh continuation in a direct attempt to bound \(d_n\) by the magnetic amplitude drift.
