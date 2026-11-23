@@ -432,3 +432,26 @@ In (62) the first moment is consequently at least \(c/\log(2+R)\). The near-pair
  \tag{64}
 \]
 on an unbounded subsequence of actual SQ records. Here the exponent \(1/5\) is assigned to the \(A_R^{-4}\) term and \(4/5\) to the \(A_R\) term, so \(A_R\) cancels. As in (62), the same crossed weights and fixed outer plateau allow this as a lower on a normalized fixed-shape fourth deficit. This is an unconditional finite-size baseline, not an order-one bound.
+
+## Testing a separated-source mass response at scale \(1/h_R\)
+
+In NMT the mass-scale logarithm enters before any native charge is chosen. NMT13 upper bounds the **auxiliary** subcritical bubble by a critical local Gaussian bubble \(\mathcal B_s\) plus its susceptibility-dependent far tail. Integrating the original susceptibility differential inequality produces the term \(\mathcal B_s/u\) in NMT17. The row-sum estimate in NMT20 then divides this by \(\lambda_s\). At bounded SQ height \(\lambda_s\asymp h_R^{-1}\), so this term is of order \(\log R\), not a useful Laplace-transform upper, at \(u\asymp h_R\). The other term of NMT20 can be made small by choosing a large fixed prefactor in \(u=Lh_R\).
+
+Changing the deterministic positive source to a localized cross-sector pair does not improve that row-sum proof. For coefficient functions \(f,g\ge0\) supported in a fixed \(O(R)\) box inside the SQ margins, local Schur bounds give
+\[
+ V_c(f,g):=\sum_{a,c}f(a)g(c)G_c(a,c)
+ \le C R^3h_R\|f\|_2\|g\|_2 .
+\]
+The proof of NMT18 is termwise in the endpoints and so applies to the exact critical law with weights \(f(a)g(c)G_c(a,c)/V_c(f,g)\), preserving the *same* coefficients at the auxiliary temperature. But plugging \(V_{\beta(u)}(f,g)\le\chi_{\beta(u)}\|f\|_2\|g\|_2\) into that proof cannot yield a better denominator scale by reshaping \(f,g\). No native stochastic comparison between sources is used. Also at every fixed \(L>0\), the actual auxiliary bubble \(B_{\beta(Lh_R)}\) diverges along the sequence: finite-window correlations converge monotonically to \(G_c\) as \(Lh_R\to0\), and the critical bubble is unbounded. Thus an \(O(1)\) upper on the actual bubble is not a viable replacement for NMT13 there.
+
+A direct test that avoids the susceptibility altogether is possible on the same separated sector, but requires a new temperature response. For fixed distinct marks \(a,c\), the original record identity (NMT18) and its sourceless exterior monotonicity give
+\[
+ E_{Q_c^{ac}} e^{-u|\xi|}
+ \le \frac{G_{\beta(u)}(a,c)}{G_c(a,c)}
+ \le C\exp[-c R m_{\beta(u)}],
+ \qquad \beta(u)=\operatorname{arctanh}(e^{-u}\tanh\beta_c).
+ \tag{65}
+\]
+Here \(|a-c|_\infty\asymp R\) within the SQ margins, and \(m_\beta\) is the actual axial spin mass. For the last inequality use MMS to bound \(G_\beta(a,c)\) by the axial correlator at that distance, the positive normal transfer measure to extract \(e^{-m_\beta\lceil |a-c|_\infty/2\rceil}\), and \(G_{\beta(u)}(\lfloor|a-c|_\infty/2\rfloor e_1)\le Ch_R\) by critical monotonicity and SQ. The lower \(G_c(a,c)\gtrsim h_R\) cancels this amplitude. The identity is first finite-volume for fixed marks, and passes by original complete-record free exhaustion at fixed \(R\); the auxiliary correlation needs only the ordinary spin limit.
+
+If \(R m_{\beta(Lh_R)}\) were sufficiently large at some fixed \(L\) on the SQ subsequence, (65) with \(u=Lh_R\) would give a uniform positive chance for \(|S|\gtrsim_L1/h_R\) on the original separated sector, by the elementary Laplace lower-tail test and \(|\xi|\le3|S|\). Localization could then use the previously paid full-source containment and a sector of positive source weight. This derivation does not assume that the necessary response holds. The current SQ/NMT estimates at \(u=Lh_R\) do not give the required magnetic-mass crossover, nor directly a strict separated ratio below one. Thus this fixed-source test separates an exact bubble-free Laplace comparison from the missing attenuation estimate at distance \(R\); it has not improved the native lower tail.
