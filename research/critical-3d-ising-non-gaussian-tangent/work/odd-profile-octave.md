@@ -54,3 +54,43 @@ The untruncated kernel uses a common near cube of size \(R\), not strict support
 Summing (2) over the three coordinates avoids spin-direction zeros at small frequency. For \(s\to\infty\), its multiplier is bounded above by \(C\min(a^2,a^{2-4k})\) with \(a=s|\xi|\) for \(\xi\neq0\), and bounded below on any fixed nonzero band \(c_1\le a\le c_2\). The upper uses \(\Lambda(\xi)\asymp|\xi|^2\) on the torus fundamental cube; the lower uses \(\sum_i\sin^2\xi_i\asymp|\xi|^2\) on that shrinking lattice band. Because \(\sum p=1\), a positive lower bound for the sum of the three odd-profile energies along a subsequence is **equivalent** to a positive lower bound, along a subsequence, for the mass in some such band. A large pure zero mode does not count. In particular at fixed \(s/R=\rho\) this is an actual nonzero \(O(1/R)\) marked DSS band, not ordinary magnetic low-frequency power. The historical SQ comparison, positive mixed test weight and nearest-neighbor energy estimate do not give such a band lower. On the conditional positive Coulomb branch the actual \(p(\xi)\le D_*\to0\) excludes it, since the band contains only a bounded number of frequencies. Thus a proof of the band floor from further critical information would also exclude that branch. No countermodel is used in this criterion.
 
 Finally, at outer dilation \(R\mapsto2R\) the actual \(M_R\), per-site \(F_x\), and marked spectral probabilities change. Formula (3) uses the **same physical \(M_R\) and the same actual \(p\)**, and pays the near-profile part of transport only. Even smooth positive far reweighting that is pointwise comparable permits comparison of norms only for the same signed physical source. Re-normalizing the site responses against the new far source can mix Fourier modes and requires its own original-model estimate. Neither (3) nor ordinary low-frequency doubling of the spin structure factor supplies it.
+
+## Single-site conditional-mean test
+
+For a near site \(x\), set \(m_x=\mu_c[\sigma_x\mid \sigma_{\ne x}]\), \(e_x=\sigma_x-m_x\), with the far \(M_R\) supported away from \(x\). The exact mixed fourth form on these variables satisfies
+\[
+ Q^{M_R,M_R}(e_x,\sigma_y)=
+ -\mathbf 1_{\{x=y\}}\operatorname{Cov}_c(1-m_x^2,M_R^2).
+\]
+Indeed \(\mu_c[e_x M_R]=0\); conditional centering kills the square insertion off the diagonal, while \(\mu_c[e_x\sigma_x\mid \sigma_{\ne x}]=1-m_x^2\). Thus replacing one spin slot of a Fourier mode by the sitewise conditional means only removes a diagonal contact. The contacts are too small for a fixed-band lower: physical coefficients in a mode are \(O(R^{-3}/h_R)\), and Cauchy–Schwarz with the positive-probe fourth moment already bounds each contact by \(O(h_R)\). The total is \(O((R^3h_R)^{-1})=o(1)\) on SQ (already \(O(R^{-1})\) from its \(h_R\gtrsim R^{-2}\) bound). Native local-even fusion can further lower the contact bound but cannot generate an order-one mode. The conditional mean \(\tanh(\beta_c\sum_{z\sim x}\sigma_z)\) also involves nonlinear odd products; the spin-linear marked DSS sign does not give a comparison for their aggregate contribution. This excludes obtaining the band floor directly from the single-site innovation term, not from all uses of the Markov property.
+
+## Complete FK clusters and the heat-filtered signed spectrum
+
+There is an exact positive **high-pass** identity, but it does not isolate a macroscopic band. Work in the actual free Edwards–Sokal law, first in finite volume and then exhaust at fixed probe supports. Let \(K\) run over complete FK clusters, \(m_K=\sum_{a\in K}b(a)\ge0\) their far masses, and let
+\[
+ y_K(\xi)=N^{-1}\sum_{z:\,\pi(z)\in K}
+             F_{\pi(z)}^{-1} e^{-i\xi\cdot z},\qquad B=\sum_K m_K^2.
+\]
+Write \(A_\xi=\sum_K|y_K(\xi)|^2\) and \(C_\xi=\sum_K y_K(\xi)m_K\). Conditional on FK, independent centered cluster signs have fourth cumulant \(-2\). The resulting conditional Wick subtraction gives
+\[
+ p(\xi)=|\mathbb E C_\xi|^2
+   -2\mathbb E\operatorname{Re}\sum_{K<K'}m_Km_{K'}y_K(\xi)\overline{y_{K'}(\xi)}
+   -\tfrac12\operatorname{Cov}(A_\xi,B),
+ \qquad \mathbb E C_\xi=\mathbf1_{\{\xi=0\}} .
+\tag{5}
+\]
+The last equality uses exact crossed normalization \(F_x\). In particular, at a nonzero frequency the same-cluster conditional cumulant is canceled by the within-record square of the crossed response: if at most one complete cluster hits both probes, the entire pair term in (5) is zero, however large that cluster. Reflection of an odd profile can make the mean crossed response zero, but does not remove this cancellation since its squared conditional response is reflection-even.
+
+Put \(H_t(z-w)=N^{-1}\sum_\xi e^{-t\Lambda(\xi)}e^{i\xi\cdot(z-w)}\ge0\), the labeling torus heat kernel. Let \(A_t=\sum_\xi e^{-t\Lambda(\xi)}A_\xi\); in configuration space it is an ordered same-cluster sum with nonnegative weights, hence FK increasing. At \(t=0\) it is deterministic, \(N^{-1}\sum_z F_{\pi(z)}^{-2}\). The covariance \(\operatorname{Cov}(A_t,B)\) is therefore nonnegative by FK-FKG. Similarly \(D_t(K,K')=\sum_\xi e^{-t\Lambda(\xi)}y_K(\xi)\overline{y_{K'}(\xi)}\) is real and nonnegative: its configuration-space kernel is \(H_t/N\) times the positive response factors over the two cluster footprints. Summing (5) gives
+\[
+ \boxed{\displaystyle
+ \sum_\xi (1-e^{-t\Lambda(\xi)})p(\xi)
+   =2\mathbb E\sum_{K<K'}m_Km_{K'}D_t(K,K')
+      +\tfrac12\operatorname{Cov}(A_t,B).}
+\tag{6}
+\]
+This uses actual full clusters; there is no independent replacement of an exterior partition.
+
+For \(t\asymp R^2\), the left side includes *all* \(s|\xi|\gg1\) with weight close to one. The profile in (2) excludes precisely those frequencies. Taking a difference of heat times to obtain that exclusion replaces \(H_t\) by \(H_{t'}-H_t\), a zero-sum, nonzero signed kernel. Neither the separate FK merging monotonicity for \(A_t\) nor the pointwise sign for \(D_t(K,K')\) survives that operation: merging two clusters changes \(A_{t'}-A_t\) by the sum of the signed kernel across their two footprints. A lower for a single complete through-cluster does not pay the first term of (6), let alone its signed heat-time difference. The missing lower is quantitative geometry for correlated *distinct* through-cluster footprints on that heat-time difference, or a signed covariance estimate that pays it. The exact heat positivity after summing frequencies does not provide that band lower.
+
+For instance for \(t\asymp R^2\), \(t'/t>1\) fixed, the heat difference is already negative at a nearest-neighbor displacement for large \(R\): at zero its negative magnitude is at least \(c/N\) using one lowest Fourier frequency, while changing to that displacement affects either heat kernel by \(O(N^{-1}R^{-2})\) by the Fourier cosine bound. Since the difference sums to zero, some other displacement has positive weight. At the spectral level the high-pass endpoint positivity alone cannot force a difference: on the hypothetical Coulomb branch, the genuine escape estimate from the [actual folded spectrum](ope-even-flow.md#9-averaging-translations-gives-an-exact-signed-spectrum-but-no-fixed-ratio-mass) implies both high-pass expressions tend to \(1\) at these times, and their difference tends to zero.
