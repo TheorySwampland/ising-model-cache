@@ -259,3 +259,61 @@ There is a related control that does not count boundary weights at all. Put \(T_
  \tag{50}
 \]
 Thus inside \(a=\lfloor\sqrt u\rfloor\) a loss of order one has outer probability \(O(u^{-1})\), and those exceptional records are already summable in (46). This says nothing comparable about deleting **all** of \(T\); at proportionate radii even (50) gives only order one. Equations (49)–(50) do not imply a flux lower on the tilted double-large records or an attenuation upper for them. The outstanding mechanism would have to couple the interior correlation loss (or the remainder of the full deletion) to the other component's miss tilt at \(h=h(u,R)\). Neither a bound on removed boundary mass nor the critical \(\phi_\varnothing\ge1\) supplies that coupling.
+
+## Product-record comparison and its marked cost
+
+Work on finite \(D\) with disjoint complete missed double-current records \(S,T\) at \(z,w\); deleting a set removes all incident edges. Write \(Z_j(H)\) for the single-current partition with sources \(j=0\) or \(j=1=xy\), and
+\[
+ J_j(S,T)=
+ \frac{Z_j(D\setminus(S\cup T))Z_j(D)}
+ {Z_j(D\setminus S)Z_j(D\setminus T)} .
+\]
+For fixed complete current records, all their occupied edges and individual local weights cancel in the ratio of the true joint **vacuum** record law to the product of the two original vacuum marginals. The ratio is \(J_0^2\) on the disjoint record set. The vacuum log-supermodularity follows by \(\partial_e\partial_f\log Z_{\mathrm{Ising}}\ge0\) (GKS), subtracting edge-additive normalization terms before taking the mixed difference. Thus \(J_0\ge1\), including when the two incident edge sets overlap: write the comparison as set log-supermodularity for the two retained graphs. Zero contributions are omitted. For source-containing components one still uses the vacuum ratio; the source factor is invoked only for records avoiding both sources.
+
+The positive excess mass of the joint disjoint law over independent disjoint vacuum records is exactly
+\[
+ E_{\rm prod}[1_{\{S\cap T=\varnothing\}}(J_0^2-1)]
+ = P_{\rm prod}(S\cap T\ne\varnothing)-Q^{00}_D(z\leftrightarrow w)
+ \le \sum_v G_D(z,v)^2G_D(w,v)^2.
+ \tag{51}
+\]
+The equality sums over *all* disjoint vacuum records, not just those missing the sources, and uses that distinct actual components are disjoint. On the critical Coulomb branch the last convolution is \(O((1+u)^{-1})\), by splitting around \(z,w\) and dyadic summation farther out. The upper extends to any subevent by positivity.
+
+On the both-source-missing records, \(R_{S\cup T}=R_SR_TJ_1/J_0\) if the individual source partitions do not vanish. Thus \(Y=R_S-R_{S\cup T}\), the weight in (45), splits as
+\[
+ Y=R_S(1-R_T)+R_SR_T(1-J_1/J_0).
+ \tag{52}
+\]
+There is no general log-supermodular sign for the **relative** \(J_1/J_0\); deleting different branches of a two-path cycle can make \(R_{S\cup T}=0<R_SR_T\), whereas deleting two distinct sites on the same branch gives \(0<R_{S\cup T}=R_S=R_T<1\), hence \(R_{S\cup T}>R_SR_T\). Inserting only (51) when comparing the first term to independent records costs \(O((1+u)^{-1})\) in unnormalized \(\Lambda\), rather than \(p_1(w)O((1+u)^{-1})\): the needed stronger overlap error is weighted by a source miss loss. The second term requires an additional source-relative partition interaction, not the vacuum excess itself. These facts prevent replacing the actual marked law by independent complete records.
+
+One part can be discarded without a decoupling argument. For any fixed \(\delta>0\), the contribution to (45) from \(M_z\) with \(1-R_S\ge\delta\) is at most \(\delta^{-1}p_1(z)p_1(w)\). Indeed \(E_{00}1_{M_z}(1-R_S)=p_1(z)-p_0(z)\), and the conditional expectation of \(Y\) in the true deleted graph is at most \(p_1(w)\) by (41). In the critical Coulomb geometry this part costs \(O_\delta(R^{-2})\) in \(\Lambda\); it is already energy-summable. The part with little individual effect is where joint deletion of alternative routes can dominate, exactly the source-relative term of (52). The product comparison has not paid that term or a marked version of (51), and all contributions to the original conditioned pair still carry \(G_D(x,y)^2/q\).
+
+## The marked overlap retains a four-point subtraction
+
+On finite \(D\) define the positive measure \(d\mu_w=1_{\{x\notin C_w\}}(1-R_{C_w})\,dQ^{00}\) on the complete vacuum record and write \(\mu_w(v)=\mu_w(v\in C_w)\). Its total mass is \(p_1(w)-p_0(w)\). For distinct marks \(x,y,w,v\), switching the pair \(w,v\) gives
+\[
+ Q^{xy,0}(w\leftrightarrow v)=
+ \frac{G(w,v)}{G(x,y)}\langle\sigma_x\sigma_y\sigma_w\sigma_v\rangle .
+\]
+Indeed the connectivity constraint transfers the sources \(wv\) to the vacuum color; in the switched law that color already connects \(w,v\). Subtracting the visits in records missing \(x\) thus gives the exact identity
+\[
+ \mu_w(v)=Q^{xy,0}(x,w,v\text{ common})-Q^{00}(x,w,v\text{ common})
+ -\frac{G(w,v)}{G(x,y)}
+    \operatorname{Cov}(\sigma_x\sigma_y,\sigma_w\sigma_v).
+ \tag{53}
+\]
+The covariance is nonnegative by GKS. More sharply, [Aizenman–Duminil-Copin (A.12)–(A.13)](https://arxiv.org/html/1912.07973v4#S5.SS2) bounds the sourced triple by the sum of the two visit-chain products, each with coefficient one, minus \(p_1(w)G(w,v)^2\). Those two products cancel the crossed Wick products of the covariance in (53). Writing \(U_4\) for the fourth cumulant, Wick switching yields
+\[
+ 0\le \mu_w(v)\le
+ \frac{G(w,v)(-U_4(x,y,w,v))}{G(x,y)}
+ -p_1(w)G(w,v)^2-Q^{00}(x,w,v\text{ common}),
+ \qquad
+ \frac{G(w,v)(-U_4)}{G(x,y)}
+ =2G(w,v)^2Q^{xy,wv}(x\leftrightarrow w).
+ \tag{54}
+\]
+All terms use the same finite graph; no augmentation or change to the final \(q\) is used. The identity shows the precise remaining proximity gain is itself a crossed four-point restriction, not a factor coming for free from the vacuum margin.
+
+For an independent vacuum \(z\)-record and marked \(w\)-record, the overlap cost is at most \(\sum_v G(z,v)^2\mu_w(v)\). On a macroscopic guard where \(v\) remains distance \(\asymp R\) from the sources, dropping the covariance in (53) gives \(\mu_w(v)\lesssim p_1(w)k(w-v)\). Its convolution on scales \(u\lesssim |v-w|\lesssim R\) has the bound \(C p_1(w)[1+\log(R/(1+u))]\), not \(C p_1(w)/(1+u)\). This is a marginal logarithm in the **upper bound**, not a proved lower or divergence of the actual overlap. On the unrestricted sum, the omitted \(O(R)\)-balls near either source pay \(O(R^{-1})\): \(G(z,v)^2\lesssim R^{-2}\), and (A.11) bounds the marked occupation by \(C R^{-1}[k(x-v)+k(y-v)]\). Beyond a sufficiently large \(O(R)\)-ball use instead \(\mu_w(v)\le G(w,v)^2\); the squared-kernel product has total tail \(O(R^{-1})\). Repeated labels do not alter this estimate: \(\mu_w(x)=0\); \(y\) lies in the source ball and the two-mark bound there is \(O(R^{-2})\); \(\mu_w(w)=p_1(w)-p_0(w)\). Since \(p_1(w)\asymp R^{-1}\) on the Coulomb branch, the unrestricted upper has the same order as the guarded logarithmic upper.
+
+Keeping (54) would pay the desired \(p_1(w)/(1+u)\) if its \(G(z,v)^2 G(w,v)^2\)-weighted crossing average were \(O(p_1(w))\), or if the signed subtractions achieved that bound after summation. Neither follows from the present four-point inequalities: the crossed Wick products used to bound \(-U_4\) reproduce the same marginal convolution. This calculation controls an independent marked overlap **input**, not the true disjoint-record multiplier or the source-relative term of (52), and does not establish marked decorrelation.
