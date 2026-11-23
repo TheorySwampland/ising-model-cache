@@ -1,6 +1,6 @@
 # 三维临界 Ising 非高斯性：研究边界与推进原则
 
-> Physics is mathematics at large scales.
+> Physics is literally mathematics at large scales.
 
 更新：2026-11-23。本文是两条非高斯性路线共用的维护笔记，不改变原题、研究单元的验收口径或任何结论的证明状态。推导和当前卡点以各单元为准：[停尺度 BT27](../research/critical-3d-ising-ope-scale/output/status.md)、[随机电流 SP17](../research/critical-3d-ising-non-gaussian-tangent/output/status.md)。
 
