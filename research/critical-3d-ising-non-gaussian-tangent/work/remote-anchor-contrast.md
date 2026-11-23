@@ -145,3 +145,56 @@ The canonical axial covariance has a genuine *one-vector* native spectrum. In th
 Both endpoints of each bond are on its indicated strict side before reflection; the offset three comes from translating the reflected bond at \((-2,-1)\) back to \((0,1)\). The possible zero-transfer atom has no contribution at \(n\ge1\). This is the local normal spectrum, not the tangentially averaged energy spectrum. The actual local pointwise thermal upper estimate in [native critical rate, E11/E15](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#pointwise-native-energy-covariance) yields \(\mu_{\rm b}([0,s])=o(s^2)\) by the same positive Laplace cutoff.
 
 An actual lower spectral mass \(\mu_{\rm b}([0,s])\gtrsim s^4\) at all sufficiently small \(s\) would pay \(H(n)\gtrsim n^{-4}\) immediately, hence the sought denominator by (5). Conversely \(H(n)\gtrsim n^{-4}\), with the inherited \(H(n)\lesssim n^{-2}\), forces at least \(\mu_{\rm b}([0,s])\gtrsim s^4/(\log(1/s))^4\). Indeed take \(n\asymp A s^{-1}\log(1/s)\) for a sufficiently large constant \(A\), and bound the portion \(\lambda>s\) by \(e^{-ns/2}H(\lfloor n/2\rfloor)=o(n^{-4})\). The remaining part is at most \(\mu_{\rm b}([0,s])\). Neither this lower spectral mass nor a smaller lower that would jointly suffice with the signed numerator in (33) follows from the known upper estimate. Thus the two-current guarded route has not paid the \(T^{-4}\) thermal floor. It leaves a canonical fixed-bond spectral lower target and the explicit, nonnegligible exterior price for any direct half-space certificate, rather than a lower bound for general ferromagnets.
+
+## 4. Same-site transfer sum rule: the magnetic soft spectrum does not pass through the bond insertion
+
+There is an exact relation between the total mass of the canonical longitudinal bond measure and the odd spin measure. It does not intertwine their spectral projections. This can be checked in the actual infinite critical state without a finite transverse-cylinder approximation.
+
+Use the site-reflection OS space with cylinders supported at normal coordinate \(t\ge0\), including the reflection plane itself. The unit shift \(\mathcal T\) is a positive contraction. Indeed it is symmetric by stationarity; for a cylinder \(F\), Cauchy–Schwarz gives \(\|\tau_nF\|_\theta^2=\langle F,\tau_{2n}F\rangle_\theta\le\|F\|_\theta\|\tau_{2n}F\|_\theta\), and iteration together with the uniform bounded-cylinder norm estimate gives \(\|\tau_nF\|_\theta\le\|F\|_\theta\). This also preserves null vectors. Positivity follows by applying bond reflection at \(t=1/2\) to \(\tau_1F\). Let \(\Omega=[1]\). Multiplication by the single plane spin \(\sigma_0\) acts as a self-adjoint unitary \(B\), since reflection fixes this spin and its square is one; no multiplication by a general off-plane spin is asserted to be a bounded OS operation. Set
+\[
+ \psi=B\Omega,\qquad m_b=G(e_0),\qquad
+ W=(B\mathcal T B-m_b)\Omega=B(\mathcal T-m_b)\psi .
+\]
+Thus \(W\) is the canonical centered longitudinal bond at \((0,1)\), and \(Q_{\rm b}=\mathcal T W\) is the strictly positive bond in (6). Spin reversal makes \(\psi\) odd and \(W\) even; both are orthogonal to \(\Omega\). Their moment identities include
+\[
+ \langle\psi,\mathcal T^n\psi\rangle_\theta=G(ne_0),\qquad
+ \|W\|_\theta^2=G(2e_0)-G(e_0)^2,\qquad
+ \mu_{\rm b}(d\lambda)=e^{-2\lambda}\mu_W(d\lambda).
+\tag{7}
+\]
+The second formula uses \(B^2=1\) and stationarity, and is exactly the covariance of two adjacent longitudinal bonds sharing one site. It is a **total** mass relation, not a low-energy one. In particular the required lower bound in §3 is equivalent to the same lower for \(\mu_W([0,s])\).
+
+Put \(P_s=\mathbf 1_{\{\mathcal T\ge e^{-s}\}}\). On \(A_c>0\), the actual spin Coulomb asymptotic gives \(\|P_s\psi\|_\theta^2\asymp s\). For the upper bound use \(G(\lfloor1/s\rfloor)\) and the positive Laplace cutoff. For the lower take \(n=\lfloor A/s\rfloor\) for a fixed sufficiently large \(A\); the portion \(\lambda>s\) of \(G(ne_0)\) is at most \(e^{-ns/2}G(\lfloor n/2\rfloor e_0)\le C e^{-A/3}/n\), smaller than half its positive Coulomb lower \(c/n\). On the other hand, the actual local thermal upper estimate following (6) gives \(\|P_s W\|_\theta=o(s)\), unconditionally. As \(m_b<1\) by finite energy,
+\[
+ \|B P_s(\mathcal T-m_b)\psi\|_\theta\asymp\sqrt{s},
+ \qquad
+ \boxed{\ \|[P_s,B](\mathcal T-m_b)\psi\|_\theta\ge c\sqrt{s}\quad(A_c>0).\ }
+\tag{8}
+\]
+Indeed \(P_sB(\mathcal T-m_b)\psi=P_sW=o(s)\), whereas the first displayed vector has the stated norm by the odd spectral lower mass and the unitary \(B\). This is a failure of the very substitution on this **actual** vector, not a generic example showing that a field operator can mix frequencies. The same-scale spin soft mass cannot simply be moved through the plane spin insertion; it would falsely predict bond spectral mass of order \(s\).
+
+The constant part of the putative odd continuation cancels even before estimating mixed soft modes. With \(P_s^{\rm ex}=P_s-|\Omega\rangle\langle\Omega|\),
+\[
+ P_s^{\rm ex}W=P_s^{\rm ex}B(\mathcal T-1)\psi,\qquad
+ \|P_s^{\rm ex}B(\mathcal T-1)P_s\psi\|_\theta
+       \le (1-e^{-s})\|P_s\psi\|_\theta=O(s^{3/2})\quad(A_c>0).
+\tag{9}
+\]
+The equality is \(B\psi=\Omega\), not an approximation of high transfer energies. The other summand involving \(1-P_s\) remains; even a nonzero lower on the norm of the soft spin part before \(B\) need not survive the even projection or cancellation with that other summand. Thus neither (7) nor (9) gives a lower for the full soft bond norm.
+
+There is a corresponding exact thermal-response distinction. Let \(\mathcal A=B\mathcal T B-m_b\mathcal T\). It preserves spin parity, and \(\mathcal A\Omega=W\). If a longitudinal bond \(e_j=\{je_0,(j+1)e_0\}\) lies **between** two same-axis spin insertions at \(0,ne_0\), \(0\le j<n\), then its single-coupling derivative is
+\[
+ \left.\partial_{J_{e_j}}\mu(\sigma_0\sigma_{ne_0})\right|_{\beta_c}
+ =\operatorname{Cov}(\sigma_0\sigma_{ne_0},\sigma_{e_j})
+ =\langle \psi,\mathcal T^j\mathcal A\mathcal T^{\,n-j-1}\psi\rangle_\theta .
+\tag{10}
+\]
+In the OS representation the first \(B\) on the right multiplies by the plane spin, the next transfer moves that insertion one step, and the second \(B\) introduces the other bond endpoint. Subtraction of \(m_b\mathcal T\) supplies the original centering. The same formula at fixed labels follows from a finite-volume local tilt, not differentiation through \(\beta_c\). In contrast, the desired longitudinal thermal autocovariance at separation \(n\ge1\) is \(\langle\Omega,\mathcal A\mathcal T^{n-1}\mathcal A\Omega\rangle_\theta\). Formula (10) probes the **odd** block of the insertion, not its even action on the vacuum. Responses of bonds outside the spin interval can involve even vectors, but with the entire length-\(n\) spin pair as their other vector; the fixed-local equivalence (5) then has constants depending on \(n\), and is not a macroscopic lower transfer.
+
+Even the zero-momentum response on this one time line only gives a different spectral moment. Perturb finitely many bonds of the line at a common infinitesimal strength, then increase that finite list. The response of the bond at zero converges by the actual \(o(n^{-2})\) upper to
+\[
+ (1-m_b^2)+2\sum_{n\ge1}\langle W,\mathcal T^{n-1}W\rangle_\theta
+ =(1-m_b^2)+2\int\frac{d\mu_W(\lambda)}{1-e^{-\lambda}}<\infty.
+\tag{11}
+\]
+This is a convergent sum of genuine coupling derivatives, not a derivative of an infinite perturbed specification. It fixes an inverse first moment, not a lower in each \([0,s]\); positivity alone supplies no reverse inequality for the required \(s^4\) mass. The available magnetic IR response, local contact sum rule, and this integrated thermal response therefore do not yield the requested one-vector lower. The new precise obstruction is (8) on the actual Coulomb branch; no such commutator lower is claimed without the spin soft lower mass.
