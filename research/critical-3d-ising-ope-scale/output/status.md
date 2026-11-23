@@ -1,175 +1,157 @@
 # 状态
 
-**尚未证明非高斯标度子列。** 本次接续提交 [7029e9348213992063efc4f991e0628813b6f674](https://github.com/ACACIA0047/ising-model-cache/commit/7029e9348213992063efc4f991e0628813b6f674)，继续沿同一个远端读出的有符号共同 Green 势推进。新引理把其无穷小响应改写成一个有限的远端铁磁耦合扰动，并给出不随近块大小增长的显式误差；同时证明任意零初始交叉增益线性源的真实有限方差下降。平方损失尚未给出目标要求的方向性正下界。
+**尚未证明非高斯标度子列。** 本次接续 [3c5b64bd0767f390ead5a49794122831f9d2f49b](https://github.com/ACACIA0047/ising-model-cache/commit/3c5b64bd0767f390ead5a49794122831f9d2f49b)，继续同一远端读出、同一原生出口律的有限扰动线。新增一项已经闭合的传递定理：有限扰动的正方向响应直接下界原场的物理 Binder 量，**不再需要减去固定的加性扰动预算**。真正的临界正响应仍未证明。
 
-## 新引理：有限远端扰动
+## 新引理：有限响应到原场 Binder
 
-完整推导见 [quadratic-tilt-response](../work/quadratic-tilt-response.md)。固定原状态的非负远源 \(M=M_R\)，令 \(v=\langle M^2\rangle_0\)、\(F_X=\langle XM\rangle_0\)，并定义辅助测度
+完整推导见 [tilt-binder-transfer](../work/tilt-binder-transfer.md)。保持原状态的远源 \(M=M_R\)，记
 \[
+v=\langle M^2\rangle_0,\quad F_x=\langle\sigma_xM\rangle_0,\quad
 \langle f\rangle_s=
 \frac{\langle f e^{sM^2/2}\rangle_0}{\langle e^{sM^2/2}\rangle_0},
-\qquad \lambda=sv\in(0,1).
+\quad s=\lambda/v.
 \]
-它只增加远源支撑内部的铁磁两体耦合；近区条件自旋律不变。所有源系数、初始增益和出口测度均冻结在原状态。目标仍是未扰动的、精确 \(\beta_c\) 最近邻无限体积自由态。
+扰动只用于测量响应；目标场始终是未扰动的、精确 \(\beta_c\)、零场无限体积自由态。全部源系数和出口概率都冻结在原状态。
 
-设 \(C_s\) 为包含各源的有限站点集上的两点矩阵，\(w\) 为 \(M\) 的系数，\(f=C_0w\)。证明了矩阵估计
+对近块 \(\tau\)，用既有原生游走
+\(P(x,z)=F_z/\sum_{w\sim x}F_w\)
+在其三倍缓冲域的出口律 \(\omega_\tau\)，定义
 \[
-\boxed{C_s\preceq C_0+\frac{s}{1-sv}ff^{\mathsf T}.}
+U_\tau=\sum_{x\in\tau}\frac{\sigma_x}{r^3F_x},\quad
+U_{{\rm out},\tau}=\sum_z\frac{\omega_\tau(z)}{F_z}\sigma_z,
+\quad\langle U_\tau M\rangle_0
+=\langle U_{{\rm out},\tau}M\rangle_0=1,
 \]
-证明使用 DSS 对任意外场的逐项截断相关上界：先以非负 \(w_iw_j\) 求和，再对任意有符号场方向二次求导，得到
-\(Q_s=-\kappa_{4,s}(\sigma_i,\sigma_j,M,M)\succeq0\)。随后直接积分
 \[
-C_s'=C_sww^{\mathsf T}C_s-\tfrac12Q_s,
-\qquad (C_s^{-1})'\succeq-ww^{\mathsf T}.
+\mathcal T_{\lambda,\tau}
+=-\frac1s\left[
+\langle(U_\tau-U_{{\rm out},\tau})U_\tau\rangle_s
+-\langle(U_\tau-U_{{\rm out},\tau})U_\tau\rangle_0
+\right].
 \]
-没有把 DSS 的逐项结论假装成外场协方差矩阵序，也没有把有限边际当成另一个两体 Ising 模型。
-
-对正线性源另由 GKS、Lebowitz 得到
+设 \(r=\rho R\)，横线仍为近父块内的均匀 cell 平均。对固定光滑正外包络 \(g\)，
 \[
-0\le\langle XY\rangle_s-\langle XY\rangle_0
-\le\frac{sF_XF_Y}{1-sv},
-\qquad F_X\le F_X(s)\le\frac{F_X}{1-sv}.
+B_R(g)=\frac{-\kappa_4(X_R(g))}{\operatorname{Var}(X_R(g))^2}.
 \]
-因此有限扰动余量
-\(E_s=C_0+sff^{\mathsf T}/(1-sv)-C_s\)
-既半正定又逐项非负。归一化后的核
-\[
-K^{(\lambda)}_{ij}
-=\frac{1-\lambda}{sF_iF_j}E_s(i,j)
-\]
-仍有对角元一、取值在 \([0,1]\)，且六点响应估计给出
-\[
-\boxed{|K^{(\lambda)}_{ij}-K_{ij}|\le\tfrac32\lambda.}
-\]
-这个误差不含小交叉增益的倒数，也不随 \(R\) 增大。
-
-## 同一个 Green 势的有限变化
-
-继续使用 [common-green-response](../work/common-green-response.md) 的原生游走及完整出口律：
-\[
-P(x,z)=\frac{F_z}{\sum_{w\sim x}F_w},\qquad
-U=\sum_x\frac{\mu_x}{F_x}\sigma_x,\qquad
-U_{\rm out}=\sum_z\frac{\omega_z}{F_z}\sigma_z,
-\qquad R_U=U-U_{\rm out}.
-\]
-其中 \(\mu\) 是边长 \(r\) 的近块均匀起点，\(\omega\) 是其三倍缓冲域的出口概率。两源的初始交叉增益均为一，因此 \(F_{R_U}=0\)。令
-\[
-\mathcal T_\lambda(r,R)
-=-\frac v\lambda
-\left[\langle R_UU\rangle_{\lambda/v}-\langle R_UU\rangle_0\right].
-\]
-新引理证明
+本轮证明了
 \[
 \boxed{
-|\mathcal T_\lambda-N_0|\le\frac{2\lambda}{1-\lambda},
-\qquad
-|\mathcal T_\lambda-N|\le\frac{2\lambda}{1-\lambda}+\frac Cr.
+B_R(g)\ge c_*\rho^{9/2}
+\overline{(\mathcal T_{\lambda,\tau}(\rho R,R))_+},
+\qquad 0<\lambda\le1/4.
 }
 \]
-这里 \(N_0=\tfrac12Q(R_U,U)\) 是完整出口势，\(N\) 是原目标点停时势；第二式仅在已有临界 SQ 几何上使用 \(0\le N_0-N\le C/r\)。对近父块作规定的均匀平均后误差不变。
+常数不随 \(R\)、允许的 dyadic \(\rho\) 或上述范围内的 \(\lambda\) 改变。这里控制的是完整物理四阶缺口，保留了远源自身及全部混合四阶响应；不声称单独的原始 \(2+2\) 条目也满足同样的相对比较。
 
-证明的关键是保留两个交叉增益的六点估计
+## 完整推导中的关键付款
+
+首先，Lee–Yang 的有限源乘积表示给出一个定量矩缺口估计。对正线性源 \(S\)、\(V=\langle S^2\rangle\)、\(q=-\kappa_4(S)\)，
 \[
-0\le\operatorname{Cov}_s(XY,M^4)
-\le12F_X(s)F_Y(s)\langle M^2\rangle_s.
+0\le(2k-1)!!V^k-\langle S^{2k}\rangle
+\le\frac{k(k-1)}6(2k-1)!!qV^{k-2}.
 \]
-它由 Newman 的正多项式递归不等式两次推出。结合精确二阶导数，两个正源相关的二阶响应均位于
-\([-v/(1-sv)^3,3v/(1-sv)^3]\)，故相减后可直接积分端点变化。逐个内部 Green 项取绝对值会留下 \(O(r^2)\) 占据时间；本引理避免了这一损失。
+正文从纯虚零点的标准乘积开始，用独立指标碰撞的并集界完整推出它；这只是标量整函数的系数证明，没有引入新的 Ising 采样律。原始来源为 Newman 1975 年论文的 Theorem 1 和 Proposition 2。
 
-矩阵引理还给出真实的
+其次，取 \(S=aX+M\)。Newman 的正多项式递归不等式保证每个混合 Wick 矩缺口非负；先抽取 \(X^2M^{2n}\) 的二项式系数，再求和，得到
 \[
-\operatorname{Var}_s(R_U)\le\operatorname{Var}_0(R_U).
+\boxed{
+0\le\frac{E_s(X,X)}s
+\le\frac{[-\kappa_4(aX+M)]\sqrt{1-sv}}
+{12a^2[1-s\operatorname{Var}(aX+M)]^{3/2}},
+}
 \]
-但是 \(\mathcal T_\lambda=E_s(R_U,U)/s\) 是混合矩阵元。半正定性只控制它的绝对值，不能给出所需正号或固定严格因子。此区别是本次已闭合引理与未闭合临界目标之间的边界。
-
-## 实际尝试及失败项
-
-[critical-flux-response](../work/critical-flux-response.md) 沿同一远端扰动检验临界有限集通量。若自由有限集避开远源，其受限配分函数及穿界耦合完全不变，通量本身的扰动导数为零。若改用全态 Simon 差值，精确 Green 加权响应为
+其中
 \[
-N_D^0=
-\frac{(\mathcal F_R^\circ)'(0)-(6t_c-1)\mathcal C_R/2}{6t_c}
-+O(r^{-1}),
-\qquad \mathcal C_R\ge0.
+E_s(X,Y)=\langle XY\rangle_0+
+\frac{s\langle XM\rangle_0\langle YM\rangle_0}{1-sv}
+-\langle XY\rangle_s,
+\qquad s\operatorname{Var}(aX+M)<1.
 \]
-两大项分别只有 \(O(r^2)\) 控制，必须保留它们的抵消。\(\mathcal C_R\) 已经扣除同对恒等项，不能再当作真空项删掉。
+实际配分函数小于 Gaussian 配分函数，产生的归一化修正为负，故可直接舍去；没有另添一个 \(O(\lambda)\) 常数。
 
-该尝试还得到实际临界窗口中的定量磁性余量：平滑远源给出
+再次，原生方向满足精确的一侧比较
 \[
-\frac{t_c\sum_{z\sim x}F_z}{F_x}-1
-=6t_c-1+O(R^{-2})\ge\frac15-O(R^{-2}).
+s\mathcal T_{\lambda,\tau}
+=E_s(U_\tau,U_\tau)-E_s(U_{{\rm out},\tau},U_\tau)
+\le E_s(U_\tau,U_\tau).
 \]
-正文以自避免路径展开和 GHS 证明 \(t_c\ge1/5\)，没有使用数值临界耦合。原磁性比较并未渐近饱和，不能先扔掉余量再求导；即使另行得到通量导数非负，交叉 Wick 响应也可完全支付该正号。仍需超出显式协方差项的方向性余量。
+这利用正源之间的逐项非负性，避免把表面支撑的出口源强行用体积包络逐系数支配。
 
-[block-projection-response](../work/block-projection-response.md) 对同一 \(N_0\) 积分掉整个近块。设外部条件均值 \(V=E[U\mid\mathscr F]\)，条件方差 \(v_\Omega=\operatorname{Var}(U\mid\mathscr F)\)，则严格有
+最后，设 \(A_\tau=\sqrt vU_\tau\)、\(B=M/\sqrt v\)，取
+\(S_\tau=\alpha A_\tau+B\)、\(\alpha=c_0\rho^{9/4}\)。已继承的 SQ 预算给
+\(\operatorname{Var}A_\tau\le C_0\rho^{-3}\)，从而
+\(\operatorname{Var}S_\tau\le9/4\)。统一 cell 平均中，\(k\ge1\) 个近端标签只损失 \(\rho^{-3(k-1)}\)。展开全部五种四阶项并除以 \(\alpha^2\)，最坏两项正好平衡为 \(\rho^{-9/2}\)，得到主引理。它使用原外包络的真实方差，未以交叉增益替代物理归一化。
+
+## 固定分离构形的验收也已支付
+
+若将来主引理右侧保留正下界，则 \(B_R(g)\ge b_*>0\)。本轮还证明：任一指定自旋对满足 \(|x-y|_\infty<dR\) 的四阶贡献至多为
 \[
-N_0=-\tfrac12\operatorname{Cov}(v_\Omega,M^2)
-+\tfrac12Q(V-U_{\rm out},V).
+C(d^3+R^{-3}).
 \]
-一般混合边界场下，第一项的正号未被假设。进一步构造真实最近邻诱导矩形环：即使第一项符号有利且 \(V=U_{\rm out}\) 精确成立，规定的增益归一化均匀近源仍满足
+关键是扣除同对恒等项后
 \[
-\eta_{\rm in}\longrightarrow\frac{1-t^2}{2(1+t^2)}>0,
-\qquad \frac{N_0}{\eta_{\rm in}}=O_t(L^{-2})\longrightarrow0.
+-\kappa_4(\sigma_x,\sigma_y,\sigma_a,\sigma_b)
+\le G(x-a)G(y-b)+G(x-b)G(y-a),
 \]
-固定 \(L/R\) 且保留宏观缓冲也成立。正文逐项计算其条件协方差核、出口律与外包络真实方差，并证明物理交叉 Wick 权重至多为 \(C_t t^{2R+L}\)。该有限薄图没有三维临界 SQ 性质，**不是目标态的反例**；它说明仅靠块条件化及有利平方符号仍不能取得严格因子。
+并且同一宽包络的单点响应不超过 \(Ch_R\)。六种近对窗口一起仍可删除，且 \(d>0\) 先固定再取大尺度。
 
-[residual-sign](../work/residual-sign.md) 还补上同一局部三次尝试的全温度证书：三个真实叶子组成的零交叉增益补偿奇场 \(Z_{ijk}\) 满足
-\(\operatorname{Cov}(Z_{ijk}\sigma_4,M^2)=t^3R_x(4)<0\)
-对所有 \(0<t<1\) 成立。整数高温多项式给出完整因子化。这排除补偿后保留孤立三次 Wick 正项的普适下界；不排除临界宏观 Green 平均的抵消。
+随后对 \(g\) 作有限平滑分割并取一个固定子列，得到四个彼此分离、在重标度坐标中固定的正源 \(g_1,\ldots,g_4\)。它们满足
+\[
+\operatorname{Cov}(X_R(g_1)X_R(g_2),X_R(g_3)X_R(g_4))
+\le(1-\epsilon)W_R,\qquad
+\frac{W_R}{\operatorname{Var}(X_R(g))^2}\ge c>0,
+\]
+其中 \(W_R\) 是两个交叉 Wick 项之和，\(\epsilon,c\) 都不随 \(R\) 缩小。这是某个固定正比例的宏观构形；不声称它就是预先指定的原始近融合窗口，也不声称对任意小比例都成立。继承的紧性和四阶矩收敛随后给非高斯子列。所有这些结论目前仍以临界正响应下界为条件。
 
-## 已付清的项
+## 实际尝试的失败
 
-| 项 | 已证明的预算或边界 |
-| --- | --- |
-| 共同 Green 权重 | 穿孔核换为同一出口核的代价 \(O(r^{-1})\)。 |
-| 重复点与条件自旋接触 | 局部偶函数协方差 \(\le C_f\max F_x^2\)，结合三维 Green 能量给 \(O(r^{-1})\)。 |
-| 固定局部场和简单游走 | [smooth-readout-response](../work/smooth-readout-response.md) 的 \(O(\rho^2)+O(r^{-1})\)；固定 \(\rho\) 下第一项必须保留。 |
-| 有限远端扰动 | 本次误差 \(2\lambda/(1-\lambda)\)，不含 Green 占据时间因子；固定 \(\lambda\) 时它不是 \(o_R(1)\)。 |
-| 恒等项 | 所有偶响应均从 \(\operatorname{Cov}(XY,M_R^2)\) 定义。 |
-| 物理四阶权重 | [critical-scale-weight](../work/critical-scale-weight.md) 给 \(B_R(g)\ge c\rho^3(1-\eta_{\rm in})\)，使用一个固定光滑外包络的真实方差。 |
-| 消失近对窗口 | 删除 \(|x-y|<\alpha r\) 的损失 \(O(\alpha^3)+O(r^{-3})\)；可在固定 \(\alpha>0\) 的壳中保留已有正缺口。 |
+[relative-tilt-obstruction](../work/relative-tilt-obstruction.md) 精确否定了本轮最先尝试的加强：仅用原始单个混合四阶缺口控制有限倾斜。在连通、同耦合的 U 形最近邻路径上，固定 \(\lambda\) 后，初始归一化混合缺口 \(K_0\to0\)，但有限缺口始终满足
+\[
+K^{(\lambda)}>\lambda+(1-\lambda)K_0.
+\]
+完整推导显示，遗漏的是远源及混合四阶响应。该例在固定近远比例下的真实 Wick 权重仍指数趋零；它只否定普适有限律估计，不是临界体态反例。新主引理正是通过保留完整正包络四阶量修复这一点。
 
-此前的 [innovation-correction](../work/innovation-correction.md) 与 [two-walk-response](../work/two-walk-response.md) 已说明非线性 innovation 的 DSS 误用、双 Green 平方与混合方向的区别及双游走出口几何的缺失；本轮没有把这些未付款重新当作输入。
+[tilt-transport](../work/tilt-transport.md) 沿同一 Riccati 方程得到精确正 Duhamel 表示与两个正方差积分。零初始增益在传输下可漂移；即使完全保持零增益，正平方分解也不给混合积分的正号。六点路径给出严格的混合负值证书，但其比较源不是原生出口源，正文明确限定了反例用途。
+
+[field-mixture-response](../work/field-mixture-response.md) 把同一二次扰动写成正确带配分函数权重的普通正外场混合。真实原生方向严格分解为协方差压低与磁化乘积之差；丢弃后者的预算为
+\[
+\frac{3\lambda}{2(1-\lambda)^2}.
+\]
+十二点图、两点均匀起点和真实原生出口律的三个读出自旋检验表明，磁化修正具有两种严格符号，GHS 与相同初始增益不能给出两个读出的排序。第二例的读出与出口有重叠，已明确记录；两例的完整有限响应都为正，**没有把它们误报成负原生响应反例**。该表示中的删项误差不属于主引理的物理传递误差。
 
 ## 最关键的一条剩余不等式
 
-横线表示同一父块内的规定均匀近块平均。继续以同一个已指定的 \(B_G,U,M_R\) 为对象，剩下
+本轮选择的充分估计现在是
 \[
 \boxed{
--\frac12\overline{\operatorname{Cov}(B_GU,M_R^2)}
-\ge\delta\,\eta_{{\rm in},\beta_c}(\rho R,R)+o(1),
-\qquad\delta>0.
+\overline{(\mathcal T_{\lambda,\tau}(\rho R,R))_+}
+\ge\epsilon_0>0
+\quad\text{在无穷多个真实临界 SQ 尺度上},
 }
 \]
-这里 \(B_G=\sum_x\nu_xB_x/F_x\)、\(\nu=(I-P_\Omega)^{-\mathsf T}\mu\)，局部补偿 \(B_x\) 及全部权重见共同 Green 引理。要求一个固定 \(\rho>0\)、无穷多个真实临界 SQ 尺度和不随 \(R\) 缩小的 \(\delta\)。框内只是选定的充分估计，**尚未证明**。
+其中某个 \(\rho>0\) 与 \(0<\lambda\le1/4\) 先固定，\(\epsilon_0\) 不随 \(R\) 缩小。全部源、出口律、扰动大小和平均权重已经指定。**这个下界尚未证明。** 原来 C20 的导数方向性下界也仍未证明；此处给出的是同一有限扰动线对最终目标的新充分判据，不宣称两个判据等价。
 
-本次引理给出可直接核验的充分有限变化版本：对某个固定 \(0<\lambda<1\)，证明
+若框内成立，主引理直接给
 \[
-\overline{\mathcal T_\lambda}
-\ge\delta\eta_{\rm in}+\frac{2\lambda}{1-\lambda}+o(1).
+\limsup_R B_R(g)\ge c_*\rho^{9/2}\epsilon_0>0,
 \]
-这仍是同一个方向性缺口的下界，不是另加一个独立的研究目标；显式扰动误差不能省略。
-
-若框内估计成立，原精确停时式给出 \(\eta_{\rm in}\le(1+\delta)^{-1}+o(1)\)，继而
-\[
-\limsup_R B_R(g)\ge c\rho^3\frac{\delta}{1+\delta}>0.
-\]
-固定近对壳中保留正缺口后，继承的紧性与矩收敛给非高斯子列。这个推论不限制假想高斯协方差的形状，也不只排除正 Coulomb 振幅分支。当前尚不能去掉其条件。
+无需再减去固定 \(2\lambda/(1-\lambda)\)。固定构形的正权重、恒等项扣除和非高斯子列转移已在正文全部支付。
 
 ## 物理边界
 
-- **临界性。** 精确 \(\beta_c\) 用在任意大 SQ 窗的 \(F_x\asymp h_R\)、远方差 \(v_R\asymp h_R\)、外包络方差 \(V_R(g)\asymp h_R\) 及统一电导比较。新增矩阵与有限扰动引理本身对其他温度也成立。固定 \(\beta<\beta_c\)、\(R\gg\xi_\beta\) 时，分离构形的真实 Wick 权重仍被 \(Ce^{-cR/\xi_\beta}\) 截断；固定 \(\lambda<1\) 最多把交叉增益放大 \((1-\lambda)^{-1}\)，无法恢复宏观权重。允许 \(r,R\ll\xi_\beta\) 的近临界行为，未使用有序态。
-- **自相似。** 近尺度比较冻结同一 \(M_R\)，一端出口保持 \([r+1,2r]\) 的壳。整组 \((r,R)\mapsto(2r,2R)\) 改变远源。已有任意预先固定层数的权重复制，常数允许依赖层数；跨远源的有符号比较及任意长统一严格迭代仍未证明。DSS 或有限方差下降的正号不计作严格收缩。
-- **OPE 与极限。** 先在固定参数、有限支撑下取自由热力学极限，再固定 \(\rho>0\) 和本次辅助 \(0<\lambda<1\)，然后 \(R\to\infty\)。以后才可讨论 \(\rho\downarrow0\)。不令 \(\lambda\uparrow1\) 随 \(R\) 追赶奇点，不输入数值谱、已有 CFT 或临界指数。
-- **验收。** 必须同时取得固定比例、固定正缺口和正方差归一化权重。有限图严格符号、条件方差下降、消失窗口差异及小分母中的点态比值均不单独满足验收。
+- **精确临界性。** 只在原生近增益、远方差、外包络方差均与 \(h_R\) 可比，且 susceptibility 预算可在任意大记录中使用时，主引理的常数才具有所述统一性。有限模型的 Lee–Yang、DSS、GHS 正号本身不构成临界严格收缩。
+- **非临界对照。** 固定 \(\beta<\beta_c\)、\(R\gg\xi_\beta\) 时，逆增益源的系数可指数增大，临界系数比较失效，物理 Wick 权重仍指数截断。点态或增益归一化的有限响应不能恢复它。允许 \(r,R\ll\xi_\beta\) 的近临界行为；本轮不使用有序态。
+- **同一读出与自相似。** 每个近尺度比较保持同一个 \(M_R\)。整组 \((r,R)\mapsto(2r,2R)\) 改变远源。旧的有限层权重复制仍有效；跨远源的有符号比较和任意长统一严格迭代仍未证明。
+- **OPE 与极限。** 先在固定参数、有限支撑下取自由热力学极限，再固定 \(\rho\)、\(\lambda\)，再取 \(R\to\infty\)。分离窗口阈值在一个拟证的统一缺口之后选定，并在子列上固定。没有用消失近对窗口、\(\lambda\uparrow1\)、数值共形谱、已有 CFT 或临界指数替代目标；结论也不局限于排除正 Coulomb 振幅分支。
 
 ## 核验与来源
 
-本次实际运行并全部通过：
+本轮实际运行并通过三份新程序：
 
-- [verify_tilt.py](../script/verify_tilt.py)：4096 个原始自旋构形、整数倾斜权重、独立有理重加权公式、一阶与二阶响应、冻结的原生出口律、实际有限方差下降及完整十一维零初始增益子空间的精确半正定性。真实扰动参数为 \(s=\operatorname{arctanh}(1/10)\)；程序仅对标明的较弱有理包络 \(s_{\rm upper}=10/99\) 检查完整 Gaussian 上界，没有把 \(s\) 当成有理数。
-- [verify_block.py](../script/verify_block.py)：三个实际诱导矩形环的全部自旋求和，核验条件核含对角项、远读出、均匀源的调和出口、响应恒等式及固定外包络方差。
-- [verify_response.py](../script/verify_response.py)：原局部与接触恒等式、64 种邻域 Walsh 展开；新增全温度三次反例的整数高温多项式及原测度独立有理核验。
+- [verify_tilt_binder.py](../script/verify_tilt_binder.py)：独立枚举 4096 个自旋构形，检查到十二阶的标量及全部混合矩缺口、二项式系数提取、冻结原生出口，以及用有理端点和正量平方认证实际有限倾斜上界。
+- [verify_relative_tilt.py](../script/verify_relative_tilt.py)：三个真实诱导 U 形路径的完整自旋求和，核验混合缺口、有限倾斜及固定外包络的真实方差和消失权重。
+- [verify_field_mixture.py](../script/verify_field_mixture.py)：两组三自旋读出的原生出口、正场协方差分解、全场符号公式与精确 Gaussian 混合重构；不用数值积分充当证明。
 
-运行方式是在本 unit 内执行 uv run python script/对应文件名.py。程序仅用标准库整数和 Fraction，不使用 Monte Carlo。一般引理的证明在正文，小图算术仅作独立代数检查与反例证书。此前已通过的 [verify_innovation.py](../script/verify_innovation.py) 和 [verify_two_walk.py](../script/verify_two_walk.py) 本轮未修改。
+在本 unit 中执行 uv run python script/对应文件名.py。程序只用标准库整数和 Fraction；实际非有理扰动参数均保留为其正确函数值，仅通过明确标注的有理上下界认证。一般证明、全阶求和与宏观权重在正文，有限图算术不替代临界下界。
 
-DSS、Newman 递归不等式与 Duminil-Copin–Tassion 有限集判据均在推导处给出原始来源。临界好尺度与高温截断仍只使用固定 backend **963928ab8445ebc76d2e48413411afc271d107d8**；紧性与矩收敛沿用该快照的 field-interface。主仓指定的 **4883f0d3...** ref 返回无法找到提交，未从无法固定的来源新增输入。入口、两份 input 与旧 unit 全部只读；本次推导和核验只写此新 unit。
+新增经典输入只限于正文核对并引用的 Lee–Yang 正源定理及标准乘积表示。临界好尺度、截断、紧性与矩收敛仍只采用既定 backend **963928ab8445ebc76d2e48413411afc271d107d8** 及其 field-interface；未读取另一会话在 backend 的新推导作为本轮输入。主仓给定 ref 无法访问的边界仍保留。入口、两份 input 和所有旧 unit 均未修改；本轮全部推导只写此新 unit。
