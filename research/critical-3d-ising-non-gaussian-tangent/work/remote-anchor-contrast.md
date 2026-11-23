@@ -53,3 +53,95 @@ The squared contrast certificate on this slice is therefore at most the Gram Cau
 \tag{35}
 \]
 In particular if \(T^4\sqrt{\log T}\,C_T\to\infty\), then (34)–(35) force the normalized adjacent axial contrast to vanish in the iterated remote limit. A bound \(C_T\gtrsim_R T^{-4}\) would suffice; \(C_T\) only of order \(T^{-4}(\log T)^{-1/2}\) is not enough for the upper estimate to force vanishing without an extra gain in (33). No such thermal lower bound is adopted here. On the exact symmetry bisector, switching with native crossed source pairs \(\{a,z_T\}\), \(\{b,z_{T+1}\}\) and equal crossed products gives \(1-K_T=1-\mathbb P(\text{join})\). Thus that sufficient \(T^{-4}\) thermal lower is equivalently an actual adjacent-remote two-current **avoidance** probability \(\gtrsim_R T^{-2}\) in this symmetric geometry. The old native–IIC capacity estimate concerns lower bounds on joining, not this avoidance. No positive Fourier-band contribution or general relative decay is established: (33) is paid, but comparing it to the vanishing even thermal normalization in (34) is the remaining concrete input.
+
+## Guarded test and the canonical thermal target
+
+This note tests the missing thermal denominator from the adjacent axial contrast above in the original nearest-neighbor critical three-dimensional model. The split identity and the local reduction below are finite- and infinite-state comparisons. Interpreting them as the desired avoidance threshold uses \(A_c>0\); the threshold itself is not proved.
+
+### 1. The actual two-current split identity
+
+Fix distinct near marks \(a,b\) and remote adjacent anchors \(z_T,z_{T+1}\) before taking the infinite-volume limit. In a finite free graph \(H\), draw the independent **two original** integer currents with sources \(\{a,z_T\}\) and \(\{b,z_{T+1}\}\). Let \(C_a,C_b\) be the full connected components of the union support rooted at \(a,b\). Their disjointness is the native avoidance event. No one-colored support or independent comparison component can substitute for these components without changing the event.
+
+Partition the vertices of \(H\) into disjoint \(D_+,D_-\) with the first source pair inside \(D_+\) and the second inside \(D_-\); let \(E_\partial\) be the edges crossing this partition, and \(H_{\rm cut}\) the same graph with those edges removed. Define the guarded event
+\[
+ \mathscr G=\{C_a\subset D_+,\ C_b\subset D_-\}.
+\]
+In this event \(C_a,C_b\) are automatically disjoint. Write \(Z_H\) for the normalized sourceless partition function \(2^{-|V|}\sum_\sigma \exp(\sum_{uv}J_{uv}\sigma_u\sigma_v)\). For disjoint \(S\subset D_+\), \(U\subset D_-\) containing the respective labels, the exact unnormalized guarded weight is
+\[
+ G_H(a,z_T)G_H(b,z_{T+1})\,
+ \mathbb P_H(C_a=S,C_b=U)
+ =W_S^{az_T,0}\,W_U^{0,bz_{T+1}}
+           \left(\frac{Z_{H\setminus(S\cup U)}}{Z_H}\right)^2 .
+\tag{1}
+\]
+Here each \(W\) sums the two internal current weights subject to complete union connection on its marked vertex set. The superscripts are the actual source sets of the two colors restricted to that component. Every incident edge leaving either component has zero occupation in **both** currents; on the exterior both actual colors have no sources. This accounts for the square without an exterior-law replacement. The one-component predecessor and ratio direction are in [single-contact halfspace bound, SH2–SH6](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-contact-halfspace-bound.md#2-avoidance-compared-with-a-deleted-graph).
+
+Do the same expansion in \(H_{\rm cut}\): the two guarded components are now always contained in their assigned sides, their internal weights are unchanged, and their respective side laws are independent **under that modified graph only**. If a side correlation is zero, the guarded event has zero probability and no modified source law is needed. Otherwise, write \(E_{\rm cut}\) for this modified law of \(S,U\), \(F=S\cup U\), and
+\[
+ L_H(F)=
+   \log\frac{Z_H}{Z_{H_{\rm cut}}}-
+   \log\frac{Z_{H\setminus F}}{Z_{H_{\rm cut}\setminus F}} .
+\]
+Then (1) gives
+\[
+ \boxed{
+ \mathbb P_H(\mathscr G)=
+ \frac{G_{D_+}^{\rm f}(a,z_T)G_{D_-}^{\rm f}(b,z_{T+1})}
+      {G_H(a,z_T)G_H(b,z_{T+1})}
+ \ E_{\rm cut}\!\left[e^{-2L_H(S\cup U)}\right].
+ }
+\tag{2}
+\]
+Under this split **reference law**, only within each disconnected side does one source color accompany the other color's vacuum; it is not an independent source-plus-vacuum replacement of the physical pair. Equation (2) expresses a native probability in terms of that reference law with an **exact exterior Radon–Nikodym penalty**. In particular it is not legitimate to count the two independent side connections as a lower bound for \(\mathscr G\).
+
+In the uniform nearest-neighbor model, switch all cut bonds on together with dimensionless coupling \(t\in[0,\beta_c]\), and denote by \(H(t)\) the resulting actual interpolation. Then
+\[
+ L_H(F)=\int_0^{\beta_c}\sum_{\{u,v\}\in E_\partial}
+   \left[
+    G_{H(t)}(u,v)
+      -{\bf1}_{\{u,v\}\cap F=\varnothing}G_{H(t)\setminus F}(u,v)
+   \right]dt\ \ge0 .
+\tag{3}
+\]
+The sign is domain GKS for the surviving two-point functions. For each cut bond incident to \(F\), the integrand is at least \(\tanh t\), by comparison to that isolated bond. Thus
+\[
+ L_H(F)\ge \log(\cosh\beta_c)\,
+         \#\{e\in E_\partial:e\cap F\ne\varnothing\}.
+\tag{4}
+\]
+If a proposed shield keeps the original source union components along \(\Omega(T)\) distinct cut contacts, (4) makes its restoration weight exponentially small. Conversely this argument does not show that typical split components have that many contacts or that few contacts make \(L_H(F)\) bounded: the other cut-edge terms in (3) are still present. For example, the crude termwise estimate obtained by removing the incident edges of \(F\) and applying the Lebowitz bound to each differentiated two-bond covariance leads on a two-dimensional cut face to sums of a squared Coulomb majorant. That majorant has a logarithmically divergent row sum; it is not an upper estimate with summable infinite-plane loss.
+
+There is a simpler failed guard: require *all* cut bonds to carry zero counts in both original currents. Its exact probability is the split two-point ratio in (2) times \((Z_{H_{\rm cut}}/Z_H)^2\); it is at most \((\cosh\beta_c)^{-2|E_\partial|}\), since adding each missing bond contributes at least its \(\cosh\beta_c\) factor. For a full separating plane this certificate vanishes when the outer box is exhausted at fixed \(T\). Even for a finite corridor \(D_+\subset\mathbb Z^3\) around an axial \(a\)-to-\(z_T\) route, a positive side correlation requires its source path to span \(T-O_{a}(1)\) axial layers. Each nonempty finite transverse slice has at least four boundary edges in that layer, so any such full corridor cut costs \(e^{-cT}\) once the outside volume contains its incident edges. A concentration argument about unused microscopic vacuum bonds is therefore not optional in converting this certificate into a power law.
+
+### 2. Why the available image bound does not pay even the unweighted ratio
+
+A fixed planar cut with two open sides cannot even separate adjacent axial anchors while keeping their two fixed partners on opposite sides for all large \(T\). If its normal has a nonzero component along \(e_0\), both anchors eventually lie on the same side. If its normal is perpendicular to \(e_0\), the anchors have identical signed normal coordinate. One may test a more permissive partition with exceptional boundary sites: place \(a,b\) symmetrically across a transverse coordinate plane, with \(z_T,z_{T+1}\) both on the plane. For an illustrative free split, keep the strict positive half-space plus the single anchor \(z_T\) for the first leg, and the strict negative half-space plus the single anchor \(z_{T+1}\) for the second; assign the remaining plane sites to a third set not used by either guarded leg (or cut them all off for this particular comparison). The same proof as (1)–(3) works with a third side, which has no sources and is included in both partition ratios. In the cut graph the anchors are leaves of their half-spaces, and the numerator side correlation is \(\tanh\beta_c\) times the original free half-space correlation to the adjacent interior site. The positive-branch full-space denominators are \(\asymp T^{-1}\). At fixed near and far boundary depths, the adopted [actual image inequality](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#a-pointwise-image-inequality) has only the lower direction
+\[
+ G_{H_+}^{\rm f}(x,y)\ge G(x-y)-G(x-\theta y).
+\]
+The two leading \(A_c/T\) terms cancel. The locally uniform bulk Coulomb asymptotic does not identify the residual for these collapsing normal depths. The favorable parallel-leg split (allowing each anchor a fixed positive depth in its own side) tests a distinct, less constrained source arrangement, not the axial \(z_T,z_{T+1}\) pair itself. It also exposes how weak the input is: even substituting the **exact continuum kernel into the image lower certificate**, not claiming this as a lattice asymptotic, the difference of reciprocal distances is of order \(T^{-3}\) at fixed depths. Two such lower certificates, after division by the bulk denominators, are then only of order \(T^{-4}\), not the \(T^{-2}\) avoidance target. This calculation is not an upper bound on either original half-space side correlation. Even a stronger half-space lower of order \(T^{-2}\) for each leg would still leave the expectation in (2) to be paid.
+
+All identities above hold first at fixed finite labels in genuine finite free volumes. Taking an increasing outer volume afterwards preserves the stated exponential obstructions to their respective full-cut certificates. No limiting split comparison measure with a zero infinite-plane density is interpreted as the original infinite-volume law. A guard with a finite or averaged restoration cost could still work, but both that cost and the necessary original half-space source-sensitive lower estimate are missing.
+
+### 3. A canonical actual thermal target after fixed-local surgery
+
+The geometry of the fixed pair \(a,b\) is not the main obstruction if the labels are held fixed before \(T\to\infty\). Let \(e_{\parallel}=\{0,e_0\}\) be an actual longitudinal nearest-neighbor bond and \(e_T=\{Te_0,(T+1)e_0\}\). For any fixed distinct \(a,b\),
+\[
+ \operatorname{Cov}_\mu(\sigma_a\sigma_b,\sigma_{e_T})
+   \asymp_{a,b}
+ \operatorname{Cov}_\mu(\sigma_{e_{\parallel}},\sigma_{e_T})
+ \quad\text{for all sufficiently large }T.
+\tag{5}
+\]
+The direction onto a bond is the [existing two-region finite-energy completion](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md#two-region-local-even-covariance-comparison), equations (5)–(9). For the reverse with a two-point product, use exactly its actual doubled-spin Edwards–Sokal measure and keep the disjoint crossing segments of opposite overlap colors outside the fixed near and far boxes. The target near terminal set may be **any two distinct vertices**, not necessarily an edge: 2-vertex-connectedness of the padded near box gives two disjoint paths from the two entry marks to the unordered two target marks (overlaps allow length zero). Use the exact same routing at the far box to retain \(e_T\). The admissible modified configuration still has one open crossing of each color and the same event parity. Bound the probability of that finite completion by the original factor for the fixed number of incident edges, including the \(2^{k}\) exterior component weight. This proves the reverse with no loss depending on \(T\). Free exhaustion at fixed geometry then yields (5). Constants may deteriorate with the original near diameter, as allowed by the iterated remote limit.
+
+The canonical axial covariance has a genuine *one-vector* native spectrum. In the positive OS Hilbert space use the full centered bond \(Q_{\rm b}=\sigma_{e_0}\sigma_{2e_0}-\mu(\sigma_{e_0}\sigma_{2e_0})\) at positive normal coordinates, with subscript \(e_0\) in this expression denoting the site at the unit coordinate. Normal transfer \(\mathcal T\) is the same positive contraction used in the signed adjacent contrast above. Site reflection and translation give
+\[
+ H(n):=\operatorname{Cov}_\mu(\sigma_{e_\parallel},\sigma_{e_{n+3}})
+       =\langle Q_{\rm b},\mathcal T^n Q_{\rm b}\rangle_\theta
+       =\int e^{-n\lambda}\,d\mu_{\rm b}(\lambda),\qquad n\ge1 .
+\tag{6}
+\]
+Both endpoints of each bond are on its indicated strict side before reflection; the offset three comes from translating the reflected bond at \((-2,-1)\) back to \((0,1)\). The possible zero-transfer atom has no contribution at \(n\ge1\). This is the local normal spectrum, not the tangentially averaged energy spectrum. The actual local pointwise thermal upper estimate in [native critical rate, E11/E15](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#pointwise-native-energy-covariance) yields \(\mu_{\rm b}([0,s])=o(s^2)\) by the same positive Laplace cutoff.
+
+An actual lower spectral mass \(\mu_{\rm b}([0,s])\gtrsim s^4\) at all sufficiently small \(s\) would pay \(H(n)\gtrsim n^{-4}\) immediately, hence the sought denominator by (5). Conversely \(H(n)\gtrsim n^{-4}\), with the inherited \(H(n)\lesssim n^{-2}\), forces at least \(\mu_{\rm b}([0,s])\gtrsim s^4/(\log(1/s))^4\). Indeed take \(n\asymp A s^{-1}\log(1/s)\) for a sufficiently large constant \(A\), and bound the portion \(\lambda>s\) by \(e^{-ns/2}H(\lfloor n/2\rfloor)=o(n^{-4})\). The remaining part is at most \(\mu_{\rm b}([0,s])\). Neither this lower spectral mass nor a smaller lower that would jointly suffice with the signed numerator in (33) follows from the known upper estimate. Thus the two-current guarded route has not paid the \(T^{-4}\) thermal floor. It leaves a canonical fixed-bond spectral lower target and the explicit, nonnegligible exterior price for any direct half-space certificate, rather than a lower bound for general ferromagnets.
