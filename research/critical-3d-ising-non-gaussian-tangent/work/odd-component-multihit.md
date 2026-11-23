@@ -329,3 +329,27 @@ The \(z\) average of \(G(z,v)^2\) is at most \(C_\rho R^{-2}\), uniformly for al
  \tag{55}
 \]
 Along a vanishing-Binder branch, choosing \(\eta=\max(B_R^{1/3},R^{-1})\) eventually within the gap constants proves \(O_\rho(R^{-1}(B_R^{2/3}+R^{-2}))\). This gives \(o(R^{-1})\) on the fixed guard, whereas \(p_1(w)/(1+u)\) at fixed \(\rho\) is of order \(R^{-2}\). Formula (55) would need a quantitative Binder upper \(B_R=O(R^{-3/2})\) to force that order by this estimate alone. No such rate follows from Wick convergence along a subsequence. The unguarded far tail is not controlled by this fixed-box Binder; the old squared-kernel bound beyond \(LR\) is \(O((LR)^{-1})\). Nor does the calculation give uniformity as \(\rho\downarrow0\), or control the actual disjoint-record multiplier or source-relative cut term. The conditional normalization of those terms remains \(G_D(x,y)^2/q\).
+
+## Staggered chronology leaves a symmetric cut term
+
+For actual disjoint complete missed records \(S,T\), put \(U=S\cup T\) and \(\mathcal I=R_S+R_T-R_U-1\), using the original \(G_D(x,y)\) in all three denominators. The residual squared-loss contribution when \(S\) is deleted first is \(H_S=(R_S-R_U)^2-(1-R_T)^2\); define \(H_T\) in reversed order. Exactly,
+\[
+ \frac{H_S+H_T}{2}=\mathcal I(1-R_U),\qquad
+ H_S-H_T=2(R_S-R_T)\mathcal I .
+ \tag{56}
+\]
+Both \(H_S\) and \(H_T\) have the sign of \(\mathcal I\), since their other factors are sums of nonnegative losses. In particular, for same-record staggered indicators \(F_S,F_T\) on the two shell orders,
+\[
+ \frac{F_SH_S+F_TH_T}{2}
+ =\frac{F_S+F_T}{2}\mathcal I(1-R_U)
+   +\frac{F_S-F_T}{2}(R_S-R_T)\mathcal I .
+\]
+Controlling the chronological difference, even exactly, does not bound the first symmetric term. For example, retain two equal-length paths between \(x,y\), with \(S,T\) each cutting the interior of a different branch. If their common serial transmission is \(b=t_c^m\), then \(R_S=R_T=(1+b^2)/2\) and \(R_U=0\), so the chronological difference vanishes while \(\mathcal I(1-R_U)=b^2>0\). This is an algebraic check, not a lower bound for the homogeneous critical average.
+
+An annular restriction measurable on both **complete** records can be included in the missed-record Radon–Nikodym identity. It does not, however, commute with the further step turning the one-mark miss loss into a difference of hit probabilities. In the actual exterior graph and for any event \(F\) of the rooted union component, with \(H=\{x\leftrightarrow w\}\), the restricted identity reads
+\[
+ E_{00}[1_{F\cap H^c}(1-R_{C_w})]
+  = (Q^{xy,0}-Q^{00})(F\cap H)+(Q^{00}-Q^{xy,0})(F).
+ \tag{57}
+\]
+The second term vanishes for \(F\) identically true, but no sign or zero cancellation has been proved for the annular shape constraint. Classical switching on a fixed graph can retain a total-union restriction; it does not erase this change in the unrestricted probability of \(F\). If a staggered exploration stops *within* a component instead, exposing edge values but not the complete record, the conditional remaining current in each color has source set equal to its original sources XOR the boundary of the already exposed odd edges in that color. Already occupied crossings can leave nonempty residual sources, so the next law cannot simply be taken as a double vacuum on the shell-deleted graph. These two issues rule out cancellation by commuting shell restriction with the unmarked difference or swapping the reveal order. They do not rule out an estimate of the actual symmetric term \(\mathcal I(1-R_U)\), and do not alter the actual \(q\) in conditional normalization.
