@@ -12,8 +12,10 @@ Astra Pro 的停尺度与 Green 余项在独立 unit 持续推进。本 unit 不
 * 偶通道优先：[已知精确符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)，目标是[同一读出的定量谱定位](../work/coulomb-deficit-audit.md#5-a-direct-scale-test-for-the-same-far-readout)。[环带传递](../work/annular-cut-response.md)在弱耦合或两个接点时有精确乘法形式；逐边恢复时可分出有负号的真正合并项，另有带源奇偶扇区的权重重分配。后者还未能在 \(r\) 和 \(2r\) 之间比较。
 * 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。两大簇的带权尾仍未控。[第二次切换](../work/odd-component-multihit.md#the-marked-overlap-retains-a-four-point-subtraction)把独立记录的带标记重叠压到原始四点缺陷；[固定形状几何平均](../work/odd-component-multihit.md#averaging-the-four-point-subtraction-at-fixed-shape)在正 Coulomb 分支上给固定守卫盒内 \(O_\rho(R^{-1}(B_R^{2/3}+R^{-2}))\)，仍差所需 \(R^{-2}\) 的量级，也不代替真实联合律。[交换揭示顺序](../work/odd-component-multihit.md#staggered-chronology-leaves-a-symmetric-cut-term)不能消掉真实的对称删域项；逐截面固定电流后再强制两簇不同，会破坏条件反射正性。长臂、环面和热谱副线暂停。
 
-* [原生真空补偿](../work/native-vacuum-compensator.md)的[无限外域](../work/native-vacuum-exterior.md)：已用任意删边图上的局部热模量和有限 crossing 因子积，证明紧块带长茎的对数阶有效指数在真实无限自由外域中仍成立；低 SQ 高度子列上还推广到边界比例至多 \(c/\log R\) 的全部目标质量记录。它们在每个固定尺度有正概率，不表示其总概率非消失。典型记录的条件平均补偿仍未证。
+* [原生真空补偿](../work/native-vacuum-compensator.md)的[无限外域](../work/native-vacuum-exterior.md)：已用任意删边图上的局部热模量和有限 crossing 因子积，证明紧块带长茎的对数阶有效指数在真实无限自由外域中仍成立；低 SQ 高度子列上还推广到边界比例至多 \(c/\log R\) 的全部目标质量记录。它们在每个固定尺度有正概率，不表示其总概率非消失。
 * [同一固定源的温度比较](../work/native-source-attenuation.md)：不要求低 SQ 高度，令 \(A_R=R^{3/2}h_R\)、\(\mathscr L_R=1+\log_+(R/A_R^2)\)，每一对实际分离源均有 \(G_{\beta(u)}(a,c)/G_c(a,c)\le C[h_R\mathscr L_R/u+(h_R/u)^2]\)。在交接指定的 \(u=Lh_R\log R\) 可付固定衰减；质量下尾直接统一到各源对，但低高度时仍只到 \((h_R\log R)^{-1}\)，没有得到 \(h_R^{-1}\) 的目标质量。
+* [真实原生记录的边界尾](../work/native-boundary-tail.md)：对完整分量的全边界 \(b(S)\)，已证 \(P(S\subset W_R,N\ge n,b(S)\le N/\ell)\le CR^{3/2}/(n\ell^{3/2})\)，覆盖所有形状。低高度、同一 \(u=Lh_R\log R\) 下，局域小质量 \(N\le b_0/h_R\) 且 \(b(S)\le\varepsilon N/\log R\) 的整个类对有效指数正部均值的贡献至多 \(C(1+\log\log R)/\sqrt{\log R}=o(1)\)。因此这类逐记录反例已从有正概率条件事件的均值账本中排除；没有假设目标质量带存在。
+* **当前唯一补偿卡点**：[同源无限法](../work/native-compensated-law.md)已精确保留 \(e^{-X_u}=r_u\,dQ_{\beta(u)}/dQ_c\)，包括加权耗尽；剩余只需检验该文 **CL13** 的较大边界局域小记录正指数矩。已证 \(p_R\log(p_R/r_u)\le J_R+o(1)\)，尚无所需的 \(J_R\) 常数上界。条件相对熵代入 Jensen 会精确抵消同源比例，不能闭合此缺口。即使质量步骤闭合，现有能量估计仍留一重对数，未达到固定比例常数碰撞判据。
 
 ## OPE 与跨尺度推进
 
