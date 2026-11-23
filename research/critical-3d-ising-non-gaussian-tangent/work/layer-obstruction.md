@@ -25,3 +25,11 @@ V_R=(2R+1)V_R^{(2)}\asymp R^{19/4}.
 不能仅从 AV 的协方差增长假设加上通用 Ising 不等式推出 [边界与质量比较](annular-arm.md#质量比较的等价形式)。例如，无垂直耦合时，层内两点函数衰减 \(r^{-1/4}\)，不满足目标模型点态三维的 infrared 上界，跨层连通更是严格为零。下一条估计必须用到排除这类层分解的三维输入。仅改善 AV 的常数或者提高好尺度密度没有作用。
 
 平面输入：[Chelkak–Hongler–Izyurov，Annals 2015](https://annals.math.princeton.edu/2015/181-3/p05) 的有界方盒中心加号磁化；全平面二点输入见 [Chelkak–Izyurov–Mahfouf](https://arxiv.org/abs/2104.12858)。其余是上述独立层计算。不声明文献优先权。
+
+## 同量级割面信号仍不合并穿越根
+
+这里沿用[割面试验](cut-face-geometry.md)在 \(x_1=\lfloor3R/2\rfloor\) 上取的两块横向小片 \(A,B\)，层号 \(x_3\) 的范围重合。逐层每片有 \(\asymp R\) 个点，同层跨片二点量 \(\asymp R^{-1/4}\)，跨层则严格为零。因此 \(\chi_R\asymp R^{7/4}\)，每层跨片配对数 \(X_z\) 的期望及两片自旋和方差均 \(\asymp R^{7/4}\)。由四点 Wick，\(E X_z^2\lesssim R^{7/2}\)；层独立，故总 \(EX\asymp R\chi_R\)、\(\operatorname{Var}X/(EX)^2=O(1/R)\)，两片方差也均 \(\asymp R\chi_R\)。因此目标试验的**总量级与正概率**，甚至相对集中，都能在该模型中出现。
+
+无限自由态的二维单臂为 \(\asymp R^{-1/8}\)（见 [van Engelenburg 等，式 (1.27)](https://arxiv.org/html/2510.23423v2#S1.SS1)，平面输入为二点函数与 [Duminil-Copin–Hongler–Nolin 的 RSW](https://arxiv.org/pdf/0912.4253#page=24)）。对各根作固定倍数盒的夹逼，得 \(EW\asymp R^{23/8}\)、\(u_{\rm f}\asymp\sqrt R\)，且自由态 \(\operatorname{Var}W\le V_R\) 给 \(W/EW\to1\) 依概率。对上文的局域配对量 \(Q_F\)，同一层 \(I_R\) 中有 \(\asymp R^2\) 个根、\(F_R\) 上有 \(\asymp R\) 个点，均是宏观间距。该层 \(ET_z\asymp R^{11/4}\)、\(E Q_{FF,z}\asymp R^{7/4}\)；由 \(T_z^2\le Q_{F,z}Q_{FF,z}\) 和 Cauchy–Schwarz，\(E Q_{F,z}\gtrsim R^{15/4}\)。上界及二阶矩分别由层内 \(E[S_z^2\mid\mathrm{FK}]\) 与 Wick 支配。于是层独立给 \(Q_F\asymp V_R\) 以趋一概率成立，两穿越根的局域化同簇率 \(Q_F/W^2\) 仍只有 \(R^{-1}\) 量级。
+
+事实上 [平方簇质量的指数界](crossing-mass.md#一般低分量数事件已足够) 可用于每层全部 \(B_R\) 根（条件 Jensen 和 Wick 不要求已穿越），再对 \(O(R)\) 层取并集，最大完整簇的内块质量至多 \(C R^{15/8}\sqrt{\log R}\)，概率趋一。因此单个簇最多捕获 \(O(\sqrt{\log R}/R)\) 比例的穿越根。这排除了用**汇总的**割面配对信号推出固定捕获比例；它不排除同时使用逐点几何的推导。这里不同层的跨片点对有严格零相关，在目标模型好尺度上它们有 \(\gtrsim\chi_R/R^3\) 的统一正下界；不能把本反例当成满足三维 MMS／点态红外的反例。
