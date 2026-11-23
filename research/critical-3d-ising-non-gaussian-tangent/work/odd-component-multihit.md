@@ -139,3 +139,53 @@ The first denominator is the cycle polynomial of the two basis cycles of lengths
 over its positive denominator is \(t^7(1-t^4)(1-t^6)>0\). Thus even passing to effective coupling does not give the needed deterministic sign. Attaching a common bridge tail to \(x\), and making its other end the new source mark, multiplies all four \(G\)'s by the same power of \(t\), leaving the positive normalized \(\mathcal I\) unchanged as \(G_D(x,y)\to0\). Both missed singleton records have fixed positive probability in \(Q^{0,0}\) on the base graph, unaffected by adding that tail. These are tests on retained graphs, not counterexamples to a scale-specific averaged estimate in the homogeneous state.
 
 To see the exact gain still possible in the Coulomb geometry of (36), for \(x,y\) and both observer ports at mutual source-observer separations \(\asymp r\) use [Aizenman–Duminil-Copin, Proposition A.3 (A.11)](https://arxiv.org/html/1912.07973v4#S5.SS2) for \(p_1(z,w)\). It gives \(p_1(z,w)\lesssim G(z,w)/r\), and \(p_1(z)p_1(w)\lesssim r^{-2}\). The first three terms of (41), after switching and dividing by the actual single-component \(q\), then contribute at most \(C\varepsilon^{-1}[G(z,w)/r+r^{-2}]\), with \(\varepsilon=q/G(x,y)^2\). This is summable in the energy calculation (37): \(\sum_{|u|\le Cr}G(u)^2/r=O(1)\). Thus an estimate on the last term of (41) with the same \(\lesssim G(z,w)/r+r^{-2}\) bound (or an energy-summed version) would remove the logarithmic proximity cost without a change of source law. It requires the averaged positive cut interaction of two disjoint **missed** reference components, not the deterministic sign ruled out above. That estimate and the conditional mass and hit-normalization inputs remain open. The upper comparisons for the original single odd events still pass by fixed-window exhaustion as in (34); this localized bound makes no use of a two-current lower.
+
+## The small-cut part is summable; a double-large tilted loss remains
+
+Here is a direct test of the remaining term in (41). Work in the Coulomb geometry of (36): \(|x-y|_\infty\asymp R\), all distances from either source to either observer are \(\asymp R\), and \(u=|z-w|_\infty\lesssim R\). For now take \(u\ge8\) and \(1\le h\le u/4\), with \(h\) also a sufficiently small fraction of the source-observer distances. Use the finite reference graph \(D\) and actual double-vacuum records before taking fixed-mark free exhaustion. The denominator \(G_D(x,y)\gtrsim R^{-1}\) is ensured for sufficiently large free boxes at those fixed marks on the positive Coulomb branch. Write \(\operatorname{rad}_z(C_z)=\max_{v\in C_z}|v-z|_\infty\), and \(\alpha_D(z,h)=Q^{0,0}_D(\operatorname{rad}_z(C_z)>h)\). On the separate double-miss event abbreviate \(Y=R_{C_z}\widetilde D_w\) and \(b=D_{C_w}\) from (41). Instead of replacing \(Y^2-b^2\) by \(2\mathcal I_+\), keep its factor \(Y+b\).
+
+The [previous spatial three-energy theorem, (2) and (4)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-defect/work/spatial-energy-response.md) bounds the absolute mixed edge derivative \(\partial_e\partial_f G(x,y)\) by eight triangle contractions of two-point functions. It applies to arbitrary **nonnegative** couplings along an interpolation that weakens either edge family, including zero endpoints. If both missed components have radius at most \(h\) around their respective marks, the two incident bond sets are disjoint, and their intervening distance is at least \(u-2h-2\). The deletion difference \(\mathcal I\) is the negative rectangular integral of that mixed derivative, divided by \(G_D(x,y)\). Each triangle has its two source legs \(O(1/R)\) and its intervening leg \(O((1+u)^{-1})\). Griffiths monotonicity bounds all interpolated two-point functions by the original full-space kernel. Thus
+\[
+ \mathcal I_+\le C\frac{|C_z||C_w|}{R(1+u)}\quad
+       \text{on the two small-radius records}.
+ \tag{42}
+\]
+First derivatives (Lebowitz with a single weakened coupling) give \(Y+b\le C|C_w|/R\) whenever **\(C_w\) alone** has radius at most \(h\), irrespective of the size of \(C_z\). The bound for \(Y\) integrates deletion of \(C_w\) in the actual \(D\setminus C_z\) and divides by \(G_D(x,y)\), not by a possibly small deleted-domain correlation. Both integrations delete at most six incident bonds per component vertex. Source removal is excluded for small components by the macroscopic gaps; if \(y\in C_z\) on a large record then \(Y=0\) and no positive square term arises.
+
+Conditioned on complete \(C_z\) with \(w\) outside it, the remaining law is the genuine double vacuum on the deleted graph. The switching two-mark bound gives \(E|C_z\cap B_h(z)|\lesssim h\). The three-mark upper in (32)–(34) for the double union itself gives a uniform \(O(h^3)\) upper on \(E|C_w\cap B_h(w)|^2\), even in that deleted graph. In fact the diagram, allowing repeats by the two-mark bound, is at most
+\(\sum_{v,v'\in B_h(w)}C k(w-v)k(w-v')k(v-v')\) with \(k(v)=(1+|v|_\infty)^{-1}\). For fixed \(v\) the sum over \(v'\) is \(O(h)\) by Cauchy–Schwarz of the two squared kernels, and \(\sum_v k(w-v)=O(h^2)\). Together with (42) this proves the small-record bound
+\[
+ E_{00}\left[\mathbf1_{\rm sep,both\ small}(Y^2-b^2)_+\right]
+      \le C\frac{h^4}{R^2(1+u)},
+ \tag{43}
+\]
+where \({\rm sep}=M_zM_w\cap\{C_z\ne C_w\}\). Keeping the square rather than only \(\mathcal I_+\) is what yields the extra factor of \(R^{-1}\).
+
+For exactly one large component, orient the expansion so \(C_w\) denotes the small one. The term \(2D_{C_z}Y\) in either orientation is bounded as before by \(2p_1(z)p_1(w)\), so the switch of orientation costs only an extra copy of this paid product. For the square term use \(Y^2\le C h^3Y/R\) and condition on the large \(C_z\). The exact one-mark identity in \(D\setminus C_z\) cancels its two-point denominator after multiplication by \(R_{C_z}\). Hence the one-large contribution, summed over orientations, is at most
+\[
+ C\frac{h^3}{R^2}\{\alpha_D(z,h)+\alpha_D(w,h)\},
+ \tag{44}
+\]
+since \(p_1(z),p_1(w)=O(1/R)\).
+
+For two large components the remaining nonnegative bound is the actual marked quantity
+\[
+ \Lambda_D(R;z,w,h)=
+ E_{00,D}\!\left[
+ \mathbf1_{\{M_z,w\notin C_z,\operatorname{rad}_z(C_z)>h\}}R_{C_z}\,
+ E_{00,D\setminus C_z}\!\left[
+   \mathbf1_{\{M_w,\operatorname{rad}_w(C_w)>h\}}\widetilde D_w\right]\right] .
+ \tag{45}
+\]
+Here \(M_w\) in the inner law is defined by its actual deleted union. This bounds the positive square residual because \(0\le Y\le1\) and \(Y^2\le Y\). The one-mark cancellation only gives \(\Lambda_D\le p_1(w)\alpha_D(z,h)\), without a relative \(z,w\) separation factor; it does not bound the **tilted** second-large tail in (45) by an independent vacuum arm. For fixed \(h\) the homogeneous outer limit of \(\alpha_D\) exists since reaching its fixed radius is local. Its qualitative vanishing as \(h\to\infty\) follows from critical absence of an infinite double-current component. Use at-most-one infinite component for the free double law, as stated in [Hansen–Klausen, Lemma 2.1](https://arxiv.org/html/2607.07616#S2.SS1), and the density-square argument of [Aizenman–Duminil-Copin–Sidoravicius, (3.5)](https://arxiv.org/html/1311.1937v3#S3) with the double-vacuum \(G^2\) connection upper bound. The average of \(G^2\) over a growing box tends to zero, so the infinite-cluster density is zero. This imports no rate, nor a monotonicity of the double-vacuum arm under the random deletion in (45).
+
+For genuinely mesoscopic \(1\ll u=o(R)\), choose
+\[
+ h\asymp \min\!\left\{u,\ R^{1/4},\ (R/(1+u))^{1/3}\right\}
+\]
+with a small constant and integer rounding. It tends to infinity, respects \(h\le u/4\), and makes (43)–(44) at most \(C/[R(1+u)]\). For bounded \(u\), use the old triple bound instead; for \(u\asymp R\), \(h\) may stay bounded and the old (36) already pays that coarse shell. Thus only the double-large contribution (45) remains in the near-pair energy. After switching and division by the true single-hit \(q\), this residual enters the conditional pair kernel as \(\varepsilon^{-1}\Lambda_D\), where \(\varepsilon=q/G_D(x,y)^2\). Taking the minimum with the old \(G(z,w)^2\) upper, the remaining dyadic energy budget per macroscopic volume is bounded by
+\[
+ C\varepsilon^{-1}\sum_{\substack{u\ {\rm dyadic}\\1\le u\le CR}}
+      \min\{1,\ u^2\sup_{u\le|z-w|<2u}\Lambda_D(R;z,w,h)\}.
+\]
+A relative \(O(1/[R(1+u)])\) upper in (45), or an energy-summed substitute, would pay the fixed-ratio charge. The available \(\alpha_D(z,h)/R\) upper, even with a qualitative vanishing tail, is not enough: the earlier \(G(z,w)^2\) term can remain the better estimate for logarithmically many separations. No arm-rate project is needed to state this missing marked estimate, and neither the conditional mass nor the one-component hit normalization has been paid.

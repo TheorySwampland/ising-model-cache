@@ -2,6 +2,13 @@
 
 **未证非高斯子列。** 继承的紧性与混合矩收敛已够用：交付判据为固定正抹平 \(\limsup_R B_R(\varphi)>0\)。
 
+## 当前主攻
+
+固定远端读出，在同一原模型中比较近对尺度 \(r\) 与 \(2r\)。需在 \(r/R\) 固定为小正数的无界尺度集上，让扣掉恒等项后的归一化响应严格低于交叉 Wick 值，或建立能推出该缺口的统一跨尺度收缩。检验结果以固定原模型的方差归一化为准，不预设正 Coulomb 振幅。
+
+* 偶通道优先：[已知精确符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)，下一步是[同一读出的定量谱定位](../work/coulomb-deficit-audit.md#5-a-direct-scale-test-for-the-same-far-readout)。严格分离构形的有限格点延拓只在有助于这个尺度比较时继续。
+* 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。在正 Coulomb 分支，两个都小或只有一个大的情形已能付近点对能量；剩下两个都大的带删域损失尾。长臂速率、环面转移和热谱副线暂停。
+
 ## OPE 与跨尺度推进
 
 检验尺度：先固定一个小但正的近远距离比 \(r/R\)，再让 \(R\to\infty\)。目标是扣除同对 Wick 项后，在有正源权重的构形上仍不能饱和两项交叉 Wick 收缩。
@@ -23,9 +30,7 @@
 * [平均近对与定量缺陷](../work/bond-spectral-gap.md#7-a-smaller-deterministic-terminal-scale-from-an-averaged-near-pair)：平均近对降低换线费用；[同一源函数的单尺度版本](../work/coulomb-deficit-audit.md)只用 \(d_{\lceil\sqrt T\rceil}\) 就给正 Coulomb 分支上的下界 \(\exp[-C\sqrt T d_{\lceil\sqrt T\rceil}^{1/8}]\)。实际 Coulomb 振幅漂移给严格分离的格点 Laplacian 误差，离全四阶缺陷仍缺定量延拓。
 * [条件近点对](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)：用四点同簇而非仅偶划分，已控项改进到 \(G(z,w)/R+R^{-2}\)，能量不再产生对数。余下是两个不同且未命中源的真空分量的正删域交互；仍缺它在实际模型里的平均上界、原单簇命中率和相对越界控制。
 
-三条路线中优先合接前两条：远端锚点移掉一条有限长腿，剩下在固定比例三点窗内控制真实原生簇上试探荷的近点对能量。窄管逃逸和已有质量下尾尚不能支付该能量。偶通道若再推进，应选择能比较两种真实配对尺度的非等距操作。
-
-## 主线
+## 早期环带单臂路线
 
 记 \(S_R=\sum_{x\in B_R}\sigma_x\)、\(V_R=\mu[S_R^2]\)，\(M_R^+=E_{B_{2R},+}S_R\)，以及 \(u_R=M_R^+/\sqrt{V_R}\)。分母始终是无限体积临界自由态的方差。Session 4 的 [AV19](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/annular-variance.md#5-transfer-to-a-fixed-bulk-fourth-cumulant) 已经在正密度的好环带尺度给出 \(B_R(\varphi)\ge c_\varphi/u_R^2\)。只需在这批尺度中找到趋于无穷的一列、其 \(u_R\) 有界。仅有固定尺度严格正性或衰减下界不交付目标。
 
