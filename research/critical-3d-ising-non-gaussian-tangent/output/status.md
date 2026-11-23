@@ -12,7 +12,8 @@ Astra Pro 的停尺度与 Green 余项在独立 unit 持续推进。本 unit 不
 * 偶通道优先：[已知精确符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)，目标是[同一读出的定量谱定位](../work/coulomb-deficit-audit.md#5-a-direct-scale-test-for-the-same-far-readout)。[环带传递](../work/annular-cut-response.md)在弱耦合或两个接点时有精确乘法形式；逐边恢复时可分出有负号的真正合并项，另有带源奇偶扇区的权重重分配。后者还未能在 \(r\) 和 \(2r\) 之间比较。
 * 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。两大簇的带权尾仍未控。[第二次切换](../work/odd-component-multihit.md#the-marked-overlap-retains-a-four-point-subtraction)把独立记录的带标记重叠压到原始四点缺陷；[固定形状几何平均](../work/odd-component-multihit.md#averaging-the-four-point-subtraction-at-fixed-shape)在正 Coulomb 分支上给固定守卫盒内 \(O_\rho(R^{-1}(B_R^{2/3}+R^{-2}))\)，仍差所需 \(R^{-2}\) 的量级，也不代替真实联合律。[交换揭示顺序](../work/odd-component-multihit.md#staggered-chronology-leaves-a-symmetric-cut-term)不能消掉真实的对称删域项；逐截面固定电流后再强制两簇不同，会破坏条件反射正性。长臂、环面和热谱副线暂停。
 
-* [原生真空补偿](../work/native-vacuum-compensator.md)：逐记录无损抵消失败，有限自由盒内的紧块带长茎仍需付整重对数；但实际分离源律下，这类稠密块在固定护栏内的概率至多 \(O(R^{-3/4})\)。典型记录的补偿及真实无限外域仍未付清。
+* [原生真空补偿](../work/native-vacuum-compensator.md)的[无限外域](../work/native-vacuum-exterior.md)：已用任意删边图上的局部热模量和有限 crossing 因子积，证明紧块带长茎的对数阶有效指数在真实无限自由外域中仍成立；低 SQ 高度子列上还推广到边界比例至多 \(c/\log R\) 的全部目标质量记录。它们在每个固定尺度有正概率，不表示其总概率非消失。典型记录的条件平均补偿仍未证。
+* [同一固定源的温度比较](../work/native-source-attenuation.md)：不要求低 SQ 高度，令 \(A_R=R^{3/2}h_R\)、\(\mathscr L_R=1+\log_+(R/A_R^2)\)，每一对实际分离源均有 \(G_{\beta(u)}(a,c)/G_c(a,c)\le C[h_R\mathscr L_R/u+(h_R/u)^2]\)。在交接指定的 \(u=Lh_R\log R\) 可付固定衰减；质量下尾直接统一到各源对，但低高度时仍只到 \((h_R\log R)^{-1}\)，没有得到 \(h_R^{-1}\) 的目标质量。
 
 ## OPE 与跨尺度推进
 
@@ -76,3 +77,4 @@ ho R^{-1/2}\)；低 SQ 振幅时，原生壳内需要约 \(R^{3/2}\) 个可用�
 ## 文件约定
 
 本页只保留当前结论、一个活跃卡点、一个备选。推导进 `work/`，一份文件只负责一个命题或一个反例。已有证明只链接，不复制；不另建 DAG，不把诊断和条件改写计成完成。
+
