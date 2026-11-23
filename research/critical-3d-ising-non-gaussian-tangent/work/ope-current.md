@@ -323,3 +323,23 @@ The partition cost sees every boosted edge through the domain response, not just
 ## Invariant dominoes along an actual source trail
 
 Continued in [Invariant dominoes along an actual source trail](native-trail-domino.md).
+
+## A fixed-ratio path payoff on actual SQ scales
+
+Use the same original single native \(ac\) arm and the physical comparison in (3). The inherited [SQ11–SQ15](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md) hold on an unbounded critical sequence with \(h_R\gtrsim R^{-3/2}\) and an axial past-scale upper \(q(k)=G(ke_1)\le C h_R[(R+1)/(k+1)]^{3/2}\) up to every fixed test margin inside the record. Together with \(q(k)\le C/(1+k)\), this gives, for \(s\asymp R\) in those margins,
+\[
+ 1+\sum_{k\le Cs}q(k)\ \lesssim\ 1+\log_+(R^3h_R^2).
+ \tag{59}
+\]
+Indeed the two upper bounds cross at \(k+1\asymp R^3h_R^2\); using the infrared bound below the crossover gives the logarithm, and the \(3/2\) envelope above it gives an \(O(1)\) tail. If the crossover exceeds the upper integration limit simply truncate the logarithmic part. The positive \(O(1)\) diagonal covers the bounded-crossover case.
+
+Choose broad positive separated near and far source windows of fixed shapes: \(a,b\) lie in the inner ball of a shell of width and radius fixed multiples of \(R\) about \(b\), while \(c,d\) are outside at larger fixed multiples; the near-pair separation can be a fixed small positive \(\rho R\). Keep the shell, the windows and all relevant displaced pairs inside the SQ margins, with the augmented \(b\)-shell and shell-\(d\) distances bounded below by fixed multiples of \(R\). The genuine \(a\)-to-\(c\) native path crosses a sequence of \(\asymp R\) radial levels of that shell on every record. One vertex per level gives energy \(\lesssim R^{-1}[1+\log_+(R^3h_R^2)]\) by (59) and MMS. The augmented one-/two-visit comparison on the actual \(bd\) window has \(g_i\asymp h_R\) by SQ. The one-shell case of (3) therefore yields, uniformly over the separated mark windows,
+\[
+ P_{\rm phys}\ \gtrsim_\rho\
+  \frac{Rh_R}{1+\log_+(R^3h_R^2)}
+ \ \gtrsim_\rho\ R^{-1/2}.
+ \tag{60}
+\]
+The first displayed expression is bounded above by a fixed constant since \(Rh_R\lesssim1\). The second inequality follows by putting \(A=R^{3/2}h_R\gtrsim1\), because \(A/[1+\log_+(A^2)]\) has a positive infimum in that range. This proves a lower bound on an actual fixed-ratio crossed law without assuming the Coulomb branch or using two independently augmented arms. Positive broad averaging preserves (60) by pointwise uniformity and the crossed weights \(G(a,c)G(b,d)\asymp h_R^2\), but does not turn it into an order-one floor.
+
+There is a sharper distinction at bounded SQ height \(A=R^{3/2}h_R\asymp1\). The selected linear traversal then has \(\operatorname{Cap}^+_G\asymp R\): (59) gives the lower and the diagonal gives the upper \(\operatorname{Cap}^+_G(S)\le|S|\). To pay (3) even in this regime, a shell-supported optimized native charge must have at least \(c/h_R\asymp R^{3/2}\) eligible vertices. That count is already the order of the *augmented* one-visit mean in the shell, \(R^3h_R\asymp R^{3/2}\). Thus a small extra gain over linear length cannot suffice here: success would require recovering a nonvanishing share of the augmented mass scale **in the native law**, plus controlling its energy. On the other extreme \(h_R\asymp R^{-1}\), the same guaranteed charge gives \(1/\log R\), as in the Coulomb benchmark, rather than a fixed lower constant. Neither observation bounds the true native shell from above. The crossover bound is a finite-size baseline; the required native geometry remains open.
