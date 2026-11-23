@@ -94,3 +94,46 @@ In particular a critical-only recurrence such as
 for the same outer readout and coefficient-dominated near geometry on a subsequence of those scales would give a positive original Binder floor directly, since \(\eta_{\beta_c}(2\rho R,R)\le1\) and (1), (5) give its crossed weight. In the actual averaged DSS/Haar presentation this requires a strict lower on the same \(E_r=\eta(2r)-\eta(r)\) relative to \(\eta(r)\); nonnegativity alone is common to both phase regimes. An example of genuinely critical information that might enter this step is the [finite-set sharpness flux criterion](https://arxiv.org/abs/1502.03050): the actual \(\varphi_{\beta_c}(S)\) is at least one for every finite set containing the root, whereas below criticality a finite \(S\) has \(\varphi_\beta(S)<1\). This is a **one-spin** flux fact. It is not a bound on two-color renewal or on the signed even Haar energy with fixed far normalization; the needed comparison to those objects remains open.
 
 Only the disordered and critical zero-field free states were used in (1)–(6). In an ordered phase, any analogous claim would first require a specified pure state and centered spins so that a constant spontaneous-magnetization mode does not contaminate \(W_\beta\); no ordered-phase \(\eta\) comparison is asserted here.
+
+## 4. Local thermal perturbation at both OPE widths
+
+There is a uniform original-measure comparison for a **spatially localized** thermal perturbation. It includes order-one perturbations in the elementary \(\delta L^2\) scale and keeps the actual test weight, but is not comparison to the homogeneous crossover state.
+
+Let \(\mathcal B_L\) be the bonds internal to a cube of side \(L\ge R\) covering the probes and \(E_L=\sum_{e\in\mathcal B_L}\sigma_e\), with \(\sigma_e=\sigma_u\sigma_v\) for \(e=\{u,v\}\). In the original critical infinite-volume free state, lower just these couplings to \(\beta_c-\delta\), keeping the exterior critical. Its finite-support tilted law is
+\[
+ \mathrm d\mu_{\delta,L}
+  = e^{-\delta(E_L-\mu_c E_L)}
+        \big/\mu_c[e^{-\delta(E_L-\mu_c E_L)}]\;\mathrm d\mu_c .
+\tag{8}
+\]
+It is the actual free exhaustion with these inhomogeneous couplings, by bounded finite-support reweighting at fixed \(L\).
+
+For any \(0\le u\le 2\delta\) in the ferromagnetic range, GKS increases two-point functions when the weakened bonds are restored; Lebowitz bounds the bond covariance in \(\mu_{u,L}\) by the two crossed spin products. The native bound \(G_c(z)\le C/(1+|z|)\) and summing over shells at distance \(\le CL\) give
+\[
+ \operatorname{Var}_{u,L} E_L\le C L^4.
+\]
+In the actual critical law there is a strict improvement:
+\[
+ \operatorname{Var}_c E_L=o(L^4).
+\tag{9}
+\]
+Indeed the [native local-even fusion estimate](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md#decay-for-every-fixed-local-even-observable) gives covariance \(o(|z|^{-2})\) for each pair of fixed bond orientations, unconditionally at \(\beta_c\). Its shell sum up to \(CL\) is \(o(L)\) for each first bond, including bounded adjacent contributions. No spatially homogeneous subcritical even decay estimate is needed.
+
+Suppose \(L\to\infty\) and \(\delta L^2\) is bounded. The exponent in (8) tends to zero in \(L^2(\mu_c)\) by (9). If \(K(u)=\log\mu_c e^{-u(E_L-\mu_c E_L)}\), then \(K(0)=K'(0)=0\) and \(K''(u)=\operatorname{Var}_{u,L} E_L\le C L^4\). Accordingly the unnormalized density in (8) has uniformly bounded second moment, also for \(\delta L^2\) bounded away from zero. It converges to \(1\) in probability, hence in \(L^p(\mu_c)\) for every fixed \(1\le p<2\). Its normalization tends to one. This uses the little-\(o\) at the critical **reference**, not an assumed uniform little-\(o\) for the tilted law.
+
+Now take the same positive, unit-mass near profiles at \(r/R=\rho\) and \(2r/R=2\rho\), and the identical broad far \(M_R\) and outer \(X_R\) of §1. Along critical SQ radii, the critical variances are \(O_\rho(h_R)\) and \(F_c(r,R),F_c(2r,R),V_c(R)\asymp_\rho h_R\). Positive-source Gaussian pairing upper bounds give \(\|P_{r,R}\|_{16},\|P_{2r,R}\|_{16},\|M_R\|_{16},\|X_R\|_{16}=O_\rho(\sqrt{h_R})\) under \(\mu_c\) (apply the zero-field Ising even-moment pairing inequality to each moment and sum the nonnegative coefficients). In particular all products of degree two used here have \(L^4(\mu_c)\) norm \(O_\rho(h_R)\), and \(P_{r,R}^2M_R^2,P_{2r,R}^2M_R^2\) have \(L^4(\mu_c)\) norm \(O_\rho(h_R^2)\). Hölder with the density error in \(L^{4/3}\) gives, at both widths, changes \(o(h_R)\) in the two-point functions and \(o(h_R^2)\) in the even covariances. Therefore
+\[
+ \eta_{\delta,L}(s,R)-\eta_c(s,R)=o(1),\qquad
+ \frac{W_{\delta,L}(s,R)}{V_{\delta,L}(R)^2}
+   -\frac{W_c(s,R)}{V_c(R)^2}=o(1),
+ \quad s\in\{r,2r\}.
+\tag{10}
+\]
+The mixed Binder contribution \(W(1-\eta)/V^2\) has the same \(o(1)\) comparison. This is stability of the physical signed comparison, not a proof that it is strictly positive.
+
+To locate the difference from **homogeneous** near-criticality, the two-point differential inequality \(\chi'_\beta\le 2d\chi_\beta^2\) follows by summing the two crossed products in the bond derivative over space; one may first use the Dini/integral upper inequality from finite-volume differentiation and monotone exhaustion on compact subcritical intervals. Since \(\chi_{\beta_c}=\infty\), integration yields \(\chi_\beta\ge [2d(\beta_c-\beta)]^{-1}\). Conversely layer transfer and the native critical upper bound give
+\[
+ q_\beta(n)\le e^{-m_\beta\lfloor n/2\rfloor}q_c(\lceil n/2\rceil)
+       \le C(1+n)^{-1} e^{-m_\beta\lfloor n/2\rfloor}.
+\]
+The coordinate comparison and shell summation imply \(\chi_\beta\le C \xi_\beta^2\) for \(\xi_\beta\ge1\). Thus if a homogeneous \(\beta_R\) has \(m_{\beta_R}R\asymp1\), necessarily \((\beta_c-\beta_R)R^2\gtrsim1\); the estimates do not give an upper bound of this order. The stronger localized stability (10) applies if that quantity happens to be bounded and \(L\asymp R\), but still leaves critical couplings outside the box. It gives no control of replacing those couplings by homogeneous \(\beta_R\); taking \(L/R\to\infty\) is not allowed at this bounded tilt scale in the positive-crossover geometry. The specific missing comparison is the response of these same even tests and the variance to the **exterior** thermal change, or an absolutely summable signed thermal derivative after normalization along the whole homogeneous path. Neither follows from retaining positive critical mixed weight or from the subcritical upper cutoff.
