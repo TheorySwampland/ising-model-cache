@@ -8,13 +8,14 @@
 
 * [温度边界](../work/critical-ope-cutoff.md)：同一远源与两种近对尺度的物理 Wick 权重，亚临界在 \(R\gtrsim\xi_\beta\) 后按 \(R/\xi_\beta\) 指数截断；临界实际 SQ 尺度上权重有正下界。这里截断的是物理权重，不是点态比值；临界严格收缩仍未证。[局部降温比较](../work/critical-ope-cutoff.md#4-local-thermal-perturbation-at-both-ope-widths)保留临界外部时，盒内降耦合 \(\delta L^2=O(1)\) 不改变两种宽度的归一化响应与物理权重至 \(o(1)\)；均匀近临界需要另控盒外热扰动。电流的双大删域项也有相对于原访问率 \(p_1\) 的亚临界截断，不能交换成单奇边的条件分母。
 * 偶通道优先：[已知精确符号](../work/ope-even-flow.md#8-a-signed-sibling-comparison-and-where-its-scale-energy-escapes)，目标是[同一读出的定量谱定位](../work/coulomb-deficit-audit.md#5-a-direct-scale-test-for-the-same-far-readout)。[环带传递](../work/annular-cut-response.md)在弱耦合或两个接点时有精确乘法形式；逐边恢复时可分出有负号的真正合并项，另有带源奇偶扇区的权重重分配。后者还未能在 \(r\) 和 \(2r\) 之间比较。
-* 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。两大簇的带权尾仍未控。[第二次切换](../work/odd-component-multihit.md#the-marked-overlap-retains-a-four-point-subtraction)把独立记录的带标记重叠压到原始四点缺陷；[固定形状几何平均](../work/odd-component-multihit.md#averaging-the-four-point-subtraction-at-fixed-shape)在正 Coulomb 分支上给固定守卫盒内 \(O_\rho(R^{-1}(B_R^{2/3}+R^{-2}))\)，仍差所需 \(R^{-2}\) 的量级，也不代替真实联合律。[交换揭示顺序](../work/odd-component-multihit.md#staggered-chronology-leaves-a-symmetric-cut-term)不能消掉真实的对称删域项。长臂、环面和热谱副线暂停。
+* 电流侧只留[两未命中簇的正删域交互](../work/odd-component-multihit.md#the-all-four-correction-is-a-two-component-cut-interaction)。两大簇的带权尾仍未控。[第二次切换](../work/odd-component-multihit.md#the-marked-overlap-retains-a-four-point-subtraction)把独立记录的带标记重叠压到原始四点缺陷；[固定形状几何平均](../work/odd-component-multihit.md#averaging-the-four-point-subtraction-at-fixed-shape)在正 Coulomb 分支上给固定守卫盒内 \(O_\rho(R^{-1}(B_R^{2/3}+R^{-2}))\)，仍差所需 \(R^{-2}\) 的量级，也不代替真实联合律。[交换揭示顺序](../work/odd-component-multihit.md#staggered-chronology-leaves-a-symmetric-cut-term)不能消掉真实的对称删域项；逐截面固定电流后再强制两簇不同，会破坏条件反射正性。长臂、环面和热谱副线暂停。
 
 ## OPE 与跨尺度推进
 
 检验尺度：先固定一个小但正的近远距离比 \(r/R\)，再让 \(R\to\infty\)。目标是扣除同对 Wick 项后，在有正源权重的构形上仍不能饱和两项交叉 Wick 收缩。
 
 * [整体伸缩](../work/signed-dilation.md)：同一临界 SQ 历史保证一个倍频程内的物理权重；在共同的 DSS 内积空间中，带符号缺口的平方根对整体伸缩一致 Lipschitz。已有的大小 \(d\) 的缺口能保过 \(O(\sqrt d)\) 的尺度区间；尚未得到初始缺口或整倍频程的相对下界。
+* [固定远源的奇近形](../work/odd-profile-octave.md)：用离散预解核导数，让真实折叠平移平均的近对翻倍有双侧常数比较。正缺口等价于实际 DSS 谱在非零 \(O(R^{-1})\) 带保留正质量。严格局域截断只有加性误差，远源也翻倍时须另比较谱和逐点归一化。
 * [热核融合](../work/ope-heat.md)：Coulomb 二点与所有真次宏观幂窗口上的单源融合仍不足。实际 DSS 的逐对四点正性可用同一个远端锚点，把一个双近对的平均下界化为原有限带源电流与一条 IIC 电流的碰撞；先固定三个有限点再送锚点到无穷。
 * [交叉电流](../work/ope-current.md)：条件于同一条原生奇边分量，分离环带的 Green 容量可以相加。假设正 Coulomb 分支，必经路径已给 \(r=R^\gamma\)（固定 \(\gamma<1\)）的正碰撞下界；固定 \(r/R>0\) 时这个路径证书仍差对数。需找真实原生簇的额外容量；完整奇偶细节下仅有双穿越不能证明统一黏合率。
 * [偶通道粗粒化](../work/ope-even-flow.md)：周期精确粗粒化仍是双局部因子；嵌套边界投影精确保留反射向量。[调和网格](../work/ope-even-flow.md#6-non-isometric-harmonic-compression-a-crossed-fourth-moment-error-that-retains-the-two-scales)在 SQ 尺度、固定比例下以 \(b=o(R^{3/4})\) 保住归一化缺陷；只读按过去读数选点的 \(k=o(1/h_R)\) 个原始自旋则会把两项偶变量的预测协方差压到 \(o(h_R^2)\)。
