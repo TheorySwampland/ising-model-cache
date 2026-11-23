@@ -12,7 +12,7 @@ from math import prod
 
 
 def polynomial_certificate():
-    """Verify the positive residual numerator as an integer polynomial."""
+    """Verify both residual signs as integer polynomial identities."""
     def trim(a):
         a = list(a)
         while len(a) > 1 and a[-1] == 0:
@@ -66,6 +66,19 @@ def polynomial_certificate():
                    (1, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 0, 2, 0, 5), q)
     assert add(mul(c, sf), mul(f, sc), -1) == expected
 
+    # Target y=4: the all-temperature negative residual certificate.
+    c4 = add(mul(z(7, 4, 0, 1), zero), mul(z(7, 4), z(0, 1)), -1)
+    sc4 = (0,)
+    for n in (4, 6, 8):
+        sc4 = add(sc4, add(mul(z(n, 4, 0, 1), zero), mul(z(n, 4), z(0, 1)), -1))
+    sc_factor = (1, 0, 4, 0, 8, 0, 0, 0, 3)
+    p = (2, 1, 6, -4, 12, 6, 20, -4, 18, 1, 6)
+    assert c4 == mul((0, 0, 0, 0, 1), (1, 0, -1), (1, 0, -1),
+                     (1, 0, -1), (1, 0, -1), (1, 0, 1), (1, 0, 1), (1, 0, 1))
+    assert sc4 == mul((0, 0, 0, 1), (1, 0, -1), (1, 0, -1), (1, 0, -1), sc_factor)
+    assert add(mul((1, 0, -1), (1, 0, 1), (1, 0, 1), (1, 0, 1), b),
+               mul(a, sc_factor), -1) == mul((0, 0, 0, 0, -2), p)
+
 
 def state_sum(coordinate, root=7, readout=(0, 1), target=3, validate_local=False):
     edge = tuple(
@@ -100,6 +113,31 @@ def state_sum(coordinate, root=7, readout=(0, 1), target=3, validate_local=False
     c_root = even_covariance(root, target)
     c_neighbor = sum(even_covariance(j, target) for j in neighbor)
     residual = c_root - coefficient * c_neighbor
+
+    # Integrating three pendant neighbors reduces their odd product to t^3 sigma_root.
+    pendant = tuple(z for z in neighbor if sum(z in e for e in edge) == 1)
+    pendant_validation = {}
+    if len(pendant) == 3 and target not in pendant and not set(readout) & set(pendant):
+        def triple(spin):
+            return prod(spin[z] for z in pendant)
+
+        f_triple = mean(lambda s, m: triple(s) * m)
+        c_triple = mean(lambda s, m: triple(s) * s[target] * m * m) - mean(
+            lambda s, m: triple(s) * s[target]) * squared
+        assert f_triple == Q(1, 5)**3 * f_root
+        assert c_triple == Q(1, 5)**3 * c_root
+
+        def compensated_triple(spin):
+            return triple(spin) - f_triple * sum(spin[z] for z in neighbor) / h_root
+
+        assert mean(lambda s, m: compensated_triple(s) * m) == 0
+        c_compensated = mean(lambda s, m: compensated_triple(s) * s[target] * m * m) - mean(
+            lambda s, m: compensated_triple(s) * s[target]) * squared
+        assert c_compensated == Q(1, 5)**3 * residual
+        pendant_validation = {
+            "compensated pendant triple covariance": c_compensated,
+            "pendant triple conditional reduction": "exact identities passed",
+        }
 
     @cache
     def conditional_mean(normal):
@@ -189,6 +227,7 @@ def state_sum(coordinate, root=7, readout=(0, 1), target=3, validate_local=False
         "Cov(sigma_x sigma_y, M^2)": c_root,
         "sum_neighbor Cov(sigma_z sigma_y, M^2)": c_neighbor,
         "Cov(B_x sigma_y, M^2)": residual,
+        **pendant_validation,
         **validation,
     }
 
@@ -209,6 +248,8 @@ def main():
     assert positive["Cov(B_x sigma_y, M^2)"] == base["Cov(B_x sigma_y, M^2)"] / factor
     assert positive["Cov(B_x sigma_y, M^2)"] > 0
     assert negative["Cov(B_x sigma_y, M^2)"] < 0
+    assert negative["compensated pendant triple covariance"] == Q(1, 125) * negative["Cov(B_x sigma_y, M^2)"]
+    assert negative["compensated pendant triple covariance"] < 0
     assert Q(6, 5) > 1  # singleton finite-set flux, not criticality of this graph
 
     print("Positive residual on a nearest-neighbor subgraph of Z^3:")
