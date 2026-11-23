@@ -88,7 +88,13 @@ There is a converse on the \(A_c>0\) branch that warns against aiming for this d
 
 Still on the \(A_c>0\) branch, suppose \(r=1+|a-b|_\infty\), and the two far ports satisfy \(\min\{|c-b|_\infty,|d-b|_\infty\}\ge R\), with \(r<R/80\). Take separated shells centered at \(b\) with \(8r\le s_i\le R/8\). The augmented-leg ratio is comparable throughout them: both \(|x-d|_2\) and \(|b-d|_2\) are comparable on each shell, with uniform constants. The covariance asymptotic supplies \(g_i\asymp 1/s_i\) and the cross-shell estimates. Any native \(a\)-to-\(c\) path crosses all these shells. It traverses \(c_1s_i\) integer sup-norm levels in each shell. Pick one site per level. The sup-norm radius is 1-Lipschitz, so sites at levels \(k\) apart have sup-norm distance at least \(k\). Thus the uniform probability weights on these selected sites have energy at most \(C\log(2+s_i)/s_i\) by the upper Coulomb bound including \(G(0)=1\). These are genuine fixed-source paths in every record, and they give \(H_i\ge c/\log(2+s_i)\).
 
-Inserting this deterministic estimate in (3) yields an actual conditional-branch crossed-current bound:
+More generally, on any separated shell family where the one augmented arm's gates hold, the same traversing path and the actual MMS upper bound \(G(z)\le \bar g(|z|_\infty)\), \(\bar g(k)=G(ke_1)\), give
+\[
+ H_i\gtrsim\frac{s_i g_i}{L_{\rm ax}(s_i)},\qquad L_{\rm ax}(s)=1+\sum_{1\le k\le s}\bar g(k).
+\]
+This just keeps the precise one-shell transversal energy of [the fixed-endpoint path note, (16)–(17)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md) rather than using \(G(z)\lesssim1/|z|\). On a complete geometric shell sequence with \(L_{\rm ax}(s_i)-L_{\rm ax}(s_{i-1})\asymp s_i g_i\) and bounded consecutive \(L_{\rm ax}\) ratios, the resulting sum is comparable to \(\log[L_{\rm ax}(s_{\max})/L_{\rm ax}(s_{\min})]\), up to the first shell's term. Indeed \((L_i-L_{i-1})/L_i\le\log(L_i/L_{i-1})\le (L_i-L_{i-1})/L_{i-1}\). An order-one increment in this axial clock need not hold for the general branch. The current-window and relay restrictions remain as in [the earlier augmentation relay analysis](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmentation-relay-log-modulus.md); this calculation makes no path-crossing assumption beyond the one native arm's guaranteed presence on the tested shells.
+
+Inserting the Coulomb estimate in (3) yields an actual conditional-branch crossed-current bound:
 \[
  P_{\rm phys}\ge c\min\left\{1,\
        \sum_{8r\le s_i\le R/8}\frac{1}{\log(2+s_i)}\right\}.
@@ -107,3 +113,20 @@ Any connection must contain a self-avoiding all-completion bridge from the last 
  \le C(R+1)(5p)^r .
 \]
 One can restrict to an annulus to obtain the same upper bound for its local glue. Since even global connection is exponentially unlikely for fixed \(r/R>0\), optimization over every possible independent completion opportunity in TC19 cannot supply a uniform positive conditional hazard on this parity information. This does not show that separated conductors are typical and does not rule out a history with less information, an average under the original parities, or a mechanism exploiting source-free parity loops. Those are genuine geometric inputs that the two-crossing condition omits.
+
+## Fixed-ratio capacity: tested close-pair input
+
+On a single shell of radius \(s\asymp R\), suppose the angular and far-leg gates hold and \(G(z)\lesssim(1+|z|_\infty)^{-p}\), \(g_s\asymp s^{-p}\). For a probability charge \(\nu\) on the original native shell set, let \(F_\nu(u)=(\nu\otimes\nu)(|x-y|_\infty\le u)\). The exact sufficient *type* of bound for \(H_s\gtrsim1\) in (3) is a scale-summed weighted close-pair estimate:
+\[
+ \sum_{\substack{u\text{ dyadic}\\1\le u\le Cs}}
+             (s/u)^p F_\nu(u)\lesssim1 .
+ \tag{5}
+\]
+Indeed, splitting distances, including the diagonal, into these shells bounds \(\nu^\mathsf T G\nu\) by \(Cs^{-p}\) times this sum. A sufficient but stronger example is \(F_\nu(u)\lesssim(u/s)^{p+\epsilon}\), \(\epsilon>0\), uniformly through the scales, on a fixed positive fraction of actual native records. For a single representative per radial level, one only controls \(F_\nu(u)\lesssim u/s\). In the Coulomb case this leaves the entire logarithmic sum, giving (4) rather than a fixed-ratio floor.
+
+The direct existing two-visit argument does not supply (5). On comparable macroscopic source geometry, summing the augmented upper comparison over \(x\) in the shell and then over \(y-x\) within radius \(u\) gives
+\[
+ E\#\{(x,y)\in S_s^2:|x-y|_\infty\le u\}
+ \lesssim s^3 g_s\chi_u,\qquad \chi_u=\sum_{|z|_\infty\le u}G(z).
+\]
+For a two-sided power with \(1\le p<3/2\), the upper bound at coarse \(u\asymp s\) is of order \(s^{6-2p}\), already larger than \(s^{2p}\), the squared mass from the scale of the only unconditional NMT lower-tail input even if it were localized to this shell and transferred to these endpoints. This checks the concrete failure of dividing the known close-pair upper budget by the known lower mass, not the law of the actual optimized charge. [Earlier stopped-band estimates](native-energy.md) constrain full containment in a prelisted family, or require a partly cooled Green-function estimate to constrain missed mass. Neither gives (5). In the Coulomb case, the previously documented filled tube of polynomial submacroscopic width can escape the paid narrow corridor while retaining only order \(s/\log s\) capacity; one transverse branch or more confinement exclusions therefore cannot substitute for a multi-radius bound on the weighted pair counts. No fixed-ratio shell capacity was obtained by either attempt.
