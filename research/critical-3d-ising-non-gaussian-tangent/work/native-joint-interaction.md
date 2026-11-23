@@ -350,9 +350,13 @@ The static endpoint method would require \(\ell\gg R^{3/2}\)
 to make its own error \(o(1)\). Such a translated partition has
 only one block intersecting the \(O(R)\) guard with probability
 at least \(1-O(R/\ell)\); it returns the original whole-set
-response instead of resolving it into useful pieces. A genuine
-thermal modulus, or an original-law lower bound for the signed
-interaction itself, is still needed.
+response instead of resolving it into useful pieces. A thermal modulus strong enough for the fixed SP17 budget, or an
+original-law lower bound for the signed interaction itself, is still
+needed. The later [native-joint-thermal.md](native-joint-thermal.md)
+proves a two-sided three-energy bound and a hard thermal modulus that
+improves JR14 for large spatial blocks. Its JT15--JT16 apply that
+improvement to this same score, but it still gives neither an adequate
+point-to-whole error nor a paying positive lower bound.
 
 ## An exact nonlocal thermal sign test
 

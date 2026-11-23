@@ -354,6 +354,10 @@ in [native-joint-interaction.md](native-joint-interaction.md).
 destroyed support of arbitrary cooperative order from repeated
 single-block credit. Its occurrence bound does not provide the
 length or the signed response required by JD17.
+[native-joint-thermal.md](native-joint-thermal.md) adds a two-sided
+three-energy triangle bound and improves the absolute thermal modulus
+for large spatial blocks. Its actual SP17 substitution JT15--JT16
+still leaves the point-to-whole deficit in JD17 unpaid.
 
 This attempt has paid the full far scoring tail and evaluated the
 negative overlap terms in the actual SP17 experiment. It has not
