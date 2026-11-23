@@ -309,3 +309,80 @@ The new quantitative claim is the full compensated-score approximation
 mass-only heavy-box pruning to establish enough covariance capacity is
 unchanged.
 
+## A subcritical law for the remaining signed estimate
+
+The endpoint rate and controlled temperature transfer in
+[native-thermal-score.md, (TS7)–(TS31)](native-thermal-score.md) now give a
+further concrete form of the same remaining moment. They prove
+\(B_{\beta(s)}\le C\log(2/s)\) on this bounded-height branch and a
+nonnegative vacuum heat-loss rate \(D_s^{\mathbb Z^3}(T)\) satisfying
+\(C_u(T)=\int_0^u D_s^{\mathbb Z^3}(T)\,ds\). The definition uses a
+finite crossing product and absolutely convergent subcritical covariance
+sums, not a subtraction of two infinite total occupations.
+
+Fix
+\[
+ \tau_R=\frac{u_R}{(\log R)^3},\qquad
+ v_R=\frac{u_R}{(\log R)^4}<\tau_R.
+\]
+For definiteness, choose the base law \(\widehat Q_{v_R}\) that first
+uses exactly the original critical mark prior
+\(\pi_0(a,c)=f(a)g(c)G_c(a,c)/V_c(f,g)\), then samples its ordinary
+single current at \(\beta(v_R)\). On the entire class
+\(N\le b_0/h_R\), its density relative to \(Q_0\) is
+\(1+O((\log R)^{-2})\), uniformly in the record and its marks.
+The proof of (TS28) retains the explicit pair ratio
+\(G_{\beta(v_R)}(a,c)/G_c(a,c)\); no source normalization is dropped.
+
+Using the same event \(A_R^*\) and deterministic functions \(T,M_T\) of
+the complete sampled record, define
+\[
+ \mathcal K_R=
+ u_R E_{\widehat Q_{v_R}}[\mathbf1_{A_R^*}M_T]
+ -\int_{\tau_R}^{u_R}
+   E_{\widehat Q_{v_R}}
+      [\mathbf1_{A_R^*}D_s^{\mathbb Z^3}(T)]\,ds.
+ \tag{SP14}
+\]
+All sampled currents in this formula are at the one base temperature
+\(\beta(v_R)\); only the vacuum response rate inside the observable is
+evaluated at \(\beta(s)\). The set \(T\) has not become a separately
+sampled current component. Since \(|T|\le N\) and \(M_T\le M\), the
+origin cutoff and weighted transfer in (TS31) apply directly and give
+\[
+ |K_R-\mathcal K_R|\le C_{L,b_0}/\log R.
+ \tag{SP15}
+\]
+The expectation cost uses the actual bound
+\(E_0[\mathbf1_{\{N\le b_0/h_R\}}C_{u_R}(S)]=O(\log R)\)
+from the exact likelihood; using only the worst-case
+\(O((\log R)^2)\) bound would not yield (SP15).
+
+Equations (SP12) and (SP15) yield the paid original-law inequality
+\[
+ p_R\log(p_R/r_R)
+ \le \mathcal K_R+r_R/e+\epsilon_R
+     +O_{L,b_0}((\log R)^{-3/4}).
+ \tag{SP16}
+\]
+The ratio \(r_R=V_{\beta(u_R)}(f,g)/V_c(f,g)\) is still the upper
+attenuation relative to the original critical source. It has not been
+replaced by a ratio normalized at \(\beta(v_R)\).
+Thus a sufficient remaining inequality, in this specified subcritical
+experiment with the original mark prior, is
+\[
+ \boxed{\qquad
+ \limsup_R\mathcal K_R
+     <p_0\log(p_0/r_0)-r_0/e,
+ \qquad}
+ \tag{SP17, open}
+\]
+with the same fixed \(p_0,r_0,L\) as in (SP13).
+
+This is a controlled change of the averaging law and a paid removal of the
+critical temperature endpoint. It does not prove the lower heat loss
+needed in (SP17). The outstanding issue is to compare the integrated
+response of the sparse actual retained set with its retained native edge
+mass to within the displayed constant budget. The known local witnesses
+pay only a fixed small fraction and do not perform that comparison.
+
