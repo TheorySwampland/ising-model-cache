@@ -53,3 +53,35 @@ The nearest-neighbor Dirichlet form also identifies the exact gap in an edge arg
 \tag{4}
 \]
 The orientation of each edge is immaterial. Indeed the coefficient of \(v_x\) in the divergence is \(m_x q_x-\sum_z c_{xz}q_z\), which is \(\mu_x\) inside \(\Omega\), and \(-\nu_x\) on the outside boundary. The actual N14 edge derivative is \(c_{xz}\|v_x-v_z\|^2\), not the sign-sensitive projection \(\langle v_x-v_z,U\rangle\). It would control (4) by an unsigned Cauchy–Schwarz **upper** bound. A lower bound needs an original-model correlation of the projected DSS gradients with the deterministic Green gradient, or directly the boundary comparison (2)/(3). The conditional equation and local thermal derivative do not provide that alignment. This leaves the critical signed estimate open even with SQ weight and finite-set spin flux.
+
+## A weaker target for Binder alone needs no sign
+
+Take a deterministic set \(\mathcal C\) of \(\asymp R^3\) translating cell centers whose buffers remain in the same SQ window and under one broad plateau. Use the same smooth \(M_R\) throughout. Let bars denote averages over these centers and set \(B_{\mu,\nu}=\langle U,V\rangle\in[0,1]\). From (1),
+\[
+ \overline{|N|}\le \overline{D_\mu}+\overline{B_{\mu,\nu}}+O(1/r).
+\tag{5}
+\]
+Thus an order-one absolute forcing in this *smeared center average* is sufficient if one can insert the mixed entry–exit test into the original Binder sum; it need not imply N18 or a strict one-sided OPE recurrence.
+
+Here that mixed insertion can be done without comparing any pointwise harmonic-measure density. For each \(c,x\) with \(x\) in its cell, the [exact smooth-source walk likelihood](stopped-walk-tilt.md) for one unrestricted exit satisfies
+\[
+ L=\mathrm d\mathbb P^P_x/\mathrm d\mathbb P^0_x
+       \le C\exp(C\tau_\partial/R^2).
+\]
+The simple walk has an exponential tail in \(Cr^2\) time blocks, as proved there. Hence \(E_x^0[L^2]\le C\) uniformly for sufficiently small fixed \(\rho=r/R\). Apply Cauchy–Schwarz to the test \(K_{y,X_{\tau_\partial}}\in[0,1]\), averaging also the two independent starting labels and centers. If \(\nu^0_c\) is the unweighted simple-walk exit law for uniformly started cell \(c\), this gives
+\[
+ \overline{B_{\mu,\nu}}
+    \le C\big(\overline{B_{\mu,\nu^0}}\big)^{1/2}.
+\tag{6}
+\]
+There is no \(O(\rho^2)\) additive error here, although a positive gap is squared. By translation of the common simple-walk template,
+\[
+ \frac1{|\mathcal C|}\sum_{c\in\mathcal C}\mu_c(y)\nu_c^0(z)
+ \le \frac{\|\mu_0\|_\infty}{|\mathcal C|}
+                  \sum_{c\in\mathcal C}\nu_0^0(z-c)
+ \le C r^{-3}R^{-3}.
+\tag{7}
+\]
+The same bound holds for the two-entry array \(\mu_c(y)\mu_c(z)\). To insert either into the actual Binder sum, expand \(K_{yz}=Q(\sigma_y,\sigma_z)/(2F_yF_z)\) in the two far marks. The far coefficients are \(O(R^{-3})\), \(F_yF_z\asymp h_R^2\), the envelope is positive on the union, and all individual spin fourth deficits are nonnegative. Thus the normalized outer Binder is at least \(c\rho^3\) times either averaged Gram response, exactly as in the proved physical-weight argument for the entry square. This keeps the physical weight and uses one fixed \(M_R\).
+
+Consequently a lower \(\overline{|N|}\ge\delta>0\) on these translated SQ tests implies \(B_R(g)\ge c\rho^3\min(\delta,\delta^2)\) for large \(R\), even if the sign of \(N\) varies among cells. No such forcing lower is proved. Nor do (5)–(7) automatically apply to an exit-square lower \(D_\nu\), hence not to a bound on \(\|U-V\|\) alone: translating a pair of exits on the same face still constrains one coordinate difference and gives no volume bound of the form (7). The easier signed target for Binder alone concerns the entry–exit mixed pairing, not a surface-square response.
