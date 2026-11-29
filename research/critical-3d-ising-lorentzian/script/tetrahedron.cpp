@@ -1,26 +1,11 @@
 // Magnetic source pairs in a single free cube, with exact conditioning of the FK update.
 #include "../../critical-3d-ising-current-numerics/work/fk.hpp"
 #include "charge.hpp"
+#include "magnetic_ball.hpp"
+#include "tree_cut.hpp"
 #include <optional>
 #include <string>
 #include <tuple>
-
-Source ball(const Lattice& g, int r, Point sign) {
-    Source out;
-    double total = 0;
-    for (int i = 0; i < static_cast<int>(g.point.size()); ++i) {
-        Point p = g.point[i];
-        double x = double(p.x)/r - .25*sign.x, y = double(p.y)/r - .25*sign.y;
-        double z = double(p.z)/r - .25*sign.z;
-        double q = (x*x + y*y + z*z)/(.21*.21);
-        if (q >= 1) continue;
-        double w = std::exp(1 - 1/(1-q));
-        if (w > 0) { out.push_back({i,w}); total += w; }
-    }
-    if (out.empty()) throw std::invalid_argument("empty magnetic source");
-    for (auto& s : out) s.w /= total;
-    return out;
-}
 
 class MagneticChain {
     FKSampler fk;
@@ -109,6 +94,7 @@ public:
         measured = draw(true,cross_weight);
         return measured;
     }
+    const FKSampler& open_graph() const {return fk;}
 };
 
 class Contacts {
@@ -224,20 +210,21 @@ public:
 };
 
 int main(int argc, char** argv) {
-    if (argc < 9 || argc > 12) {
-        std::cerr << "usage: tetrahedron R half beta bias burn samples gap seed [cross] [energy] [charge]\n";
+    if (argc < 9 || argc > 13) {
+        std::cerr << "usage: tetrahedron R half beta bias burn samples gap seed [cross] [energy] [charge] [cut]\n";
         return 2;
     }
     int r=std::stoi(argv[1]), half=std::stoi(argv[2]), burn=std::stoi(argv[5]);
     int samples=std::stoi(argv[6]), gap=std::stoi(argv[7]);
     double beta=std::stod(argv[3]), bias=std::stod(argv[4]);
     uint64_t seed=std::stoull(argv[8]);
-    bool fixed_sector = false, compute_energy = false, optimize_charge = false;
+    bool fixed_sector = false, compute_energy = false, optimize_charge = false, measure_cut = false;
     for (int i=9; i<argc; ++i) {
         std::string option=argv[i];
         if (option=="cross" && !fixed_sector) fixed_sector=true;
         else if (option=="energy" && !compute_energy) compute_energy=true;
         else if (option=="charge" && !optimize_charge) optimize_charge=true;
+        else if (option=="cut" && !measure_cut) measure_cut=true;
         else return 2;
     }
     if (r<1 || half<1 || half>70 || !(beta>0) || !(bias>0) ||
@@ -250,6 +237,9 @@ int main(int argc, char** argv) {
     Contacts contacts(g);
     DisplacementEnergy energy(g,r,compute_energy);
     std::optional<NativeCharge> coulomb, riesz;
+    std::optional<SourceCut> cut;
+    constexpr int mask_trials=16;
+    if (measure_cut) cut.emplace(g,r,seed^0xfd1b593725ce861fULL);
     int charge_half=half-half/4;
     if (optimize_charge) {
         coulomb.emplace(g,r,1);
@@ -275,16 +265,22 @@ int main(int argc, char** argv) {
                 std::cout << ' ' << power << '_' << name;
         }
     }
+    if (measure_cut) {
+        std::cout << " mask_trials";
+        for (auto power : {"p1","p15"}) for (auto name : {"hit","pivotal","cut"})
+            std::cout << ' ' << power << '_' << name;
+    }
     std::cout << '\n';
     for (int i=0;i<samples;++i) {
         for (int j=0;j<gap;++j) {red.sweep(); blue.sweep();}
         double w=red.q*blue.q;
         int n=0; bool joined=false;
         std::array<ChargeReading,2> readings{};
+        std::array<CutReading,2> cuts{};
         if (w>0) {
             const auto& first=red.cross_record();
             const auto& second=blue.cross_record();
-            std::tie(n,joined)=contacts.count(first,second,t*t,rng,compute_energy || optimize_charge);
+            std::tie(n,joined)=contacts.count(first,second,t*t,rng,compute_energy || optimize_charge || measure_cut);
             if (compute_energy) energy.measure(contacts.red_sites,contacts.blue_sites,n,double(r)*r*r);
             if (optimize_charge) {
                 std::vector<int> interior;
@@ -295,6 +291,7 @@ int main(int argc, char** argv) {
                 }
                 readings={coulomb->measure(interior),riesz->measure(interior)};
             }
+            if (measure_cut) cuts=cut->measure(red.open_graph(),contacts.red_sites,first.a,first.b,mask_trials);
         }
         std::cout << r << ' ' << half << ' ' << beta << ' ' << bias << ' ' << seed << ' '
                   << a.size() << ' ' << i << ' ' << red.q << ' ' << blue.q << ' ' << w << ' '
@@ -310,6 +307,10 @@ int main(int argc, char** argv) {
                 for (double x : {v.uniform,v.tree,v.upper,v.lower,v.diagonal,v.support})
                     std::cout << ' ' << w*x;
             }
+        }
+        if (measure_cut) {
+            std::cout << ' ' << mask_trials;
+            for (auto v : cuts) std::cout << ' ' << w*v.native_hit << ' ' << w*v.pivotal_hit << ' ' << w*v.cut;
         }
         std::cout << '\n';
     }

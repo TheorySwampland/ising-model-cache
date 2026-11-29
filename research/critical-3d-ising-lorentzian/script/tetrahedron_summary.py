@@ -59,6 +59,7 @@ def main():
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--energy", action="store_true", help="summarize the displacement bands")
     mode.add_argument("--charge", action="store_true", help="summarize optimized red-component charges")
+    mode.add_argument("--cut", action="store_true", help="summarize the magnetic deletion bounds")
     args = p.parse_args()
     if args.exact is not None:
         print("exact_self_normalized_leg exact_full_contact", *exact_cube(args.exact))
@@ -68,12 +69,18 @@ def main():
                      for name in ("uniform", "tree", "upper", "lower", "diagonal", "support")]
     inverse_fields = [f"{power}_capacity_{bound}" for power in ("p1", "p15")
                       for bound in ("lower", "upper")]
+    cut_fields = [f"{power}_{name}" for power in ("p1", "p15")
+                  for name in ("pivotal", "cut", "hit")]
     for path in args.chain:
         data = np.atleast_1d(np.genfromtxt(path, names=True))
         key = tuple(data[k][0] for k in ("R", "half", "beta", "bias", "mark_sites"))
         key += ("cross" if np.all(data["qss"]==0) and np.all(data["qcc"]==1) else "mixed",)
         if args.charge:
             key += (int(data["charge_half"][0]) if "charge_half" in data.dtype.names else int(key[1]),)
+        if args.cut:
+            if not set(["mask_trials", *cut_fields]).issubset(data.dtype.names):
+                raise ValueError(f"no complete cut data in {path}")
+            key += (int(data["mask_trials"][0]),)
         seed = data["seed"][0]
         if seed in groups[key] or not np.array_equal(data["sample"], np.arange(len(data))):
             raise ValueError(f"duplicate seed or incomplete sample indices in {path}")
@@ -87,6 +94,8 @@ def main():
                        for power in ("p1", "p15") for bound in ("upper", "lower")]
             groups[key][seed] = np.array([weight.sum(), *(data[k].sum() for k in charge_fields),
                                           *inverse])
+        elif args.cut:
+            groups[key][seed] = np.array([data[k].sum() for k in ["qcc", *cut_fields]])
         elif args.energy:
             bands = [k for k in data.dtype.names if k.startswith("shell_")]
             if not bands:
@@ -98,6 +107,8 @@ def main():
     if groups:
         if args.charge:
             print("R half beta bias mark_sites mode charge_half chains cross_mass", *charge_fields, *inverse_fields)
+        elif args.cut:
+            print("R half beta bias mark_sites mode mask_trials chains cross_mass", *cut_fields)
         elif args.energy:
             print("R half beta bias mark_sites mode chains energy riesz aligned aligned_second "
                   "aligned_PZ shell_0 shell_1 shell_2 ...")
@@ -106,7 +117,7 @@ def main():
     for key, seeded in sorted(groups.items()):
         rows = np.array(list(seeded.values()))
         total = rows.sum(axis=0)
-        if args.charge:
+        if args.charge or args.cut:
             evaluate = charge_estimates
         elif args.energy:
             evaluate = energy_estimates
@@ -118,7 +129,7 @@ def main():
         if k > 1:
             loo = np.array([evaluate(total - row) for row in rows])
             error = np.sqrt((k-1)/k * ((loo - loo.mean(axis=0))**2).sum(axis=0))
-        count = [f"{total[0]:.8g}"] if args.charge else ([] if args.energy else [int(total[0])])
+        count = [] if args.energy else [f"{total[0]:.8g}"]
         print(*key, k, *count, *(f"{x:.6g}({e:.2g})" for x, e in zip(value, error)))
 
 
