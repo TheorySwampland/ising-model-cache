@@ -49,7 +49,21 @@ def check(rows, cols, space_pair, time_pair):
     expected = (coefficient * denominator) ** 2
     assert expected.denominator == 1
     assert np.array_equal(comm @ comm, expected.numerator * np.eye(len(zy), dtype=object))
-    print(f"{rows}x{cols}  n={cols}  C^2={coefficient**2} I")
+    # In the unsymmetrised B S basis the half-layer D cancels everywhere.
+    ordinary = kpos * pos[None, :]
+    ids = np.arange(len(zy))
+    twisted = kpos[:, ids ^ (1 << (vertices - 1))] * pos[None, :]
+    for site in range(1, cols):
+        time_flip = kpos[:, ids ^ (1 << (vertices - 1 - site))] * pos[None, :]
+        same_spin = config[:, site - 1] == config[:, site]
+        space_flip = np.where(same_spin, vs**2, us**2).astype(object)
+        twisted = (time_flip * space_flip[None, :]) @ twisted
+    lhs = comm @ np.linalg.matrix_power(ordinary, cols)
+    distance = cols - 1
+    lhs *= (-1) ** distance * coefficient.denominator * (us * vs) ** distance
+    rhs = twisted * denominator * coefficient.numerator
+    assert np.array_equal(lhs, rhs)
+    print(f"{rows}x{cols}  n={cols}  C^2={coefficient**2} I  bond flips={2 * cols - 1}")
 
 
 if __name__ == "__main__":
