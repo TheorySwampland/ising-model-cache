@@ -130,11 +130,15 @@ class Contacts {
         }
     }
 public:
+    std::vector<int> red_sites, blue_sites;
     explicit Contacts(const Lattice& grid) : g(grid), visited(grid.point.size()) {}
-    std::pair<int,bool> count(const Current& red, const Current& blue, double even_open, RNG& rng) {
+    std::pair<int,bool> count(const Current& red, const Current& blue, double even_open, RNG& rng,
+                              bool keep_sites) {
         std::fill(visited.begin(),visited.end(),0);
         explore(red.a,1,[&](int e){return red.odd[e];});
+        if (keep_sites) red_sites = queue;
         explore(blue.a,2,[&](int e){return blue.odd[e];});
+        if (keep_sites) blue_sites = queue;
         if (!(visited[red.b]&1) || !(visited[blue.b]&2)) throw std::logic_error("broken source path");
         int common = 0;
         for (int v : queue) if (visited[v]&1) ++common;
@@ -145,30 +149,113 @@ public:
     }
 };
 
+class DisplacementEnergy {
+    const Lattice& grid;
+    int width, offset;
+    std::vector<unsigned int> counts;
+    std::vector<int> touched, band;
+    std::vector<double> kernel;
+    int index(Point p) const {
+        return ((p.x+offset)*width+p.y+offset)*width+p.z+offset;
+    }
+public:
+    std::vector<double> shells;
+    double riesz = 0, aligned = 0, aligned_second = 0;
+    DisplacementEnergy(const Lattice& g, int r, bool enabled)
+        : grid(g), width(4*g.half+1), offset(2*g.half), counts(enabled ? width*width*width : 0),
+          band(offset+1), kernel(offset+1) {
+        for (int d=0; d<=offset; ++d) {
+            if (d) band[d] = band[d/2] + 1;
+            kernel[d] = std::pow(double(r)/(1+d),1.5);
+        }
+        shells.resize(band.back()+1);
+    }
+
+    void measure(const std::vector<int>& red, const std::vector<int>& blue, int n, double r3) {
+        std::fill(shells.begin(),shells.end(),0);
+        double size1=red.size(), size2=blue.size(), red_kernel=size1*kernel[0], blue_kernel=size2*kernel[0];
+        touched.clear();
+        for (size_t i=0; i<red.size(); ++i) {
+            Point p=grid.point[red[i]];
+            for (size_t j=0; j<i; ++j) {
+                Point q=grid.point[red[j]];
+                Point h{p.x-q.x,p.y-q.y,p.z-q.z};
+                int positive=index(h), negative=index({-h.x,-h.y,-h.z});
+                if (counts[positive]++ == 0) touched.push_back(positive);
+                if (counts[negative]++ == 0) touched.push_back(negative);
+                int d=std::max({std::abs(h.x),std::abs(h.y),std::abs(h.z)});
+                red_kernel += 2*kernel[d];
+            }
+        }
+        shells[0] = size1*size2;
+        for (size_t i=0; i<blue.size(); ++i) {
+            Point p=grid.point[blue[i]];
+            for (size_t j=0; j<i; ++j) {
+                Point q=grid.point[blue[j]];
+                Point h{p.x-q.x,p.y-q.y,p.z-q.z};
+                int d=std::max({std::abs(h.x),std::abs(h.y),std::abs(h.z)});
+                shells[band[d]] += 2.0*counts[index(h)];
+                blue_kernel += 2*kernel[d];
+            }
+        }
+        for (int k : touched) counts[k]=0;
+        double pairs=size1*size2;
+        for (double& v : shells) v *= r3/(pairs*pairs);
+        riesz = (red_kernel/(size1*size1)+blue_kernel/(size2*size2))/2;
+        aligned = r3*n/pairs;
+        aligned_second = aligned*aligned;
+        if (grid.half <= 2) {
+            for (int i : red) for (int j : blue) {
+                Point p=grid.point[i], q=grid.point[j];
+                ++counts[index({p.x-q.x,p.y-q.y,p.z-q.z})];
+            }
+            double direct=0;
+            for (auto& v : counts) {
+                direct += double(v)*v;
+                v=0;
+            }
+            double by_band=std::accumulate(shells.begin(),shells.end(),0.0);
+            if (std::abs(direct*r3/(pairs*pairs)-by_band)>1e-10*by_band)
+                throw std::logic_error("two ways to sum displacement energy disagree");
+        }
+    }
+};
+
 int main(int argc, char** argv) {
-    if (argc != 9 && argc != 10) {
-        std::cerr << "usage: tetrahedron R half beta bias burn samples gap seed [cross]\n";
+    if (argc < 9 || argc > 11) {
+        std::cerr << "usage: tetrahedron R half beta bias burn samples gap seed [cross] [energy]\n";
         return 2;
     }
     int r=std::stoi(argv[1]), half=std::stoi(argv[2]), burn=std::stoi(argv[5]);
     int samples=std::stoi(argv[6]), gap=std::stoi(argv[7]);
     double beta=std::stod(argv[3]), bias=std::stod(argv[4]);
     uint64_t seed=std::stoull(argv[8]);
-    bool fixed_sector = argc == 10;
+    bool fixed_sector = false, compute_energy = false;
+    for (int i=9; i<argc; ++i) {
+        std::string option=argv[i];
+        if (option=="cross" && !fixed_sector) fixed_sector=true;
+        else if (option=="energy" && !compute_energy) compute_energy=true;
+        else return 2;
+    }
     if (r<1 || half<1 || half>70 || !(beta>0) || !(bias>0) ||
-        !std::isfinite(beta+bias) || samples<1 || burn<0 || gap<1 ||
-        (fixed_sector && std::string(argv[9]) != "cross")) return 2;
+        !std::isfinite(beta+bias) || samples<1 || burn<0 || gap<1) return 2;
     Lattice g(half,0,0);
     Source a=ball(g,r,{1,1,1}), b=ball(g,r,{1,-1,-1});
     Source c=ball(g,r,{-1,1,-1}), d=ball(g,r,{-1,-1,1});
     MagneticChain red(g,beta,seed,a,b,bias,fixed_sector);
     MagneticChain blue(g,beta,seed^0xa481d2372fc056b9ULL,c,d,bias,fixed_sector);
     Contacts contacts(g);
+    DisplacementEnergy energy(g,r,compute_energy);
     RNG rng(seed^0x7b07f54a8195631dULL);
     double t=std::tanh(beta);
     for (int j=0;j<burn;++j) {red.sweep(); blue.sweep();}
     std::cout << std::setprecision(12)
-              << "R half beta bias seed mark_sites sample qr qb qcc qss odd full common second\n";
+              << "R half beta bias seed mark_sites sample qr qb qcc qss odd full common second";
+    if (compute_energy) {
+        std::cout << " riesz aligned aligned_second";
+        for (size_t k=0; k<energy.shells.size(); ++k) std::cout << " shell_" << k;
+    }
+    std::cout << '\n';
     for (int i=0;i<samples;++i) {
         for (int j=0;j<gap;++j) {red.sweep(); blue.sweep();}
         double w=red.q*blue.q;
@@ -176,11 +263,17 @@ int main(int argc, char** argv) {
         if (w>0) {
             const auto& first=red.cross_record();
             const auto& second=blue.cross_record();
-            std::tie(n,joined)=contacts.count(first,second,t*t,rng);
+            std::tie(n,joined)=contacts.count(first,second,t*t,rng,compute_energy);
+            if (compute_energy) energy.measure(contacts.red_sites,contacts.blue_sites,n,double(r)*r*r);
         }
         std::cout << r << ' ' << half << ' ' << beta << ' ' << bias << ' ' << seed << ' '
                   << a.size() << ' ' << i << ' ' << red.q << ' ' << blue.q << ' ' << w << ' '
                   << (1-red.q)*(1-blue.q) << ' ' << w*(n>0) << ' ' << w*joined
-                  << ' ' << w*n << ' ' << w*n*n << '\n';
+                  << ' ' << w*n << ' ' << w*n*n;
+        if (compute_energy) {
+            std::cout << ' ' << w*energy.riesz << ' ' << w*energy.aligned << ' ' << w*energy.aligned_second;
+            for (double v : energy.shells) std::cout << ' ' << w*v;
+        }
+        std::cout << '\n';
     }
 }
