@@ -13,7 +13,7 @@ from scipy.sparse.linalg import LinearOperator, eigsh
 from scipy.stats import binomtest
 
 
-class OddTransfer:
+class CutTransfer:
     def __init__(self, radius, beta):
         width = radius // 2
         self.sites = radius * width
@@ -26,45 +26,62 @@ class OddTransfer:
                 self.edges.append((i, i + 1))
         # Store the lower N-1 bits; odd total parity fixes the final bit.
         size = 1 << (self.sites - 1)
-        ids = np.arange(size, dtype=np.int32)
+        self.ids = np.arange(size, dtype=np.int32)
         count = np.zeros(size, dtype=np.uint8)
         for i in range(self.sites - 1):
             count[1 << i : 1 << (i + 1)] = 1 + count[: 1 << i]
-        last = (1 - count % 2).astype(np.int32)
-        self.full = ids | (last << (self.sites - 1))
         self.t = np.tanh(beta)
-        half_time = self.t ** ((count + last) / 2)
         self.shifts = [((1 << i) ^ (1 << j)) & (size - 1) for i, j in self.edges]
+        self.full = self.ids | ((1 - count % 2).astype(np.int32) << (self.sites - 1))
+        self.time = tuple(self.t ** ((count.astype(int) + ((count % 2) ^ parity)) / 2)
+                          for parity in (0, 1))
 
-        def apply(vector):
-            result = half_time * vector
-            for shift in self.shifts:
-                result = result + self.t * result[ids ^ shift]
-            return result * half_time
+    def spatial(self, vector):
+        result = vector
+        for shift in self.shifts:
+            result = result + self.t * result[self.ids ^ shift]
+        return result
 
+    def apply(self, vector, parity):
+        half_time = self.time[parity]
+        return half_time * self.spatial(half_time * vector)
+
+    def top(self, parity, number):
+        size = len(self.ids)
+        apply = lambda vector: self.apply(vector, parity)
         if size == 2:
             values, vecs = np.linalg.eigh(np.column_stack([apply(v) for v in np.eye(size)]))
         else:
             op = LinearOperator((size, size), matvec=apply, dtype=float)
-            start = half_time * np.random.default_rng(4097).uniform(0.8, 1.2, size)
-            values, vecs = eigsh(op, k=2, which="LA", v0=start, tol=2e-13)
+            start = self.time[parity] * np.random.default_rng(4097).uniform(0.8, 1.2, size)
+            values, vecs = eigsh(op, k=number, which="LA", v0=start, tol=2e-13)
+        return values[-number:], vecs[:, -number:]
+
+    def edge_law(self, terminal):
+        probability = np.empty((len(self.edges), len(self.ids)))
+        suffix = self.time[1] * terminal
+        for j in reversed(range(len(self.shifts))):
+            occupied = self.t * suffix[self.ids ^ self.shifts[j]]
+            suffix = suffix + occupied
+            probability[j] = occupied / suffix
+        return probability, self.time[1] * suffix
+
+
+class OddTransfer(CutTransfer):
+    def __init__(self, radius, beta):
+        super().__init__(radius, beta)
+        values, vecs = self.top(1, 2)
         self.gap = -np.log(values[-2] / values[-1])
-        residual = np.linalg.norm(apply(vecs[:, -2]) - values[-2] * vecs[:, -2])
+        residual = np.linalg.norm(self.apply(vecs[:, -2], 1) - values[-2] * vecs[:, -2])
         assert residual < 2e-10 * values[-1]
-        phi = apply(abs(vecs[:, -1]))
+        phi = self.apply(abs(vecs[:, -1]), 1)
         phi /= np.linalg.norm(phi)
         assert np.all(phi > 0)
         self.cdf = np.cumsum(phi**2)
         self.cdf /= self.cdf[-1]
-        self.probability = np.empty((len(self.edges), size))
-        suffix = half_time * phi
-        for j in reversed(range(len(self.shifts))):
-            occupied = self.t * suffix[ids ^ self.shifts[j]]
-            suffix = suffix + occupied
-            self.probability[j] = occupied / suffix
+        self.probability, row = self.edge_law(phi)
         # The same recursion sums the complete conditional row.
-        np.testing.assert_allclose(np.linalg.norm(half_time * suffix - values[-1] * phi),
-                                   0, atol=2e-11 * values[-1])
+        np.testing.assert_allclose(np.linalg.norm(row - values[-1] * phi), 0, atol=2e-11 * values[-1])
 
 
 def balanced(edges, batch, layers, sites, incoming, outgoing):

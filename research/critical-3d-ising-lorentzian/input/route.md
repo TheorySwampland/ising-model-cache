@@ -12,6 +12,8 @@
 * [ ] 对某组固定脉冲证明原态符号读数的尺度上极限非负。该结论允许读数从负侧趋零，所需的严格间隔由原临界二点谱支付。
 * [x] 将下行返回的充分条件传到真正嵌入的自由边界圆柱，并在固定大宽度比支付原方差；已用开边界小盒检查周期信号。[单向传递](../work/embedded-cylinder-transfer.md) · [宽度与归一化](../work/free-cylinder-variance.md) · [实际自由盒](../work/free-return-cylinder.md)
 * [ ] 固定足够大的半宽比 $M$，在临界自由圆柱 $\Gamma_R=[-MR,MR]^2$ 上，以自己的磁化方差证明固定能窗下行强度的正上极限。或对反射对称的两块，在同一批 SQ 尺度上证明实时间读数上极限非负。
+* [x] 在整个有限自由圆柱的偶谱中证明两倍最低奇能量处的严格空缺，并识别原磁化的高斯双粒子权重。固定亚临界耦合下，放缩空缺必趋零。[宇称次序](../work/parity-gap-order.md) · [温度界](../work/pair-threshold-temperature.md) · [四个截面](../work/pair-threshold-cylinder.md)
+* [ ] 证明带原磁化端点的直接配对在长 $R$ 的无源区内，以尺度一致的正概率将入口总奇标记按偶数接通。若改攻谱空缺，则估计平稳奇流的对应概率、奇谱间距及实际磁化权重。[磁化端点](../work/magnetic-slab-response.md) · [平稳段下界](../work/stationary-odd-slab.md)
 
 ## 2. 两个正频率窗
 

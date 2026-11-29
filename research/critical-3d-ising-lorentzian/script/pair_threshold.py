@@ -28,17 +28,22 @@ def normalize(cylinder, radius, plane):
     return radius / np.sqrt(variance)
 
 
-def measure(radius, beta):
-    width = radius // 2
-    cylinder = Cylinder(radius, beta, beta, width=width, periodic=False)
+def shapes(radius, width):
     x, y = np.indices((radius, width), dtype=float)
     x = (x - (radius - 1) / 2) / radius
     y = (y - (width - 1) / 2) / radius
     plane = bump((x / 0.5) ** 2) * bump((y / 0.25) ** 2)
-    factor = normalize(cylinder, radius, plane)
     shape = bump(((x + 0.25) / 0.21) ** 2) * bump((y / 0.24) ** 2)
     assert shape.sum() > 0 and not np.any(shape * shape[::-1])
-    a, b = (factor * cylinder.layer(probe) for probe in (shape, shape[::-1]))
+    return plane, shape, shape[::-1]
+
+
+def measure(radius, beta):
+    width = radius // 2
+    cylinder = Cylinder(radius, beta, beta, width=width, periodic=False)
+    plane, shape_a, shape_b = shapes(radius, width)
+    factor = normalize(cylinder, radius, plane)
+    a, b = (factor * cylinder.layer(probe) for probe in (shape_a, shape_b))
     incident = a * cylinder.vacuum
     odd = LinearOperator((incident.size, incident.size), matvec=lambda v: cylinder.step(v, -1), dtype=float)
     values, vectors = eigsh(odd, k=1, which="LA", v0=incident, tol=1e-13)
