@@ -64,7 +64,7 @@ class Cylinder:
             pair[:, 1, :] -= diff
         return full[: len(vector)] * self.diagonal[: len(vector)] / self.root
 
-    def spatial_probe(self, radius):
+    def normalization(self, radius):
         coords = np.minimum(np.arange(self.side), self.side - np.arange(self.side))
         distance_squared = coords[:, None] ** 2 + coords[None, :] ** 2
         weights = bump(distance_squared / radius**2).ravel()
@@ -79,7 +79,14 @@ class Cylinder:
         indices = np.arange(len(time_weights))
         gram = np.asarray(correlations)[np.abs(indices[:, None] - indices[None, :])]
         variance = time_weights @ gram @ time_weights
-        return radius * layer / np.sqrt(variance)
+        return weights, radius / np.sqrt(variance)
+
+    def layer(self, weights):
+        return self.spins[: self.size // 2] @ weights.ravel()
+
+    def spatial_probe(self, radius):
+        weights, normalizer = self.normalization(radius)
+        return normalizer * self.layer(weights)
 
 
 def apply_window(step, source, radius, window, time, degree):
@@ -133,6 +140,29 @@ def measure(cylinder, radius, degrees, gap_clock):
     return clock, cylinder.gap, np.vdot(middle, middle).real, np.vdot(returned, returned).real, first_weight, change, dense_error
 
 
+def separated_strips(cylinder, radius, degrees):
+    # Use the same normalization and energy windows as the radial experiment.
+    _, normalizer = cylinder.normalization(radius)
+    coords = np.minimum(np.arange(cylinder.side), cylinder.side - np.arange(cylinder.side))
+    shape = bump((coords[:, None] / (0.4 * radius)) ** 2) * bump((coords[None, :] / radius) ** 2)
+    source = normalizer * cylinder.layer(shape) * cylinder.vacuum
+    detector = pulse(np.exp(-cylinder.gap), radius, FINAL, 0)
+    vectors = []
+    for degree in degrees:
+        middle = apply_window(lambda v: cylinder.step(v, -1), source, radius, MIDDLE, 1, degree)
+        # Every shifted detector acts on the very same incident state.
+        overlaps = []
+        for offset in (0, radius):
+            shifted = np.roll(shape, offset, axis=0)
+            if offset:
+                assert not np.any(shape * shifted)
+            final_source = normalizer * cylinder.layer(shifted) * cylinder.excited
+            overlaps.append(detector * np.vdot(final_source, middle))
+        vectors.append(np.asarray(overlaps))
+    weights = np.abs(vectors[-1]) ** 2
+    return cylinder.gap, *weights, np.max(np.abs(vectors[-1] - vectors[0]))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--side", type=int, choices=[3, 4], required=True)
@@ -140,10 +170,19 @@ def main():
     parser.add_argument("--temporal", type=float, default=0.221654626)
     parser.add_argument("--degrees", type=int, nargs=2, default=[1024, 2048])
     parser.add_argument("--gap-clock", action="store_true", help="Diagnostic; place the first even energy at 2.")
+    parser.add_argument("--strips", action="store_true", help="Compare coincident and spatially disjoint strips on the first even state.")
     args = parser.parse_args()
     if not 2 <= args.degrees[0] < args.degrees[1]:
         parser.error("degrees must increase and start at 2 or higher")
+    if args.gap_clock and args.strips:
+        parser.error("the strip comparison uses the fixed physical clock")
     cylinder = Cylinder(args.side, args.spatial, args.temporal)
+    if args.strips:
+        print("L R K_space K_time even_gap coincident_weight separated_weight amplitude_change", flush=True)
+        for radius in (1, 2):
+            values = separated_strips(cylinder, radius, args.degrees)
+            print(args.side, radius, args.spatial, args.temporal, *(f"{v:.8g}" for v in values), flush=True)
+        return
     print("L R K_space K_time clock even_gap odd_weight return_weight first_weight vector_change dense_error", flush=True)
     for radius in (1, 2):
         values = measure(cylinder, radius, args.degrees, args.gap_clock)
