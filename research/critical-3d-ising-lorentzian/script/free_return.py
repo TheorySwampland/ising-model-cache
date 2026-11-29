@@ -7,6 +7,7 @@
 import argparse
 
 import numpy as np
+from scipy.special import expit
 
 from energy_sign import POWER, energies, gaussian_pulse, spectral_rule, wick_integral
 from energy_window import Cylinder, FINAL, MIDDLE, bump, dense_blocks, pulse
@@ -26,6 +27,50 @@ def sources(cylinder, radius):
     shape_a = bump(((x - radius) / (0.4 * radius)) ** 2) * transverse
     assert not np.any(shape_a * shape_b)
     return radius * cylinder.layer(shape_a) / mass, radius * cylinder.layer(shape_b) / mass
+
+
+def ordered_parts(matrix, final_nodes, odd_nodes, radius):
+    final = gaussian_pulse(energies(final_nodes, radius))[:, None]
+    middle = gaussian_pulse(energies(odd_nodes, radius))[None, :]
+    values = matrix * final * (final - middle) * (1 - middle) ** POWER
+    outgoing = final_nodes[:, None]
+    incoming = odd_nodes[None, :]
+    down = outgoing > incoming
+    # A fixed smooth step in y-u, from 1/4 to 1/2 in scaled energy.
+    gap = radius * (np.log(np.maximum(outgoing, 1e-300)) - np.log(np.maximum(incoming, 1e-300)))
+    t = np.clip(4 * gap - 1, 0, 1)
+    with np.errstate(divide="ignore"):
+        step = expit(1 / (1 - t) - 1 / t)
+    return np.array([values.sum(), values[down].sum(), values[~down].sum(), np.sum(values * step)])
+
+
+def order_measure(cylinder, radius, orders):
+    a, b = sources(cylinder, radius)
+    vac = cylinder.vacuum
+    trial = a * b * vac
+    trial -= (trial @ vac) * vac
+    results = []
+    for order in orders:
+        final = spectral_rule(lambda v: cylinder.step(v, 1), trial, order)
+        scores = np.zeros(4)
+        for detector, source in ((a, b), (b, a)):
+            odd = spectral_rule(lambda v: cylinder.step(v, -1), source * vac, order)
+            coupling = (final.basis * detector) @ odd.basis.T
+            mixed = (final.amplitudes[:, None] * (final.rotation.T @ coupling @ odd.rotation)
+                     * odd.amplitudes[None, :])
+            scores += ordered_parts(mixed, final.nodes, odd.nodes, radius) / 2
+        results.append(scores)
+    dense_error = np.nan
+    if cylinder.side == 3:
+        (odd_nodes, vo), (even_nodes, ve) = dense_blocks(cylinder)
+        joint = np.zeros((len(even_nodes), len(odd_nodes)))
+        for detector, source in ((a, b), (b, a)):
+            joint += ((trial @ ve)[:, None] * (ve.T @ (detector[:, None] * vo))
+                      * (vo.T @ (source * vac))[None, :]) / 2
+        ref = ordered_parts(joint, even_nodes / even_nodes[-1], odd_nodes / even_nodes[-1], radius)
+        dense_error = np.max(abs(ref - results[-1]))
+        np.testing.assert_allclose(ref, results[-1], rtol=0, atol=1e-9)
+    return *results[-1], np.max(abs(results[-1] - results[0])), dense_error
 
 
 def measure(cylinder, radius, orders):
@@ -94,13 +139,17 @@ def main():
     parser.add_argument("--side", type=int, choices=(3, 4), required=True)
     parser.add_argument("--beta", type=float, default=0.2)
     parser.add_argument("--orders", type=int, nargs=2, default=(48, 96))
+    parser.add_argument("--energy-order", action="store_true", help="Resolve the mixed sign by the actual direction of the transition.")
     args = parser.parse_args()
     if not 2 <= args.orders[0] < args.orders[1]:
         parser.error("orders must increase and start at 2 or higher")
     cylinder = Cylinder(args.side, args.beta, args.beta, periodic=False)
-    print("L R beta scaled_even_gap down_return sym_native_sign sym_matched_gaussian order_change dense_error")
+    if args.energy_order:
+        print("L R beta scaled_even_gap total down allowed separated_down order_change dense_error")
+    else:
+        print("L R beta scaled_even_gap down_return sym_native_sign sym_matched_gaussian order_change dense_error")
     for radius in (1, 2):
-        values = measure(cylinder, radius, args.orders)
+        values = (order_measure if args.energy_order else measure)(cylinder, radius, args.orders)
         print(args.side, radius, args.beta, *(f"{v:.10g}" for v in (radius * cylinder.gap, *values)), flush=True)
 
 
