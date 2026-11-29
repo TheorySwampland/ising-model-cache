@@ -140,11 +140,15 @@ def measure(cylinder, radius, degrees, gap_clock):
     return clock, cylinder.gap, np.vdot(middle, middle).real, np.vdot(returned, returned).real, first_weight, change, dense_error
 
 
-def separated_strips(cylinder, radius, degrees):
-    # Use the same normalization and energy windows as the radial experiment.
+def strip_source(cylinder, radius):
     _, normalizer = cylinder.normalization(radius)
     coords = np.minimum(np.arange(cylinder.side), cylinder.side - np.arange(cylinder.side))
     shape = bump((coords[:, None] / (0.4 * radius)) ** 2) * bump((coords[None, :] / radius) ** 2)
+    return normalizer, shape
+
+
+def separated_strips(cylinder, radius, degrees):
+    normalizer, shape = strip_source(cylinder, radius)
     source = normalizer * cylinder.layer(shape) * cylinder.vacuum
     detector = pulse(np.exp(-cylinder.gap), radius, FINAL, 0)
     vectors = []
@@ -163,6 +167,41 @@ def separated_strips(cylinder, radius, degrees):
     return cylinder.gap, *weights, np.max(np.abs(vectors[-1] - vectors[0]))
 
 
+def momentum_weights(cylinder, state):
+    """Fourier transform the autocorrelation under exact torus translations."""
+    side = cylinder.side
+    sites = np.arange(side**2).reshape(side, side)
+    ids = np.arange(cylinder.size // 2)
+    corr = np.empty((side, side), complex)
+    for dx, dy in np.ndindex(side, side):
+        moved = np.zeros_like(ids)
+        for bit, origin in enumerate(np.roll(sites, (dx, dy), axis=(0, 1)).flat):
+            moved |= ((ids >> origin) & 1) << bit
+        # The output is even under global spin flip.
+        moved = np.minimum(moved, cylinder.size - 1 - moved)
+        corr[dx, dy] = np.vdot(state, state[moved])
+    weights = np.fft.fft2(corr) / side**2
+    np.testing.assert_allclose(weights.imag, 0, atol=1e-12)
+    np.testing.assert_allclose(weights.sum().real, np.vdot(state, state).real, atol=1e-12)
+    assert weights.real.min() >= -1e-12
+    return weights.real
+
+
+def strip_momenta(cylinder, radius, degrees):
+    normalizer, shape = strip_source(cylinder, radius)
+    shifted = np.roll(shape, radius, axis=0)
+    assert not np.any(shifted * shape)
+    source = normalizer * cylinder.layer(shape) * cylinder.vacuum
+    layer = normalizer * cylinder.layer(shifted)
+    vectors = []
+    for degree in degrees:
+        middle = apply_window(lambda v: cylinder.step(v, -1), source, radius, MIDDLE, 1, degree)
+        vectors.append(apply_window(lambda v: cylinder.step(v, 1), layer * middle, radius, FINAL, 0, degree))
+    w = momentum_weights(cylinder, vectors[-1])
+    shell = w[1, 0] + w[-1, 0] + w[0, 1] + w[0, -1]
+    return w.sum(), w[0, 0], shell, w.sum() - w[0, 0] - shell, np.linalg.norm(vectors[0] - vectors[-1])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--side", type=int, choices=[3, 4], required=True)
@@ -171,12 +210,19 @@ def main():
     parser.add_argument("--degrees", type=int, nargs=2, default=[1024, 2048])
     parser.add_argument("--gap-clock", action="store_true", help="Diagnostic; place the first even energy at 2.")
     parser.add_argument("--strips", action="store_true", help="Compare coincident and spatially disjoint strips on the first even state.")
+    parser.add_argument("--momenta", action="store_true", help="Resolve the full disjoint-strip return by total momentum.")
     args = parser.parse_args()
     if not 2 <= args.degrees[0] < args.degrees[1]:
         parser.error("degrees must increase and start at 2 or higher")
-    if args.gap_clock and args.strips:
-        parser.error("the strip comparison uses the fixed physical clock")
+    if sum((args.gap_clock, args.strips, args.momenta)) > 1:
+        parser.error("select at most one diagnostic")
     cylinder = Cylinder(args.side, args.spatial, args.temporal)
+    if args.momenta:
+        print("L R K_space K_time total zero_momentum first_shell remaining vector_change", flush=True)
+        for radius in (1, 2):
+            values = strip_momenta(cylinder, radius, args.degrees)
+            print(args.side, radius, args.spatial, args.temporal, *(f"{v:.8g}" for v in values), flush=True)
+        return
     if args.strips:
         print("L R K_space K_time even_gap coincident_weight separated_weight amplitude_change", flush=True)
         for radius in (1, 2):
