@@ -1,5 +1,7 @@
 // Magnetic source pairs in a single free cube, with exact conditioning of the FK update.
 #include "../../critical-3d-ising-current-numerics/work/fk.hpp"
+#include "charge.hpp"
+#include <optional>
 #include <string>
 #include <tuple>
 
@@ -222,19 +224,20 @@ public:
 };
 
 int main(int argc, char** argv) {
-    if (argc < 9 || argc > 11) {
-        std::cerr << "usage: tetrahedron R half beta bias burn samples gap seed [cross] [energy]\n";
+    if (argc < 9 || argc > 12) {
+        std::cerr << "usage: tetrahedron R half beta bias burn samples gap seed [cross] [energy] [charge]\n";
         return 2;
     }
     int r=std::stoi(argv[1]), half=std::stoi(argv[2]), burn=std::stoi(argv[5]);
     int samples=std::stoi(argv[6]), gap=std::stoi(argv[7]);
     double beta=std::stod(argv[3]), bias=std::stod(argv[4]);
     uint64_t seed=std::stoull(argv[8]);
-    bool fixed_sector = false, compute_energy = false;
+    bool fixed_sector = false, compute_energy = false, optimize_charge = false;
     for (int i=9; i<argc; ++i) {
         std::string option=argv[i];
         if (option=="cross" && !fixed_sector) fixed_sector=true;
         else if (option=="energy" && !compute_energy) compute_energy=true;
+        else if (option=="charge" && !optimize_charge) optimize_charge=true;
         else return 2;
     }
     if (r<1 || half<1 || half>70 || !(beta>0) || !(bias>0) ||
@@ -246,6 +249,16 @@ int main(int argc, char** argv) {
     MagneticChain blue(g,beta,seed^0xa481d2372fc056b9ULL,c,d,bias,fixed_sector);
     Contacts contacts(g);
     DisplacementEnergy energy(g,r,compute_energy);
+    std::optional<NativeCharge> coulomb, riesz;
+    int charge_half=half-half/4;
+    if (optimize_charge) {
+        coulomb.emplace(g,r,1);
+        riesz.emplace(g,r,1.5);
+        for (const Source* profile : {&a,&b}) for (auto site : *profile) {
+            Point p=g.point[site.u];
+            charge_half=std::max({charge_half,std::abs(p.x),std::abs(p.y),std::abs(p.z)});
+        }
+    }
     RNG rng(seed^0x7b07f54a8195631dULL);
     double t=std::tanh(beta);
     for (int j=0;j<burn;++j) {red.sweep(); blue.sweep();}
@@ -255,16 +268,33 @@ int main(int argc, char** argv) {
         std::cout << " riesz aligned aligned_second";
         for (size_t k=0; k<energy.shells.size(); ++k) std::cout << " shell_" << k;
     }
+    if (optimize_charge) {
+        std::cout << " charge_half";
+        for (auto power : {"p1","p15"}) {
+            for (auto name : {"uniform","tree","upper","lower","diagonal","support"})
+                std::cout << ' ' << power << '_' << name;
+        }
+    }
     std::cout << '\n';
     for (int i=0;i<samples;++i) {
         for (int j=0;j<gap;++j) {red.sweep(); blue.sweep();}
         double w=red.q*blue.q;
         int n=0; bool joined=false;
+        std::array<ChargeReading,2> readings{};
         if (w>0) {
             const auto& first=red.cross_record();
             const auto& second=blue.cross_record();
-            std::tie(n,joined)=contacts.count(first,second,t*t,rng,compute_energy);
+            std::tie(n,joined)=contacts.count(first,second,t*t,rng,compute_energy || optimize_charge);
             if (compute_energy) energy.measure(contacts.red_sites,contacts.blue_sites,n,double(r)*r*r);
+            if (optimize_charge) {
+                std::vector<int> interior;
+                for (int v : contacts.red_sites) {
+                    Point p=g.point[v];
+                    if (std::max({std::abs(p.x),std::abs(p.y),std::abs(p.z)})<=charge_half)
+                        interior.push_back(v);
+                }
+                readings={coulomb->measure(interior),riesz->measure(interior)};
+            }
         }
         std::cout << r << ' ' << half << ' ' << beta << ' ' << bias << ' ' << seed << ' '
                   << a.size() << ' ' << i << ' ' << red.q << ' ' << blue.q << ' ' << w << ' '
@@ -273,6 +303,13 @@ int main(int argc, char** argv) {
         if (compute_energy) {
             std::cout << ' ' << w*energy.riesz << ' ' << w*energy.aligned << ' ' << w*energy.aligned_second;
             for (double v : energy.shells) std::cout << ' ' << w*v;
+        }
+        if (optimize_charge) {
+            std::cout << ' ' << charge_half;
+            for (auto v : readings) {
+                for (double x : {v.uniform,v.tree,v.upper,v.lower,v.diagonal,v.support})
+                    std::cout << ' ' << w*x;
+            }
         }
         std::cout << '\n';
     }
