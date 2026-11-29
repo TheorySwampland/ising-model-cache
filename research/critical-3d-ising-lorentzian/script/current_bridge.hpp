@@ -78,6 +78,18 @@ public:
         return {static_cast<int>(pivotal.size()),median,marked,hit,native};
     }
 
+    void write_trace(std::ostream& out) const {
+        out<<pivotal.size();
+        for (size_t i=pivotal.size();i>0;--i) {
+            Edge e=g.edge[pivotal[i-1]];
+            int difference=e.b-e.a;
+            int axis=difference==1 ? 2 : difference==g.n ? 1 : 0;
+            int key=1+3*e.a+axis;
+            out<<' '<<(points[2*(i-1)]==e.a ? key : -key);
+        }
+        out<<'\n';
+    }
+
     struct Contact {
         int bridges, incidence=0, native_incidence=0, common_edges=0, surface=0, middle=0;
     };
