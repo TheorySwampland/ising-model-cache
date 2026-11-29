@@ -1,0 +1,154 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["numpy>=1.26,<3", "scipy>=1.13,<2"]
+# ///
+"""Finite-cylinder high-to-low spin transition, with independent spectral checks."""
+
+import argparse
+
+import numpy as np
+from scipy.fft import dct
+from scipy.sparse.linalg import LinearOperator, eigsh
+
+
+FINAL = (0.8, 3.0)
+MIDDLE = (3.2, 5.8)
+
+
+def bump(radius_squared):
+    radius_squared = np.asarray(radius_squared)
+    out = np.zeros_like(radius_squared, dtype=float)
+    inside = radius_squared < 1
+    out[inside] = np.exp(1 - 1 / (1 - radius_squared[inside]))
+    return out
+
+
+def pulse(z, radius, window, time):
+    energy = -radius * np.log(np.maximum(z, 1e-300))
+    low, high = window
+    weight = bump(((2 * energy - low - high) / (high - low)) ** 2)
+    return weight * np.exp(-1j * time * energy) if time else weight
+
+
+class Cylinder:
+    def __init__(self, side, spatial, temporal):
+        self.side = side
+        sites = side**2
+        self.size = 1 << sites
+        ids = np.arange(self.size)
+        self.spins = (1 - 2 * ((ids[:, None] >> np.arange(sites)) & 1)).astype(float)
+        grid = self.spins.reshape(-1, side, side)
+        bonds = (grid * (np.roll(grid, -1, 1) + np.roll(grid, -1, 2))).sum((1, 2))
+        self.diagonal = np.exp(spatial * (bonds - bonds.max()) / 2)
+        self.flip = (1 - np.tanh(temporal)) / 2
+        self.root = 1.0
+        half = self.size // 2
+        op = LinearOperator((half, half), matvec=lambda v: self.step(v, 1), dtype=float)
+        start = np.random.default_rng(20261129).normal(size=half)
+        values, vectors = eigsh(op, k=2, which="LA", v0=start, tol=3e-14)
+        self.root = values[-1]
+        self.vacuum = vectors[:, -1]
+        self.excited = vectors[:, -2]
+        self.gap = -np.log(values[-2] / self.root)
+        np.testing.assert_allclose(
+            np.linalg.norm(self.step(self.excited, 1) - np.exp(-self.gap) * self.excited),
+            0, atol=1e-11,
+        )
+
+    def step(self, vector, parity):
+        full = np.concatenate((vector, parity * vector[::-1])) * self.diagonal
+        for j in range(self.side**2):
+            pair = full.reshape(-1, 2, 1 << j)
+            diff = self.flip * (pair[:, 1, :] - pair[:, 0, :])
+            pair[:, 0, :] += diff
+            pair[:, 1, :] -= diff
+        return full[: len(vector)] * self.diagonal[: len(vector)] / self.root
+
+    def spatial_probe(self, radius):
+        coords = np.minimum(np.arange(self.side), self.side - np.arange(self.side))
+        distance_squared = coords[:, None] ** 2 + coords[None, :] ** 2
+        weights = bump(distance_squared / radius**2).ravel()
+        layer = self.spins[: self.size // 2] @ weights
+        time_weights = bump((np.arange(-radius, radius + 1) / radius) ** 2)
+        correlations = []
+        source = layer * self.vacuum
+        state = source.copy()
+        for _ in range(2 * radius + 1):
+            correlations.append(source @ state)
+            state = self.step(state, -1)
+        indices = np.arange(len(time_weights))
+        gram = np.asarray(correlations)[np.abs(indices[:, None] - indices[None, :])]
+        variance = time_weights @ gram @ time_weights
+        return radius * layer / np.sqrt(variance)
+
+
+def apply_window(step, source, radius, window, time, degree):
+    count = degree + 1
+    angles = np.pi * (np.arange(count) + 0.5) / count
+    samples = pulse((1 + np.cos(angles)) / 2, radius, window, time)
+    coeff = dct(samples, type=2) / count
+    coeff[0] /= 2
+    previous = source
+    current = 2 * step(source) - source
+    result = coeff[0] * previous + coeff[1] * current
+    for weight in coeff[2:]:
+        previous, current = current, 4 * step(current) - 2 * current - previous
+        result += weight * current
+    return result
+
+
+def dense_blocks(cylinder):
+    half = cylinder.size // 2
+    # Independent exponential kernel in the parity basis.
+    temporal = np.arctanh(1 - 2 * cylinder.flip)
+    half_spins = cylinder.spins[:half]
+    exponent = temporal * (half_spins @ half_spins.T)
+    diagonal = cylinder.diagonal[:half]
+    blocks = []
+    for parity in (-1, 1):
+        kernel = np.exp(exponent) + parity * np.exp(-exponent)
+        blocks.append(np.linalg.eigh(diagonal[:, None] * kernel * diagonal[None, :]))
+    return blocks
+
+
+def measure(cylinder, radius, degrees, gap_clock):
+    layer = cylinder.spatial_probe(radius)
+    source = layer * cylinder.vacuum
+    clock = 2 / cylinder.gap if gap_clock else radius
+    results = []
+    for degree in degrees:
+        middle = apply_window(lambda v: cylinder.step(v, -1), source, clock, MIDDLE, 1, degree)
+        returned = apply_window(lambda v: cylinder.step(v, 1), layer * middle, clock, FINAL, 0, degree)
+        results.append((middle, returned))
+    middle, returned = results[-1]
+    change = np.linalg.norm(returned - results[0][1])
+    if cylinder.side == 3:
+        (odd, vo), (even, ve) = dense_blocks(cylinder)
+        mid = vo @ (pulse(odd / even[-1], clock, MIDDLE, 1) * (vo.T @ source))
+        ref = ve @ (pulse(even / even[-1], clock, FINAL, 0) * (ve.T @ (layer * mid)))
+        dense_error = np.linalg.norm(returned - ref)
+    else:
+        dense_error = float("nan")
+    first_weight = abs(np.vdot(cylinder.excited, returned)) ** 2
+    return clock, cylinder.gap, np.vdot(middle, middle).real, np.vdot(returned, returned).real, first_weight, change, dense_error
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--side", type=int, choices=[3, 4], required=True)
+    parser.add_argument("--spatial", type=float, default=0.221654626)
+    parser.add_argument("--temporal", type=float, default=0.221654626)
+    parser.add_argument("--degrees", type=int, nargs=2, default=[1024, 2048])
+    parser.add_argument("--gap-clock", action="store_true", help="Diagnostic; place the first even energy at 2.")
+    args = parser.parse_args()
+    if not 2 <= args.degrees[0] < args.degrees[1]:
+        parser.error("degrees must increase and start at 2 or higher")
+    cylinder = Cylinder(args.side, args.spatial, args.temporal)
+    print("L R K_space K_time clock even_gap odd_weight return_weight first_weight vector_change dense_error", flush=True)
+    for radius in (1, 2):
+        values = measure(cylinder, radius, args.degrees, args.gap_clock)
+        print(args.side, radius, args.spatial, args.temporal, *(f"{v:.8g}" for v in values), flush=True)
+
+
+if __name__ == "__main__":
+    main()
