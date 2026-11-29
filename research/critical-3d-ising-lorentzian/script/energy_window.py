@@ -31,13 +31,15 @@ def pulse(z, radius, window, time):
 
 
 class Cylinder:
-    def __init__(self, side, spatial, temporal, *, periodic=True):
+    def __init__(self, side, spatial, temporal, *, periodic=True, width=None):
         self.side = side
-        sites = side**2
+        self.width = side if width is None else width
+        sites = side * self.width
+        self.sites = sites
         self.size = 1 << sites
         ids = np.arange(self.size)
         self.spins = (1 - 2 * ((ids[:, None] >> np.arange(sites)) & 1)).astype(float)
-        grid = self.spins.reshape(-1, side, side)
+        grid = self.spins.reshape(-1, side, self.width)
         if periodic:
             bonds = (grid * (np.roll(grid, -1, 1) + np.roll(grid, -1, 2))).sum((1, 2))
         else:
@@ -61,7 +63,7 @@ class Cylinder:
 
     def step(self, vector, parity):
         full = np.concatenate((vector, parity * vector[::-1])) * self.diagonal
-        for j in range(self.side**2):
+        for j in range(self.sites):
             pair = full.reshape(-1, 2, 1 << j)
             diff = self.flip * (pair[:, 1, :] - pair[:, 0, :])
             pair[:, 0, :] += diff
@@ -69,8 +71,9 @@ class Cylinder:
         return full[: len(vector)] * self.diagonal[: len(vector)] / self.root
 
     def normalization(self, radius):
-        coords = np.minimum(np.arange(self.side), self.side - np.arange(self.side))
-        distance_squared = coords[:, None] ** 2 + coords[None, :] ** 2
+        x = np.minimum(np.arange(self.side), self.side - np.arange(self.side))
+        y = np.minimum(np.arange(self.width), self.width - np.arange(self.width))
+        distance_squared = x[:, None] ** 2 + y[None, :] ** 2
         weights = bump(distance_squared / radius**2).ravel()
         layer = self.spins[: self.size // 2] @ weights
         time_weights = bump((np.arange(-radius, radius + 1) / radius) ** 2)
