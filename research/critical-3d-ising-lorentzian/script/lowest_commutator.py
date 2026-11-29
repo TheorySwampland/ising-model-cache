@@ -41,7 +41,19 @@ def dense_readout(cylinder, radius, layers):
     a, b, c, d = one
     up = (raise_eo[1] @ a) @ (raise_eo[2] @ d)
     down = (raise_oe[2].T @ a) @ (raise_oe[1].T @ d)
-    return up - down - (b @ c) * (a @ d)
+    centered = up - down - (b @ c) * (a @ d)
+    phase = [1, 1j, 1, 1]
+    def pair(i, j):
+        return phase[j] * (phase[i] * (raise_eo[i] @ one[j])
+                           + np.conj(phase[i]) * (raise_oe[i].T @ one[j]))
+
+    words = [((0, 1), 1), ((1, 0), -1)]
+    for index in (2, 3):
+        words = [(word + (index,), sign) for word, sign in words] + [
+            ((index,) + word, -sign) for word, sign in words]
+    nested = -1j * sum(sign * np.vdot(pair(j, i), pair(k, l)) for (i, j, k, l), sign in words)
+    np.testing.assert_allclose(nested.imag, 0, atol=1e-12)
+    return centered, nested.real
 
 
 def measure(radius, beta):
@@ -68,12 +80,14 @@ def measure(radius, beta):
     legs = [window(m) * (state @ (layer * cylinder.vacuum)) for layer in layers]
     np.testing.assert_allclose(legs, np.full(4, legs[0]), rtol=1e-9, atol=1e-12)
     answer = -2 * np.prod(legs)
+    nested = -4 * answer
     if cylinder.sites <= 10:
-        direct = dense_readout(cylinder, radius, layers)
+        direct, direct_nested = dense_readout(cylinder, radius, layers)
         np.testing.assert_allclose(answer, direct, rtol=2e-10, atol=2e-12)
+        np.testing.assert_allclose(nested, direct_nested, rtol=2e-10, atol=2e-12)
     else:
-        direct = np.nan
-    return m, e, legs[0] ** 2, answer, direct, residual
+        direct, direct_nested = np.nan, np.nan
+    return m, e, legs[0] ** 2, answer, direct, residual, nested, direct_nested
 
 
 def main():
@@ -81,7 +95,8 @@ def main():
     parser.add_argument("--radius", type=int, nargs="+", choices=(5, 6, 7), default=(5, 6, 7))
     parser.add_argument("--beta", type=float, default=.221654626)
     args = parser.parse_args()
-    print("R beta odd even vacuum_leg_weight centered_commutator dense_readout odd_residual", flush=True)
+    print("R beta odd even vacuum_leg_weight centered_commutator dense_readout odd_residual "
+          "nested dense_nested", flush=True)
     for r in args.radius:
         print(r, args.beta, *(f"{v:.10g}" for v in measure(r, args.beta)), flush=True)
 
