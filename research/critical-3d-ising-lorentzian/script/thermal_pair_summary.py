@@ -11,7 +11,7 @@ from itertools import product
 
 import numpy as np
 
-def exact(beta):
+def cube_moment(beta):
     sites = list(product(range(-1,2),repeat=2))
     bits = 1-2*((np.arange(512)[:,None]>>np.arange(9))&1)
     layer_energy = sum(bits[:,i]*bits[:,j] for i,(x,y) in enumerate(sites)
@@ -30,6 +30,11 @@ def exact(beta):
         return vec.sum()
     def moment(*marks):
         return raw(tuple(sorted(marks)))/raw(())
+    return moment
+
+def exact(beta):
+    sites = list(product(range(-1,2),repeat=2))
+    moment=cube_moment(beta)
     a,b=(1,-1,-1),(1,1,1)
     def components(u,v):
         wick=moment(a,u)*moment(b,v)+moment(a,v)*moment(b,u)
