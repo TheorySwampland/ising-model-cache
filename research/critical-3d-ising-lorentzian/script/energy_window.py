@@ -167,18 +167,22 @@ def separated_strips(cylinder, radius, degrees):
     return cylinder.gap, *weights, np.max(np.abs(vectors[-1] - vectors[0]))
 
 
+def translated_indices(cylinder, dx, dy):
+    sites = np.arange(cylinder.side**2).reshape(cylinder.side, cylinder.side)
+    ids = np.arange(cylinder.size // 2)
+    moved = np.zeros_like(ids)
+    for bit, origin in enumerate(np.roll(sites, (dx, dy), axis=(0, 1)).flat):
+        moved |= ((ids >> origin) & 1) << bit
+    # All uses here are in the sector even under global spin flip.
+    return np.minimum(moved, cylinder.size - 1 - moved)
+
+
 def momentum_weights(cylinder, state):
     """Fourier transform the autocorrelation under exact torus translations."""
     side = cylinder.side
-    sites = np.arange(side**2).reshape(side, side)
-    ids = np.arange(cylinder.size // 2)
     corr = np.empty((side, side), complex)
     for dx, dy in np.ndindex(side, side):
-        moved = np.zeros_like(ids)
-        for bit, origin in enumerate(np.roll(sites, (dx, dy), axis=(0, 1)).flat):
-            moved |= ((ids >> origin) & 1) << bit
-        # The output is even under global spin flip.
-        moved = np.minimum(moved, cylinder.size - 1 - moved)
+        moved = translated_indices(cylinder, dx, dy)
         corr[dx, dy] = np.vdot(state, state[moved])
     weights = np.fft.fft2(corr) / side**2
     np.testing.assert_allclose(weights.imag, 0, atol=1e-12)
@@ -202,6 +206,31 @@ def strip_momenta(cylinder, radius, degrees):
     return w.sum(), w[0, 0], shell, w.sum() - w[0, 0] - shell, np.linalg.norm(vectors[0] - vectors[-1])
 
 
+def bilocal_trial(cylinder, radius, degrees):
+    normalizer, shape = strip_source(cylinder, radius)
+    a = normalizer * cylinder.layer(np.roll(shape, radius, axis=0))
+    b = normalizer * cylinder.layer(shape)
+    trial = a * b * cylinder.vacuum
+    trial -= np.vdot(cylinder.vacuum, trial) * cylinder.vacuum
+    even = lambda v: cylinder.step(v, 1)
+    odd = lambda v: cylinder.step(v, -1)
+    changes = []
+    for degree in degrees:
+        incident = apply_window(odd, b * cylinder.vacuum, radius, MIDDLE, 1, degree)
+        returned = apply_window(even, a * incident, radius, FINAL, 0, degree)
+        witness = apply_window(even, trial, radius, FINAL, 0, degree)
+        for state in (witness, returned):
+            zero = np.zeros_like(state)
+            for dx, dy in np.ndindex(cylinder.side, cylinder.side):
+                zero += state[translated_indices(cylinder, dx, dy)]
+            state -= zero / cylinder.side**2
+        changes.append(np.vdot(witness, returned))
+    witness_sq = np.vdot(witness, witness).real
+    signal_sq = np.vdot(returned, returned).real
+    overlap = abs(changes[-1])
+    return witness_sq, signal_sq, overlap, abs(changes[-1] - changes[0])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--side", type=int, choices=[3, 4], required=True)
@@ -211,12 +240,19 @@ def main():
     parser.add_argument("--gap-clock", action="store_true", help="Diagnostic; place the first even energy at 2.")
     parser.add_argument("--strips", action="store_true", help="Compare coincident and spatially disjoint strips on the first even state.")
     parser.add_argument("--momenta", action="store_true", help="Resolve the full disjoint-strip return by total momentum.")
+    parser.add_argument("--bilocal", action="store_true", help="Test the filtered bilocal trial after removing zero momentum.")
     args = parser.parse_args()
     if not 2 <= args.degrees[0] < args.degrees[1]:
         parser.error("degrees must increase and start at 2 or higher")
-    if sum((args.gap_clock, args.strips, args.momenta)) > 1:
+    if sum((args.gap_clock, args.strips, args.momenta, args.bilocal)) > 1:
         parser.error("select at most one diagnostic")
     cylinder = Cylinder(args.side, args.spatial, args.temporal)
+    if args.bilocal:
+        print("L R K_space K_time trial_sq return_sq abs_overlap overlap_change", flush=True)
+        for radius in (1, 2):
+            values = bilocal_trial(cylinder, radius, args.degrees)
+            print(args.side, radius, args.spatial, args.temporal, *(f"{v:.8g}" for v in values), flush=True)
+        return
     if args.momenta:
         print("L R K_space K_time total zero_momentum first_shell remaining vector_change", flush=True)
         for radius in (1, 2):
