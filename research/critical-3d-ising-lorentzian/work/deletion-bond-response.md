@@ -20,7 +20,7 @@ $$
 \ \asymp\ |V|\pi\, E_* B_e. \tag{1}
 $$
 
-因此实际二点树的目标是一次带根试验给 $E_*B_e\gtrsim1/(R^3h_R)$，完全指定的 $p=3/2$ 树则是 $E_*B_e\gtrsim R^{-3/2}$。反方向的上界都已经由 (1) 与损失 $\le1$ 支付。在无界 SQ 子列上取得匹配下界，就给原有符号的实时间读数一个正下界。[到 Wick 减除后交换子的传递](native-fk-cut.md)
+因此实际二点树的目标是一次带根试验给 $E_*B_e\gtrsim1/(R^3h_R)$，完全指定的 $p=3/2$ 树则是 $E_*B_e\gtrsim R^{-3/2}$。反方向的上界都已经由 (1) 与损失 $\le1$ 支付。在无界 SQ 子列上取得匹配下界，就给对应四源的归一化负累积量 $\Delta_R$ 一个正下界。对两张指定时间切片，该量正好等于原有符号的实时间读数 $\mathcal D_R$；对四枚体源，$\Delta_R$ 直接检出原场的非高斯性。[到 Wick 减除后交换子的传递](native-fk-cut.md)
 
 ## 任何删点记录都保住一条临界磁腿
 
@@ -53,19 +53,19 @@ $$
 
 ## 观察一条被删键时，整条带源记录的变化
 
-记 $Q_H$ 为同一磁化端点权重下红色完整奇边记录的概率律，记录包括两端、顶点集及所占奇边。令 $\mathcal D_R$ 为原无限态固定四区的 Wick 减除实时间读数。对于上面带根试验的一切部分删图（包括 $H_e$），实际轴向树或 $p=3/2$ 树均满足
+记 $Q_H$ 为同一磁化端点权重下红色完整奇边记录的概率律，记录包括两端、顶点集及所占奇边。对于上面带根试验的一切部分删图（包括 $H_e$），实际轴向树或 $p=3/2$ 树均满足
 
 $$
 E_*\|Q_{H_e}-Q_\Gamma\|_{\rm TV}
 \ \le\ C\, b_R^{\rm hit}\,[1+\log(1/b_R^{\rm hit})],
 \qquad
-b_R^{\rm hit}:=\mathbb P_\Gamma(W\cap S\ne\varnothing)\le C\mathcal D_R. \tag{4}
+b_R^{\rm hit}:=\mathbb P_\Gamma(W\cap S\ne\varnothing)\le C\Delta_R. \tag{4}
 $$
 
 $b_R^{\rm hit}$ 取未标记独立树与原红记录的联合律，在零处右侧按连续延拓取值。为证 (4)，对固定删边集合 $F$，任意满足 $\xi\cap F=\varnothing$ 的原记录在删后仍合法，未归一化权重比由偶图配分比单调性至少为一，归一化常数又只会减小。故两律的公共质量精确为 $Q_\Gamma(\xi\cap F=\varnothing)$。此处沿用完整记录的总变差恒等式；固定删顶点时等于原记录的命中率，部分删边时至多是其所有候选删点的命中率。[完整记录式 (6)–(7)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [独立树的命中与实时间容量界](native-fk-cut.md)
 
 在独立树的环境律下写 $Z=|W|/(|V|\pi)$，$EZ=1$。均匀标 $v$ 再强制其祖先线开放，使树的边缘律恰好乘以 $Z$。这里 $Z$ 在所有 SQ 尺度有统一的正指数矩。确实，暂时保留整个根盒的所有合格叶，令 $N_i$ 为距根 $i$ 层的开放盒数，$a_i=EN_i=8^iu_J/u_{J-i}$，$a_0=N_0=1$。SQ 内包络及 $u_J\asymp h_R$ 给 $a_i\ge c 2^{3i/2}$；人工 $3/2$ 树也有相同界。每层在给定 $N_i$ 后独立产生 $\operatorname{Bin}(8N_i,u_{J-i}/u_{J-i-1})$ 个后代。因此将 $\exp(sN_{i+1}/a_{i+1})$ 的期望向上一层估计，只需把 $s$ 换成不超过 $a_{i+1}(e^{s/a_{i+1}}-1)$ 的数。对 $0<s<a_{i+1}$，它不超过 $s/(1-s/a_{i+1})$。从叶向根递推，参数倒数每层损失至多 $1/a_{i+1}$，而 $\sum_{i\ge1}1/a_i\le C$。选固定足够小的 $s>0$ 即有 $E\exp(sN_J/a_J)\le e^{2s}$。又 $Z\le(L^3/|V|)N_J/a_J$，故 $Ee^{cZ}\le C$。
 
-给定 $W$，设 $h(W)=Q_\Gamma(W\cap S\ne\varnothing)$，则 $0\le h\le1$，$Eh=b_R^{\rm hit}$。在 $Z=K[1+\log(1/b_R^{\rm hit})]$ 处分割 $E[Zh(W)]$，高部由上述指数矩支付，得 (4)。最后 $b_R^{\rm hit}\le C\mathcal D_R$ 是树命中上界和原蓝色到访下界之合成。更一般地，若从 $V$ 独立均匀抽 $k$ 个点并条件于它们全在 $W$，边缘环境的密度为 $Z^k/EZ^k$，相同步骤只把括号提高到第 $k$ 次幂，适用于每个固定 $k$。
+给定 $W$，设 $h(W)=Q_\Gamma(W\cap S\ne\varnothing)$，则 $0\le h\le1$，$Eh=b_R^{\rm hit}$。在 $Z=K[1+\log(1/b_R^{\rm hit})]$ 处分割 $E[Zh(W)]$，高部由上述指数矩支付，得 (4)。最后 $b_R^{\rm hit}\le C\Delta_R$ 是树命中上界和原蓝色到访下界之合成。更一般地，若从 $V$ 独立均匀抽 $k$ 个点并条件于它们全在 $W$，边缘环境的密度为 $Z^k/EZ^k$，相同步骤只把括号提高到第 $k$ 次幂，适用于每个固定 $k$。
 
 若原标度场沿该子列为高斯，这给观察实际缺键时**整个磁化原生记录**的平均总变差趋零。它控制常数尺度的源记录事件；式 (1) 所需的 $R^{-3/2}$ 级局部能量仍须保留其稀有事件尺度。
