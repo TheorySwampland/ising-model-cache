@@ -81,11 +81,46 @@ public:
         if (hit>native+1.e-10 || hit>marked+1.e-10) throw std::logic_error("invalid bridge hit probability");
         return {static_cast<int>(pivotal.size()),median,marked,hit,native};
     }
+
+    struct Band {long long pairs=0; double joint=0, independent=0;};
+    std::vector<Band> pair_spectrum(const SlabHole& hole,const Reading& reading) const {
+        std::vector<Edge> edges;
+        std::vector<double> weight;
+        for (int e : pivotal) {
+            double p=hole.bond_probability(g.edge[e]);
+            if (p>0) {edges.push_back(g.edge[e]); weight.push_back(p);}
+        }
+        std::vector<int> bin(2*g.half+1);
+        for (size_t t=1;t<bin.size();++t) bin[t]=1+bin[t/2];
+        std::vector<Band> bands(bin.back()+1);
+        auto distance=[&](int x,int y) {
+            Point a=g.point[x],b=g.point[y];
+            return std::max({std::abs(a.x-b.x),std::abs(a.y-b.y),std::abs(a.z-b.z)});
+        };
+        double second=reading.marked;
+        for (size_t i=0;i<edges.size();++i) for (size_t j=0;j<i;++j) {
+            auto e=edges[i],f=edges[j];
+            int d=std::min({distance(e.a,f.a),distance(e.a,f.b),distance(e.b,f.a),distance(e.b,f.b)});
+            double p=hole.joint_bond_probability(e,f), separate=weight[i]*weight[j];
+            if (p+1.e-10<separate || p>std::min(weight[i],weight[j])+1.e-10)
+                throw std::logic_error("inconsistent double bridge marking probability");
+            if (g.half<=2 && std::abs(p-weight[i]-weight[j]+hole.hit({e.a,e.b,f.a,f.b}))>1.e-10)
+                throw std::logic_error("four-leaf recursion disagrees with inclusion-exclusion");
+            auto& b=bands[bin[d]];
+            b.pairs+=2; b.joint+=2*p; b.independent+=2*separate;
+            second+=2*p;
+        }
+        if (reading.marked*reading.marked>reading.hit*second+1.e-9)
+            throw std::logic_error("conditional second moment exceeds actual hit bound");
+        return bands;
+    }
 };
 
 int main(int argc,char** argv) {
-    if (argc!=8 && argc!=9) {
-        std::cerr<<"usage: current_bridge R half beta power[,power...] burn samples seed [lag]\n";
+    bool shell=argc>1 && std::string(argv[argc-1])=="shell";
+    int positional=argc-int(shell);
+    if (positional!=8 && positional!=9) {
+        std::cerr<<"usage: current_bridge R half beta power[,power...] burn samples seed [lag] [shell]\n";
         return 2;
     }
     int r=std::stoi(argv[1]),h=std::stoi(argv[2]),burn=std::stoi(argv[5]),n=std::stoi(argv[6]);
@@ -98,7 +133,7 @@ int main(int argc,char** argv) {
         powers.push_back(power);
     }
     uint64_t seed=std::stoull(argv[7]);
-    int lag=argc==9 ? std::stoi(argv[8]) : r;
+    int lag=positional==9 ? std::stoi(argv[8]) : r;
     if (r<4 || h<1 || h>70 || lag<1 || lag>2*h || burn<0 || n<1 ||
         powers.empty() || !(beta>0) || !std::isfinite(beta)) return 2;
     Lattice g(h,0,0);
@@ -109,7 +144,12 @@ int main(int argc,char** argv) {
     for (double power : powers) holes.emplace_back(g,r,power,true);
     CurrentBridge query(g,std::tanh(beta),seed^0x60e2928ebf65d677ULL);
     for (int i=0;i<burn;++i) {magnetic.sweep(); vacuum.sweep(false);}
-    std::cout<<std::setprecision(12)<<"R half beta lag power seed sample total median marked hit native\n";
+    std::cout<<std::setprecision(12)<<"R half beta lag power seed sample total median marked hit native";
+    if (shell) {
+        for (int stride=0;stride<=2*h;stride=stride ? 2*stride : 1)
+            std::cout<<" pairs_"<<stride<<" joint_"<<stride<<" independent_"<<stride;
+    }
+    std::cout<<'\n';
     for (int i=0;i<n;++i) {
         for (int j=0;j<4;++j) {magnetic.sweep(); vacuum.sweep(j==3);}
         auto even=vacuum.parity(0,0);
@@ -117,7 +157,10 @@ int main(int argc,char** argv) {
         for (size_t k=0;k<powers.size();++k) {
             auto result=query.read(holes[k]);
             std::cout<<r<<' '<<h<<' '<<beta<<' '<<lag<<' '<<powers[k]<<' '<<seed<<' '<<i<<' '
-                     <<result.total<<' '<<result.median<<' '<<result.marked<<' '<<result.hit<<' '<<result.native<<'\n';
+                     <<result.total<<' '<<result.median<<' '<<result.marked<<' '<<result.hit<<' '<<result.native;
+            if (shell) for (auto band : query.pair_spectrum(holes[k],result))
+                std::cout<<' '<<band.pairs<<' '<<band.joint<<' '<<band.independent;
+            std::cout<<'\n';
         }
     }
 }

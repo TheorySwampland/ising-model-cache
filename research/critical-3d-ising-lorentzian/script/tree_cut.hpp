@@ -66,6 +66,19 @@ public:
         double factor=(x && y) ? 2-conditional_leaf(e.a,e.b) : double(x || y);
         return level.back()*factor;
     }
+    double joint_bond_probability(Edge e,Edge f) const {
+        // Inclusion-exclusion for (a or b) and (c or d). The next forced
+        // leaf shares its open prefix with the closest preceding leaf.
+        auto pair=[&](int x,int y) {
+            return eligible(x) && eligible(y) ? conditional_leaf(x,y) : 0.;
+        };
+        double ab=pair(e.a,e.b),cd=pair(f.a,f.b);
+        double ac=pair(e.a,f.a),ad=pair(e.a,f.b),bc=pair(e.b,f.a),bd=pair(e.b,f.b);
+        double abc=ab*std::max(ac,bc),abd=ab*std::max(ad,bd);
+        double acd=cd*std::max(ac,ad),bcd=cd*std::max(bc,bd);
+        double all=abc*std::max({ad,bd,cd});
+        return level.back()*(ac+ad+bc+bd-abc-abd-acd-bcd+all);
+    }
     double bond_given_leaf(int root,Edge e) const {
         bool x=eligible(e.a),y=eligible(e.b);
         if (!x && !y) return 0;
