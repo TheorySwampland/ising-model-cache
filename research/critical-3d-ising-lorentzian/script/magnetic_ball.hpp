@@ -18,13 +18,14 @@ inline Source ball(const Lattice& g, int r, Point sign) {
     return out;
 }
 
-inline Source time_disk_pair(const Lattice& g,int r,int diagonal,int time) {
+inline Source time_disk_pair(const Lattice& g,int r,int diagonal,int time,int select_x=0) {
     Source source;
     double total=0;
     for (int i=0;i<static_cast<int>(g.point.size());++i) {
         Point p=g.point[i];
         if (p.z!=time) continue;
         int sign=p.x>=0 ? 1 : -1;
+        if (select_x && sign!=select_x) continue;
         double x=double(p.x)/r-.25*sign,y=double(p.y)/r-.25*sign*diagonal;
         double q=(x*x+y*y)/.01;
         if (q>=1) continue;

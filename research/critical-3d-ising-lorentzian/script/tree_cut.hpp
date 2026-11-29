@@ -6,7 +6,16 @@ class SlabHole {
     const Lattice& grid;
     int radius, side=1, depth=0;
     bool time_slab;
-    std::vector<double> retention;
+    std::vector<double> retention,level={1};
+
+    double conditional_leaf(int a,int b) const {
+        Point p=grid.point[a],q=grid.point[b];
+        int shift=side/2;
+        int bits=((p.x+shift)^(q.x+shift)) | ((p.y+shift)^(q.y+shift)) | ((p.z+shift)^(q.z+shift));
+        int j=0;
+        for (;bits;bits>>=1) ++j;
+        return level[j];
+    }
 
     bool enters_slab(Point a, int n) const {
         int end=n-1;
@@ -37,6 +46,7 @@ public:
             double s=1<<(j-1);
             double u=std::pow(1+s*s,-power/2);
             retention.push_back(u/previous);
+            level.push_back(u);
             previous=u;
         }
     }
@@ -44,6 +54,24 @@ public:
     void draw(RNG& rng, std::vector<int>& leaves) const {
         leaves.clear();
         grow({-side/2,-side/2,-side/2},side,depth,rng,leaves);
+    }
+
+    bool eligible(int v) const {
+        Point p=grid.point[v];
+        int lo=-side/2,hi=lo+side;
+        return std::min({p.x,p.y,p.z})>=lo && std::max({p.x,p.y,p.z})<hi && enters_slab(p,1);
+    }
+    double bond_probability(Edge e) const {
+        bool x=eligible(e.a),y=eligible(e.b);
+        double factor=(x && y) ? 2-conditional_leaf(e.a,e.b) : double(x || y);
+        return level.back()*factor;
+    }
+    double bond_given_leaf(int root,Edge e) const {
+        bool x=eligible(e.a),y=eligible(e.b);
+        if (!x && !y) return 0;
+        double a=x ? conditional_leaf(root,e.a) : 0, b=y ? conditional_leaf(root,e.b) : 0;
+        if (!x || !y) return a+b;
+        return a+b-a*std::max(b,conditional_leaf(e.a,e.b));
     }
 
     double hit(const std::vector<int>& sites) const {
@@ -58,6 +86,7 @@ public:
             cells.emplace_back(key,1);
         }
         std::sort(cells.begin(),cells.end());
+        cells.erase(std::unique(cells.begin(),cells.end()),cells.end());
         for (int j=1;j<=depth;++j) {
             std::vector<std::pair<uint64_t,double>> parents;
             for (size_t i=0;i<cells.size();) {
