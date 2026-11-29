@@ -11,36 +11,42 @@ from itertools import product
 import numpy as np
 
 
-def correlation(beta, removed, stage=1.):
+def correlation(beta, removed, stage=1., layer_sources=False):
     sites = list(product(range(-1, 2), repeat=2))
     spin = 1 - 2 * ((np.arange(512)[:, None] >> np.arange(9)) & 1)
     pairs = [(i, j) for i, (y, z) in enumerate(sites) for j, (u, v) in enumerate(sites)
              if j < i and abs(y-u) + abs(z-v) == 1]
-    weights = np.ones(512)
+    rows = 2 if layer_sources else 1
+    weights = np.ones((rows,512))
     for x in range(-1, 2):
         if x != -1:
             for i, (y, z) in enumerate(sites):
                 marked = (x-1, y, z) in removed or (x, y, z) in removed
                 coupling = beta * (1-stage) if marked else beta
                 same, opposite = np.exp(coupling * np.array([1, -1]))
-                blocks = weights.reshape(-1, 2, 1 << i)
-                weights = (same * blocks + opposite * blocks[:, ::-1, :]).ravel()
+                blocks = weights.reshape(rows, -1, 2, 1 << i)
+                weights = (same * blocks + opposite * blocks[:, :, ::-1, :]).reshape(rows,512)
         energy = np.zeros(512)
         for i, j in pairs:
             marked = (x, *sites[i]) in removed or (x, *sites[j]) in removed
             energy += (1-stage if marked else 1) * spin[:, i] * spin[:, j]
         weights *= np.exp(beta * energy)
-    return (weights @ (spin[:, 0] * spin[:, 8])) / weights.sum()
+        if layer_sources and x==-1:
+            weights[1] *= (spin[:,2]+spin[:,6])/2
+    norm = weights[0].sum()
+    if layer_sources:
+        return weights[1] @ ((spin[:,0]+spin[:,8])/2) / norm
+    return weights[0] @ (spin[:, 0] * spin[:, 8]) / norm
 
 
-def enumerate_loss(beta, powers, stage=1.):
-    slab = [(x, y, -y) for x in range(-1, 2) for y in range(-1, 2)]
+def enumerate_loss(beta, powers, stage=1., layer_sources=False):
+    slab = [(0,x,y) if layer_sources else (x,y,-y) for x,y in product(range(-1,2), repeat=2)]
     groups = {}
     for i, xyz in enumerate(slab):
         groups.setdefault(tuple(t >= 0 for t in xyz), []).append(i)
     weights = np.zeros(len(powers))
     loss = np.zeros(len(powers))
-    intact = correlation(beta, set())
+    intact = correlation(beta, set(), layer_sources=layer_sources)
     parent, leaf = (2/5)**(powers/2), 2**(-powers/2)
     for bits in product((0, 1), repeat=len(slab)):
         removed = {xyz for xyz, selected in zip(slab, bits) if selected}
@@ -49,7 +55,7 @@ def enumerate_loss(beta, powers, stage=1.):
             count = sum(bits[i] for i in indices)
             probability *= (parent * leaf**count * (1-leaf)**(len(indices)-count)
                             + (1-parent) * (count == 0))
-        relative_loss = 1 - correlation(beta, removed, stage) / intact
+        relative_loss = 1 - correlation(beta, removed, stage, layer_sources) / intact
         if not -1e-12 <= relative_loss <= 1+1e-12:
             raise ValueError("finite spin deletion outside the GKS bounds")
         weights += probability
@@ -89,6 +95,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--beta", type=float, default=.221654626)
     parser.add_argument("--stage", type=float, default=1., help="fraction of the incident coupling removed")
+    parser.add_argument("--layer", action="store_true", help="use the two source layers and the median time slice")
     parser.add_argument("--chain", nargs="+", help="summarize independent quenched spin simulations")
     args = parser.parse_args()
     if args.chain:
@@ -96,6 +103,6 @@ if __name__ == "__main__":
     else:
         if not 0 <= args.stage <= 1:
             parser.error("stage must be between zero and one")
-        intact, loss = enumerate_loss(args.beta, np.array([1., 1.5]), args.stage)
+        intact, loss = enumerate_loss(args.beta, np.array([1., 1.5]), args.stage, args.layer)
         print("intact_red_leg p1_fractional_loss p15_fractional_loss")
         print(intact, *loss)
