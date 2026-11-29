@@ -41,7 +41,7 @@ def full_gram(transfer, spins):
     return np.array([np.vdot(first, second), np.vdot(first, first)])
 
 
-def parity_gram(transfer, spins):
+def parity_gram(transfer, spins, temporal):
     # Lexicographic spin flip sends configuration j to N - 1 - j.
     half = len(spins) // 2
     same = transfer[:half, :half]
@@ -57,6 +57,12 @@ def parity_gram(transfer, spins):
     for site in SITES:
         odd_even_spin = odd_vectors.T @ (spins[:half, site, None] * even_vectors)
         source = odd_even_spin[:, -1]
+        # At t=i the two orders anticommute to a scalar on the vacuum.
+        bond = odd_even_spin.T @ (np.exp(-odd_energies) * source)
+        reverse_heat = np.exp(-even_energies) * (odd_even_spin.T @ (np.exp(odd_energies) * source))
+        scalar_vacuum = np.zeros_like(bond)
+        scalar_vacuum[-1] = np.tanh(temporal) + 1 / np.tanh(temporal)
+        np.testing.assert_allclose(reverse_heat + bond, scalar_vacuum, atol=1e-9)
         first_order = even_backward * (odd_even_spin.T @ (odd_forward * source))
         reverse_order = odd_even_spin.T @ (odd_forward.conj() * source)
         state = 1j * (first_order - reverse_order)
@@ -79,7 +85,7 @@ def main():
             spatial * (horizontal[:, None] + horizontal[None, :]) / 2
             + temporal * vertical
         )
-        gram, energy, weight = parity_gram(transfer, spins)
+        gram, energy, weight = parity_gram(transfer, spins, temporal)
         np.testing.assert_allclose(gram, full_gram(transfer, spins), atol=2e-11)
         np.testing.assert_allclose(gram.imag, 0.0, atol=2e-11)
         if spatial == 0:
