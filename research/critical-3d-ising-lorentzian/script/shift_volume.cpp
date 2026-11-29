@@ -36,15 +36,21 @@ Trace trace(const Lattice& grid, const std::vector<unsigned char>& odd,
 
 struct Volume {
     int all = 0, separated = 0, thick = 0, eligible = 0;
+    double energy = 0, separated_energy = 0, separated_mass = 0;
 };
 
 class Differences {
     int r, width;
-    std::vector<unsigned char> seen;
+    std::vector<unsigned int> multiplicity;
     std::vector<int> touched, fiber;
+
+    bool separated(int x, int y) const {
+        // All four projected endpoint differences agree modulo r.
+        return 8 * std::max(std::abs(x - r/2), std::abs(y - r/2)) > r;
+    }
 public:
     explicit Differences(int radius) : r(radius), width(4 * r + 1),
-        seen(width * width * width), fiber(r * r) {}
+        multiplicity(width * width * width), fiber(r * r) {}
 
     Volume count(const std::vector<Point>& red, const std::vector<Point>& blue) {
         std::fill(fiber.begin(), fiber.end(), 0);
@@ -52,8 +58,7 @@ public:
         for (Point a : red) for (Point b : blue) {
             int x = a.x - b.x + 2 * r, y = a.y - b.y + 2 * r;
             int index = (x * width + y) * width + a.z - b.z + 2 * r;
-            if (seen[index]) continue;
-            seen[index] = 1;
+            if (multiplicity[index]++ != 0) continue;
             touched.push_back(index);
             ++fiber[(x % r) * r + y % r];
         }
@@ -62,13 +67,25 @@ public:
         for (int x = 0; x < r; ++x) for (int y = 0; y < r; ++y) {
             int n = fiber[x * r + y];
             if (n == 0) throw std::logic_error("missing projected coset");
-            // The four projected endpoint differences agree modulo r.
-            if (8 * std::max(std::abs(x - r/2), std::abs(y - r/2)) <= r) continue;
+            if (!separated(x, y)) continue;
             ++out.eligible;
             out.separated += n;
             if (n >= r) ++out.thick;
         }
-        for (int index : touched) seen[index] = 0;
+        double pairs = static_cast<double>(red.size()) * blue.size();
+        for (int index : touched) {
+            double mass = multiplicity[index] / pairs;
+            double energy = (r * r * r) * mass * mass;
+            out.energy += energy;
+            int x = (index / width / width) % r, y = (index / width % width) % r;
+            if (separated(x, y)) {
+                out.separated_mass += mass;
+                out.separated_energy += energy;
+            }
+            multiplicity[index] = 0;
+        }
+        if (out.separated_mass * out.separated_mass * (r * r * r) >
+            out.separated * out.separated_energy * (1 + 1e-8)) throw std::logic_error("energy bound failed");
         return out;
     }
 };
@@ -112,9 +129,10 @@ int main(int argc, char** argv) {
     const int a = grid.id(-r/2, 0, -r/2), c = grid.id(r/2, 0, r/2);
     const uint64_t second = seed ^ 0xb951afdbc4892067ULL;
     Differences difference(r);
-    std::cout << "R beta seed sample path_a path_b component_a component_b "
+    std::cout << std::setprecision(10) << "R beta seed sample path_a path_b component_a component_b "
                  "path_all path_separated path_thick component_all component_separated "
-                 "component_thick eligible\n";
+                 "component_thick eligible path_energy path_separated_mass path_separated_energy "
+                 "component_energy component_separated_mass component_separated_energy\n";
     auto record = [&](int i, const auto& first, const auto& other) {
         auto red = trace(grid, first, a, c, false);
         auto blue = trace(grid, other, a, c, true);
@@ -125,7 +143,9 @@ int main(int argc, char** argv) {
                   << red.path.size() << ' ' << blue.path.size() << ' '
                   << red.component.size() << ' ' << blue.component.size() << ' '
                   << p.all << ' ' << p.separated << ' ' << p.thick << ' '
-                  << s.all << ' ' << s.separated << ' ' << s.thick << ' ' << p.eligible << '\n';
+                  << s.all << ' ' << s.separated << ' ' << s.thick << ' ' << p.eligible << ' '
+                  << p.energy << ' ' << p.separated_mass << ' ' << p.separated_energy
+                  << ' ' << s.energy << ' ' << s.separated_mass << ' ' << s.separated_energy << '\n';
     };
     if (method == "worm") {
         WormSampler red(grid, beta, a, c, seed), blue(grid, beta, a, c, second);
