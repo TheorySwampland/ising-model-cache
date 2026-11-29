@@ -31,14 +31,18 @@ def pulse(z, radius, window, time):
 
 
 class Cylinder:
-    def __init__(self, side, spatial, temporal):
+    def __init__(self, side, spatial, temporal, *, periodic=True):
         self.side = side
         sites = side**2
         self.size = 1 << sites
         ids = np.arange(self.size)
         self.spins = (1 - 2 * ((ids[:, None] >> np.arange(sites)) & 1)).astype(float)
         grid = self.spins.reshape(-1, side, side)
-        bonds = (grid * (np.roll(grid, -1, 1) + np.roll(grid, -1, 2))).sum((1, 2))
+        if periodic:
+            bonds = (grid * (np.roll(grid, -1, 1) + np.roll(grid, -1, 2))).sum((1, 2))
+        else:
+            bonds = ((grid[:, :-1, :] * grid[:, 1:, :]).sum((1, 2))
+                     + (grid[:, :, :-1] * grid[:, :, 1:]).sum((1, 2)))
         self.diagonal = np.exp(spatial * (bonds - bonds.max()) / 2)
         self.flip = (1 - np.tanh(temporal)) / 2
         self.root = 1.0
