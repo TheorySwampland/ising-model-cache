@@ -32,6 +32,8 @@ WITNESS_NORM = math.sqrt((1-math.exp(-8))/2 - RHO*(math.exp(-.5)-math.exp(-4.5))
                          + RHO**2*(1-math.exp(-2))/2)
 WITNESS_HERMITE = [(n,(2**n-2)**2/math.factorial(n)) for n in range(3,102,2)]
 KERNEL_NORM2 = sum(c/n for n,c in WITNESS_HERMITE)/sum(c for n,c in WITNESS_HERMITE)
+# The elementary integral bounds for the two-frequency kernel are derived in quenched-twenty.md.
+KERNEL_FLOOR, KERNEL_CEILING = -1.18, 1.71
 LEGENDRE = ((.0950125098376374,.1894506104550685),(.2816035507792589,.1826034150449236),
             (.4580167776572274,.1691565193950025),(.6178762444026438,.1495959888165767),
             (.7554044083550030,.1246289712555339),(.8656312023878318,.0951585116824928),
@@ -63,8 +65,10 @@ def compile_probe(tmp):
     return binary
 
 
-def sample(binary, R, H, seed, payload, g, burn, blocks, draws):
+def sample(binary, R, H, seed, payload, g, burn, blocks, draws, starts="ordered-random"):
     args = [binary, R, H, seed, burn, blocks, draws]
+    if starts!="ordered-random":
+        args.append(starts)
     data = payload + "\n" + " ".join(map(str, g))
     run = subprocess.run(list(map(str, args)), input=data, text=True, capture_output=True, check=True)
     variants = defaultdict(lambda: defaultdict(list))
@@ -97,7 +101,7 @@ def paired(chains, U):
     return estimates, values, min(e for m,q,e in x), x
 
 
-def field_summary(variants, blocks, draws):
+def field_summary(variants, blocks, draws, starts="ordered-random"):
     result = {}
     for v, mapping in variants.items():
         chains = [mapping[c] for c in range(4)]
@@ -113,6 +117,9 @@ def field_summary(variants, blocks, draws):
                 values[k+"_mc"] = (pairs[0][k]-pairs[1][k])**2/4
             values["ordered_m"] = (means[0][0]-means[1][0]+means[2][0]-means[3][0])/2
             values["ordered_q"] = (means[0][1]-means[1][1]+means[2][1]-means[3][1])/2
+            if starts=="opposed":
+                for j,k in enumerate(("start_m2","start_q2")):
+                    values[k] = (means[0][j]-means[1][j])*(means[2][j]-means[3][j])
             early = paired([row[:blocks//2] for row in chains], U)[1]
             late = paired([row[blocks//2:] for row in chains], U)[1]
             for k in ("var", "residual"):
@@ -132,17 +139,32 @@ def field_summary(variants, blocks, draws):
     return result
 
 
-def run_field(binary, R, H, field, payload, sites, burn, blocks, draws):
+def field_input(R,field,sites):
     field_id = 1000000*R+field
     rng = random.Random(NORMAL_SEED+field_id)
     g = [rng.gauss(0, 1) for _ in range(sites)]
-    sample_seed = SPIN_SEED+8*field_id
-    return field_summary(sample(binary,R,H,sample_seed,payload,g,burn,blocks,draws), blocks, draws)
+    return NORMAL_SEED+field_id,SPIN_SEED+8*field_id,g
 
 
-def run(raw, jobs, fields, burn, blocks, draws, *, calibrations=None):
+def run_field(binary, R, H, field, payload, sites, burn, blocks, draws, starts="ordered-random"):
+    _,sample_seed,g = field_input(R,field,sites)
+    result = sample(binary,R,H,sample_seed,payload,g,burn,blocks,draws,starts)
+    return field_summary(result,blocks,draws,starts)
+
+
+def group_row(R,H,group,v,batch,burn,blocks,draws):
+    row = dict(R=R,H=H,group=group,variant=v,fields=len(batch),burn=burn,blocks=blocks,draws=draws)
+    for k in batch[0][v]:
+        seq = [field[v][k] for field in batch]
+        row[k] = min(seq) if k=="ess_min" else fmean(seq)
+    return row
+
+
+def run(raw, jobs, fields, burn, blocks, draws, *, calibrations=None, starts="ordered-random"):
     if not 1 <= jobs <= 4 or fields % GROUP or fields < GROUP or blocks < 4 or blocks%4 or draws < 1:
         raise ValueError("need 1–4 workers, full field groups, and a multiple of four sweep blocks")
+    if starts not in ("ordered-random","opposed"):
+        raise ValueError("unknown initial states")
     rows = []
     with tempfile.TemporaryDirectory(prefix="ising-quenched-") as tmp, ThreadPoolExecutor(jobs) as pool:
         binary = compile_probe(tmp)
@@ -150,19 +172,15 @@ def run(raw, jobs, fields, burn, blocks, draws, *, calibrations=None):
             data = SCREEN["calibration"](R,H) if calibrations is None else calibrations[R,H]
             payload, sites = SCREEN["table"](data), sum(n for n,b in data[2].values())
             for start in range(0, fields, GROUP):
-                futures = [pool.submit(run_field,binary,R,H,i,payload,sites,burn,blocks,draws)
+                futures = [pool.submit(run_field,binary,R,H,i,payload,sites,burn,blocks,draws,starts)
                            for i in range(start, start+GROUP)]
                 batch = [future.result() for future in futures]
                 for v in range(len(data[1])):
-                    row = dict(R=R,H=H,group=start//GROUP,variant=v,fields=GROUP,burn=burn,
-                               blocks=blocks,draws=draws)
-                    for k in batch[0][v]:
-                        seq = [field[v][k] for field in batch]
-                        row[k] = min(seq) if k=="ess_min" else fmean(seq)
-                    rows.append(row)
+                    rows.append(group_row(R,H,start//GROUP,v,batch,burn,blocks,draws))
                 if (start+GROUP) % (4*GROUP) == 0 or start+GROUP == fields:
                     print(f"R={R}, {start+GROUP}/{fields} fields", flush=True)
-    SCREEN["BILAYER"]["write_csv"](raw,COLUMNS,rows)
+    columns = (*COLUMNS,"start_m2","start_q2") if starts=="opposed" else COLUMNS
+    SCREEN["BILAYER"]["write_csv"](raw,columns,rows)
 
 
 def derived(rows):
@@ -183,6 +201,16 @@ def derived(rows):
     for eps in (.025,.05):
         above = max(0.,delta-eps)**2
         result[f"cantelli_{eps}"] = above/(max(0,spread2)+above) if above else 0.
+    q = fmean(seq("witness_joint"))
+    rms = math.sqrt(max(0.,fmean(seq("residual"))))
+    for name,eta in (("tenth",.1),("quarter",.25),("half",.5)):
+        block_norm = math.sqrt(sum(c*eta**(n-1) for n,c in WITNESS_HERMITE)/sum(c for n,c in WITNESS_HERMITE))
+        result["block_margin_"+name] = abs(q)-block_norm*rms
+    result["selected_gap"] = delta-q/KERNEL_FLOOR
+    eps = .05
+    numerator = max(0.,q-KERNEL_FLOOR*(delta-eps))
+    second = fmean(seq("variance_mse"))-2*eps*delta+eps**2
+    result["selected_tail_0.05"] = numerator**2/((KERNEL_CEILING-KERNEL_FLOOR)**2*second) if second>0 else math.nan
     return result
 
 
@@ -210,7 +238,8 @@ def report(raw, *, geometries=GEOMETRIES):
             gd, mc, calibration = math.sqrt(max(0,field_var-thermal)/n), math.sqrt(thermal/n), cal(k)
             print(f"{k:16s} {mu: .7f} {gd:.7f} {mc:.7f} {calibration:.7f} "
                   f"{math.sqrt(field_var/n+calibration**2):.7f}")
-        for k in ("variance_mse","ordered_m","ordered_q","late_var","late_residual"):
+        diagnostics = ("variance_mse","ordered_m","ordered_q","late_var","late_residual","start_m2","start_q2")
+        for k in (key for key in diagnostics if key in base[0]):
             disorder_mc = stdev(float(row[k]) for row in base)/math.sqrt(len(base)) if len(base)>1 else math.nan
             sc = cal(k) if k=="variance_mse" else 0.
             print(f"{k:16s} {avg(k): .7f} production_se={disorder_mc:.7f} calibration_se={sc:.7f}")
@@ -228,7 +257,7 @@ def report(raw, *, geometries=GEOMETRIES):
         print("minimum calibration ESS fraction", min(float(r["ess_min"]) for seq in groups.values() for r in seq))
 
 
-def check():
+def check(starts="ordered-random"):
     for x in (0.,.15,1.,3.,6.,12.):
         step = 1e-5
         derivative = (stein_kernel(x+step)-stein_kernel(x-step))/(2*step)
@@ -245,7 +274,7 @@ def check():
     table = SCREEN["table"](([[w] for w in weights],variances,{0:(4,.25)},{0:[0,0,0]}))
     with tempfile.TemporaryDirectory(prefix="ising-quenched-square-") as tmp:
         exe = compile_probe(tmp)
-        measured = [sample(exe,0,0,SPIN_SEED+i*8,table,g,64,8,512) for i in range(12)]
+        measured = [sample(exe,0,0,SPIN_SEED+i*8,table,g,64,8,512,starts) for i in range(12)]
     for v, (w, normalizer) in enumerate(zip(weights,variances,strict=True)):
         p = [math.exp(energy+math.sqrt(w)*sum(x*z for x,z in zip(s,g)))
              for energy,s in zip(energies,states)]
@@ -272,10 +301,11 @@ if __name__ == "__main__":
     parser.add_argument("--burn",type=int,default=BURN)
     parser.add_argument("--blocks",type=int,default=BLOCKS)
     parser.add_argument("--draws",type=int,default=DRAWS)
+    parser.add_argument("--starts",choices=("ordered-random","opposed"),default="ordered-random")
     args = parser.parse_args()
     if args.action=="run":
-        run(args.raw,args.jobs,args.fields,args.burn,args.blocks,args.draws)
+        run(args.raw,args.jobs,args.fields,args.burn,args.blocks,args.draws,starts=args.starts)
     elif args.action=="summary":
         report(args.raw)
     else:
-        check()
+        check(args.starts)

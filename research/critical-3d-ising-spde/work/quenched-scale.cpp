@@ -1,7 +1,15 @@
 // Single-layer FK sampling in a fixed, mixed-sign Gaussian environment.
+#if defined(__GNUC__)
+#pragma GCC diagnostic push
+// Renaming the archived entry point removes main's implicit return from its declaration.
+#pragma GCC diagnostic ignored "-Wreturn-type"
+#endif
 #define main archived_screen_moment_main
 #include "screen-moment.cpp"
 #undef main
+#if defined(__GNUC__)
+#pragma GCC diagnostic pop
+#endif
 
 namespace quenched {
 constexpr int max_variants = 13;
@@ -51,10 +59,10 @@ class FieldSampler {
     std::vector<int> lookup;
     std::vector<Cluster> marked;
 public:
-    FieldSampler(const Lattice& box, const Field& f, uint64_t seed, bool ordered)
+    FieldSampler(const Lattice& box, const Field& f, uint64_t seed, int initial_spin)
         : fk(box,beta,seed), field(f), lookup(box.point.size(),-1) {
         marked.reserve(f.sites.size());
-        if (ordered) std::fill(fk.spin.begin(),fk.spin.end(),1);
+        if (initial_spin>=0) std::fill(fk.spin.begin(),fk.spin.end(),initial_spin);
     }
     void sweep(std::vector<Total>* totals=nullptr) {
         fk.d.clear();
@@ -116,18 +124,21 @@ void print(const Field& f, const Total& s, int chain, int block, int variant, in
 int main(int argc, char** argv) {
     using namespace quenched;
     try {
-        if (argc!=7) throw std::invalid_argument("R H chain_seed burn blocks draws");
+        if (argc!=7 && argc!=8) throw std::invalid_argument("R H chain_seed burn blocks draws [starts]");
         int R=std::stoi(argv[1]), H=std::stoi(argv[2]);
         if (R<0 || H<R || (R==0 && H!=0)) throw std::invalid_argument("bad geometry");
         uint64_t seed=std::stoull(argv[3]);
         int burn=std::stoi(argv[4]), blocks=std::stoi(argv[5]), draws=std::stoi(argv[6]);
         if (burn<0 || blocks<1 || draws<1) throw std::invalid_argument("bad sample length");
+        std::string starts=argc==8 ? argv[7] : "ordered-random";
+        if (starts!="ordered-random" && starts!="opposed") throw std::invalid_argument("unknown initial states");
         Lattice graph=R==0 ? square() : Lattice(H,0,0);
         Probe p(graph,R);
         Field field(p);
         std::cout << std::setprecision(17);
         for (int c=0; c<chains; ++c) {
-            FieldSampler fk(graph,field,mix(seed+c),c%2==0);
+            int initial_spin=(c%2==0) ? 1 : (starts=="opposed" ? 0 : -1);
+            FieldSampler fk(graph,field,mix(seed+c),initial_spin);
             for (int s=0; s<burn; ++s) fk.sweep();
             std::vector<Total> all(field.variants);
             for (int b=0; b<blocks; ++b) {
