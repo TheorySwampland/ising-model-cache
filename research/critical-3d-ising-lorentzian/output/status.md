@@ -6,9 +6,9 @@
 
 本单元已写出排除正 Coulomb 振幅的完整论证，尚待独立复核。对每个固定非负光滑体源，原磁化采用经典因子 $R^{-5/2}$ 时，其负四阶累积量在 $R=2^j$ 上可和。若和发散，用其累积量归一会产生一份非零的正四点测度；原转移谱迫使每对外腿的 Laplacian 仅在两腿重合处有源，而三维的次数、中心反射和原磁化外场不等式共同迫使该测度为零。正 Coulomb 振幅则会使一条真实单色路径给每个尺度至少 $c/(1+j)$ 的缺口，造成矛盾。由此得到的 $Rq(R)\to0$ 仍容许方差归一的 Newton 或多质量高斯切向。[原格径向路径](../work/first-order-binder-input.md) · [原四点的累加与反射磁场方程](../work/linearized-magnetic-equation.md) · [接触分布的分类](../work/linearized-fourpoint-spectrum.md)
 
-若轴向二点满足 $Rq(R)\to A_c>0$，取四个固定且空间支撑分离的磁盘，原态的 Wick 减除正时间交换子读数满足 $\mathcal D_R\log R\to\infty$。这里 $\mathcal D_R$ 用 $2s/[\pi(1+s^2)]$ 积分，两组磁盘分别同时插入。将积分截在 $2\sqrt{\log R}$ 只花 $O(1/\log R)$；在一个固定严格类时窗，已有下界读的是完整复 Wightman 振幅。该分支允许固定四点趋于高斯，待排除的是四点缺口在每个倍增尺度都存在、却逐渐衰减的情形。[四个固定盘的迟滞读数](../work/logarithmic-retarded-contact.md) · [原四端接通率的严格对数改进](../work/convex-brownian-separator.md)
+将每层四点按该层的二点幅度重新定标以后，其区间总和受原二点谱幅度的对数损失控制。用真正的近根换色与原转移的逐壳估计，现有推导进一步给出，对每个 $0<\zeta<1/3$，$G(x)\le C_\zeta |x|^{-1}\exp[-c_\zeta(\log |x|)^\zeta]$，且 $\chi_R\le C_\zeta R^2\exp[-c_\zeta(\log R)^\zeta]$。这两项尚待独立复核，仍允许轴向幂指数 $p_*=1$。正振幅反设下的固定四盘迟滞下界是导向这条排除路线的原观测。[逐倍增区间的四点费用](../work/running-magnetic-amplitude.md) · [伸缩对数上界与同一标点的矛盾](../work/stretched-infrared-bound.md) · [固定四盘原迟滞读数](../work/logarithmic-retarded-contact.md)
 
-同一分支上，给定真实单色磁腿首次抵达平面的前缀，在其极限闭迹以外，原增广磁簇的占据律等于从有效面入口出发的布朗桥占据律。因此从原磁端出发的一整段正时长布朗桥几乎必然落在前缀的宏观闭迹中。该闭迹具有正 Newton 容量，仍须控制原格上靠近这段桥的距离才能给四点常数下界。若另一条高斯切向的逆协方差带跳跃且 $p_*>1$，原入口测度在停止平面上反而必须零质量；排除它需证明有正份额留在任意薄的面领。[共同布朗初段](../work/brownian-initial-arc.md) · [在原格探测增厚骨架](../work/brownian-support-transfer.md) · [有跳跃的入口与原格判据](../work/jump-plane-entrance.md)
+较快衰减的缓变振幅仍可给方差归一的 Newton 高斯切向。若另一切向有带跳跃的逆协方差且 $p_*>1$，高斯反设要求原入口测度在停止平面上零质量，即使原单色路径必须穿面。正在检验同一薄领的真实磁端竞争和分离源迟滞读数能否保留正份额。[真实面片的单比特磁观测](../work/physical-boundary-atom.md) · [不同质量的原界面磁响应](../work/mass-resolved-boundary.md) · [真能窗中的多质量奇源](../work/mass-resolved-cyclic-spin.md)
 
 在原模型的全转移空间，格点能量和横动量有硬支撑 $\sinh(H/2)\ge\max_i|\sin(k_i/2)|$。沿临界 SQ 尺度，原自旋平方恒等式给出二择：或一枚固定磁化有常数四阶缺口，或高动量奇态以常数总振幅返回同一固定低偶能窗。后者在同二点高斯模型中等于零。若经典 Coulomb 振幅 $A_c>0$，每个单独的 $L^2$ 有界磁源从 $RH\ge K$ 返回的振幅至多为 $C/K$，所以至少需要 $cK$ 个正交方向。成对求和的信号还不能传给四枚固定线性磁源。[原格硬谱锥](../work/local-transfer-cone.md) · [常数返回](../work/compact-energy-ward.md) · [单模式上界与磁谱条件](../work/ward-compactness.md)
 

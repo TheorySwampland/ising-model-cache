@@ -4,7 +4,7 @@
 
 先攻固定宏观构形上的跃迁振幅。以下顺序是研究判断，每条都给出值得继续的信号或应当改向的原因。极限次序和原场归一化见[题面](problem.md)。
 
-优先估计两条原磁腿接通的临界概率。同时在稀疏置正或普通 FK 簇翻转远磁化符号的试验中寻找固定余量，任一成功都能给固定原磁化四点以常数下界。[当前进展](../output/status.md#当前进展) · [跨孔通量](../work/magnetic-tube-parity.md) · [稀疏置正](../work/sparse-disk-saturation.md) · [外部符号位](../work/shell-cluster-threshold.md)
+当前优先处理零 Coulomb 振幅。先在原转移的运行区间上约束四点损失和近根接通，继续攻比固定对数幂更快衰减的振幅；同时检验多质量候选要求的平面信息与带跳跃首达律。最终的充分读数仍是四枚固定空间分离磁源具有尺度无关的 Wick 缺口。[当前进展](../output/status.md#当前进展) · [运行幅度与近根](../work/stretched-infrared-bound.md) · [原界面磁端](../work/physical-boundary-atom.md)
 
 ## 1. 固定类时波包与偶态跃迁
 
@@ -37,7 +37,8 @@
 ## 3. 三阶延迟响应
 
 * [x] 若 $R q(R)\to A_c>0$，四枚固定、空间分离的盘给出 Wick 减除迟滞积分 $\mathcal D_R\log R\to\infty$。完整连通 Wightman 振幅在每个固定严格类时窗也有对数幂下界。[磁盘与实时间谱公式](../work/logarithmic-retarded-contact.md)
-* [ ] 令 $R=2^j$。上一条要求 $\sum_j\mathcal D_{2^j}$ 和 $\sum_j j\mathcal D_{2^j}^2$ 都发散。尝试把其中之一从上控制在原转移谱的一份有限总质量内；若成功，将排除正 Coulomb 振幅。对其余协方差切向另检验真实首达面内的磁荷。[轴向振子总质量](../work/microscopic-oscillator-measure.md) · [有跳跃的首达测度](../work/jump-plane-entrance.md)
+* [x] 已写出由二进累积排除正 Coulomb 振幅的证明，待独立复核。真实经典归一负四阶若不可和，其累积极限与格镜反射方程、原磁化的外场正性相冲突；正振幅则会使一段普通红磁腿支付不可和的下界。[原累积方程](../work/linearized-magnetic-equation.md) · [三维分类](../work/linearized-fourpoint-spectrum.md)
+* [ ] 将运行幅度继续推进至更快衰减的 Newton 候选，并在带跳跃的多质量候选上估计共同薄领的原磁荷。[上界与剩余振幅](../work/stretched-infrared-bound.md) · [非局部入口试验](../work/jump-plane-entrance.md)
 * [x] 三个轴向格点前端给出单份原转移的精确三重交换子，可让四枚固定非负脉冲依次作用并在每个充分大尺度保持非零。[固定因果窗口](../work/three-arm-cubic-response.md)
 * [ ] 将临界 $p_*>1$ 子列上的有符号下界归入固定时间窗，并估计四个原归一化脉冲的尺度无关强度。[虚频平均与时间窗](../work/causal-cubic-susceptibility.md)
 
