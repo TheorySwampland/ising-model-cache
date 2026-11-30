@@ -8,7 +8,7 @@ $$
  J_{k,\rho}(s,v)=E[Y_b^1(s)Y_c^2(v)] .
 $$
 
-两个因子各自有零均值。存在只依赖固定场强、探针、严格记录常数的 $c_t,C_t>0$，使一切 $0\le s,v\le c_t\chi_R$、$1\le k\le n_W$ 与 $0<|\rho|\le1$ 同时满足
+两个因子各自有零均值。存在只依赖固定场强、探针、严格记录常数的 $c_t,C_t>0$，使一切 $0\le s,v\le c_tR^2$、$1\le k\le n_W$ 与 $0<|\rho|\le1$ 同时满足
 
 $$
  c_t\frac{k}{n_W}|\rho|\ \le\ \operatorname{sgn}(\rho)J_{k,\rho}(s,v)\ \le\ C_t\frac{k}{n_W}|\rho|. \tag{1}
@@ -58,15 +58,21 @@ $$
 
 ## 自由热浴上的撤场时间与稀疏共享
 
-令 $P_s$ 为单份原零场热浴，$f_s(g)=\mu_g P_sY_b$，$j_v(g)=\mu_g P_vY_c$。它们是奇的递增函数，由吸引性和任意普通场下的 FKG 得到。给定场后的热浴互相独立，所以共享制备的产品平均就是这两个函数的高斯相关。各 $L^2(\gamma)$ 范数在 $s,v\ge0$ 一致有界。更精确地，某个 $\eta_t>0$ 满足
+令 $P_s$ 为单份原零场热浴，$f_s(g)=\mu_g P_sY_b$，$j_v(g)=\mu_g P_vY_c$。它们是奇的递增函数，由吸引性和任意普通场下的 FKG 得到。给定场后的热浴互相独立，所以共享制备的产品平均就是这两个函数的高斯相关。各 $L^2(\gamma)$ 范数在 $s,v\ge0$ 一致有界。更精确地，取严格记录的两点包络指数 $\max(1,p_*)<p'<3/2$ 和任一 $0<\kappa<3-2p'$。对某个 $\eta_t>0$ 有
 
 $$
- \|f_s-f_0\|_{L^2(\gamma)}\le C_t(s/\chi_R)^{\eta_t},\qquad 0\le s\le\chi_R . \tag{5}
+ \|f_s-f_0\|_{L^2(\gamma)}\le C_{t,\kappa}\min\!\left\{(s/\chi_R)^{\eta_t},\big(\sqrt{1+s}/R\big)^{\kappa\eta_t}\right\},\qquad 0\le s\le R^2 . \tag{5}
 $$
 
-单副本的 iid 制备相对 $\mu$ 的密度有一致 $L^{1+\epsilon_t}(\mu)$ 范数。确实，在已植入联合律 $L_t(g)\gamma(dg)\mu_g(d\sigma)$ 下乘 $1/L_t$ 切回普通 iid 场，这个密度的 $1+\epsilon_t$ 次矩是 $E_\gamma L_t^{-\epsilon_t}\le C_t$，再对 $\sigma$ 作条件期望即可。$\|(P_s-I)Y_b\|_{L^2(\mu)}^2\le s\mathcal E_0(Y_b)\le C s/\chi_R$，所有固定高阶范数又由原零场磁化次高斯性及半群收缩一致控制。将前者与一个充分高的阶数插值、用 Hölder 和制备的 $L^{1+\epsilon_t}$ 界，继以 Jensen，就得 (5)。$j_v$ 同理。
+单副本的 iid 制备相对 $\mu$ 的密度有一致 $L^{1+\epsilon_t}(\mu)$ 范数。确实，在已植入联合律 $L_t(g)\gamma(dg)\mu_g(d\sigma)$ 下乘 $1/L_t$ 切回普通 iid 场，这个密度的 $1+\epsilon_t$ 次矩是 $E_\gamma L_t^{-\epsilon_t}\le C_t$，再对 $\sigma$ 作条件期望即可。在零场令 $K_s(i,j)=\langle X_i,P_sX_j\rangle_\mu$，$D_b(s)=\langle Y_b,(I-P_s)Y_b\rangle_\mu$。每个固定内窗子探针有 $0\le b_i\le C p_i$，因为其原自旋系数在原探针的正内区受 $Ca_i$ 控制。又有 $K_{ij}/(p_i p_j)=G(i,j)/(F_i F_j)\ge c$，由支撑范围内的严格记录两点下界和 $F_i\le C\sqrt{\chi_R/R^3}$ 得到。保序性和可逆热浴的逐点 Dirichlet 配对给 $K-K_s$ 逐项非负；因此
 
-$g_i$ 的一阶 Hermite 系数对 $f_0,j_0$ 分别是 $\sqrt t\,v_i^b,\sqrt t\,v_i^c$，由高斯分部积分。(4) 后的共同位置给其在 $W$ 上的内积至少 $c_t$。一阶投影为收缩，所以 (5) 保证 $f_s,j_v$ 的一阶系数在 $W$ 上的内积仍至少 $c_t/2$，只需 $s,v\le c_t'\chi_R$。
+$$
+ D_b(s)=b^{\mathsf T}(K-K_s)b\le C\operatorname{Tr}[K(K-K_s)]\le C_\kappa\big(\sqrt{1+s}/R\big)^\kappa,\qquad 0\le s\le R^2 .
+$$
+
+最后一迹的两倍正是独立第二层冻结时原平衡重叠的时间增量方差。另有 $D_b(s)\le s\mathcal E_0(Y_b)\le Cs/\chi_R$。谱演算给 $\|(P_s-I)Y_b\|_2^2\le D_b(s)$；所有固定高阶范数又由零场磁化次高斯性与半群收缩上盖。将两个范数插值，对上述制备密度用 Hölder，再作条件 Jensen，即得 (5)，$j_v$ 同理。[真实热浴的重叠时钟 (1)](release-reversal.md) · [逐点时滞比较](moving-observation.md)
+
+$g_i$ 的一阶 Hermite 系数对 $f_0,j_0$ 分别是 $\sqrt t\,v_i^b,\sqrt t\,v_i^c$，由高斯分部积分。(4) 后的共同位置给其在 $W$ 上的内积至少 $c_t$。一阶投影为收缩，所以 (5) 保证 $f_s,j_v$ 的一阶系数在 $W$ 上的内积仍至少 $c_t/2$，只需 $s,v\le c_t'R^2$。
 
 用标准正交 Hermite 系数 $\widehat f_s(\ell),\widehat j_v(\ell)$，$\ell$ 是多重指标。对抽出的位置表和其余相互独立的外场作平均，精确得到
 
@@ -78,11 +84,17 @@ $$
 
 $(k)_r$ 是下降阶乘，$r>k$ 时比值取零。因全局奇性，次数只取奇数；每一项的支持包含概率至多 $k/n_W$。所以 (6) 除以 $(k/n_W)\rho$ 之后，首项就是上一段的共同一阶内积，其余总绝对值至多 $C_t\rho^2$。这同时给所有 $|\rho|\le1$ 时的上界及小的固定 $|\rho|$ 时的正下界。对任意已定 $S$，递增性使两个高斯函数的配对随 $0\le\rho\le1$ 增加，先对平滑截断用高斯分部积分得到同向偏导数乘积的非负期望，再逼近原函数。故正下界可伸至整个正区间，只损失固定常数；(6) 的奇性支付负区间。这证明 (1)。
 
-也可在完整撤场后运行本单元固定参数的零场格点 Langevin 扩散。每份独立取被动起点 $z_0=Q\sigma+\xi$ 并读 $C_b(z)=\sum_i b_i\sqrt{w_i}\,z_i/s_0$，$s_0>1$ 是提升参数。其初始条件均值就是 $Y_b$，且相对零场自旋及附加高斯的制备密度沿用同一 $L^{1+\epsilon_t}$ 界。原扩散对初始自旋是保序的，$Q$ 和读数的系数非负；条件于原初态再平均，即给递增的外场函数。其零场 Dirichlet 能量为 $s_0^{-2}\sum_i b_i^2w_i\le C/\chi_R$，高阶矩由磁化及被动高斯的和控制。将这些量代入 (5)–(6) 即得 (1) 的相同时间长度。不同层的释放噪声保持独立。[原局域扩散的平衡制备及读数](lattice-langevin.md)
+也可在完整撤场后运行本单元固定参数的零场格点 Langevin 扩散。每份独立取被动起点 $z_0=Q\sigma+\xi$ 并读 $C_b(z)=\sum_i b_i\sqrt{w_i}\,z_i/s_0$，$s_0>1$ 是提升参数。其初始条件均值就是 $Y_b$，且相对零场自旋及附加高斯的制备密度沿用同一 $L^{1+\epsilon_t}$ 界。原扩散对初始自旋是保序的，$Q$ 和读数的系数非负；条件于原初态再平均，即给递增的外场函数。以下对这个固定提升参数的真实扩散独立传递同一时钟。记 $Tf=E(f(\sigma)\mid z)$、$P_s^z$ 为其平衡半群，$f=Y_b$、$g=C_b$。提升的联合平衡律给 $\|g-Tf\|_2^2\le E[(g-f)^2]=\tau_b=s_0^{-2}\sum_i b_i^2 w_i\le C/\chi_R$。由原提升的条件期望能量比较 $\mathcal E_z(Tv)\le (s_0^2+12\beta_c)\mathcal E_0(v)$，取 $v=P_sf$。谱不等式 $s\mathcal E_0(P_sf)\le C D_b(s)$ 与 $\|f-P_sf\|^2\le D_b(s)$ 给
+
+$$
+ \|(I-P_s^z)g\|_2\le 2\|g-T P_sf\|_2+\sqrt{s\mathcal E_z(TP_sf)}\le C_{s_0}\big[\sqrt{\tau_b}+\sqrt{D_b(s)}\big].
+$$
+
+同时 $\|(I-P_s^z)g\|_2^2\le s\mathcal E_z(g)=s\tau_b$。严格记录上 $\chi_R\gtrsim R^{3/2}$，$\kappa<1$，故 $\tau_b$ 可由 $(\sqrt{1+s}/R)^\kappa$ 支付。在扩散联合平衡态里用相同的制备密度和高阶矩作插值，便得到 (5) 与 (1) 的 $c_{t,s_0}R^2$ 窗口。不同层的释放噪声保持独立；此处用的是 $C_b$ 这枚具体读数的能量与近似。[原局域扩散的平衡制备与能量比较 (4)](lattice-langevin.md)
 
 ## 与高斯后验副本的定量区别
 
-令 $C_t=K(I+tK)^{-1}$。若严格记录上 $d\to0$，已有未植入观测定理给 $\|\mu_g X-\sqrt t\,C_t g\|_{L^2(\gamma;\ell^2)}\to0$。于是对任意 $s_R,v_R=o(\chi_R)$，(5) 把 $f_{s_R},j_{v_R}$ 分别传到线性预测 $\sqrt t\,b^{\mathsf T}C_tg$、$\sqrt t\,c^{\mathsf T}C_tg$。由于 (6) 的所有非零算子特征值的绝对值至多 $|\rho|k/n_W$，Cauchy–Schwarz 给
+令 $C_t=K(I+tK)^{-1}$。若严格记录上 $d\to0$，已有未植入观测定理给 $\|\mu_g X-\sqrt t\,C_t g\|_{L^2(\gamma;\ell^2)}\to0$。于是对任意 $s_R,v_R=o(R^2)$，(5) 把 $f_{s_R},j_{v_R}$ 分别传到线性预测 $\sqrt t\,b^{\mathsf T}C_tg$、$\sqrt t\,c^{\mathsf T}C_tg$。由于 (6) 的所有非零算子特征值的绝对值至多 $|\rho|k/n_W$，Cauchy–Schwarz 给
 
 $$
  \sup_{1\le k\le n_W,\ 0<|\rho|\le1}
@@ -149,7 +161,7 @@ $$
  \le C_t\chi_R^{-2}J_R^{-4},\qquad J_R=\chi_R^2/R^3\to\infty . \tag{7c}
 $$
 
-$b_S$ 也满足此式。全部多点项除以 $\epsilon$ 后由 Cauchy–Schwarz 上盖为 $O_t(\chi_R^{-2}J_R^{-4})$。这就证明 (7a)，包括端点 $\epsilon=\pm1$。若 $d\to0$ 且 $s,v=o(\chi_R)$，由 (7) 的一阶系数逼近，另有绝对归一化预测
+$b_S$ 也满足此式。全部多点项除以 $\epsilon$ 后由 Cauchy–Schwarz 上盖为 $O_t(\chi_R^{-2}J_R^{-4})$。这就证明 (7a)，包括端点 $\epsilon=\pm1$。若 $d\to0$ 且 $s,v=o(R^2)$，由 (7) 的一阶系数逼近，另有绝对归一化预测
 
 $$
  \frac{\chi_R^2}{\epsilon}J^B_\epsilon(s,v)
@@ -157,7 +169,7 @@ $$
        \operatorname{diag}[(\chi_Rw_i)^2] C_t c+o(1). \tag{7d}
 $$
 
-这一步 $\chi_Rw_i$ 在 $W$ 上一致有界。它把原硬自旋的首个微小响应与能持续到宏观尺度的额外偏差分开，两者在未归一的普通场实验中有不同量级。
+这一步 $\chi_Rw_i$ 在 $W$ 上一致有界，故微观乘积先除以 $\chi_R^{-2}$ 后，只要求整份一阶系数的 $\ell^2$ 误差为 $o(1)$，由 (5) 在 $s,v=o(R^2)$ 保证。它把原硬自旋的首个微小响应与能持续到宏观尺度的额外偏差分开，两者在未归一的普通场实验中有不同量级。
 
 ## 同一 iid 场的完整双配置制备律
 
@@ -191,4 +203,4 @@ $$
  =\frac{a_3^2}{6}\,\kappa_\mu(P_sY,Y,Y,Y)\,\kappa_\mu(P_vY,Y,Y,Y). \tag{10}
 $$
 
-在 $s=v=0$，右边就是 $a_3^2D_R^2/6$，各物理尺度单独成立。若取任意归一化、支撑分离的三个方向 $p_j$，改为共享一个 $\prod_{j=1}^3\operatorname{sgn}(p_j\cdot g)$，三次一维一阶积分给 $A_t(s)=t^{3/2}(2/\pi)^{3/2}$ 乘以 $\kappa_{\mu_g}(P_sY_b,Y_{p_1},Y_{p_2},Y_{p_3})$ 在正概率下的平均。每个被替换坐标的密度正比于 $\int_y^\infty\operatorname{sgn}(z)\phi(z)dz$，其余输入维度仍为标准高斯。这样在弱场极限能测四个预定分离窗口的原四阶量。若 $d\to0$，固定强度及 $s=o(\chi_R)$ 时任一上述宏观比特配对都趋零，由 (5) 的真实释放及 (7) 的线性逼近可见。逐点共享的式 (7a) 则给可算的有限格点背景。
+在 $s=v=0$，右边就是 $a_3^2D_R^2/6$，各物理尺度单独成立。若取任意归一化、支撑分离的三个方向 $p_j$，改为共享一个 $\prod_{j=1}^3\operatorname{sgn}(p_j\cdot g)$，三次一维一阶积分给 $A_t(s)=t^{3/2}(2/\pi)^{3/2}$ 乘以 $\kappa_{\mu_g}(P_sY_b,Y_{p_1},Y_{p_2},Y_{p_3})$ 在正概率下的平均。每个被替换坐标的密度正比于 $\int_y^\infty\operatorname{sgn}(z)\phi(z)dz$，其余输入维度仍为标准高斯。这样在弱场极限能测四个预定分离窗口的原四阶量。若 $d\to0$，固定强度及 $s=o(R^2)$ 时任一上述宏观比特配对都趋零，由 (5) 的真实释放及 (7) 的线性逼近可见。逐点共享的式 (7a) 则给可算的有限格点背景。
