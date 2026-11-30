@@ -14,6 +14,8 @@
 
 ## 本批推导
 
+在正 Coulomb 分支，若真实磁弧在 $\epsilon$ 粗格上有截断能量受控的电荷，且盒权平方和至多 $C\epsilon^{1+b}$，其格距以下的费用至多 $C[1+\epsilon^b\log(\epsilon R)]$。所以布朗割点的捕获只需达到负对数幂的空间分辨率。给出的简单格路例表明仅靠这两项粗资料不能降低该阈值。[粗格电荷与原蓝磁桥](../work/cutpoint-energy-tail.md)
+
 在正 Coulomb 分支，同一镜面上，单色骨架的真实命中率、Brownian 反射比和原增广簇命中率依序排列。差值分别由首抵前缀的余图与真实边界似然的 $\chi^2$ 费用读取。若 $p_R\log R$ 有界，一列原单色骨架须以正概率伸出 Brownian 占据支撑。[镜面预算与不可见穿越](../work/folded-brownian-barrier.md)
 
 在正 Coulomb 高斯反设下，真实单色骨架增厚至 $R^\alpha$ 的 Newton 容量可直接由独立原蓝磁簇探测，任意固定 $0<\alpha<1$ 均可。若真实四端率 $p_R$ 趋零，则红增广簇在自身原骨架及 $k_Rp_R\to0$ 次换色可达集的这个邻域内，归一占据均趋零。[原色探测与幂次尺度增厚](../work/brownian-support-transfer.md)
