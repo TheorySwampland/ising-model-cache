@@ -60,7 +60,7 @@ $$
 
 ## 原交换子的真空偶谱
 
-在 (4) 的首、末项，已截断的另一双插入向量至多有 $(\log R)^C$ 的范数，直接 Cauchy–Schwarz 即可。在中间项写 $w=K_0 A_2^*\Omega$，$\tau=s_3+h\in[c,C]$。它的范数至多 $(\log R)^C$，由三插入壳估计得到。原全谱硬锥给 $|P_1|\le C H$。将 $\langle w,e^{itD+i x RP_1}e^{-\tau D}X_4\Omega\rangle$ 传到与前三枚磁盘相距 $\asymp W$ 个宏观单位的同一侧空间盒，同时只准 $|t|\le c'W$。由[正能锥管中的两常数估计 (11)](spacelike-spectator-exchange.md#允许缓慢扩大的远盒和-gevrey-形状)，能选一个真实格移和实时间移，使其绝对值至少 $\exp[-e^{C_3\sqrt L}]$。该式用 $M(a/M)^{C(1+W/\tau)}$，其中 $a\ge c\beta_R$，$M\le(\log R)^C$；最近格点修正远小于所保的量。
+在 (4) 的首、末项，已截断的另一双插入向量至多有 $(\log R)^C$ 的范数，直接 Cauchy–Schwarz 即可。在中间项写 $w=K_0 A_2^*\Omega$，$\tau=s_3+h\in[c,C]$。它的范数至多 $(\log R)^C$，由三插入壳估计得到。原全谱硬锥给 $|P_1|\le C H$。将 $\langle w,e^{itD+i x RP_1}e^{-\tau D}X_4\Omega\rangle$ 传到与前三枚磁盘相距 $\asymp W$ 个宏观单位的同一侧空间盒，同时只准 $|t|\le c'W$。由[正能锥管中的两常数估计 (11)](spacelike-spectator-exchange.md#支撑缓慢增大时的误差与热外腿传播)，能选一个真实格移和实时间移，使其绝对值至少 $\exp[-e^{C_3\sqrt L}]$。该式用 $M(a/M)^{C(1+W/\tau)}$，其中 $a\ge c\beta_R$，$M\le(\log R)^C$；最近格点修正远小于所保的量。
 
 在这个远点，用同稿的紧时间热外腿模拟 (8) 替换热向量：其阶数取 $N=\lceil e^{C_4\sqrt L}\rceil$，$C_4>C_3$ 足够大。误差 $e^{-cN}$、固定支撑半宽及二阶 Gevrey 范数预算 $e^{CN}$ 允许与 $w$ 配对。把远处一枚波包先后跨过 $K_0$ 的两枚线性磁源。[有限格距的弱换序 (9)–(10)](spacelike-spectator-exchange.md)把两个误差上盖于 $\exp[-(\log R)^\eta]$，可固定一个 $\eta>0$。内部真实时形的导数 $L^1$ 预算满足该处条件：第一包用正能量 $e^{-cE}$ 的矩得到 $CW2^n C^j j!$ 再乘 Gevrey 截断；其余实际频带 $O(K)$ 与正半轴指数尾给 $e^{CK}C^j(1+K)^j(j!)^2$ 乘 $CW$。远外腿是 $e^{CN}C^j(j!)^2$。预选足够大的空间距离倍数以覆盖整个内部时间窗及 $|t|\le c'W$。移完后另一侧的双插入向量的范数至多 $e^{C_5 N}$，其平移及各固定阶半范数均可计入这个上盖。因此在全部三种情形，内部两波包仍在**原来的两枚磁盘**，并有
 $$
