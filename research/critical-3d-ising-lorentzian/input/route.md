@@ -4,7 +4,7 @@
 
 先攻固定宏观构形上的跃迁振幅。以下顺序是研究判断，每条都给出值得继续的信号或应当改向的原因。极限次序和原场归一化见[题面](problem.md)。
 
-优先检验四条固定世界线上的纯指数三阶响应，目标是在固定正开启率保住常数。并行从同一真实余图的壳传播入手，追查易感率平台内的两条有源磁腿，以及将分别增广的相交转成原色相遇所需的真空分量。对正则 $1<p<3/2$，用已知的低频幂和条件 Poisson 圈占据定位损失发生的尺度。对 $q(R)=\ell(R)/R$ 的慢变候选，跟踪固定历史读数和真实路径，检验是否可排除方差归一的 Newton 切向。[纯率判据](../work/pure-point-switch.md) · [低频响应](../work/infrared-point-susceptibility.md) · [同孔传递](../work/fused-hole-propagation.md) · [易感率平台](../work/susceptibility-marked-shell.md) · [真实圈的相遇](../work/poisson-loop-contact.md) · [当前进展](../output/status.md#当前进展)
+优先攻固定宏观时间和固定空间位置上的下界。直接目标是四枚原磁脉冲的中心化双交换子；等价入口包括同一正开启率的三阶施场、两条物理有源磁腿的常数相遇率，以及一条时间磁线上的固定比例协方差损失。正则 $1<p<3/2$ 先追多壳逆对数界的剩余损失和稀有四端分量的几何；缺乏幂指数时，检验易感率平台迫使的真实薄路径；慢变 Newton 支继续追踪固定磁曲线与原路径的耦合。[双交换子判据](../work/vacuum-double-commutator-detection.md) · [固定率的世界线读数](../work/separated-fixed-rate-logarithm.md) · [多壳磁屏蔽](../work/annular-screening-binder.md) · [磁线响应](../work/magnetic-line-ordered-response.md) · [易感率平台](../work/susceptibility-marked-shell.md) · [当前进展](../output/status.md#当前进展)
 
 ## 1. 固定类时波包与偶态跃迁
 

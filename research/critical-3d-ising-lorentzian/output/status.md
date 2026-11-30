@@ -4,9 +4,11 @@
 
 ## 当前进展
 
-轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，每个足够大的 $N$ 都能在 $[N^\kappa,N]$ 附近的二幂尺度找到 $\mathcal D_R\ge e^{-C_\kappa\sqrt{\log N}}$，其中 $0<\kappa<(3-2p)/(2-p)$。关键是沿同一份真实余图把磁腿向外移，所有续腿的概率系数之和始终为一。只假设对数幂指数存在也能排除全尺度的任意固定负幂上界。若二点幂指数振荡，此类上界要求易感率在反复出现的比例幂区间内只增长有界倍数。[逐孔传递](../work/fused-hole-propagation.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
+轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，对每个 $0<\kappa<(3-2p)/(2-p)$，每个充分大的 $n$ 都能在 $\lfloor\kappa n\rfloor\le j\le n$ 中找到 $\mathcal D_{2^j}\ge c_\kappa n^{-D_\kappa}$。这里 $D_\kappa$ 有限。用多个格壳屏蔽远端，每一轮都把续腿恢复到未删点的临界图。只假设对数幂指数存在也能排除全尺度的任意固定负幂上界。若二点幂指数振荡，此类上界要求易感率反复在比例幂区间内只增长有界倍数。[逆对数四盘下界](../work/annular-screening-binder.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
 
-四条预定、横向互异的世界线提供固定测量。三处自过去按相同指数率施场，在指定的第四处取三阶因果导数。若二点满足严格记录界的磁化标度子列非高斯，除一组离散例外外，每个固定正开启率的响应都趋于非零；高斯时任意固定正率都给零。对正则 $1<p<3/2$，原模型沿一列低开启率另有 $\log[-F_r(\lambda_r)]/\log(1/\lambda_r)\to3-2p$，可使 $\lambda_r=r^{-o(1)}\to0$。后者使用随尺度增大的施场时长。在 $p_*=1$ 分支，选真实四点记录也能以亚幂增长的时长取得发散响应。[固定纯率判据](../work/pure-point-switch.md) · [临界低频幂](../work/infrared-point-susceptibility.md) · [最慢幂分支](../work/binder-causal-record.md)
+四条预定、横向互异的世界线可用同一指数率分别施场并在指定点读取三阶因果导数。在严格记录的非高斯切向上，除离散例外外，每个固定正率都给非零极限；高斯时固定正率给零。正则 $1<p<3/2$ 时，原模型本身在除对数容量零的例外集外，每个固定率都有 $\exp[-(\log\log R)^{C_\lambda}]$ 的绝对值子列下界。若允许 $\lambda_r\to0$，有符号的响应可按 $\lambda_r^{-(3-2p)+o(1)}$ 发散，此时施场时长也增长。[固定纯率的切向判据](../work/pure-point-switch.md) · [宏观四点的固定率估计](../work/separated-fixed-rate-logarithm.md) · [临界低频幂](../work/infrared-point-susceptibility.md) · [最慢幂分支](../work/binder-causal-record.md)
+
+与反演公式直接相关的观测是两个原磁交换子的连通真空期望。在具有连续尖时磁迹的切向，非高斯当且仅当一枚空间分离对的中心化交换子有正的真空范数；将整对平移到指定远区中的适当位置，四份支撑均可互异。无须预设共形对称性。对原模型量得常数仍是待证步骤。[真空双交换子的双向判据](../work/vacuum-double-commutator-detection.md) · [融合磁对已能激发的低偶谱](../work/fused-commutator-absorption.md)
 
 在严格平方可积的高斯切向反设下，真实双真空分量的占据给出强度一的 Poisson 圈集；带源图中的分量按 Wick 配对分解为独立 Green 桥及独立的中性圈。原有序单色骨架承载其增广磁桥的极限占据。两枚独立桥的真实同格点相交已有局部时极限；从这些交点提取两份原有源电流以常数概率接通的事件，是当前的几何障碍。[原格真空圈](../work/vacuum-loop-occupation.md) · [全部磁端的配对与占据](../work/source-strand-occupation.md) · [同格点交数和附加真空的桥接](../work/poisson-loop-contact.md)
 
