@@ -20,7 +20,7 @@ def measure():
     for i in range(4):
         types.append((tuple(2*int(i == j) for j in range(4)),
                       tuple(int(i == j) for j in range(4)), 1))
-    totals = [0]*6
+    totals = [0]*10
     leaves = 0
     for shape in product(types, repeat=4):
         radii, local, digits = zip(*shape)
@@ -36,13 +36,18 @@ def measure():
         checks = [(), ((0, 0), (3, 0)), ((0, 0), (1, 1), (2, 2), (3, 3)),
                   ((0, 0), (3, 1), (1, 2), (1, 3)),
                   ((0, 0), (0, 1), (3, 2), (3, 3)),
-                  ((1, 0), (1, 1), (1, 2), (1, 3))]
+                  ((1, 0), (1, 1), (1, 2), (1, 3)),
+                  (), ((1, 0), (1, 1), (2, 2), (2, 3)),
+                  ((0, 0), (1, 1), (1, 0), (2, 2), (2, 0), (3, 3)),
+                  ((0, 0), (1, 1), (1, 0), (2, 2), (2, 1), (3, 2))]
         queries = []
-        for slots in checks:
+        for k, slots in enumerate(checks):
             coefficient, word = 1, 0
             for v, i in slots:
                 coefficient *= radii[v][i]
                 word ^= characters[v][i]
+            if k in (6, 7):
+                coefficient *= max(radii[0][:2]) == 2 and max(radii[3][2:]) == 2
             queries.append((word, coefficient))
 
         def visit(j, basis, weight):
@@ -66,6 +71,25 @@ if __name__ == '__main__':
     actual, leaves = measure()
     t = Fraction(3, 5)
     # The ordinary Ising chain has independent edge signs with mean t.
-    expected = [1, t**3, t**4/2, t**3/2, t**6/2, Fraction(1, 2)]
-    assert actual == expected, (actual, expected)
+    s = t*t
+    pin_mass = (1-s**3)**2/16
+    mean = (s-s*s)/(1-s**3)
+    expected = [1, t**3, t**4/2, t**3/2, t**6/2, Fraction(1, 2),
+                pin_mass, pin_mass*(mean+mean**2)/2]
+    assert actual[:8] == expected, (actual, expected)
+    # Obtain the last six-spin observables by an independent four-copy tree expansion.
+    rows = ((1, 1, 1, 1), (1, 1, -1, -1), (1, -1, 1, -1), (-1, 1, 1, -1))
+    points = (0, 1, 1, 2, 2, 3)
+    for recorded, colors in zip(actual[8:], ((0, 1, 0, 2, 0, 3), (0, 1, 0, 2, 1, 2))):
+        numerator = [0]*13
+        for copies in product(range(4), repeat=6):
+            if any(copies.count(i) % 2 for i in range(4)):
+                continue
+            sign = 1
+            for color, copy in zip(colors, copies):
+                sign *= rows[color][copy]
+            power = sum(sum(v > edge and c == copy for v, c in zip(points, copies)) % 2
+                        for copy in range(4) for edge in range(3))
+            numerator[power] += sign
+        assert recorded == sum(a*t**i for i, a in enumerate(numerator))/64
     print(f'{leaves} amplitude and bond configurations; separated four-color readout {actual[2]}')
