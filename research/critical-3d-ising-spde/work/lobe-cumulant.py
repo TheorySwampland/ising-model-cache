@@ -114,19 +114,36 @@ def cell_stats(chains):
     m=[normal(chains[c]) for c in range(4)]
     l,r=chains[0][0][:2]
     S=tensor(m,YY)-tensor(m,Y,Y)
-    return cumul(m),S-.5,l*r
+    start_m=(m[0][Y]+m[2][Y]-m[1][Y]-m[3][Y])/2
+    start_four=(m[0][YYLR]+m[2][YYLR]-m[1][YYLR]-m[3][YYLR])/2
+    return cumul(m),S-.5,l,r,start_m,start_four
+
+
+def bias_weight(x):
+    total=0.
+    for z,p in SCALE["LEGENDRE"]:
+        for sign in (-1,1):
+            s=(1+sign*z)/2
+            total+=p*math.exp(-s*s/4)*math.cosh(s*x)
+    return total/2
 
 
 def rect_stats(corners):
     obs=[cell_stats(corners[i,k]) for i,k in ((0,0),(1,1),(0,1),(1,0))]
-    a,s,w=zip(*obs,strict=True)
+    a,s,l,r,initial_m,initial_four=zip(*obs,strict=True)
+    w=[x*y for x,y in zip(l,r,strict=True)]
     delta=lambda x:x[0]+x[1]-x[2]-x[3]
     direct=fmean(a)
     stein=delta(s)*delta(w)/4
     plain=fmean(x*y for x,y in zip(s,w,strict=True))
     uncentered=fmean((x+.5)*y for x,y in zip(s,w,strict=True))
+    finite_direct=2*fmean(bias_weight(x)*bias_weight(y)*value for x,y,value in zip(l,r,a,strict=True))
+    bias=[2*math.exp(-.5)*math.sinh(x)*math.sinh(y) for x,y in zip(l,r,strict=True)]
+    finite_stein=delta(s)*delta(bias)/4
     return dict(direct=direct,stein=stein,plain=plain,uncentered=uncentered,difference=direct-stein,
-                difference_plain=direct-plain,combined=(direct+stein)/2)
+                difference_plain=direct-plain,combined=(direct+stein)/2,finite_direct=finite_direct,
+                finite_stein=finite_stein,finite_difference=finite_direct-finite_stein,
+                start_m=fmean(initial_m),start_four=fmean(initial_four))
 
 
 def read(path):
@@ -187,7 +204,11 @@ def summary(path,pilot=False):
         print(f"{key}: mean={fmean(x):.8f} production_se={prod:.8f} calibration_se={sc:.8f} "
               f"total_se={math.hypot(prod,sc):.8f} half_difference={fmean(half_dif):.8f} "
               f"half_difference_se={stdev(half_dif)/math.sqrt(n):.8f} approximate_thermal_se={math.sqrt(thermal/n):.8f}")
-    for first,last in (("direct","stein"),("direct","plain"),("direct","uncentered"),("stein","plain")):
+        if key in ("direct","stein"):
+            deleted=[(sum(x)-a)/(n-1) for a in x]
+            print(f"{key} leave-one-rectangle range [{min(deleted):.8f}, {max(deleted):.8f}]")
+    for first,last in (("direct","stein"),("direct","plain"),("direct","uncentered"),("stein","plain"),
+                       ("finite_direct","finite_stein"),("direct","finite_direct")):
         a,b=[r[first] for r in central],[r[last] for r in central]
         cov=covariance(a,b)/n
         d=[fmean(x[first] for x in seq) for v,seq in values.items() if v]
@@ -195,6 +216,84 @@ def summary(path,pilot=False):
         cal_cov=(len(d)-1)**2/len(d)*covariance(d,s)
         print(f"{first}/{last} covariance of the means: production={cov:.10g} calibration={cal_cov:.10g} "
               f"production_correlation={cov*n/(stdev(a)*stdev(b)):.6f}")
+    if not pilot:
+        def square(seq):
+            x=[r["direct"] for r in seq]
+            return fmean(x)**2-variance(x)/len(x)
+        q=square(central)
+        sp=jack([square(central[:j]+central[j+1:]) for j in range(n)])
+        sc=jack([square(seq) for v,seq in values.items() if v])
+        for name,factor in (("magnetization",2),("susceptibility",4)):
+            print(f"{name} additive MSE lower: {factor*q:.9f} production_se={factor*sp:.9f} "
+                  f"calibration_se={factor*sc:.9f} total_se={factor*math.hypot(sp,sc):.9f}")
+
+
+def historical(path):
+    values,_,_=read(path)
+    rectangle=runpy.run_path(str(HERE/"quenched-rectangle.py"))
+    diagonal=rectangle["read_diagonal"](rectangle["DIAGONAL"])
+    cross,_=rectangle["read_cross"](rectangle["RAW"],diagonal)
+    prior=rectangle["evaluate"](diagonal,cross)
+    jack=VOLUME["BILAYER"]["jack"]
+    for fresh,previous,factor in (("direct","cubic_s",math.sqrt(2)),("direct","cubic_joint",math.sqrt(2)),
+                                 ("finite_direct","aligned_minus_opposed",1.)):
+        first=[r[fresh] for r in values[0]]
+        old=[r[previous]/factor for r,sign,group in prior[0]]
+        # The production rectangles are independent. The zero-field calibration is shared.
+        cal=[fmean(r[fresh] for r in values[v])-fmean(r[previous]/factor for r,sign,gr in prior[v])
+             for v in range(1,13)]
+        sp=math.sqrt(variance(first)/len(first)+variance(old)/len(old))
+        sc=jack(cal)
+        print(f"new {fresh} minus old {previous}/{factor:g}: difference={fmean(first)-fmean(old):.8f} "
+              f"production_se={sp:.8f} shared_calibration_se={sc:.8f} total_se={math.hypot(sp,sc):.8f}")
+    small=output(12,"production")
+    if small.exists():
+        small_values,_,_=read(small)
+        for key in ("direct","finite_direct"):
+            high=[r[key] for r in values[0]]
+            low=[r[key] for r in small_values[0]]
+            sp=math.sqrt(variance(high)/len(high)+variance(low)/len(low))
+            sc=math.hypot(*[jack([fmean(r[key] for r in seq) for v,seq in val.items() if v])
+                            for val in (values,small_values)])
+            print(f"41^3 minus 25^3 {key}: difference={fmean(high)-fmean(low):.8f} "
+                  f"production_se={sp:.8f} independent_calibration_se={sc:.8f} total_se={math.hypot(sp,sc):.8f}")
+
+
+def finite_bias_check():
+    J=.3
+    a=1/math.sqrt(2*(1+math.tanh(J)))
+    nodes=[]
+    for start in range(-8,8,2):
+        for z,w in SCALE["LEGENDRE"]:
+            for sign in (-1,1):
+                x=start+1+sign*z
+                nodes.append((x,w*math.exp(-x*x/2)/math.sqrt(2*math.pi),bias_weight(x/math.sqrt(2))))
+    states=list(product((-1,1),repeat=2))
+    def moments(h,k,need_four=False):
+        p=[math.exp(J*l*r+h*l+k*r) for l,r in states]
+        norm=sum(p)
+        ml=sum(z*a*l for z,(l,r) in zip(p,states))/norm
+        mr=sum(z*a*r for z,(l,r) in zip(p,states))/norm
+        centered=[(z/norm,a*l-ml,a*r-mr) for z,(l,r) in zip(p,states)]
+        var=sum(z*(l+r)**2 for z,l,r in centered)
+        if not need_four:
+            return var,0.
+        four=(sum(z*(l+r)**2*l*r for z,l,r in centered)-var*sum(z*l*r for z,l,r in centered)
+              -2*sum(z*(l+r)*l for z,l,r in centered)*sum(z*(l+r)*r for z,l,r in centered))
+        return var,four
+    result=[0.,0.,0.]
+    for x,px,wx in nodes:
+        h=math.sqrt(2)*a*x
+        for y,py,wy in nodes:
+            k=math.sqrt(2)*a*y
+            var,four=moments(h,k,True)
+            result[0]+=px*py*(moments(h+a,k+a)[0]-moments(h+a,k-a)[0])
+            result[1]+=2*px*py*wx*wy*four
+            result[2]+=2*math.exp(-.5)*px*py*math.sinh(x/math.sqrt(2))*math.sinh(y/math.sqrt(2))*(var-.5)
+    if max(result)-min(result)>2e-8:
+        raise ArithmeticError("two-spin finite-bias identity failed")
+    print("unit aligned-minus-opposed, positive-weight cumulant, Gaussian score:",
+          ", ".join(f"{x:.9f}" for x in result))
 
 
 def check():
@@ -236,11 +335,12 @@ def check():
                 raise ArithmeticError(f"four-cycle moment {k} fails: {fmean(x)}, {target}, {err}")
             if k==len(NAMES):
                 print(f"square variant {v}, exact={actual:.8f}, thermal={fmean(x):.8f} se={err:.8f}")
+    finite_bias_check()
 
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action",choices=("check","pilot","pilotstats","run","summary"))
+    parser.add_argument("action",choices=("check","pilot","pilotstats","run","summary","historical"))
     parser.add_argument("--radius",type=int,choices=(12,20))
     parser.add_argument("--jobs",type=int,choices=range(1,5),default=4)
     parser.add_argument("--raw",type=Path)
@@ -254,5 +354,9 @@ if __name__=="__main__":
         path=args.raw or output(args.radius,stage)
         if args.action in ("pilot","run"):
             run(args.radius,stage,args.jobs,path)
+        elif args.action=="historical":
+            if args.radius!=20:
+                parser.error("the previous signed rectangle experiment used radius 20")
+            historical(path)
         else:
             summary(path,stage=="pilot")
