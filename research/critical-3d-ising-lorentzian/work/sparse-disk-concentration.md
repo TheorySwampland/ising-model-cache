@@ -62,6 +62,21 @@ $$
 
 $r_R$ 由 GHS 单调凹且 $r_R(0)=0$。因而 $r_R(c_n t)\ge c_n r_R(t)$。当 $n\to\infty,\ nh\to0$ 时，由 (2) 有 $a_n/r_R(t)=1+O(nh+n^{-1/2})$。$D=-\kappa(F,V,V,V)\le C$ 及 $E(FV)\ge c$ 在 SQ 盘上统一成立，混合 Lee–Yang 下界使 $r_R(t)\ge c'$ 对 $t\ge1$ 成立。(1) 遂给 (3)。更精细地，$r_R(t)\le Ct$ 还给 $|a_n-r_R(t)|\le C(t^2\sqrt h+\sqrt{nh})$，故 $t\to\infty,\ t=o(h^{-1/4})$ 时有绝对误差 $M_Y-r_R(t)\to0$ 依概率。[混合磁源实场下界 MR2](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
 
-以独立于取点的原零场 FK 配置计碰撞，二点连通恒等式给全部普通同簇样本对的期望恰为 $\binom n2 hE(V^2)$。盘内行和给 $E(V^2)\le C$，而 $E(FV)\ge c$ 与 $E(F^2)\le C$ 给反向下界。$nh=o(1)$ 时，每枚样本平均参与的碰撞为 $O(nh)=o(1)$，总碰撞数的期望却可以无界。(1)–(3) 控制实际全部正钉的自旋响应，其中对 FK 条件配置的重加权已经包含在 $M_Y$ 内。
+令 $J_n$ 为独立于抽样的普通零场 FK 配置中，两枚样本位于同一簇的无序指标对数。每个簇的盘质量记为 $v_C=\sum_{y\in C}\pi_y$。给定配置 $\omega$，任意一对的连通概率为 $Qh$，其中 $Q=\sum_C v_C^2/h=E(V^2\mid\omega)$。由盘内行和、$E(FV)\ge c$ 和 Cauchy–Schwarz 有 $c\le EQ=E(V^2)\le C$。又由 Jensen 及零场 Lebowitz 不等式有 $E Q^2\le EV^4\le3(EV^2)^2$。在固定 $\omega$ 的 $J_n$ 方差中，无共同指标的两对独立；共用一个指标的联合概率为 $\sum_C v_C^3\le(hQ)^{3/2}$。因此 $n\ge2$ 时
+$$
+ E\left[\left(\frac{J_n}{\binom n2 h}-Q\right)^2\right]
+       \le C\left[\frac1{n\sqrt h}+\frac1{n^2 h}\right]. \tag{7}
+$$
+由 Paley–Zygmund 有 $\mathbb P_\omega(Q\ge2c_1)\ge2c_2$，其中 $c_1,c_2>0$ 固定。$\omega$ 独立于 $Y$，而 (7) 的平方误差趋于零，故当 $n\sqrt h\to\infty$ 时，
+$$
+ \mathbb P_Y\!\left(\mathbb P_\omega\!\left(J_n\ge c_1\binom n2h\mid Y\right)\ge c_2\right)\longrightarrow1. \tag{8}
+$$
+只须用 Markov 不等式舍去那些条件误差概率超过 $c_2$ 的样本表。
+
+实际可在 (8) 中只数满足 $|Y_i-Y_j|\ge\eta R$ 的宏观同簇对。令 $Q_\eta$ 为这种单对事件在给定 $\omega$ 后的概率除以 $h$。盘权的逐点界 $C/R^2$ 和原 SQ 切片包络 $G(y-z)\le Ch(R/(1+|y-z|))^{3/2}$ 给
+$$
+ E(Q-Q_\eta)\le C(\eta+R^{-1})^{1/2}.
+$$
+固定充分小的 $\eta>0$，则 $E Q_\eta\ge c$、$E Q_\eta^2\le E Q^2\le C$。原方差枚举中每个有共同指标的联合事件只会减小，故 (7) 对截断计数与 $Q_\eta$ 原样成立，再用 Paley–Zygmund 即得所述加强。$nh=o(1)$ 时，每枚样本平均参与的碰撞仅为 $O(nh)$，典型样本表中却以正概率有发散多对处于宏观距离的同簇记录。在这一交叠范围，(3) 仍给出同强度软场的相对等价。式 (7)–(8) 读取未加权普通零场 FK 键。式 (1)–(3) 的 $M_Y$ 已包含全部正钉对磁化所需的重加权。
 
 最后，即使 $nh$ 很大，(2) 仍给 $r_R(t)/2\le a_n\le2r_R(t)$。若一列样本上有 $\mathbb P(M_Y\le C_0)\ge\eta>0$，由 (1) 有 $a_n\le C_0+\sqrt{Cm_R^+/\eta}$，故 $r_R(t)$ 有界。反向由 (1)、(2) 同样得到。原问题在稀疏盘上所需的正四点下界，仍需证明确定性分离盘在一列发散强度处的归一化响应有界，或给出其他原模型四点下界。
