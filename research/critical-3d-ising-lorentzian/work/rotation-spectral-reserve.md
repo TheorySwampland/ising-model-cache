@@ -173,3 +173,14 @@ $$
 中最后一项可用 $D_wG_\beta$ 在三个相邻时间层的界控制。因此 $|D_eG_\beta(h,z)|\le C/(1+|z|_\infty)^3$。关于时间零层的对称性给零处前差等于该二阶差的一半，逐步求和即得 $|G_\beta(n-1,z)-G_\beta(n+1,z)|\le C n/(1+|z|_\infty)^3$ 于 $|z|_\infty\ge Cn$。MMS 关于把较近端反射到较远端的比较给每个层差非负。[原反射比较，式 (5.2)](https://arxiv.org/html/1912.07973v4#S5.SS1)
 
 冷侧 (13) 直接是绝对可和的时间转移谱公式。上述二维可和的统一尾允许在右侧取临界，左侧用 $r(t)^n$ 有界连续及测度弱收敛。最后随 $n\to\infty$ 仅 $t=0$ 留存，证明 (13)。这组有限原二点读数逼近的是否为零，等价于质零原子是否消失。
+
+同一法向估计还能将 (1) 传到整个穿孔动量邻域。经典 Fourier 极限提升为
+
+$$
+       \lambda(k)\widehat G_{\beta_c}(k)\longrightarrow4\pi A_c
+                    \quad (k\to0),
+$$
+
+对方向一致，包括原热侧代表在坐标面上的值。确实，正矩测度的证明对任意固定 $j$ 都给 $|\Delta_v^j G_\beta(x)|\le C_j(1+|x|)^{-1-j}$ 于上述投影锥。将位置分成半径 $s$ 的光滑二进壳。在每壳用有限平滑角分片，令其上有同一个允许法向 $v$ 满足 $|v\cdot x|\ge c s$、$|1-e^{ik\cdot v}|\ge c|k|$。若 $k$ 的主坐标在 $x$ 中也大，取该坐标向量；否则与 $x$ 的主坐标作和或差，使空间投影大，而两种号中可保留大动量投影。常数和分片的放缩导数对小 $k$ 一致。对 Fourier 求一次导数会多乘一个 $x_i$。沿该 $v$ 求和分部 $j$ 次，壳对一阶导数的贡献至多 $C_j s^3\min(1,(s|k|)^{-j})$。取 $j>3$ 后按壳求和，得 $|\nabla\widehat G_\beta(k)|\le C|k|^{-3}$，对 $\beta_c/2\le\beta<\beta_c$ 一致。可在每个指定 $k$ 先选分片，再估带 $x_i$ 的原导数，不对依赖 $k$ 的分片作微分。[频率依赖的有限锥分片，式 F6](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
+
+逐点热极限保留该 Lipschitz 模。于是 $R^{-2}\widehat G_{\beta_c}(p/R)$ 在避开零的每个紧集等度连续，其分布极限已唯一确定，故局部一致收敛。特别地，对充分小的全部非零 $k$，实际有 $\lambda(k)\widehat G_{\beta_c}(k)\le\gamma-\delta_*/2$。
