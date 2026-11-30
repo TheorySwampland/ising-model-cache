@@ -30,6 +30,8 @@
 
 ## 本批推导
 
+假设原磁化趋于正则 Riesz 高斯场，原自旋在微观上趋零的高频带须向软偶态转移权重。在预定的四个时空窗可下界两次交换子的吸收，收缩到 Regge 构形时控制的是波包中心。固定截止的局部振子扰动同时说明，磁四点的首阶变化可只在交换子平方的二阶出现。[四窗与快度](../work/absorptive-regge-window.md) · [一粒子入射的高能吸收](../work/excited-spin-absorption.md) · [平方吸收的首阶障碍](../work/linear-absorptive-obstruction.md)
+
 正则 Riesz 分支的全高斯反设要求，沿一列双向记录，同一真实中性分量的删除给两份磁协方差造成的同时损失至少占首阶缺口的固定份额。按这项损失偏置的孔在每个固定宏观窗内占据趋零。若六阶累积量为 $o(\delta_R^{3/2})$，孔的放缩直径也趋零；若宏观孔支付正份额，最近一对 Lee–Yang 零点须独自承担四阶缺口的正份额。[一阶共同中性孔](../work/first-order-vacuum-jump.md) · [双根钟的直径与零点](../work/double-tag-vacuum-jump.md)
 
 若所有切向为高斯，按真四端接通而偏置的原分量对一条额外平滑磁腿的平均影响为 $O(\sqrt{\delta_R})$，其中 $\delta_R$ 为该尺度的磁四阶缺口。原六源换色还给出所选分量的二次占据上界；在幂次记录上，其归一占据的原磁核能量有界。能否在这份稀事件中保留正的归一质量仍待证明。[有源分量对其余磁腿的响应](../work/connected-current-response.md) · [同一分量的二访与能量](../work/connected-current-pair-occupation.md)
