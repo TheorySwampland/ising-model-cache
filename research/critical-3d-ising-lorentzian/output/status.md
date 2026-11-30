@@ -12,6 +12,8 @@
 
 ## 本批推导
 
+写 $f(r)=\log(2+B_r/\log(2+r))$、$F(X)=\max_{3\le r\le X} f(r)$、$N=\log\log X$。在每个充分大截止有 $f(X)F(X)\ge cN\log(2+F(X))$，故 $F(X)\ge c'\sqrt{N\log N}$。这是对当前值与历史峰值的联合限制。对宽环中实际共同访问的顶点独立标记，能将一次失败率压到 $C/F(X)$，并在四源根律中保留该收益。[宽环、标点与精度预算](../work/marked-bubble-annulus.md)
+
 在全部充分大的整数半径上，无条件有 $B_R/[\log R(\log\log R)^\sigma]\to\infty$，其中 $\sigma>0$ 可取为同一个固定常数。将加权两访的显式树图与真实壳筛分在同一列移动测试上比较，排除了该量在任何反例子列上有界。[全半径的二点平方和下界](../work/iterated-bubble-growth.md)
 
 在以 $R_j=\lfloor e^{D^j}\rfloor$ 划分的临界尺度上，前 $N$ 项有多少次 $B$ 实际增长了固定比例，可用 $1+\log N+\log^+(B_{R_N}/\log R_N)$ 控制。在 $B_R=(\log R)^{1+o(1)}$ 的分支，所有整数半径上均有 $B_R/[\log R(\log\log R)^p]\to\infty$，每个固定 $p>0$ 均可取。[当前平方和的预算](../work/bubble-amplitude-budget.md)
