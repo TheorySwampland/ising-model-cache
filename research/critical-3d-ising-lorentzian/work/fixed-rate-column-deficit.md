@@ -3,9 +3,9 @@
 设精确临界三维最近邻 Ising 的 $q(t)=t^{-p}\ell(t)$，$\ell$ 正慢变且 $1<p<3/2$。记 $d=3-2p\in(0,1)$，先固定任意 $0<b<d$、四个两两不同的横向向量 $x_i$ 和一个输出标签。在整数尺度 $r$ 取四枚真正不同的格点 $m_{i,r}=\lfloor r^b x_i\rfloor$，用 $q(r)^{-1/2}Z_{m_{i,r}}$ 作磁化，$rH$ 作生成元。三个独立真实外场都按**预先给定的相同常数率** $\lambda>0$ 从过去开启，$F_r^{(b)}(\lambda)$ 是零时输出的标准混合三阶因果导数。对任意这样的 $\lambda$，在无界整数尺度有
 $$
                        -F_r^{(b)}(\lambda)
-                              \ge \exp[-C_\lambda\sqrt{\log r}] .    \tag{1}
+                              \ge (\log r)^{-C_\lambda} .    \tag{1}
 $$
-可从[同孔传递 (1)](fused-hole-propagation.md)所给的每个好尺度 $R$ 在 $|\log(r/R)|\le C_\lambda\sqrt{\log R}$ 内取得一笔。输出也可乘任意非负非零紧光滑的固定时间权，并在输出结束后光滑关掉外场。四点的格距发散，在 $r$ 单位下它们的横向极限相同。另一方面，沿任何原磁化趋高斯的这类子列，$F_r^{(b)}(\lambda)\to0$。因而同一几何若有常数下界，就足以证明非高斯。固定正率配四个**宏观**不同横点的定性判据见[分离世界线](pure-point-switch.md)。
+可从[多壳屏蔽 (1)](annular-screening-binder.md)所给的每个好尺度 $R$ 在 $|\log(r/R)|\le C_\lambda\log\log R$ 内取得一笔。输出也可乘任意非负非零紧光滑的固定时间权，并在输出结束后光滑关掉外场。四点的格距发散，在 $r$ 单位下它们的横向极限相同。另一方面，沿任何原磁化趋高斯的这类子列，$F_r^{(b)}(\lambda)\to0$。因而同一几何若有常数下界，就足以证明非高斯。固定正率配四个**宏观**不同横点的定性判据见[分离世界线](pure-point-switch.md)。
 
 ## 投到三个真实时间之和
 
@@ -24,7 +24,7 @@ $$
 为证 (2)，时间总跨度 $\le C L$ 的部分由 (3) 给出。在跨度 $T\gg L$ 的壳上，$\left|\sum n_i\right|\le L$ 迫使至少一种配对的两条时间腿都长于 $cT$。否则有三个时间都挤在宽 $o(T)$ 的区间，剩下的时间相距 $\asymp T$。检查零时刻在近组三个中或在孤立端，均与小的时间和矛盾；一次取足够小的固定 $c$ 即可。确定两个时间后第三个有 $O(L)$ 种取值，故壳上至多 $C L T^2 q(T)^2$。对 $T\ge L$ 求和用 $p>1$。特别 $a_0$ 有限。在上述好尺度 $R$，将三个时间各限于正半轴上两两分离、且离零的固定小窗乘 $R$，再用[真实四格点的换端 (3)](prescribed-magnetic-worldline.md)得
 $$
               \sum_{cR\le k\le C R}a_k
-                  \ge c R^3q(R)^2 e^{-C_0\sqrt{\log R}} .           \tag{4}
+                  \ge c R^3q(R)^2 e^{-C_0\log\log R} .           \tag{4}
 $$
 这里四个点可以在同一格柱，实际时空间距仍为 $\asymp R$。
 
@@ -42,18 +42,18 @@ $$
 $$
 代入 $z=|k|/t$ 并除共因子。剩余积分与 (5) 之差至多 $\int z^{d-1}|K(z)|(e^{\epsilon|\log z|}-1)\,dz$，可一致压到 (5) 的一半。去掉 $k=0$ 避免在 $t=0$ 对常数作无意义的积分。由 (2)、(6) 的同样绝对值上盖及 $\ell(t)=t^{o(1)}$，对各 $k\ne0$ 的积分和绝对收敛。
 
-记 $I(t)=t^{-d}\sum_{k\ne0}a_k K(k/t)$。由 (4)、(6)，其 $W_R(t)dt/t$ 均值积分至少 $c\ell(R)^2e^{-C_0\sqrt{\log R}}$。对 $t\ge t_0$，(2) 及 $K$ 的快降给 $|I(t)|\le C\ell(t)^2$。$t\le t_0$ 部分用 $k\ne0$ 与快降，只花 $O(R^{-\epsilon})$。由慢变的 Potter 界，$t,R\ge t_0$ 时 $\ell(t)^2\le C\ell(R)^2 e^{(\epsilon/2)|\log(t/R)|}$。因此可把均值截到 $|\log(t/R)|\le A\sqrt{\log R}$，只损失 $C\ell(R)^2 e^{-A\epsilon\sqrt{\log R}/2}+O(R^{-\epsilon})$。先固定足够大的 $A$。权总质量至多 $2/\epsilon$，故有一个这样的 $t$ 使
+记 $I(t)=t^{-d}\sum_{k\ne0}a_k K(k/t)$。由 (4)、(6)，其 $W_R(t)dt/t$ 均值积分至少 $c\ell(R)^2e^{-C_0\log\log R}$。对 $t\ge t_0$，(2) 及 $K$ 的快降给 $|I(t)|\le C\ell(t)^2$。$t\le t_0$ 部分用 $k\ne0$ 与快降，只花 $O(R^{-\epsilon})$。由慢变的 Potter 界，$t,R\ge t_0$ 时 $\ell(t)^2\le C\ell(R)^2 e^{(\epsilon/2)|\log(t/R)|}$。因此可把均值截到 $|\log(t/R)|\le A\log\log R$，只损失 $C\ell(R)^2 e^{-A\epsilon\log\log R/2}+O(R^{-\epsilon})$。先固定足够大的 $A$。权总质量至多 $2/\epsilon$，故有一个这样的 $t$ 使
 $$
-                    I(t)\ge c\ell(R)^2 e^{-C_0\sqrt{\log R}} .      \tag{7}
+                    I(t)\ge c\ell(R)^2 e^{-C_0\log\log R} .      \tag{7}
 $$
 补回 $a_0 K(0)t^{-d}$ 只增加左侧。
 
 令 $B(v)=\sum_{\mathbf n}D_0(\mathbf n)\cos((\sum n_i)/v)$，用最大有序时间间隔的光滑二进壳求和。这个有符号和对每个充分大 $v$ 都有确定值。事实上对活动的最大间隔 $T$，只移动该真实热段，未归一四格点及断开配对在半径 $cT$ 的复圆盘内绝对值有常数上盖。各格自旋是收缩，余下间隔都为原整数，固定 $m$ 阶导数至多 $C_m T^{-m}$。用[纯率只在最大间隔求差分](pure-point-switch.md#在最大的欧氏时间间隔积分分部)；活动间隔相位导数为 $\pm l/v$、$l\in\{1,2,3\}$，所以单壳至多 $C_m T^3(v/T)^m$。对 $v$ 的任意固定紧区间可一致求和。对有限壳先积分 $l\in{\rm supp}\,\varphi$，再由 (2) 的绝对求和界及此一致尾去截断，便有 $t^d I(t)+a_0 K(0)=\int\varphi(l) B(t/l)\,dl$。因此某个 $v=t/l$ 满足
 $$
                    \frac{B(v)}{v^3q(\lfloor v\rfloor)^2}
-                                         \ge e^{-C\sqrt{\log R}} .  \tag{8}
+                                         \ge e^{-C\log\log R} .  \tag{8}
 $$
-这里使用了 $v/t$ 的常数比较及所选对数窗内 $\ell(v)/\ell(R)\le e^{C\sqrt{\log R}}$。这步以真实时间尺度吸收共同的率倍率。三处施场最终可以使用精确的同一预定常数。
+这里使用了 $v/t$ 的常数比较及所选对数窗内 $\ell(v)/\ell(R)\le e^{C\log\log R}$。这步以真实时间尺度吸收共同的率倍率。三处施场最终可以使用精确的同一预定常数。
 
 ## 从整数同柱到四个点的真实幺正施场
 

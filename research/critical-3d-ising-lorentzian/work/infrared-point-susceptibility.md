@@ -2,15 +2,15 @@
 
 在三维最近邻精确临界、零场无限自由态，设轴向二点 $q(R)=R^{-p}\ell(R)$，$1<p<3/2$，$\ell$ 正慢变。任选四个不同的横向宏观点 $x_i\in\mathbb R^2$ 及其中一处读出。在格距尺度 $r$ 取 $X_i=q(r)^{-1/2}Z_{\lfloor rx_i\rfloor}$、生成元 $rH$。用 $F_r(\lambda)$ 表另三点自过去分别以真实场 $a_i e^{\lambda t}$ 施场、在零时刻读出的三阶混合导数；三个输入共享开启率 $\lambda$。每个 $r$ 先取横向热力学极限。置 $s=3-2p\in(0,1)$。
 
-在一列无界二幂 $R$，任取整数 $r=r(R)\to\infty$，若 $S=R/r$ 满足 $\sqrt{\log R}=o(\log S)$ 及 $\log S=O(\log r)$，则有实际开启率
+在一列无界二幂 $R$，任取整数 $r=r(R)\to\infty$，若 $S=R/r$ 满足 $\log\log R=o(\log S)$ 及 $\log S=O(\log r)$，则有实际开启率
 $$
-  S^{-1}e^{-C\sqrt{\log R}}\le\lambda_r\le S^{-1},\qquad
+  S^{-1}(\log R)^{-C}\le\lambda_r\le S^{-1},\qquad
   -F_r(\lambda_r)\ge c\,S^3
-       \left[\frac{q(R)}{q(r)}\right]^2 e^{-C\sqrt{\log R}},\qquad
+       \left[\frac{q(R)}{q(r)}\right]^2 (\log R)^{-C},\qquad
   \frac{\log[-F_r(\lambda_r)]}{\log(1/\lambda_r)}\longrightarrow 3-2p .
                                                                     \tag{1}
 $$
-例如取 $r=\lfloor R\exp[-(\log R)^{2/3}]\rfloor$，则所测开启率为 $r^{-o(1)}$，有符号的响应趋于正无穷。也可取 $r=\lfloor R^\rho\rfloor$，任意 $0<\rho<1$。采用题面的 $b_r r^3$ 作点规范只改变有界的正比较因子。式 (1) 中实际施场所需的宏观时间增长。固定正率的尺度无关下界才可以用[纯率的磁化切向识别](pure-point-switch.md)直接判定非高斯。
+例如取 $r=\lfloor R\exp[-(\log\log R)^2]\rfloor$，则所测开启率为 $r^{-o(1)}$，有符号的响应趋于正无穷。也可取 $r=\lfloor R^\rho\rfloor$，任意 $0<\rho<1$。采用题面的 $b_r r^3$ 作点规范只改变有界的正比较因子。式 (1) 中实际施场所需的宏观时间增长。固定正率的尺度无关下界才可以用[纯率的磁化切向识别](pure-point-switch.md)直接判定非高斯。
 
 ## 原整数时间的四磁腿预算
 
@@ -33,19 +33,19 @@ $$
 
 ## 在较短空间间距上使用原远时读数
 
-沿[同孔磁腿的分离四盘下界 (1)](fused-hole-propagation.md)选 $R$。在整数层 $n_i/R$ 分别位于三个互相且与零层分开的固定小窗时，四个时空点的距离全在 $[cR,CR]$；即使横点间仅隔 $O(r)$，这个比较也一致。将四盘的端点逐枚换到指定格点，[四次换端界 (3)](prescribed-magnetic-worldline.md#将真实四源的接通从任意固定点传给四个面片)只付原缺口对数的八次幂。故这些整数时层有 $D_r\ge c Q_r(S)^2\exp[-C_0\sqrt{\log R}]$。对三个各长 $cR$ 的时间窗求和，整个非负频率权 $w_\theta$ 的逆核给至少
+沿[多壳磁屏蔽的分离四盘下界 (1)](annular-screening-binder.md)选 $R$。在整数层 $n_i/R$ 分别位于三个互相且与零层分开的固定小窗时，四个时空点的距离全在 $[cR,CR]$；即使横点间仅隔 $O(r)$，这个比较也一致。将四盘的端点逐枚换到指定格点，[四次换端界 (3)](prescribed-magnetic-worldline.md#将真实四源的接通从任意固定点传给四个面片)只付原缺口对数的八次幂。故这些整数时层有 $D_r\ge c Q_r(S)^2\exp[-C_0\log\log R]$。对三个各长 $cR$ 的时间窗求和，整个非负频率权 $w_\theta$ 的逆核给至少
 $$
-               c S^3 Q_r(S)^2\exp[-C_0\sqrt{\log R}] .             \tag{4}
+               c S^3 Q_r(S)^2\exp[-C_0\log\log R] .             \tag{4}
 $$
 可先在三率上分别作宽 $\nu=r^{-M}$ 的独立小抹平，母核取紧光滑非负自相关并归一。只要 $\nu S\to0$，这些时间窗的正下界保留。
 
-取 $V=S\exp[A\sqrt{\log R}]$，固定 $A$ 足够大。(3) 与 (4) 之比至多
+取 $V=S\exp[A\log\log R]$，固定 $A$ 足够大。(3) 与 (4) 之比至多
 $$
-             C e^{C_0\sqrt{\log R}}(V/S)^2
+             C e^{C_0\log\log R}(V/S)^2
                              [q(\lfloor rV\rfloor)/q(R)]^2
-               \le C\exp[(C_0-2(p'-1)A)\sqrt{\log R}] .
+               \le C\exp[(C_0-2(p'-1)A)\log\log R] .
 $$
-于是保持固定正份额的权全部在正率区及其全负共轭区。因 $S\le r^B$ 且 $V/S=r^{o(1)}$，可预选 $M$ 使 $\nu\ll\delta$。四条横线在本次测量尺度 $r$ 上有固定间距，[分离格柱的任意精度插值 (1)](separated-point-time-interpolation.md)允许把余下的频率积分换成真实连续转移的三阶响应。具体地，频权写成 $w_\theta(1-\chi(\cdot/\delta))$ 沿对角率的混合再与三枚宽 $\nu$ 的核卷积，其逆变换 $L^1$ 范数至多 $C\nu^{-3}$，由 $\int|w_\theta|\le C$ 及三枚 Schwartz 尾直接得到。正紧频带位于格采样的低频区，插值核等于一。在全正率区的真实响应率导数用点算符范数至多 $C r^3\delta^{-4}$；撤去微小抹平只花 $C\nu r^3\delta^{-4}$。两种误差均可取为 $o(1)$，而 (4) 由 $s>0$ 和 $\sqrt{\log R}=o(\log S)$ 发散。负率部分由实数性和时间反射给同一值。原正率权总质量有界，(1) 的前两项遂成立。
+于是保持固定正份额的权全部在正率区及其全负共轭区。因 $S\le r^B$ 且 $V/S=r^{o(1)}$，可预选 $M$ 使 $\nu\ll\delta$。四条横线在本次测量尺度 $r$ 上有固定间距，[分离格柱的任意精度插值 (1)](separated-point-time-interpolation.md)允许把余下的频率积分换成真实连续转移的三阶响应。具体地，频权写成 $w_\theta(1-\chi(\cdot/\delta))$ 沿对角率的混合再与三枚宽 $\nu$ 的核卷积，其逆变换 $L^1$ 范数至多 $C\nu^{-3}$，由 $\int|w_\theta|\le C$ 及三枚 Schwartz 尾直接得到。正紧频带位于格采样的低频区，插值核等于一。在全正率区的真实响应率导数用点算符范数至多 $C r^3\delta^{-4}$；撤去微小抹平只花 $C\nu r^3\delta^{-4}$。两种误差均可取为 $o(1)$，而 (4) 由 $s>0$ 和 $\log\log R=o(\log S)$ 发散。负率部分由实数性和时间反射给同一值。原正率权总质量有界，(1) 的前两项遂成立。
 
 ## 单一实际开启率的上界
 
