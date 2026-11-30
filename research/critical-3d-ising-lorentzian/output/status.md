@@ -4,11 +4,13 @@
 
 ## 当前进展
 
-在所有整数半径上，$B_R=\sum_{|x|_\infty\le R}G(x)^2$ 满足 $B_R/[\log R(\log\log R)^\sigma]\to\infty$，其中 $\sigma>0$。若一个固定磁化测试在某列保留正常数四阶缺口，那一列必须满足 $\chi_R/R^{3/2}\ge c\sqrt{1+\log B_{\lfloor R^{1/25}\rfloor}}$。即使 $\chi_R/R^{3/2}$ 在增大，只要它是该平方根的 $o(1)$，这列上所有磁化聚点都高斯。这些估计以及对历史振幅的更强限制均为仓内解析推导。[加权四点树图](../work/bubble-weighted-intersection.md) · [全半径平方和下界](../work/iterated-bubble-growth.md) · [当前值与历史值](../work/marked-bubble-annulus.md)
+在原模型的全转移空间，格点能量和横动量有硬支撑 $\sinh(H/2)\ge\max_i|\sin(k_i/2)|$。沿临界 SQ 尺度，原自旋平方恒等式给出二择：或一枚固定磁化有常数四阶缺口，或高动量奇态以常数总振幅返回同一固定低偶能窗。后者在同二点高斯模型中等于零。若经典 Coulomb 振幅 $A_c>0$，每个单独的 $L^2$ 有界磁源从 $RH\ge K$ 返回的振幅至多为 $C/K$，所以至少需要 $cK$ 个正交方向。成对求和的信号还不能传给四枚固定线性磁源。[原格硬谱锥](../work/local-transfer-cone.md) · [常数返回](../work/compact-energy-ward.md) · [单模式上界与磁谱条件](../work/ward-compactness.md)
 
-在 $p_*<3/2$ 的严格尺度记录，独立增广磁簇以固定正概率相交。若原两源电流的四端接通率仍趋零，一份独立真空中就要有两条内部不交的奇路连接真实的两个源分量。第一次探测到可改变的跨孔奇偶通量时，已有至少一半条件概率付给原四端；真空奇路若在未检查图中归入同一分量，通量可抵消。此处待证的是在临界平均中留下固定概率。另有一个只用普通 FK 穿壳簇和外部磁化正负号的判据，以及在两个分离圆盘中仅稀疏置正的判据。[真空双路](../work/magnetic-hole-interaction.md) · [通量付款与抵消实例](../work/magnetic-tube-parity.md) · [壳外正号](../work/shell-cluster-threshold.md) · [稀疏置正](../work/sparse-disk-saturation.md)
+固定两近根 $a,c$ 并将另两端 $b,d$ 送远，原两份有源电流四端接通率无条件趋一。这还给出 $(\beta_c-\beta)\chi(\beta)\to\infty$。当近根也按正比例尺度分开，原接通率的正常数下界仍缺。在严格平方可积的高斯反设下，两份独立增广磁腿的真实同格点交数已收敛到独立随机桥的相交局部时。移除额外真空后，能否由这些交点迫使两条物理磁腿相遇，是几何路线的主要问题。[固定根极限](../work/current-ergodic-intersection.md) · [宏观双移根和真实相交](../work/macroscopic-root-switch.md) · [同真空修补费用](../work/multiscale-cut-cluster.md)
 
-在 $q(r)=G(re_1)=r^{-1}\ell(r)$、$\ell$ 慢变且轴线和发散的分支，两个空间分离磁盘的中间动量功率已经给出光锥上有显式权重的常数级迟滞读数。这些功率用随格距改变的相对动量配对。固定的光滑磁化场在这支由 Coulomb 协方差刚性趋于 GFF；中间动量揭示的是原格自旋在这项收敛中丢失的四点质量。要从这条路线解决原题，仍需排除相应分支或在其他尺度取得固定四磁源的缺口。[原格动量缺口的正密度](../work/intermediate-momentum-power.md) · [两盘的实时间传播和双粒子谱](../work/two-band-light-cone.md) · [体平均的 Wick 平方极限](../work/volume-band-power.md)
+四点还受全尺度限制。令 $B_R=\sum_{|x|_\infty\le R}G(x)^2$。仓内推导给出 $B_R/[\log R(\log\log R)^\sigma]\to\infty$，其中 $\sigma>0$。任何固定测试若沿一列半径有常数四阶缺口，则该列满足 $\chi_R/R^{3/2}\ge c\sqrt{1+\log B_{\lfloor R^{1/25}\rfloor}}$。临界均匀场在全部小 $h>0$ 上也有 $m(h)\ge c[h\log\log(1/h)]^{1/3}$。[临界加权四点](../work/bubble-weighted-intersection.md) · [全半径平方和](../work/iterated-bubble-growth.md) · [真实临界等温线](../work/ghost-crossover-scale.md)
+
+在严格 SQ 尺度的高斯反设下，两枚固定空间盘内的中间动量功率产生真正的洛伦兹迟滞响应。有正质量成分时，正常数响应可位于严格类时窗；纯 Coulomb 核时，响应集中在光锥面。正 Coulomb 分支还要求一份真实折叠真空打孔后，远源磁势在每个 $H^{1/2+\epsilon}$ 上具有发散的平均空间能量。排除这项发散就能排除该分支。[光锥与双粒子谱](../work/fused-mass-continuum.md) · [穿孔磁势判据](../work/folded-vacuum-dirichlet.md)
 
 ## 本批推导
 

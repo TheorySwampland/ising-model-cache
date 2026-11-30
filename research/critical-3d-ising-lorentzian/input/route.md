@@ -8,6 +8,8 @@
 
 ## 1. 固定类时波包与偶态跃迁
 
+* [x] 在原格全谱建立硬能动量锥，并以 $Z_x^2=1$ 得到高奇态向同一紧低偶窗的常数返回二择。正 Coulomb 分支的单个有界磁模式返回至多 $C/K$，其中 $K$ 为入射宏观能量下限。[全谱支撑](../work/local-transfer-cone.md) · [固定偶窗](../work/compact-energy-ward.md) · [单模式与单站正谱](../work/ward-compactness.md)
+* [ ] 估计一枚原自旋作用于指定低偶波包后、投向单磁化循环空间的正谱。其带对数权的中间能量若一致有界，可排除正 Coulomb 振幅；另一条原格判据是对实际折叠孔域中的一枚远源磁势证明局部空间能量上界。[磁谱的临界对数权](../work/ward-compactness.md) · [同孔磁势的临界正则性](../work/folded-vacuum-dirichlet.md)
 * [x] 在原转移矩阵上区分真空项、对角方差、四个互异时空点的连通结果和最低偶态的贡献。基线含亚临界与独立列对照。[小圆柱记录](../output/status.md)
 * [ ] 固定两组有类时间隔的光滑源、$I=[a,b]\subset(0,\infty)$ 和一个偶源 $Y_R$，取 $v_R=P_I(Y_R-\omega(Y_R))\Omega$。首个解析目标是在原临界态的无界尺度上证明 $|\langle v_R,K_R\Omega\rangle|\ge c\|v_R\|$ 且 $\|v_R\|>0$，所有自旋源保持原方差归一化。从奇中间态的两个次序入手，寻找只在一个次序中保留足够权重的能带或有符号和规则。[精确谱式](../work/commutator.md)
 * [x] 对固定可分离的光滑时空波包，已证明欧氏子列若为高斯，则实时间交换子方差趋零。中间插入用 Markov 路径的截尾矩控制，高能尾用随能带缩短的时间层估计。[紧能窗](../work/energy-transfer-bridge.md) · [无截断平滑脉冲](../work/smooth-pulse-transfer.md)
@@ -48,6 +50,7 @@
 
 ## 4. 光锥与类时 OPE
 
+* [x] 在所有严格平方可积的记录上识别两盘中间动量功率的双粒子质量谱。高斯反设下有限正质量使严格类时窗出现响应，纯质量零时响应位于光锥表面。[融合功率的迟滞谱](../work/fused-mass-continuum.md)
 * [x] 在轴线和发散的正则 Coulomb 分支，以一类时、一类空的两条磁腿读出近端融合缺口，并在两盘内部均作相对动量选择时得到光锥迟滞谱。[混合因果间隔](../work/nonconstant-coulomb-response.md) · [双盘光锥](../work/two-band-light-cone.md)
 * [ ] 检验高相对动量经过真正奇中间态后返回有限偶能带的费用，或从真实格点排除该支的 Coulomb 剩余振幅。[体功率的非零迹](../work/volume-band-power.md) · [旋转红外上界的接近速度](../work/rotation-infrared-slack.md)
 
@@ -57,6 +60,8 @@
 
 ## 5. Regge 极限
 
+* [x] 在相反的任意固定快度 $\eta\ge1$，以四个真实分离磁脉冲取得每个充分大尺度上 $e^{-C(1+\eta)R^3}$ 的 Wick 减除双交换子下界。对移向光锥的波包，固定实验室能窗的常数份额足以传给固定测试，单纯的快度增长上界不够。[相反快度磁包及能窗传递](../work/regge-boost-transfer.md)
+* [ ] 证明原四磁包的 Wick 减除吸收在某个固定实验室能窗内保有尺度无关的余量；可用两只正频率磁窗要求的双粒子态数与真实绕圈热迹比较。[原图正频率与接缝观测](../work/regge-dispersion.md)
 考虑两对波包之间的大相对快度。连续运动学的一种约定是在 Regge 第二张面上取 $z=s e^\xi,\ \bar z=s e^{-\xi}$，令 $s\downarrow0$、$\xi$ 固定。格点上用四个波包的位置、宽度、实时间次序定义族，用交比标记其宏观几何。比较两种有序乘积并扣除用同模型二点函数形成的 Wick 项。[Conformal Regge theory](https://arxiv.org/abs/1209.4355) · [Lorentzian inversion 与 Regge 有界性](https://arxiv.org/abs/1703.00278)
 
 * [ ] 从一个固定的大而有限的相对快度开始。先放大外盒和 $R$，把格距、光锥接触和有限体积复现分开，再让快度增加。若采用随 $R$ 增长的快度，须额外控制最窄波包仍包含的大量格点、最大空间跨度的外盒效应，以及信号向固定测试函数的传递。
