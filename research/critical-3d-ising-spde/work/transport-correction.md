@@ -71,6 +71,14 @@ Therefore the deterministic quartic term **and** the subtracted three times the 
 \]
 Indeed \(z_i+s\tanh p_i\) is the conditional mean of \(z_i+s\sigma_i\) given \(z\). Thus \(\|\mathbf1_{(0,\lambda]}(A)P_S B\|_2^2\le\lambda(1+4s^2)\|P_S B\|_2^2/(2+4s^2)\) by the inverse energy variational formula. The variance removed in (4) has at most an \(O(\lambda)\) fraction below frequency \(\lambda\), uniformly in the box.
 
+A correction of known size uses only the physical two-point function. Put \(F_i=(G_\Lambda a)_i\) and use \(d_i^0=-2s^2 F_i^2/\nu_s\) in (7) in place of \(d_i\). Denote the resulting field by \(h_S^0\). Equations (3) and (5) give
+\[
+ \|B\|^2-\|B-\delta h_S^0\|^2
+  =\nu_s^{-1}\sum_{i\in S}\big[4s^4 F_i^4+8s^2F_i^2\operatorname{Var}(g_i)\big],
+ \qquad \mathbb E|h_S^0|^2\le C_s\sum_{i\in S}F_i^4 .               \tag{7a}
+\]
+In particular the displacement energy on either cube is at most \(C_{\varphi,s}\chi_R^2/R^3\), while the guaranteed reduction in the variance is at least a constant times this scale. For every \(S\), \(\mathbb E g_i=\operatorname{Cov}(C,z_i)=sF_i+a_i/s\) implies \(\sum_iF_i^2\le s^{-2}\mathbb E|g|^2\). The upper bound \(F_i\le C_\varphi\sqrt{\chi_R/R^3}\) then gives \(\mathbb E|h_S^0|^2/\mathbb E|g|^2\le C_{\varphi,s}\chi_R/R^3\to0\), including the records where the removed term diverges. [Uniform single-site susceptibility bound](spatial-field-screen.md)
+
 On the exterior cube none of this subtraction changes \(\operatorname{Cov}(B_2,F(C))\) for any square-integrable \(F\). In particular the remaining signed order-two test is exactly
 \[
       -\operatorname{Cov}(B_2-\delta h_S,C^2)
