@@ -87,6 +87,47 @@ $$
 
 还可将每枚慢增长带分为 $\asymp\sqrt{w L}$ 段，其中 $L=1+\log T(\log\log T)^{1+\epsilon}$。某段有 $\log(\chi_{\rm end}/\chi_{\rm start})\le C\sqrt{L/w}\to0$，其二进壳数至少 $c\sqrt{w/L}\to\infty$。取该段的几何中点 $\rho$，则每个固定 $b>0$ 均有 $\chi_{\lfloor b\rho\rfloor}/\chi_\rho\to1$。正位移测度 $\chi_\rho^{-1}\sum_x G(x)\delta_{x/\rho}$ 遂趋点质量，给所述白噪声协方差。其体场的归一、尺度流和白噪声端点识别见[原场的尺度轨道](gaussian-scale-orbit.md#两种归一化的尺度变换)。
 
+## 保留真实磁腿换端，允许在无记录的尺度上检测
+
+仍用 $h=\chi_s/s^3,\ a=q(Bs)/h$，四端的积分以独立先验书写。保留磁腿后，(4) 有接近线性的加强，
+$$
+ \mathcal B(s)\le C(1+a^{-1})^4\,\mathcal D_s
+                         [1+\log_+(1/\mathcal D_s)]^8 .            \tag{7}
+$$
+这里 $\mathcal B(s)$ 指同一宽体窗的方差量级归一负四阶。对正方差体源，两种方差规范差固定因子。若 $\mathcal D_s=0$，右侧取连续延拓。在有限自由图的逐点真实换端式中，乘回新磁腿 $G(b,z)$，其与占据 Palm 分母中的同一腿精确相消。保留 $xy$，将 $be$ 的 $e$ 换为 $z\sim\pi$，得
+$$
+ E_z[-U_4(x,y,b,z)]
+ \le 2G(x,y)G(b,e)\,E_{be,0}[L V],\qquad
+ V=\sum_z\frac{\pi(z)\mathbf1_{\{z\in K\}}}{G(z,e)},\qquad
+ E_{be,0}L=p(x,y;b,e),\quad 0\le L\le1 .
+$$
+原始的未移动端 $e$ 离宽体窗有固定正距。在原全阶占据矩的 $m$ 段核链中，最后一条 $G(z_m,e)$ 又与 $V$ 的分母相消；其余 $m-1$ 个 $G(z_j,e)$ 与链的根分母 $G(b,e)$ 都至少为 $ah$。从最末端逆序积分，$m$ 份 $\pi$ 的每一步行和至多 $Ch$。故 $\|V\|_m\le C m^2/a$，每个整数 $m\ge2$ 有同一绝对常数。固定尺度取 $m$ 后再耗尽有限图。[单根全阶占据矩与常数的阶数，式 (4)](thermal-current-survival.md#一枚根附近的确定性电势) · [逐点单标换端，式 (13)](palm-arc-relay.md#以另一枚真实磁端的占据替换近根)
+
+令 $B_{\rm old},B_{\rm new}$ 为这一次换端前后的 $h^{-2}E[-U_4]$。各端的先验仍独立；两磁腿权 $G(x,y)G(b,e)/h^2$ 的总和至多常数，因为每一对中有宽体端时可用行和，没有宽体端时两原盘互相分离。先对 $LV$ 用 Hölder，后对此两磁腿权用 Jensen，便有
+$$
+             B_{\rm new}\le C m^2(1+a^{-1})B_{\rm old}^{1-1/m}.
+$$
+按原四端依次替换，$B_{\rm start}$ 与 $\mathcal D_s$ 只差构形常数。取 $m=\max(2,\lceil|\log \min(1,B_{\rm start})|\rceil)$，利用 $1-(1-1/m)^4\le4/m$ 得 (7)。一步中的 $b$ 可已在宽体窗内，此时 $G(b,z)$ 的短距增大已由精确消去处理。
+
+不给 $s$ 任何易感率壳或平方和纪录，还可从任一大整数 $R$ 的宽体四阶量 $b_R=\mathcal B(R)$ 得到下列同尺度及近尺度判据。宽体窗可固定为在一枚大立方内有正下界的紧支撑形状；换到方差归一的任何固定有界密度体源，只损失放大立方的常数。取 $\bar b=\min(1,b_R)$。只要 $R\bar b^{1/3}$ 大于一构形常数并且 $\bar b>0$，就有二进整数 $s$ 满足
+$$
+       cR\bar b^{1/3}\le s\le C R,\qquad
+                      \mathcal D_s\ge c\,\bar b^{C_1}.              \tag{8}
+$$
+常数 $c>0,C_1<\infty$ 固定，不依赖 $R,\bar b$ 或轴向幂。若 $b_R\ge b_0>0$，则还可在原来同一个 $R$ 上断言 $\mathcal D_R\ge c(b_0)>0$。
+
+为证，记四端在独立体先验下的最大范数直径为 $d$、$h_R=\chi_R/R^3$。在 $d<r$ 上，以 $(12)(34)$ 磁腿乘积给负四阶上盖，保留 $|x_1-x_3|<r$，积分 $x_2,x_4$ 各付 $Ch_R$。在 $d\ge r$ 上对六种长边求和，选含该边的 Wick 配对给上盖，此长边在 MMS 下至多 $q(\lfloor r\rfloor)$，另一个无条件磁腿至多 $Ch_R$。故
+$$
+ h_R^{-2}E[(-U_4)\mathbf1_{d<r}]\le C(r/R)^3,\qquad
+ h_R^{-2}E[(-U_4)\mathbf1_{d\ge r}]\le C q(\lfloor r\rfloor)/h_R .
+                                                               \tag{9}
+$$
+取 $r=c_0 R\bar b^{1/3}$、$c_0$ 足够小，使第一项最多 $b_R/2$。在从 $r$ 到 $CR$ 的至多 $C\log(e/\bar b)$ 个相邻二进直径壳中，有一壳 $s/2\le d<s$ 贡献至少 $c\bar b/\log(e/\bar b)$。由 (9) 后式及 $k_s/h_R\le C(R/s)^3$，得 $q(\lfloor s/2\rfloor)/k_s\ge c\bar b^2/\log(e/\bar b)$。原轴向二点为正转移谱的 Laplace 变换，故对数凸；从 $s/4,s/2$ 向 $Bs$ 用固定次数外推，并用 $q(\lfloor s/4\rfloor)\le C k_s$，得 $a_s=q(Bs)/k_s\ge c\bar b^{C_2}$。二进 $s$ 大时 $s/4$ 为整数。[轴向原转移的正谱表示，命题 5.3](https://arxiv.org/html/1912.07973v4#S5.SS3)
+
+对 $d<s$ 的四元组以 $x_1$ 为共同平移原点。给定三个位移，四个原先验相乘后对 $x_1$ 的和至多 $CR^{-9}$。尺度 $s$ 的宽体先验在三个位移至多 $s$ 时给相同和至少 $c s^{-9}$，可在其正区挑边长 $s$ 的原点盒。所有四点负累积量非负。因而在尺度 $R$ 的已选直径壳贡献至多 $C(s/R)^9(k_s/h_R)^2\mathcal B(s)\le C\mathcal B(s)$。结合这壳的下盖、$a_s$ 的下界及 (7)，并用 $x[1+\log_+(1/x)]^8\le C\sqrt{x}$ 于有界 $x$，得到 (8)。小整数的取整只影响固定常数。
+
+若 $b_R\ge b_0$，直接由 (9) 取一个固定比例 $r\asymp_{b_0}R$ 得 $q(r)\ge c_{b_0} h_R$。用 $q(\lfloor r/2\rfloor)\le C_{b_0} h_R$ 和对数凸，外推至 $BR$ 只需固定次数，得到 $q(BR)\ge c'_{b_0}h_R$。在尺度 $R$ 本身用 (7) 即得同尺度断言。因此在未预先择取纪录的实际临界尺度上，任一固定宽磁体源的非零 Binder 极限都能由这四枚预定磁盘读到。在一列任意尺度 $b_R\ge R^{-o(1)}$ 时，(8) 也给一列真四盘 $\mathcal D_s\ge s^{-o(1)}$。取反命题，四盘在大二进尺度的统一幂上盖会使宽体 Binder 在所有大整数尺度上也有某个严格负幂上盖；若 $R\bar b^{1/3}$ 有界，已直接有 $b_R=O(R^{-3})$。
+
 ## 正质量谱留下的慢增长区间
 
 下例仅检验上述二点输入的力度。取 $0<\gamma<1/2$、$1<b<(1-\gamma)/\gamma$，$t_1>2,\ t_{j+1}=t_j^b$。三维连续正质量自由协方差的叠加有径向核
