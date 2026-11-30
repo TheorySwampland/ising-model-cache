@@ -36,6 +36,8 @@
 
 ## 3. 三阶延迟响应
 
+* [x] 在全部下极限指数分支，用四枚原线性磁盘取得有符号的三重交换子下界；在同一份原模型自过去施加三个指数开启的场，允许开启率依尺度选择。[向前磁记录与真正的因果响应](../work/critical-causal-cubic.md)
+
 * [x] 用四个固定磁盘测 Wick 减除迟滞部，将无条件子列下界的指数降至 $(19-7\sqrt7)/2+\epsilon$，并取得整个正则变化分支的全尺度下界。采用同一个具有指数尾的时间核，可以在几乎每个严格类时中心固定读取位置。[同盒平均近根与两项费用](../work/averaged-root-retarded.md) · [固定读取中心](../work/fixed-retarded-time.md)
 * [x] 若 $R q(R)\to A_c>0$，四枚固定、空间分离的盘给出 Wick 减除迟滞积分 $\mathcal D_R\log R\to\infty$。完整连通 Wightman 振幅在每个固定严格类时窗也有对数幂下界。[磁盘与实时间谱公式](../work/logarithmic-retarded-contact.md)
 * [x] 已写出由二进累积排除正 Coulomb 振幅的证明，待独立复核。真实经典归一负四阶若不可和，其累积极限与格镜反射方程、原磁化的外场正性相冲突；正振幅则会使一段普通红磁腿支付不可和的下界。[原累积方程](../work/linearized-magnetic-equation.md) · [三维分类](../work/linearized-fourpoint-spectrum.md)

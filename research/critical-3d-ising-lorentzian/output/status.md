@@ -4,6 +4,8 @@
 
 ## 当前进展
 
+用单份原模型的四个固定线性磁盘，三枚自过去施场、一枚在零时刻读出，对全部下极限幂指数分支都得到有符号的三阶因果响应。任给 $\epsilon>0$，无界尺度上 $\sup_{R^{-199/200}\le\eta\le1}[-\mathcal X_R(\eta)]\ge c_\epsilon R^{-\gamma-\epsilon}$，$\gamma=(19-7\sqrt7)/2$；在 $p_*=1$ 分支下界为 $R^{-o(1)}$。这一端点使用尚待独立复核的伸缩红外上界，从原轴向二点中选出足以抑制低频共振的向前记录。施场历史长度可随 $R$ 增长。[四枚原线性磁化的三阶因果响应](../work/critical-causal-cubic.md)
+
 本单元已写出排除正 Coulomb 振幅的完整论证，尚待独立复核。对每个固定非负光滑体源，原磁化采用经典因子 $R^{-5/2}$ 时，其负四阶累积量在 $R=2^j$ 上可和。若和发散，用其累积量归一会产生一份非零的正四点测度；原转移谱迫使每对外腿的 Laplacian 仅在两腿重合处有源，而三维的次数、中心反射和原磁化外场不等式共同迫使该测度为零。正 Coulomb 振幅则会使一条真实单色路径给每个尺度至少 $c/(1+j)$ 的缺口，造成矛盾。由此得到的 $Rq(R)\to0$ 仍容许方差归一的 Newton 或多质量高斯切向。[原格径向路径](../work/first-order-binder-input.md) · [原四点的累加与反射磁场方程](../work/linearized-magnetic-equation.md) · [接触分布的分类](../work/linearized-fourpoint-spectrum.md)
 
 将每层四点按该层的二点幅度重新定标以后，其区间总和受原二点谱幅度的对数损失控制。用真正的近根换色与原转移的逐壳估计，现有推导进一步给出，对每个 $0<\zeta<1/3$，$G(x)\le C_\zeta |x|^{-1}\exp[-c_\zeta(\log |x|)^\zeta]$，且 $\chi_R\le C_\zeta R^2\exp[-c_\zeta(\log R)^\zeta]$。这两项尚待独立复核，仍允许轴向幂指数 $p_*=1$。正振幅反设下的固定四盘迟滞下界是导向这条排除路线的原观测。[逐倍增区间的四点费用](../work/running-magnetic-amplitude.md) · [伸缩对数上界与同一标点的矛盾](../work/stretched-infrared-bound.md) · [固定四盘原迟滞读数](../work/logarithmic-retarded-contact.md)
