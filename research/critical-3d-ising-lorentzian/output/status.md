@@ -1,6 +1,6 @@
 # 状态
 
-精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否存在非高斯子列，仍待证明。以四枚固定、空间分离的磁盘测量原模型的 Wick 减除迟滞交换子，任给 $\epsilon>0$，已有无界尺度使正时间加权读数 $\mathcal D_R\ge c_\epsilon R^{-4/15-\epsilon}$。若轴向二点为 $R^{-p}L(R)$，其中 $1<p<3/2$ 且 $L$ 慢变，则所有大尺度的下界指数改为 $p(p-1)/2+o(1)$。两项均可用固定分辨率的正时间探针转到类时读取中心。严格排序、紧支撑的四脉冲则在全部充分大整数尺度上另有 $e^{-CR^3}$ 的三重交换子信号。[无条件的四盘子列](../work/retarded-subsequence-exponent.md) · [非经典幂律的全尺度读数](../work/anomalous-retarded-contact.md) · [固定类时中心](../work/fixed-retarded-time.md) · [紧支撑的排序脉冲](../work/three-arm-cubic-response.md)
+精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否存在非高斯子列，仍待证明。以四枚固定、空间分离的磁盘测量原模型的 Wick 减除迟滞交换子，任给 $\epsilon>0$，已有无界尺度使正时间加权读数 $\mathcal D_R\ge c_\epsilon R^{-\gamma-\epsilon}$，其中 $\gamma=(19-7\sqrt7)/2<1/4$。若轴向二点为 $R^{-p}L(R)$，$1<p<3/2$ 且 $L$ 慢变，所有大尺度上的指数为 $p(p-1)/2+o(1)$；若为 $L(R)/R$ 且 $L(R)\to0$ 慢变，所有大尺度上有 $\mathcal D_R\ge c_\epsilon L(R)^{1/2+\epsilon}$。相同时间分辨率允许固定一个严格类时读取中心。严格排序、紧支撑的四脉冲在全部充分大整数尺度上另有 $e^{-CR^3}$ 的三重交换子信号。[同盒近根与无条件子列](../work/averaged-root-retarded.md) · [非经典幂律的全尺度读数](../work/anomalous-retarded-contact.md) · [固定类时中心](../work/fixed-retarded-time.md) · [紧支撑的排序脉冲](../work/three-arm-cubic-response.md)
 
 ## 当前进展
 
@@ -19,6 +19,8 @@
 在严格 SQ 尺度的高斯反设下，两枚固定空间盘内的中间动量功率产生真正的洛伦兹迟滞响应。有正质量成分时，正常数响应可位于严格类时窗；纯 Coulomb 核时，响应集中在光锥面。正 Coulomb 分支还要求一份真实折叠真空打孔后，远源磁势在每个 $H^{1/2+\epsilon}$ 上具有发散的平均空间能量。排除这项发散就能排除该分支。[光锥与双粒子谱](../work/fused-mass-continuum.md) · [穿孔磁势判据](../work/folded-vacuum-dirichlet.md)
 
 ## 本批推导
+
+两份近端先验可取在同一个内部小盒。盒中真实磁腿的势给出局部易感率，四访问矩控制从原源分量标点时的偏置。同一行和进入单色原路径的电荷自能后，两项费用可以在一个实际格距平衡。由此得到上面的四盘子列指数，以及慢变 Coulomb 振幅的全尺度读数。[真实小盒上的均值、四次矩与原迟滞读数](../work/averaged-root-retarded.md)
 
 若 $rq(r)\to0$，一条原单色单源 IIC 骨架与独立有源 IIC 加真空的根簇几乎必有无穷多个共同格点。若两侧都只取独立单色骨架，在任意固定盒以外，两条骨架之间的 $G^2$ 总和仍几乎必然发散。现已得到原格轨迹的无限尺度必要条件，尚缺在给定宏观环内的命中率。[原磁骨架的容量递推与两条无穷尾部](../work/magnetic-capacity-recursion.md)
 
