@@ -1,5 +1,7 @@
 # 探索清单
 
+本单元负责原转移、洛伦兹关联及其等价原格观测。只有具体推导可能重合时才查同题 [SPDE 单元的状态](../../critical-3d-ising-spde/output/status.md)，已取得的结果在使用处直接引用。
+
 先攻固定宏观构形上的跃迁振幅。以下顺序是研究判断，每条都给出值得继续的信号或应当改向的原因。极限次序和原场归一化见[题面](problem.md)。
 
 优先估计两条原磁腿接通的临界概率。同时在稀疏置正或普通 FK 簇翻转远磁化符号的试验中寻找固定余量，任一成功都能给固定原磁化四点以常数下界。[当前进展](../output/status.md#当前进展) · [跨孔通量](../work/magnetic-tube-parity.md) · [稀疏置正](../work/sparse-disk-saturation.md) · [外部符号位](../work/shell-cluster-threshold.md)
