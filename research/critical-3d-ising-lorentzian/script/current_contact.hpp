@@ -24,8 +24,7 @@ class Contacts {
 public:
     std::vector<int> red_sites, blue_sites;
     explicit Contacts(const Lattice& grid) : g(grid), visited(grid.point.size()) {}
-    std::pair<int,bool> count(const Current& red, const Current& blue, double even_open, RNG& rng,
-                              bool keep_sites) {
+    int native_count(const Current& red,const Current& blue,bool keep_sites) {
         std::fill(visited.begin(),visited.end(),0);
         explore(red.a,1,[&](int e){return red.odd[e];});
         if (keep_sites) red_sites = queue;
@@ -34,6 +33,11 @@ public:
         if (!(visited[red.b]&1) || !(visited[blue.b]&2)) throw std::logic_error("broken source path");
         int common = 0;
         for (int v : queue) if (visited[v]&1) ++common;
+        return common;
+    }
+    std::pair<int,bool> count(const Current& red, const Current& blue, double even_open, RNG& rng,
+                              bool keep_sites) {
+        int common=native_count(red,blue,keep_sites);
         if (common) return {common,true};
         // Every edge joining a reached vertex to a new vertex is tried at most once.
         explore(red.a,4,[&](int e){return red.odd[e] || blue.odd[e] || rng.unit() < even_open;});
