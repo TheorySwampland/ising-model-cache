@@ -4,7 +4,7 @@
 $$
  p\ \le\ P(S_1\cap T_2\ne\varnothing)\ \le\ 2p-p^2 . \tag{1}
 $$
-这包含单色源分量通过自身正偶重键吸附的所有顶点。磁化端点可先固定，也可按原二点权各自独立选取。已有相应的奇边上界及有序骨架下界。[奇边比较，式 (10)–(12)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md) · [有序骨架](first-backbone-meeting.md)
+这包含单色源分量通过自身正偶重键吸附的所有顶点。磁化端点可先固定，也可按原二点权各自独立选取。第一侧是 Aizenman–Duminil-Copin 的原比较。第二侧把原仓的奇边估计扩至单色全部正边。另有有序骨架下界。[原比较 (A.4)](https://arxiv.org/html/1912.07973v4#A1.SS1) · [奇边比较，式 (10)–(12)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md) · [有序骨架](first-backbone-meeting.md)
 
 ## 给定完整单色源分量
 
