@@ -13,6 +13,7 @@ from augmentation_gap_summary import jackknife
 
 def report(paths):
     groups = defaultdict(dict)
+    reductions = defaultdict(dict)
     for path in paths:
         d = np.atleast_1d(np.genfromtxt(path,names=True))
         data = ("R","half","beta","burn","draws","seed")
@@ -33,6 +34,14 @@ def report(paths):
         groups[key][seed] = [len(d),d["physical"].sum(),d["all"].sum(),q.sum(),d["forced"].sum(),
             has_bridge.sum(),np.count_nonzero(d["balanced"]),four.sum(),q[four].sum(),q[has_bridge].sum(),
             d["rank"][four].sum(),d["sites"][four].sum()]
+        if "lower" in d.dtype.names:
+            if (np.any(d["lower"]<0) or np.any(d["lower"]>d["upper"]+1e-10)
+                    or np.any(d["upper"]>four+1e-10) or np.any(d["resolved"]>four+1e-10)
+                    or np.any(d["merged"]>four+1e-10)
+                    or np.any(d["upper"]-d["lower"]>four-d["resolved"]+1e-10)):
+                raise ValueError(f"inconsistent four-port reduction in {path}")
+            reductions[key][seed] = [len(d),four.sum(),q[four].sum(),*(d[k].sum() for k in
+                ("lower","upper","resolved","merged","reduced_rank","reduced_vertices"))]
     print("R half beta burn draws chains pairs physical FK_all transmission forced has_balanced_bridge "
           "has_balanced_block has_four_port four_port_contribution bridge_contribution "
           "four_port_conditional_rank four_port_conditional_sites")
@@ -43,6 +52,16 @@ def report(paths):
             local = row[10:12]/row[7] if row[7] else [np.nan]*2
             return [*(row[1:10]/n),*local]
         print(*key,len(rows),sum(r[0] for r in rows),*jackknife(rows,stats))
+    if reductions:
+        print("R half beta burn draws chains pairs four_contribution lower upper "
+              "resolved_given_four merged_given_four active_rank_given_four active_sites_given_four")
+    for key,group in sorted(reductions.items()):
+        rows = list(group.values())
+        def reduced_stats(row):
+            n,num_four = row[:2]
+            conditional = row[5:]/num_four if num_four else [np.nan]*4
+            return [*(row[2:5]/n),*conditional]
+        print(*key,len(rows),sum(r[0] for r in rows),*jackknife(rows,reduced_stats))
 
 
 if __name__=="__main__":
