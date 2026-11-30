@@ -44,5 +44,6 @@ public:
         return *std::min_element(marks.begin(),marks.end())>=0;
     }
     Point location(int v) const {return g.point[sites[v]];}
+    int lattice_site(int v) const {return sites[v];}
     int size() const {return static_cast<int>(sites.size());}
 };
