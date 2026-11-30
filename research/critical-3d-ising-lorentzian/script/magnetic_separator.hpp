@@ -61,6 +61,7 @@ public:
         for (int v:original.sites) mandatory[v]=1;
     }
     const std::vector<int>& required_sites() const {return original.sites;}
+    std::vector<int> required_without(int z) const {return separate(z,false).sites;}
     SiteAccess access(int z,const std::vector<unsigned char>& odd) const {
         SiteAccess result;
         if (mandatory[z]) {result.bridge_bound=result.bound=1;result.mandatory=result.paid=true;return result;}
