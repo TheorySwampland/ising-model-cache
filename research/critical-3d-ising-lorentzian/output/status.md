@@ -12,6 +12,8 @@
 
 ## 本批推导
 
+正场有源骨架每次首访新点时都能以至少 $p=\tanh(h)/[m(1+m\tanh h)]$ 的条件概率立即终止，故真正单自旋谱边 $\Delta_\sigma\ge-\log(1-p)$，且临界小场 $\Delta_\sigma/h\to\infty$。高振幅尺度的零场低能份额另给容许正场谱边下沉的四点判据。[原正场骨架、质量边及低频权](../work/field-magnetic-low-frequency.md)
+
 在 $p_*>1$ 的记录中，宏观直径的原三电流修补若只用至多 $c\log R/\log\log R$ 条键，其成功概率趋零。正 Coulomb 分支中，固定有限张随尺度移动的分团剖面也只贡献趋零的概率。[修补阶数与团距剖面](../work/multiscale-cut-cluster.md)
 
 固定层距的磁化时间差按横向面积平方根归一后，在给定每对镜像自旋的无序读数和折叠 FK 边时仍趋空间白噪声。所有 $N\to\infty,\ N=o(R)$ 的介观时间增量经 $\sqrt N$ 归一，对固定空间测试给强度 $\pi A_c$ 的布朗过程且与宏观体磁化独立；$A_c=0$ 时该介观过程退化。[真实时间层差的条件极限](../work/reflected-layer-increment.md)
