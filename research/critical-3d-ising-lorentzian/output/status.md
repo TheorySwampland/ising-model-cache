@@ -12,6 +12,8 @@
 
 ## 本批推导
 
+在两枚固定分离磁盘中，仅将第二盘内 $n$ 枚独立抽取的格点置正。典型钉点表在第一盘产生的归一化均值至少为常数乘 $\min(n\sqrt h,\max(1,\sqrt{1+\log B_{R^{1/25}}}/(R^{3/2}h)))$。若 $n\sqrt h\to\infty$ 时这种响应仍以正概率有界，便可提取四枚支撑彼此分离的固定磁探针及正常数缺口。原 SQ 记录还满足 $\chi_R(m^+_{cR})^2\ge c(1+\log B_{R^{1/25}})$。[有限样本的真实置正与四点判据](../work/sparse-disk-saturation.md)
+
 用 Qiu 的旋转配分式和原自旋中间动量功率，可约束临界二点对其红外上界的贴近速度。若 $D(k)=\gamma/\lambda(k)-\widehat G(k)$ 是该非负差，则每个 $\delta>0$ 都有 $s^{-1-\delta}\int_{|k|\le s}D(k)\,d^3k\to\infty$。这仍容许首项振幅相等并有慢修正，也容许较低的正 Coulomb 振幅。[小动量球内的误差及推导](../work/rotation-infrared-slack.md)
 
 只读外磁化正负一位也够提出原格检验。若磁化标度为高斯，壳预测的非线性剩余与外磁化正号的配对必须趋于 $d/(\sqrt{2\pi}\,s)$；普通 FK 键图若少付固定 $\varepsilon$ 的翻号簇质量，就给固定原磁化的四阶缺口以 $c\varepsilon^5$ 下界。[正号门与竞争簇，式 (7)–(8)](../work/shell-cluster-threshold.md)
