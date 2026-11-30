@@ -1,0 +1,5 @@
+test,planned_n,upper_double_hits,upper95_pointwise,upper975_pointwise,129_times_upper95,threshold_binomial_p,passes_single_95,fixed_field_distance_rate
+uniform_critical_bracket,640,90,0.165242991419,0.169996531052,21.3163458931,1,0,
+guarded_nominal,640,77,0.143560297869,0.148064074901,18.5192784251,1,0,
+union_all_mesh_cells,640,96,0.175195269661,0.180053615534,22.6001897863,1,0,
+coarse_last_age_bound,640,640,1,1,129,1,0,
