@@ -7,7 +7,7 @@
 
 struct Block {
     std::vector<std::pair<int,int>> edge;
-    std::vector<int> vertex,port,count;
+    std::vector<int> vertex,port,count,edge_index;
 };
 
 inline std::vector<Block> vertex_blocks(int n,const std::vector<std::pair<int,int>>& edges,int root) {
@@ -41,7 +41,7 @@ inline std::vector<Block> vertex_blocks(int n,const std::vector<std::pair<int,in
         int e;
         do {
             e=history.back(); history.pop_back();
-            auto f=edges[e]; b.edge.push_back(f);
+            auto f=edges[e]; b.edge.push_back(f);b.edge_index.push_back(e);
             for (int u:{f.first,f.second}) if (listed[u]!=id) {listed[u]=id; b.vertex.push_back(u);}
         } while (e!=parent[v]);
     }

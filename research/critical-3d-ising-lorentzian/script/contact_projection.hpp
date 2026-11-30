@@ -7,6 +7,7 @@ struct ContactProjection {
     int sites,a,b,vertices=0;
     EdgeList edges;
     std::vector<int> original;
+    std::vector<std::vector<int>> source_forms;
     std::vector<unsigned char> solid;
     std::vector<int> order,parent_edge,chords;
 
@@ -64,11 +65,24 @@ struct ContactProjection {
         std::vector<unsigned char> known(total);
         for (int v=0;v<n;++v) if (groups.p[v]==-1) known[group[v]]=1;
         EdgeList raw;std::vector<int> source;
-        std::vector<std::vector<int>> adj(total);
         for (int e=0;e<static_cast<int>(topology.size());++e) {
             auto [u,v]=topology[e];int x=group[u],y=group[v];if (x==y) continue;
-            int i=static_cast<int>(raw.size());raw.emplace_back(x,y);source.push_back(e);
-            adj[x].push_back(i);adj[y].push_back(i);
+            raw.emplace_back(x,y);source.push_back(e);
+        }
+        finish(raw,source,known,anchors,group[first],group[last]);
+    }
+    ContactProjection(const EdgeList& raw,std::vector<std::vector<int>>& forms,const std::vector<unsigned char>& known,
+                      int shared,int anchors,int first,int last):sites(shared) {
+        std::vector<int> source(raw.size());std::iota(source.begin(),source.end(),0);
+        finish(raw,source,known,anchors,first,last);
+        for (int e:original) source_forms.push_back(std::move(forms[e]));
+    }
+private:
+    void finish(const EdgeList& raw,const std::vector<int>& source,const std::vector<unsigned char>& known,
+                int anchors,int first,int last) {
+        int total=static_cast<int>(known.size());std::vector<std::vector<int>> adj(total);
+        for (int i=0;i<static_cast<int>(raw.size());++i) {
+            auto [x,y]=raw[i];adj[x].push_back(i);adj[y].push_back(i);
         }
         std::vector<int> degree(total),leaves;
         std::vector<unsigned char> used(raw.size());
@@ -86,7 +100,7 @@ struct ContactProjection {
         for (int v=0;v<total;++v) if (v<anchors || degree[v]>=3) {
             reduced[v]=vertices++;solid.push_back(known[v]);
         }
-        a=reduced[group[first]];b=reduced[group[last]];
+        a=reduced[first];b=reduced[last];
         for (int v=0;v<total;++v) if (reduced[v]>=0) for (int start:adj[v]) if (!used[start]) {
             int u=v,e=start;
             do {
@@ -112,9 +126,13 @@ struct ContactProjection {
         }
         if (static_cast<int>(order.size())!=vertices) throw std::logic_error("disconnected reduced magnetic graph");
     }
+public:
     std::vector<unsigned char> project(const std::vector<unsigned char>& full) const {
         std::vector<unsigned char> bits;bits.reserve(original.size());
-        for (int e:original) bits.push_back(full[e]);
+        if (source_forms.empty()) {for (int e:original) bits.push_back(full[e]);}
+        else for (const auto& form:source_forms) {
+            unsigned char value=0;for (int e:form) value^=full[e];bits.push_back(value);
+        }
         return bits;
     }
     template<class Bit> std::vector<unsigned char> draw(Bit bit) const {

@@ -1,4 +1,4 @@
-#include "interface_parity.hpp"
+#include "interface_site_access.hpp"
 #include <set>
 
 using namespace magnetic_labels;
@@ -57,18 +57,21 @@ static int test_graph(int n,const EdgeList& edges) {
     for (int selected=0;selected<(1<<n);++selected) {
         int width=0;std::vector<int> index(n,-1);
         for (int v=0;v<n;++v) if (selected>>v&1) index[v]=width++;
-        for (int collar:{-1,0,1,n}) {
-            ContactProjection q(edges,index,width,0,1,collar);
+        for (int collar:{-1,0,1,n}) for (bool blocks:{false,true}) {
+            auto q=blocks ? block_projection(edges,index,width,0,1,collar) : ContactProjection(edges,index,width,0,1,collar);
+            bool some_paid=false;
             std::vector<int> counts(1<<q.edges.size());
             for (int mask:parities) {
                 auto projected=q.project(bits_of(mask,m));int id=as_int(projected);++counts[id];
                 auto c=possible_labels(q,projected);auto valid=words(c);
                 auto direct=components(n,edges,mask);int truth=0;
                 for (int v=0;v<n;++v) if (index[v]>=0 && direct.root(v)==direct.root(0)) truth|=1<<index[v];
-                if (!valid.count(truth) || (collar==n && valid.size()!=1)) throw std::logic_error("lost physical source labels");
+                if (!valid.count(truth & as_int(c.active)) || (collar==n && (valid.size()!=1 || !valid.count(truth)))) throw std::logic_error("lost physical source labels");
+                if (width==1 && !valid.count(0)) some_paid=true;
                 if (counts[id]==1 && valid!=edge_labels(q,id)) throw std::logic_error("incorrect unresolved port labels");
                 ++checks;
             }
+            if (width==1 && mixed_arms(q)!=some_paid) throw std::logic_error("invalid mixed-cut characterization");
             std::set<int> regenerated;
             for (int mask=0;mask<(1<<q.chords.size());++mask) {
                 int j=0;auto projected=q.draw([&](){return (mask>>j++)&1;});regenerated.insert(as_int(projected));
