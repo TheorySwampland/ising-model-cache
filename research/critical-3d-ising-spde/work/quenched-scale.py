@@ -30,6 +30,8 @@ NORMAL_SEED, SPIN_SEED = 7842611300000, 9842611300000
 RHO = 2 * math.exp(-1.5)
 WITNESS_NORM = math.sqrt((1-math.exp(-8))/2 - RHO*(math.exp(-.5)-math.exp(-4.5))
                          + RHO**2*(1-math.exp(-2))/2)
+WITNESS_HERMITE = [(n,(2**n-2)**2/math.factorial(n)) for n in range(3,102,2)]
+KERNEL_NORM2 = sum(c/n for n,c in WITNESS_HERMITE)/sum(c for n,c in WITNESS_HERMITE)
 LEGENDRE = ((.0950125098376374,.1894506104550685),(.2816035507792589,.1826034150449236),
             (.4580167776572274,.1691565193950025),(.6178762444026438,.1495959888165767),
             (.7554044083550030,.1246289712555339),(.8656312023878318,.0951585116824928),
@@ -138,14 +140,14 @@ def run_field(binary, R, H, field, payload, sites, burn, blocks, draws):
     return field_summary(sample(binary,R,H,sample_seed,payload,g,burn,blocks,draws), blocks, draws)
 
 
-def run(raw, jobs, fields, burn, blocks, draws):
+def run(raw, jobs, fields, burn, blocks, draws, *, calibrations=None):
     if not 1 <= jobs <= 4 or fields % GROUP or fields < GROUP or blocks < 4 or blocks%4 or draws < 1:
         raise ValueError("need 1–4 workers, full field groups, and a multiple of four sweep blocks")
     rows = []
     with tempfile.TemporaryDirectory(prefix="ising-quenched-") as tmp, ThreadPoolExecutor(jobs) as pool:
         binary = compile_probe(tmp)
-        for R,H in GEOMETRIES:
-            data = SCREEN["calibration"](R,H)
+        for R,H in (GEOMETRIES if calibrations is None else calibrations):
+            data = SCREEN["calibration"](R,H) if calibrations is None else calibrations[R,H]
             payload, sites = SCREEN["table"](data), sum(n for n,b in data[2].values())
             for start in range(0, fields, GROUP):
                 futures = [pool.submit(run_field,binary,R,H,i,payload,sites,burn,blocks,draws)
@@ -173,17 +175,20 @@ def derived(rows):
     delta = fmean(seq("joint"))
     delta2 = independent_square("joint")
     spread2 = fmean(seq("variance_mse"))-delta2
-    result = dict(field_sd=math.sqrt(max(0,spread2)), all_linear_lower=independent_square("witness_joint"),
-                  all_linear_upper=fmean(seq("residual"))-delta2)
+    nonlinear = independent_square("witness_joint")
+    explained = nonlinear / KERNEL_NORM2
+    result = dict(field_sd=math.sqrt(max(0,spread2)), all_linear_lower=nonlinear,
+                  all_linear_upper=fmean(seq("residual"))-delta2, projected_var_lower=explained,
+                  projected_share_lower=explained/spread2 if spread2>0 else math.nan)
     for eps in (.025,.05):
         above = max(0.,delta-eps)**2
         result[f"cantelli_{eps}"] = above/(max(0,spread2)+above) if above else 0.
     return result
 
 
-def report(raw):
+def report(raw, *, geometries=GEOMETRIES):
     records = SCREEN["BILAYER"]["read_csv"](raw)
-    for R,H in GEOMETRIES:
+    for R,H in geometries:
         groups = defaultdict(list)
         for r in records:
             if (int(r["R"]),int(r["H"])) == (R,H):
@@ -195,7 +200,8 @@ def report(raw):
         def avg(k, v=0):
             return fmean(float(r[k]) for r in groups[v])
         def cal(k):
-            return SCREEN["BILAYER"]["jack"]([avg(k,v) for v in sorted(groups) if v])
+            values = [avg(k,v) for v in sorted(groups) if v]
+            return SCREEN["BILAYER"]["jack"](values) if values else math.nan
         print(f"R={R} H={H}, fields={n}; columns: mean, disorder_se, thermal_se, calibration_se, total_se")
         for k in MAIN:
             mu = avg(k)
@@ -205,10 +211,10 @@ def report(raw):
             print(f"{k:16s} {mu: .7f} {gd:.7f} {mc:.7f} {calibration:.7f} "
                   f"{math.sqrt(field_var/n+calibration**2):.7f}")
         for k in ("variance_mse","ordered_m","ordered_q","late_var","late_residual"):
-            disorder_mc = stdev(float(row[k]) for row in base)/math.sqrt(len(base))
+            disorder_mc = stdev(float(row[k]) for row in base)/math.sqrt(len(base)) if len(base)>1 else math.nan
             sc = cal(k) if k=="variance_mse" else 0.
             print(f"{k:16s} {avg(k): .7f} production_se={disorder_mc:.7f} calibration_se={sc:.7f}")
-        if len(base)>2:
+        if len(base)>2 and len(groups)>1:
             point = derived(base)
             leave_group = [derived(base[:i]+base[i+1:]) for i in range(len(base))]
             leave_cal = [derived(seq) for v,seq in groups.items() if v]
