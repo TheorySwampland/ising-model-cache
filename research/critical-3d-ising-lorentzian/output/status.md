@@ -1,12 +1,16 @@
 # 状态
 
-精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否存在非高斯子列，仍待证明。以四枚固定、空间分离的磁盘测量原模型的 Wick 减除迟滞交换子，任给 $\epsilon>0$，已有无界尺度使正时间加权读数 $\mathcal D_R\ge c_\epsilon R^{-\gamma-\epsilon}$，其中 $\gamma=(19-7\sqrt7)/2<1/4$。若轴向二点为 $R^{-p}L(R)$，$1<p<3/2$ 且 $L$ 慢变，所有大尺度上的指数为 $p(p-1)/2+o(1)$；若为 $L(R)/R$ 且 $L(R)\to0$ 慢变，所有大尺度上有 $\mathcal D_R\ge c_\epsilon L(R)^{1/2+\epsilon}$。相同时间分辨率允许固定一个严格类时读取中心。严格排序、紧支撑的四脉冲在全部充分大整数尺度上另有 $e^{-CR^3}$ 的三重交换子信号。[同盒近根与无条件子列](../work/averaged-root-retarded.md) · [非经典幂律的全尺度读数](../work/anomalous-retarded-contact.md) · [固定类时中心](../work/fixed-retarded-time.md) · [紧支撑的排序脉冲](../work/three-arm-cubic-response.md)
+精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否有非高斯标度子列，仍待证明。四枚固定、空间分离的线性磁盘已有无条件的迟滞积分下界：对任意 $\varepsilon>0$，无界尺度上 $\mathcal D_R\ge c_\varepsilon R^{-120/649-\varepsilon}$。目标是将同一组固定宏观测量的下界提高到与尺度无关的正常数。[真实奇边分量的局部质量与四盘下界](../work/local-mass-backbone-charge.md) · [原四点与迟滞谱的等式](../work/separated-retarded-bound.md)
 
 ## 当前进展
 
-在 $1<p<3/2$ 的纯 Riesz 二点切向上，已有一个尺度无关的**原迟滞信号**。远侧是一枚预先固定、在指定空间开窗和严格正实时间取值的普通线性磁化；零时刻在另一磁盘对原自旋符号作一项有界读数。每个尺度把这张原表冻结，在同二点格高斯场上用完全相同的符号、查表和波包，参照读数趋于零。原表仍依赖随格距增长的微观自旋数；尚未把这一端换成固定宏观磁化泛函。[同一磁盘查表在原模型及对照中的两种响应](../work/local-magnetic-shear.md#一枚固定的远侧线性磁源) · [对增长范围磁单项的限制](../work/growing-odd-magnetic-source.md)
+轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，每个足够大的 $N$ 都能在 $[N^\kappa,N]$ 附近的二幂尺度找到 $\mathcal D_R\ge e^{-C_\kappa\sqrt{\log N}}$，其中 $0<\kappa<(3-2p)/(2-p)$。关键是沿同一份真实余图把磁腿向外移，所有续腿的概率系数之和始终为一。只假设对数幂指数存在也能排除全尺度的任意固定负幂上界。若二点幂指数振荡，此类上界要求易感率在反复出现的比例幂区间内只增长有界倍数。[逐孔传递](../work/fused-hole-propagation.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
 
-用单份原模型的四个固定线性磁盘，三枚自过去施场、一枚在零时刻读出，对全部下极限幂指数分支都得到有符号的三阶因果响应。任给 $\epsilon>0$，无界尺度上 $\sup_{R^{-199/200}\le\eta\le1}[-\mathcal X_R(\eta)]\ge c_\epsilon R^{-\gamma-\epsilon}$，$\gamma=(19-7\sqrt7)/2$；在 $p_*=1$ 分支下界为 $R^{-o(1)}$。这一端点使用尚待独立复核的伸缩红外上界，从原轴向二点中选出足以抑制低频共振的向前记录。施场历史长度可随 $R$ 增长。[四枚原线性磁化的三阶因果响应](../work/critical-causal-cubic.md)
+四条预定、横向互异的世界线提供固定测量。三处自过去按相同指数率施场，在指定的第四处取三阶因果导数。若二点满足严格记录界的磁化标度子列非高斯，除一组离散例外外，每个固定正开启率的响应都趋于非零；高斯时任意固定正率都给零。对正则 $1<p<3/2$，原模型沿一列低开启率另有 $\log[-F_r(\lambda_r)]/\log(1/\lambda_r)\to3-2p$，可使 $\lambda_r=r^{-o(1)}\to0$。后者使用随尺度增大的施场时长。在 $p_*=1$ 分支，选真实四点记录也能以亚幂增长的时长取得发散响应。[固定纯率判据](../work/pure-point-switch.md) · [临界低频幂](../work/infrared-point-susceptibility.md) · [最慢幂分支](../work/binder-causal-record.md)
+
+在严格平方可积的高斯切向反设下，真实双真空分量的占据给出强度一的 Poisson 圈集；带源图中的分量按 Wick 配对分解为独立 Green 桥及独立的中性圈。原有序单色骨架承载其增广磁桥的极限占据。两枚独立桥的真实同格点相交已有局部时极限；从这些交点提取两份原有源电流以常数概率接通的事件，是当前的几何障碍。[原格真空圈](../work/vacuum-loop-occupation.md) · [全部磁端的配对与占据](../work/source-strand-occupation.md) · [同格点交数和附加真空的桥接](../work/poisson-loop-contact.md)
+
+在 $1<p<3/2$ 的纯 Riesz 二点切向上，已有一个尺度无关的**原迟滞信号**。远侧是一枚预先固定、在指定空间开窗和严格正实时间取值的普通线性磁化；零时刻在另一磁盘对原自旋符号作一项有界读数。每个尺度把这张原表冻结，在同二点格高斯场上用完全相同的符号、查表和波包，参照读数趋于零。原表仍依赖随格距增长的微观自旋数；尚未把这一端换成固定宏观磁化泛函。[同一磁盘查表在原模型及对照中的两种响应](../work/local-magnetic-shear.md#一枚固定的远侧线性磁源) · [对增长范围磁单项的限制](../work/growing-odd-magnetic-source.md)
 
 本单元已写出排除正 Coulomb 振幅的完整论证，尚待独立复核。对每个固定非负光滑体源，原磁化采用经典因子 $R^{-5/2}$ 时，其负四阶累积量在 $R=2^j$ 上可和。若和发散，用其累积量归一会产生一份非零的正四点测度；原转移谱迫使每对外腿的 Laplacian 仅在两腿重合处有源，而三维的次数、中心反射和原磁化外场不等式共同迫使该测度为零。正 Coulomb 振幅则会使一条真实单色路径给每个尺度至少 $c/(1+j)$ 的缺口，造成矛盾。由此得到的 $Rq(R)\to0$ 仍容许方差归一的 Newton 或多质量高斯切向。[原格径向路径](../work/first-order-binder-input.md) · [原四点的累加与反射磁场方程](../work/linearized-magnetic-equation.md) · [接触分布的分类](../work/linearized-fourpoint-spectrum.md)
 

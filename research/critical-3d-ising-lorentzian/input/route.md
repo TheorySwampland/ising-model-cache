@@ -4,7 +4,7 @@
 
 先攻固定宏观构形上的跃迁振幅。以下顺序是研究判断，每条都给出值得继续的信号或应当改向的原因。极限次序和原场归一化见[题面](problem.md)。
 
-当前优先攻零 Coulomb 振幅。对 $1<p<3/2$ 的 Riesz 候选，先追查固定远侧线性磁源已检出的常数迟滞信号能否由宏观磁盘读取，同时检验高斯候选对自由圆柱热迹和接线面片的要求。对 $G(R)=L(R)/R$ 的慢变候选，追查必经桥密集出现时同一份远端电流如何绕过这些桥，并保持原四源的概率。两支都用固定磁化的 Wick 缺口作最终判据。[有限磁盘的真实迟滞读数](../work/local-magnetic-shear.md) · [真实热迹与局部接线事件](../work/finite-magnetic-entropy.md) · [出现次数加权的桥与旁路](../work/bridge-vacuum-capacity.md) · [当前进展](../output/status.md#当前进展)
+优先检验四条固定世界线上的纯指数三阶响应，目标是在固定正开启率保住常数。并行从同一真实余图的壳传播入手，追查易感率平台内的两条有源磁腿，以及将分别增广的相交转成原色相遇所需的真空分量。对正则 $1<p<3/2$，用已知的低频幂和条件 Poisson 圈占据定位损失发生的尺度。对 $q(R)=\ell(R)/R$ 的慢变候选，跟踪固定历史读数和真实路径，检验是否可排除方差归一的 Newton 切向。[纯率判据](../work/pure-point-switch.md) · [低频响应](../work/infrared-point-susceptibility.md) · [同孔传递](../work/fused-hole-propagation.md) · [易感率平台](../work/susceptibility-marked-shell.md) · [真实圈的相遇](../work/poisson-loop-contact.md) · [当前进展](../output/status.md#当前进展)
 
 ## 1. 固定类时波包与偶态跃迁
 
