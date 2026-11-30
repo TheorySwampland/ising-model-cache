@@ -2,11 +2,12 @@
 #define main annular_reference_main
 #include "annular-probe.cpp"
 #undef main
+#include <ctime>
 
 namespace interval {
 constexpr int radius=4, trials=3072, phase=49;
+constexpr int next_radius=6, next_trials=1536;
 constexpr double lower_beta=0.21642, upper_beta=0.22940, fixed_beta=0.221654626;
-constexpr double horizon=8.0*radius*radius, variance=8.0/(radius*radius);
 constexpr double guard=0x1p-43;
 constexpr std::uint32_t all_up=0x01010101U, mobile_start=0x01010000U;
 
@@ -110,10 +111,42 @@ Readout read(const Graph& g,const Envelope& pos,const Envelope& neg,Rng& edge) {
     return output;
 }
 
-void simulate(const std::string& destination) {
-    const Graph g=lattice(radius,true);
-    if (g.size()!=15282 || g.mobile.size()!=11438)
+Graph simulation_shell(int r) {
+    Graph g=lattice(r,true);
+    auto cube=[](int length){return length*length*length;};
+    if (g.size()!=cube(6*r+1)-cube(2*r-1) ||
+        int(g.mobile.size())!=cube(6*r-1)-cube(2*r+1))
         throw std::logic_error("wrong shell geometry");
+    return g;
+}
+
+Readout trial(const Graph& g,int r,int arm,int j) {
+    const U64 k=key(phase,r,arm,j);
+    Rng field(k),edge(k+7);
+    Envelope pos(g,true,k+1),neg(g,false,k+4);
+    std::normal_distribution<double> normal(0,std::sqrt(8.0/(r*r)));
+    std::vector<double> h(g.size());
+    for (int i:g.mobile) h[i]=normal(field);
+    const auto tables=make_tables(g,h);
+    const double time=8.0*r*r;
+    pos.advance(g,tables,time);
+    neg.advance(g,tables,time);
+    return read(g,pos,neg,edge);
+}
+
+void blind_timing() {
+    constexpr int r=6, count=12, timing_arm=17;
+    const auto g=simulation_shell(r);
+    const auto cpu=std::clock();
+    const auto wall=std::chrono::steady_clock::now();
+    for (int j=0;j<count;++j) (void)trial(g,r,timing_arm,j);
+    std::cout<<"blind_trials,"<<count<<",cpu_seconds,"<<std::setprecision(9)
+             <<double(std::clock()-cpu)/CLOCKS_PER_SEC<<",wall_seconds,"
+             <<std::chrono::duration<double>(std::chrono::steady_clock::now()-wall).count()<<'\n';
+}
+
+void simulate(const std::string& destination,int r=radius,int count=trials) {
+    const Graph g=simulation_shell(r);
     std::ifstream existing(destination);
     if (existing.good()) throw std::runtime_error("output file exists");
     std::ofstream out(destination);
@@ -121,26 +154,18 @@ void simulate(const std::string& destination) {
     out<<"trial,interval_lower,fixed_lower,fixed_upper,interval_upper,"
           "interval_width_plus,interval_width_minus,fixed_width_plus,fixed_width_minus\n";
     auto start=std::chrono::steady_clock::now();
-    for (int j=0;j<trials;++j) {
-        const U64 k=key(phase,radius,1,j);
-        Rng field(k),edge(k+7);
-        Envelope pos(g,true,k+1),neg(g,false,k+4);
-        std::normal_distribution<double> normal(0,std::sqrt(variance));
-        std::vector<double> h(g.size());
-        for (int i:g.mobile) h[i]=normal(field);
-        const auto t=make_tables(g,h);
-        pos.advance(g,t,horizon);
-        neg.advance(g,t,horizon);
-        const auto outcome=read(g,pos,neg,edge);
+    const auto cpu=std::clock();
+    for (int j=0;j<count;++j) {
+        const auto outcome=trial(g,r,1,j);
         out<<j;
         for (bool v:outcome.no) out<<','<<v;
         for (int v:outcome.widths) out<<','<<v;
         out<<'\n';
-        if ((j+1)%128==0) {
+        if ((j+1)%64==0 || j+1==count) {
             out.flush();
-            std::cerr<<"completed "<<j+1<<'/'<<trials<<" trials in "
+            std::cerr<<"completed "<<j+1<<'/'<<count<<" trials in "
                      <<std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count()
-                     <<" s\n";
+                     <<" wall s, "<<double(std::clock()-cpu)/CLOCKS_PER_SEC<<" CPU s\n";
         }
     }
     if (!out) throw std::runtime_error("output write failed");
@@ -233,8 +258,12 @@ void audit() {
 int main(int argc,char** argv) {
     try {
         if (argc==2 && std::string(argv[1])=="check") { interval::audit();return 0; }
+        if (argc==2 && std::string(argv[1])=="timing6") { interval::blind_timing();return 0; }
         if (argc==3 && std::string(argv[1])=="run") { interval::simulate(argv[2]);return 0; }
-        std::cerr<<"usage: annular-interval check | run NEW_CSV\n"; return 2;
+        if (argc==3 && std::string(argv[1])=="run6") {
+            interval::simulate(argv[2],interval::next_radius,interval::next_trials);return 0;
+        }
+        std::cerr<<"usage: annular-interval check | timing6 | run NEW_CSV | run6 NEW_CSV\n"; return 2;
     } catch (const std::exception& e) {
         std::cerr<<e.what()<<'\n'; return 1;
     }

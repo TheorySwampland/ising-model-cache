@@ -15,23 +15,28 @@ EVENTS = ("interval_lower", "fixed_lower", "fixed_upper", "interval_upper")
 WIDTHS = ("interval_width_plus", "interval_width_minus", "fixed_width_plus", "fixed_width_minus")
 
 
-def summarize(path):
+def read_trials(path, n, mobile):
     with path.open(newline="") as source:
         reader = csv.DictReader(source)
         if reader.fieldnames != ["trial", *EVENTS, *WIDTHS]:
             raise ValueError("unexpected raw schema")
         rows = [{k: int(v) for k, v in row.items()} for row in reader]
-    if [row["trial"] for row in rows] != list(range(N)):
-        raise ValueError("the 3,072 preassigned trials are incomplete or not consecutive")
+    if [row["trial"] for row in rows] != list(range(n)):
+        raise ValueError(f"the {n:,} preassigned trials are incomplete or not consecutive")
     for row in rows:
         values = [row[k] for k in EVENTS]
         if values != sorted(values) or any(v not in (0,1) for v in values):
             raise ValueError(f"envelope ordering failed at trial {row['trial']}")
         p, m, p0, m0 = (row[k] for k in WIDTHS)
-        if not (0<=p0<=p<=11438 and 0<=m0<=m<=11438):
+        if not (0<=p0<=p<=mobile and 0<=m0<=m<=mobile):
             raise ValueError("spin widths violate nesting")
         if p0+m0==0 and row["fixed_lower"]!=row["fixed_upper"]:
             raise ValueError("coalesced fixed-parameter envelopes disagree on the event")
+    return rows
+
+
+def summarize(path):
+    rows = read_trials(path, N, 11438)
     counts = [sum(row[k] for row in rows) for k in EVENTS]
     lower, upper = BINOMIAL["lower"], BINOMIAL["upper"]
     interval_low,fixed_low,fixed_high,interval_high=counts
