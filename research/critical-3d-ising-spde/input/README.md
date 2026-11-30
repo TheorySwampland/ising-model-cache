@@ -16,3 +16,4 @@
 * Hairer–Steele 通过倾斜后的动力学控制三维连续场的四次指数尾。Duch–Gubinelli–Rinaldi 将小尺度流方程与耗散估计用于分数阶模型。两者为恢复力估计提供方法参照。[四次指数尾](https://arxiv.org/abs/2102.11685) · [分数阶随机量子化](https://arxiv.org/abs/2303.18112)
 * Grazieschi–Matetski–Weber 从相互作用半径趋于无穷的三维 Ising–Kac 模型得到动力学 \(\Phi^4_3\)，可对照其漂移识别与温度调节所用的假设。[论文](https://arxiv.org/abs/2303.10242)
 * Masaoka–Soejima–Watanabe 将原自旋 Glauber 生成元写成无挫折的局域算子和。他们的定理 1 证明，在 \(d\ge2\) 的周期盒、\(\beta\ge\beta_c\) 时，谱隙至多为 \(C(\log L/L)^2\)。它控制最长弛豫时间。要用于本题，还需在相同的慢频率中识别指定磁化与三阶 Hermite 观测的带符号配对。[论文及定理 1](https://doi.org/10.1007/s10955-025-03456-3)
+* Ding–Huang–Xia 在二维纯模型的临界温度，以边界影响减半定义相关长度，证明弱 iid 高斯磁场下该长度为 \(\Theta(\epsilon^{-8/7})\)。Bowditch–Sun 构造了二维临界随机场磁化的连续极限。本单元的三维检验针对指定体磁化在已知一份外场后的条件方差及样本间涨落，使用原三维二点数据校准强度。[二维临界相关长度](https://arxiv.org/abs/2310.12141) · [二维连续随机场模型](https://arxiv.org/abs/2008.12158) · [三维观测公式](../work/observation-heat.md)
