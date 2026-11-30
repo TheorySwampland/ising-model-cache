@@ -36,6 +36,7 @@
 
 ## 3. 三阶延迟响应
 
+* [x] 以四个固定磁盘直接测 Wick 减除迟滞部，取得 $4/15+\epsilon$ 的无条件子列指数；非经典正则变化二点另有 $p(p-1)/2+o(1)$ 的全尺度指数。固定指数分辨率的探针可在几乎每个严格类时中心作一次选择。[原格子列估计](../work/retarded-subsequence-exponent.md) · [固定读取中心](../work/fixed-retarded-time.md)
 * [x] 若 $R q(R)\to A_c>0$，四枚固定、空间分离的盘给出 Wick 减除迟滞积分 $\mathcal D_R\log R\to\infty$。完整连通 Wightman 振幅在每个固定严格类时窗也有对数幂下界。[磁盘与实时间谱公式](../work/logarithmic-retarded-contact.md)
 * [x] 已写出由二进累积排除正 Coulomb 振幅的证明，待独立复核。真实经典归一负四阶若不可和，其累积极限与格镜反射方程、原磁化的外场正性相冲突；正振幅则会使一段普通红磁腿支付不可和的下界。[原累积方程](../work/linearized-magnetic-equation.md) · [三维分类](../work/linearized-fourpoint-spectrum.md)
 * [ ] 将运行幅度继续推进至更快衰减的 Newton 候选，并在带跳跃的多质量候选上估计共同薄领的原磁荷。[上界与剩余振幅](../work/stretched-infrared-bound.md) · [非局部入口试验](../work/jump-plane-entrance.md)

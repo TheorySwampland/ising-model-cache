@@ -1,6 +1,6 @@
 # 状态
 
-精确临界、零场、三维最近邻 Ising 无限自由态是否有方差归一化的非高斯磁化子列，仍待证明。四枚空间支撑彼此分离的固定磁化脉冲可在严格有序的实时间窗内直接给原模型的三重交换子。全部充分大整数尺度上其响应绝对值至少为 $e^{-CR^3}$。这个有限尺度效应在亚临界温度也存在。若允许正时间加权，另一种 Wick 减除的四盘读数无条件至少为 $c/[R^3\log(2+R)]$；若允许时窗随尺度移动，在 $p_*>1$ 的适当子列上还得到纯三阶响应的代数下界。[四个固定实时间脉冲](../work/three-arm-cubic-response.md) · [定号三阶响应](../work/causal-cubic-susceptibility.md) · [四盘加权下界](../work/critical-field-alternative.md)
+精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否存在非高斯子列，仍待证明。以四枚固定、空间分离的磁盘测量原模型的 Wick 减除迟滞交换子，任给 $\epsilon>0$，已有无界尺度使正时间加权读数 $\mathcal D_R\ge c_\epsilon R^{-4/15-\epsilon}$。若轴向二点为 $R^{-p}L(R)$，其中 $1<p<3/2$ 且 $L$ 慢变，则所有大尺度的下界指数改为 $p(p-1)/2+o(1)$。两项均可用固定分辨率的正时间探针转到类时读取中心。严格排序、紧支撑的四脉冲则在全部充分大整数尺度上另有 $e^{-CR^3}$ 的三重交换子信号。[无条件的四盘子列](../work/retarded-subsequence-exponent.md) · [非经典幂律的全尺度读数](../work/anomalous-retarded-contact.md) · [固定类时中心](../work/fixed-retarded-time.md) · [紧支撑的排序脉冲](../work/three-arm-cubic-response.md)
 
 ## 当前进展
 
