@@ -159,3 +159,45 @@ Keeping the physical parameters of the original free-state problem unchanged, th
        \ \ge\ c'_\varphi\,\frac{\chi_R^2}{R^3}                       \tag{9}
 \]
 for all sufficiently large \(R\). This lower bound includes both signs of \(U\) and uses the actual neighboring-segment weights. The mass, box order and clock are essential to this assertion. Earlier [transport with the unregularized Poisson solution](transport-quartic.md) has an exact Binder identity including a Hessian trace and a variance correction, and bounds portions of its bare vertex on separate local-field intervals. Estimate (9) pays a signed massive vertex in the growing-parameter representation. Controlling the remaining transport terms in original physical normalization is still necessary to obtain a non-Gaussian scaling subsequence.
+
+## The variance correction forced by the signed vertex
+
+The positive signed massive vertex already forces a large *specific* transport correction on the same diagonal. Let \(H_s=-\Delta+\nabla V_s\cdot\nabla\) with equilibrium potential \(V_s\), \(C=C_a\) centered, \(\varepsilon=m_R/T_s\), \(u=(H_s+\varepsilon)^{-1}C\), \(g=\nabla u,\ S=\nabla^2u,\ r=\varepsilon u\). Define
+\[
+ \Xi=\mathbb E\sum_i U(p_i)(\ell_i\cdot g)^4,\quad X=\mathbb E{\rm Tr}\,S^4,\qquad
+ B_2=2c_a\cdot g-V_s''[g,g]-{\rm Tr}\,S^2,\quad W={\rm Var}(B_2).
+\]
+In the order of limits and with the explicit choice following (8),
+\[
+ \lim_{R\to\infty}\ \limsup_{\Lambda\uparrow\mathbb Z^3}
+  \left|\frac{3W}{\Xi+6X}-1\right|=0,\qquad
+ \liminf_{\Lambda\uparrow\mathbb Z^3}
+       \frac{W}{s_R^6T_{s_R}^3}\ \ge c_\varphi J_R                \tag{10}
+\]
+for the second inequality at all sufficiently large \(R\). The denominator includes the **signed** sum over the whole graph. Estimate (8) with the full site set bounds it below by \(\Xi\ge c s^6T_s^3J_R\) in all sufficiently large boxes, since the limiting fourth power is nonnegative outside \(Q_R\) as well.
+
+Indeed apply the [fourth-order transport change of variables](transport-quartic.md) with the massive \(g\). Its first variation is \(r\) and its third variation is \(B_3=-V_s'''[g,g,g]+2{\rm Tr}\,S^3\). The ordinary scalar log-moment derivative gives
+\[
+ D_{R,\Lambda}=\Xi+6X-3W
+    -4\mathbb E[r B_3]-6{\rm Cov}(r^2,B_2)-\kappa_4(r).
+\]
+The identity follows first for a compact smooth vector-field cutoff, then by removal of the cutoff at fixed graph and fixed mass. Here the resolvent has at most linear growth by \(H_s C=C-m_a\) up to a constant and boundedness of \(m_a\). Local elliptic estimates on balls of radius \(O((1+|z|)^{-1})\) give polynomial bounds on its derivatives, which suffice against the Gaussian mixture tails.
+
+The residual terms have dimension-independent bounds. Since \(\varepsilon(H_s+\varepsilon)^{-1}\) is a contraction on each \(L^p\), \(\|r\|_4+\|H_su\|_4\le C\). Integration by parts using \(\nabla r=\varepsilon g\) gives
+\[
+ \mathbb E|g|^2\le C/\varepsilon,\qquad
+ 3\varepsilon\,\mathbb E[r^2|g|^2]=\mathbb E[r^3H_su]\le C.
+\]
+The Euclidean gradient smoothing used in (8) also gives \(\sup|g|\le C s A_R^{(1)}/\varepsilon\). Thus \(\mathbb E|g|^4\le C s^2(A_R^{(1)})^2/\varepsilon^3\). The weighted Bochner identity, obtained by pairing \(H_s(|g|^2/2)=g\cdot\nabla H_su-{\rm Tr}\,S^2-V_s''[g,g]\) with \(r^2\), gives
+\[
+ \mathbb E[r^2{\rm Tr}\,S^2]
+ \le C\big[\mathbb E(r^2(H_su)^2)+s^2\mathbb E(r^2|g|^2)
+                         +\varepsilon^2\mathbb E|g|^4\big]
+ \le C\left[1+\frac{s^2(1+(A_R^{(1)})^2)}{\varepsilon}\right]=:M .
+\]
+For the first inequality the two extra differentiated-weight terms are bounded by Cauchy–Schwarz, absorbing half of \(\mathbb E[r^2{\rm Tr}\,S^2]\). The Hessian of \(V_s\) has operator norm \(O(s^2)\). In the cubic drift term use \(|V_s'''[g,g,g]|\le2\max_i|\ell_i\cdot g|\sum_i(\ell_i\cdot g)^2\le C s^4 A_R^{(1)}|g|^2/\varepsilon\). Consequently
+\[
+ \big|3W-(\Xi+6X)\big|
+ \le C\left[1+s^4 A_R^{(1)}/\varepsilon^2+\sqrt{MX}+\sqrt W\right].
+\]
+The cubic trace uses \(|{\rm Tr}\,S^3|\le\sqrt{({\rm Tr}\,S^2)({\rm Tr}\,S^4)}\). Write \(Z_0=\Xi+6X\), so \(X\le Z_0/6\) and \(Z_0\ge c s^6 T_s^3J_R\). On the prescribed diagonal, \((1+s^4A_R^{(1)}/\varepsilon^2)/Z_0\to0\) and \(M/Z_0\to0\) uniformly in all sufficiently large boxes. This uses \(\chi_R\le CR^2,\ \chi_R\ge1\) and the explicit domination of \(m_R^{-1}\), \(A_R^{(1)}\) by powers of \(s_R\) there. Dividing the last inequality by \(Z_0\) first bounds \(W/Z_0\) and then proves (10). Thus the cancellation remains after summing the two local signs of the native vertex and after paying the massive first-variation errors. Its order-one residual in the original spin normalization has yet to be bounded from below.
