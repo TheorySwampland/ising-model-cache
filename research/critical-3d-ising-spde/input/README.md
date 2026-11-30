@@ -1,0 +1,17 @@
+# 研究输入
+
+## 首个待证估计
+
+沿用[题面](problem.md)的方差归一化，令 \(Z_R=\mathbb E_\mu e^{Y_R^2/2}\)，\(d\nu_R=Z_R^{-1}e^{Y_R^2/2}\,d\mu\)。寻找固定的 \(K<\infty,p>0\) 和一串 \(R_j\to\infty\)，使 \(\nu_{R_j}(|Y_{R_j}|\le K)\ge p\)。拟从保持 \(\nu_R\) 的热浴生成元寻找 Lyapunov 函数，在大磁化区域控制向内漂移，并与有界区域的漂移比较。这个尺度一致估计仍待证明。
+
+## 已有推导
+
+* 本机 Lee–Yang 原稿给出 \(Z_R\asymp(3-\mathbb E_\mu Y_R^4)^{-1/4}\)。正向质量下界通过 \(Z_R^{-1}=\mathbb E_{\nu_R}e^{-Y_R^2/2}\) 接回原零场的四阶缺口。[二次倾斜原稿](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md) · [Curie–Weiss 扰动的文献先例](https://arxiv.org/abs/2111.05146)
+* 原热浴生成元已有三阶 Hermite 检验和关于瞬时微观快分量的估计。原稿中定量误差使用高斯形状的空间探针，迁移到题面的紧支撑探针时须核对适用范围。[三阶检验 LN10](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-noise.md) · [力的谱估计](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spectral-bridge.md)
+* 前次有限自由盒计算测量了单位归一化外场下簇磁化饱和与簇几何重加权的抵消，使用近临界数值耦合和原 Binder 采样种子。这些结果可用作有限尺度对照。[原始采样说明](../../critical-3d-ising-current-numerics/output/binder.md) · [复算包](finite-box-response.zip) · [外场与四阶缺口的比较 CA9](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
+
+## SPDE 文献
+
+* Chandra–Chevyrev 用平稳生成元和 Hermite 正交性排除一类多项式 SPDE 的高斯不变测度，适用范围为 Da Prato–Debussche 区域。[论文](https://arxiv.org/abs/2501.06612)
+* Hairer–Steele 通过倾斜后的动力学控制三维连续场的四次指数尾。Duch–Gubinelli–Rinaldi 将小尺度流方程与耗散估计用于分数阶模型。两者为恢复力估计提供方法参照。[四次指数尾](https://arxiv.org/abs/2102.11685) · [分数阶随机量子化](https://arxiv.org/abs/2303.18112)
+* Grazieschi–Matetski–Weber 从相互作用半径趋于无穷的三维 Ising–Kac 模型得到动力学 \(\Phi^4_3\)，可对照其漂移识别与温度调节所用的假设。[论文](https://arxiv.org/abs/2303.10242)
