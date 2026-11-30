@@ -20,6 +20,8 @@
 
 ## 本批推导
 
+在 $1<p<3/2$ 的稳定高斯反设下，取横向分离、离面深度均为 $h$ 量级的同侧磁端，按完整源簇未触负侧占据时钟取样。若 $\alpha=3-p$ 且 $\alpha/2<\sigma<1$，它在负侧归一占据消失时仍以 $1-O(h^{2\sigma-\alpha})$ 的条件概率送出两条边单位不交的真臂，至少深入 $h^\sigma R$。锐切片上的真共点另外给一个原格常数，按层去重的宏观计数与总交占据的该常数倍在均方中相同。对跳过整个厚带的真实记录，逐层可读报告把必要费用定位到越过报告平面再回来的路径或先前报告携带的信息。[同侧磁端的负侧双臂](../work/stable-mirror-excursion.md) · [锐层共同格点的去重](../work/jump-palm-contact.md) · [厚带静默的逐层费用](../work/jump-silent-slab.md)
+
 在 $q(R)=R^{-p}L(R)$、$1<p<3/2$ 的非经典分支，四枚固定空间分离磁盘上的 Wick 减除迟滞积分满足 $\liminf\log\mathcal D_R/\log R\ge-p(p-1)/2$。若二点与纯幂双侧可比，进一步得到 $\mathcal D_R\ge cR^{-p(p-1)/2}(\log R)^{-(2-p)/2}$。证明使用真实磁端的占据换位；纯正时间读数及探针中心固定的版本均已传回真实转移谱。[非经典分支的四盘迟滞响应](../work/anomalous-retarded-contact.md)
 
 在 $n=\log_2 R$ 的指数上直接选择与 $\log(1/v_n)$ 成比例的窗口，可以保留伸缩对数上界在边界指数处的损失：$-\log v_n\ge c n^{1/3}/[\log(2+n)]^{2/3}$。固定四点亏额在分离构形上的一阶测度还满足独立的相对聚类估计。对更快的缓变衰减，局部磁弧在各短尺度间的实际分叉仍是路线的限制。[边界指数与费用](../work/stretched-infrared-bound.md#边界指数的对数因子) · [原磁弧的小尺度历史](../work/running-root-history.md) · [有序内部子弧](../work/slow-coulomb-scattering.md) · [分离端的相对聚类](../work/first-order-magnetic-cluster.md)
