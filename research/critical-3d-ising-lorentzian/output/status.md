@@ -12,6 +12,8 @@
 
 ## 本批推导
 
+若临界轴线上 $\sum_jG(je_1)=\infty$，把两条实际有源电流各留一端在固定近根、另两端任意移远，四端接通率趋一。相同的一访与两访估计用于真实冷侧端点权，得到 $-\partial_\beta\chi^{-1}\to0$。在两侧 Coulomb 界下，近根距为远距的任意固定次幂时仍有正的接通份额；固定宏观距离比上的下界仍会衰减。[径向层上的真实接通与冷侧导数](../work/native-ray-recurrence.md)
+
 厚壳可在对数速度缩小的内盒上使用。用同一格点协方差的逆算子检验内外支撑，无需指定格点旋转对称性恢复的速率。本单元由此推得，存在 $\alpha_*>0$，可排除 $q(r)=r^{-3/2}\ell(r)$ 且 $\ell(e^s)=s^\alpha L(s)$、$0\le\alpha<\alpha_*$ 的情形，其中 $L$ 为正慢变函数。$\alpha_*$ 尚无显式数值。若仅假定 $r^{3/2}q(r)$ 的历史最大值不超过当前值的固定倍数 $K$，也能排除一个依 $K$ 的小正对数幂全尺度上界。更大的对数修正仍可出现。[有限格点逆协方差与收缩壳](../work/logarithmic-shell-exclusion.md) · [历史振幅有界倍数的推论](../work/logarithmic-amplitude-envelope.md)
 
 若 $q(r)=r^{-3/2}\ell(r)$，且 $\ell(e^s)=s^\alpha L(s)$ 在对数半径上正则变化、$0\le\alpha\le1$，原多电流混合可取定量速率。原树图四点界多出 $(\log r)^{-\gamma}$，其中 $\gamma>0$ 可在这个区间共同选取。这个速率可支付随尺度缓慢变化的磁源。[原电流混合与移动测试](../work/logarithmic-current-mixing.md)
