@@ -12,6 +12,8 @@
 
 ## 本批推导
 
+在以 $R_j=\lfloor e^{D^j}\rfloor$ 划分的临界尺度上，前 $N$ 项有多少次 $B$ 实际增长了固定比例，可用 $1+\log N+\log^+(B_{R_N}/\log R_N)$ 控制。在 $B_R=(\log R)^{1+o(1)}$ 的分支，所有整数半径上均有 $B_R/[\log R(\log\log R)^p]\to\infty$，每个固定 $p>0$ 均可取。[当前平方和的预算](../work/bubble-amplitude-budget.md)
+
 在四端两两至少相距 $d$ 的原四点树图中，粗上界可乘 $C/(1+\log B_{\lfloor d^{1/10}\rfloor})$。一个固定磁化测试若保留正四阶缺口，沿该列必须有 $\chi_R/R^{3/2}\ge c\sqrt{\log\log R}$。核心在于逐壳按 $1/B_r$ 加权并保持相距甚远的两访主项系数为一。[加权两访和四源换源](../work/bubble-weighted-intersection.md)
 
 在每个充分大的截止 $X$ 之前，轴向振幅的历史最大 $M_X=2+\max_{k\le X} k^{3/2}G(ke_1)$ 满足 $\log M_X\ge c\sqrt{\log\log X}$。局部化的电流混合与精度检验只使用该截止内的振幅。[有限截止证明](../work/local-bubble-jump.md)
