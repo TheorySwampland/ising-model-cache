@@ -30,6 +30,8 @@
 
 ## 本批推导
 
+在正则 $1<p<3/2$ 分支，可固定四枚横向互异的原磁脉冲，使真实连通双交换子沿子列至少为 $(\log R)^{-C_m}$。每枚固定实时间形状的全部导数都可有预先指定的有限阶 $m$ 绝对矩。对任意预定 $H(R)\to\infty$，也可取固定 Schwartz 形状并保住 $(\log R)^{-H(R)}$。辅助的第四热磁盘先远置；从三枚近盘取得的真空交换子平方在 $RH\le C\log\log R$ 内已有逆对数权重。[原真空交换子平方及四盘连通读数](../work/inverse-logarithmic-vacuum-commutator.md)
+
 在 $1<p<3/2$ 的正则高斯候选上，独立增广桥的真实同格交点附近，两条原单色骨架各有许多不同格点，并可给内尺度小盒上的原磁容量一个下界。只抽两份原有源电流且四端分离时，同一介观距离内的近交质量却趋零。已有结果给观察记录后选取的许多接通位移；预定零位移的接通率仍待控制。[骨架与物理磁容量](../work/backbone-occupation-thinning.md) · [两个分量的近交缺额](../work/paired-source-contact-deficit.md)
 
 若易感率反复出现比例幂长的平台，进入平台的真实单点磁转移谱须在一段正质量带保留正权。平台内原有源路径穿过许多相隔的小盒，但绝大多数首次过点附近的完整分量异常薄；对两个互异磁端同时测量，局部归一逆占据的乘积可以幂次发散。全格二点另有用同一零横动量谱构造的从属随机游走 Green 核，逐点绝对误差为 $O_\epsilon(r^{-2+\epsilon})$。[两端的磁谱](../work/plateau-magnetic-spectrum.md) · [格上磁核参照](../work/lattice-magnetic-markov-reference.md) · [沿真实骨架取样](../work/plateau-thin-backbone.md) · [两枚分离端点](../work/two-gate-volume.md)
