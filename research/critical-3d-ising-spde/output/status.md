@@ -2,7 +2,15 @@
 
 2026-11-30，方差归一化磁化场的非高斯子列仍待证明。下文记录局域高斯噪声动力学、普通磁场及硬钉扎目前给出的估计。模型与归一化见[题面](../input/problem.md)。
 
-## 经典归一化下的可和性
+## 临界二点函数的红外界
+
+令 \(\chi_R=\sum_{|x|_\infty\le R}\mu(\sigma_0\sigma_x)\)。本单元的研究稿推出，对某个固定 \(\varepsilon>0\)，所有充分大的 \(R\) 同时满足
+\[
+ \frac{\chi_R}{R^2}\le \frac{C}{(\log R)^\varepsilon},\qquad
+ \sup_{|x|_\infty=R} R\,\mu(\sigma_0\sigma_x)
+       \le \frac{C}{(\log R)^\varepsilon}.
+\]
+指数来自紧性论证，当前没有数值。这是对经典 \(1/|x|\) 红外上界的对数改进，仍容许方差归一化的四点缺口趋零。完整推导尚待独立复核。[格点反射能量的同尺度尾界](../work/reflection-tail.md) · [四点量从任意起点的相对尾和](../work/quartic-window.md) · [原生路径容量与全尺度对数幂](../work/coulomb-rate.md)
 
 本批作者推导得到 \(\sum_j 2^{-10j}[-\kappa_4(M_{2^j}(\varphi))]<\infty\)。一个直接推论是原临界三维最近邻自由态的经典 Coulomb 振幅 \(A_c\) 为零。若该振幅为正，已知原生电流的容量下界会迫使这个级数至少像 \(\sum 1/j\) 一样发散。这里的归一化为 \(R^{10}\)。题面 Binder 缺口的分母是物理方差的平方，随尺度另行变化；它在无界尺度上能否保持固定正量仍待证明。[原生容量下界](../work/coulomb-screen.md) · [四点可和性与零振幅推论](../work/pair-vertex.md)
 
