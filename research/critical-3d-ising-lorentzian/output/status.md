@@ -28,6 +28,8 @@
 
 ## 本批推导
 
+在固定原格站上，每枚真实点自旋两侧各加半段热缓冲、总长 $C\log R$ 个格步，便可在严格的同率三阶 Kubo 测量中读到整数磁柱的低频主幂。裸自旋尚需控制一对时间几乎重合的贡献。将四盘的逆对数下界代入磁线压力，已有 $R D(h_R)\ge(\log R)^{-C}$ 的子列，以及同量级的单对原线场协方差损失。[微观世界线的热缓冲](../work/fractional-column-contact.md) · [线自由能](../work/magnetic-line-pressure.md) · [线场中的单对磁端](../work/magnetic-line-ordered-response.md)
+
 正则 Riesz 高斯切向若存在，两组中心宏观分离、组内格距发散但宏观上融合的原磁交换子，必须在低偶能中给出 $2(\rho_p*\rho_p)$ 的真正吸收谱。所用中间奇能量在宏观单位增长，微观单位仍趋零。另一项不依正则性的结果给中心化真实时间键在每个小能窗 $[0,s]$ 的谱质量下界 $c_\varepsilon s^{10+\varepsilon}$；这些谱读数都还容许固定宏观磁化切向高斯。[融合交换子和两磁谱卷积](../work/fused-commutator-absorption.md) · [时间键的低能吸收](../work/thermal-commutator-absorption.md)
 
 令 $h_R=(R\sqrt{q(R)})^{-1}$。正则 $1<p<3/2$ 时，线上均匀磁场的自由能在二次项之后有低场非解析余项；若要取得 $c/R$ 的下界，只需某固定 $s,\lambda>0$ 时，场 $\lambda h_R$ 使线上相距 $sR$ 的一对自旋损失固定比例的截断协方差。稀疏硬钉的另一检验是在 $n\sqrt{q(R)}\to K$ 时，整组钉点的远端响应相较各个单钉之和有固定比例损失。独立稀孔和有限端点互信息本身不足以提供它。[线自由能及零点](../work/magnetic-line-pressure.md) · [真实零层的接面预算](../work/magnetic-line-boundary.md) · [逐点开场和短时保护](../work/magnetic-line-ordered-response.md) · [共享号段](../work/line-endpoint-screen.md) · [真实硬电极](../work/hard-line-electrode.md)
