@@ -30,6 +30,8 @@
 
 ## 本批推导
 
+正则 $1<p<3/2$ 时，四枚固定且横向支撑两两分离的实磁脉冲已直接给出原模型连通双交换子的亚幂下界 $\exp[-\exp(C\sqrt{\log\log R})]$。无需假定切向高斯或非高斯；固定脉冲有 Schwartz 时间尾。单对中心化交换子的真空范数平方也有同阶下界。关键是只在最左磁腿降能，按真实远移四点保住热锚，再用原格的空间换序把夹在两个奇态之间的矩阵元送回真空。[定量空间换序](../work/spacelike-spectator-exchange.md) · [四个分离磁盘的连通双交换子 (1)–(2)](../work/logarithmic-vacuum-commutator.md)
+
 在正则 $1<p<3/2$ 支，任意预定四条宏观分离世界线都有一列共同尺度；除一组对数容量为零的例外外，每个固定正率的真实三阶响应绝对值至少为 $\exp[-(\log\log R)^{C_\lambda}]$。也可先预定正率，对一个预定相似类按固定的 Gamma 密度平均空间倍率，保住负号和逆对数幂下界。单一指定几何与指定率的组合仍可能落在例外集。[固定宏观分离点与纯率](../work/separated-fixed-rate-logarithm.md) · [只平均空间倍率](../work/fixed-rate-spatial-dilation.md)
 
 在固定原格站上，每枚真实点自旋两侧各加半段热缓冲、总长 $C\log R$ 个格步，便可在严格的同率三阶 Kubo 测量中读到整数磁柱的低频主幂。裸自旋尚需控制一对时间几乎重合的贡献。将四盘的逆对数下界代入磁线压力，已有 $R D(h_R)\ge(\log R)^{-C}$ 的子列，以及同量级的单对原线场协方差损失。[微观世界线的热缓冲](../work/fractional-column-contact.md) · [线自由能](../work/magnetic-line-pressure.md) · [线场中的单对磁端](../work/magnetic-line-ordered-response.md)
