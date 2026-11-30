@@ -28,6 +28,8 @@
 
 ## 本批推导
 
+在正则 $1<p<3/2$ 支，任意预定四条宏观分离世界线都有一列共同尺度；除一组对数容量为零的例外外，每个固定正率的真实三阶响应绝对值至少为 $\exp[-(\log\log R)^{C_\lambda}]$。也可先预定正率，对一个预定相似类按固定的 Gamma 密度平均空间倍率，保住负号和逆对数幂下界。单一指定几何与指定率的组合仍可能落在例外集。[固定宏观分离点与纯率](../work/separated-fixed-rate-logarithm.md) · [只平均空间倍率](../work/fixed-rate-spatial-dilation.md)
+
 在固定原格站上，每枚真实点自旋两侧各加半段热缓冲、总长 $C\log R$ 个格步，便可在严格的同率三阶 Kubo 测量中读到整数磁柱的低频主幂。裸自旋尚需控制一对时间几乎重合的贡献。将四盘的逆对数下界代入磁线压力，已有 $R D(h_R)\ge(\log R)^{-C}$ 的子列，以及同量级的单对原线场协方差损失。[微观世界线的热缓冲](../work/fractional-column-contact.md) · [线自由能](../work/magnetic-line-pressure.md) · [线场中的单对磁端](../work/magnetic-line-ordered-response.md)
 
 正则 Riesz 高斯切向若存在，两组中心宏观分离、组内格距发散但宏观上融合的原磁交换子，必须在低偶能中给出 $2(\rho_p*\rho_p)$ 的真正吸收谱。所用中间奇能量在宏观单位增长，微观单位仍趋零。另一项不依正则性的结果给中心化真实时间键在每个小能窗 $[0,s]$ 的谱质量下界 $c_\varepsilon s^{10+\varepsilon}$；这些谱读数都还容许固定宏观磁化切向高斯。[融合交换子和两磁谱卷积](../work/fused-commutator-absorption.md) · [时间键的低能吸收](../work/thermal-commutator-absorption.md)
