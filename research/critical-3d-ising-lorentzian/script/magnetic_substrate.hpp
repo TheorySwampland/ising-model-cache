@@ -45,5 +45,19 @@ public:
     }
     Point location(int v) const {return g.point[sites[v]];}
     int lattice_site(int v) const {return sites[v];}
+    int local_site(int v) const {return index[v];}
+    std::vector<unsigned char> marked_parity(const std::vector<std::pair<int,int>>& edges,
+                                             const Current& current) const {
+        std::vector<unsigned char> odd;
+        odd.reserve(edges.size());
+        for (auto [j,k]:edges) {
+            int u=sites[j],v=sites[k],delta=std::abs(v-u);
+            int axis=delta==1 ? 2 : delta==g.n ? 1 : 0;
+            int e=g.adj[u][2*axis+(u>v)];
+            if (e<0 || (g.edge[e].a^g.edge[e].b^u)!=v) throw std::logic_error("lost lattice edge");
+            odd.push_back(current.odd[e]);
+        }
+        return odd;
+    }
     int size() const {return static_cast<int>(sites.size());}
 };

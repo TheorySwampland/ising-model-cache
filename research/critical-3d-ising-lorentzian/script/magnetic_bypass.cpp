@@ -71,15 +71,7 @@ int main(int argc,char** argv) {
         support.sample_currents(x,other,t*t,fill);
         std::vector<std::pair<int,int>> edges; std::array<int,4> marks{};
         if (!support.marked({x.a,x.b,x.a,x.b},edges,marks)) throw std::logic_error("missing red ends");
-        std::vector<unsigned char> odd;
-        for (auto [j,k]:edges) {
-            int u=support.lattice_site(j),v=support.lattice_site(k);
-            int delta=std::abs(v-u);
-            int axis=delta==1 ? 2 : delta==g.n ? 1 : 0;
-            int e=g.adj[u][2*axis+(u>v)];
-            if (e<0 || (g.edge[e].a^g.edge[e].b^u)!=v) throw std::logic_error("lost lattice edge");
-            odd.push_back(x.odd[e]);
-        }
+        auto odd=support.marked_parity(edges,x);
         probe.start(red,y,support);
         bool physical=probe.physical();
         for (int coins=0;coins<2;++coins) {
