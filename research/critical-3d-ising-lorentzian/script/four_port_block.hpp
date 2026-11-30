@@ -10,14 +10,14 @@ struct Block {
     std::vector<int> vertex,port,count;
 };
 
-inline std::vector<Block> active_blocks(int n,const std::vector<std::pair<int,int>>& edges,const std::array<int,4>& marks) {
+inline std::vector<Block> vertex_blocks(int n,const std::vector<std::pair<int,int>>& edges,int root) {
     std::vector<std::vector<int>> adj(n);
     for (int i=0;i<static_cast<int>(edges.size());++i) {
         adj[edges[i].first].push_back(i); adj[edges[i].second].push_back(i);
     }
-    std::vector<int> stack{0},history,parent(n,-1),seen(n,-1),low(n),cursor(n),listed(n,-1);
+    std::vector<int> stack{root},history,parent(n,-1),seen(n,-1),low(n),cursor(n),listed(n,-1);
     std::vector<Block> blocks;
-    int clock=0; seen[0]=low[0]=clock++;
+    int clock=0; seen[root]=low[root]=clock++;
     while (!stack.empty()) {
         int v=stack.back();
         if (cursor[v]<static_cast<int>(adj[v].size())) {
@@ -45,6 +45,11 @@ inline std::vector<Block> active_blocks(int n,const std::vector<std::pair<int,in
             for (int u:{f.first,f.second}) if (listed[u]!=id) {listed[u]=id; b.vertex.push_back(u);}
         } while (e!=parent[v]);
     }
+    return blocks;
+}
+
+inline std::vector<Block> active_blocks(int n,const std::vector<std::pair<int,int>>& edges,const std::array<int,4>& marks) {
+    auto blocks=vertex_blocks(n,edges,0);
     // The incidence tree includes all original vertices, not just articulation points.
     std::vector<std::vector<int>> tree(n+blocks.size());
     for (int i=0;i<static_cast<int>(blocks.size());++i) for (int v:blocks[i].vertex) {
