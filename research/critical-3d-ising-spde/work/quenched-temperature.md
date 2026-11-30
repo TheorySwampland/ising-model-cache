@@ -5,11 +5,12 @@
 \[
  \boxed{\qquad
  |\theta_R(s')-\theta_R(s)|
- \le C_{t,\varphi}\sqrt{|s'-s|\;R^3 B_R/\chi_R} .
+ \le C_{t,\varphi}|s'-s|
+       \min\{R^3 B_R/\chi_R,\;R^{3/2}\sqrt{\chi_R}\}.
  \qquad}                                                               \tag{1}
 \]
 
-特别地，\(|s_R-\beta_c|\,R^3B_R/\chi_R\to0\) 可以把该温度下的精确期望转到精确临界的同一自由盒和同一场源。严格二点记录上只需 \(|s_R-\beta_c|\chi_R\to0\)。此外还有一个对任意有限温区成立的热浴比较，右侧只涉及两个端点的零场校准及同一份独立磁场下的平均能量差。现有两组 Monte Carlo 结果测于 \(s_0=0.221654626\)。Qiu 预印本给 \(0.2164203058<\beta_c<0.2293910295\)，其区间并不随 \(R\) 收缩。这些数值和 (1) 尚未在精确临界给出符号。[同形两盒的直接测量](../output/lobe-cumulant.md) · [Qiu，定理 1.1](https://arxiv.org/html/2611.31872v1#S1.SS3)
+特别地，\(|s_R-\beta_c|\,R^3B_R/\chi_R\to0\) 可以把该温度下的精确期望转到精确临界的同一自由盒和同一场源。严格二点记录上只需 \(|s_R-\beta_c|\chi_R\to0\)。两项取小还给全尺度的 \(C_t R^{9/4}[\log(2+R)]^{-3\varepsilon/4}\) 斜率上界。此外还有一个对任意有限温区成立的热浴比较，右侧只涉及两个端点的零场校准及同一份独立磁场下的平均能量差。现有两组 Monte Carlo 结果测于 \(s_0=0.221654626\)。Qiu 预印本给 \(0.2164203058<\beta_c<0.2293910295\)，其区间并不随 \(R\) 收缩。这些数值和 (1) 尚未在精确临界给出符号。[同形两盒的直接测量](../output/lobe-cumulant.md) · [Qiu，定理 1.1](https://arxiv.org/html/2611.31872v1#S1.SS3)
 
 ## 给定外场时的温度阶跃
 
@@ -62,7 +63,21 @@
  \le M_E(s_2-s_1+2\rho)+\frac{t^2 M_W}{2\rho}.                     \tag{4}
 \]
 
-这个估计只需脉冲两端之外各一个自由盒温度余量。
+还可以直接控制指定 \(s\) 上普通独立场中的平均比热。对每份固定 \(h=\sqrt{tW}g\)，记 \(p_h(s)=\log Z_\Lambda(s,h)\)，令
+
+\[
+ K(g)=p_h(s+\rho)+p_h(s-\rho)-2p_h(s)\ge0 .
+\]
+
+取该场该温度的两份独立能量 \(E,E'\)。条件矩母函数给
+\(\langle e^{\rho(E-E')}\rangle=e^{K(g)}\)，交换副本给相反指数的同一值。因此 \(\mathbb P(\rho|E-E'|>x\mid g)\le\min(1,2e^{K(g)-x})\)。对尾积分得到 \(2\rho^2\operatorname{Var}_{s,h}E\le C(1+K(g)^2)\)。式 (3) 与零场割线二阶差分给 \(\mathbb E K\le\rho^2 M_E+t^2 M_W/2\)。另一方面 \(\nabla_g K=\sqrt{tW}(m_{s+\rho,h}+m_{s-\rho,h}-2m_{s,h})\)，对这三个温度均有 \(\mathbb E_g\|W^{1/2}m_{b,h}\|^2\le tM_W\)。再用一次高斯 Poincaré 得 \(\operatorname{Var}_g K\le16t^2 M_W\)。于是
+
+\[
+ \rho\,(\mathbb E_g\operatorname{Var}_{s,h}E)^{1/2}
+ \le C[1+\rho^2M_E+t^2M_W+t\sqrt{M_W}].                             \tag{4a}
+\]
+
+此处只对两份自旋能量作条件尾估计，再平均真实白噪声。式 (4a) 将 (2) 在很窄温区上的平方根模数提高为线性模数。
 
 ## 两侧的零场控制和光滑瓣边
 
@@ -80,7 +95,16 @@
 
 在锥上先求未加源权的二点和。全格 MMS 与滑动红外给它至少 \(c\chi_{\lfloor\eta R\rfloor}-C\ge c'\eta^2\chi_R-C\)。这里壳上使用 \(G_c(z)\ge G_c(k e_1)\)，而 \(\sum_{k\le\eta R}k^2G_c(k e_1)\) 从上控制同半径立方的易感率。六面镜像的每点误差至多 \(C\chi_R/R^3\)，合计至多 \(C\eta^3\chi_R\)。先固定足够小的 \(\eta\)，再令 \(R\) 大即可。对 \(s<\beta_c\)，点态温度差至多 \((\beta_c-s)(G_{\beta_c} A G_{\beta_c})_{ij}\)。该矩阵逐行求和至多 \(C\chi_R^2\)，因临界有限盒行和至多 \(C\chi_R\)。缩小 \(c\) 后，锥上仍有至少 \(c_\eta\chi_R\)。另一侧直接用 GKS。最后乘上 \(c_\varphi b_i\)，得到 \(F_{s,i}\ge c_\varphi b_i\chi_R\)。[有限盒严格记录的原锥比较](disorder-boundary.md) · [原格 MMS 与滑动红外，命题 5.1、定理 5.6](https://arxiv.org/html/1912.07973v4#S5) · [自由盒镜像证明](https://arxiv.org/html/2011.02814#S3)
 
-因此对固定的外场方差 \(W=W_{s_2}\) 或上述温区任一点的校准，(4) 可以取 \(\rho=c'/\chi_R,\ M_E=C R^3B_R,\ M_W=C R^3B_R/\chi_R^2\)。将 (1) 所用区间半径取为 (5) 允许半径的一小部分，留足两边割线的余量。(2) 给出固定 \(W\)、固定 \(V\asymp V_{\beta_c}\) 的四点差上界 \(C_t\sqrt{\delta R^3 B_R/\chi_R}\)。任何固定校准只要满足相同的 \(w_*\) 和 \(V\) 比较也可用。
+因此对固定的外场方差 \(W=W_{s_2}\) 或上述温区任一点的校准，(4a) 可以取 \(\rho=c'/\chi_R,\ M_E=C R^3B_R,\ M_W=C R^3B_R/\chi_R^2\)。将 (1) 所用区间半径取为 (5) 允许半径的一小部分，留足两边割线的余量。由 \(\chi_R^2\le C R^3B_R\)，(4a) 的右侧至多 \(C_t R^3B_R/\chi_R^2\)。从而
+
+\[
+ (\mathbb E_g\operatorname{Var}_{s,\sqrt{tW}g}E)^{1/2}
+       \le C_t R^3B_R/\chi_R .                                       \tag{5a}
+\]
+
+将这个上界用于 (2) 的证明，在固定 \(W\)、固定 \(V\asymp V_{\beta_c}\) 下，无论完全松弛还是截取温度脉冲的早时、晚时，积分响应的绝对值均至多 \(C_t\delta R^3 B_R/\chi_R\)。任何固定校准只要满足相同的 \(w_*\) 和 \(V\) 比较也可用。
+
+另有一条逐场界。令 \(U=6\sum_{i\in\Lambda}\sigma_i\)，则 \(U+E\) 和 \(U-E\) 都关于各个自旋递增。对它们用 FKG，得到 \(\operatorname{Var}_{s,h}E\le\operatorname{Var}_{s,h}U\le36\mathbf1^{\mathsf T}G_s\mathbf1\le C R^3\chi_R\)。因此这个误差也至多 \(C_t\delta R^{3/2}\sqrt{\chi_R}\)。
 
 ## 各自重新校准时的代价
 
@@ -114,9 +138,17 @@
  \right].                                                               \tag{7}
 \]
 
-在上述双瓣临界窗口中 \(e\le C\delta\chi_R\)，平方迹至多 \(C R^3B_R/\chi_R^2\)。又 \(\chi_R^2\le C R^3B_R\)，所以当 \(\delta\chi_R\) 有界时 \(e\le C\sqrt{\delta R^3B_R/\chi_R}\)，与固定参数的估计合并即为 (1)。
+在上述双瓣临界窗口中，可将 (6) 在小温差处进一步改进。先用 \(\Delta_i f_i=w_{2,i}(F_{s_2,i}-F_{s_1,i})/\sqrt V\) 保留一阶温差，再取 Cauchy–Schwarz，得到
 
-在所有尺度，按临界空间上界用 \(\sqrt{\chi_{C_0R}}[\log(2+\chi_{C_0R})]^{\varepsilon/2}\) 截断有限泡，得到 \(B_R\le C\sqrt{\chi_R}[\log(2+\chi_R)]^{-3\varepsilon/2}\)。内圈直接求二点平方，外圈用一个二点上界乘截断易感率。结合 \(\chi_R\ge cR^{4/3}\)，所以 \(R^3B_R/\chi_R\le C R^{7/3}[\log(2+R)]^{-3\varepsilon/2}\)。在 \(p_*<3/2\) 的严格记录，已有 \(B_R\le C\chi_R^2/R^3\) 直接给出开头较宽的窗口。这些界比较同一盒内两个耦合的真实期望。统计误差、零场校准抽样误差，以及向无限自由态移去边界，均各有自己的估计。[热泡截断与临界红外输入](thermal-window.md) · [严格记录的平方泡比较](response-intersection.md)
+\[
+ \sum_i\Delta_i f_i\sqrt{(GW_1G)_{ii}}
+ \le\frac{\|W_1^{1/2}(F_{s_2}-F_{s_1})\|_2}{\sqrt V}
+        \sqrt{\operatorname{tr}[(W_1^{1/2}G W_1^{1/2})^2]} .
+\]
+
+在这段温区 \(0\le F'_s\le G_s A G_sb\) 逐项成立，\(\|G_s b\|_2^2\le\|G_s\|_{\rm op}V_s\le C\chi_R V\)。配合 \(w_{1,*}\le C/\chi_R\)，第一个因子至多 \(C\delta\chi_R\)。第二个因子至多 \(C\sqrt{R^3B_R}/\chi_R\)，故这里的误差至多 \(C_t\delta\sqrt{R^3B_R}\)。其余外场项及磁化归一化共付 \(C_t e\le C_t\delta\chi_R\)。由于 \(\chi_R^2\le C R^3B_R,\ B_R\le\chi_{C_0R}\le C\chi_R\)，上述两种热响应上界都能支付校准误差，证得 (1)。
+
+在所有尺度，按临界空间上界用 \(\sqrt{\chi_{C_0R}}[\log(2+\chi_{C_0R})]^{\varepsilon/2}\) 截断有限泡，得到 \(B_R\le C\sqrt{\chi_R}[\log(2+\chi_R)]^{-3\varepsilon/2}\)。内圈直接求二点平方，外圈用一个二点上界乘截断易感率。因 \(\chi_R\ge cR^{4/3}\)，故 \(R^3B_R/\chi_R\le C R^3\chi_R^{-1/2}[\log(2+R)]^{-3\varepsilon/2}\)。将此式与 (1) 的第二项取几何平均，消去 \(\chi_R\)，得到全尺度斜率 \(C_t R^{9/4}[\log(2+R)]^{-3\varepsilon/4}\)。在 \(p_*<3/2\) 的严格记录，已有 \(B_R\le C\chi_R^2/R^3\) 直接给出开头较宽的窗口。这些界比较同一盒内两个耦合的真实期望。统计误差、零场校准抽样误差，以及向无限自由态移去边界，均各有自己的估计。[热泡截断与临界红外输入](thermal-window.md) · [严格记录的平方泡比较](response-intersection.md)
 
 ## 仅用已知温度端点比较整段
 
@@ -135,3 +167,20 @@
 \]
 
 确实，对区间每一点先在该温度将 \(W_s\) 换为 \(W_u\)，(6) 中的相对方差差至多 \(e_*\)。由 \(W_s\le W_l,\ G_s\le G_u\) 的逐项界，平方迹至多 \(T_*\)。再把磁化共同除以 \(\sqrt{V_l}\)，依四次齐次性只付 \(C e_*\)。此后两点均用 \(W_u,V_l\)，(2) 中的能量随温度非减，故其平方根至多 \(\sqrt{J_*}\)。当两个端点本身有可认证的二点和能量差界时，(8) 比较区间内未知临界点的同盒期望。现有主实验没有给出这两个端点的 \(T_*,J_*\) 或相应精度的符号认证。
+
+## 用有限零场图独立指定调温序列
+
+上述窗口允许研究用的 \(s_R\) 完全由有限零场计算定义。这里给出两个能以有理运算核验的停止条件。取有理 \(v=\tanh s\in[1/8,1/3]\)，这个区间包含 \(\tanh\beta_c\)。所有有限自由图零场偶自旋矩都是 \(v\) 的有理函数，分母为严格正的无源高温图配分和。
+
+* 若某个 \(Q_m\) 的 Simon–Lieb 边界和 \(v\sum_{x\in Q_m,y\notin Q_m,\ x\sim y}\langle\sigma_0\sigma_x\rangle_{Q_m,s}^{\rm f}<1\)，则 \(s<\beta_c\)。反过来每个 \(s<\beta_c\) 由指数衰减在充分大的立方体满足此条件。[Duminil–Copin–Tassion 的有限集判据和锐性](https://arxiv.org/abs/1502.03050)
+* 对有 \(L^3\) 个点的内立方 \(C_L\)，若某个包含它的有限自由外盒在 \(s\) 下有 \(\langle(\sum_{x\in C_L}\sigma_x)^2\rangle^{\rm f}>1000 L^5\)，则 \(s>\beta_c\)。事实上对 \(1/10\le s<\beta_c\)，单位最近邻红外界以 \(1/[s\,\mathscr E(k)]\) 从上控制全格傅里叶二点，\(\mathscr E(k)=2\sum_j(1-\cos k_j)\ge4|k|^2/\pi^2\)。以 \(C_L\) 的指标傅里叶平方为测试，在 \(|k|\le1/L\) 用 \(|\widehat{\mathbf1}_{C_L}|\le L^3\)，其余用 \(|k|^{-2}\le L^2\) 与 Parseval，即得小于 \(1000 L^5\) 的上界。积分的测度为 \(d^3k/(2\pi)^3\)。GKS 把每个有限自由盒上盖于全格，在固定盒内令 \(s\uparrow\beta_c\) 即包括临界点。对于每个 \(s>\beta_c\)，平移不变的自由态是正负纯相的等权混合。正相中的 GKS 给每对自旋的二点至少 \(m_+(s)^2>0\)。故先选 \(L>1000/m_+(s)^2\)，再对该固定内盒作自由耗尽，一定出现严格越界。[红外界的归一化，式 (5.7)、(5.9)](https://arxiv.org/html/1912.07973v4#S5.SS2) · [Bodineau 的平移不变态定理](https://arxiv.org/abs/math/0409079)
+
+对每个整数 \(R\ge2\)，按固定次序交错枚举上下有理端点、内外盒尺寸与两项严格证书，直到得到 \(v_-<v_+\)、\(v_+-v_-\le R^{-5/2}/2\)。两个开相在临界点两侧都有任意近的有理参数，每项所需有限盒的存在性已在上面证明。因此对每个 \(R\) 此定义会停止。令 \(s_R=\operatorname{arctanh}v_-\)，由区间内该函数导数至多 \(9/8\)，得到
+
+\[
+ 0<\beta_c-s_R\le R^{-5/2},\qquad
+ |\theta_R(s_R)-\theta_R(\beta_c)|
+       \le C_t R^{-1/4}[\log(2+R)]^{-3\varepsilon/4}.                 \tag{9}
+\]
+
+两种零场证书均与远瓣四点的符号独立，也无需先知隐藏常数 \(c,C_{t,\varphi}\) 才能选出 \(s_R\)。这一构造只证明逐尺度有限终止，现有推导没有可供实验预算使用的外盒尺寸界。本文没有在 \(R=12,20\) 算出新的有理括区，亦没有把固定 \(s_0\) 的旧样本视作 (9) 定义的样本。
