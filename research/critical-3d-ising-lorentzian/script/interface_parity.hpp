@@ -49,6 +49,10 @@ public:
     std::vector<Bits> basis() const {
         std::vector<Bits> out;for (int j:pivots) out.push_back(rows[j]);return out;
     }
+    Bits residue(Bits v) const {
+        for (int j=0;j<width;++j) if (!rows[j].empty() && bit(v,j)) add(v,rows[j]);
+        return v;
+    }
     bool spans(Bits v) const {
         for (int j=leading(v);j>=0;j=leading(v)) {
             if (rows[j].empty()) return false;
