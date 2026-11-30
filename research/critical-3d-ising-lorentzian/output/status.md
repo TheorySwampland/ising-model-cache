@@ -28,6 +28,8 @@
 
 ## 本批推导
 
+正则 Riesz 高斯切向若存在，两组中心宏观分离、组内格距发散但宏观上融合的原磁交换子，必须在低偶能中给出 $2(\rho_p*\rho_p)$ 的真正吸收谱。所用中间奇能量在宏观单位增长，微观单位仍趋零。另一项不依正则性的结果给中心化真实时间键在每个小能窗 $[0,s]$ 的谱质量下界 $c_\varepsilon s^{10+\varepsilon}$；这些谱读数都还容许固定宏观磁化切向高斯。[融合交换子和两磁谱卷积](../work/fused-commutator-absorption.md) · [时间键的低能吸收](../work/thermal-commutator-absorption.md)
+
 令 $h_R=(R\sqrt{q(R)})^{-1}$。正则 $1<p<3/2$ 时，线上均匀磁场的自由能在二次项之后有低场非解析余项；若要取得 $c/R$ 的下界，只需某固定 $s,\lambda>0$ 时，场 $\lambda h_R$ 使线上相距 $sR$ 的一对自旋损失固定比例的截断协方差。稀疏硬钉的另一检验是在 $n\sqrt{q(R)}\to K$ 时，整组钉点的远端响应相较各个单钉之和有固定比例损失。独立稀孔和有限端点互信息本身不足以提供它。[线自由能及零点](../work/magnetic-line-pressure.md) · [真实零层的接面预算](../work/magnetic-line-boundary.md) · [逐点开场和短时保护](../work/magnetic-line-ordered-response.md) · [共享号段](../work/line-endpoint-screen.md) · [真实硬电极](../work/hard-line-electrode.md)
 
 在反复出现的易感率平台上，真实有源分量的一条长腿穿越许多局部占据极低的格球；保持同一已揭前缀和同一余图，改抽球前的近端后，同一时钟能消去固定份额的磁响应。平台后的第一枚恢复尺度上，两枚宽体磁源的有限 Green 桥亦有可量化的快出球读数。真正宽体 Binder 若有常数缺口，四枚预定分离盘在同一尺度也能检出。[原格根体积、有限磁端与冷侧长度](../work/plateau-root-volume.md) · [同一前缀与首达盒](../work/plateau-magnetic-gate.md) · [保留磁腿的宽源换盘](../work/susceptibility-weighted-sewing.md)
