@@ -24,7 +24,7 @@
 
 ## 本批推导
 
-对固定的最近邻热密度 $E_x$，在 $q(R)=R^{-p}L(R)$、$1\le p<3/2$ 分支，其原轴向连通二点满足 $c/[R^6q(R)^2]\le\langle E_0E_{Re_3}\rangle_c\le Cq(R)^2$。若磁化切向高斯，两边与中间量之比分别趋零。下界在两个互不相邻的热窗上用反射和真割桥取得，并能传到原局部热态的固定放缩能窗。两端近根同时融合则定位到补偿这种热响应的真实奇能谱。[局部原热谱与分离热窗](../work/thermal-magnetic-spectrum.md) · [双端融合与中间奇能量](../work/two-ended-thermal-fusion.md)
+对固定的最近邻热密度 $E_x$，在 $q(R)=R^{-p}L(R)$、$1\le p<3/2$ 分支，其原轴向连通二点满足 $c/[R^6q(R)^2]\le\langle E_0E_{Re_3}\rangle_c\le Cq(R)^2$。若磁化切向高斯，热二点除以下界趋于无穷，除以上界则趋零。下界在两个互不相邻的热窗上用反射和真割桥取得，并能传到原局部热态的固定放缩能窗。两端近根同时融合则定位到补偿这种热响应的真实奇能谱。[局部原热谱与分离热窗](../work/thermal-magnetic-spectrum.md) · [双端融合与中间奇能量](../work/two-ended-thermal-fusion.md)
 
 把全部非共振 Matsubara 频率扇区都写为原实时间 Lie 括号，得到四个固定、空间分离的磁盘在互异实时间上的三重交换子。任给 $\epsilon>0$，沿子列其绝对值至少为 $c_\epsilon R^{-\gamma-\epsilon}$，四时刻跨度至多 $C_\epsilon R^{(3-\sqrt7)/2+\epsilon}$。在 $p_*=1$ 或 $3/2$ 两端，两种幂次损失都可趋零。含两个正率、两个负率的扇区需要按算符次序回折演化；通常三个场从过去施加的响应另有定号证明。[混合频率的真实四磁盘嵌套读数](../work/mixed-retarded-frequency.md)
 
