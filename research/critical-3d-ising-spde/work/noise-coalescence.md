@@ -221,6 +221,63 @@ To prove the lower bound use (11) and even \(m\), then the conditional \(p_0^2\)
 
 For \(F_1=A,F_2=B\) and \(\mathcal W=\{s\le-c_0R^2\}\), (7) and (12) give order-one mean and order-one probability for order-one total mass of the genuine mixed responses. The probability bound follows from domination by four times the total \(W_e\) and its uniform second moment in (4). For \(m=4\) the right side of (12) is comparable to the *actual positive local term* in (9a) restricted to the same window, since \(1-pq\in[3/4,1]\). The two circuits permit independent continuations across different factors in this product. Moreover each candidate earlier event \(e'\) supplies at most one later retained event, because any earlier such event would already be a forbidden ring in \(N(j)\). Each later event has just one assigned \(e'\). Independently color clock events red or blue with equal probabilities and keep red-to-blue pairs. These pairs share no updates, and one quarter of the positive total in (12) survives in expectation. This produces an actual family of disjoint nonlinear pairs at the indicated ages. Their magnetic continuations can still interact. The unresolved lower bound concerns the squared weights and physical compensation in (10).
 
+## Two genuine marks in the canonical spectral sample
+
+Return to the whole-update Hoeffding spectrum conditional on the actual clocks, with the original chronological order. For a nonnegative magnetic probe \(F\), write
+\[
+ \lambda_e(F)=\sum_{\max S=e}\|F_S\|_2^2,\qquad
+ \lambda_{e',e}(F)=\sum_{\max S=e,\ e'\in S}\|F_S\|_2^2 .
+\]
+For almost every fixed clock configuration satisfying \(G_e\),
+\[
+        c_\beta\,\lambda_e(F)\ \le\ \lambda_{e',e}(F)
+                                   \ \le\ \lambda_e(F).
+ \tag{13}
+\]
+The upper bound is by inclusion. For the lower bound, average all marks later than \(e\) to obtain \(f\). Keep every other mark fixed and form the rectangle difference in two iid uniform candidates at each of \(e'\) and \(e\). Its squared mean over all marks and candidates is exactly \(4\lambda_{e',e}(F)\). Indeed each update-coordinate centering projection is orthogonal, and averaging a squared two-copy difference yields twice its squared norm at each coordinate. Sorting the two marks in each coordinate leaves the square unchanged. On \(L_e\) this rectangle is the mixed difference (11). The reset probability at \(e'\) conditional on the spin history is at least \(p_0^2\), and the \(H_e\) probability at the fresh event is at least \(2d_\beta p_eq_e\). Thus the squared mean at fixed eligible clocks is at least \(2p_0^2 d_\beta\,\mathbb E_\mu[p_eq_e(\Delta_e^F)^2]=2p_0^2d_\beta\lambda_e(F)\). This also identifies a positive part of the lower comparison using rectangles with a genuinely operative two-input gate.
+
+For every event \(e\), \(\lambda_e(F)=\mu_\Lambda[p_eq_e(\Delta_e^F)^2]\) depends on the future clock schedule alone, since the pre-update spin has the Gibbs law conditional on all clocks. The Palm cost of \(G_e\) is therefore still a fixed factor for an arbitrary product of two such weights. As a result, for independent conditional spectral samples from \(A,B\), and any deterministic space-time window \(\mathcal W\), one has
+\[
+\begin{split}
+ &\mathbb P\big(\max S_A=\max S_B=e\in\mathcal W,\,
+                   G_e,\ e'\in S_A\cap S_B\big)\\
+ &\hspace{30mm}\asymp_\beta
+   \mathbb P\big(\max S_A=\max S_B\in\mathcal W\big).
+\end{split}
+\tag{14}
+\]
+Indeed the two unnormalized sides are \(\mathbb E\sum_{e\in\mathcal W}\mathbf1_{G_e}\lambda_{e',e}(A)\lambda_{e',e}(B)\) and \(\mathbb E\sum_{e\in\mathcal W}\lambda_e(A)\lambda_e(B)\), with the same \(V_AV_B\) normalization. Equation (13) and the Palm comparison prove (14). For one sample the identical argument gives
+\[
+ \mathbb P\big(\max S_F=e\in\mathcal O,\ G_e,\ e'\in S_F\big)
+                 \ge c_\beta\,\mathbb P(S_F\subset\mathcal O)\ge c_{F,\beta}>0
+\]
+for either of the separated probes and \(T=c_0R^2\) as in (7). The final probability uses \(\mathbb E[\bar F^2]/V_F\) and the two-point prediction estimate. Thus a single late canonical sample contains an actual neighboring pair at its chronologically latest dependency with positive probability.
+
+For the independent two-sample experiment, (3) and the variance comparison preceding (5a), now in chronological order, imply
+\[
+ D_R+3\operatorname{Var}(\mathbb E[Y_0^2\mid K])
+ \ \ge\ 8V_AV_B\,
+   \mathbb P\big(\max S_A=\max S_B\in\mathcal O\big).
+ \tag{15}
+\]
+Both the square correction \(K\) in (9) and the chronological maxima in (15) use the same actual update sequence. Equation (14) shows precisely when a second, common adjoining physical event can be included at a fixed cost. A lower bound for only the separate one-sample probabilities does not supply a lower bound for the independent coincidence in (15).
+
+There is a version at arbitrary true update order with an explicit cost. Fix \(k\ge2\) and an anchoring event \(e_0=(i,s)\). Alternate between \(j=j(i)\) and \(i\) for the earlier events \(e_1,\ldots,e_{k-1}\), placing \(e_\ell\) in \((s-\ell,s-\ell+1/4)\). In the fixed neighborhood \(\{i,j\}\cup N(i)\cup N(j)\) require precisely these events on \((s-k+1,s)\). Call the resulting clock pattern \(G_{e_0,k}\). Its Palm probability is at least \((e^{-14}/4)^{k-1}\), independently of the future schedule. Require the two candidates at the earliest event to set opposite spins obliviously. At each of the \(k-1\) subsequent gates require the selector to straddle the actual local threshold and to cease straddling after flipping the spin at the other site. Conditional on the whole actual trajectory and schedule, the earliest restriction costs at most a factor \(p_0^{-2}\) in inverse probability, and each later one has conditional probability at least \(p_0d_\beta\). For example if \(p'>p\) and the actual output is plus, the extra uniform only needs to lie in \((p,p')\). If the output is minus, the used mark must lie in that interval within its allowed range and the spare must lie below \(p\). The other sign of the threshold shift gives the reflected estimates. These costs multiply because conditional on the state trajectory the used uniforms are independent on their respective allowed intervals, and the spare uniforms are independent.
+
+Form the full \(2^k\)-term mixed difference of the conditional terminal mean in the \(k\) selector coordinates. On the specified pattern, in the branch opposite to the actual earliest selector the next gate is independent of its selector, so that entire part of the difference cancels. In the surviving branch the earliest selector is fixed at its actual value. Repeat this argument through the gates. The only remaining difference is \(\pm\Delta_{e_0}^F\), with the same sign for all positive readouts. The quiet neighborhood ensures that the flipped input reaches the next gate as a difference at just the designated site at each such cancellation.
+
+At fixed qualifying clocks the mean square of an unrestricted \(k\)-coordinate rectangle is \(2^k\) times the spectral mass of the sets containing all \(k\) coordinates and ending at \(e_0\). This follows by applying the one-coordinate squared-difference identity \(k\) times. The preceding calculation bounds that mass below by \(c_\beta^k\lambda_{e_0}(F)\), with an absolute-in-\(k\) constant \(0<c_\beta<1\) at fixed \(\beta_c\). Thus, after averaging the clocks and decreasing \(c_\beta\) to absorb their pattern cost and two copies, one gets
+\[
+\begin{split}
+ \mathbb P\big(&\max S_A=\max S_B=e_0\in\mathcal O,\ G_{e_0,k},\
+                \{e_0,\ldots,e_{k-1}\}\subset S_A\cap S_B\big)\\
+ &\hspace{12mm}\ge c_\beta^k\,
+                       \mathbb P(\max S_A=\max S_B\in\mathcal O).
+\end{split}
+\tag{16}
+\]
+The one-sample counterpart is at least \(c_\beta^k\,\mathbb P(S_F\subset\mathcal O)\), which is \(\gtrsim c_\beta^k\) on these records for the separated probes. In particular at \(k=\lfloor\eta\log R\rfloor\), \(\eta>0\) fixed, a portion of their canonical old update spectrum at least \(cR^{-C_\beta\eta}\) contains this high-order chain at its latest event. This lower bound uses neither the Binder deficit nor a Gaussian encoding of the physical marks. The exponential cost in (16) still allows most of the spectrum to lie elsewhere.
+
 One can see the effect of spreading in an exact heat-bath control. Take \(n\) independent three-vertex ferromagnetic paths at a fixed \(\beta>0\). Sum the two endpoints in every path, with factor \(1/\sqrt{nv}\), where \(v\) is the one-path variance of their sum. Use the left and right endpoint populations as \(A,B\). In a fixed short time interval one path has positive probability of updating its center, then each endpoint once, with no other updates through the terminal time. The center's two forced successors then give each endpoint a mean difference \(2\tanh\beta\) before normalization. The local nonlinear mark test at the center retains a positive fraction by (1). Summing one such center gate per path gives order-one total two-leg mass. Every magnetic response of one path carries the factor \(n^{-1/2}\), so its squared two-leg weight is of order \(n^{-2}\), and the expectation of the full sum of squared weights is \(O(1/n)\) by the one-path fourth-moment estimate. Similarly \(K\) is a sum of independent one-path observables divided by \(nv\), with variance \(O(1/n)\). The normalized magnetization is asymptotically Gaussian and its physical fourth cumulant is the one-path fourth cumulant divided by \(nv^2\). This example concerns the unsquared local-gate test. Its paths have fixed finite diameter.
 
 ## A Gaussian-preserving comparator
