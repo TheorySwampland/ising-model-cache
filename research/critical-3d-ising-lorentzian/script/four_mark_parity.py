@@ -8,7 +8,7 @@ from math import prod
 from augmentation_ratio import subsets
 
 
-edges = [(0,4),(2,4),(0,1),(2,1),(0,3),(2,3),(1,5),(4,5)]
+edges = [(0,4),(2,4),(0,1),(2,1),(0,3),(2,3),(1,5),(3,5)]
 size = 6
 all_edges = (1 << len(edges))-1
 t = Fraction(1,5)
@@ -109,6 +109,7 @@ if __name__=="__main__":
         assert connected[rho]==reference_connected[rho]==base*g
         probability[order] += masses[rho]/norm
     p = sum(connected.values())/norm
+    assert min(probability)>0 and probability[1]!=probability[2]
     assert p==probability[1]+2*probability[2]+probability[3]
     native = tuple(range(size))
     z = spin_sum(native,[],t)
