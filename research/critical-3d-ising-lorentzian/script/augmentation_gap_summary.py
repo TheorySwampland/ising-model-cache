@@ -94,6 +94,23 @@ def report(paths):
             n, gap, same = row
             return [gap/n,coefficient*max(0,gap/n),max(0,same/n)]
         print(*key,fraction,int(sum(row[0] for row in rows)),*jackknife(rows,compare))
+    relay_groups = [(key,fraction,chains) for (key,fraction),chains in sorted(groups.items())
+                    if all("closed_steps" in d.dtype.names for d in chains.values())]
+    if relay_groups:
+        print("R half beta burn fill pairs within_one within_two within_four two_step gain_two "
+              "loop_beyond_two loop_beyond_four")
+    for key,fraction,chains in relay_groups:
+        rows = []
+        for d in chains.values():
+            k = d["closed_steps"]
+            q = d["two_step_completion"]
+            if (np.any((k==0)!=d["physical"]) or np.any((k==1)!=(d["adjacent"]>0))
+                    or np.any(q+1e-11<d["physical"]) or np.any(q>1+1e-11)
+                    or np.any(q[k>2]!=0)):
+                raise ValueError("contracted distance inconsistent with two-step completion")
+            rows.append([len(d), *(np.count_nonzero(k<=steps) for steps in (1,2,4)), q.sum(),
+                         (q-d["physical"]).sum(), *(d["loop_upper"][k>steps].sum() for steps in (2,4))])
+        print(*key,fraction,int(sum(row[0] for row in rows)),*jackknife(rows,lambda row:row[1:]/row[0]))
 
 
 if __name__=="__main__":

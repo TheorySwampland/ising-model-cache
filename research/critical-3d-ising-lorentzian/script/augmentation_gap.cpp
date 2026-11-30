@@ -1,6 +1,8 @@
 // Compare the two physical magnetic currents with independently augmented components.
 #include "magnetic_ball.hpp"
 #include "magnetic_chain.hpp"
+#include <deque>
+#include <string>
 
 class PairCut {
     const Lattice& g;
@@ -94,14 +96,63 @@ public:
     }
 };
 
+struct ShortRelay {
+    int distance=0;
+    double two_steps=1;
+};
+
+ShortRelay relay(const Lattice& g,const std::vector<unsigned char>& open,
+                 const std::vector<unsigned char>& side,DSU& component,int start,int target,int adjacent,
+                 double remaining) {
+    std::vector<int> cost(g.point.size(),std::numeric_limits<int>::max());
+    std::deque<std::pair<int,int>> todo;
+    todo.push_back({start,0}); cost[start]=0;
+    while (!todo.empty()) {
+        auto [v,level]=todo.front(); todo.pop_front();
+        if (cost[v]!=level) continue;
+        if (side[v]==2) {cost[target]=level; break;}
+        for (int e:g.adj[v]) if (e>=0) {
+            int w=g.edge[e].a^g.edge[e].b^v, next=level+!open[e];
+            if (next>=cost[w]) continue;
+            cost[w]=next;
+            if (open[e]) todo.push_front({w,next});
+            else todo.push_back({w,next});
+        }
+    }
+    std::vector<std::array<int,2>> count(g.point.size());
+    std::vector<int> used;
+    for (auto [v,w]:g.edge) {
+        if (side[v]>side[w]) std::swap(v,w);
+        if (side[v] || !side[w]) continue;
+        auto root=component.root(v);
+        auto& contacts=count[root];
+        if (!contacts[0] && !contacts[1]) used.push_back(root);
+        ++contacts[side[w]-1];
+    }
+    double closed=std::log1p(-remaining), log_miss=adjacent*closed;
+    bool middle=false;
+    for (int root:used) {
+        auto [s,t]=count[root];
+        if (!s || !t) continue;
+        middle=true;
+        double hit=std::expm1(s*closed)*std::expm1(t*closed);
+        log_miss+=std::log1p(-hit);
+    }
+    if ((cost[target]==1)!=(adjacent>0) || (cost[target]<=2)!=(adjacent>0 || middle))
+        throw std::logic_error("contracted relay distance disagrees with component adjacency");
+    return {cost[target],-std::expm1(log_miss)};
+}
+
 int main(int argc,char** argv) {
-    if (argc!=7 && argc!=8) {
-        std::cerr<<"usage: augmentation_gap R half beta burn samples seed [even_fill_fraction]\n";
+    bool distance=argc>1 && std::string(argv[argc-1])=="distance";
+    int positional=argc-distance;
+    if (positional!=7 && positional!=8) {
+        std::cerr<<"usage: augmentation_gap R half beta burn samples seed [even_fill_fraction] [distance]\n";
         return 2;
     }
     int r=std::stoi(argv[1]),h=std::stoi(argv[2]),burn=std::stoi(argv[4]),samples=std::stoi(argv[5]);
     double beta=std::stod(argv[3]),theta=std::pow(std::tanh(beta),2),fk=-std::expm1(-2*beta);
-    double fraction=argc==8 ? std::stod(argv[7]) : 1, fill=fraction*theta;
+    double fraction=positional==8 ? std::stod(argv[7]) : 1, fill=fraction*theta;
     if (r<4 || h<1 || h>70 || r>2*h || !(beta>0) || !std::isfinite(beta) || burn<1 || samples<1 ||
         !(fraction>=0 && fraction<=1)) return 2;
     auto seed=std::stoull(argv[6]);
@@ -119,7 +170,9 @@ int main(int argc,char** argv) {
     auto sweep=[&](bool keep) {red.sweep(); blue.sweep(); vac1.sweep(keep); vac2.sweep(keep);};
     for (int j=0;j<burn;++j) sweep(false);
     std::cout<<std::setprecision(12)<<"R half beta burn seed sample physical augmented shared cuts adjacent "
-             <<"direct loop_lower loop_upper fill_fraction\n";
+             <<"direct loop_lower loop_upper fill_fraction";
+    if (distance) std::cout<<" closed_steps two_step_completion";
+    std::cout<<'\n';
     for (int i=0;i<samples;++i) {
         for (int j=0;j<4;++j) sweep(j==3);
         const auto& x=red.cross_record(); const auto& y=blue.cross_record();
@@ -142,6 +195,7 @@ int main(int argc,char** argv) {
             }
         }
         double direct=0,lower=0,upper=0;
+        ShortRelay short_path;
         if (s==t) {
             cuts=cut.count(open,x,y);
         } else {
@@ -151,9 +205,12 @@ int main(int argc,char** argv) {
             auto l=flux.failure(p,side,theta,theta+(1-theta)*fk,flux1);
             auto m=flux.failure(q,side,theta,theta+(1-theta)*fk,flux2);
             lower=miss*(l[0] || m[0]); upper=miss*(l[1] || m[1]);
+            if (distance) short_path=relay(g,open,side,physical,x.a,y.a,adjacent,(theta-fill)/(1-fill));
         }
         std::cout<<r<<' '<<h<<' '<<beta<<' '<<burn<<' '<<seed<<' '<<i<<' '<<(s==t)<<' '
                  <<(shared>0)<<' '<<shared<<' '<<cuts<<' '<<adjacent<<' '<<direct<<' '<<lower<<' '<<upper
-                 <<' '<<fraction<<'\n';
+                 <<' '<<fraction;
+        if (distance) std::cout<<' '<<short_path.distance<<' '<<short_path.two_steps;
+        std::cout<<'\n';
     }
 }
