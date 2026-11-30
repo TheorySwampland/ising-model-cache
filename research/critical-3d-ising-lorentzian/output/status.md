@@ -12,6 +12,8 @@
 
 ## 本批推导
 
+在四端两两至少相距 $d$ 的原四点树图中，粗上界可乘 $C/(1+\log B_{\lfloor d^{1/10}\rfloor})$。一个固定磁化测试若保留正四阶缺口，沿该列必须有 $\chi_R/R^{3/2}\ge c\sqrt{\log\log R}$。核心在于逐壳按 $1/B_r$ 加权并保持相距甚远的两访主项系数为一。[加权两访和四源换源](../work/bubble-weighted-intersection.md)
+
 在每个充分大的截止 $X$ 之前，轴向振幅的历史最大 $M_X=2+\max_{k\le X} k^{3/2}G(ke_1)$ 满足 $\log M_X\ge c\sqrt{\log\log X}$。局部化的电流混合与精度检验只使用该截止内的振幅。[有限截止证明](../work/local-bubble-jump.md)
 
 若上端点振幅 $A(r)=r^{3/2}G(re_1)$ 整体至多为 $(\log r)^{o(1)}$，其历史最大值 $M(X)=2+\max_{r\le X}A(r)$ 也必须在每个大截止尺度满足 $\log M(X)\ge c\sqrt{\log\log X}$。长时间不长的平方和可以由稀疏大跳补回，但每个固定比例大跳都要支付相应的实际四点树图收益。因而全尺度上界 $A(r)\le\exp(o(\sqrt{\log\log r}))$ 已被排除。[已结束前缀内的真电流环及记录下界](../work/sparse-bubble-jump.md)
