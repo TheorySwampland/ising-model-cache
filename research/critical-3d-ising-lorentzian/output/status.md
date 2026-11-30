@@ -28,6 +28,8 @@
 
 ## 本批推导
 
+令 $h_R=(R\sqrt{q(R)})^{-1}$。正则 $1<p<3/2$ 时，线上均匀磁场的自由能在二次项之后有低场非解析余项；若要取得 $c/R$ 的下界，只需某固定 $s,\lambda>0$ 时，场 $\lambda h_R$ 使线上相距 $sR$ 的一对自旋损失固定比例的截断协方差。稀疏硬钉的另一检验是在 $n\sqrt{q(R)}\to K$ 时，整组钉点的远端响应相较各个单钉之和有固定比例损失。独立稀孔和有限端点互信息本身不足以提供它。[线自由能及零点](../work/magnetic-line-pressure.md) · [真实零层的接面预算](../work/magnetic-line-boundary.md) · [逐点开场和短时保护](../work/magnetic-line-ordered-response.md) · [共享号段](../work/line-endpoint-screen.md) · [真实硬电极](../work/hard-line-electrode.md)
+
 在反复出现的易感率平台上，真实有源分量的一条长腿穿越许多局部占据极低的格球；保持同一已揭前缀和同一余图，改抽球前的近端后，同一时钟能消去固定份额的磁响应。平台后的第一枚恢复尺度上，两枚宽体磁源的有限 Green 桥亦有可量化的快出球读数。真正宽体 Binder 若有常数缺口，四枚预定分离盘在同一尺度也能检出。[原格根体积、有限磁端与冷侧长度](../work/plateau-root-volume.md) · [同一前缀与首达盒](../work/plateau-magnetic-gate.md) · [保留磁腿的宽源换盘](../work/susceptibility-weighted-sewing.md)
 
 把多壳屏蔽的逆对数下界代回低频和 Mellin 推导后，宏观合柱的四个不同格点在任意预定的正开启率有 $(\log R)^{-C}$ 的原读数。在四个固定互异横点上测低频幂 $3-2p$ 时，取 $S=R/r$ 且 $\log\log R=o(\log S)$ 即足够；共用率离 $1/S$ 只差对数幂因子。[预定常数率的下界](../work/fixed-rate-column-deficit.md) · [四预定点的低频幂](../work/infrared-point-susceptibility.md)
