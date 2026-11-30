@@ -36,6 +36,8 @@
 
 ## 3. 三阶延迟响应
 
+* [x] 若 $R q(R)\to A_c>0$，四枚固定、空间分离的盘给出 Wick 减除迟滞积分 $\mathcal D_R\log R\to\infty$。完整连通 Wightman 振幅在每个固定严格类时窗也有对数幂下界。[磁盘与实时间谱公式](../work/logarithmic-retarded-contact.md)
+* [ ] 令 $R=2^j$。上一条要求 $\sum_j\mathcal D_{2^j}$ 和 $\sum_j j\mathcal D_{2^j}^2$ 都发散。尝试把其中之一从上控制在原转移谱的一份有限总质量内；若成功，将排除正 Coulomb 振幅。对其余协方差切向另检验真实首达面内的磁荷。[轴向振子总质量](../work/microscopic-oscillator-measure.md) · [有跳跃的首达测度](../work/jump-plane-entrance.md)
 * [x] 三个轴向格点前端给出单份原转移的精确三重交换子，可让四枚固定非负脉冲依次作用并在每个充分大尺度保持非零。[固定因果窗口](../work/three-arm-cubic-response.md)
 * [ ] 将临界 $p_*>1$ 子列上的有符号下界归入固定时间窗，并估计四个原归一化脉冲的尺度无关强度。[虚频平均与时间窗](../work/causal-cubic-susceptibility.md)
 
