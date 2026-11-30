@@ -4,6 +4,8 @@
 
 ## 当前进展
 
+本单元已写出排除正 Coulomb 振幅的完整论证，尚待独立复核。对每个固定非负光滑体源，原磁化采用经典因子 $R^{-5/2}$ 时，其负四阶累积量在 $R=2^j$ 上可和。若和发散，用其累积量归一会产生一份非零的正四点测度；原转移谱迫使每对外腿的 Laplacian 仅在两腿重合处有源，而三维的次数、中心反射和原磁化外场不等式共同迫使该测度为零。正 Coulomb 振幅则会使一条真实单色路径给每个尺度至少 $c/(1+j)$ 的缺口，造成矛盾。由此得到的 $Rq(R)\to0$ 仍容许方差归一的 Newton 或多质量高斯切向。[原格径向路径](../work/first-order-binder-input.md) · [原四点的累加与反射磁场方程](../work/linearized-magnetic-equation.md) · [接触分布的分类](../work/linearized-fourpoint-spectrum.md)
+
 若轴向二点满足 $Rq(R)\to A_c>0$，取四个固定且空间支撑分离的磁盘，原态的 Wick 减除正时间交换子读数满足 $\mathcal D_R\log R\to\infty$。这里 $\mathcal D_R$ 用 $2s/[\pi(1+s^2)]$ 积分，两组磁盘分别同时插入。将积分截在 $2\sqrt{\log R}$ 只花 $O(1/\log R)$；在一个固定严格类时窗，已有下界读的是完整复 Wightman 振幅。该分支允许固定四点趋于高斯，待排除的是四点缺口在每个倍增尺度都存在、却逐渐衰减的情形。[四个固定盘的迟滞读数](../work/logarithmic-retarded-contact.md) · [原四端接通率的严格对数改进](../work/convex-brownian-separator.md)
 
 同一分支上，给定真实单色磁腿首次抵达平面的前缀，在其极限闭迹以外，原增广磁簇的占据律等于从有效面入口出发的布朗桥占据律。因此从原磁端出发的一整段正时长布朗桥几乎必然落在前缀的宏观闭迹中。该闭迹具有正 Newton 容量，仍须控制原格上靠近这段桥的距离才能给四点常数下界。若另一条高斯切向的逆协方差带跳跃且 $p_*>1$，原入口测度在停止平面上反而必须零质量；排除它需证明有正份额留在任意薄的面领。[共同布朗初段](../work/brownian-initial-arc.md) · [在原格探测增厚骨架](../work/brownian-support-transfer.md) · [有跳跃的入口与原格判据](../work/jump-plane-entrance.md)
