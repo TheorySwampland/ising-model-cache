@@ -30,6 +30,8 @@
 
 ## 本批推导
 
+若易感率反复出现比例幂长的平台，进入平台的真实单点磁转移谱须在一段正质量带保留正权。平台内原有源路径穿过许多相隔的小盒，但绝大多数首次过点附近的完整分量异常薄；对两个互异磁端同时测量，局部归一逆占据的乘积可以幂次发散。全格二点另有用同一零横动量谱构造的从属随机游走 Green 核，逐点绝对误差为 $O_\epsilon(r^{-2+\epsilon})$。[两端的磁谱](../work/plateau-magnetic-spectrum.md) · [格上磁核参照](../work/lattice-magnetic-markov-reference.md) · [沿真实骨架取样](../work/plateau-thin-backbone.md) · [两枚分离端点](../work/two-gate-volume.md)
+
 假设原磁化趋于正则 Riesz 高斯场，原自旋在微观上趋零的高频带须向软偶态转移权重。在预定的四个时空窗可下界两次交换子的吸收，收缩到 Regge 构形时控制的是波包中心。固定截止的局部振子扰动同时说明，磁四点的首阶变化可只在交换子平方的二阶出现。[四窗与快度](../work/absorptive-regge-window.md) · [一粒子入射的高能吸收](../work/excited-spin-absorption.md) · [平方吸收的首阶障碍](../work/linear-absorptive-obstruction.md)
 
 正则 Riesz 分支的全高斯反设要求，沿一列双向记录，同一真实中性分量的删除给两份磁协方差造成的同时损失至少占首阶缺口的固定份额。按这项损失偏置的孔在每个固定宏观窗内占据趋零。若六阶累积量为 $o(\delta_R^{3/2})$，孔的放缩直径也趋零；若宏观孔支付正份额，最近一对 Lee–Yang 零点须独自承担四阶缺口的正份额。[一阶共同中性孔](../work/first-order-vacuum-jump.md) · [双根钟的直径与零点](../work/double-tag-vacuum-jump.md)
