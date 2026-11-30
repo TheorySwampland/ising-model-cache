@@ -4,7 +4,7 @@
 
 先攻固定宏观构形上的跃迁振幅。以下顺序是研究判断，每条都给出值得继续的信号或应当改向的原因。极限次序和原场归一化见[题面](problem.md)。
 
-优先攻固定宏观时间和固定空间位置上的下界。直接目标是四枚原磁脉冲的中心化双交换子；等价入口包括同一正开启率的三阶施场、两条物理有源磁腿的常数相遇率，以及一条时间磁线上的固定比例协方差损失。正则 $1<p<3/2$ 先追多壳逆对数界的剩余损失和稀有四端分量的几何；缺乏幂指数时，检验易感率平台迫使的真实薄路径；慢变 Newton 支继续追踪固定磁曲线与原路径的耦合。[双交换子判据](../work/vacuum-double-commutator-detection.md) · [固定率的世界线读数](../work/separated-fixed-rate-logarithm.md) · [多壳磁屏蔽](../work/annular-screening-binder.md) · [磁线响应](../work/magnetic-line-ordered-response.md) · [易感率平台](../work/susceptibility-marked-shell.md) · [当前进展](../output/status.md#当前进展)
+优先攻固定宏观脉冲的中心化双交换子。正则 $1<p<3/2$ 已有四个互异空间支撑的逆对数读数；还须为它建立与尺度无关的正下界。当前同时追踪四端已接通的稀有真实分量，检验一条独立的单色有源磁腿能否以固定概率命中其正磁容量。另一路在时间磁线上寻求固定比例的协方差损失。缺乏幂指数时检验易感率平台上的薄路径，慢变 Newton 支追踪磁曲线与原路径的耦合。[原真空交换子](../work/inverse-logarithmic-vacuum-commutator.md) · [单色腿与正容量分量](../work/connected-current-bare-probe.md) · [磁线响应](../work/magnetic-line-ordered-response.md) · [易感率平台](../work/susceptibility-marked-shell.md) · [当前进展](../output/status.md#当前进展)
 
 ## 1. 固定类时波包与偶态跃迁
 
@@ -66,6 +66,7 @@
 
 ## 5. Regge 极限
 
+* [x] 在正则分支用四个不同世界线上的固定正形状，同时检验全部 $24$ 个 Wightman 排列。在固定严格光锥余量的紧窗，每种连通读数均有逆对数下界；在余量 $(\log R)^{-b}$、$0<b<1$ 的增长快度窗，仍有 $R^{-o(1)}$ 的读数。[真实紧窗与转移能带](../work/compact-regge-magnetic-pulse.md)
 * [x] 在相反的任意固定快度 $\eta\ge1$，以四个真实分离磁脉冲取得每个充分大尺度上 $e^{-C(1+\eta)R^3}$ 的 Wick 减除双交换子下界。对移向光锥的波包，固定实验室能窗的常数份额足以传给固定测试，单纯的快度增长上界不够。[相反快度磁包及能窗传递](../work/regge-boost-transfer.md)
 * [ ] 证明原四磁包的 Wick 减除吸收在某个固定实验室能窗内保有尺度无关的余量；可用两只正频率磁窗要求的双粒子态数与真实绕圈热迹比较。[原图正频率与接缝观测](../work/regge-dispersion.md)
 考虑两对波包之间的大相对快度。连续运动学的一种约定是在 Regge 第二张面上取 $z=s e^\xi,\ \bar z=s e^{-\xi}$，令 $s\downarrow0$、$\xi$ 固定。格点上用四个波包的位置、宽度、实时间次序定义族，用交比标记其宏观几何。比较两种有序乘积并扣除用同模型二点函数形成的 Wick 项。[Conformal Regge theory](https://arxiv.org/abs/1209.4355) · [Lorentzian inversion 与 Regge 有界性](https://arxiv.org/abs/1703.00278)

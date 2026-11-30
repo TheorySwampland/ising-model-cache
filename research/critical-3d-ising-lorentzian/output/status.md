@@ -8,9 +8,9 @@
 
 四条预定、横向互异的世界线可用同一指数率分别施场并在指定点读取三阶因果导数。在严格记录的非高斯切向上，除离散例外外，每个固定正率都给非零极限；高斯时固定正率给零。正则 $1<p<3/2$ 时，原模型本身在除对数容量零的例外集外，每个固定率都有 $\exp[-(\log\log R)^{C_\lambda}]$ 的绝对值子列下界。若允许 $\lambda_r\to0$，有符号的响应可按 $\lambda_r^{-(3-2p)+o(1)}$ 发散，此时施场时长也增长。[固定纯率的切向判据](../work/pure-point-switch.md) · [宏观四点的固定率估计](../work/separated-fixed-rate-logarithm.md) · [临界低频幂](../work/infrared-point-susceptibility.md) · [最慢幂分支](../work/binder-causal-record.md)
 
-与反演公式直接相关的观测是两个原磁交换子的连通真空期望。在具有连续尖时磁迹的切向，非高斯当且仅当一枚空间分离对的中心化交换子有正的真空范数；将整对平移到指定远区中的适当位置，四份支撑均可互异。无须预设共形对称性。对原模型量得常数仍是待证步骤。[真空双交换子的双向判据](../work/vacuum-double-commutator-detection.md) · [融合磁对已能激发的低偶谱](../work/fused-commutator-absorption.md)
+与反演公式直接相关的观测是两个原磁交换子的连通真空期望。在具有连续尖时磁迹的切向，非高斯当且仅当一对空间分离磁包的中心化交换子具有正的真空范数。在上述正则 $1<p<3/2$ 分支上，四个横向互异的原磁包可以先固定，真连通双交换子的绝对值沿子列至少为 $(\log R)^{-C_m}$。每个实时间形状的全部导数都可具有任意预定有限阶 $m$ 的绝对矩。若固定 Schwartz 形状，则对任意预定 $H(R)\to\infty$ 可保住 $(\log R)^{-H(R)}$。固定光锥余量的严格 Regge 紧窗另给全部有序四点逆对数下界；有符号相减后的吸收量仍由前一实验估计。[原真空平方与四磁包](../work/inverse-logarithmic-vacuum-commutator.md) · [非高斯切向的双向判据](../work/vacuum-double-commutator-detection.md) · [紧 Regge 窗](../work/compact-regge-magnetic-pulse.md)
 
-在严格平方可积的高斯切向反设下，真实双真空分量的占据给出强度一的 Poisson 圈集；带源图中的分量按 Wick 配对分解为独立 Green 桥及独立的中性圈。原有序单色骨架承载其增广磁桥的极限占据。两枚独立桥的真实同格点相交已有局部时极限；从这些交点提取两份原有源电流以常数概率接通的事件，是当前的几何障碍。[原格真空圈](../work/vacuum-loop-occupation.md) · [全部磁端的配对与占据](../work/source-strand-occupation.md) · [同格点交数和附加真空的桥接](../work/poisson-loop-contact.md)
+在正则全高斯反设下，原四磁端已经接通的条件律出现进一步约束。沿适当记录，同一稀有分量可以任意接近一的概率在四个原端窗中都具有正磁容量。一条独立磁腿加上一份真空后，以正概率命中该分量。单独抽这条有源电流时，命中率却必须与删去稀有分量后的相对二点损失同阶，至多为 $C\sqrt{\delta_R}$，其中 $\delta_R$ 为原四阶缺口。当前正攻这两种命中之间的差异，或用单温近邻键的作用直接建立固定比例的磁响应。[四窗同时有质量](../work/connected-current-mass.md) · [单色第三腿的双向比较](../work/connected-current-bare-probe.md) · [同格点交数与真空桥接](../work/poisson-loop-contact.md) · [有真实键的壳面顶点](../work/bond-aperture-vertex.md)
 
 在 $1<p<3/2$ 的纯 Riesz 二点切向上，已有一个尺度无关的**原迟滞信号**。远侧是一枚预先固定、在指定空间开窗和严格正实时间取值的普通线性磁化；零时刻在另一磁盘对原自旋符号作一项有界读数。每个尺度把这张原表冻结，在同二点格高斯场上用完全相同的符号、查表和波包，参照读数趋于零。原表仍依赖随格距增长的微观自旋数；尚未把这一端换成固定宏观磁化泛函。[同一磁盘查表在原模型及对照中的两种响应](../work/local-magnetic-shear.md#一枚固定的远侧线性磁源) · [对增长范围磁单项的限制](../work/growing-odd-magnetic-source.md)
 
