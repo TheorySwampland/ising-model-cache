@@ -14,6 +14,8 @@
 
 ## 本批推导
 
+对一枚真实端到端顶点割，拆开本站的星形邻域即可读取两臂权。正 Coulomb 分支中，两处相距 $r$ 的顶点同时成为真割点的概率至多 $C/[R(1+r)\sqrt{1+\log\log(3+r)}]$；构造正容量还需两访与单访自然割点权的相对下界和上界。[拆点及中段删除公式](../work/current-cutpoint-palm.md)
+
 在正 Coulomb 分支，若真实磁弧在 $\epsilon$ 粗格上有截断能量受控的电荷，且盒权平方和至多 $C\epsilon^{1+b}$，其格距以下的费用至多 $C[1+\epsilon^b\log(\epsilon R)]$。所以布朗割点的捕获只需达到负对数幂的空间分辨率。给出的简单格路例表明仅靠这两项粗资料不能降低该阈值。[粗格电荷与原蓝磁桥](../work/cutpoint-energy-tail.md)
 
 在正 Coulomb 分支，同一镜面上，单色骨架的真实命中率、Brownian 反射比和原增广簇命中率依序排列。差值分别由首抵前缀的余图与真实边界似然的 $\chi^2$ 费用读取。若 $p_R\log R$ 有界，一列原单色骨架须以正概率伸出 Brownian 占据支撑。[镜面预算与不可见穿越](../work/folded-brownian-barrier.md)
