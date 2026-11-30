@@ -52,7 +52,7 @@ def corrected(chains):
 def sparse_stats(cache):
     result={}; diagnostics={}
     for v,rects in sorted(cache.items()):
-        vals=[]; quality=[]; half_changes=[]; jack_changes=[]
+        vals=[]; quality=[]; chain_quality=[]; half_changes=[]; jack_changes=[]
         for j,cs in sorted(rects.items()):
             if len(cs)!=4 or any(set(ch)!=set(range(4)) or
                   any(len(x)!=(8 if v<=0 else 1) for x in ch.values()) for ch in cs.values()):
@@ -64,12 +64,14 @@ def sparse_stats(cache):
                 for ik,ch in cs.items():
                     raw=[q for c in range(4) for q in ch[c]]
                     quality.append(fmean(q[2] for q in raw)**2/fmean(q[3] for q in raw))
+                    chain_quality.extend(fmean(q[2] for q in blocks)**2/fmean(q[3] for q in blocks)
+                                         for blocks in ch.values())
                     halves=[one({c:ch[c][a:b] for c in range(4)}) for a,b in ((0,4),(4,8))]
                     shifts.append(halves[1]-halves[0])
                     corrections.append(corrected(ch)-cells[ik])
                 half_changes.append(fmean(shifts));jack_changes.append(fmean(corrections))
         result[v]=vals
-        if v<=0: diagnostics[v]=(quality,half_changes,jack_changes)
+        if v<=0: diagnostics[v]=(quality,half_changes,jack_changes,chain_quality)
     return result,diagnostics
 
 
@@ -141,14 +143,29 @@ def report(cal,primary,fixed):
               f"calibration_se={math.sqrt(c):.8f}, total_se={math.sqrt(p+c):.8f}")
     print(f"fixed-input theta={fmean(fixed_vec):.8f}; components sum={sum(point):.8f}; "
           f"self-calibrated difference={fmean(full)-fmean(a):.8f}")
+    p1,c1=cov_parts(1,1);p2,c2=cov_parts(2,2);p12,c12=cov_parts(1,2)
+    print(f"combined retuning: difference={point[1]+point[2]:.8f}, "
+          f"total_se={math.sqrt(p1+c1+p2+c2+2*(p12+c12)):.8f}")
+    def strength(data,v):
+        return sum(n*data[0][v][j] for j,(n,b) in data[2].items())
+    wa,wb=strength(old_data,0),strength(new_data,0)
+    sixth=-2*point[1]/(wa-wb)
+    sixth_cal=math.hypot(VOLUME["BILAYER"]["jack"](
+        [-2*x/(strength(old_data,v)-wb) for v,x in enumerate(old_cal[1],1)]),
+        VOLUME["BILAYER"]["jack"]([-2*x/(wa-strength(new_data,v)) for v,x in enumerate(new_cal[1],1)]))
+    sixth_prod=2*math.sqrt(p1)/(wa-wb)
+    print(f"positive-weight repeated-site sixth cumulant: {sixth:.8f}, production_se={sixth_prod:.8f}, "
+          f"calibration_se={sixth_cal:.8f}, total_se={math.hypot(sixth_prod,sixth_cal):.8f}")
     for i,j in ((0,1),(0,2),(1,2)):
         p,c=cov_parts(i,j)
         print(f"component covariance {ORDER[i]}/{ORDER[j]}: production={p:.10g} calibration={c:.10g}")
-    quality,half,jack=diagnostic[0]
+    quality,half,jack,chain_quality=diagnostic[0]
     half=[x-lam*y for x,y in zip(half,diagnostic[-1][1],strict=True)]
     jack=[x-lam*y for x,y in zip(jack,diagnostic[-1][2],strict=True)]
-    print(f"physical FK weight: mean log R2={fmean(-math.log(y) for y in quality):.7f}, "
-          f"ESS min/median/mean={min(quality):.6f}/{median(quality):.6f}/{fmean(quality):.6f}")
+    log_groups=[fmean(-math.log(y) for y in quality[j:j+4]) for j in range(0,len(quality),4)]
+    print(f"physical FK weight: mean log R2={fmean(log_groups):.7f} ({stdev(log_groups)/math.sqrt(len(log_groups)):.7f}), "
+          f"field ESS min/median/mean={min(quality):.6f}/{median(quality):.6f}/{fmean(quality):.6f}, "
+          f"individual-chain ESS min/median={min(chain_quality):.6f}/{median(chain_quality):.6f}")
     print(f"old-minus-new matched correction late/early shift={fmean(half):.8f} "
           f"({stdev(half)/math.sqrt(len(half)):.8f}); ratio block jackknife shift={fmean(jack):.8f} "
           f"({stdev(jack)/math.sqrt(len(jack)):.8f})")

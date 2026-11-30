@@ -116,9 +116,14 @@ def cal_summary(path):
         distance+=n*b*b*(1/math.sqrt(new[1][0]*w1)-1/math.sqrt(old[1][0]*w0))**2
         q=w1/w0
         log_second+=n*(math.log(q)-.5*math.log(2*q-1)) if q>.5 else math.inf
+    def fixed_a(i,j):
+        return sum(new[2][p][0]*(math.sqrt(new[0][j][p])-math.sqrt(old[0][i][old_map[tuple(xyz)]]))**2
+                   for p,xyz in new[3].items())
+    fixed_se=math.hypot(BILAYER["jack"]([fixed_a(i,0) for i in range(1,13)]),
+                        BILAYER["jack"]([fixed_a(0,j) for j in range(1,13)]))
     M=max(1.,max(abs(1+2*(1/math.sqrt(q)-1)) for q in ratios))
     print(f"fixed source weight ratios range [{min(ratios):.7f},{max(ratios):.7f}], "
-          f"E||h_new-h_old||^2={field_dist:.8g}, 1-u_new.u_old={distance/2:.8g}")
+          f"E||h_new-h_old||^2={field_dist:.8g} ({fixed_se:.8g}), 1-u_new.u_old={distance/2:.8g}")
     print(f"outer Gaussian E r^2={math.exp(log_second):.8g}, ESS proxy={math.exp(-log_second):.8g}, "
           f"M={M:.8g}, conservative physical E log R2={(1+4*M**4)*field_dist:.8g}, "
           f"physical ESS bound={math.exp(-(1+4*M**4)*field_dist):.8g}")
@@ -127,7 +132,7 @@ def cal_summary(path):
     right={tuple(c):i for i,c in y[3].items()}
     parts=[]
     for v in range(13):
-        stats=dict(shared=0.,only20=0.,only28=0.,overlap=0.)
+        stats=dict(shared=0.,only20=0.,only28=0.,overlap=0.,spin_lower=0.,missing_window=0.)
         counts=dict(shared=0,only20=0,only28=0)
         for coord in left.keys()|right.keys():
             i,j=left.get(coord),right.get(coord)
@@ -139,7 +144,11 @@ def cal_summary(path):
             if key=="shared":
                 if n!=y[2][j][0]: raise ValueError("shared orbit changed multiplicity")
                 stats["overlap"]+=n*x[2][i][1]*y[2][j][1]/(a*b*math.sqrt(x[1][v]*y[1][v]))
+                stats["spin_lower"]+=n*x[2][i][1]*y[2][j][1]/(b*b*math.sqrt(x[1][v]*y[1][v]))
+            elif key=="only20":
+                stats["missing_window"]+=n*x[2][i][1]/math.sqrt(x[1][v])
         stats["total"]=sum(stats[k] for k in counts)
+        stats["spin_upper"]=stats["spin_lower"]+stats["missing_window"]
         parts.append(stats)
     print("same-box support counts",counts)
     for key,value in parts[0].items():
@@ -203,6 +212,8 @@ def controlled_values(path):
             us=list(coords[v,j].values())
             z1=fmean(l*l+r*r-1 for l,r in us)
             z2=fmean(l*r for l,r in us)
+            rec["control_radius"]=z1
+            rec["control_product"]=z2
             rec["controlled_direct"]=rec["direct"]-CONTROL[0]*z1-CONTROL[1]*z2
             rec["controlled_minus_stein"]=rec["controlled_direct"]-rec["stein"]
     return vals,halves,ess
@@ -215,6 +226,11 @@ def control_summary(path):
         p=stdev(x)/math.sqrt(len(x))
         c=BILAYER["jack"]([fmean(row[key] for row in v) for k,v in vals.items() if k])
         print(f"{key}: mean={fmean(x):.8f} production_se={p:.8f}, calibration_se={c:.8f}, total_se={math.hypot(p,c):.8f}")
+    a=[r["controlled_direct"] for r in vals[0]]; b=[r["stein"] for r in vals[0]]
+    ac=[fmean(r["controlled_direct"] for r in v) for k,v in vals.items() if k]
+    bc=[fmean(r["stein"] for r in v) for k,v in vals.items() if k]
+    print(f"controlled/Stein covariance of means: production={covariance(a,b)/len(a):.10g}, "
+          f"calibration={jack_cov(ac,bc):.10g}, correlation={covariance(a,b)/(stdev(a)*stdev(b)):.5f}")
 
 
 def budget(ledger):
@@ -224,6 +240,10 @@ def budget(ledger):
     old=controlled_values(BASE["output"](20,"production"))[0]
     reference=[r["controlled_direct"] for r in old[0]]
     original=[r["direct"] for r in old[0]]
+    z1=[r["control_radius"] for r in old[0]];z2=[r["control_product"] for r in old[0]]
+    a,b,c=variance(z1),covariance(z1,z2),variance(z2)
+    d,e=covariance(z1,original),covariance(z2,original)
+    print(f"old independent-training coefficients: {(c*d-b*e)/(a*c-b*b):.9f}, {(a*e-b*d)/(a*c-b*b):.9f}")
     old_se=math.sqrt(variance(original)/len(original)+BILAYER["jack"](
         [fmean(r["direct"] for r in v) for k,v in old.items() if k])**2)
     nominal=[]; guarded=[]
@@ -270,7 +290,8 @@ def comparison(dirpath,cal,key="controlled_direct"):
     off=-prod[1]+cbc-cb
     q=(vb*wa**2-2*off*wa*so+va*so**2)/(va*vb-off**2)
     print(f"{key} (20,20), (20,28), (28,28):",", ".join(f"{x:.8f}" for x in central))
-    for name,mean,p,c in (("wall",wa,pwa,jwa),("source",so,pso,jso),("endpoint",wa+so,prod[0]+prod[2],ca+cc)):
+    for name,mean,p,c in (("wall",wa,pwa,jwa),("source",so,pso,jso),("endpoint",wa+so,prod[0]+prod[2],ca+cc),
+                          ("source_minus_wall",so-wa,prod[0]+4*prod[1]+prod[2],ca+4*cb+cc-4*cbc)):
         se=math.sqrt(p+c)
         print(f"{name}: difference={mean:.8f} production_se={math.sqrt(p):.8f} calibration_se={math.sqrt(c):.8f} "
               f"total_se={se:.8f} interval=[{mean-1.96*se:.8f},{mean+1.96*se:.8f}]")
