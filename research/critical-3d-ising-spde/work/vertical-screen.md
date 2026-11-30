@@ -50,3 +50,20 @@
 因为 \(Y_2\) 的 Dirichlet 能量至多 \(C\sum_i a_i^2\)。在给定探针和原记录尺度后，充分大的有限盒的二点数据及竖键可逼近无限态对象，(1)–(5) 的原模型陈述以此顺序成立。对记录的时间或未穷竭环境不要求预先有紧的无限维点态极限。
 
 在 \(p_*<3/2\) 的严格记录上，若 \(d=D_R\to0\)，则 \(\gamma=1\) 或 \(\gamma=1-\lambda\sqrt d\) 时均有 \(V_\gamma\ge c_\lambda d^{-1/2}\)。由 (4)，在 (3) 实际选中的位置，把有符号场下磁响应除以 \(F_i\)，其损失期望至多为 \(C_\lambda\sqrt d\)。即使要求传播年龄至少 \(c_\lambda'\chi_R/\sqrt d\)，仍可保留至少半数概率，条件平均损失也只多一个固定因子。反向在 \(\gamma=1\)，若这个晚时翻转实验以统一的正概率给出固定正比例的屏蔽，便可排除该子列的高斯化。这里提出的未决估计直接涉及被测位置的原自旋协方差，而非竖边辅助坐标中的正负局部恢复力。
+
+## 零竖场处的三阶系数
+
+写 \(\rho_\gamma=\langle Y_1Y_2\rangle_\gamma/V_\gamma\)。式 (2) 给所有图上 \(\rho_\gamma\le\gamma\)。两者之差的三阶系数可在**独立两层**时计算。记 \(K_{aijk}=-\kappa_4(Y,\sigma_i,\sigma_j,\sigma_k)\)，\(M_{aijk}=\mu(Y\sigma_i\sigma_j\sigma_k)\)。则在每个固定有限探针的无限自由态上
+\[
+  \lim_{\gamma\downarrow0}\frac{\gamma-\rho_\gamma}{\gamma^3}
+   = \frac16\sum_{ijk}w_iw_jw_k K_{aijk}M_{aijk}
+   =: c_{3,R}.
+                                                                         \tag{6}
+\]
+确实，条件均值 \(f(\tau)\) 是带场配分函数的对数源导数。对外场 \(\gamma w_i\tau_i\) 展开，其一次项是 \(\gamma Y_2\)，三次项是 \(-\gamma^3\sum w_iw_jw_k K_{aijk}\tau_i\tau_j\tau_k/6\)。因此 \(\operatorname{Cov}(H,Y_2)/(\gamma^3 V_\gamma)\) 在零点取 (6)，由于零耦合下第二层即为 \(\mu\)，\(V_0=1\)。每个固定 \(R\) 只对有限自旋集加场，泰勒系数可直接在原无限态中求取。
+
+在上述严格记录上，若二点内区上包络指数为 \(p'<3/2\)，则
+\[
+                   c\,D_R\le c_{3,R}\le C\,D_R^{\,1-p'/3}.           \tag{7}
+\]
+GKS 给 \(M_{aijk}\ge F_iG(j,k)\)，且在支撑上 \(G(j,k)\ge c F_jF_k\)。故正的求和直接给下界。对上界，用 Wick 上界 \(M_{aijk}\le F_iG(j,k)+F_jG(i,k)+F_kG(i,j)\)。对于第一项，相当于在四点求和 \(\sum_{ijk}a_i a_j a_k K_{aijk}=D_R\) 里用 \(G(j,k)/(F_jF_k)\) 作权。若 \(|j-k|_\infty>\delta R\)，它至多为 \(C\delta^{-p'}\)。在余区用切换上界 \(K_{aijk}\le2F_jG(i,k)\)，再用 \(\sum_i a_iG(i,k)=F_k\)，其贡献至多为 \(2\sum_{|j-k|\le\delta R}a_j a_k G(j,k)\le C(\delta+R^{-1})^{3-p'}\)。其它配对相同。取 \(\delta=\min(1,D_R^{1/3})\)，并用重根下界 \(D_R\ge2/|\operatorname{supp}a|\)，得 (7)。一个独立自旋的 \(\rho_\gamma=\tanh\gamma\)，(6) 给 \(c_{3,R}=1/3\)。因而这一小耦合测量同时给非高斯性的双向判据；主要难点已集中到真实耦合附近的响应能否持续偏离其高斯值。
