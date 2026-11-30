@@ -42,6 +42,10 @@ $$
 
 将 (2) 中的 $M$ 独立取为 $B_z$ 中按 $1-e^{-1/R^2}$ 入选的点集，(5) 使 $E[1-\exp(-|K\cap B_z|/R^2)\mid\alpha]\ge c'_\epsilon>0$。因 $1-e^{-u}\le\mathbf1_{u>\eta}+\eta$，取 $\eta=c'_\epsilon/2$ 就是 (1)。该结论指计到的点在原标记簇中；连接它们到 $z$ 的路径可以暂时离开球。
 
+## 原方差记录上的结论
+
+固定 $\epsilon>0$ 时，(1) 实际在本单元的**全部 SQ 记录**成立，阈值按该尺度自己的占据单位改为 $c_\epsilon R^3h_R$，其中 $h_R=G(16Re_1)$。这里无需 Coulomb 幂律或高斯反设。在前方有宏观余量的两个固定小窗间，自由内盒给 $c_\epsilon h_R\le G_D(x,w)\le C_\epsilon h_R$。SQ 全格行和 $\chi_{C R}\le C R^3h_R$，且 $V$ 每站至多 $C/R^3$，所以 $\sup_i G_D(i,V)\le C h_R$。用这些量逐项替代 (3) 中的 $R^{-1}$，(4) 的相对常数下界原样成立。于是在 (5) 中得到 $EN\ge c_\epsilon R^3h_R$、$EN^2\le C_\epsilon R^3h_R\,EN$。相同的逐探测集比较与独立稀标传给全图真空。这里的球半径是先固定的宏观比例；不同 $\epsilon$ 的常数不作一致断言。[SQ 内外尺度的原预算](ordered-packet-supply.md) · [任意固定内窗的真实自由二点](interior-point-correlation.md)
+
 ## 半径缩小时的费用
 
 只用双侧 Coulomb 界，还能给 $1\ll r\le\epsilon_0 R$ 一个统一的幂次版本：存在固定的 $C,B>0$，使
