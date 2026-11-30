@@ -14,6 +14,8 @@ c(s)=\frac{s^2}{2}e^{-s^2/2}(1+e^{-s^2/2}),\qquad C(s)=s^2e^{s^2/2}.
 
 对于任意确定的非负根对权重，两边均可直接加权求和。取权重 \(a_xa_y\)，有 \(\sum a_xa_y T_{xy}(s)=1-\operatorname{Var}_sY\)，\(\sum a_xa_y H_{xy}=(3-\mathbb E_0Y^4)/2\)。已有 Lee–Yang 乘积给出更锋利的标量常数。式 (1) 的用途是保留根点的空间分辨率。[有限强度的标量比较](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-inverse-02.md) · [原场外场响应 CA9](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
 
+以下 (2) 的平方配分函数比沿用 [WR5](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md)，对 (3) 取源平均的恒等式已见[删域电荷原稿 (1)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md)。本稿复写这两步以固定归一化；随后用有序 Wick 增量作有限场的逐记录双边估计。
+
 在零场取两路独立随机电流，源分别是 \(\{x\}\triangle\{y\}\) 和空集。令 \(C_x\) 为并支撑中包含 \(x\) 的顶点分量，保留孤立根。对 \(D\subset\Lambda\) 定义
 \[
 M_D(s)=\mathbb E_{D,0}\exp\!\left(s\sum_{i\in D}a_i\sigma_i\right),\qquad
