@@ -1,0 +1,3 @@
+cube8_direct_pairs=65536 masks=256 fixed_genie=101 posterior_phi_variance=0.911283909867988 posterior_genie_variance=0.608096726979542 signed_posterior_cov=0.360301146928427
+independent_dimer_all_genie_posteriors=4 analytical_variance=pass
+zero_strength_all_Walsh_and_site_derivative_checks=pass
