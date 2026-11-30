@@ -52,6 +52,40 @@
 \]
 下界在真实联合律和两个边际的独立乘积之间作二元检验。前者以趋一概率满足 \(A>u-\epsilon,\ \|PX(s)\|^2\le(1+\epsilon)m\)。后者在同一事件的概率至多为 \(\exp[-(u-\epsilon)^2m/(2(1+\epsilon))]\)，因为其场边际仍是标准白。用二元相对熵下界并令 \(\epsilon\downarrow0\)。上界由数据处理只需看初态。投影后的 \(\mathsf P\) 初态联合律相对 \(\gamma_P\otimes\mu\) 的对数密度为 \(u\langle Pg,PX(0)\rangle-t\|PX(0)\|^2/2\)。其在 \(\mathsf Q\) 下的期望为 \(tm/2+O_t(\sqrt m+1)\)：换回 \(\mathsf P\) 时，纯态范数平方的中心化误差有界，独立噪声与 \(PX(0)\) 的配对二阶矩等于 \(m\)，而 \(L_t^{-1}\) 的二阶矩有统一界。再加 \(D(\mathsf Q\Vert\mathsf P)\le C_t\) 即得上界。
 
+## 真白场信息的有限尺度损失
+
+式 (3) 的上界在每个有限尺度其实精确至 \(tm/2\)。固定正交补的白场 \(Qg\)（这里 \(Q=I-P\)），对 \(Pg\) 使用高斯对数 Sobolev 不等式。条件自旋似然对 \(Pg\) 的得分为 \(uP(X-\mu_gX)\)。因此
+\[
+       I_{\mathsf Q}(Pg;\sigma(0))
+       \le I_{\mathsf Q}(Pg;\sigma(0)\mid Qg)
+       \le \tfrac t2 E_\gamma\operatorname{tr}(P H_g P)
+       \le tm/2 .                                                       \tag{3a}
+\]
+第一步用两组白场独立，末步用块平均矩阵的每一项非负与 DSS。它也上盖从整条撤场热浴轨迹所得的相应互信息。
+
+在 (2) 的原热浴时长及块径上，两次测量之间的**绝对信息损失**满足
+\[
+             I_{\mathsf Q}(Pg;\sigma(0))
+                  - I_{\mathsf Q}(Pg;PX(s_R))\longrightarrow0.         \tag{3b}
+\]
+下面的比较容许真实独立场的条件律随全部初态改变。记 \(L_P(y)\) 为标准白底上的粗数据植入似然，\(y=Pg\)，亦即 \(L_P=E_\gamma[L_t\mid Pg]\)。在全轨迹植入律上乘 \(1/L_P(Pg)\)，得中间律 \(\widetilde{\mathsf Q}\)。因为块投影强趋恒等而资料似然在共同白底的 \(L^{1+\epsilon}\) 强收敛，且所有逆矩一致，
+\[
+ D(\mathsf Q\Vert\widetilde{\mathsf Q})
+       =E_\gamma[\log L_P(Pg)-\log L_t(g)]\to0 .
+\]
+固定初态后，\(\widetilde{\mathsf Q}\) 中 \(y\) 的分布 \(K^a\) 只依赖 \(a=PX(0)\)，其密度正比于 \(e^{u y\cdot a}\gamma_P(dy)/L_P(y)\)。\(L_P\) 是实线性指数的正混合，故 \(\log L_P\) 凸，\(K^a\) 在欧氏空间中至少一强凸，任意方向的中心对数矩母函数至多为单位高斯的值。具体地，Brascamp–Lieb 给每个 \(a\) 的协方差至多为 \(I\)，再沿任一线性偏向积分即可。[Brascamp–Lieb 方差不等式](https://doi.org/10.1016/0022-1236(76)90004-5)
+
+令 \(\pi_x\) 为真实制备给定初态 \(x\) 后 \(y\) 的分布。取边际、分解上面的熵，得 \(e_R=E_{\mathsf Q}D(\pi_x\Vert K^{a})\to0\)。因动力不再看场，用 \(K^b,\ b=PX(s_R)\) 作为预测初始标签的核，(3b) 左侧在零与 \(E_{\mathsf Q}\log(d\pi_x/dK^b)(y)\) 之间。写出两指数族的对数密度差，以对数配分函数的 Hessian 界及熵变分公式得到
+\[
+ E_{\mathsf Q}\log(d\pi_x/dK^b)(y)
+ \le e_R+u\sqrt{2e_R\,E_{\mathsf Q}\|a-b\|^2}
+           +\tfrac t2 E_{\mathsf Q}\|a-b\|^2 .
+\]
+这里给定 \(x,b\) 时 \(y\) 的条件律仍为 \(\pi_x\)，且
+\(\|E_{\pi_x}y-E_{K^a}y\|^2\le2D(\pi_x\Vert K^a)\)。
+
+最后，(1) 的总平方移动在 \(\mathsf Q\) 下也趋零。记 \(Z=\|a-b\|^2\)。在 \(\mathsf P\) 下有 \(EZ\le Cx_R^{3-p-3a_*}\)，此处 \(a_*\) 表示 (2) 的指数；而每个固定阶 \(\|Z\|_{L^k(\mathsf P)}\le C_k m\le C_k x_R^{-p a_*}\)，由各非负块源的零场 Wick 矩界和 Minkowski 得到。在 \(L^1,L^k\) 之间插值，只把指数升高一个足够小的固定量，仍保留 \(x_R\) 的正幂。用全轨迹换律的任意固定逆似然矩即得 \(E_{\mathsf Q}Z=o(1)\)。这证明 (3b)：在真正白场中，粗化的末时快照甚至保留初态粗标签互信息中量级为一的修正。
+
 ## 消去普适首项后的非高斯读数
 
 在完全零场的测量实验 \(\mathsf P\) 中，只保留 \(G_0=Pn+uPX(0)\) 与末时的 \(PX(s)\)。任意有限格上有两个单侧关系
