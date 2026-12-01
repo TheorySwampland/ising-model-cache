@@ -124,7 +124,7 @@
 以下给出物理时间的算子界。设 \(K=P^*\mathcal H P\)，且 \(\|(\mathcal H P-PK)f\|^2\le b\langle f,Kf\rangle\)。对每个物理频率 \(z_0>0\)，有
 
 \[
- \frac{K}{K+z_0+b}\ \preceq+       P^*\frac{\mathcal H}{\mathcal H+z_0}P+          \preceq\ \frac{K}{K+z_0}.                                   \tag{12}
+ \frac{K}{K+z_0+b}\ \preceq P^*\frac{\mathcal H}{\mathcal H+z_0}P \preceq\ \frac{K}{K+z_0}.                                   \tag{12}
 \]
 
 中项是以速率 \(z_0\) 独立取指数滞后时，真实后验平稳平方增量的一半。上界由压缩后的逆算子不等式给出。下界将中项的变分式限制到试探 \(Pg\)，得到
