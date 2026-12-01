@@ -1,0 +1,6 @@
+1296 time blocks within 162 independent thermal chains; 3401856 retained physical SW sweeps
+16384 signed single-layer Walsh records; 17472 complete hard-data sign forecasts
+All 12 sign laws normalized/positive; target centering and opposite parities agree
+All quadratic-complement decompositions, report links and formula delimiters agree
+Strongest absolute cold/hot or time-window z=2.780130 R=8 connected_source_square_pair ordered_minus_iid
+The listed diagnostic z scores share the same thermal chains.
