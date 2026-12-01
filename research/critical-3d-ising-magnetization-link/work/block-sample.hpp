@@ -97,30 +97,33 @@ struct Chain {
             }
         }
     }
+    static int clusterRoot(std::vector<int>& forest,int v) {
+        while (forest[v]>=0) {
+            int p=forest[v];
+            if (forest[p]>=0) forest[v]=forest[p];
+            v=forest[v];
+        }
+        return v;
+    }
+    void sampleBonds(std::vector<int>& forest,Rng& bonds) const {
+        forest.assign(spins.size(),-1);
+        std::uniform_real_distribution<double> coin;
+        for (int v=0; v<int(spins.size()); ++v) for (int axis=0; axis<3; ++axis) {
+            const int w=grid.neighbors[v][2*axis+1];
+            if (w==v || spins[v]!=spins[w] || coin(bonds)>=open) continue;
+            int a=clusterRoot(forest,v), b=clusterRoot(forest,w);
+            if (a==b) continue;
+            if (forest[a]>forest[b]) std::swap(a,b);
+            forest[a]+=forest[b]; forest[b]=a;
+        }
+    }
     void multicluster(int sweeps) {
         if (!sweeps) return;
-        std::vector<int> forest(spins.size());
-        auto root = [&](int v) {
-            while (forest[v] >= 0) {
-                int p=forest[v];
-                if (forest[p]>=0) forest[v]=forest[p];
-                v=forest[v];
-            }
-            return v;
-        };
-        std::uniform_real_distribution<double> coin;
+        std::vector<int> forest;
         for (int step=0; step<sweeps; ++step) {
-            std::fill(forest.begin(),forest.end(),-1);
-            for (int v=0; v<int(spins.size()); ++v) for (int axis=0; axis<3; ++axis) {
-                const int w=grid.neighbors[v][2*axis+1];
-                if (w==v || spins[v]!=spins[w] || coin(rng)>=open) continue;
-                int a=root(v), b=root(w);
-                if (a==b) continue;
-                if (forest[a]>forest[b]) std::swap(a,b);
-                forest[a]+=forest[b]; forest[b]=a;
-            }
+            sampleBonds(forest,rng);
             for (int v=0; v<int(spins.size()); ++v) if (forest[v]<0) queue[v]=(rng()&1)?1:-1;
-            for (int v=0; v<int(spins.size()); ++v) spins[v]=queue[root(v)];
+            for (int v=0; v<int(spins.size()); ++v) spins[v]=queue[clusterRoot(forest,v)];
         }
     }
     Field read(const std::string& model,int skips, int stride = 0) {
