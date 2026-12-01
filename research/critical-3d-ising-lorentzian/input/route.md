@@ -8,6 +8,9 @@
 
 ## 1. 固定类时波包与偶态跃迁
 
+* [x] 当轴向二点的对数衰减下指数 $p_*<6/5$，在一列具有统一平方磁核上盖的真实尺度取得常数级中心化双交换子，允许二点没有正则变化。[四根接触后的体积界与 $6/5$ 条件](../work/strict-record-volume-bound.md) · [四盘的真空读数](../work/square-integrable-lorentzian-witness.md)
+* [ ] 在 $6/5\le p_*\le3/2$ 的剩余分支，估计平方磁核失去控制的长区间中，真正原四点亏损所能下降的速率。端点另用最近邻三次条件式区分可由接触项产生的自能与真正散射。[原尺度长间隙的必要损失](../work/strict-record-gap-drift.md) · [原三次得分与相对动量](../work/gradient-cubic-self-energy.md)
+
 * [x] 在一个固定倍率 $K$ 上，若 $\liminf\chi_{KR}/\chi_R>K^{3/2}$，用带四枚磁根的真实副本测量排除全高斯。按该条件，二点平方在格尺度到宏观尺度之间有一致可积余量。[原格首阶到完整截肢的条件证明](../work/weak-scale-wick-amputation.md)
 * [ ] 在没有该增长条件时，从同一批真实尺度同时取得协方差平方的短距控制、四点缺口的向后控制及未来磁质量的增长。另在 $p=3/2$ 上检验最近邻转移对局部四次顶点的额外约束。[一批尺度的充分条件](../work/stieltjes-four-leg-growth.md) · [端点平方接触](../work/critical-square-vacuum-contact.md)
 
