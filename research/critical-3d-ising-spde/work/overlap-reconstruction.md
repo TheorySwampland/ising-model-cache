@@ -24,6 +24,8 @@
  {\rm Cov}(A,O_i)={\rm Cov}(B,O_i)=[(G a)_i]^2,\quad
  d_a=3(EY_\sigma^2)^2-EY_\sigma^4.                                   \tag{3}
 \]
+(3) 中的四点关系直接用两色 FK 的原恒等式。若旧稿的 \(Q^\pm\) 给定重叠与两张 FK 图，则此处 \(A=2E[Q^+\mid O]\)、\(B=-2E[Q^-\mid O]\)。给定 \(O\) 后两图独立，故取域条件期望仍给 \(\operatorname{Cov}(A,B)=-4\operatorname{Cov}(Q^+,Q^-)=-\kappa_4(Y_\sigma)/2\)。旧稿已含四个紧支探针的权重及有限自由盒的极限。[两色关联的原式 (25)–(27)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)
+
 有限自由图上 \(S\) 的质量正比于 \(Z(S)Z(S^{\rm c})\)。前一因子对集合对数超模，因为增添点的配分函数比是其邻点自旋作用的 \(\cosh\) 期望；展开成非负的偶自旋矩，GKS 使它随已有子图增大。补集因子也对数超模。故 \(O\) 满足 FKG，给任何固定的局部实场再倾斜仍成立。在无限自由态可先取有限盒极限，固定局部倾斜与磁化源再作条件分解。更具体地，以下不等式可在有限自由盒上对其整个 \(O\) 定义 \(A,B\)，只对指定 \(RU\) 中的 \(O\) 观测；固定 \(R\) 后穷竭，最终条件式都仅涉及磁化源、窗内乘积和 \(Z\)，故无需预先给无限互补子图选择边壁。
 
 令 \(a(z)=E[A\mid Z=z],\ b(z)=E[B\mid Z=z]\)。后验的附加权只有 \(\exp[\sqrt{t/J}\,z\cdot O]\)，因为 \(O_i^2=1\)。于是条件 FKG 成立，\(a,b\) 随各读数递增，\(\partial_i a=\sqrt{t/J}\,{\rm Cov}(A,O_i\mid Z=z)\ge0\)。给定 \(Z\) 作全协方差分解，再在 \(Z=g+\sqrt{t/J}O\) 中给定噪声 \(g\) 作一次，得
