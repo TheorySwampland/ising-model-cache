@@ -18,14 +18,12 @@ $$
 
 写 $R_j=2^j$，$Q_j=q(R_j)$，$H_j(u)=R_j^{-3}Q_j^{-1/2}\sum_z u(z/R_j)\sigma_z$，$\mathcal D_j=-\kappa_4(H_j^{\otimes4})$。从开始固定一个非负紧光滑宽窗 $F$，使它在一枚立方体上大于一。取该立方体足够大以容纳四个分离的源。令 $d_j=\mathcal D_j(F^4)>0$。四点核正，且四槽有对任意非负外端的 DSS 二次型及四线性 Hölder 上界。$\mathcal D_j/d_j$ 在每槽的单位盒上确界之和范数 $\mathcal A$ 一致有界。[原四槽正性及局部单位盒范数](fractional-retarded-defect.md#从原四端建立齐次一阶极限)
 
-置 $v_j=2^{3j}Q_j^2$。MMS 以 $\ell^1$ 格壳下盖 $B(2^j)$，故 $S_j=\sum_{k\le j}v_k\le C v_j$，从 $k=0$ 求和并可调大常数。于是 $S_{j-1}\le(1-C^{-1})S_j$。迭代再以相邻二幂夹住，得某个 $1<b<3/2$，
-
+由 $r^3q(r)\lesssim\chi_r$，(1) 给旧稿的平方和条件 (HG3)。将其相对增长等价式改用立方盒并按轴向磁腿表示，得到某个 $1<b<3/2$ 使
 $$
  c\,R/r\ \le\ \frac{q(r)}{q(R)}\ \le C(R/r)^b
                     \qquad(1\le r\le R).                            \tag{2}
 $$
-
-右侧来自 $v_k/v_j\le C(1-C^{-1})^{j-k}$。它使 $\chi_r\asymp r^3q(r)$，用 $G(z)\le q(\lfloor |z|_\infty\rfloor)$ 求和及内格壳下盖即可。滑动红外 $\chi_R/R^2\le C\chi_r/r^2$ 再给左侧。反过来 (2) 的右侧及 $2b<3$ 直接推出 (1)。因此题面规范与 $H_j$ 的比例在两个正常数之间。[全尺度滑动红外及磁规范](free-cylinder-variance.md)
+左边使用原滑动红外界及 $\chi_r\asymp r^3q(r)$，后者也使题面规范与 $H_j$ 的比例有正上下界。[旧稿 (HG3)–(HG5)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md) · [球、立方盒与轴规范的换算](stieltjes-four-leg-growth.md) · [滑动红外界](free-cylinder-variance.md)
 
 四点 Wick 上盖给 $d_j\le C$。另一方面，取四个预先分离的体磁窗，在红源外的一枚厚壳每个格层，从原红骨架选一枚格点，沿半径有 $\asymp R$ 枚且第 $i,k$ 枚距离至少 $|i-k|$。独立蓝源加真空对每枚的一访 $\asymp q(R)$，给定两枚的二访上界 $Cq(R)G(z_i-z_k)$。固定红骨架的二阶矩估计和单侧原磁接通比较给
 

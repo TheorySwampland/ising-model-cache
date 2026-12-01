@@ -34,7 +34,7 @@ $$
        \ge (CK)^{-1/2}\,2^{3m/2}\exp[c m/(2K)].                    \tag{1}
 $$
 
-在原半径的整个尾段上，$\sup_R\Xi_R<\infty$ 等价于存在 $b>3/2,c>0$ 使 $\chi_R/\chi_r\ge c(R/r)^b$ 对 $1\le r\le R$ 成立。前向用 (1)，有限半径和二幂取整可吸收。反向对过去的 $a_i/a_k\le C2^{-(2b-3)(k-i)}$ 求和。固定倍数内的 $\chi$ 与 $B$ 各自可比，由单调性、MMS 及滑动红外得到。还可把 $b$ 略减到小于二。
+整个尺度尾上的 $\sup_R\Xi_R<\infty$ 与一致严格相对增长等价，直接用旧稿 (HG3)–(HG5)。式 (1) 另外保留仅在有限区间 $[j,k]$ 控制 $\Xi$ 时的常数和端点费用。[全尺度等价式](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md) · [立方盒换算](stieltjes-four-leg-growth.md)
 
 在这个全尺度分支，固定二幂 $K_0$ 足够大使 $\chi_{K_0r}\ge2\chi_r$。环 $Q_{K_0r}\setminus Q_r$ 上的 MMS 上界给 $\chi_r\le C r^3 q(r)$，反向总是成立。与滑动红外 $\chi_R/\chi_r\le C(R/r)^2$ 联立，置 $a=3-b<3/2$，可得
 

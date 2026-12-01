@@ -1,30 +1,5 @@
-# 原临界点上的两个重叠域几乎必然各有唯一 Gibbs 态
+# 两个无限重叠域的条件自由律
 
-在 $\mathbb Z^3$ 精确 $\beta_c$ 的无限体积自由态取两个独立副本，$q_x=\sigma_x^1\sigma_x^2$，$D_s=\{q=s\}$。固定这个随机图，在 $D_s$ 的诱导最近邻边放耦合 $2\beta_c$。对几乎每个 $q$，两个图各自的正、负边界无限态相同。给定全体 $q$，原两副本在两域上的符号确实相互独立，各取对应的唯一自由态。因此[分离切片的域内四点缺口](disagreement-slice-deficit.md)可直接读作无限体积原副本的正规条件期望。
+在精确临界、零场的三维无限自由态取两份独立自旋，令 $q=\sigma^1\sigma^2$、$D_\pm=\{q=\pm1\}$。旧稿 §3–4 在这个原重叠律下证明，对几乎每个 $q$，两个诱导图在 $2\beta_c$ 都有唯一 Gibbs 态，给定完整 $q$ 的符号律是两域自由态的乘积。§3.1 已包括依完整环境或辅助随机性选择边界。[原两域唯一性](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/critical-deficit.md#3-almost-sure-uniqueness-on-the-two-actual-random-domains) · [两域的条件乘积](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/critical-deficit.md#4-relationship-to-the-existing-disintegration-and-defect-certificate)
 
-## 域上任意外边界的影响由原模型的正边磁化控制
-
-对有限立方 $Q$，固定其内边界 $\partial Q$ 上的自旋。在 $D_+\cap Q$ 上令活跃的 $D_+\cap\partial Q$ 取正边界，余点自由，记 $H_Q(x;q)$ 为在 $x$ 的平均自旋，若 $x\notin D_+$ 取零。等价地，它是 $q_{\rm FK}=2$、开边参数 $1-e^{-4\beta}$ 的域内 FK 簇从 $x$ 接到活跃边界的概率，所有活跃边界顶点作正边界接线。对无边界入口的连通分量，读数为零。加活跃顶点或正边界点都使 $H_Q$ 递增。对包含 $Q$ 的任意有限自由盒 $\Gamma$，甚至在固定 $Q$ 后将 $\Gamma$ 耗尽，都有
-
-$$
-       E_{\nu_\Gamma} H_Q(x;q)
-           \le \langle\sigma_x\rangle_{Q,\beta}^{+},
-           \qquad \nu_\Gamma=\mathcal L_{\Gamma,\beta}^{\otimes2}(q). \tag{1}
-$$
-
-先条件化 $q=+1$ 于 $\partial Q$。由[重叠律的 FKG 格条件](disagreement-slice-deficit.md)，这一步随机增大 $q$。再要求两份原自旋在 $\partial Q$ 都取正值。给定 $q$ 及第一步，这一事件的条件概率为
-
-$$
-   2^{-|\partial Q|}\sum_{A\subseteq\partial Q}
-        \langle \textstyle\prod_{x\in A}s_x\rangle_{D_+,2\beta}^{\rm free},
-$$
-
-其中 $s_x$ 是域内单位 Ising 自旋。奇项为零，偶项均随 $D_+$ 增长而增大，由 GKS 及加孤点再加边即可比较。这次重加权仍使 $q$ 随机增大。两步完成后，$Q$ 内的原自旋就是两份独立的正边界原 Ising，与 $Q$ 外解耦。再固定内部 $q$，同号域有正边界，异号域没有指定边界自旋。于是 $E[(\sigma_x^1+\sigma_x^2)/2\mid q]=H_Q(x;q)$。在两份正边界原副本上取平均就是 (1) 右侧。对 $D_-$ 翻转一个原副本得同式。这个比较对任意 $\beta\ge0$ 成立。
-
-固定 $x$，取递增立方 $Q\uparrow\mathbb Z^3$。每个 $H_Q$ 是当地 $q$ 的有界函数，故先取原自由盒耗尽的 (1) 有效。在固定无限 $q$ 上，$H_Q$ 随着正边界外移而单调下降至 $D_+$ 正态的磁化。原三维最近邻 Ising 的临界正态磁化为零，(1) 因而使该随机域的正态磁化几乎必然也为零。同理处理 $D_-$，再取可数全部 $x$。铁磁有序耦合中正、负态在每个点相异的概率正是正态磁化，故两态相同，夹在两者之间的任意 Gibbs 态也与之相同。已固定 $q$ 的域内 FK 正边界向无限远的接通概率也为零。[Aizenman–Duminil-Copin–Sidoravicius 的临界磁化连续性](https://arxiv.org/abs/1311.1937)
-
-## 先无限体积再做条件重抽
-
-在原无限 Gibbs 律下，给定全部 $q$ 及一个有限集合外两份自旋，集合内剩余的单位符号的条件权由两副本最近邻能量直接相加。每条同域边贡献耦合 $2\beta_c$，跨域边贡献零。因而给定 $q$ 后的正规条件分布满足这张不相交并图上的 Gibbs 规范。两域都只有一个 Gibbs 态，整张并图在正负边界之间也只有一个；有限自由盒本来恰是两域自由测度的乘积。于是无限正规条件律就是这两个自由极限的乘积。可在给定同一个真实 $q$ 后独立重抽任一域的全部符号。
-
-对有限支撑 $K$，任意域内边界的自旋可夹在同一域上的正、负边界耦合之间。对域内一个活跃点，两端自旋不同的概率为其 $H_Q(x;q)$。所以截在 $Q$ 的自由核替代全域核，对两域 $K$ 内任一绝对值至多一的读数，在 $q$ 平均后的误差至多 $4\sum_{x\in K}\langle\sigma_x\rangle^+_{Q,\beta_c}$。这允许固定磁化尺度先耗尽外盒，再往无界尺度。对于上文四点下界，也可直接在无限乘积态重做条件方差、内区磁腿、去近对角及有界矩论证。所得四个固定子探针可在无限态的严格记录上选择。
+本单元使用范数至多一的切片读数，外盒记作 $Q$，固定支撑记作 $K$。若把正边界钉在 $Q$ 的内边界，旧稿的自由变量域取 $B=Q\setminus\partial_{\rm in}Q$，其外部邻点正边界即给这里的 $\langle\sigma_x\rangle^+_{Q,\beta_c}$。旧稿 (3.7) 的全变差取半个 $\ell^1$ 距离。两个域的误差相加，从全变差改到期望差再乘二，故平均期望差至多为 $4\sum_{x\in K}\langle\sigma_x\rangle_{Q,\beta_c}^{+}$。在每个磁化尺度先做自由耗尽，即可在无限条件律使用分离切片的域内四点估计。该界在未重加权的重叠边际下取期望；若环境另按稀有源事件偏置，需控制相应偏置。[旧稿的边界与平均量词 (3.6)–(3.7)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/critical-deficit.md#31-boundary-choices-may-depend-on-the-realized-overlap) · [分离切片读数](disagreement-slice-deficit.md)
