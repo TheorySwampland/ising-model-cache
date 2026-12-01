@@ -1,0 +1,19 @@
+{
+  "independent_CFTP_foregrounds": 133632,
+  "ref_chains": 2432,
+  "distinct_realized_CFTP_block_starts": 3171688,
+  "total_distinct_streams": 3310792,
+  "supplemental_conditional_FK_streams": 3040,
+  "first_to_eighth_word_shift_collisions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "sha256_sorted_seed_keys": "39ba215087662265b9464393b493a3f69e4ab36358d461c9f2dbe30bc1d8c6a0",
+  "paired_policies_share_report_stream_by_design": true
+}
