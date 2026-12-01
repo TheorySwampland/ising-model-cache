@@ -1,0 +1,7 @@
+{
+  "precision_bits": 256,
+  "transverse_vs_integer_spin_max_difference": 1.3877787807814457e-17,
+  "dense_vs_interval_max_absolute_difference": 1.5765166949677223e-13,
+  "minimum_common_conditional_variance": 0.8182561530906508,
+  "spin_flip_max_difference": 0.0
+}

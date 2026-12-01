@@ -1,0 +1,6 @@
+{
+  "flat_restriction_error": 8.673617379884035e-15,
+  "dense_conditional_error": 1.1518563880485999e-14,
+  "log_variance_derivative_error": 8.268854351234367e-12,
+  "mass_derivative_error": 1.6509814348975027e-11
+}
