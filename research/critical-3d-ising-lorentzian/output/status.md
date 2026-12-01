@@ -34,6 +34,8 @@
 
 ## 本批推导
 
+将几何相邻的近光锥质量壳成对，可以构造在整张宏观磁零层上与真空同分布的理想磁码。真实过去磁旋转仍可发送 $cM^2\log M$ 信息，可由真实切面自旋或严格未来磁操作读出。固定采样强度的真实稀疏盘即使给全体宏观磁读数并允许联合非线性解码，其信息也可随误差趋零。普通未消零的有限振幅码在同样接收端的上界可降至 $CM^2$。[与宏观零层同分布的磁码](../work/plane-null-magnetic-code.md) · [稀疏切面的完整后验](../work/sparse-cut-posterior.md)
+
 按真实接触取样后，同一对互补电压类可在连续 $M\asymp\log(1/(d_R+h_R+R^{-1}))$ 枚二幂壳中追踪；在任意 $L$ 枚预定壳上，两类各自的平均磁量均方误差至多 $C/L$。换取新格对大概率仍属旧类，但同一典型中心的增长微邻域中可以没有短证书。固定两步原路另有不取尺度交换的精确筛选：八个原磁矩行列式的交替和只计两条键共同改变两维根类的已配记录。[连续壳与真换标](../work/consecutive-contact-palm-shell.md) · [共享中心的两次入射](../work/contact-palm-voltage-class.md) · [微观首失](../work/electrode-contact-first-loss.md) · [两键热响应的极化](../work/fixed-bond-electrode-polarization.md)
 
 同一有限自由截面的无限时间原真空，现有一份确定的相位测量分布：将归一化的真磁相位探针在任一指定能带中的热响应按该分布平均，恰得该能带的真实热迹。同一原二点的 Gaussian 对照在全部非真空带的热质量为 $o_M(1)$。有限周期膜上也能只用两个相邻层的相反、逐站有界磁脉冲获得相应的反足非线性差额。空间相位表仍可随格距改变，真空试验含切口能量权和单边归一。对实际弱差报告的余压上盖，负域易感率二阶矩又可化为知道分歧形状后的方向性磁梯度误差导数。[真空中的指定能带](../work/vacuum-gradient-phase.md) · [两层普通磁脉冲](../work/antipodal-gradient-pulse.md) · [同图分流与弱精度](../work/gradient-film-weak-precision.md) · [真实负域梯度](../work/gradient-column-filter.md)
