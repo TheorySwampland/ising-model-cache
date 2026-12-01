@@ -1,0 +1,2 @@
+graph,disorders,planted_spins,thermal,negative_disorder,gauge_swap,sign_change_lo,swapped_bond_fraction,nonidentity_probability,fk_thermal,fk_negative_disorder,fk_triangle,zero_diagonal_polynomials
+2x2x2,4096,256,1.5869504372279872,-0.7982509965926734,0.19826624027700865,0.10708349346218073,0.37930425737456036,0.9178988136832074,1.5474713695975977,-0.7587719289622851,0.7586630308955933,12
