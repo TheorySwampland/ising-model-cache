@@ -45,7 +45,7 @@
 对任意原边集 \(U\)，记 \(\xi_U(\eta)=(-1)^{|U\cap\eta|}\)。独立环位的特征函数为
 \[
  m_U=E[\xi_U(V)\mid r,H]
-       =\prod_{k:\,|C_k\cap U|\ {m odd}}(1-2\alpha_k)\in(0,1].
+       =\prod_{k:\,|C_k\cap U|\ {\rm odd}}(1-2\alpha_k)\in(0,1].
                                                                          \tag{5}
 \]
 第 \(k\) 枚环位亦可用参数 \(\operatorname{arctanh}(u_kw_k)\) 的独立 Poisson 计数取奇偶，因 \(1-2\alpha_k=(1-u_kw_k)/(1+u_kw_k)\)。若原图是树，循环空间为空，\(\ell_{xy}\) 必是原树上唯一的简单路，所有 \(m_U=1\)。若原图自身只有一个独立回路，\(C_1\) 就是原图的唯一简单圈；(5) 对碰到该圈偶数次的探测边集恰等于一。
@@ -72,7 +72,7 @@
 确实源奇位沿 \(P\) 是 \(1-V_e\)。给 \(V\) 后每条边的存活因子为 \(1-g_e\mathbf1_{\{V_e=1\}}=1-g_e/2+(g_e/2)\xi_{\{e\}}(V)\)。相乘积分即得 (7)。忽略真空已开的奇边、统一取 \(g_e=\operatorname{sech}^2J_e\)，便是只用第一份记录的下界。仅要求第一份有源整数电流本身包含 \(P\) 时，同一公式取 \(g_e=\operatorname{sech}J_e\)，记其值为 \(W_1(P)\)。两项便于估计的下界为
 \[
  W(P;g)\ \ge\ \max\left\{
-   \prod_{e\in P}\left[1-{g_e\over2}(1-m_{\{e\}})\right],+   \prod_{k:\,C_k\cap P\ne\varnothing}(1-\alpha_k)\right\}.
+   \prod_{e\in P}\left[1-{g_e\over2}(1-m_{\{e\}})\right],\quad \prod_{k:\,C_k\cap P\ne\varnothing}(1-\alpha_k)\right\}.
 \]
 第一项用 (5) 给出的 \(m_U\ge\prod_{e\in U}m_{\{e\}}\)，第二项保留所有碰到 \(P\) 的环位皆零。这两项分别计逐边抵消和不重复计数的整环费用。
 
