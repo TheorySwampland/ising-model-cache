@@ -1,0 +1,7 @@
+11 physical punctured graphs, 228 independent two-copy chains, 1824 time blocks, 14592 raw observer rows
+990720 recorded double-replica scans and 46080 separate single-replica calibration scans
+All single-vacancy time blocks satisfy the 15-pair sum and the deterministic star upper bound
+All scale differences equal the thermal exponent minus the corresponding two-leg exponent
+Exact finite graph, routing and parity checks are recorded in the separate check file
+Largest positive-direct absolute paired z=3.85307 R=32 d=8 tangent_bond near
+Total recorded thermal CPU=4705.849464 seconds within 4860 seconds
