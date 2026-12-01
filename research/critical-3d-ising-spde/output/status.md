@@ -22,6 +22,8 @@
 
 ## 原格点动力学
 
+在有限真实标记场，每一步二元报告都可以预定原边的确定温移；八站自由立方同时说明，先前合法的四次报告会以约 \(6\%\) 的概率留下难以继续增强某条未碰原边的历史。这是对指定历史的有限界。一般地，只要每份报告都保持 \(E(Y^2\mid\text{报告})\) 恒定，强局部资料覆盖原源就受到限制；其定量判据可以用实际两端曝光和未覆盖的源割集测量。能够在无界尺度保持足够高的双端覆盖率，仍是额外要求。[有限场可行性及真实树](../work/rotor-signed-ghost-temperature.md) · [可达历史的立方证书](../work/rotor-signed-heat-information.md) · [三次读数与欠曝光的原边](../work/dipole-feedback-reconstruction.md)
+
 用一张有误码的原键箭头图即可估计带号磁化。给定真实自旋，不同边的误码独立；可靠度为 \(r\) 时，一个固定邻域的三次统计在 \(r^6\chi_R\to\infty\) 下恢复磁化，这也是固定半径局部读数线性汇总的准确门槛。连续白噪声偶极有相应的 Wick 读数：每键强度 \(s\) 满足 \(s^3\chi_R\to\infty\) 时，它在真实资料中趋近 \(Y_R\)，在协方差匹配的高斯资料中趋零。反过来，在边长 \(R\) 的窗内若 \(s=o(R^{-17/12})\)，全部连续资料对 \(Y_R\) 的最优均方误差趋一。两段强度之间，对任意非局部解码器的门槛仍未确定。[真实箭头的局域解码](../work/rotor-oriented-bond-field.md) · [三梯度、低能谱与连续读数](../work/dipole-wick-magnetization.md) · [真块端与共同热浴时间](../work/dipole-wick-scale.md) · [完整弱资料](../work/dipole-full-observation.md) · [箭头的空间连通与真实冻结](../work/rotor-oriented-bond-geometry.md)
 
 允许正负磁臂后，可以预定每条原键的温移，同时保持每份后验的磁平方。固定盒弱场极限中，直到原热导给出的预算用尽之前，各站势都严格为正。实际磁臂的所有异站多时矩与普通高斯梯度噪声相同；用同一条原格空间电流在两个不重叠时段各测一次，可从总臂的响应得到不依赖已知 Binder 的下界 \(d\ge 2k/(1+k)\)。已有 \(4\times4\times8\) 自由盒在指定数值耦合给 \(d\ge0.17018\)。发生反馈的额外极化也能用两份未钉硬自旋快照测得。无界尺度上这些读数的正下界尚未建立。[有符号场与确定温移](../work/rotor-signed-ghost-diffusion.md) · [有限时电流与自由盒证书](../work/rotor-signed-ghost-spectrum.md) · [实际热浴中的未钉测量](../work/rotor-signed-ghost-relaxation.md)
