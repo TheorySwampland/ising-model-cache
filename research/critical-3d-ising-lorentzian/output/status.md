@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+把原 Duminil-Copin–Panis 反射和保留在同一份有源删图中，$p_*=3/2$ 要求相邻磁根仍有次幂份额可以避让。在删去一段半径 $R^{1-o(1)}$ 的真实源分量后，一对镜像磁端的相应通量可在原转移的 $R^{-1+o(1)}$ 能壳读到。它所用的制备态随源孔而变。[反射和的端点量词](../work/endpoint-axial-window.md) · [完整删域的局部响应](../work/folded-source-response-time.md) · [原转移的正能壳](../work/scraped-source-magnetic-shell.md)
+
 在正则 $p=3/2$ 的高斯反设中，原双副本加固定稳定耦合后，零、二、四磁源配分的首阶分别由两条回接、单回接和四条外腿给出。两组磁平方的无源方差发散，分离热时间制备的平方态仍有明确的连续质量谱。单站自旋平方恒等式本身已强制一枚星形分量；排除端点需控制同阶的其它真实磁分量。[端点双层的首阶式 (16)–(18)](../work/marginal-bilayer-fourpoint.md) · [分离热时间与质量谱](../work/marginal-wick-square-state.md) · [单站平方与星形分量](../work/marginal-star-transfer-realization.md)
 
 在一枚有严格平方历史的实际切向上，四根同时落入一胞的标量可用局部的有号磁源检验清掉。若全高斯而 $p_*=6/5$，在达到该下指数的一组前缀所取的极限尺度律中，有五分之三的时间由 Newton 协方差和同点汇合的四腿顶点承担。正谱核的构造表明，仅凭这些记录上的正顶点仍容许余下的长间隔。[局部四根残量与零频](../work/four-root-trace-residue.md) · [阈值等号及长间隔](../work/compensated-scale-gap-profile.md)
