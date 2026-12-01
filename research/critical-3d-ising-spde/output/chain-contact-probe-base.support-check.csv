@@ -1,0 +1,13 @@
+case,kind,test,error
+long,odd,conditional_U_average_hit,3.9781820616239267156599922E-18
+long,odd,conditional_U_average_first,1.54444021478946727038756080E-17
+long,odd,conditional_U_average_second,1.41475628877127086523020395E-17
+short,odd,conditional_U_average_hit,3.4277034576066563135184804E-20
+short,odd,conditional_U_average_first,9.19990926186796019718969878E-19
+short,odd,conditional_U_average_second,9.56618709408254932886540028E-19
+long,odd,all_single_arm_exact_vertex_masks,7.10647113111119135028657144E-17
+long,integer,all_single_arm_exact_vertex_masks,3.274283458056821737765524167E-16
+long,integer_vacuum,all_single_arm_exact_vertex_masks,5.6226425709314268652187514E-18
+short,odd,all_single_arm_exact_vertex_masks,1.25594328352827596145206031E-17
+short,integer,all_single_arm_exact_vertex_masks,3.524177238001573728737373294E-16
+short,integer_vacuum,all_single_arm_exact_vertex_masks,5.58914909497953237171003726E-18

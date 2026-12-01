@@ -1,0 +1,22 @@
+{
+  "binomial_count": 648,
+  "individual_one_tail": 3.8580246913580246e-05,
+  "geometry": [
+    {
+      "case": "axial",
+      "n": 1048576,
+      "direct_pair_error": 0
+    },
+    {
+      "case": "staggered",
+      "n": 1048576,
+      "direct_pair_error": 0
+    },
+    {
+      "case": "face",
+      "n": 1048576,
+      "direct_pair_error": 0
+    }
+  ],
+  "max_abs_z_vs_original": 1.6936599090999032
+}

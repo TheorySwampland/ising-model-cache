@@ -1,0 +1,2 @@
+precision_bits,leaves,positive_joint_cells,maximum_double_joint_relative_discrepancy,unit_candidate_admissible_pairings,minimum_onset_lo,minimum_onset_hi,minimum_classification_gap,single_core_cpu_s
+256,2867,28673,1.1308688997561695e-14,0,1.1747654290651555,1.174765429065156,1.038966516686557e-05,2.214181
