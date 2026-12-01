@@ -34,6 +34,8 @@
 
 ## 本批推导
 
+用原量子真空的全部格柱作缓冲，给定 $n$ 柱后恢复下一柱的条件互信息至多 $CL/(n+1)$，$L$ 是切向格长。对于有真实自由窄边的带，两侧可各保留任意深的完整量子区域，并得到带宽相关的指数保真界。宽平面、固定宏观长宽比、没有测量缓冲时的面积上盖仍缺。[真格缝中的条件恢复](../work/mirror-gap-readout.md) · [自由窄带两楔的完整测量](../work/mirror-needle-fidelity.md)
+
 在四个 Wick 平方共同大值的高斯反设中，判断四个主磁号之积只需比较来自两个已登记负点集合的一对实际端字。固定有限次无色二阶比较可把条件误差压低；须在同图正性下读到它。给定真实振幅时，开边有精确的共同源集混合，四轴普通几何分量在给定该源集后可独立抽取，而保持原图边际。另用四枚稀磁锚把三色同址输运和一个可读的总变差等式接到原四磁。[单根登记限制](../work/registered-magnetic-anchor.md) · [两点的无色判号](../work/nearby-pair-magnetic-registration.md) · [共同源集的真磁试验](../work/common-negative-site-palm.md) · [四枚外磁锚](../work/four-ghost-amplitude-pinning.md)
 
 一次旋转的真振幅及彩色开边在相距 $R$ 的两站以 $(G+G^3)/4$ 的概率认证原四份字全部相同。四轴 Wick 平方同时取大值的高斯反设中，每轴各有一枚在任意预定有限组正窗占主导的真实类；同一点的互补两色荷则有两枚主标签，每枚在负站携带 $R^3q(R)$ 量级的质量。不同类在同一真负站能否接上仍待证明。[已注册的原色运输](../work/registered-axis-transport.md) · [主磁类与真实根锚](../work/registered-magnetic-anchor.md) · [两色荷的空间标记](../work/tagged-pair-charge.md)
