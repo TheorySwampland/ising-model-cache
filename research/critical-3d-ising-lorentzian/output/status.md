@@ -38,6 +38,8 @@
 
 ## 本批推导
 
+在四份真实原磁源的同图条件律中，可同时保留四个远根、两枚电荷及其介观格盒，再将两处二色标志换成实际最近邻的两枚端点。容许反复依图挑选远支点时，累计偏置由每次选点的实际概率定价。全图的剥离核心本身还承载一枚宏观轴磁分量。[最近邻的双源换标](../work/nearby-triangle-charge-descent.md) · [实际支点的取样费](../work/registered-root-pivot-distance.md) · [磁荷所在的剥离核心](../work/sourced-incidence-peeling.md)
+
 对预先指定的两枚负宇称格点，完整原字的最优无偏比较有二矩阶 $G(u,v)^{-2}$。若端点是按已完成的焊图选出的，新增报告必须改变该四磁荷的原边际才能判号。选端前在物理切面预留连接可保持条件正性，单个连接键的合计贡献至多为面积乘两条磁腿。[定端读数的最优二矩](../work/reserved-hamming-readout.md) · [选端后改变四源边际的费用](../work/long-bond-report-cost.md) · [切面上两条连接键](../work/two-edge-magnetic-seam.md)
 
 任意多根原键相干改号后的四磁振幅，仍由同一份原四点亏损支付。在固定几何长路上，真实单轴磁荷须访问线性数目的具名正站，或在负站至少换色线性多次，两者都缺少的总权按路长指数下降。相邻费米旋转的有限角则付出面积阶能量。[相干换号及四磁条件字符](../work/coherent-triality-wall.md) · [真实磁路的换色密度](../work/magnetic-charge-route-density.md) · [原切片相邻旋转](../work/onsite-fermion-rotation.md)
