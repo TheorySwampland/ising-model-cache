@@ -1,0 +1,7 @@
+Physical corner-deleted 2x2x2 cube, 128 spin states, 16,384 physical replica pairs and exact sector FK graphs: connected covariance 0.02509371506119, positive exchange result 0.02509371506119, ratio 1.113295196777.
+Complete overlap-environment Hellinger affinity 0.5652308236066 bracketed by finite FK lower 0.2636490676875 and Cauchy upper 0.7895918446485.
+Physical 12-site induced star and local loops with six neighbors: variance insertion 0.006303190074156, degree-two/four/six terms [6.28451093e-03 1.86766039e-05 2.53895350e-09].
+All 64 neighbor subsets in a five-cluster conditional test: exact direct color result 0.05096159857902, parity sum 0.05096159857902.
+12-site exact all-six-star endpoint derivative / 6 = 0.009092857652665, independent intact physical central-bond average = 0.009092857652665.
+The 3x3x3 routing cube, both intact and center-deleted, remains connected after every further single vertex deletion.
+Intact direct spins and odd-neighbor summation agree on center and mean neighbor legs 0.09998972617162 and 0.09553516232187.
