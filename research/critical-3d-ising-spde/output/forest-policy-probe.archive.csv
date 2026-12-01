@@ -1,0 +1,35 @@
+file,L,kind,records,bytes,sha256,max_path_chi_relative_error
+forest-policy-probe.leaf-L2.csv.gz,2,paired leaves,24576,2012586,c444ab4c19ee02b474b43c0881152b38f396100c960180a651b4b39612f9b87f,
+forest-policy-probe.ref-L2.csv.gz,2,independent stationary reference chains,192,3501,1a52a96063e1e451ea957d2babe08d8c695028f81402bf0ffca69b1ffd7dba6a,
+forest-policy-probe.leaf-L3.csv.gz,3,paired leaves,24576,2549338,87f5f9ab702c590bac06bf5a20e94278b892c66d4450119475230cdf337c3a02,
+forest-policy-probe.ref-L3.csv.gz,3,independent stationary reference chains,192,5729,61609dd0ec3575ba2febd69b8243fe80906bb4492ba95a409104b7b95568dd58,
+forest-policy-probe.leaf-L5.csv.gz,5,paired leaves,73728,8416944,041c8e735263b3fa7ce7552301fd395241f671c48517d380aad2dce25729b7c6,
+forest-policy-probe.ref-L5.csv.gz,5,independent stationary reference chains,256,7318,241e3fb8dcdd2a2619a0d955a7742024d667ffa3355fb481a9cd8648f46c8552,
+forest-policy-probe.leaf-L7.csv.gz,7,paired leaves,73728,8912863,aa38596ed6d4998dbe158983952400606bf3de511782625e23b2931aece00aba,
+forest-policy-probe.ref-L7.csv.gz,7,independent stationary reference chains,256,9630,b5e2c0c7996fc24bfbbaebb1d0324fbb5de81321584f9be46bce48f3e393cd36,
+forest-policy-probe.leaf-L9.csv.gz,9,paired leaves,73728,9149306,14f77a03d8c7388041c50528b8bcfa5cda25945660dd3d5c10b3328f997ff23d,
+forest-policy-probe.ref-L9.csv.gz,9,independent stationary reference chains,256,10006,b96b40871db3a0a5d478dce59028139bfc3eaade730ccd437211c12612db3997,
+forest-policy-probe.leaf-L11.csv.gz,11,paired leaves,49152,6212383,0c74430a9f6896c6e02b124ebfa4c0b9cfdd72471784b60c89ff4d323a2571f8,
+forest-policy-probe.ref-L11.csv.gz,11,independent stationary reference chains,256,9964,a9c3100dcdb8f33f01aea4dcc9cee78548961ab2f7b1de3a4da8aa8725add19a,
+forest-policy-probe.leaf-L13.csv.gz,13,paired leaves,36864,4728869,d2045920c6c5bcee6d7da3bbedcc4659b5d2c90b4f548331b7a957d8574d90b5,
+forest-policy-probe.ref-L13.csv.gz,13,independent stationary reference chains,256,10082,f779022cac002fafa000413aea641823282d9e5b4053be68f7b3f04379ee0d80,
+forest-policy-probe.leaf-L17.csv.gz,17,paired leaves,24576,3209996,2a1f9b2a4cf896a48653908da5b9cd875fda86bb2a8c66165acd465939f3cd4a,
+forest-policy-probe.ref-L17.csv.gz,17,independent stationary reference chains,256,10364,3e13e6f666a9843d416c4761b94684150d9ad7c43d48afb3e72e99a02732c194,
+forest-policy-probe.leaf-L21.csv.gz,21,paired leaves,13824,1833346,78f24c56a1ba1e437a2c044a28a45ebf2b23d382427733cd861a07a4b9755daa,
+forest-policy-probe.ref-L21.csv.gz,21,independent stationary reference chains,256,10215,6ad7b6d31b41e47fe0e9645bae8e4d646fe99353484e6b7a320e809455ae2278,
+forest-policy-probe.leaf-L25.csv.gz,25,paired leaves,6144,813724,22a5bf0c4ce9951796f3dfed9b9cc2c42c304705be7795d5a8352b6439b47e48,
+forest-policy-probe.ref-L25.csv.gz,25,independent stationary reference chains,256,9264,c453edc6afc2260230ee0a86157746b91dbdf40be866a8b4e76f2ab6c7c6d83c,
+forest-policy-probe.deep-L5.csv.gz,5,paired local policies and geometry,4096,898738,199c1bf9f6c3f9cf7d827b092ac3c91cdb9b0067d426613d1da23ed0ffce0356,
+forest-policy-probe.paths-L5.bin.gz,5,"full original spin field, ordered sites and log couplings",128,149943,f46c4f5fcf935d63b0e139a6a857bf39c01f741ed8312a0284650e7746a78954,6.028601829652585e-16
+forest-policy-probe.deep-L7.csv.gz,7,paired local policies and geometry,2720,626008,1de6cd21e13960e3d22304cc0e737dfd624940198c1231da71965f77ad268f3b,
+forest-policy-probe.paths-L7.bin.gz,7,"full original spin field, ordered sites and log couplings",128,426045,0a154d0a951d65b68161ba05db10ddf073bd0a76eca3a79410954a947ea5a664,8.751474616180401e-16
+forest-policy-probe.deep-L9.csv.gz,9,paired local policies and geometry,2720,635022,4702a539d079ee9dfe786cdc32e560555ccf7617e310d44321cfecf060acac05,
+forest-policy-probe.paths-L9.bin.gz,9,"full original spin field, ordered sites and log couplings",128,918340,91be5d76c5cacdc5d2d8ef91f76ee522f7564d80e187c640447e10da6a67dc5f,8.390764595148811e-16
+forest-policy-probe.deep-L13.csv.gz,13,paired local policies and geometry,1344,320023,2dd19a3a27a1a173890917b7a2c3d86a0e2f9341a250775cd22450d81a30be1e,
+forest-policy-probe.paths-L13.bin.gz,13,"full original spin field, ordered sites and log couplings",128,2828424,ff9179807bb008dc2bfef0b1c62ac2da8008819676c85ca29b24ae10ba7178cf,1.058762207633326e-15
+forest-policy-probe.deep-L17.csv.gz,17,paired local policies and geometry,672,162373,68947484fa802e087e57f24b2b176c315dc1e9e07e8725fb304c331ccfc6dbda,
+forest-policy-probe.paths-L17.bin.gz,17,"full original spin field, ordered sites and log couplings",128,6255252,d0ebb03442f60d2bfd8dc151bbc453d50a71176bb262c67d133dee9a5b45295e,3.1197462993427477e-15
+forest-policy-probe.deep-L21.csv.gz,21,paired local policies and geometry,320,78723,f7e8fa70a4f9cf38c9d29cddb4928024d4bde64a8cb9452d0eb08ab307986d7b,
+forest-policy-probe.paths-L21.bin.gz,21,"full original spin field, ordered sites and log couplings",128,11742865,a37412bf08353f5656d17da4c240f6af363ff0876acd8cd28cd68150a1be01d1,5.150651835365553e-15
+forest-policy-probe.deep-L25.csv.gz,25,paired local policies and geometry,288,70101,d7aa00ca7de69a14fbbfad2ca5e16ba8a2f4001651996693a2011987eb86d077,
+forest-policy-probe.paths-L25.bin.gz,25,"full original spin field, ordered sites and log couplings",128,19743892,e20bb8c3ffe460adc33eef11ecc8982bf050d3eef03ffef59d4da725a10e7d8e,7.311615897765485e-15
