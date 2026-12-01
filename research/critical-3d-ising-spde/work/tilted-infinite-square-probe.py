@@ -233,13 +233,42 @@ def finite_envelope(host, blocks=32):
     return list(zip(low, high)), (kept, tested)
 
 
+def diagonal_pulse(host, variance):
+    """Enclose the response to equal ordinary fields on opposite plaquette sites."""
+    nearest, diagonal, _ = host
+    variance_lo, variance_hi = map(arb, variance)
+    alpha_lo = 2 / variance_hi.sqrt()
+    alpha_hi = 2 / variance_lo.sqrt()
+    h_lo, h_hi = (arb(fmpq(x, diagonal[2])) for x in diagonal[:2])
+    g_hi = arb(fmpq(nearest[1], nearest[2]))
+
+    # The fractional loss increases with both the applied field and the
+    # diagonal correlation. GKS gives 1 - 2g + h >= (1 - g)^2.
+    def fractional_loss(alpha, diagonal_correlation):
+        tanh = alpha.tanh()
+        return 1 - tanh / (alpha * (1 + diagonal_correlation * tanh**2))
+
+    loss_lo = fractional_loss(alpha_lo, h_lo)
+    loss_hi = fractional_loss(alpha_hi, h_hi)
+    transverse_variance_lo = 4 * (1 - g_hi) ** 2 / variance_hi
+    return (bounds(loss_lo)[0], bounds(loss_hi)[1]), bounds(
+        transverse_variance_lo * loss_lo
+    )[0]
+
+
 def run():
     print("universal conditional gains", universal(), flush=True)
     free = host_moments(host_law(False), LO)
     wired = host_moments(host_law(True), HI)
     host = [outer(a, b) for a, b in zip(free, wired)]
     print("host ranges", host, flush=True)
-    print("infinite-volume bounds", finite_envelope(host), flush=True)
+    certificate = finite_envelope(host)
+    print("infinite-volume bounds", certificate, flush=True)
+    print(
+        "diagonal pulse: relative loss and absolute lower bound",
+        diagonal_pulse(host, certificate[0][4]),
+        flush=True,
+    )
     weights = [arb(m) / 16 for m in (2, 8, 4, 2)]
     prob = []
     for p in (0, 1):
