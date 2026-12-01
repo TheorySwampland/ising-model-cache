@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+两端都在精确临界点时，原四阶缺口已有一个跨尺度下界，其中的近根磁响应和一条远磁腿都在源分量的真实删域内取值。对两枚相隔宏观距离、分辨率却可移动的局域热端，原转移的正性还把双端比较的费用降到一次磁高度比及对数。尚需在一串记录上证明同一真实热响应保有足够份额。[整盒热损失与临界两尺度式 (16)–(19)](../work/coarse-thermal-dilution.md) · [两个移动热端的转移谱](../work/two-scale-thermal-spectrum.md) · [切面的首返密度](../work/magnetic-layer-first-return.md)
+
 同一份四端已接通的完整整数电流现在可按奇割桥的唯一中心比较两个半径。四条出口腿留下来后，所差的一项是同一余图上它们从小盒延伸到大盒的相对分离权。三维等周估计使封住一个出口的空腔只能承担很小的强小盒磁权。给另一种真实缩点图补一份真空后才接通的质量，则准确给出粗图的方差损失。[两个半径的真四出口](../work/four-port-scale-transfer.md) · [被封住的出口](../work/four-port-cavity.md) · [共同缩点后的方差损失](../work/current-block-contraction.md)
 
 最近邻条件式在三磁槽上有精确的梯度接触项。将外磁腿分成相隔宏观距离的两对，可在同一原转移上检出局部磁坐标三次变换无法消去的热响应。另可在每个中间格层投去预选的有限组局部磁速度，余下的正返回谱仍反映真实二点下指数。[三磁梯度与可消去的接触项](../work/gradient-cubic-self-energy.md) · [分离两对磁端](../work/invariant-thermal-two-pair.md) · [逐层过滤后的返回谱](../work/layer-velocity-return.md) · [两侧保留热步的局域化](../work/two-window-heat-localization.md)
