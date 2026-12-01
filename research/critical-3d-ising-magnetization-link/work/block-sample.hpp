@@ -105,12 +105,17 @@ struct Chain {
         }
         return v;
     }
-    void sampleBonds(std::vector<int>& forest,Rng& bonds) const {
+    void sampleBonds(std::vector<int>& forest,Rng& bonds,std::vector<uint8_t>* edges=nullptr) const {
         forest.assign(spins.size(),-1);
+        if (edges) edges->assign(spins.size(),0);
         std::uniform_real_distribution<double> coin;
         for (int v=0; v<int(spins.size()); ++v) for (int axis=0; axis<3; ++axis) {
             const int w=grid.neighbors[v][2*axis+1];
             if (w==v || spins[v]!=spins[w] || coin(bonds)>=open) continue;
+            if (edges) {
+                (*edges)[v]|=uint8_t(1u<<(2*axis+1));
+                (*edges)[w]|=uint8_t(1u<<(2*axis));
+            }
             int a=clusterRoot(forest,v), b=clusterRoot(forest,w);
             if (a==b) continue;
             if (forest[a]>forest[b]) std::swap(a,b);
