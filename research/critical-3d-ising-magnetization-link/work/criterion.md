@@ -123,7 +123,9 @@ $$
 
 取一个固定的非负光滑磁化块及其支撑分离的固定宏观平移。把两个块磁化 $X,Y$ 除以同一个标准差，使 $EX^2=EY^2=1$。记 $\rho=EXY$、$D=-\kappa(X,X,Y,Y)$。以下可在精确 $\beta_c$ 的周期格上逐式使用，也可在临界无限态使用下引的条件律。
 
-取两份独立原自旋，令 $q_x=\sigma_x^{(1)}\sigma_x^{(2)}$。$q=+1$ 的区域是两份一致的地方，$q=-1$ 的区域是两份相反的地方。给定 $q$，每条同域键贡献 $2\beta_c$ 的 Ising 耦合，跨域键的两份能量恰好抵消。两个诱导域中的自旋条件独立。令 $X_\pm=(X^{(1)}\pm X^{(2)})/\sqrt2$，$Y_\pm$ 同理，并定义 $T_\pm=E[X_\pm Y_\pm\mid q]$。这是两域各自从前一块到后一块的磁化响应。两个量非负，$E T_+=E T_-=\rho$。$T_+$ 随一致域增大而增大，$T_-$ 则减小。重叠律 $\nu$ 的正关联、域响应的协方差等式及其阈值积分已见相邻单元。[互补域的阈值积分](../../critical-3d-ising-lorentzian/work/complementary-domain-independence.md) · [重叠律与单调响应](../../critical-3d-ising-spde/work/overlap-reconstruction.md) · [无限态的条件独立性](../../critical-3d-ising-lorentzian/work/infinite-overlap-domain.md)
+取两份独立原自旋，令 $q_x=\sigma_x^{(1)}\sigma_x^{(2)}$。$q=+1$ 的区域是两份一致的地方，$q=-1$ 的区域是两份相反的地方。给定 $q$，每条同域键贡献 $2\beta_c$ 的 Ising 耦合，跨域键的两份能量恰好抵消。两个诱导域中的自旋条件独立。令 $X_\pm=(X^{(1)}\pm X^{(2)})/\sqrt2$，$Y_\pm$ 同理，并定义 $T_\pm=E[X_\pm Y_\pm\mid q]$。这是两域各自从前一块到后一块的磁化响应。两个量非负，$E T_+=E T_-=\rho$。$T_+$ 随一致域增大而增大，$T_-$ 则减小。洛伦兹单元用域响应的阈值积分研究共同传递，SPDE 单元用重叠律 $\nu$ 的正关联研究观测后的响应。[互补域的阈值积分](../../critical-3d-ising-lorentzian/work/complementary-domain-independence.md) · [重叠律与单调响应](../../critical-3d-ising-spde/work/overlap-reconstruction.md) · [无限态的条件独立性](../../critical-3d-ising-lorentzian/work/infinite-overlap-domain.md)
+
+旧仓在 2026-10-02 已将同一恒等式写至四个任意紧支格点探针，并指出需要固定的相对联合亏损。两色负关联也见公开的双簇交换命题 6。下列响应加权与固定阈值写法沿用这条结果。[旧仓式 (25)–(27)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [双簇交换式 (22)–(24)](https://arxiv.org/html/2609.01362v1#S3)
 
 条件独立给 $\operatorname{Cov}(T_+,T_-)=\operatorname{Cov}(X_+Y_+,X_-Y_-)$。和场与差场之间的两点协方差均为零，四阶累积量按两个独立副本展开，故右边为 $\kappa(X,X,Y,Y)/2$。令 $d\widehat\nu=(T_+/\rho)d\nu$，即按一致域实际承载的跨块响应给原几何加权。于是当 $\rho>0$，
 
