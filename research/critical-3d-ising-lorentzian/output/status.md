@@ -38,6 +38,8 @@
 
 ## 本批推导
 
+对 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$，本单元现有一条推出非高斯子列的完整条件证明，尚待独立复核。四份原副本给出正的带源振幅测度。把真实重叠平方放入这同一测度，首阶同时控制四磁根近碰和全部格距回接，因而可用有限宽度、有限次数的平方读数恢复共同质量扰动。若全体切向高斯，这会迫使完整截肢为非零正测度，而其相对球质量放大两倍后只乘 $2^{2p-3}<1$。[同尺度的原格首阶展开](../work/averaged-rooted-overlap-expansion.md) · [四源中的近碰费用](../work/first-order-wick-trace-fusion.md) · [有限次平方与阻尼](../work/first-order-wick-square-damping.md) · [有限共同势的截肢](../work/compact-amputation-electrode.md)
+
 在四份真实原磁源的同图条件律中，可同时保留四个远根、两枚电荷及其介观格盒，再将两处二色标志换成实际最近邻的两枚端点。容许反复依图挑选远支点时，累计偏置由每次选点的实际概率定价。全图的剥离核心本身还承载一枚宏观轴磁分量。[最近邻的双源换标](../work/nearby-triangle-charge-descent.md) · [实际支点的取样费](../work/registered-root-pivot-distance.md) · [磁荷所在的剥离核心](../work/sourced-incidence-peeling.md)
 
 对预先指定的两枚负宇称格点，完整原字的最优无偏比较有二矩阶 $G(u,v)^{-2}$。若端点是按已完成的焊图选出的，新增报告必须改变该四磁荷的原边际才能判号。选端前在物理切面预留连接可保持条件正性，单个连接键的合计贡献至多为面积乘两条磁腿。[定端读数的最优二矩](../work/reserved-hamming-readout.md) · [选端后改变四源边际的费用](../work/long-bond-report-cost.md) · [切面上两条连接键](../work/two-edge-magnetic-seam.md)
