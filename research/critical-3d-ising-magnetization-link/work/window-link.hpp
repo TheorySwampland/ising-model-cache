@@ -66,6 +66,27 @@ public:
     }
 
     Result measure(const Signs& signs, bool countTunnels = false) {
+        blocks(signs,countTunnels);
+        Result out{int(chords[1].size()),int(chords[0].size()),0};
+        if (out.eligible()) {
+            const int smaller = out.positive < out.negative ? 1 : 0;
+            out.rank = pairingRank(chords[smaller],chords[1-smaller]);
+            if (countTunnels) fillFaces(out);
+        }
+        return out;
+    }
+
+    const std::array<int8_t,edges>& eligibleEdges(const Signs& signs) {
+        blocks(signs,true);
+        return keptEdge;
+    }
+
+    const std::array<int,2>& ends(int e) const { return endpoints[e]; }
+    size_t faceCount() const { return faces.size(); }
+    const std::array<int,4>& faceEdges(size_t i) const { return faces[i].boundary; }
+
+private:
+    void blocks(const Signs& signs, bool countTunnels) {
         keepFaces = countTunnels;
         if (keepFaces) keptEdge.fill(0);
         discovery.fill(-1);
@@ -75,16 +96,8 @@ public:
         for (auto& part : chords) part.clear();
         for (int v = 0; v < sites; ++v)
             if (signs[v] && discovery[v] < 0) visit(v, signs);
-        Result out{int(chords[1].size()),int(chords[0].size()),0};
-        if (out.eligible()) {
-            const int smaller = out.positive < out.negative ? 1 : 0;
-            out.rank = pairingRank(chords[smaller],chords[1-smaller]);
-            if (keepFaces) fillFaces(out);
-        }
-        return out;
     }
 
-private:
     using Word = uint64_t;
     int edgeCount = 0;
     std::array<Point,sites> coordinates;
