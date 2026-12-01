@@ -40,6 +40,8 @@
 
 ## 本批推导
 
+若单倍率易感率的下增长严格超过 $3/2$ 次，则可用四枚横向分离的原线性磁化在固定子列取得常数级中心化双交换子。任意预定四条空间世界线和实时间开窗也能用一组共同的正时间测试，使二十四种次序各自的 Wick 减除值均有常数下界，允许取固定 Regge 窗。完整 Newton 二点切向按原格反射正性和调和方程必为自由场。联立本批条件定理，精确临界原模型不能满足 $q(R)=\ell(R)/R$、$\ell$ 正慢变。若 $p_*=1$，仍能有 Newton 子列，但也必须有连续统多个不同的协方差切向。[原格双交换子与预定的世界线](../work/square-integrable-lorentzian-witness.md) · [Newton 刚性、易感率比及其全倍率缺额](../work/newton-endpoint-oscillation.md)
+
 对 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$，本单元现有一条推出非高斯子列的完整条件证明，尚待独立复核。四份原副本给出正的带源振幅测度。把真实重叠平方放入这同一测度，首阶同时控制四磁根近碰和全部格距回接，因而可用有限宽度、有限次数的平方读数恢复共同质量扰动。若全体切向高斯，这会迫使完整截肢为非零正测度，而其相对球质量放大两倍后只乘 $2^{2p-3}<1$。[同尺度的原格首阶展开](../work/averaged-rooted-overlap-expansion.md) · [四源中的近碰费用](../work/first-order-wick-trace-fusion.md) · [有限次平方与阻尼](../work/first-order-wick-square-damping.md) · [有限共同势的截肢](../work/compact-amputation-electrode.md)
 
 在四份真实原磁源的同图条件律中，可同时保留四个远根、两枚电荷及其介观格盒，再将两处二色标志换成实际最近邻的两枚端点。容许反复依图挑选远支点时，累计偏置由每次选点的实际概率定价。全图的剥离核心本身还承载一枚宏观轴磁分量。[最近邻的双源换标](../work/nearby-triangle-charge-descent.md) · [实际支点的取样费](../work/registered-root-pivot-distance.md) · [磁荷所在的剥离核心](../work/sourced-incidence-peeling.md)
