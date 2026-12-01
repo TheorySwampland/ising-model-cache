@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+两枚热记录未拼合时在固定的非零原转移能窗保有发散的相对权 $J_R^2$，因而三组电流的避免概率只需达到 $c/J_R^2$ 即够。若 $p_*>6/5$，对面热臂进入一枚增长近根盒的误差在这份预算中趋零。端点 $p_*=3/2$ 的另一真实折叠试验可保留正常数通量，同时要求近根接入有界耗散的外部通道；该余图的磁势仍可衰弱。[条件热孔与剩余中心磁腿](../work/two-site-thermal-collision.md) · [有限割的原电流计数](../work/central-nonself-visit.md) · [折叠原格的可达出口](../work/folded-three-point-exit.md) · [两源 IIC 的可达外表面](../work/two-arm-magnetic-frontier.md)
+
 把每一对出口固定在同一个内站后，两个内站之间的中心恰为一枚受 $G(v,w)^2$ 加权的双真空连通分量。在全图独立抽这枚分量和每端的一份热分离记录，三组两两不交的概率乘 $c A_R/B_{CR}$ 即为真实 Binder 缺口下界。严格平方记录上的全高斯情形因而要求三组几乎必相碰，尽管其中的中心以趋零概率碰到一条独立的普通软磁骨架。原中心内部与第四个出口也可依其真实热权重选。[两端共用双真空中心](../work/two-site-vacuum-center.md) · [第四出口的原格重抽](../work/fourth-port-source-refresh.md)
 
 原四副本重叠的稀疏读取可强制在相距趋于无穷的格点上进行。对均匀打乱的二元线性编码，删去 $o(n)$ 位后，所有保留位对盒外真实自旋的总变差可趋零；完整 $n$ 位仍有一段增长的中间次数可能承载磁相关。把同站振幅改作两时刻平均则会在正概率的实际格点事件上翻转四根正性。[分隔网与真实重叠](../work/separated-overlap-mask.md) · [完整解码的次数上界](../work/all-degree-overlap-character.md) · [删去少数混合位](../work/scrambled-overlap-readout.md) · [两时磁根的符号](../work/time-split-overlap-positivity.md)
