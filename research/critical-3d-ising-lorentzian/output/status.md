@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+第一色在磁根旁取奇占据的额外概率，等于同一四端分量在该键形成二对二割桥的概率乘一个显式常数；降一个原整数单位还给额外的正磁势二矩。在分离磁窗，四端接通条件在一个缓慢增长的根邻盒中可撤去，固定窗的两色条件核恢复普通单根及无源核。另在 Riesz 高核的小盒饱和候选上，一枚预定保护球以四次小尾选出实占据分量；真实四副本振幅的两点标记给可相加的条件差。[根边与局部条件核](../work/rooted-collision-bond.md) · [真实磁钟的四副本平方](../work/marked-overlap-clock-square.md) · [保护球的四次小尾](../work/protected-ball-four-root-clock.md)
+
 一次实际局部标记可逐槽把四枚磁端送到不同远窗，不要求任一中间尺度有平方核上界；由此排除了两种在高核内部截断单条远磁腿的候选。一条稳定轨迹的三腿链仍满足未标记的正下盖，但它在两近对之间的第五标记占据过多。若单看四点首阶仍选这条链，匹配二点的两硬磁态能隙内会出现正的表观软谱。这迫使某个固定 Schwartz 实时间权将原负连通四点放大到远超 $d_R$，尚不推出绝对常数下界。[同一真实时钟的四槽传递](../work/one-clock-four-leg-relay.md) · [两近对的最外标记](../work/fused-pair-last-clock.md) · [三腿链的软谱与硬带费用](../work/relay-chain-hard-pair.md) · [固定实时间读数](../work/forbidden-soft-spectral-response.md)
 
 两枚热记录未拼合时在固定的非零原转移能窗保有发散的相对权 $J_R^2$，因而三组电流的避免概率只需达到 $c/J_R^2$ 即够。若 $p_*>6/5$，对面热臂进入一枚增长近根盒的误差在这份预算中趋零。端点 $p_*=3/2$ 的另一真实折叠试验可保留正常数通量，同时要求近根接入有界耗散的外部通道；该余图的磁势仍可衰弱。[条件热孔与剩余中心磁腿](../work/two-site-thermal-collision.md) · [有限割的原电流计数](../work/central-nonself-visit.md) · [折叠原格的可达出口](../work/folded-three-point-exit.md) · [两源 IIC 的可达外表面](../work/two-arm-magnetic-frontier.md)
