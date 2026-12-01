@@ -1,14 +1,14 @@
 # 状态
 
-精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否有非高斯标度子列，仍待证明。四枚固定、空间分离的线性磁盘已有无条件的迟滞积分下界：对任意 $\varepsilon>0$，无界尺度上 $\mathcal D_R\ge c_\varepsilon R^{-120/649-\varepsilon}$。目标是将同一组固定宏观测量的下界提高到与尺度无关的正常数。[真实奇边分量的局部质量与四盘下界](../work/local-mass-backbone-charge.md) · [原四点与迟滞谱的等式](../work/separated-retarded-bound.md)
+精确临界、零场、三维最近邻 Ising 无限自由态的方差归一磁化是否有非高斯标度子列，仍待证明。四个固定、空间分离的原磁脉冲已给两类无条件子列下界。两个中心化交换子的连通真空期望绝对值至少为 $R^{-C}$，脉冲可带预定的有限阶时间矩。另一项原迟滞积分满足 $\mathcal D_R\ge c_\varepsilon R^{-120/649-\varepsilon}$。两种读数都在同二点的线性高斯场精确消失。目标是取得固定宏观测量的尺度无关正下界。[真空双交换子](../work/subpower-vacuum-commutator.md) · [四盘迟滞积分](../work/local-mass-backbone-charge.md)
 
 ## 当前进展
 
-轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，对每个 $0<\kappa<(3-2p)/(2-p)$，每个充分大的 $n$ 都能在 $\lfloor\kappa n\rfloor\le j\le n$ 中找到 $\mathcal D_{2^j}\ge c_\kappa n^{-D_\kappa}$。这里 $D_\kappa$ 有限。用多个格壳屏蔽远端，每一轮都把续腿恢复到未删点的临界图。只假设对数幂指数存在也能排除全尺度的任意固定负幂上界。若二点幂指数振荡，此类上界要求易感率反复在比例幂区间内只增长有界倍数。[逆对数四盘下界](../work/annular-screening-binder.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
+轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，对每个 $0<\kappa<(3-2p)/(2-p)$，每个充分大的 $n$ 都能在 $\lfloor\kappa n\rfloor\le j\le n$ 中找到 $\mathcal D_{2^j}\ge c_\kappa n^{-D_\kappa}$。实际四端接通率的一个固定正幂在每个这样的区间内求和也至少为正常数。只假设对数幂指数存在，仍可排除全尺度的任意固定负幂上界；若指数振荡，此类上界要求易感率反复在比例幂区间内只增长有界倍数。[多壳屏蔽](../work/annular-screening-binder.md) · [逐尺度的总量](../work/annular-clock-summability.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
 
 四条预定、横向互异的世界线可用同一指数率分别施场并在指定点读取三阶因果导数。在严格记录的非高斯切向上，除离散例外外，每个固定正率都给非零极限；高斯时固定正率给零。正则 $1<p<3/2$ 时，原模型本身在除对数容量零的例外集外，每个固定率都有 $\exp[-(\log\log R)^{C_\lambda}]$ 的绝对值子列下界。若允许 $\lambda_r\to0$，有符号的响应可按 $\lambda_r^{-(3-2p)+o(1)}$ 发散，此时施场时长也增长。[固定纯率的切向判据](../work/pure-point-switch.md) · [宏观四点的固定率估计](../work/separated-fixed-rate-logarithm.md) · [临界低频幂](../work/infrared-point-susceptibility.md) · [最慢幂分支](../work/binder-causal-record.md)
 
-与反演公式直接相关的观测是两个原磁交换子的连通真空期望。在具有连续尖时磁迹的切向，非高斯当且仅当一对空间分离磁包的中心化交换子具有正的真空范数。在上述正则 $1<p<3/2$ 分支上，四个横向互异的原磁包可以先固定，真连通双交换子的绝对值沿子列至少为 $(\log R)^{-C_m}$。每个实时间形状的全部导数都可具有任意预定有限阶 $m$ 的绝对矩。若固定 Schwartz 形状，则对任意预定 $H(R)\to\infty$ 可保住 $(\log R)^{-H(R)}$。固定光锥余量的严格 Regge 紧窗另给全部有序四点逆对数下界；有符号相减后的吸收量仍由前一实验估计。[原真空平方与四磁包](../work/inverse-logarithmic-vacuum-commutator.md) · [非高斯切向的双向判据](../work/vacuum-double-commutator-detection.md) · [紧 Regge 窗](../work/compact-regge-magnetic-pulse.md)
+与反演公式直接相关的观测是两个原磁交换子的连通真空期望。在具有连续尖时磁迹的切向，非高斯当且仅当一对空间分离磁包的中心化交换子具有正的真空范数。若二点的对数幂指数存在，或其下极限为 $1$ 或 $3/2$，四个固定的横向互异 Schwartz 磁包可在无界尺度给 $R^{-o(1)}$ 的绝对值下界。正则 $1\le p<3/2$ 时，固定有限阶时间矩的真双交换子可保住 $(\log R)^{-C_m}$。以预定强度律平均的有界幺正磁旋转也有相应阶数的原格信号。正则 $1<p<3/2$ 的固定 Regge 紧窗另给全部次序的连通四点逆对数下界。[真空双交换子的分支](../work/subpower-vacuum-commutator.md) · [有界的磁旋转](../work/bounded-magnetic-echo.md) · [非高斯切向的双向判据](../work/vacuum-double-commutator-detection.md) · [紧 Regge 窗](../work/compact-regge-magnetic-pulse.md)
 
 在正则全高斯反设下，原四磁端已经接通的条件律出现进一步约束。沿适当记录，同一稀有分量可以任意接近一的概率在四个原端窗中都具有正磁容量。一条独立磁腿加上一份真空后，以正概率命中该分量。单独抽这条有源电流时，命中率却必须与删去稀有分量后的相对二点损失同阶，至多为 $C\sqrt{\delta_R}$，其中 $\delta_R$ 为原四阶缺口。当前正攻这两种命中之间的差异，或用单温近邻键的作用直接建立固定比例的磁响应。[四窗同时有质量](../work/connected-current-mass.md) · [单色第三腿的双向比较](../work/connected-current-bare-probe.md) · [同格点交数与真空桥接](../work/poisson-loop-contact.md) · [有真实键的壳面顶点](../work/bond-aperture-vertex.md)
 

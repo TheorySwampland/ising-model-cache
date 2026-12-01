@@ -4,7 +4,7 @@
 
 先攻固定宏观构形上的跃迁振幅。以下顺序是研究判断，每条都给出值得继续的信号或应当改向的原因。极限次序和原场归一化见[题面](problem.md)。
 
-优先攻固定宏观脉冲的中心化双交换子。正则 $1<p<3/2$ 已有四个互异空间支撑的逆对数读数；还须为它建立与尺度无关的正下界。当前同时追踪四端已接通的稀有真实分量，检验一条独立的单色有源磁腿能否以固定概率命中其正磁容量。另一路在时间磁线上寻求固定比例的协方差损失。缺乏幂指数时检验易感率平台上的薄路径，慢变 Newton 支追踪磁曲线与原路径的耦合。[原真空交换子](../work/inverse-logarithmic-vacuum-commutator.md) · [单色腿与正容量分量](../work/connected-current-bare-probe.md) · [磁线响应](../work/magnetic-line-ordered-response.md) · [易感率平台](../work/susceptibility-marked-shell.md) · [当前进展](../output/status.md#当前进展)
+优先攻固定宏观脉冲的中心化双交换子。已有一般情形的有限幂下界，正则 $1\le p<3/2$ 有四个互异空间支撑的逆对数读数；还须为它建立与尺度无关的正下界。可直接使用有限强度的有界磁旋转。当前同时检验稀有四端分量的正容量与裸磁腿接通，以及临界二维电极阵列中一根稀线留在有限簇的概率。缺乏幂指数时检验易感率平台上的薄路径，慢变 Newton 支继续追踪磁曲线与原路径的耦合。[原真空交换子](../work/subpower-vacuum-commutator.md) · [幺正磁脉冲](../work/bounded-magnetic-echo.md) · [单色腿与正容量分量](../work/connected-current-bare-probe.md) · [横向电极阵列](../work/transverse-electrode-order.md) · [当前进展](../output/status.md#当前进展)
 
 ## 1. 固定类时波包与偶态跃迁
 
