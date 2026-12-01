@@ -8,13 +8,17 @@ $$
 
 ## 原两点的径向表示
 
+任意盒易感率归一的原二点切向具有连续旋转对称性，也见 Qiu 关于三维立方格反射正模型的预印本。该定理允许各子列的径向函数不同。[Qiu，三维二点的旋转不变性](https://arxiv.org/abs/2611.35889)
+
 使用缓存中关于原最近邻模型的两个数学输入。关于坐标面和格点对角面的反射正性使任何磁化率归一的三维协方差聚点径向。其 Fourier 密度在本题的方差归一化下仍为
 $$
  \rho(k)=F(|k|^2),\qquad
  F(s)=c_0+\int_{[0,\infty)}\frac{\nu(d\lambda)}{s+\lambda},\quad c_0\ge0,\quad
  \int(1+\lambda)^{-1}\nu(d\lambda)<\infty . \tag{2}
 $$
-$\lambda$ 是质量平方，$c_0$ 是可能的原点接触项所对应的常密度。两种归一化只差有正上下界的标量，可先取该标量收敛的子列。此处只用**二点**径向性，更高矩的旋转不变性不作输入。[任意协方差聚点，式 (39)–(45)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md) · [正质量表示，式 (3)–(8)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md)
+$\lambda$ 是质量平方，$c_0$ 是可能的原点接触项所对应的常密度。两种归一化只差有正上下界的标量，可先取该标量收敛的子列。对任意原格尺度子列，滑动红外界给位置核的 $O(|x|^{-1})$ 远尾，格差估计给离开原点的紧性，格点镜面条件平方则传递到切向。原证明的式 (39)–(45) 核实这些输入，允许协方差随尺度振荡。[滑动红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) · [任意协方差聚点，原格应用](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#application-to-arbitrary-ising-tangents)
+
+连续转角来自镜面正性的解析推论。去掉接触项后，每个允许法向的谱切片都是法向动量平方的 Stieltjes 函数，谱密度在高动量一致趋零。固定第三坐标及 $k_1^2+k_2^2=s>0$，令 $w=e^{2i\theta}$。坐标轴给复角函数在 $\mathbb C\setminus\mathbb R$ 上的全纯延拓，转过 $\pi/4$ 的两个面对角法向给在 $\mathbb C\setminus i\mathbb R$ 上的延拓。每个重叠象限都有实物理角的单位圆弧，两者因而拼成 $\mathbb C^\times$ 上的全纯函数。两条法向 Stieltjes 条带的联合估计和高动量衰减给 $o(M^2)$ 的圆周上界，$M=\max(|w|,|w|^{-1})$。Laurent 系数估计排除一切 $|m|\ge2$ 的角模，格子的四分之一转 $w\mapsto-w$ 再去掉 $m=\pm1$。故每个坐标平面的角函数恒定，得到二点的全部旋转。由一条法向的正 Stieltjes 测度在横动量趋零时取紧化弱极限，即得 (2)，可含零质量原子。[条带、双镜延拓与角模消去，式 (24)–(38)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#mirror-cancellation) · [正质量表示，式 (3)–(8)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md)
 
 非零 Stieltjes 函数的倒数是完全 Bernstein 函数，故忽略统一 Fourier 规范的正常数，
 $$

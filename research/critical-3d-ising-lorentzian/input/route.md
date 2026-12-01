@@ -8,6 +8,9 @@
 
 ## 1. 固定类时波包与偶态跃迁
 
+* [x] 在一个固定倍率 $K$ 上，若 $\liminf\chi_{KR}/\chi_R>K^{3/2}$，用带四枚磁根的真实副本测量排除全高斯。按该条件，二点平方在格尺度到宏观尺度之间有一致可积余量。[原格首阶到完整截肢的条件证明](../work/weak-scale-wick-amputation.md)
+* [ ] 在没有该增长条件时，从同一批真实尺度同时取得协方差平方的短距控制、四点缺口的向后控制及未来磁质量的增长。另在 $p=3/2$ 上检验最近邻转移对局部四次顶点的额外约束。[一批尺度的充分条件](../work/stieltjes-four-leg-growth.md) · [端点平方接触](../work/critical-square-vacuum-contact.md)
+
 * [x] 在原格全谱建立硬能动量锥，并以 $Z_x^2=1$ 得到高奇态向同一紧低偶窗的常数返回二择。正 Coulomb 分支的单个有界磁模式返回至多 $C/K$，其中 $K$ 为入射宏观能量下限。[全谱支撑](../work/local-transfer-cone.md) · [固定偶窗](../work/compact-energy-ward.md) · [单模式与单站正谱](../work/ward-compactness.md)
 * [ ] 估计一枚原自旋作用于指定低偶波包后、投向单磁化循环空间的正谱。其带对数权的中间能量若一致有界，可排除正 Coulomb 振幅；另一条原格判据是对实际折叠孔域中的一枚远源磁势证明局部空间能量上界。[磁谱的临界对数权](../work/ward-compactness.md) · [同孔磁势的临界正则性](../work/folded-vacuum-dirichlet.md)
 * [x] 在原转移矩阵上区分真空项、对角方差、四个互异时空点的连通结果和最低偶态的贡献。基线含亚临界与独立列对照。[小圆柱记录](../output/status.md)
