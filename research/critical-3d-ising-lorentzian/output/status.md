@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+在正则 $p=3/2$ 的高斯反设中，原双副本加固定稳定耦合后，零、二、四磁源配分的首阶分别由两条回接、单回接和四条外腿给出。两组磁平方的无源方差发散，分离热时间制备的平方态仍有明确的连续质量谱。单站自旋平方恒等式本身已强制一枚星形分量；排除端点需控制同阶的其它真实磁分量。[端点双层的首阶式 (16)–(18)](../work/marginal-bilayer-fourpoint.md) · [分离热时间与质量谱](../work/marginal-wick-square-state.md) · [单站平方与星形分量](../work/marginal-star-transfer-realization.md)
+
 在一枚有严格平方历史的实际切向上，四根同时落入一胞的标量可用局部的有号磁源检验清掉。若全高斯而 $p_*=6/5$，在达到该下指数的一组前缀所取的极限尺度律中，有五分之三的时间由 Newton 协方差和同点汇合的四腿顶点承担。正谱核的构造表明，仅凭这些记录上的正顶点仍容许余下的长间隔。[局部四根残量与零频](../work/four-root-trace-residue.md) · [阈值等号及长间隔](../work/compensated-scale-gap-profile.md)
 
 原四源在小盒中的质量现在有逐格递推。只需原二点的平方和，就能控制再加入一根或两条近磁腿，不必预设过去尺度的四点缺口。四个不同站簇上的振幅补偿再消去二根和三根同胞的项。四根同胞只留下一个与外源无关的非负常数；其可能产生的单裸腿核在某些有号磁源上违反真实的 DSS 二次型正性。[八个格磁槽的小盒估计](../work/traceless-small-box-recursion.md) · [四面体补偿与四根标记](../work/four-leaf-trace-compensation.md) · [有号势与残量](../work/four-root-trace-residue.md) · [负的二次型检验](../work/trace-contact-dirichlet-test.md)
