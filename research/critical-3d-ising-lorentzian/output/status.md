@@ -4,6 +4,8 @@
 
 ## 当前进展
 
+四份独立原模型上的有界磁旋转允许预先选定非零强度。两枚正交磁盘的真实真空交换子平方与其四盘平移，在预定正时间概率律下有有限幂下界，正则分支为逆对数，无需外加次序参照。若将一端换成单格点四自旋乘积并按四腿定标，四重迟滞响应则在固定正时间紧窗已有无条件常数下界。该局部复合场的真低能分量与单列磁化的 Gaussian 极限有显式距离；把它换成统一有界的宏观制备仍是缺口。[有界磁盘的真双交换子](../work/two-disk-color-commutator.md) · [单格点旋转的四粒子谱](../work/local-parity-lorentz-response.md)
+
 轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，对每个 $0<\kappa<(3-2p)/(2-p)$，每个充分大的 $n$ 都能在 $\lfloor\kappa n\rfloor\le j\le n$ 中找到 $\mathcal D_{2^j}\ge c_\kappa n^{-D_\kappa}$。实际四端接通率的一个固定正幂在每个这样的区间内求和也至少为正常数。只假设对数幂指数存在，仍可排除全尺度的任意固定负幂上界；若指数振荡，此类上界要求易感率反复在比例幂区间内只增长有界倍数。[多壳屏蔽](../work/annular-screening-binder.md) · [逐尺度的总量](../work/annular-clock-summability.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
 
 四条预定、横向互异的世界线可用同一指数率分别施场并在指定点读取三阶因果导数。在严格记录的非高斯切向上，除离散例外外，每个固定正率都给非零极限；高斯时固定正率给零。正则 $1<p<3/2$ 时，原模型本身在除对数容量零的例外集外，每个固定率都有 $\exp[-(\log\log R)^{C_\lambda}]$ 的绝对值子列下界。若允许 $\lambda_r\to0$，有符号的响应可按 $\lambda_r^{-(3-2p)+o(1)}$ 发散，此时施场时长也增长。[固定纯率的切向判据](../work/pure-point-switch.md) · [宏观四点的固定率估计](../work/separated-fixed-rate-logarithm.md) · [临界低频幂](../work/infrared-point-susceptibility.md) · [最慢幂分支](../work/binder-causal-record.md)
