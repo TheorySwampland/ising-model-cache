@@ -1,0 +1,12 @@
+{
+  "enumeration": [
+    {
+      "geo": "check-2x2x3",
+      "all_states": 4096,
+      "max_abs_g": 1.5987211554602254e-14,
+      "max_abs_h": 7.105427357601002e-13
+    }
+  ],
+  "equal_source_max_abs_gap": 1.6653345369377348e-15,
+  "mirror_plus_rescaling_energy_max_error": 1.2934098236883074e-14
+}
