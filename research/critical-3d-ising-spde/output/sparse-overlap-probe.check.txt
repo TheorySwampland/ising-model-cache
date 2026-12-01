@@ -1,0 +1,4 @@
+exact_5_clusters_12_queries_all_4096_Walsh_coefficients=pass
+distinct-chain pair and triple formulas agree with ordered enumeration
+cube_all_65536_replica_pairs beta=0.000000000 m=4 normalization, projections and pair-input bounds pass
+cube_all_65536_replica_pairs beta=0.221654626 m=4 normalization, projections and pair-input bounds pass
