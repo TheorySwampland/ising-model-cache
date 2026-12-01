@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+当 $p_*>1$ 时，在每个充分大的半径，四个实际磁端以统一正概率可在同一中心余图沿互不相交的格路通往无穷。这不要求小尺度 Binder 缺口有常数下界。原图的反复热削弱还可定位到单条磁腿的正比例个数壳层，足够远的中心键损失可和。任意两尺度另有 $d_R/h_R\ge c\,d_r/h_r$，已无需小端的平方核历史。仍待控制开放余图内传往远端的磁势。[真实四端同时开放](../work/four-port-open-terminal.md) · [实际端的热尾](../work/four-port-exterior-thermal-tail.md) · [弱出口和首达](../work/four-port-terminal-escape.md) · [小端之外的真实访问](../work/central-nonself-visit.md)
+
 若 $p_*=6/5$ 恰取等号且全部磁切向高斯，占所选前缀 $3/5$ 的 Newton 星形尺度仍要在原单磁转移谱中留下可量化的三粒子连续质量。在这些尺度上，记录漂移给 $d_R=R^{1+o(1)}(Rh_R)^5$，足以把谱估计的格距误差消去。这排除了长质量空窗的对照；加入正连续质量后的对照仍可支付同一批跨尺度费用。[原单磁谱中的三粒子部分](../work/newton-star-thermal-cost.md)
 
 在同一枚真实四端中心上逐条续接磁腿，按远磁势的倒数给真实访问点加权，可以消掉每个微观狭口共同的衰减。两尺度 Binder 的对数增益只支付来源小盒的条件熵和四条实际磁腿在远近尺度的热损失差。位置熵至多为 $3\log(1+d_r^{-1})+C$；在严格记录的长间隔上仍需压低实际热损失。将旧端保留到一个小盒再重抽，可用六阶磁响应控制邻点的损失；实际端附近另三支的占据也有独立的上盖。[两尺度磁腿和强出口](../work/four-port-scale-transfer.md) · [真实热损失之差](../work/four-port-relative-thermal-transfer.md) · [定位小盒的熵](../work/four-port-cavity.md) · [保留旧端小盒的换源](../work/fourth-port-source-refresh.md)
