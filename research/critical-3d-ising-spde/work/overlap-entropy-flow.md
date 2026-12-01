@@ -5,7 +5,7 @@
                  {\rm KL}(P_s\Vert\gamma_n)\le C n s^{5/3},
                     \qquad 0\le s\le1 .                              \tag{1}
 \]
-该界直接作用于两个真实副本。对 \(n\asymp N=R^3\) 的体窗，写 \(J=\chi_R^2/N,\ t=sJ\)。由红外界 \(J\le CR\)，故 \(t\,{\rm KL}(P_{4s}\Vert\gamma_n)\le C(s\sqrt N)^{8/3}\)。结合完整资料的有限阶截断，在严格二点记录上 \(s\sqrt N\to0\) 已足以使其总变差趋零。此强度条件也是必要的。式 (1) 允许熵本身在这个完整范围内增长。[原模型完整资料和截断](overlap-weak-data.md) · [先前给整份伙伴自旋的熵界 (1)–(2)](overlap-noise-degree.md)
+该界直接作用于两个真实副本。对 \(n\asymp N=R^3\) 的体窗，写 \(J=\chi_R^2/N,\ t=sJ\)。由红外界 \(J\le CR\)，故 \(t\,{\rm KL}(P_{4s}\Vert\gamma_n)\le C(s\sqrt N)^{8/3}\)。另一项空间估计在 \(s\sqrt n\to0\) 时给出实际未截断熵的首项 \(s^2\operatorname{tr}[(G^{\circ2})^2]/4\)。对严格记录，即使 \(s\sqrt n\) 达到 \(c\sqrt{\log R}\)，全部资料仍依总变差逼近匹配协方差的高斯律。两台独立仪器遂给出 \(D_R\log(e/D_R)\ge c'(J/\sqrt N)\sqrt{\log R}\)。该下界仍容许原 Binder 缺口趋零。[原模型完整资料和截断](overlap-weak-data.md) · [先前给整份伙伴自旋的熵界 (1)–(2)](overlap-noise-degree.md)
 
 ## 逐站的条件熵
 
@@ -76,6 +76,74 @@
 \]
 取 \(\ell=\lceil s^{-1/3}\rceil\) 即得 (1)。这里底律保留标准噪声原协方差。
 
+## 按空间尺度控制真实熵的尾部
+
+对直径至多 \(C R\)、\(n\asymp R^3\) 的体窗，还能得到正确阶的未截断熵。置 \(q=(O_i)_{i\in I}\)，\(A=-\Delta_{\rm lat}\)，\(K=\beta_c^{-1}A^{-1}|_I\)，\(M_q=K^{1/2}\operatorname{diag}(q)K^{1/2}\)，\(W(q)=\operatorname{tr}M_q^2\)。原格点的带符号源高斯支配已经给出
+\[
+ E_{q'} e^{v q\cdot q'}\le\det(I-v^2M_q^2)^{-1/2}
+       \quad(|v|\|M_q\|<1),\qquad EW\le Cn,
+\]
+其中 \(q'\) 是独立真实重叠。这里采用同单元已有的行列式估计。真实熵在给定植物后先平均仪器噪声，由 Jensen 得到
+\[
+ {\rm KL}(P_s\Vert\gamma_n)\le E_q\log E_{q'}e^{s q\cdot q'}
+ \le C n s^2+n s\,\Pr(s\|M_q\|>1/2).                               \tag{5a}
+\]
+第一步是将 \(g+\sqrt s\,q\) 代入真实对数似然，再移入对 \(g\) 的平均。良好植物的对数行列式至多 \(Cs^2 W(q)\)，其余植物每份至多支付 \(sn\)。[原格点带符号源及行列式 (2)–(3)](overlap-likelihood-truncation.md)
+
+该坏概率有以下空间估计。令 \(D=A^{-1}(q\mathbf1_I)\) 为全格的格点 Newton 势。对有限支撑实函数 \(f\) 作离散分部积分并用三维格点 Sobolev 不等式，
+\[
+  \left|\sum_{i\in I}q_i f_i^2\right|
+       \le C\|\nabla D\|_{\ell^3}\|f\|_{\ell^6}\|\nabla f\|_{\ell^2}
+       \le C\|\nabla D\|_{\ell^3}\|\nabla f\|_{\ell^2}^2 .
+\]
+将 \(f|_I\) 固定并在外部取最小 Dirichlet 能量，即得 \(\|M_q\|\le C_\beta\|\nabla D\|_{\ell^3}\)。这是限制 Green 矩阵的逆型，由势延拓的 Euler 方程或 Riesz 表示直接得到。
+
+对实系数 \(v\) 及整数 \(k\ge3\)，有
+\[
+   \|v\cdot q\|_{L^k}
+        \le Ck\Big(\sum_{ij}|v_i v_j|\,g(i-j)^2\Big)^{1/2}.
+\]
+取不小于 \(k\) 的最小偶数阶，把系数换成绝对值，以两层独立高斯的 Wick 配对上盖两层原自旋的偶矩。所得高斯双线性混沌用超收缩，二阶范数恰为右边的平方根。格点 Green 梯度满足 \(|\nabla A^{-1}(z)|\le C(1+|z|)^{-2}\)。对于离窗至多 \(C R\) 的任一格边，应用上式所用的平方和至多 \(C\log(2+R)\)。具体地，以该格边为原点，三枚核为 \(\langle i\rangle^{-2}\langle j\rangle^{-2}\langle i-j\rangle^{-2}\)，\(\langle i\rangle=1+|i|\)。在全格先对 \(j\) 求和，两个二次幂的卷积至多 \(C\langle i\rangle^{-1}\)，由在两个中心的半距球和远区分别求和得到；剩余半径 \(O(R)\) 的三次幂壳和为对数。在距窗 \(d\ge C R\) 的格边，两枚 Green 梯度只付 \(Cd^{-4}\)，其余两点平方和至多 \(C R^4\)。用 Minkowski 将 \(L^k\) 放入空间 \(\ell^3\)，近、远两区一起给
+\[
+  \big\|\|\nabla D\|_{\ell^3}\big\|_{L^k}\le C k R\sqrt{\log(2+R)} .
+\]
+若有全尺度 \(g(x)\le C(1+|x|)^{-p}\)、\(p>1\)，可先把 \(p\) 减到 \(1<p<3/2\)。近区 \(j\) 卷积至多 \(C\langle i\rangle^{1-2p}\)，余下的幂次可和，平方根对数因子即可删去。上述 Green 梯度界也可由格点热核的一阶差积分得到。[格点 Green 渐近与差分，Lawler–Limic 第四章](https://www.math.uchicago.edu/~lawler/srwbook.pdf)
+
+优化 \(k\) 的 Markov 界并代入 (5a)，得到
+\[
+ {\rm KL}(P_s\Vert\gamma_n)
+       \le C n s^2+C n s\exp\!\left[-\frac{c}{s R\sqrt{\log(2+R)}}\right].
+                                                                    \tag{5b}
+\]
+在 \(0<s\le c_1/[R\log^{3/2}(2+R)]\) 取固定小 \(c_1\)，右边至多 \(Cns^2\)。对远小于此上限的 \(s\)，指数仍压住所需的 \(s\) 因子，因为 \(s\log(1/s)\) 在此区间递增。若 \(p_*>1\)，上述上限可提高到 \(c_1/[R\log(2+R)]\)。相反，(2) 的单点边际至少支付 \(\frac n2(s-\log(1+s))\)，由同方差高斯的最大熵性质得到。因此实际相对熵在这些窗口内与 \(ns^2\) 同阶，包含 \(s\sqrt n\to0\) 的全部情形。
+
+## 弱强度下未截断对数似然的首项
+
+令 \(H=G^{\circ2}\)，\(B=\operatorname{tr}H^2\asymp n\)，\(b=s\sqrt n>0\)，\(\Gamma_s=N(0,I_n+sH)\)。在 \(b\to0\) 时，
+\[
+\begin{aligned}
+ {\rm KL}(P_s\Vert\gamma_n)&=\tfrac14s^2 B+o(b^2),&
+ {\rm KL}(P_s\Vert\Gamma_s)&=o(b^2),\\
+ \log (dP_s/d\gamma_n)(g)
+       &=\tfrac s2(g^{\mathsf T}H g-\operatorname{tr}H)+o_{\Pr}(b).
+\end{aligned}                                                         \tag{5c}
+\]
+最后一行在白底与真实资料中都成立，以实际仪器向量代入相同二次式。
+
+为证这些相对误差，取 \(E=\{s^2W(q)\le c_2\}\)，其中 \(c_2\) 固定且足够小。因 \(W=q^{\mathsf T}(K\circ K)q\) 的系数逐项非负，其各整数矩可用独立两层高斯的相应矩上盖。对该高斯向量乘以 \((K\circ K)^{1/2}\) 后逐分量用二次混沌超收缩，再用 Minkowski，得 \(\|\sqrt W\|_k\le Ck\sqrt n\)，这里高斯参照的 \(EW\) 也等于真实值。因此 \(\Pr(E^c)\le C e^{-c/b}\)、\(E W^2\le Cn^2\)。
+
+给定 \(q\)，在行列式界取 \(|v|=1/(2\sqrt W)\) 得 \(E_{q'}(q\cdot q')^{2k}/(2k)!\le C(4W)^k\)，用到了分布的反演对称。未归一化的截后似然 \(L_{E,s}\) 的 \(2k\) 层平方范数为 \(s^{2k}E[\mathbf1_E(q)\mathbf1_E(q')(q\cdot q')^{2k}]/(2k)!\)。在 \(E\) 中求 \(k\ge2\) 的几何尾得 \(O(s^4EW^2)=O(b^4)\)。二次 Hermite 系数将 \(H\) 换成 \(E[qq^{\mathsf T}\mathbf1_E]\)。该替换的矩阵平方误差至多 \(E[\mathbf1_{E^c}q^{\mathsf T}Hq]\le E[\mathbf1_{E^c}W]=o(n)\)，第一步是将第二份坏植物的约束放宽，第二步由 \(G\preceq K\) 及 Schur 乘积定理得 \(H\preceq K\circ K\)。因而良好植物归一化的密度减一，在白底 \(L^2\) 中等于 \(\tfrac{s}{2}(g^{\mathsf T}Hg-\operatorname{tr}H)+o(b)\)。后者除以 \(b\) 的四阶矩一致有界，故整个平方误差族在作同样归一后平方一致可积。利用 \([(1+x)\log(1+x)-x]/x^2\) 在 \(x\ge-1\) 上有界、在零处取极限 \(1/2\)，良好植物的相对熵为 \(s^2 B/4+o(b^2)\)。良好密度的白底 \(L^1\) 近似及丢弃质量 \(o(b)\) 也给 (5c) 的概率近似。
+
+再补回坏植物的真实熵。对任一先验事件 \(F\)，用 (5a) 的条件 Jensen 时，第二份植物若也限制在 \(F\)，最多额外支付 \(\log(1/\Pr F)\)。因此 \(\Pr(E^c)\) 乘坏条件资料的相对熵，至多为
+\[
+ C s^2 E[W\mathbf1_{E^c}]
+       +n s\,\Pr(s\|M_q\|>1/2)
+       +\Pr(E^c)\log(1/\Pr(E^c))=o(b^2).
+\]
+第二项由 (5b) 的空间尾界为 \(o(b^2)\)，对任意快慢的 \(b\to0\) 均成立。熵的凸性给上界，匹配高斯给相同的下界，因为 \(P_s,\Gamma_s\) 有相同一二阶矩，且 \({\rm KL}(P_s\Vert\gamma_n)-{\rm KL}(\Gamma_s\Vert\gamma_n)={\rm KL}(P_s\Vert\Gamma_s)\)。这证明 (5c)。对规则体窗 \(B/n\to b_4=\sum_z g(z)^4\)，由 \(\|H\|\le C R=o(\sqrt B)\)，上述白底二次式除以 \(b\) 趋于 \(N(0,b_4/2)\)。同一 \(L^1\) 近似给 \(\|P_s-\gamma_n\|_{\rm TV}\sim b\sqrt{b_4}/(2\sqrt\pi)\)。
+
+若 \(b\) 仅有界，对规则窗也有 \({\rm KL}(P_s\Vert\Gamma_s)\to0\)。沿用已有的 \(W/n\to b_K\) 于 \(L^1\) 及有界窗的匹配 TV 结论。取良好集 \(W\le(b_K+1)n,\ s\|M_q\|\le1/2\)，其概率趋一。在该集，归一化输出密度在白底的二阶矩一致有界，来自同一行列式估计。匹配高斯密度也有此界。因此良好输出与匹配高斯的 TV 收敛使它们的白底相对熵之差趋零，使用 \(x\log x\) 在这两列密度上的一致可积性。坏条件资料的加权相对熵由上一段的三个费用趋零，遂得所称结论。[规则窗中 \(W/n\) 的自平均及有界临界窗 (5)、(8)](overlap-likelihood-truncation.md)
+
 ## 完整白底的分辨尺度
 
 在严格记录上，有限阶四份配对估计与真实尾部的较强精度熵截断，选阶条件是 \(s\sqrt N\to0\)、\(m t\to0\)、\(m\to\infty\) 且 \([1+{\rm KL}(P_{4s}\Vert\gamma_n)]/m\to0\)。由 (1) 及 \(J\le CR\)，只要 \(s\sqrt N\to0\)，就有 \(t\to0\) 与 \(t[1+{\rm KL}(P_{4s}\Vert\gamma_n)]\to0\)。可在这两个端点之间选整数 \(m\)，于是完整资料的总变差趋零。这同时表明 \(\log(dP_s/d\gamma_n)\) 在真实资料和白噪声下均依概率趋零，由密度在白底下的 \(L^1\) 收敛及总变差转移得到。[四份原自旋的完整资料截断 (11)–(14)](overlap-weak-data.md)
@@ -84,13 +152,13 @@
 
 ## 可与匹配高斯比较的增长窗口
 
-以下取严格记录上 \(n\asymp N\) 的体窗，记 \(H=G^{\circ2}\)、\(B=\operatorname{tr}H^2\asymp n\)、\(\Gamma_s=N(0,I_n+sH)\)。上界由三维红外给出的 \(g^4\) 可和性，下界只取对角。令 \(L=R/J\)。本单元已有的对数红外界给 \(L\to\infty\)。存在足够小的固定 \(c>0\)，使
+以下取严格记录上 \(n\asymp N\) 的体窗，记 \(H=G^{\circ2}\)、\(B=\operatorname{tr}H^2\asymp n\)、\(\Gamma_s=N(0,I_n+sH)\)。上界由三维红外给出的 \(g^4\) 可和性，下界只取对角。存在足够小的固定 \(c>0\)，使
 \[
-       0\le s\sqrt n\le c\sqrt{\log(e+L)}
+       0\le s\sqrt n\le c\sqrt{\log(2+R)}
        \quad\Longrightarrow\quad
        \|P_s-\Gamma_s\|_{\rm TV}\longrightarrow0 .                    \tag{6}
 \]
-此结论保留各站的实际方差及站间的全部二点协方差。它使先前有界的 \(s\sqrt n\) 增长到一个由实际磁化率确定的尺度。[有界窗口的比较 (15)](overlap-weak-data.md) · [单层有符号源给出的有界窗口似然 (8)–(10)](overlap-likelihood-truncation.md) · [对数红外界](coulomb-rate.md)
+此结论保留各站的实际方差及站间的全部二点协方差。它使先前有界的 \(s\sqrt n\) 增长到一个显式对数尺度。[有界窗口的比较 (15)](overlap-weak-data.md) · [单层有符号源给出的有界窗口似然 (8)–(10)](overlap-likelihood-truncation.md)
 
 先给出随次数的误差。设 \(L_S=dP_S/d\gamma_n,\ L_S^G=d\Gamma_S/d\gamma_n\)，\(\Pi_j\) 为关于白底的总 Hermite 次数投影。写 \(\chi=\chi_R,\ B_3=\max_i\sum_j G_{ij}^3\)，
 \[
@@ -115,17 +183,17 @@
        \|\Pi_{2k}L_S\|_2^2
             \le[C(b/\sqrt k+s\sqrt{\chi B_3}+kt)]^{2k}.
 \]
-其中 \(s\sqrt{\chi B_3}\to0\)。故这列平方范数之和至多 \(C e^{Cb^2}\)。确实用 \((x+y)^{2k}\le(2x)^{2k}+(2y)^{2k}\)，对 \(b/\sqrt k\) 的幂用指数级数，对其余项用几何级数即可。设 \(k_0=\lceil C_2(b^2+\log(2+R))\rceil\)。当 \(k_0<k\le m\)，取 \(C_2\) 大、\(c_1\) 小使每项至多 \(4^{-k}\)。匹配高斯满足同样的尾界，由其双线性标量积的矩 \(\|X\cdot X'\|_{2k}\le C(\sqrt{kB}+k\|H\|)\) 得到。这一矩界也直接来自将 \(X\cdot X'\) 对角化，其矩母函数为 \(\det(I-z^2H^2)^{-1/2}\)。在 \(k\le k_0\) 处，(7) 的总平方误差至多 \(C\delta (1+b)^8e^{Cb^2}=o(1)\)，因为 \(L\le C R\) 且 (6) 的 \(c\) 可选足够小。这样 \(\|\Pi_{\le m}(L_S-L_S^G)\|_2=o(1)\)，\(\|\Pi_{\le2m}L_S\|_2\le C e^{Cb^2}\)。所有奇次层均为零。
+其中 \(s\sqrt{\chi B_3}\to0\)。故这列平方范数之和至多 \(C e^{Cb^2}\)。确实用 \((x+y)^{2k}\le(2x)^{2k}+(2y)^{2k}\)，对 \(b/\sqrt k\) 的幂用指数级数，对其余项用几何级数即可。设 \(k_0=\lceil C_2(b^2+\log(2+R))\rceil\)。当 \(k_0<k\le m\)，取 \(C_2\) 大、\(c_1\) 小使每项至多 \(4^{-k}\)。匹配高斯满足同样的尾界，由其双线性标量积的矩 \(\|X\cdot X'\|_{2k}\le C(\sqrt{kB}+k\|H\|)\) 得到。这一矩界也直接来自将 \(X\cdot X'\) 对角化，其矩母函数为 \(\det(I-z^2H^2)^{-1/2}\)。在 \(k\le k_0\) 处，(7) 的总平方误差至多 \(C\delta (1+b)^8e^{Cb^2}=o(1)\)，因为 (6) 的 \(c\) 可选足够小。这样 \(\|\Pi_{\le m}(L_S-L_S^G)\|_2=o(1)\)，\(\|\Pi_{\le2m}L_S\|_2\le C e^{Cb^2}\)。所有奇次层均为零。
 
 对 \(|f|\le1\) 以强资料上的 \(T_{1/2}f\) 表示弱资料检验，\(T_{1/2}\) 为白高斯噪声算子。令 \(Q=\Pi_{\le m}T_{1/2}f\)，则 \(\|Q\|_4\le1\) 且白底上 \(\Pr(|Q-T_{1/2}f|>2^{-m/2})\le C2^{-m}\)。在 \(P_S\) 下该事件概率至多 \(C[1+{\rm KL}(P_S\Vert\gamma_n)]/m\)，而 \(E_{P_S}Q^2\le C e^{Cb^2}\) 由上面的 \(2m\) 阶界得到。在 \(\Gamma_S\) 下同样处理，\({\rm KL}(\Gamma_S\Vert\gamma_n)\le C b^2\)，其全二阶密度范数也至多 \(e^{Cb^2}\)，因为 \(S\|H\|\to0\)。坏事件上用 Cauchy–Schwarz，两种资料的总误差在
 \[
        e^{Cb^2}\,t\,[1+{\rm KL}(P_S\Vert\gamma_n)+b^2]=o(1)         \tag{9}
 \]
-时趋零。由 (1)，左边至多 \(C e^{Cb^2}[t(1+b^2)+b^{8/3}J/R]\)。在 \(b^2\le c^2\log(e+L)\)、\(L\to\infty\) 下取 \(c\) 足够小就有 (9)，同时 \(t\le C b R^{-1/2}\)。余下的 \(Q\) 只付前面的低阶密度差。对全部有界检验取上确界得到 (6)。
+时趋零。该窗口内 (5b) 给 \({\rm KL}(P_S\Vert\gamma_n)\le C b^2\)。又有 \(t\le C b R^{-1/2}\)，所以 \(b^2\le c^2\log(2+R)\) 且 \(c\) 足够小就有 (9)。若只用反射平面给出的 (1)，在 \(R/J\to\infty\) 下同样论证给 \(b\le c\sqrt{\log(e+R/J)}\)。余下的 \(Q\) 只付前面的低阶密度差。对全部有界检验取上确界得到 (6)。
 
 在两台独立仪器上测同一个重叠，和、差的正交变换将联合律化为 \(P_{2s}\otimes\gamma_n\)。容许在 (6) 中把 \(c\) 再缩小一次，其联合资料也趋近同协方差高斯对。该高斯对的最大相关系数至多 \(s\|H\|\le Ct\to0\)，所以任一有界接收器在两份真实读数上的协方差趋零。对任一中心先验标记 \(F\) 且 \(\sup E F^4<\infty\)，若 \({\rm Var}(E[F\mid Q])\) 有固定正下界，截断此后验均值就得到一个与 \(F\) 有固定正协方差的有界接收器。条件于重叠后两台仪器独立，该协方差平方至多为 \({\rm Var}(F)\) 乘上述两接收器的协方差，矛盾。据此，结合已证的远窗磁化标记恢复，充分大的严格记录满足
 \[
         D_R\log(e/D_R)\ \ge\
-             c'\frac{J}{\sqrt N}\sqrt{\log(e+R/J)} .                  \tag{10}
+             c'\frac{J}{\sqrt N}\sqrt{\log(2+R)} .                  \tag{10}
 \]
-若下界失败且 \(D_R\) 趋零，远窗强迫恢复的精度 \(t=K D_R\log(e/D_R)\) 就落在 (6) 的不可恢复范围内。\(D_R\) 本身有正下界的尺度也满足 (10)，因为右侧趋零。若 \(p_*>1\)，\(\chi_R\le C_\varepsilon R^{3-p_*+\varepsilon}\) 给 \(\log(e+R/J)\asymp\log R\)。对允许 \(p_*=1\) 的对数红外界，它至少给出 \(\sqrt{\log\log R}\) 量级的增益。这个确定因子仍未产生原单位下尺度一致的 Binder 下界。[双仪器与远窗恢复判据 (9)–(10)、(15)–(16)](overlap-weak-data.md)
+若下界失败且 \(D_R\) 趋零，远窗强迫恢复的精度 \(t=K D_R\log(e/D_R)\) 就落在 (6) 的不可恢复范围内。\(D_R\) 本身有正下界的尺度也满足 (10)，因为右侧趋零。相比只知该比值发散，这个对数因子同样适用于 \(p_*=1\) 的严格记录。这个确定因子仍未产生原单位下尺度一致的 Binder 下界。[双仪器与远窗恢复判据 (9)–(10)、(15)–(16)](overlap-weak-data.md)
