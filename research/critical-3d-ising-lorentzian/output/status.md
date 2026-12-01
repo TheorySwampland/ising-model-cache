@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+同一份四端已接通的完整整数电流现在可按奇割桥的唯一中心比较两个半径。四条出口腿留下来后，所差的一项是同一余图上它们从小盒延伸到大盒的相对分离权。三维等周估计使封住一个出口的空腔只能承担很小的强小盒磁权。给另一种真实缩点图补一份真空后才接通的质量，则准确给出粗图的方差损失。[两个半径的真四出口](../work/four-port-scale-transfer.md) · [被封住的出口](../work/four-port-cavity.md) · [共同缩点后的方差损失](../work/current-block-contraction.md)
+
 最近邻条件式在三磁槽上有精确的梯度接触项。将外磁腿分成相隔宏观距离的两对，可在同一原转移上检出局部磁坐标三次变换无法消去的热响应。另可在每个中间格层投去预选的有限组局部磁速度，余下的正返回谱仍反映真实二点下指数。[三磁梯度与可消去的接触项](../work/gradient-cubic-self-energy.md) · [分离两对磁端](../work/invariant-thermal-two-pair.md) · [逐层过滤后的返回谱](../work/layer-velocity-return.md) · [两侧保留热步的局域化](../work/two-window-heat-localization.md)
 
 把原 Duminil-Copin–Panis 反射和保留在同一份有源删图中，$p_*=3/2$ 要求相邻磁根仍有次幂份额可以避让。在删去一段半径 $R^{1-o(1)}$ 的真实源分量后，一对镜像磁端的相应通量可在原转移的 $R^{-1+o(1)}$ 能壳读到。它所用的制备态随源孔而变。[反射和的端点量词](../work/endpoint-axial-window.md) · [完整删域的局部响应](../work/folded-source-response-time.md) · [原转移的正能壳](../work/scraped-source-magnetic-shell.md)
