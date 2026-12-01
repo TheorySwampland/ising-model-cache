@@ -1,0 +1,8 @@
+Hard 256-state direct weighted least squares vs exact-dyadic calculation, maximum over 330 fourth tensor entries = 3.33067e-16
+Independent full 3^8 radial x 256 signs quadrature at epsilon=1/128: maximum of all 36 individual covariance errors = 8.43769e-15
+Unsymmetrized versus symmetry-reduced quartic expectations on the same grid, maximum = 1.11022e-15
+Continuous cube: 21 positive quadratures with true moment constraints fitted, max aggregate residual = 9.76996e-15
+All 330 cube tensor entries, max absolute first derivative discrepancy after Richardson extrapolation = 2.09395e-07
+All 330 cube tensor entries, max finest order-5/order-4 secant difference = 4.63842e-11
+All 28 cube two-site amplitude pairs, max absolute second-coefficient discrepancy = 3.92481e-08
+All 11556 rational tensor intervals, 367 amplitude-pair intervals, 367 soft-coupling intervals and 28 source intervals checked.
