@@ -4,7 +4,9 @@
 
 ## 当前进展
 
-四份独立原模型上的有界磁旋转允许预先选定非零强度。两枚正交磁盘的真实真空交换子平方与其四盘平移，在预定正时间概率律下有有限幂下界，正则分支为逆对数，无需外加次序参照。若将一端换成单格点四自旋乘积并按四腿定标，四重迟滞响应则在固定正时间紧窗已有无条件常数下界。该局部复合场的真低能分量与单列磁化的 Gaussian 极限有显式距离；把它换成统一有界的宏观制备仍是缺口。[有界磁盘的真双交换子](../work/two-disk-color-commutator.md) · [单格点旋转的四粒子谱](../work/local-parity-lorentz-response.md)
+四份独立原模型上的有界磁旋转允许预先选定非零强度。两枚正交磁盘的真实真空交换子平方与其四盘平移，在预定正时间概率律下有有限幂下界，正则分支为逆对数。若将一端换成单格点四自旋乘积并按四腿定标，四重迟滞响应在固定正时间紧窗有无条件常数下界。其有限能四磁态现已能由任一有界实时间开窗内的乘积算符以统一范数制备。足以推出主命题的步骤，是用完整欧氏乘积记录以有界均方费用制备同一态，或在四个固定分离的普通磁端直接取得常数读数。[有界磁盘的真双交换子](../work/two-disk-color-commutator.md) · [单格点旋转的四粒子谱](../work/local-parity-lorentz-response.md) · [同一局域量子测量和经典制备费用](../work/parity-local-quantum-readout.md)
+
+在精确临界无限自由态，只用精度可趋零的最近邻时间差报告，固定格距的三次读取可在原磁化规范中恢复软磁场。读真正四副本乘积时，加一个正交方向的格点幺正脉冲也能制备未受驱动的原单磁态。两种正常数的来源均已定位于固定微观邻域。三个时间差各自移到宏观分离磁窗后，已得到真实三阶因果投影的幂次下界。另一方面，在 $1<p<3/2$ 的正则高斯反设中，近光锥磁脉冲要求同一张原时间切片传递 $cM^2\log M$ 的信息；有限圆柱的相应热压强受普通自由膜一个正对表面二点的上界约束。[弱时间差重建](../work/magnetic-gradient-reconstruction.md) · [真磁脉冲与单磁态](../work/parity-pulse-magnetic-state.md) · [分离的时间差](../work/separated-gradient-echo.md) · [跨层磁信息](../work/null-mass-memory.md) · [自由膜判据](../work/film-seam-purity.md)
 
 轴向二点 $q(R)=R^{-p}\ell(R)$、$1\le p<3/2$ 且 $\ell$ 慢变时，对每个 $0<\kappa<(3-2p)/(2-p)$，每个充分大的 $n$ 都能在 $\lfloor\kappa n\rfloor\le j\le n$ 中找到 $\mathcal D_{2^j}\ge c_\kappa n^{-D_\kappa}$。实际四端接通率的一个固定正幂在每个这样的区间内求和也至少为正常数。只假设对数幂指数存在，仍可排除全尺度的任意固定负幂上界；若指数振荡，此类上界要求易感率反复在比例幂区间内只增长有界倍数。[多壳屏蔽](../work/annular-screening-binder.md) · [逐尺度的总量](../work/annular-clock-summability.md) · [对数幂指数](../work/near-root-record-shell.md) · [易感率平台](../work/susceptibility-marked-shell.md)
 
