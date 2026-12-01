@@ -399,6 +399,47 @@ void selfCheck() {
     checkSmoothing(rng);
     std::cout<<"dominant colors, residual bounds, native probes and 12 enumerated smoothing bounds passed\n";
 }
+constexpr std::array<const char*,19> fourthNames{
+    "var_x","var_y","cov","a_sq","ab","s_sq","x4_sum","xxyy_sum","x4_1","xxyy_1",
+    "x4_8","xxyy_8","x4_32","xxyy_32","spin_x2","spin_y2","spin_xy","spin_x4","spin_xxyy"
+};
+
+std::array<double,fourthNames.size()> fourthExperiment(std::vector<Mass>& masses,double w,MassInt sx,MassInt sy) {
+    const auto shape=rankMasses(masses);
+    const double scale=w*w,a=shape.A/scale,b=shape.B/scale,s=shape.S/scale;
+    std::array<double,fourthNames.size()> out{a,b,s,a*a,a*b,s*s};
+    double x4=0,xxyy=0;
+    constexpr std::array<int,3> heads{1,8,32};
+    for (int i=0;i<int(masses.size());++i) {
+        const double x=masses[i].x/w,y=masses[i].y/w;
+        x4+=(x*x)*(x*x); xxyy+=(x*x)*(y*y);
+        for (int j=0;j<3;++j) if (i+1==std::min(heads[j],int(masses.size()))) {
+            out[8+2*j]=x4; out[9+2*j]=xxyy;
+        }
+    }
+    out[6]=x4; out[7]=xxyy;
+    const double x=sx/w,y=sy/w;
+    out[14]=x*x; out[15]=y*y; out[16]=x*y; out[17]=(x*x)*(x*x); out[18]=(x*x)*(y*y);
+    return out;
+}
+
+void checkFourth() {
+    std::vector<Mass> m{{0,5,2},{1,2,5},{2,1,0},{3,0,1}};
+    const auto r=fourthExperiment(m,8,0,0);
+    double pure=0,mixed=0;
+    for(int mask=0;mask<16;++mask) {
+        double x=0,y=0;
+        for(int i=0;i<4;++i) {
+            int sign=(mask&(1<<i))?1:-1;
+            x+=sign*m[i].x/8.; y+=sign*m[i].y/8.;
+        }
+        pure+=x*x*x*x/16; mixed+=x*x*y*y/16;
+    }
+    if(std::abs(pure-(3*r[3]-2*r[6]))>1e-13 || std::abs(mixed-(r[4]+2*r[5]-2*r[7]))>1e-13 ||
+       r[8]>r[6] || r[9]>r[7] || r[10]!=r[6] || r[11]!=r[7])
+        throw std::logic_error("conditional fourth moments or ranked head");
+}
+
 template<size_t N,class Readout>
 void runPanel(const std::string& boundary,int s,int cold,uint64_t seed,int perQuarter,
               const std::array<const char*,N>& fields,Readout read) {
@@ -444,16 +485,21 @@ void runPanel(const std::string& boundary,int s,int cold,uint64_t seed,int perQu
 } // namespace
 
 int main(int argc,char** argv) {
-    if (argc==2 && std::string(argv[1])=="--check") { selfCheck(); return 0; }
+    if (argc==2 && std::string(argv[1])=="--check") { selfCheck(); checkFourth(); return 0; }
     const bool certificate=argc==6 && std::string(argv[5])=="certificate";
+    const bool fourth=argc==6 && std::string(argv[5])=="fourth";
     const bool smooth=argc==6 && std::string(argv[5])=="smooth";
-    if (argc!=5 && !smooth && !certificate) throw std::invalid_argument("fk-angle free|torus SPACING SEED COLD [smooth|certificate]");
+    if (argc!=5 && !smooth && !certificate && !fourth) throw std::invalid_argument("fk-angle free|torus SPACING SEED COLD [smooth|certificate|fourth]");
     std::string boundary=argv[1]; int s=std::stoi(argv[2]),cold=std::stoi(argv[4]);
-    const bool allowed=certificate ? (boundary=="free" && (s==8 || s==10)) :
+    const bool allowed=(certificate || fourth) ? (boundary=="free" && (s==8 || s==10)) :
                        (smooth ? (boundary=="free" && (s==4 || s==6 || s==8)) : (s==2 || s==4 || s==6));
     if ((boundary!="free" && boundary!="torus") || !allowed || (cold!=0 && cold!=1)) throw std::invalid_argument("invalid setting");
     uint64_t seed=std::stoull(argv[3]);
-    if (certificate) {
+    if (fourth) {
+        runPanel(boundary,s,cold,seed,48,fourthNames,[](Probe& p,int site,auto& forest,const Field& spins,Rng&) {
+            return p.observe(site,forest,spins,fourthExperiment);
+        });
+    } else if (certificate) {
         double tau=.16/std::sqrt(s);
         std::array<const char*,smoothNames.size()+4> labels{};
         std::copy(smoothNames.begin(),smoothNames.end(),labels.begin());

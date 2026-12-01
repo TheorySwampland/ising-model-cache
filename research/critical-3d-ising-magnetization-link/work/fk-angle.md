@@ -125,3 +125,19 @@ $$
 \mathcal L_J = g_\tau-E_\omega\big[p_{\tau,J}(\omega)+e_J^{\rm finite}(\omega)\big]
 $$
 是同一平滑变号缺口的下界。实际读全图才能找出头部簇，计算 $\mathcal L_J$ 时，尾部的作用已经缩为 $T$ 的三个数。分布无关的是误差比较；$\mathcal L_J$ 的符号仍由真实 FK 几何的分布决定。作为弥散簇的对照，$\beta=0$ 时各簇为单格点。按单块方差归一后，固定核给出 $\max_i\|v_i\|=O(s^{-3/2})$、$\sum_i\|v_i\|^2=2$（两个等方差平移块）。取固定相对噪声宽度，用 $J=0$ 的粗四阶界可知平滑角度偏差是 $O(s^{-3})$。
+
+## 同一簇图上的四阶下界
+
+令 $A=\sum_i a_i^2,B=\sum_i b_i^2,S=\sum_i a_i b_i$。给定 FK 图，两块磁化是相同组独立公平颜色的线性组合。展开四次乘积，单个颜色的四阶矩比同方差高斯少 2，得
+$$
+ E_\epsilon X^4=3A^2-2\sum_i a_i^4,\qquad
+ E_\epsilon X^2Y^2=AB+2S^2-2\sum_i a_i^2 b_i^2.
+$$
+从总体协方差给出的 Wick 值分别扣除上述矩的图平均，按各自方差归一化，有
+$$
+ B_X=\frac{2E\sum_i a_i^4-3\operatorname{Var} A}{(EA)^2},\qquad
+ B_{XXYY}=\frac{2E\sum_i a_i^2b_i^2-\operatorname{Cov}(A,B)-2\operatorname{Var} S}{EA\,EB}.
+$$
+给每个块加入与前文相同且相互独立的方差 $\tau^2$ 高斯噪声，四阶累积量的分子不变，混合缺口的分母成为 $(EA+\tau^2)(EB+\tau^2)$。单块式是此前 Binder 程序使用的公式。[原有四阶估计量](../../critical-3d-ising-current-numerics/output/binder.md)
+
+沿用同一组前 $J$ 个簇，只保留两个分子中相应簇的四次质量，方差及协方差项使用全体簇。被略去的每一项非负，这就已给出单侧下界。头部权重与余簇协方差足以重建 $A,B,S$。对所有簇取和得到精确的总体表达。这说明固定有限簇的几何对照也适用于两个四阶量。角度读数额外给出同号或异号发生的频率；它与四阶量对大振幅构形的加权不同。

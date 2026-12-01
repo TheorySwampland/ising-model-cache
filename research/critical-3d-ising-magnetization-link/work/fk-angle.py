@@ -18,8 +18,9 @@ from window import save_histogram
 
 SETTINGS=[("free",2),("free",4),("free",6),("torus",6)]
 SMOOTH_SETTINGS=[("free",4),("free",6),("free",8)]
-PANELS={"angle":SETTINGS,"smooth":SMOOTH_SETTINGS,"certificate":[("free",8),("free",10)]}
-SEEDS={"angle":241700063,"smooth":287900081,"certificate":323500087}
+CONFIRM_SETTINGS=[("free",8),("free",10)]
+PANELS={"angle":SETTINGS,"smooth":SMOOTH_SETTINGS,"certificate":CONFIRM_SETTINGS,"fourth":CONFIRM_SETTINGS}
+SEEDS={"angle":241700063,"smooth":287900081,"certificate":323500087,"fourth":323500087}
 INFO={"boundary","s","chain","seed","cold","quarter","x","y","z","global2_sum"}
 
 
@@ -116,6 +117,44 @@ def smooth_estimates(points):
     return full
 
 
+def fourth_estimates(points,noise_variance):
+    readings=[]
+    for data in points.values():
+        c={k:v/data["graphs"] for k,v in data.items()}
+        a,b,s=c["var_x"],c["var_y"],c["cov"]
+        variance_cost=3*(c["a_sq"]-a*a)
+        mixed_cost=c["ab"]-a*b+2*(c["s_sq"]-s*s)
+        out={}
+        for suffix in ("sum","1","8","32"):
+            pure=2*c["x4_"+suffix]-variance_cost
+            mixed=2*c["xxyy_"+suffix]-mixed_cost
+            out["binder_"+suffix]=pure/(a*a)
+            out["mixed_"+suffix]=mixed/(a*b)
+            out["smooth_mixed_"+suffix]=mixed/((a+noise_variance)*(b+noise_variance))
+        x,y,xy=c["spin_x2"],c["spin_y2"],c["spin_xy"]
+        out["spin_binder"]=3-c["spin_x4"]/(x*x)
+        out["spin_mixed"]=(x*y+2*xy*xy-c["spin_xxyy"])/(x*y)
+        out["spin_minus_fk_binder"]=out["spin_binder"]-out["binder_sum"]
+        out["spin_minus_fk_mixed"]=out["spin_mixed"]-out["mixed_sum"]
+        for metric in ("binder","mixed","smooth_mixed"):
+            vals=[out[metric+"_"+s] for s in ("1","8","32","sum")]
+            if any(v>w+1e-11 for v,w in zip(vals,vals[1:])):
+                raise ValueError("fourth moment head exceeds the full deficit")
+        readings.append(out)
+    return {k:statistics.fmean(c[k] for c in readings) for k in readings[0]}
+
+
+def check_replay(rows):
+    # Color and bond streams are independent. Compare every spatial and temporal
+    # cohort with the original production panel before accepting this replay.
+    keys=("boundary","s","chain","seed","cold","quarter","x","y","z","graphs",
+          "global2_sum","var_x","var_y","cov")
+    with gzip.open(OUTPUT/"fk-certificate.csv.gz","rt") as stream:
+        original=list(csv.DictReader(stream))
+    if len(original)!=len(rows) or any(a[k]!=str(b[k]) for a,b in zip(original,rows) for k in keys):
+        raise ValueError("fourth-moment replay differs from the angular sampling panel")
+
+
 def collect(rows,per_quarter):
     by=defaultdict(lambda:defaultdict(lambda:defaultdict(float)))
     seen=set()
@@ -140,9 +179,12 @@ def summarize(rows,stage="angle"):
     smooth=stage!="angle"
     records=192 if smooth else 256
     parts=collect(rows,records//4)
-    measure=smooth_estimates if smooth else estimates
     out=[]
     for b,s in PANELS[stage]:
+        if stage=="fourth":
+            def measure(pts): return fourth_estimates(pts,.16**2/s)
+        else:
+            measure=smooth_estimates if smooth else estimates
         chains=[parts[(b,s,j)] for j in range(CHAINS)]
         if any(len(c)!=27 or any(r["graphs"]!=records for r in c.values()) for c in chains):
             raise ValueError("missing FK chain or position")
@@ -167,6 +209,7 @@ if __name__=="__main__":
     table=OUTPUT/(name+".csv.gz")
     if args.summarize_only:
         with gzip.open(table,"rt") as stream: rows=list(csv.DictReader(stream))
+        if args.stage=="fourth": check_replay(rows)
     else:
         rows=[]
         with tempfile.TemporaryDirectory() as tmp, ThreadPoolExecutor(max_workers=args.jobs) as pool:
@@ -179,5 +222,6 @@ if __name__=="__main__":
                 if n%8==0: print("Completed",n,"of",len(tasks),"independent FK chains",flush=True)
         rows.sort(key=lambda r:(settings.index((r["boundary"],r["s"])),r["chain"],int(r["quarter"]),
                                 int(r["z"]),int(r["y"]),int(r["x"])))
+        if args.stage=="fourth": check_replay(rows)
         save_histogram(table,rows)
     write_table(OUTPUT/(name+"-estimate.csv"),summarize(rows,args.stage))
