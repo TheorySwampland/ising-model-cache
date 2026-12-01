@@ -42,6 +42,8 @@
 
 ## 本批推导
 
+最近邻条件式在三磁槽上有精确的梯度接触项。将外磁腿分成相隔宏观距离的两对，可在同一原转移上检出局部磁坐标三次变换无法消去的热响应。另可在每个中间格层投去预选的有限组局部磁速度，余下的正返回谱仍反映真实二点下指数。[三磁梯度与可消去的接触项](../work/gradient-cubic-self-energy.md) · [分离两对磁端](../work/invariant-thermal-two-pair.md) · [逐层过滤后的返回谱](../work/layer-velocity-return.md) · [两侧保留热步的局域化](../work/two-window-heat-localization.md)
+
 把原 Duminil-Copin–Panis 反射和保留在同一份有源删图中，$p_*=3/2$ 要求相邻磁根仍有次幂份额可以避让。在删去一段半径 $R^{1-o(1)}$ 的真实源分量后，一对镜像磁端的相应通量可在原转移的 $R^{-1+o(1)}$ 能壳读到。它所用的制备态随源孔而变。[反射和的端点量词](../work/endpoint-axial-window.md) · [完整删域的局部响应](../work/folded-source-response-time.md) · [原转移的正能壳](../work/scraped-source-magnetic-shell.md)
 
 在正则 $p=3/2$ 的高斯反设中，原双副本加固定稳定耦合后，零、二、四磁源配分的首阶分别由两条回接、单回接和四条外腿给出。两组磁平方的无源方差发散，分离热时间制备的平方态仍有明确的连续质量谱。单站自旋平方恒等式本身已强制一枚星形分量；排除端点需控制同阶的其它真实磁分量。[端点双层的首阶式 (16)–(18)](../work/marginal-bilayer-fourpoint.md) · [分离热时间与质量谱](../work/marginal-wick-square-state.md) · [单站平方与星形分量](../work/marginal-star-transfer-realization.md)
