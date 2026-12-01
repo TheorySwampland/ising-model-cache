@@ -146,3 +146,46 @@ $$
                   \sum_{i=1}^4\sum_{y\sim x} v_i(y)/v_i(x)\le4A .
 $$
 所以每一份混合邻键乘积至多 $(4A)^2\prod_i v_i(x)$，有界度的全部六种混合均被正项支付。取 $W_i=0$ 也得到普通四槽正测度。对于 DSS，令 $u=Cf$ 可带号，$v=Cg,w=Ch$ 正；$v,w$ 在每根邻键两端的任一方向比都至多 $A$。故每种混合的绝对值至多 $A^2[u(x)^2v(x)w(x)+u(y)^2v(y)w(y)]$，带号的两项异地时用 $2|u(x)u(y)|\le u(x)^2+u(y)^2$。对全部邻键求和后，固定充分小的 $\epsilon$ 保留 DSS。最后在两个不同邻点分别给两枚截肢腿放单位点源，$V$ 的第一项为零，第二项严格负。该例的 $U$ 是一个确定的四线性核，没有把它作为最近邻 Ising 的物理累积量。它给出两种形式正性在单个离散尺度上的严格边界；(5) 的正测度表示或连续极限中的全截肢正性仍需要额外输入。
+
+## 连续 Newton 核中的弥散正三腿与负全截肢
+
+取 $C=N=(-\Delta)^{-1}$ 为整个 $\mathbb R^3$ 的无质量 Newton 磁核，$P$ 为一枚固定半径的球平均。用 $v_i=Nq_i$ 定义
+$$
+ V(v_1,v_2,v_3,v_4)=\int\prod_i v_i(x)\,dx
+                 -\varepsilon\int\prod_i (Pv_i)(x)\,dx,\qquad
+ U(\mathbf q)=V(Nq_1,Nq_2,Nq_3,Nq_4).                              \tag{12}
+$$
+存在 $\varepsilon>0$，使 $U$ 同时满足完整 DSS 和对所有稳定无迹平滑紧势的预解正性。$U$ 本身具有 (5) 的**正**表示。另一方面，取四枚支撑两两不交、同时位于平均球半径三分之一范围内的非零非负光滑 $v_i$，(12) 的第一项为零、第二项严格负。故这一明确的连续 $U$ 无法有正的完整截肢。实际原四点的共同平方正矩仍可能提供更强输入。
+
+先证无迹预解。取 $q_i\ge0$ 非零，$v_i=(-\Delta+W_i)^{-1}q_i>0$ 为对应稳定 Green 势，$\sum_iW_i=0$。置 $a_i=\log v_i$。逐方程除以 $v_i$ 相加，有 $\sum_i(-\Delta a_i)\ge\sum_i|\nabla a_i|^2$。测试任意实紧光滑 $\eta$，分部积分并配方得
+$$
+              \sum_{i=1}^4\|\nabla\eta-\eta\nabla a_i\|_2^2
+                            \le4\|\nabla\eta\|_2^2 .                 \tag{13}
+$$
+因此在任一半径 $r$ 的球 $B$ 有 $\int_B|\nabla a_i|^2\le Cr$，以 $2B$ 的截断代入即可。Poincaré 给 $a_i$ 一致的 BMO 范数；John–Nirenberg 给某个共同 $p_*>0$，使 $(\fint_{2B}v_i^p)^{1/p}\le C_p\exp(\fint_{2B}a_i)$ 于 $0<p\le p_*$ 成立。[John–Nirenberg 原定理](https://doi.org/10.1002/cpa.3160140317)
+
+说明如何升到需要的一次幂，以免把任意大小的 BMO 指数直接代入。在 (13) 取 $\eta=v_i^\lambda\chi$。写 $X=\chi v_i^\lambda\nabla a_i$、$Y=v_i^\lambda\nabla\chi$。保留第 $i$ 项得 $\|Y-(1-\lambda)X\|_2\le2\|Y+\lambda X\|_2$，从而 $(1-3\lambda)\|X\|_2\le3\|Y\|_2$。对 $0<\lambda\le1/6$，故 $\|\nabla(\chi v_i^\lambda)\|_2\le C\|v_i^\lambda\nabla\chi\|_2$。三维 Sobolev 从 $2B$ 中一枚稍大球上的 $p=2\lambda$ 阶平均控制稍小球上的 $3p$ 阶平均，归一常数只依两球半径比及 $p$。取 $p_0=3^{-m}\le p_*$，沿 $2B$ 到 $B$ 的 $m$ 枚嵌套截断逐次乘三，最大的输入指数为 $1/3$。这给
+$$
+        \fint_B v_i\le C\exp(\fint_{2B}\log v_i),\qquad
+        \prod_i\fint_B v_i\le C'\fint_{2B}\prod_i v_i .              \tag{14}
+$$
+第二步用 Jensen。以所有球心积分，得 $\int\prod Pv_i\le C'\int\prod v_i$，与四枚势和源无关。于是充分小的 $\varepsilon$ 给 (12) 在全部这类预解变换之后的正性。此证明对任何光滑正 $v_i$ 满足 $\sum_i(-\Delta v_i)/v_i\ge0$ 且积分存在也成立。含零源的情形由多线性直接得到。
+
+对于 DSS，写 $u=Nf$ 带号，$v=Ng,w=Nh$ 来自非负源。超调和的球平均性给 $Pv\le v,Pw\le w$，还有
+$$
+                          P(vw)(y)\le C v(y)w(y).
+$$
+事实上 $\fint_{B_r(y)}|x-a|^{-2}dx\le C |y-a|^{-2}$。在两根 Newton 点势的球平均积上用 Cauchy–Schwarz，再分别按 $g,h$ 积分即可。由 Jensen 和 $P$ 对称，
+$$
+       \int (Pu)^2(Pv)(Pw)\le \int P(u^2)\,vw
+                  =\int u^2P(vw)\le C\int u^2vw .
+$$
+再缩小 $\varepsilon$，得到 $U(f,f,g,h)\ge0$。紧源产生的各项积分均有限，$N$ 的近部分核属 $L^1$、远部分核属 $L^4$，故也有四槽的 $\mathcal A$ 连续性。
+
+最后，Newton 的球均值给 $D=N-PN\ge0$，且 $D$ 在平均球外恒零、在球内局部可积。于是每个 $v_i-Pv_i=D*q_i$。写
+$$
+ \prod_i v_i-\varepsilon\prod_i Pv_i
+  =(1-\varepsilon)\prod_i v_i
+   +\varepsilon\sum_i (D*q_i)\prod_{j<i}Pv_j\prod_{j>i}v_j .
+$$
+将四个槽置换平均并在中心积分，首项是一枚普通正顶点，余下每项是一份真实正卷积 $D$ 后的裸源及三枚正磁势，正是 (5)。$D$ 的相对位置没有原子；其中部分磁势仍能共用顶点坐标。由此 (6)–(9) 的同点排除及正幂预算、全部无迹预解正性与完整 DSS，可以与在四个分离势上严格负的全截肢同时成立。这里的 $U$ 是连续四线性候选，未将它识别成原 Ising 标度极限。
