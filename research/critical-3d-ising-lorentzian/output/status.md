@@ -34,6 +34,8 @@
 
 ## 本批推导
 
+在保留完整正耦合最近邻格边际的精确扩展中，隐连通块只能挂在一根原边或一个原点，四端原星还有割点刚性。若先用真实自由斜面或从原格删键，三端星和有四体余量的四端盒可以给出真实的无标签夹角报告。体内把一站暂拆为强耦合两站，适当选择趋零亏缺，可在整份保留自旋律趋回原律的同时累计有噪的角计数；四磁归一所需的更高精度仍未获得。一维路径另给两份横移报告一般不能并回单份的精确例子。[终端刚性](../work/ferromagnetic-decoration-rigidity.md) · [斜面三端](../work/three-terminal-angle.md) · [四端格单元](../work/four-terminal-angle-cell.md) · [体内拆点预算](../work/split-star-angle-budget.md) · [横移记录](../work/one-step-parity-translation.md)
+
 在同一串联扩图读取完整 Hadamard 振幅，会看到四色符号的真实等式约束。将一条原键做成许多并行弱链，完整振幅可实现独立的四色开边，而纯乘积的额外信息反而消失。在严格平方可积的 Gaussian 反设上，过去半空间的全振幅可用有界均方费用分别制备四个 Hadamard 磁方向的 Wick 平方态。四份共同平方也能在真空电极记录中积分掉中性键；这些是偶磁态。[连续链的可见振幅](../work/series-amplitude-wire.md) · [共同平方与两粒子制备](../work/common-wick-square-electrode.md)
 
 细链的零跳焊接在同一真实电极图上包含全部中性键以及一部分带电键；将一根边分作两条并行细链，还可在两条都已读完后保留正赔率的中性门。全部 $P,N$ 下的隐磁端有三张实际焊图的带号后验，简单读取完整横行仍有指数小的全对概率。对软重叠，零跳读数给旧全格线性 $P$ 预测再增加 $cR^3h_R^4$ 的方差；完整后验另有仅用单份配分与磁腿的温度变分式。[同图跳数与中性门](../work/cable-jump-electrode.md) · [三张焊图与规范曲面](../work/jump-pair-gauge-surface.md) · [软重叠及温度似然](../work/decorated-overlap-prediction.md)
