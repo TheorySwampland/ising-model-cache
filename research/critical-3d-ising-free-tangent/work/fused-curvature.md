@@ -53,6 +53,8 @@ $$
 
 还有一个微观接触需要保留。式 (2) 给 $U(k)+aG(k)=\nu-b\lambda(k)G(k)$。若 $\chi_R/R^2\to0$ 且 $G(p/R)\asymp_p\chi_R$，固定非零动量 $p$ 上的右端趋于 $\nu$。这个常数密度对应位置空间的点接触，乘上 $Q$ 后产生 $\nu Q$，足以贡献全部曲率。只估计去掉接触后的远距融合余项不能支付 (3)。
 
+在一倍率条件失败时，$\chi_R/R^2\to0$ 实际上自动成立。若有一列 $L\to\infty$ 使 $\chi_L/L^2\ge c>0$，滑动红外界 $\chi_L/L^2\le C\chi_R/R^2$ 对每个 $R\le L$ 给出全尺度下界。配合 $\chi_R\le C'R^2$ 即有 $\chi_{KR}/\chi_R\ge c' K^2$，取固定的大二幂 $K$ 得一倍率条件，矛盾。因此上面的接触贡献就在需要排除的分支出现。[Aizenman–Duminil-Copin，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6)
+
 这项消去也能直接在 Hilbert 空间里核对。令 $\Pi$ 为向所有单自旋闭线性张成空间的正交投影，$H_x=(1-\Pi)E_x=(1-\Pi)W_x$。对 $x\notin \{y\}\cup N_y$，$E_y$ 可由 $x$ 以外的自旋测得，(1) 的条件中心化给出 $\langle E_x E_y\rangle=0$。故 $\widehat{\langle E_0E_z\rangle}=a'+b'\lambda$。在环面每个动量处，$E$ 对归一单动量自旋的回归所贡献的谱密度恰为 $\nu^2Q$，于是
 
 $$
