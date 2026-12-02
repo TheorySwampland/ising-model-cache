@@ -15,7 +15,7 @@ $$
  \operatorname{Cov}(X^2,U_j)=1-\delta_j,\qquad
  0\le\delta_j=\frac{\sum_C[-\kappa_4(A,A,S_C,S_C)]}{2b_j}\le1 .       \tag{1}
 $$
-同时 $0\le\operatorname{Var}X^2=2+\kappa_4(A)/V^2\le2$。因此当总四点缺口很小时，每个**固定**分辨率的 $U_j$ 至少含有方差 $1/2-o(1)$。读数 $U_j$ 自身的四自旋数据全在 $B$ 内，校准系数只需二点函数。
+同时 $0\le\operatorname{Var}X^2=2+\kappa_4(A)/V^2\le2$。因此当 $K/g^2$ 趋零时，每个**固定**分辨率的 $U_j$ 至少含有方差 $1/2-o(1)$。读数 $U_j$ 自身的四自旋数据全在 $B$ 内，校准系数只需二点函数。
 
 更一般地，取有限个实 $w_j$ 满足 $\sum_jw_j=1$，$U=\sum_j w_jU_j$。定义
 $$
