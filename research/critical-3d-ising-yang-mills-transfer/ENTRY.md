@@ -4,9 +4,9 @@
 
 ## 从哪里接手
 
-读[当前证明图](proof-graph.md)。它记录从模型假设到目标的完整推理，包含开放节点。先看上次调整改变了哪条推论，再决定要细化什么。第一版从原模型已有的一种精确分块开始，保留块边界和总磁化，尝试找出其中足以启动磁四点归纳的控制量。
+读[当前证明图](proof-graph.md)。从一开始就持有一张连通原模型假设与非高斯子列的粗图，以指定的证明普适类中存在闭合证明为工作信念。接手时先看整张图。Yang–Mills 的短距离弱耦合给多尺度归纳提供了启动条件；在 Ising 中，这个角色由什么承担仍然开放。回答它需要同时看每一步要维持哪些界，以及这些界最后要为原磁场的哪些观测提供多少控制。
 
-每个自然批次都回到同一张图。记录某个论断的前提、下游所需的强度、实际取得的余量或差额，以及据此做的调整。可以一起更换分块变量、尺度安排和下游估计。值得保留的长推导另存，由相应节点链接。一个具体实现受阻时，考察同一分工下的其他实现。若有证据表明整个类都无法闭合，把整体理由交给 Owner 决定是否换类。按图的实质变化在本地分批提交。[方法 V1](../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh-Hans.md) · [方法 V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)
+在当前分辨率先配平整张图，再把需要细化的节点展开。记录下游需要什么、上游能提供什么，以及一处调整怎样改变其他节点的余量或差额。本机已有的分块、两点估计和四点判据可承担其中的角色，使用哪一种由这些依赖决定。值得保留的长推导另存，由相应节点链接。每个自然批次报告图的实质变化并在本地提交。若有证据表明整个类都无法闭合，把整体理由交给 Owner 决定是否换类。[方法 V1](../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh-Hans.md) · [方法 V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)
 
 ## 怎样使用资源
 
