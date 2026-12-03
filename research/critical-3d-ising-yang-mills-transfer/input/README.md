@@ -1,0 +1,24 @@
+# 本机材料
+
+所有与原问题有关的本机尝试都可进入[证明图](../proof-graph.md)，包括完整推导、条件估计、反例、失败尝试和有限尺度数据。下面是定位入口。按当前节点取用原稿，保留它的模型、量词与证明状态。各仓库链接按本机 Research 工作区的相对位置排列。
+
+## Ising
+
+| 想找什么 | 从哪里进入 |
+| --- | --- |
+| 旧仓的历次尝试与相互依赖 | [旧仓全部研究单元](../../../../ising-model/research/) · [Finding DAG](../../../../ising-model/navigation/index/INDEX.md) · [全项目会话记录](../../../../../research-task/task/ising-model/session.md) |
+| 缓存仓历次尝试，包括未收入旧 DAG 的原稿 | [缓存仓全部单元](../../) · [第二阶段十个单元的方向索引](../../../sidecar/README.md) |
+| 启动和单步中已经做过的构造 | [第二单元的 Bałaban 异常区及真实带源律](../../critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) · [第五单元的精确分块与作用](../../critical-3d-ising-conformal-limit-phase-2-session-5/output/status.md) · [上一单元的 YM 迁移汇总](../../critical-3d-ising-free-tangent/output/ym-transfer.md) |
+| 原磁场的两点条件、动力学读数和子列证据 | [洛伦兹](../../critical-3d-ising-lorentzian/output/status.md) · [SPDE](../../critical-3d-ising-spde/output/status.md) · [非高斯切向](../../critical-3d-ising-non-gaussian-tangent/output/status.md) · [OPE 尺度](../../critical-3d-ising-ope-scale/output/status.md) · [磁化与几何连接](../../critical-3d-ising-magnetization-link/output/status.md) |
+| 有限盒数据、实验与检索线索 | [随机电流的有限盒数据](../../critical-3d-ising-current-numerics/output/result.md) · [SPDE 探针输出](../../critical-3d-ising-spde/output/) · [旧 DAG 的导航实验与原稿指针](../../../../ising-model-experiment/experiment/LOG.md) |
+| Atlas 独立尝试及非零子列的已知部分 | [第 13 题全部尝试](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/) · [分离四点与尺度子列的 B、D 尝试](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md) · [第 89 题的结论与范围](../../../../../research-task/problem/ising-q-v-89/status.toml) · [相应 Lean 尝试](../../../../../Lean/ising-3d-scaling-limit-lean/research/nonzero-qft/ENTRY.md) |
+
+旧仓的完整共形极限题面和第 89 题的非零场结论给出了不同范围的材料。本单元终点由[场命题](../proof-graph.md)规定。两点充分条件、在变形测度下得到的四点和有限体积信号，各自带着原有前提进入图。
+
+## Yang–Mills
+
+* 首选 Humanise YM 专著。开头给出主定理和导读，第 4–9 章是单步，第 10 章是共同尺度安排，第 11 章是插入。开放的构造输入见第 19 章和进度说明。[专著](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/monograph.pdf) · [进度说明](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/PROGRESS.md)
+* 需要比较表述时，从 11 月手稿第 I–V 部分的 §6、§20 定位。需要到声明一级时，按架构、术语和来源表查两版 Lean。[11 月手稿](../../../../../TopicRef/gauge-theory--manuscript--openai--20261115/continuum-yang-mills-theory.pdf) · [架构](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/blueprint/outline.md) · [记号](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/blueprint/glossary.md) · [逐项来源](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/audit/terminology.md) · [10 月 Lean](../../../../../LeanRef/pure-yang-mills--lean--openai--20261028/) · [11 月 Lean](../../../../../LeanRef/pure-yang-mills--lean--openai--20261104/)
+* 涉及版本差异时，还可用工作组的带注释例子和 10、11 月存在性论证对照。[工作组例子](../../../../../LeanRef/pure-yang-mills--assessment--yangmillsgroup/docs/examples/README.md) · [两版对照](../../../../../TopicRef/gauge-theory--index--yangmillsgroup/reviews/openai-20261104/docs/existence/october-november-existence-comparison.pdf)
+
+研究方式及上轮的偏差记录在[三维 Ising 案例](../../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。
