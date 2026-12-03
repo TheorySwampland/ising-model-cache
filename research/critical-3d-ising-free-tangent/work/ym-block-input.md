@@ -123,3 +123,85 @@ $$
                \le C\frac{r}{\tau\chi_r}\sum_i |\partial_{C_i} A| .      \tag{12}
 $$
 在已知临界下界下，单位界面边费用趋零。这利用了微观自旋的二值性。式 (10)–(12) 给四次匹配提供了两个原格抓手：同胞正负硬钉不消耗所测磁荷，且微观翻转的单位边扰动趋零。大量边的累计影响与稀钉对的长距偶关联仍是从这些恒等式走到 (4) 时要控制的量。
+
+## 只支付四阶张量的负部
+
+在粗坐标基上置 $K^\pm_{abcd}=\max(\pm K_{abcd},0)$，$N_\pm=\sum_{abcd}K^\pm_{abcd}$；这里的 $N_\pm$ 只用于四阶张量。单胞方向 $u_i=T\mathbf e_i$ 逐项非负。任意固定 $a,b,c,d$ 都有
+$$
+ \sum_i T_{ia}T_{ib}T_{ic}T_{id}\le C'_\tau
+$$
+（各列四次和有界再用 Hölder）。对 (2) 的第一个式子按 $i$ 求和可得 $N_+\ge m(d_r-O(\epsilon_r))/C'_\tau$。同时实际格胞中 $T\mathbf1$ 的每个分量均与 $M/m$ 可比，其中固定的 $\tau$ 可并入常数。对 $C\mathbf1$，任一细点在大立方内至少有一个朝里的大小 $Lr/2$ 正交象限，其磁质量由坐标反射、$\chi_{Lr/2}\asymp\chi_{Lr}$ 下盖；另一侧用整大盒易感率上盖。对该胞细点求和并用 $v_r\asymp r^3\chi_r$ 即得。故
+$$
+ K[w^4]\ge\frac{M^2}{m^4}\big(c_1N_+-C_1 N_-\big).              \tag{13}
+$$
+因此只需每个轨道窗上 $N_-\le\delta m d_r$，其中 $\delta>0$ 为足够小的固定常数，即有 (5)。此条件允许任意长程顶点甚至很大的总正质量。由 (1) 对四个坐标用极化定理，从 $K$ 换到准确的凸对偶张量 $\bar K=\partial^4\Gamma(0)$ 时，每项误差 $O_\tau(\epsilon_r)$，所有绝对误差的和至多 $C_\tau m^4\epsilon_r=o(m d_r)$，用的是上面固定的 $m\le d_r^{-3/100}$。两种负部预算遂可互换。若 $p_*<3/2$ 且全高斯，则在每条这样的自适应轨道上，二者的负部均须在无穷多个窗口达到 $c m d_r$。
+
+在单位格胞 $r=1$，$|X|^2=m$ 在所有自旋构形上完全相同。于是精确 Wilson 张量满足 $K_{abcd}=\tau^{-4}[-\kappa_4(\sigma_a,\sigma_b,\sigma_c,\sigma_d)]\ge0$。这给 (13) 所需符号一个无误差的最近邻原格起点；在粗场上如何控制新生成的负部仍需证明。
+
+## 缓升噪声的价格
+
+单独使用精确凸对偶张量，可把 (13) 写成允许慢增不均匀噪声的形式。令 $T=C+\operatorname{diag}(\tau_i)$，$b=1+\max_i\tau_i$，$0<\tau_i$。设 $b\lesssim M/m$。上述和界改为 $Cb^4$，而 $w_i\asymp\sqrt M/m$ 的常数仍统一。因此有
+$$
+ d_{Lr}\ge\frac{M^2}{m^3}\left(c_2 b^{-4}d_r
+             -C_2\,\frac{\sum(\bar K_{abcd})_-}{m}\right).          \tag{14}
+$$
+若 $b=L^{o(1)}$ 且沿轨道每步的负部至多 $\delta m d_r b^{-4}$，仍推出 $p_*=3/2$：迭代中的额外对数损失 $4\sum\log b=o(\sum\log L)$。对不均匀噪声，这里只用精确凸对偶公式。若所有方差有统一正下界，(1) 的 Fourier 证明对 $\tau_i\ge\tau_0$ 也可使用：将噪声对角预白化，$\operatorname{tr}(D^{-1/2}CD^{-1/2})\le m/\tau_0$，尾部的行列式代价仍至多 $\exp(C_{\tau_0}m)$；对方向误差另付实际的 $\|T^{-1/2}e\|^4$。若 $b$ 亚幂，选择更慢的 $L$ 即能控制这些误差。
+
+单靠调大读数噪声，(14) 的负部预算可能持续失败。作为证明方法的对照，在格点上取一份归一的三维离散无质量 Gaussian free field $Z_x$，再取独立于它且逐站独立的 $P$ 枚公平符号和 $U_x=P^{-1/2}\sum_{j\le P}\varepsilon_{xj}$。令 $X_x=\sqrt{1-\eta}\,Z_x+\sqrt\eta\,U_x$，固定 $0<\eta<1$。其同点方差一，$C_{xy}\asymp (1+|x-y|)^{-1}$，且原负四点张量精确为 $d\sum_x\mathbf e_x^{\otimes4}$，$d=2\eta^2/P$ 可任意小。对 $L$ 立方有 $M/m\asymp L^2$，而父磁化亏损恰为 $d m/M^2$。代回 (14)，在 $b=o(M/m)$ 时得到
+$$
+                    \sum(\bar K_{abcd})_-\ \ge\ c m d b^{-4}.       \tag{15}
+$$
+所以即使任意选各胞噪声，所有亚幂方差都可能留下与该判据要求同阶的负部。这个比较场有独立的高斯传播分量和局域符号分量。原最近邻单站 Ising 的 $\sigma_x^2=1$ 及 (10) 的硬钉方向仍可能进一步约束它的顶点。
+
+另一种设想是使整个截肢矩阵 $T^{-1}$ 的元素均非负，以便对任意正四点直接保号。在平移不变的有限周期格上这一做法本身有谱价格。若附加噪声协方差为半正定且平移不变，$T\mathbf1=t_0\mathbf1$，$t_0\ge M/m$。若另有 $T^{-1}_{ij}\ge0$，其行和为 $1/t_0$，故其算子范数至多 $1/t_0$。于是 $T\succeq t_0 I$，每枚单胞的 $\ell^4$ 列价格至少为 $t_0^4$。只靠该种逐项正截肢会同时失去所求的磁化率放大。需利用原四点和原二点之间共享同一自旋规格的结构。
+
+## 有限窗口的局部吸收怎样给出粗坐标的符号
+
+上一节的比较场说明单靠调节 $\tau$ 会失败。对已经包含局部吸收信息的首阶切向，可以把这项信息转给 (13)，并保持常数对窗口边长统一。这里给出由连续核到格块的独立引理。
+
+以一条真实子列提取单位胞 $Q$ 的方差归一协方差 $C$ 和 $U=\lim(-\kappa_4)/d_r$。在此引理中只用 $C$ 的径向 Stieltjes 表示以及 $U$ 的局部测度解释。$C$ 的位置测度可包含接触，$C(B_D)\le C_0D^2$ 于 $D\ge1$，来自滑动红外及单位胞规范。写 $A=C^{-1}$（正的从属 Brownian 生成元，可含杀灭）。$\Omega$ 是有限个互不重叠的单位胞的并，$B$ 取胞积分，$B^*$ 将胞向量延为各胞内的常数、胞外为零；$P_0=B^*B$。都在同一窗口取
+$$
+ T_\Omega=\tau I+BCB^*,\quad H=CB^*T_\Omega^{-1},\quad
+ M_\lambda=\lambda(A+\lambda)^{-1},\quad\lambda=1/\tau .
+$$
+$M_\lambda$ 是全空间的正次概率卷积核。其位置核为一个原点原子加径向非增密度，来自从属半群的正高斯混合；由带常数杀灭的势表示，作为测度 $M_\lambda\le\lambda C$。在任一单位胞上，对任意有界输入 $f$，
+$$
+ \| (I-P_0)M_\lambda f\|_{L^\infty(\Omega)}
+      \le \varepsilon\|f\|_\infty,\qquad \varepsilon\le C_1\tau^{-1/3},
+               \quad \tau\ge1 .                                     \tag{16}
+$$
+每个径向递减概率密度均可按球半径分层为均匀球测度的正混合。在 $D\ge1$ 内的小球部分连同原子，总质量至多 $M_\lambda(B_D)\le C_0\lambda D^2$。较大各均匀球在固定有界平移下的总变差至多 $C/D$，由平移球的对称差体积得出。取 $D=\tau^{1/3}$ 后，任两同胞位置的行差即给 (16)。这只使用平移模量，对带体接触的核同样适用。
+
+对任何有限胞向量 $a$，$\|a\|_\infty\le1$，令 $g=Ha$。$g$ 是有限源的有界势，满足
+$$
+ g=M_\lambda[g+\mathbf1_\Omega(B^*a-P_0g)],\qquad
+ g=Q_\Omega[B^*a+\mathbf1_\Omega(I-P_0)g],\qquad
+ Q_\Omega=(A+\lambda\mathbf1_\Omega)^{-1}\lambda\mathbf1_\Omega .
+$$
+二式皆由 $(A+\lambda P_0)g=\lambda B^*a$ 得到；在有界紧源上亦可先加均匀杀灭再撤去。$Q_\Omega$ 是在 $\Omega$ 内按率 $\lambda$ 被吸收的位置分布，行质量至多一。记 $e=\|(I-P_0)g\|_{L^\infty(\Omega)}$，第一式给 $e\le\varepsilon(2\|g\|_\infty+1)$，第二式给 $\|g\|_\infty\le1+e$。所以对足够大的固定 $\tau$，$e\le3\varepsilon/(1-2\varepsilon)=:\eta$。特别地对几乎处处的 $x\in\Omega$，
+$$
+                  \sum_i |(I-P_0)H_i(x)|\le\eta,qquad H_i=H\mathbf e_i .
+                                                                    \tag{17}
+$$
+由于 $a$ 只取有限维 $\ell^\infty$ 单位球，取有限个符号向量即可。此论证容许非周期有限窗口。若需要比较胞外的行，第二式也给 $|g-Q_\Omega B^*a|(x)\le\eta Q_\Omega1(x)$。
+
+所需的原模型输入可以减至一项共同的有限势。设
+$$
+ U_\lambda(f_1,f_2,f_3,f_4)
+    :=U(S f_1,S f_2,S f_3,S f_4)\ge0,
+ \qquad S=(I+\lambda\mathbf1_\Omega C)^{-1},\quad f_i\ge0,        \tag{18}
+$$
+其中 $f_i$ 是 $\Omega$ 内的有界测试，或已证正性可由适当近似延伸到以下测试的类。这里所用的 $\lambda$ 可以是同一个足够小的正常数，所有腿用同一个 $\Omega$。令 $b_i=B^*T_\Omega^{-1}\mathbf e_i$，则
+$$
+ S^{-1}b_i=\lambda\mathbf1_\Omega [B^*\mathbf e_i+(I-P_0)H_i].
+$$
+这是把 $T_\Omega^{-1}+\lambda BC B^* T_\Omega^{-1}=\lambda I$ 代回的精确式。记极限胞张量 $K^0_{ijkl}=U(b_i,b_j,b_k,b_l)$。对每个 $x$，括号内第一项是所在胞的指标，第二项按所有指标加绝对值的和至多 $\eta$。利用 (18) 的四线性正性展开并求和，有
+$$
+ \sum(K^0_{ijkl})_-
+ \le \lambda^4[(1+\eta)^4-1] U_\lambda(\mathbf1_\Omega^4),\qquad
+ \sum K^0_{ijkl}\ge \lambda^4(1-\eta)^4 U_\lambda(\mathbf1_\Omega^4).
+                                                                    \tag{19}
+$$
+因此负质量至多为总正质量的 $O(\tau^{-1/3})$，常数独立于 $L$。此种相对负部界即已足够用于 (13)：$N_+\ge c_\tau m d_r$，父方向上的负项又只能消耗正项的固定小份额。对固定 $\tau$ 与固定窗口，原胞张量的 $d_r$ 首阶极限由 (1) 给出；先逐窗口取极限，再作慢的对角选择。
+
+在能取得正全截肢表示 $U(f_i)=\int\prod (Cf_i)(x_i)\,V(d\mathbf x)$ 的切向上，(18) 是其直接后果，$CS=(A+\lambda\mathbf1_\Omega)^{-1}$ 为正。也可直接引用局部有限势的首阶正性，不需要重构整个 $V$。仅有 $A^{\otimes4}U$ 作为分布正时，还要留意零频余项；仅有严格历史记录的体积结论也未自动给 (18)。原格已有对局部吸收得到 (18) 的构造用到了胞内更细尺度的磁平方可积控制。任意非正则锚上，仍须用原硬钉或四副本信息建立该共同有限势的正性或相应负部上界。若所有轨道站点的每个固定窗口切向均有 (18)，由有限窗紧性可选增长得足够慢的 $L(r)$，对 (13) 保住常数，再按 (5) 排除全部 $p_*<3/2$ 分支。[已有的局部磁平方正势](../../critical-3d-ising-lorentzian/work/marked-wick-trace-amputation.md) · [严格历史记录的体积输入](../../critical-3d-ising-lorentzian/work/strict-record-volume-bound.md)
