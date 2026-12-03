@@ -6,7 +6,7 @@
 
 主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
-当前接合点是[库仑窗口内正边界磁化的费用](proof-graph.md#在库仑窗口内选择边界观测尺度)与[建立热响应的同一对电流分量造成的磁方差损失](proof-graph.md#热响应分量能从同一磁窗拿走多少方差)。后者给两点谱与磁化四点提供了共同的原模型样本。
+当前接合点是[库仑窗口内正边界磁化的费用](proof-graph.md#在库仑窗口内选择边界观测尺度)与[建立热响应的同一对电流分量造成的磁方差损失](proof-graph.md#热响应分量能从同一磁窗拿走多少方差)。后者给两点谱与磁化四点提供了共同的原模型样本，且能在[指定的小孔](work/seam-component-matching.md)中同时定位两条宏观电流臂。
 
 各类共享原模型、场规范和终点。每类都写出从原态到非高斯子列的整条推理。两类可共享已建立的节点。接合时应说明结论的测度、尺度列和误差如何满足另一处的需要。
 
