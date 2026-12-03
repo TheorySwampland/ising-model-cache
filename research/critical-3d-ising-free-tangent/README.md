@@ -6,6 +6,8 @@
 
 ## 当前最直接的进展
 
+记 $p_*=\liminf_{r\to\infty}[-\log G_c(re_1)]/\log r$。对未决的 $6/5\le p_*<3/2$，原面方形磁化的未归一负四阶沿一列至少为 $R^{5+(3-2p_*)^2/(3-p_*)-o(1)}$。边际 $p_*=3/2$ 沿一列至少为 $cR^5/[(\log R)^2\log\log R]$。这些下界在按真实磁化方差平方归一后仍允许趋零。另一项原两点结论是自由半空间表面两点在增长尺度上至少为 $c/(R u_R)$，其中 $u_R=\sum_{Q_R}G_c$。逐格分块已经在高斯反设下控制了每个固定阶的带源展开。有限剂量以及各子胞合并时的四点增益仍待证明。[原面四点的增长](work/surface-encounter-growth.md) · [自由面二点及弱接缝](work/defect-plane-propagator.md) · [固定阶的四条磁链](work/coherent-cell-quartic.md) · [剩余的共同势条件](work/joint-record-amputation.md)
+
 令 $d_\Sigma(R)$ 为边长与 $R$ 成固定比例的方形格层磁化按其方差归一后的负四阶累积量。对原三维最近邻临界态，在覆盖所有未决慢幂的增长记录上，四个面磁源可分别移到任意四张相距至多 $R^{1/2-\epsilon}$ 的格层，所得原四点仍为 $(1+o(1))d_\Sigma(R)$。在平方和边际端点 $p_*=3/2$，层距可放宽到 $R^{1-\epsilon}$。实际夹在两层间的格点和接缝键均保留。若面缺口沿一列有正常数下界，正四点的层求和已可将其传给固定光滑体磁窗。当前还需给面缺口取得这种增益。[真实接缝的两点与面迹](work/physical-seam-magnetic-mode.md) · [原四点穿过分离格层，式 (5a)–(7)](work/layer-source-quartic-transfer.md)
 
 对原磁化场，温窗估计是 $u_R\delta_{1/2}(R)\to\infty$，其中 $u_R=\sum_{Q_R}G_c$，$\delta_{1/2}$ 为该磁窗方差减半所需的实际逆温差。在未决指数区间的每个大半径，将逆温降低任意固定倍的 $1/u_R$ 都保留临界两点的环带轮廓，且磁化场可在原规范下均方耦合。原无限临界环境内、支撑于固定比例盒的有限范围铁磁加键也有磁核行和控制。[温差与临界二点](work/thermal-window-rigidity.md) · [有支撑正扰动的有限剂量](work/finite-range-source-flow.md)
