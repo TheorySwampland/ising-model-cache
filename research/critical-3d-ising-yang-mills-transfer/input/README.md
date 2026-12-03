@@ -17,7 +17,7 @@
 
 ## Yang–Mills
 
-* 各子命题的结论、证明分工和迁移理由见[选用的 Yang–Mills 子命题](yang-mills.md)。当前粗图以 11 月稿 §54 的分离三点探针、§60.1 的物理定标和定理 71.1(2) 的原模型匹配为据。[11 月手稿 §54](../../../../../TopicRef/gauge-theory--manuscript--openai--20261115/continuum-yang-mills-theory.pdf#page=448)
+* 各子命题的结论、证明分工和迁移理由见[选用的 Yang–Mills 子命题](yang-mills.md)。YM 匹配类以 11 月稿 §54 的分离三点探针、§60.1 的物理定标和定理 71.1(2) 的原模型匹配为据。[11 月手稿 §54](../../../../../TopicRef/gauge-theory--manuscript--openai--20261115/continuum-yang-mills-theory.pdf#page=448)
 * 读十月构造的整体结构可从 Humanise YM 专著开头入手。第 4–9 章是单步，第 10 章是共同尺度安排，第 11 章是插入。第 17 章另证迹二点律，该专著中开放的构造输入见第 19 章和进度说明。[专著](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/monograph.pdf) · [进度说明](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/PROGRESS.md)
 * 11 月稿第 I–V 部分中，§6、§20 概览构造及插入，§49 和 §94 定位扰动匹配及其应用。需要到声明一级时，按架构、术语和来源表查两版 Lean。[11 月手稿](../../../../../TopicRef/gauge-theory--manuscript--openai--20261115/continuum-yang-mills-theory.pdf) · [架构](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/blueprint/outline.md) · [记号](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/blueprint/glossary.md) · [逐项来源](../../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/audit/terminology.md) · [10 月 Lean](../../../../../LeanRef/pure-yang-mills--lean--openai--20261028/) · [11 月 Lean](../../../../../LeanRef/pure-yang-mills--lean--openai--20261104/)
 * 涉及版本差异时，还可用工作组的带注释例子和 10、11 月存在性论证对照。[工作组例子](../../../../../LeanRef/pure-yang-mills--assessment--yangmillsgroup/docs/examples/README.md) · [两版对照](../../../../../TopicRef/gauge-theory--index--yangmillsgroup/reviews/openai-20261104/docs/existence/october-november-existence-comparison.pdf)

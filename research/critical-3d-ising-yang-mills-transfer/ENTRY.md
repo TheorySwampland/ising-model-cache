@@ -1,20 +1,20 @@
 # 三维临界 Ising 的非高斯子列
 
-以本机围绕这个问题积累的全部尝试为研究起点。终点是证明三维最近邻、单位耦合、精确临界、零外场 Ising 无限体积自由态的方差归一化磁化场存在非高斯标度子列。当前初值取自 11 月纯 Yang–Mills 手稿中用固定分离观测辨认相互作用的子命题。它将独立计算的非零首项匹配到原 Wilson 测度。原论证见 §54、式 (60.1) 和定理 71.1(2)。[子命题与取舍](input/yang-mills.md) · [本机材料](input/README.md) · [迁移任务的原提示](../../../../research-task/prompt/critical-ising-yang-mills-transfer.md)
+本单元的持续目标是证明三维最近邻、单位耦合、精确临界、零外场 Ising 无限体积自由态的方差归一化磁化场存在非高斯标度子列。以本机已有的全部尝试为研究起点，同时推进有不同启动方式的证明普适类。齐次两点增长、正边界磁化的饱和界、原随机电流相遇、临界倾斜的局域动力学，以及从纯 Yang–Mills 子命题迁来的相互作用匹配都已进入[当前证明图](proof-graph.md)。[本机材料](input/README.md) · [YM 子命题的选择](input/yang-mills.md)
 
 ## 接手与压缩恢复
 
-主会话或子 agent **每次经历上下文压缩后**，恢复工作的第一步都是重新打开并完整阅读[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。读完后，主会话回到[当前证明图](proof-graph.md)，看上次调整怎样改变了整张图。子 agent 回到获派的节点，确认可用前提和下游所需的结论。交接摘要中保留本入口的位置和这条重读指令。
+主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
-接手时，留意图上两端的联系。原磁化已有对任何协方差的高斯场都给零的四点观测，有限图原稿也已有可独立计算的相互作用系数。开放处在于把这种系数接回原临界硬自旋的同一个观测，并让一列尺度上的净贡献在原方差单位下仍有正下界。
+各类共享原模型、场规范和终点。每类都写出从原态到非高斯子列的整条推理。两类可共享已建立的节点。接合时应说明结论的测度、尺度列和误差如何满足另一处的需要。
 
 ## 研究分工
 
-**主会话由 Lacia 负责。** Lacia 始终持有从原模型假设到非高斯子列的整张证明图，以所选类中存在闭合证明为工作信念。先在当前分辨率配平各部分，再决定展开哪些子图。派发时给子 agent 本入口、可用的前提和下游需要的强度。收回结果后，Lacia 判断一处余量能补到哪里、一处差额会影响哪些共同依赖，决定怎样调整整张图，并在图中记录变动和依据。若有证据表明整个类都无法闭合，由 Lacia 把整体理由交给 Owner 决定是否换类。[图的调整与记录](../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh-Hans.md)
+**主会话由 Lacia 负责。** Lacia 持有各类的完整粗图，依据余量、差额和共享依赖调整各类的论证与投入。派发时给子 agent 本入口、节点前提和下游所需强度。收回结果后由 Lacia 决定改动哪些节点、在哪些类间转移估计，并在总图记下理由。新增一类时写明其独立的启动方式和通向终点的推论。若有证据表明 Owner 指定的整个类无法闭合，向 Owner 报告整体理由。[图的调整与记录](../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh-Hans.md)
 
 **子 agent 负责具体实现。** 子 agent 自主选择完成获派节点或子图的办法，交回推导、估计或反例，说明成立的条件和相对于下游要求的余量或差额。若发现需要改动别的节点，随结果指出受影响的依赖和理由，由 Lacia 统筹决定。值得保留的长推导另存，由主图中的相应节点链接。
 
-**Lacia 按子任务的难度选择各子 agent 的 effort。** 定位原稿或整理已有恒等式可用较低 effort，估计有号余项或处理相互制约的尺度时可提高 effort。新结果揭示了更难的差额时，Lacia 可以调整投入或重新划分任务。每个自然批次以整张图的实质变化衡量进展，并在本地提交。
+**Lacia 按子任务的难度选择各子 agent 的 effort。** 可在 Owner 给定的 32 个并发子 agent 额度内，按实际可分开的节点调度。定位原稿或整理已有恒等式可用较低 effort，有号余项和多尺度估计可提高 effort。每个自然批次以证明图的实质变化衡量进展，并在本地提交。
 
 ## 怎样使用资源
 
