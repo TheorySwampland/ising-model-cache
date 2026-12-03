@@ -7,7 +7,7 @@ $$
  \epsilon=1-\alpha,\quad T_R=\epsilon u_R .                         \tag{1}
 $$
 
-此温度存在，因 $V_0=O_f(R^3)$、$u_R\to\infty$，且原自由态二点从下连续。下文直接在精确临界抽取两条独立原磁流。端点按 $f_R(a)f_R(b)G(a,b)/V$ 取样，避免从平方距离偏置端点返回磁化测试时的附加费用。$\epsilon$ 是同一测试方差减半所需的实际温差。比较 $V_\beta\le C_f R^3\chi(\beta)$，在 $\chi(\beta)=c_fu_R$ 取足够小的 $c_f$，再用原磁化率的温差界，得 $T_R\le C_f B_R$。反向的 $T_R\ge c_f$ 也来自原方差的近临界连续尺度估计。[温差与磁化率，式 (4)、(6)](near-critical-length-amplitude.md)
+此温度存在，因 $V_0=O_f(R^3)$、$u_R\to\infty$，且原自由态二点从下连续。下文直接在精确临界抽取两条独立原磁流。端点按 $f_R(a)f_R(b)G(a,b)/V$ 取样，避免从平方距离偏置端点返回磁化测试时的附加费用。$\epsilon$ 是同一测试方差减半所需的实际温差。比较 $V_\beta\le C_f R^3\chi(\beta)$，在 $\chi(\beta)=c_fu_R$ 取足够小的 $c_f$，再用原磁化率的温差界，得 $T_R\le C_f B_R$。在未决慢幂区间，有限盒热微分的近根接通进一步给出 $T_R\to\infty$。[温差与磁化率，式 (4)、(6)](near-critical-length-amplitude.md) · [同一磁窗的减半温差，式 (2)](thermal-window-rigidity.md)
 
 令 $p$ 为按以上四端取样、两份原有源电流在并图中四标记全相通的概率，换源给 $p=-\kappa_4(M(f_R))/(2V^2)$。以下一律先在有限自由图作换源，再在固定 $R$ 取自由耗尽。固定源的有限图方差减半温度亦可由从下连续、严格单调传至 (1)。奇端重合按模二消去，端点标记仍保留。
 
