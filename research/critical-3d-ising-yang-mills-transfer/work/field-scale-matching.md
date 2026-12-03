@@ -17,6 +17,23 @@ $$
 $$
 特别地，若 $m_c(h)\le C h^{1/3}[\log(1/h)]^b$（$b\ge0$），则全高斯要求 $B_R=o((\log R)^{1+3b})$。这里 $m_c(h)\ge c h^{1/3}$、$u_R\lesssim R^2$ 给 $\log(1/h_R)\lesssim\log R$。当 $G_c(re_1)\asymp r^{-3/2}(\log r)^a$ 且 $3b=2a$ 时，$J_R\asymp(\log R)^{2a}$，所以每个充分大的 $R$ 均有 $d_R\ge c_f'>0$。已有无条件临界等温线估计给 $K(h)\gtrsim\log\log(1/h)$，尚缺 (1) 所需的上盖。具体地，标量量级 $J_R\asymp(\log R)^{2a}$、$B_R\asymp(\log R)^{2a+1}$、$K(h)\asymp(\log(1/h))^{2a+1}$（$a>0$）容许 (1) 右侧为 $1/\log R$，也满足 (2)。这个幂次检验只比较上述不等式。[以前的块单位均值场及长度结果](../../critical-3d-ising-lorentzian/work/centered-ghost-window.md) · [原临界等温线的逐场下盖](../../critical-3d-ising-lorentzian/work/ghost-crossover-scale.md)
 
+## 先指定真实外场的全部取值
+
+也可先给任一充分小的真实均匀场 $h>0$，再选零场半径。令 $S(h)=m_c(h)/h$，$a_R=V_R/(2W_R)$，取 $R(h)$ 为 $a_R\ge S(h)$ 首次成立的二幂半径。$a_R\asymp u_R$、$u_{2R}\le C u_R$ 给 $S(h)\le a_{R(h)}\le C S(h)$；各 $a_R$ 自身可以起伏。令 $R=R(h)$，式 (1) 的场可选 $h_R\le h$，因为割线磁化率随场非增并连续。于是
+$$
+ K(h_R)=a_R^3 h_R^2\le C\,S(h)^3 h^2=C K(h),\qquad
+ d_{R(h)}\ \ge\ c_f\max\left\{\frac{J_R}{B_R},
+                                  \frac{1}{R^3 h\,m_c(h)}\right\}.       \tag{2a}
+$$
+第二项用 $J_R\asymp S(h)^2/R^3$。因此在这个只由两份齐次磁化率配准的半径上，只要原磁场做的无量纲功 $R(h)^3 h\,m_c(h)$ 沿任一小场列有界，原四点就有正常数下盖。该式对每个 $h$ 成立，无需假设 $K$ 或两点振幅慢变。
+
+这里已有一笔原模型必须支付的场幅度。取 $p_*=3/2$，用 $r_j=\lfloor\exp(D^j)\rfloor$，$D>1$ 固定，计 $r_{j+1}\le R$ 且 $B_{r_{j+1}}\ge e^\vartheta B_{r_j}$ 的个数 $k(R)$，其中 $0<\vartheta<\log D$。同一个宽窗已有 $d_R\le C R^{-3/2}+C J_R e^{-c k(R)}$。因 $J_R=R^{o(1)}$、$k(R)=O(\log\log R)$，第一项能被第二项吸收。由 (1)、$d_R\le2$ 和上述 $K(h_R)\le CK(h)$ 得到对**全部**充分小场的原临界下界
+$$
+     K(h)\ \ge\ c_f\max\{J_{R(h)},\,\exp[c' k(R(h))]\},
+                \qquad R(h)= h^{-4/9+o(1)} .                          \tag{2b}
+$$
+末式将旧端点结果 $m_c(h)=h^{1/3+o(1)}$、$u_R=R^{3/2+o(1)}$ 代回 $a_R\asymp S(h)$。若 $B_{\lfloor r^D\rfloor}\ge e^{2\vartheta}B_r$ 在全部大 $r$ 成立，所数真环有 $k(R)\ge c_D\log\log R$，于是每个充分小 $h$ 均有 $m_c(h)^3/h\ge c[\log(1/h)]^\gamma$，某个 $\gamma>0$。这笔场振幅由已有的真实四点上盖和匹配场付出。要证明非高斯，需要在 (2a) 的同一尺度对磁功给上盖，或用其它路线。[当前半径以前的真泡环，式 (6a)–(6b)](thermal-peak-return.md#每个指定半径的温宽和它以前的好环) · [端点两轴的幂次](../../critical-3d-ising-lorentzian/work/critical-field-alternative.md)
+
 ## 反泡图在非零场中的剂量范围
 
 另取真实亚临界温度 $\beta\uparrow\beta_c$，写 $\chi=\sum_xG_{\beta,0}(x)$、$B=\sum_xG_{\beta,0}(x)^2$、$z=h^2\chi^3$。对全部 $h>0$ 有
