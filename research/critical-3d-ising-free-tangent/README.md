@@ -1,6 +1,16 @@
 # 三维临界 Ising 的自由切向
 
-研究对象是三维最近邻 Ising 的零场临界无限自由态，目标是方差归一化磁化场存在非高斯子列。研究任务见[入口](ENTRY.md)。当前优先估计相邻磁腿分离后的位移偏置，并在精确临界点估计折叠磁簇的镜面接触。[从 YM 分块到原模型两点](output/ym-transfer.md)列出已取得的估计、足以闭合的门槛和适用尺度。[分离热偶极](output/research-route.md)保留独立的直接四点路线。[原设计](output/route.md)、[原始推导](work/heuristic.md)与[旧路线清点](input/survey.md)给出起点。
+研究对象是三维最近邻 Ising 的零场临界无限自由态，目标是方差归一化磁化场存在非高斯子列。当前优先估计两条临界磁腿在局部必经单位附近的相遇概率，以及父磁窗对各子胞四阶涨落的响应。[研究任务](ENTRY.md) · [从 YM 分块到原模型两点](output/ym-transfer.md)
+
+相邻磁腿分离后的位移偏置与折叠磁簇的镜面接触仍是两点路线的独立读数。直接四点路线和早期方案另有索引。[分离热偶极](output/research-route.md) · [原设计](output/route.md) · [原始推导](work/heuristic.md) · [旧路线清点](input/survey.md)
+
+## 当前最直接的进展
+
+对原模型每个近临界温度，轴向指数关联长度至多为端点均方根距离的 $C B(\beta)^{1/4}$ 倍，$B(\beta)=\sum_xG_\beta(x)^2$。反射正高斯对照可以达到这个泡图幂。[原模型两点界与对照](work/massive-sharp-window.md)
+
+四点方面，真实方差减半的温差给出同一空间尺度的 Binder 下界。在条件分支 $p_*=3/2$，任意固定 $0<\theta<1$，一条临界有源电流与一份**同温临界真空**以正常数概率有至少 $R^{3/2-o(1)}$ 枚单位，各自在半宽 $R^{1-\theta}$ 的邻盒中无法绕回。若宽源缺口 $d_R\to0$，许多具有这种性质的长磁腿还须在同一张多源电流图中彼此分离。剩余任务是下盖两条不同磁腿真正接通的概率，或压住多个局部标记来自同一次碰合的重数。[临界四点下界](work/two-line-compulsory-contact.md) · [同温必经单位](work/critical-vacuum-bypass.md) · [多源分量与近碰](work/marked-component-packing.md)
+
+分块路线已在原临界磁窗中按各子胞自身方差施加强度固定的局部扰动。不同阶 Hermite 多项式的原自旋协方差可直接测量子胞四点向父窗传递的总量；这项协方差相对父窗四点的上盖仍待证明。[父窗四点的有限强度传播](work/translation-invariant-block-source.md) · [稀疏子胞与原态读数](work/sparse-block-dose.md)
 
 ## 已得到的择一结论
 
