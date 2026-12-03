@@ -4,57 +4,53 @@
 
 在三维最近邻零场 Ising 的临界无限体积自由态下，固定一个非负、在单位立方上等于一的 $\varphi\in C_c^\infty(\mathbb R^3)$。令 $M_R(g)=\sum_xg(x/R)\sigma_x$，$\Psi_R(g)=M_R(g)/\sqrt{\operatorname{Var}M_R(\varphi)}$。目标是存在 $R_j\to\infty$，使 $\Psi_{R_j}$ 在 $\mathcal S'(\mathbb R^3)$ 中依分布收敛到一个非高斯随机场。当前选择的充分读数是沿同一列尺度有 $-\kappa_4(\Psi_{R_j}(\varphi))\ge c>0$。
 
-## Yang–Mills 原构造的粗图
+## 选用的源证明
 
-贯穿原图的是同一族 Wilson 测度。每一步精确积分掉细尺度自由度，同时把得到的密度写回下一步可以接收的形式。负责控制密度的轨道也负责传递原格可观测量。下表按 Humanise YM 的表述，保留该专著注明的构造假设。[主定理](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/main-theorem.tex) · [证明导读](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/reading-guide.tex) · [构造假设](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/chapters/19-assembly.tex)
-
-| 角色 | 输入、输出及其用途 |
-| --- | --- |
-| 启动 | 短距离弱耦合和 Wilson 作用的具体形式给出细端的主作用、小场余项和大场能量代价。它们要满足单步定理的输入界。[第 4 章](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/chapters/04-blocking.tex) · [第 9 章的 Wilson 初值](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/chapters/09-renormalization.tex) |
-| 单步 | 用二次型控制涨落，积分小场，保留大场代价，把生成的局部项配回主作用。输出是同类密度及更新的耦合和余项。原稿在此使用固定森林的局部展开、反射图册与有限周期估计。[第 5–9 章入口](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/reading-guide.tex) |
-| 共同轨道 | 在单步界下共同选择各尺度的参数，调节裸耦合使有限步轨道到达给定粗端，再比较不同截断下的同一尺度。跨截断比较还用到扩大参数域上的假设。[第 10 章](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/chapters/10-common-trajectory.tex) |
-| 插入与极限 | 在这条轨道上联合传递多枚原格插入及其合并项，从归一关联读出连续场。带标记森林的局部性和重启后的积分有各自的假设。先取固定物理体积的截断极限，再取体积子列。[第 11 章](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/chapters/11-marked-insertions.tex) · [原稿进度](../../../../TopicRef/pure-yang-mills--manuscript--hairer/manuscript/HumanizeYM_v3/PROGRESS.md) |
+这张图的初值取自 11 月纯 Yang–Mills 稿关于相互作用的一个子命题。§54 选择固定的分离观测，使自由 Maxwell 值和允许的一阶场基改写都给零，从相互作用本身算出一个非零系数。式 (60.1) 用它定标。另一支从实际 Wilson 测度出发，利用短距离弱耦合和多尺度插入估计，在定理 71.1(2) 中把同一观测匹配到这一首项，余项为更高阶。两支合起来，才在原场系上得到可分辨的相互作用。存在性、耦合漂移、秩和应力迹各子命题的取舍见[比较与原文定位](input/yang-mills.md)。
 
 ## 迁移到 Ising 的粗图
 
-以 Yang–Mills 构造的分工及其启动方式为初值。原格模型须先给出足以启动多尺度归纳的控制。精确积分一个尺度后，所得有效作用既能进入下一步，也能传递同一原磁化的插入。在一条共同的尺度子列上，传递的精度须足以分辨相互作用留下的磁响应。原场的紧性和矩收敛把这个响应带到极限。Ising 已有能精确传递块磁化的构造，也已有把原场四点下界传到场极限的推导，这为两端按上述分工接合提供了依据。两端之间的归纳尚待建立。
-
-第一处差额是启动。YM 由短距离弱耦合得到可以反复使用的初始界。Ising 在精确临界点能提供怎样的控制，取决于后续归纳实际需要的强度。终点只要求一条子列，给尺度安排留下了余量。例如，一段尺度上累计的误差若小于能被原磁源读出的相互作用，就允许其中有单步损失。采用这样的安排会改变单步所需的界，也会改变原模型须在启动时交付什么。
+固定线性磁源并用原态的协方差作 Wick 扣除，可以精确消去高斯贡献。在此之外，原模型须提供一个能独立标定的相互作用贡献，及一种在共同尺度上把它传给这些磁源的估计。若三维的传播使真实贡献超过误差一个尺度无关的量，场子列即继承非零四点。相信这张图值得细化的理由是，两种标定都已有实例，硬自旋的局部作用里有真实四次系数，同协方差的参考计算还能算出四条外磁腿上的一阶响应。它们给哪一支提供多少控制，取决于整张图如何配平。
 
 ~~~mermaid
 flowchart LR
-    A[原临界自由态] --> B[原模型供给启动归纳的控制]
-    B --> C[一次积分并恢复归纳界]
-    C --> D[选择共同尺度并累计损失]
-    C --> E[传递原磁插入及合并项]
-    D --> F[同列上可分辨的非高斯磁响应]
+    A[原临界自由态] --> B[固定线性磁源与同协方差的 Wick 扣除]
+    A --> C[从作用独立标定相互作用贡献]
+    B --> D[计算该贡献在原磁观测中的系数]
+    C --> D
+    A --> E[原测度的带源比较与尺度误差]
+    D --> F[同一子列上主项超出损失一个正常数]
     E --> F
-    A --> G[原场紧性和矩收敛]
-    G --> H[非高斯标度子列]
-    F --> H
+    A --> G[原场紧性与矩收敛]
+    F --> H[非高斯标度子列]
+    G --> H
 ~~~
 
-| 节点 | 依赖和所需结论 | 现有余量与开放差额 |
+| 角色 | 本机材料已给出的强度 | 仍需交给下游的结论 |
 | --- | --- | --- |
-| 原态进入归纳 | 精确 $\beta_c$ 的最近邻测度给出足以支撑后续归纳与磁插入的初始控制。 | 启动角色在 Ising 中只有部分对应。一种实现保留块边界及总磁化，将作用写成任意强的近邻块相互作用 $\Phi$ 和远端余项 $W$，原作用可取 $W_0=0$。若以它启动，仍缺 $\Phi$ 中磁响应的控制。其他实现应按同一启动角色及下游所需的强度来衡量。[原分块 SF1–SF2](../critical-3d-ising-conformal-limit-phase-2-session-5/work/surface-fiber-renormalization.md) |
-| 一次积分后维持归纳 | 从已进入归纳的块律，精确积分一层，同时重新估计近邻块作用和余项。 | 已有分块容许 $\lVert W'\rVert_a\le\frac12\lVert W\rVert_a$，近邻块作用可很强，所保留的边界状态数随尺度增长。这个界在 $W_0=0$ 时也成立，因而磁四点的信息必须在近邻作用或它与带源项的关系中取得。需控制的是影响下游读数的组合，其余自由度可继续保留。[局部项吸收与远端收缩](../critical-3d-ising-conformal-limit-phase-2-session-5/work/local-core-absorption.md) |
-| 共同尺度 | 由初始界和单步估计选出一条可迭代的尺度列，累计误差受控。零场作用、两点归一和四个磁源共用这条轨道，温度固定为 $\beta_c$。 | 旧稿已能让两点和四点在某些共同尺度上分别满足增长界。要由同一原态支付连续分块的损失，并保留足够多的三维增益。[共同尺度与磁链](../critical-3d-ising-free-tangent/work/coherent-cell-quartic.md) |
-| 原磁插入与相互作用的读出 | 将同一归纳用于原磁源，连同插入合并时产生的项一起传递。共同尺度上的估计须把一个固定原磁观测与高斯值区分开。当前可用的充分读数是归一负四阶累积量。 | 块总磁化可以精确保留。在高斯反设下，旧稿另有每个固定扰动阶的控制。若用子块混合四点实现这个角色，需要让它们在原态中的合计超过传递误差。若使用加键模型或有限强度外场，相应误差还包含回到原态的代价。[固定阶带源计算](../critical-3d-ising-free-tangent/work/coherent-cell-quartic.md) · [现有比较的边界](../critical-3d-ising-free-tangent/work/joint-record-amputation.md) |
-| 场子列 | 原态四点增益与原场紧性、矩收敛一起推出目标。 | 若在单位方差的立方磁化上先得到正下界，$\varphi$ 在该方块上等于一，负四点核逐项非负，方差由覆盖其支撑的固定数目立方控制，所以下界传给固定光滑窗。再抽取收敛子列，四阶累积量随矩传到极限。这一末端已有原稿可用。[原场紧性与混合矩](../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md) |
+| 固定原磁观测 | 对任意四个固定宏观线性磁源，由四阶矩扣除三种真实二点配对，得到连通四点。任何同协方差高斯场在这里都给零。各源统一用 $\Psi_R$ 的规范。 | 当中间步骤使用复合场、变化的探针或带源测度时，须把读数识别回这些固定原磁源。[场极限与分离源](../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md) |
+| 独立标定 | 在原三维格点上精确积掉棋盘偶点后，每个内部六邻星的任意四邻位，其条件对数权的四次 Walsh 系数在所有外部奇自旋取值下一致小于一个负常数。另一实现能在固定整图协方差下，仅从高斯参照及已知的局部作用算出四磁源首项，见下节。 | 局部星系数已在原硬耦合取得，软端首项已在宏观磁源单位下算出。把其中任一份额传到硬端的宏观磁源，需要与同一测度的四点收支比较。[原星式 (1)–(4)](../critical-3d-ising-free-tangent/work/block-magnetic-zero-flow.md) |
+| 与原物理测度匹配 | 固定完整有限图的同协方差插值，其硬端是这张图的原 Ising，原四点等于一路有号响应的积分。保留边界与总磁化的精确分块、原源与无源配分函数在每个固定扰动阶的共同计算，都能用于控制这一步。 | 需要在对场子列适用的精度上控制净损失。硬端以前的响应可以反号，固定阶误差也可随外盒和磁窗增大。原构造中由紫外弱耦合支付的余项，在 Ising 中仍缺承担者。[插值式 (9)–(12) 及反号例](../critical-3d-ising-free-tangent/work/block-quartic-flow.md) · [精确分块](../critical-3d-ising-conformal-limit-phase-2-session-5/work/surface-fiber-renormalization.md) · [固定阶结果](../critical-3d-ising-free-tangent/work/coherent-cell-quartic.md) |
+| 在共同尺度上保住绝对量级 | 子列目标容许选择尺度，也容许若干尺度合计才有增益。原格旧稿已给三维磁腿的候选体积因子。 | 在同一尺度列、同一个固定探针和原方差归一下，物理主项减去传递误差要有正下界。四维临界 Ising 的高斯极限给这一步提供维数对照。[子胞磁腿及维数计数](../critical-3d-ising-free-tangent/output/ym-transfer.md) · [四维定理](https://annals.math.princeton.edu/2021/194-1/p03) |
+| 取场子列 | 沿上述尺度再抽场收敛子列，混合矩一起收敛。固定线性磁源的非零四阶累积量即排除高斯场。若先在立方磁化取得下界，负四点核的逐项非负性及有限覆盖将它传到固定光滑窗。 | 这个末端已可使用，开放的是上一行的输入。[原场紧性与混合矩](../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md) |
 
-## 保留块边界的一种局部实现
+## 已有的标定能走多远
 
-取边长 $R=Lr$ 的原立方，划成 $m=L^3$ 个子块。记 $v_s=\operatorname{Var}S_s$，$X_i=S_i/\sqrt{v_r}$ 为单位方差子块磁化，$Y=S_R/\sqrt{v_R}$，$A=v_R/(m v_r)$。在保留边界与磁化的分块前后，四个磁源可作用在同一个原态上。由累积量的多线性，
+取包含磁源的有限自由外盒 $\Lambda$，在 $\beta_c$ 读出整图协方差 $C$。用 $a_{j,x}=f_j(x/R)$ 表示四个固定光滑实探针在格点上的取值，固定 $v$ 为参考窗在这张图中的磁方差。旧稿用参数 $\lambda$ 打开局部势 $\sum_z(x_z^2-1)^2$，同时调整二次作用，使全协方差沿途保持为 $C$。中间的补偿耦合允许长程并可带负号。在每个固定图上，$\lambda=0$ 是匹配的高斯向量，$\lambda\to\infty$ 恢复原最近邻 Ising。以 $T_{\Lambda,R}(\lambda)$ 记四个 $a_j\cdot x/\sqrt v$ 的负联合四阶累积量。将旧稿式 (11) 极化，或将局部 Wick 四次项的四条腿分别与四个磁源配对，即得
 
 $$
--\kappa_4(Y)=\frac{1}{(mA)^2}\sum_{i,j,k,l=1}^{m}\big[-\kappa(X_i,X_j,X_k,X_l)\big].
+ T_{\Lambda,R}(0)=0,\qquad
+ T'_{\Lambda,R}(0)=\frac{24}{v^2}\sum_{z\in\Lambda}\prod_{j=1}^4(Ca_j)_z .
 $$
 
-只取四个指标全相同的项，仅得 $d_r/(mA^2)$，其中 $d_r=-\kappa_4(X_1)$。因此一份能继承的局部作用和一个非零的子块四点，还需要对**不同子块的混合项**给出量级。旧稿提出的比较量为 $d_r\sum_i\operatorname{Cov}(Y,X_i)^4$，在其立方分割中量级为 $d_r A^2/m$。两点函数给出了这个比较量的系数，开放的是它能以多大的比例进入左侧的真实四点。[原模型的子胞估计](../critical-3d-ising-free-tangent/work/sparse-block-dose.md)
+计算右侧只用了二点函数和给定的四次作用。取同一个非负宽磁源，记 $G$ 为原态两点函数，$\chi_R=\sum_{|x|_\infty\le R}G(x)$。若 $p_*=\liminf_{n\to\infty}[-\log G(ne_1)]/\log n<3/2$，旧稿在选出的严格增长尺度及足够大的外盒上给出 $T'_{\Lambda,R}(0)\gtrsim\chi_R^2/R^3$。对于这项实现，粗图首先暴露的差额是，从参考端取得一段体积一致的正响应并控制随后通到硬端的抵消。式 (12) 给出真实有号积分，旧稿末尾的四叶星在一段参数上出现反号，排除了在所有铁磁图上直接使用单调性。取场极限时可先对每个磁窗让自由外盒耗尽，再沿共同尺度取子列。[同协方差轨道与精确首项](../critical-3d-ising-free-tangent/work/block-quartic-flow.md)
 
-四维可用来衡量这项实现可能提供的余量。若实际方差比给出 $A\asymp L^2$，则 $A^2/m$ 在三维为 $L$ 量级，在四维为常数量级。三维实际方差的增长率、该比较量中能由原态读出的份额，以及这份余量能支付多少尺度上的传递损失，都待确定。这个算式给出了比较各节点得失的一项依据。[不同维数的子胞计数](../critical-3d-ising-free-tangent/output/ym-transfer.md) · [四维临界 Ising 的高斯极限](https://annals.math.princeton.edu/2021/194-1/p03)
+也可从另一端开始衡量代价。棋盘消元直接在硬自旋作用中算出了局部负四次系数。旧稿在正密度、相互隔开的星上作保持所有至三点边际的替换。其宽磁窗归一四阶的改变量仅为 $O(1/(R^3\chi_R^2))$。所以这些星的数目和局部系数的大小尚不能供应宏观信号，需要估计它们与四条长磁腿的共同响应。[局部作用与磁窗的不同量级，式 (2)–(4)](../critical-3d-ising-free-tangent/work/block-magnetic-zero-flow.md)
+
+原立方分成边长 $r$ 的 $L^d$ 个子块时，写 $A=\operatorname{Var}S_{Lr}/(L^d\operatorname{Var}S_r)$。旧稿的四条二点腿给出候选因子 $A^2/L^d$。若每单位体积的方差之比 $A$ 按库仑标度 $L^2$ 增长，三维会留下一个 $L$，四维只留下常数量级。三维现有估计还允许 $A$ 按 $L^{3/2}$ 增长的边际状况。原态究竟给多少余量，以及硬端误差要消费其中多少，可以一起调整。这些都是检验物理匹配的途径。[原态子胞估计](../critical-3d-ising-free-tangent/work/sparse-block-dose.md) · [两点增长的现有范围](../critical-3d-ising-lorentzian/output/status.md)
 
 ## 调整记录
 
 * 2026-12-03，建图。把第五单元已有的远端收缩及精确磁化保留接到了启动与单步。由此把第一处差额定位为强近邻块作用中的磁响应控制。这个选取同时影响启动和最终四点增益，两处放在同一次分块中研究。全图开放。
 * 2026-12-03，修正粗图的启动节点。上一版把保留边界和总磁化的一种分块写在了所有证明都要经过的位置。现将该节点改为原模型对多尺度归纳的初始控制，把边界分块所得的界记在它能支撑的位置。子列目标容许在多个尺度之间分配损失，启动和读出所需的强度须随这种分配一起调整。
+* 2026-12-03，按 YM 各子命题的实际结论重选初值。以 §54 的分离探针和定理 71.1(2) 的原模型匹配为主图，把弱耦合分块与有号漂移放回它们支撑的比较步骤。接入原格星的独立系数、同协方差插值的首项和反号例，显露出必须在硬端保住绝对量级的差额。
