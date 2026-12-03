@@ -5,7 +5,7 @@ $$
           R^{-3/2-\epsilon}\le\beta_c-\beta\le R^{-3/2+\epsilon}.
                                                                     \tag{1}
 $$
-两侧各自的带符号净贡献为 $o(Q_c(k))$。温度带内存在一温度，使相邻磁腿的相遇事件与两外端间的 Fourier 测试有正协方差；对角选带宽后，该协方差至少为 $R^{-o(1)}$。另一项择一结论在 $1<p_*\le3/2$ 时给出任意固定阶非仿射响应的双侧温度带，内含条件是原易感率严格一倍率规律失效。
+两侧各自的带符号净贡献为 $o(Q_c(k))$。在这个带内另取轴频率并以真实磁化率换时，式 (19) 给出一温度，使相邻两根分离时的平均 $1-\cos(Z_1/R)$ 至少为其未筛选均值的 $7/6-o(1)$ 倍，$Z$ 是两外端间的位移。对一般指数，式 (16) 给出允许正反常维数的非高斯充分条件，式 (17) 只须在所列温区把同一偏置上盖到 $1/18$ 以下。严格一倍率规律失效时，式 (12) 还把任意足够高的固定阶非仿射响应定位到双侧温度带。
 
 YM 的移位预解估计控制精度矩阵有隙时留下的系数及其局域余量。原 Ising 零均值格块已有 $\langle f,G_cf\rangle\le C\chi_r\|f\|_2^2$ 的 Poincaré 型结论。只用该界作逐级消元时，非局域的广义高斯协方差也可满足同样的上盖。这里用原最近邻温度作为有隙正则化，并以增加差分阶数消去可由有隙区产生的局部系数。关键估计是两个有不同来源的温度截断，一个用位移矩，一个用原热微分的绝对上盖。[YM 的 resolve_point 与 resolve_schur](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Push/FREE_RESOLVENT/Inverse.lean) · [原格块中性荷上盖 (8)](ym-block-input.md) · [实际磁化率下的动能流](massive-kinetic-clock.md)
 
@@ -112,3 +112,88 @@ $$
                                       \ge c_m .                      \tag{12}
 $$
 $m$ 固定后 $c_m$ 不随尺度变化。式 (12) 把该子列上的非仿射项定位于原最近邻温度带，四维高斯自由极点的逆谱在这些差分下为零。若能对所有可能曲率尺度的同一积分给出严格小于 $c_m Q_c(k_{R,0})$ 的上盖，就有一倍率增长，并可接洛伦兹条件定理。正交格块的有隙上盖已经负责可展开的局部项；剩余输入是匹配相关长度处实际相邻磁腿的有号外端偏置。相遇总概率、局部四点正性以及 (9) 的次幂下界均未给出宏观 Binder 正常数。[一倍率条件定理](../../critical-3d-ising-lorentzian/work/stieltjes-four-leg-growth.md)
+
+## 只以本尺度两点读数定价的分离偏置
+
+这一估计直接使用轴向格动量 $k=e_1/R$，全部读数在亚临界进行。设 $\chi_R=o(R^2)$；$p_*>1$ 已足够。存在仅依赖模型的正常数 $A,K,c$，对每个充分大 $R$ 写
+$$
+ M=2+\max_{n\le KR}n^{3/2}G_c(ne_1),\qquad
+ D=1+M^2(\chi_R/R^{3/2})^4 .
+$$
+则有实际磁化率 $w=\chi_\beta$ 落在 $[\max(1,c\chi_R/D),A\chi_R]$，使 $S=C^{\rm c}$（两对源在并图分离）满足
+$$
+ \boxed{\quad
+ \mathbb E_\beta\cos(Z_1/R)-
+       \mathbb E_\beta[\cos(Z_1/R)\mid S]\ge c/D .\quad}          \tag{13}
+$$
+改为相遇指示函数的无条件协方差时，下盖为 $c/(D B_R)$，其中 $B_R=\sum_{|z|_\infty\le R}G_c(z)^2$。$p_*=3/2$ 时 $D\le C' M^6$，(13) 的代价只由实测临界两点的历史振幅和当级磁化率给出。
+
+为证，先在 $1\le w\le A\chi_R$ 逐温度使用原模型。取 $s=(w/M)^{2/3}$。MMS 给 $\chi_R\le C_0 M_RR^{3/2}$，$M_R=2+\max_{n\le R}n^{3/2}G_c(ne_1)$，从而选取定义 $M$ 的固定倍数 $K$ 充分大便有 $s\le KR$。在 $s$ 内求和临界上盖，外面用 $w/s$，得 $\sum_{n\ge0}(n+2)G_\beta(ne_1)\le C M^{2/3}w^{1/3}$。$s<1$ 时直接取 $Cw$。如同 (3) 的锐长度论证，这给每个这些温度
+$$
+                    \xi_\beta\le C M^{1/3}w^{2/3}.                 \tag{14}
+$$
+取 (8) 证明中的单轴 Poisson 比，只移动一次动量即得 $1\ge H_w(k)\ge[1+C\xi_\beta^2/R^2]^{-1}$，$H_w=\widehat G_\beta/w$。此外 $\widehat G_\beta(k)\le C_1\chi_R$：在 $|p|_1\le1/R$ 的小动量窗，ADC 推论 5.5 使 $\widehat G_\beta(p)\ge\widehat G_\beta(k)-C/\beta$。用论文式 (5.28)、(5.30) 的高斯窗积分，再以正实空间核用 $\chi_R(\beta)\le\chi_R$。$\beta\le\beta_c/2$ 的部分用同一固定亚临界磁化率上盖。取 $w_+=A\chi_R$、$A>2C_1$，便有 $Q_{w_+}(k)-1/w_+\ge (2C_1\chi_R)^{-1}$。写 $w_-=\max(1,\eta\chi_R/D)$，$\eta>0$ 是充分小的固定数。$w_-=1$ 时其动能为零，否则由单轴 Poisson 比和 (14)，
+$$
+ \chi_R[Q_{w_-}(k)-1/w_-]\le
+ C\chi_R M^{2/3}w_-^{1/3}/R^2\le C\eta^{1/3}.
+$$
+于是这两个真实温度之间，减质量的逆谱至少增加 $c_0/\chi_R$。此处完全避开临界旋转不变性和非零动量的极限传递。[ADC 推论 5.5 和定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
+
+令 $b_w(k)=\mathbb E[\cos(k\cdot Z)\mid S]-\varphi(k)H_w(k)^2$。凝聚为一对实磁腿的温度微分给 $\partial_w\widehat G_w(k)=\mathbb E[\cos(k\cdot Z)\mid S]$，而 $\varphi(k)H_w(k)^2=\mathbb E\cos(k\cdot Z)$。故
+$$
+ -\int_{w_-}^{w_+}\frac{b_w(k)}{\widehat G_w(k)^2}\,dw
+     =[Q_{w_+}(k)-1/w_+]-[Q_{w_-}(k)-1/w_-]
+          -(1-\varphi(k))(1/w_--1/w_+)\ge c_1/\chi_R .
+$$
+最后的格步贡献至多 $C/R^2=o(1/\chi_R)$。另一方面，单轴 Poisson 比给出积分权的总价
+$$
+ \begin{aligned}
+ \chi_R\int_{w_-}^{w_+}\frac{dw}{\widehat G_w(k)^2}
+ &\le C\chi_R\left(w_-^{-1}+M^{4/3}w_+^{5/3}/R^4\right)\\
+ &\le C'\big[D+M^{4/3}(\chi_R/R^{3/2})^{8/3}\big]\le C''D .
+ \end{aligned}
+$$
+两式相除证明 (13)。同温磁化率微分下盖也给 $\Pr(S)=w'/(6w^2)\gtrsim 1/B_\beta$ 于充分大的 $w$；因为 $B_\beta/w\to0$，可直接用旧稿的 $\beta B_\beta w'\ge w(w-B_\beta)$，在有界 $w$ 则由连续性与 $w'>0$。在 $w\le A\chi_R$ 时，$B_\beta\le B_R+C G_c(Re_1)\chi_R\le C'B_R$，用 $G_c(Re_1)\lesssim\chi_R/R^3$ 和 Cauchy–Schwarz 即可。于是 $\operatorname{Cov}(\cos(Z_1/R),\mathbf1_C)=\Pr(S)(-b_w(k))\ge c/(D B_R)$。[实际磁化率的精确换时 (1)–(3)](massive-kinetic-clock.md) · [同温热微分下盖 (6)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md)
+
+保留裸格步费用，证明实际给出对每个充分大 $R$ 的无条件估计
+$$
+  1\le C\left[
+  \frac{\chi_R}{R^2 w_-}
+   +D\sup_{w_-\le w\le A\chi_R}[-b_w(e_1/R)]_+\right].           \tag{15}
+$$
+因此，如果原模型在一列 $R$ 上的第二项趋零，就有同一子列的 $\chi_R\gtrsim R^2$。这使 $p_*=1$，因为任何 $p_*>1$ 的 MMS 上包络都会给 $\chi_R=o(R^2)$，而红外上盖保证 $p_*\ge1$。经已有的 $p_*<6/5$ 条件定理即得非高斯磁化子列。这条充分条件覆盖严格指数和端点两支，且只测试原格两点在实际磁化率下的动量响应，因为 $b_w=\partial_w\widehat G_w-\varphi H_w^2$。若 $p_*=3/2$，该测试的代价至多是实测历史振幅的六次，式 (1) 中的温度幂窗也包含这里所有候选 $w$。尚缺对同一带中的 $[-b_w]_+$ 的相应上盖。原电流表述表明它只计两根在分离条件下的有号外端偏置。[轴向慢指数的非高斯充分条件](../../critical-3d-ising-lorentzian/work/strict-record-volume-bound.md)
+
+## 允许正反常维数的有界动量测试
+
+仍取轴频率 $k_R=e_1/R$，写 $d_w=1-H_w(k_R)$，$s=1-\varphi(k_R)\asymp R^{-2}$，$T_R(Z)=1-\cos(Z_1/R)\in[0,2]$。真实分离偏置 $-b_w=\mathbb E_w[T_R\mid S]-\mathbb E_w T_R$。定义带符号的温度积分
+$$
+ I_R(u,V)=\int_u^V\frac{-b_w(k_R)}{s+d_w}\,\frac{dw}{w}.
+$$
+则原格实际两点给
+$$
+     d_V+s\le (d_u+s)\,(V/u)\exp I_R(u,V).                         \tag{16}
+$$
+确实 $\partial_{\log w}d_w=H_w d_w+sH_w^2-b_w$。$0<H_w\le1$ 使 $H_w d_w+sH_w^2\le d_w+s$，除以 $d_w+s$ 后积分即可。该式允许在 $u$ 用已知实际两点直接定初值。
+
+固定任意 $9/5<a<2$。若一列 $R$ 满足 $I_R(1,R^a)/\log R\le 2-a-\eta$，$\eta>0$ 固定，则 (16) 由 $d_1=0$ 给 $d_{R^a}\to0$。因此 $\chi_R\ge c\widehat G_{R^a}(k_R)\gtrsim R^a$，从而 $p_*\le3-a<6/5$，得到非高斯磁化子列。特别地，有一个原电流的固定比例条件：若可在一列 $R$ 上、某固定 $u_0>1$ 与 $R^a$ 之间的全部 $w$ 上证
+$$
+   \mathbb E_w[T_R\mid S]\le (1+\rho)\mathbb E_w T_R,
+       \qquad \rho<1/18,\qquad 9/5<a<2/(1+2\rho),
+                                                                    \tag{17}
+$$
+即已充分。因为 $\mathbb E_w T_R=1-\varphi H_w^2\le2(d_w+s)$，所以 $I_R(u_0,R^a)\le2\rho\log(R^a/u_0)$。固定亚临界起点的二阶矩给 $d_{u_0}+s=O(R^{-2})$，再用 (16)。条件 (17) 允许分离使同一有界位移读数增大一个固定比例，且所推的轴向幂可严格介于 $1$ 和 $6/5$。要求 (16) 中的有号平均只需控制温度积分，无须逐温度满足 (17)。[原模型 $p_*<6/5$ 的条件结论](../../critical-3d-ising-lorentzian/work/strict-record-volume-bound.md)
+
+在端点 $p_*=3/2$，还可在任意窄的匹配对数窗迫出固定比例的分离偏置。任选 $0<\theta<3/2<a<2$。在 $u=R^\theta$，(14) 给 $\xi_{\beta(u)}\le R^{2\theta/3+o(1)}$，因 $M=R^{o(1)}$ 且 $u\le A\chi_R$。单轴 Poisson 比给 $d_u+s\le R^{-2+4\theta/3+o(1)}$。在 $V=R^a$，直接用 $H_V(k_R)\le C\chi_R/V\to0$。将这两个端点反代 (16)，即得对每个大 $R$
+$$
+         \frac{I_R(R^\theta,R^a)}{\log R}
+                \ge 2-a-\theta/3-o(1).                              \tag{18}
+$$
+取 $\theta=3/2-\epsilon$，$a=3/2+\epsilon^2$，先令 $R\to\infty$ 再让 $\epsilon\downarrow0$。除以窗口的对数长度 $(a-\theta)\log R$，下界趋向 $1/3$。由于 $\mathbb E_w T_R\le2(d_w+s)$，可对角选出每个大 $R$ 的一个实际温度，使
+$$
+ w_R=R^{3/2+o(1)},\quad \beta_c-\beta(w_R)=R^{-3/2+o(1)},\quad
+ \frac{\mathbb E_{w_R}[1-\cos(Z_1/R)\mid S]}
+      {\mathbb E_{w_R}[1-\cos(Z_1/R)]}\ge 7/6-o(1).                 \tag{19}
+$$
+(3) 给此处温度距离和 $\xi_{\beta(w_R)}=R^{1+o(1)}$，后者的下界同 (9)。式 (19) 是两枚相邻原磁腿在分离条件下对**有界**宏观位移测试的正常数相对增幅。它在全部充分大的尺度各给一个温度，允许未筛选均值和分离概率本身变小。此前零动量二阶导只迫使从固定温度累积到大截止的无界二阶矩平均超额；这里以一枚固定格频率和移动短窗作比较。若要从这一正常数比值走到宏观四点缺口，仍须以真实近临界磁腿的避免事件压住 (16) 的偏置，或直接比较相邻内根与宏观分离内根。[实际动能二阶矩的旧平均 (4)–(6)](massive-kinetic-clock.md)
+
+在最近邻高斯参考中 $Q_w(k)=1-\varphi(k)+\varphi(k)/w$，故 $b_w=0$，$d_w=(w-1)s/[1+(w-1)s]$。要使位移测试在频率 $1/R$ 已明显感受质量截断，参考需 $w\asymp R^2$。三维 $p_*=3/2$ 分支在 $w=R^{3/2+o(1)}$ 就必须完成这项变化，(18) 中的余量由二者的对数尺度差而来。四维临界高斯对照的磁化率幂为二，这个余量为零；有限格距四维 Ising 的 $b_w$ 仍由其实际电流决定。[四维 Ising 高斯极限](https://arxiv.org/html/1912.07973v4#S1) · [四维两点幂及其对数修正界](https://arxiv.org/html/2404.05700v2#S1)
