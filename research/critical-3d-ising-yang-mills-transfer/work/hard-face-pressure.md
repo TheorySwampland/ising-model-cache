@@ -140,3 +140,15 @@ $$
 $$
 
 这是在真实柱的平稳奇扇区上对左右面磁向量作 Cauchy–Schwarz。另一个完全原格的窄柱界可将两硬端的有限场直接在整条自由柱上作交叉压力的两重积分，用 DSS 上盖全部端面边对的零场传播。柱宽为 $W$、长为 $L$ 时有 $I\le C W^4 q(\lfloor L/2\rfloor-2) e^{-cL\Delta_\Gamma}$：对每对相对的端内邻位留半数格步用于奇隙，左右其余四分之一格步的平方范数至多为对应的全格临界自旋两点。令 $M_W=2+\max_{j\le W^C}j^{3/2}q(j)$，固定 $C$ 足够大。在 $p_*=3/2$，自由柱热迹的隙界给 $\Delta_\Gamma\ge c/[WM_W^2\sqrt{\log(2+W)}]$（对较大多项式截断取 $M_W$ 只会放宽上盖）。因此在 $L\ge C_0 WM_W^2[\log(2+W)]^{3/2}$ 时硬端真实费用有界，$C_0$ 取足够大。在固定宽高比上，这个窄柱结论仍须由 (7)–(9) 类型的端面振幅读数补强。[真实自由柱的隙及端点振幅依赖](../../critical-3d-ising-lorentzian/work/endpoint-cylinder-pressure.md)
+## 两枚普通正盒单臂相乘所需的最低费用
+
+在 $u_{2R}-u_R\ge\eta u_R$ 的实际尺度，令 $\beta_R$ 保留半数临界壳质量、$d_R^{(L)}$ 为相应固定大窗的临界归一缺口。壳增长只需在该尺度成立。用厚度 $l\asymp R$ 的固定比例环带，取几何使 (3) 中两枚末段单臂的半径都不超过 $R$。即使在 (2) 对最后一段用当时的 $b_\lambda$，仍有如下**对这一上盖表达式的下界**：
+$$
+ R^2\!\int_0^{\beta_c}\!\!
+ e^{-C l/(1+L(\lambda))}
+ \sum_{j=0}^l b_\lambda(\lfloor c j\rfloor)
+                b_\lambda(\lfloor c(l-j)\rfloor)\,d\lambda
+ \ \ge\ c_\eta
+     \frac{(\beta_c-\beta_R)u_R}{d_R^{(L)}} .                        \tag{11}
+$$
+取 $\lambda\in[\beta_R,\beta_c]$。该温段保住固定份额的壳质量，原轴向指数长度 $\xi_{\rm ax}(\lambda)\ge c_\eta R$，故锐长度 $L(\lambda)\ge c'_\eta R$；在临界端按无穷取值。中央正比例的 $j$ 中，两枚普通正盒单臂都至少是 $b_{\beta_R}(R)$。单截断给 $b_{\beta_R}(R)^2\ge c_\eta u_R/[R^3d_R^{(L)}]$。只积这些半径和温度就得 (11)。在仓内热窗刚性所覆盖的 $p_*\ge6/5$ 分支，$(\beta_c-\beta_R)u_R\to\infty$。因此无论能把普通正盒单臂本身算得多准，(3) 中这样相乘的预算都无法在这些增长步给出常数上盖。原两壁相邻的真实分歧事件、只由一侧硬壁激发的自由出口，以及两温辅助图中的共同中继仍可远小于这个乘积。这是对 (3) 这一处配平的限制。[半壳温度、普通单臂及无对数长度下盖](arm-scale-return.md#新高区段中保留一半壳质量的温度) · [原有限宽热窗刚性](../../critical-3d-ising-free-tangent/work/thermal-window-rigidity.md) · [相同环带的联合接触费用](annular-wall-budget.md#两个磁均值的乘积在新高步上的实际大小)

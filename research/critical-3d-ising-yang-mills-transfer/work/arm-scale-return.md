@@ -150,7 +150,7 @@ $$
 
 记 $c=\beta_c$，$u_R=\chi_R(c)$，$h_R^{\rm bulk}=u_R/R^3$，$H_R=u_R/R^{3/2}$，$\Delta_R(\beta)=\chi_{2R}(\beta)-\chi_R(\beta)$。取任一真实尺度列使 $\Delta_R(c)\ge\gamma u_R$，其中 $\gamma>0$ 固定。这样的步可选在 $H$ 刷新最大值前的最后一步，也在新高区段中占固定正比例。固定 $0<\tau<1$，取使 $\Delta_R(\beta_R)=\tau\Delta_R(c)$ 的最小逆温 $\beta_R$。壳中各偶关联随温度连续单调，零温度参数的壳质量为零，在临界端由下连续，故可这样选。[新高区段的壳占比 (10)](wired-crossing-mass.md) · [原临界温窗](../../critical-3d-ising-free-tangent/work/thermal-window-rigidity.md)
 
-有一个原普通单臂的冷端检验。令 $b_\beta(r)$ 为同温全正立方的中心磁化。在上述尺度取一个边长 $LR$ 的立方指标窗，$L=L(\tau,\gamma)$ 为足够大的固定整数，$d_c^{(L)}(R)$ 为临界原无限自由态中该窗自身方差归一的负四点。则
+有一个原普通单臂的亚临界端检验。令 $b_\beta(r)$ 为同温全正立方的中心磁化。在上述尺度取一个边长 $LR$ 的立方指标窗，$L=L(\tau,\gamma)$ 为足够大的固定整数，$d_c^{(L)}(R)$ 为临界原无限自由态中该窗自身方差归一的负四点。则
 $$
         d_c^{(L)}(R)\ \ge\ c_{\tau,\gamma}\,
              \frac{h_R^{\rm bulk}}{b_{\beta_R}(R)^2},
@@ -163,9 +163,16 @@ $$
   V_{\beta_R}/W\ge(1-C/L)\chi_{2R}(\beta_R)
              \ge \chi_R(\beta_R)+(\tau\gamma/2)u_R .
 $$
-这里 $\chi_{2R}(\beta_R)\le C_0u_R$，固定 $L$ 可让重叠损失小于 $(\tau\gamma/2)u_R$。还有 $V_{\beta_R}\ge c_{\tau,\gamma}Wu_R$ 及 $V_c\le C_LWu_R$。单截断证书在该温度、截断半径恰取 $R$，于是 $W\chi_R(\beta_R)/V_{\beta_R}\le1-\epsilon_{\tau,\gamma}$。这给冷端的四点缺口至少 $c_{\tau,\gamma}V_{\beta_R}/[W^2 b_{\beta_R}(R)^2]$。把未归一的负四点用原模型的增温单调性传到临界，再除以 $V_c^2$ 即得 (9)。固定立方指标窗的正缺口可由负四点核的非负性传给覆盖它的固定光滑磁源。[有限源单截断证书](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [负四点的增键比较](free-box-transfer.md)
+这里 $\chi_{2R}(\beta_R)\le C_0u_R$，固定 $L$ 可让重叠损失小于 $(\tau\gamma/2)u_R$。还有 $V_{\beta_R}\ge c_{\tau,\gamma}Wu_R$ 及 $V_c\le C_LWu_R$。单截断证书在该温度、截断半径恰取 $R$，于是 $W\chi_R(\beta_R)/V_{\beta_R}\le1-\epsilon_{\tau,\gamma}$。这给亚临界端的四点缺口至少 $c_{\tau,\gamma}V_{\beta_R}/[W^2 b_{\beta_R}(R)^2]$。把未归一的负四点用原模型的增耦合单调性传到临界，再除以 $V_c^2$ 即得 (9)。固定立方指标窗的正缺口可由负四点核的非负性传给覆盖它的固定光滑磁源。[有限源单截断证书](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [负四点的增键比较](free-box-transfer.md)
 
-因此在这些原新高步上，只须以临界 $h_R^{\rm bulk}$ 为单位上盖冷端单臂。若选用一段保留分数 $[\tau_0,\tau_1]\subset(0,1)$，$L$ 及下界常数均可按 $\tau_0$ 统一。任取这段中实测单臂最小的温度，或对保留分数按任意概率平均 (9) 中的 $h_R^{\rm bulk}/b_\beta(R)^2$，都针对同一临界四点。冷端是否已有有界的单臂比例，仍是原模型的一项估计。
+因此在这些原新高步上，只须以临界 $h_R^{\rm bulk}$ 为单位上盖亚临界端单臂。若选用一段保留分数 $[\tau_0,\tau_1]\subset(0,1)$，$L$ 及下界常数均可按 $\tau_0$ 统一。任取这段中实测单臂最小的温度，或对保留分数按任意概率平均 (9) 中的 $h_R^{\rm bulk}/b_\beta(R)^2$，都针对同一临界四点。亚临界端是否已有有界的单臂比例，仍是原模型的一项估计。
+
+半壳温度还有一个不含对数损失的长度下盖。令 $q_\beta(k)=G_\beta(ke_1)$，$\xi_{\rm ax}(\beta)^{-1}=-\lim_{k\to\infty}k^{-1}\log q_\beta(k)$。真实轴向转移谱的 Laplace 表示给 $q_\beta(R)\le q_\beta(\lfloor R/2\rfloor)\exp[-(R-\lfloor R/2\rfloor)/\xi_{\rm ax}(\beta)]$。MMS 和临界体内平均使 $q_\beta(\lfloor R/2\rfloor)\le C h_R^{\rm bulk}$，壳内各点又由 $q_\beta(R)$ 上盖。因而
+$$
+ \frac{\Delta_R(\beta)}{u_R}\le C\exp[-R/(2\xi_{\rm ax}(\beta))].
+                                                                    \tag{9a}
+$$
+凡保有 $\tau\gamma u_R$ 真壳质量，均有 $\xi_{\rm ax}(\beta)\ge c_{\tau,\gamma}R$。在半径 $\lfloor R/2\rfloor$ 的轴向谱权中，至少固定正份额来自质量 $\le C_{\tau,\gamma}/R$ 的模式，因为再走 $R-\lfloor R/2\rfloor$ 步的期望衰减因子仍至少为 $c_{\tau,\gamma}$。所以用 $\xi_{\rm ax}\ll R$ 直接屏蔽两壁的那个温度自身不能提供上述壳磁权。两温度界面法正好在同一图中连接持有热屏蔽和持有磁信号的两个不同端点。[原轴向转移谱](covariance-spectrum.md) · [两温度的配分比](annular-wall-budget.md#两个实际温度的一次界面比较)
 
 ## 自由柱中按原磁通逐层选择切面
 
@@ -213,6 +220,6 @@ $$
 $$
        \limsup\frac{\#\{t<j<N:B_j\le K\}}{N-t-1}\le\frac14 .         \tag{14}
 $$
-确实在 $B_j\le K$ 上，$g_j=\log_2(u_{2^{j+1}}/u_{2^j})$ 必趋零，否则有某个固定 $\gamma>0$ 的子列，(9) 已给同一个固定探针的正缺口。先前选取的新高区段中 $g_j$ 均值至少为 $3/2$，每步上界是 $2+o(1)$，故至多四分之一的历时可以这样消耗。允许在固定区间 $[\tau_0,\tau_1]\subset(0,1)$ 中逐个尺度选择保留分数。于是即使只知道按半壳冷却的原单臂在整个区段超过四分之一的尺度上达到自然量级，也已充分。
+确实在 $B_j\le K$ 上，$g_j=\log_2(u_{2^{j+1}}/u_{2^j})$ 必趋零，否则有某个固定 $\gamma>0$ 的子列，(9) 已给同一个固定探针的正缺口。先前选取的新高区段中 $g_j$ 均值至少为 $3/2$，每步上界是 $2+o(1)$，故至多四分之一的历时可以这样消耗。允许在固定区间 $[\tau_0,\tau_1]\subset(0,1)$ 中逐个尺度选择保留分数。于是即使只知道保留半壳磁质量时的原单臂在整个区段超过四分之一的尺度上达到自然量级，也已充分。
 
 同样，可把 (11) 的自由膜在横向扩到整平面，取相同切序所得标量行和的乘积再取下确界，记作 $P_R^\infty$，含空乘积。此数上盖所有固定横宽 $M$ 的 $P_R$。在 (14) 中将 $B_j$ 换成 $Z_R\min\{U^\infty_R,(U^\infty_R)^2\}$，$U^\infty_R=(u_R/R)P_R^\infty$、$R=2^j$、各量读半壳温度，结论仍成立。因为这项检验独立于供给图横宽，抽到固定 $\gamma$ 后才取 (10) 需要的固定 $M$，实测费用不变。若只掌握与 $M$ 有关的有限膜数据，可预定 $\gamma$ 和其所需宽度，此时足以超出的对应占比是 $1/[2(2-\log_2(1+\gamma))]$，适用于 $0<\log_2(1+\gamma)<3/2$。这些结论把同温的单臂、角向传递及两点端点约束接在同一原历程上。给出超过该比例的物理节省仍待证明。
