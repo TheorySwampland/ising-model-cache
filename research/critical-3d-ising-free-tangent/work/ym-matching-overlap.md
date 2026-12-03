@@ -141,3 +141,32 @@ $$
                                    \le r^{-5/6+o(1)} .                \tag{8}
 $$
 其中 $A$ 仍可先用 $\mu_0$ 中的均值中心化，方差由对任何常数中心的二次矩上盖。若将带源似然也改按 $\mu_{\mathrm{sep}}$ 中的均值中心化，两个均值依[实际自旋测度的 $L^2$ 比较 (8)](ym-matching-tile.md)仅差 $r^{-1+o(1)}$，同样满足 (1)。这样在真实分离模型中，所有微观位置的四阶混合费用已经支付。给定位置后的方向仍按原反向标记的条件权积分；对这些方向所处的真实自旋态需要四阶下界。
+
+## 普通方向的分歧域四阶比较
+
+在真实分离位置上给定每个方向后，得到原铁磁图及混合硬钉。以下对任意有限铁磁图和实场 $h$ 成立，硬钉可取极限。取非负源 $Y=\sum f_x\sigma_x$，令 $v_h=\operatorname{Var}_hY$，$d_h=-\kappa_{4,h}(Y)$。两个条件独立副本的分歧站集记为 $D_h$。在给定分歧集后，差场 $s=(\sigma-\sigma')/2$ 在 $D_h$ 上为零场双倍耦合铁磁体，域外为零；原外场及全部硬钉都只出现在两副本重合的一侧。用 $V_D=\operatorname{Var}_{2J,D}(\sum_{x\in D}f_xs_x)$，$d_D=-\kappa_{4,2J,D}(\sum_{x\in D}f_xs_x)$，有
+$$
+       v_h=2\mathbb E_{D_h} V_D,\qquad
+       d_h=8\mathbb E_{D_h}d_D-24\operatorname{Var}_{D_h}V_D.          \tag{9}
+$$
+这是 $Y(\sigma)-Y(\sigma')=2Y(s)$ 的二、四阶累积量公式；右边给域后场的均值为零。
+
+若 $g\ge|h|$ 逐站成立，$D_h$ 在站集包含序下随机支配 $D_g$。确实，分歧集 $D$ 的权重正比于 $Z_{2J,0}(D)Z_{2J,2h}(D^c)$，$Z(A)$ 在诱导站集 $A$ 上求和。对 $x\notin A$，向 $A$ 中加入 $x$ 的配分函数比在 $h$ 下至多为在 $g$ 下的相应比。将 $x$ 的星形键按 $\tanh(2J)$ 展开后，系数只含正的 $\cosh$、对应场的 $\tanh(2h_x)$ 及旧站集自旋矩。各旧矩的绝对值由 $g$ 下的相同矩上盖：在 $g,h$ 两独立场间取重合/分歧分区，其两域具有非负场 $g+h,g-h$；展开两副本的 $\sigma_A\pm\sigma'_A$ 后即可用逐域 GKS。星形展开由此逐项比较。对 $g\ge0$，其配分函数的加站比又随 $A$ 增大而增加，由同一正系数展开与 GKS 的耦合单调性可见。因此 $D_g$ 的权重对站集满足 FKG 格条件，而 $D_h$ 对 $D_g$ 的密度随 $D$ 增大。FKG 给所述随机支配。
+
+对非负源，$V_D$ 与 $d_D$ 均是 $D$ 的递增函数。前者由 GKS，后者由零场偶 Ursell 函数的耦合单调性。可先加入独立新站，再把相连键由零增加；新增磁槽的 $-U_4$ 亦非负。因此随机支配给出 $\mathbb E_{D_h}d_D\ge\mathbb E_{D_g}d_D$。[Camia–Jiang–Newman 定理 1](https://arxiv.org/abs/2207.12247) · [同一作者的 2026 勘误](https://arxiv.org/abs/2611.09151)
+
+特别地有真实混合边界四阶下盖
+$$
+ d_h\ge d_g-24\big(\operatorname{Var}_{D_h}V_D
+                            -\operatorname{Var}_{D_g}V_D\big)
+      \ge d_g-C_k K^{4-2\alpha}(v_h-v_g)^\alpha,\qquad
+ \alpha=\frac{k-2}{k-1},\quad k>2.                                  \tag{10}
+$$
+这里 $K^2=f^\top G_0 f$，$G_0$ 为同一原图无场二点。DSS 的任意实场比较使 $Y$ 减去其真实均值后次高斯，方差代理 $K^2$；因此由两副本差及条件 Jensen，$\mathbb E V_D^k\le C_k K^{2k}$，对 $h,g$ 均成立。按上述包含关系耦合 $A=V_{D_h}\ge B=V_{D_g}$，则方差差至多 $\mathbb E[(A+B)(A-B)]$。用 $A-B\le A+B$ 再用 Hölder，得 $(\mathbb E[A-B])^\alpha(\mathbb E[(A+B)^k])^{1-\alpha}$，并由 (9) 代入二点差。对固定位置及任意真方向，(10) 中可取 $g$ 为同一位置全正钉。把它用于确定非高斯子列仍需同一尺度上实际的域方差超额、全正钉基准四点和混合普通方向的均值响应。[DSS 任意实场下的二点比较](https://arxiv.org/abs/2107.09243)
+
+还有一项能在副本似然中辨认出普通方向为什么与位置不同。把参考律扩成 $Q$ 下每个占据边另抽独立公平方向。取两份源自旋，每边的似然二次核精确为
+$$
+ 1+c\sigma_x\sigma_y\sigma'_x\sigma'_y
+                 +\tfrac p2(\sigma_x-\sigma_y)(\sigma'_x-\sigma'_y).
+$$
+在对数中逐边取一次项，整个误差一致至多 $Cmn^2p^2$。新增部分为 $(pn/2)\sum_i[\sum_{x\in C_i}\sigma_x\sigma'_x-S_iS'_i/n]$。结合两个副本原有的格块惩罚，得到逐站铁磁复制间耦合 $(pn/2)\sum_x\sigma_x\sigma'_x$ 和 $-\sum_i(S_i+S'_i)^2/(2\tau v_r)$，另有 $O_\tau(m/\chi_r^2)$ 一致误差。差场避开粗平方惩罚，但额外的逐站耦合影响双副本分区。位置似然 (6) 中只有重叠平方，方向证据还可读取胞内的中性线性重叠。[全窗口原零场中性偶极的谱上盖](ym-matching-tile.md)
