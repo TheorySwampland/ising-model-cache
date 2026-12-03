@@ -6,7 +6,7 @@
 
 主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
-当前先以[两点振幅记录与壳质量](work/wired-crossing-mass.md#目标子列应在哪些原尺度寻找)选尺度。在平方泡有固定比例增幅的步，普通自由 FK 根簇交出的磁方差损失超出所需量至少一个自由单臂概率的倒数，主攻真实电流能否[保留足够的簇内删断](work/first-vacuum-occupation.md#从普通-fk-的超额方差损失给原电流定价)。在振幅新高前的增长步，一枚双侧大簇能使一条独立原磁腿大量访问两侧，覆盖平方泡慢变的情形；主攻[命中后实际损失多少磁连接，以及热端许多小簇能否合并](work/free-cluster-cut.md)。界面支另以[两壁抵达同一份真实入口的键数](work/annular-wall-budget.md#在真实入口选热端消去全部内部中继)计价。各分支各自经原临界四点到达同一场子列终点，所需的原格概率估计仍开放。
+当前以[真实两点的振幅和壳质量](work/wired-crossing-mass.md#目标子列应在哪些原尺度寻找)选尺度。几何与硬自旋匹配类有了[全尺度的两钉边界公式](work/cluster-magnetic-prediction.md#穷尽普通自由簇后的两钉边界公式)。穷尽普通自由 FK 簇后，原四点缺口等于簇的归一四次质量乘一项有号已定的易感率响应与已知系数，绝对误差趋零。主攻同一列上的两项真实输入：半壳温段能否[生成宏观簇](work/free-cluster-merger.md#真能量的积分长度)，以及在预测力已达宏观的同一批揭键步骤上，同号和异号两钉的磁方差能否分开。在新高步，已有双侧命中数比稀疏端口所需的数目多 $\chi_R^2/R^3$ 倍；归属同一枚已识别的硬自旋及端口之间的磁能仍需控制。另可沿[首轮真空回传](work/first-vacuum-occupation.md#从普通-fk-的超额方差损失给原电流定价)或[硬壁入口](work/annular-wall-budget.md#在真实入口选热端消去全部内部中继)独立闭合。
 
 各类共享原模型、场规范和终点。每类都写出从原态到非高斯子列的整条推理。两类可共享已建立的节点。接合时应说明结论的测度、尺度列和误差如何满足另一处的需要。
 
