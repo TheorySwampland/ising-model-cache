@@ -6,7 +6,7 @@
 
 主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
-当前以[真实两点的振幅和壳质量](work/wired-crossing-mass.md#目标子列应在哪些原尺度寻找)选尺度。几何与硬自旋匹配类有了[全尺度的两钉边界公式](work/cluster-magnetic-prediction.md#穷尽普通自由簇后的两钉边界公式)。穷尽普通自由 FK 簇后，原四点缺口等于簇的归一四次质量乘一项有号已定的易感率响应与已知系数，绝对误差趋零。主攻同一列上的两项真实输入：半壳温段能否[生成宏观簇](work/free-cluster-merger.md#真能量的积分长度)，以及在预测力已达宏观的同一批揭键步骤上，同号和异号两钉的磁方差能否分开。在新高步，已有双侧命中数比稀疏端口所需的数目多 $\chi_R^2/R^3$ 倍；归属同一枚已识别的硬自旋及端口之间的磁能仍需控制。另可沿[首轮真空回传](work/first-vacuum-occupation.md#从普通-fk-的超额方差损失给原电流定价)或[硬壁入口](work/annular-wall-budget.md#在真实入口选热端消去全部内部中继)独立闭合。
+当前以[原模型两点记录和壳质量](work/wired-crossing-mass.md#目标子列应在哪些原尺度寻找)选尺度。几何与硬自旋匹配类共用[普通 FK 的探索时钟和真实前沿](proof-graph.md#探索时钟与未查边界)。累计磁预测的条件方差只用未钉两点计算，它的样本方差有正下界即给原四点正常数。也可在一枚部分揭出的 FK 簇上停车：若当时物理自由余图仍有宏观磁方差，其独立磁腿以固定概率碰到尚可接根的边界，就能闭合。有宏观簇时，已知部分报告同时有远窗的未并磁预测和另一远窗对待查站的响应。主攻它们能否带来这次独立命中或两根竞争。$p_*<4/3$ 时，在较强的原记录和大簇上，已有[单格层内的磁腿接触](work/magnetic-section.md)。在平方边际，从[半壳温段的远程能量](work/thermal-cluster-length.md)供应宏观簇；在平方泡增长时，[首轮真空与实际热宽](work/vacuum-return-scale.md)共用同一个较小半径的泡图预算。[整壁与稀疏硬针脚](work/soft-to-hard-wall.md)仍提供独立的界面闭合条件。
 
 各类共享原模型、场规范和终点。每类都写出从原态到非高斯子列的整条推理。两类可共享已建立的节点。接合时应说明结论的测度、尺度列和误差如何满足另一处的需要。
 
