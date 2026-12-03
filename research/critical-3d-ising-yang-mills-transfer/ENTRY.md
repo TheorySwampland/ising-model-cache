@@ -6,13 +6,13 @@
 
 主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
-当前以[原模型两点记录和壳质量](work/wired-crossing-mass.md#目标子列应在哪些原尺度寻找)选尺度。齐次两点类保留[三半径增长判据](work/thermal-scale-feedback.md#只读临界两点的三尺度检验)。若尖层迹与原平面的非线性预测仍未在同一列出现，全高斯将迫出正质量峰及其外侧的高振幅白噪声协方差。峰上已有[三个整层差的谱下盖及真实温带的二分](work/thermal-white-plateau.md)。
+已证明原宽窗四点缺口满足 $d_R\ge c_\varphi\chi_R^2/(R^3B_R)$，$B_R=\sum_{Q_R}G^2$。因此严格平方分支 $p_*<3/2$ 已有非高斯子列。若所有切向高斯，则原平方泡必须慢变，并且全部大半径的轴向两点均为 $R^{-3/2+o(1)}$。接手时先读[有限图定理与剩余端点](work/bubble-four-point-bound.md)，再按[当前证明图](proof-graph.md)推进。
 
-几何与硬自旋匹配类从同一稀疏体源前沿启动。严格增长步的两份增广磁臂已在远窗共同访问 $c\chi_R^2/R^3$ 个分散格点。按共点换源，三枚等律体端可重配；即使共点离本色根很深，简单路之间的最后共站也能让原四点收到一次返回。真实电流要避开这个返回，须有源路以外的偶电流跨接两段。另有读完整个供体后按半簇数计费的前沿磁通检验。[三枚磁端的真实切口](work/marked-arm-recoloring.md) · [反向揭色所得的物理半径](work/vacuum-layer-radius.md) · [适应选取普通半簇](work/aperture-source-transmission.md#看完供体后任选真实半簇)
+原电流证明只用两套普通磁腿加真空。在每枚实际共点换源后，首次遇到其它真实臂就停止，保留一条完全未查的源路换色。回传在有限格上已经完成。边际时尚需支付从共点偏置回到普通取样的重复访问费用，或者通过其它类取得同一四点缺口。[可逆的首碰查询](work/marked-arm-recoloring.md#首次碰到两个靶以前可换哪一条源) · [原磁腿的一访和两访](work/current-encounter.md#两访的精确删簇式)
 
 普通正边界单臂还可从两张镜像板启动。在一份原样本上只给两板固定正场，再抽一份完全自由的原样本，$e^{-P}$ 恰是一条异号物理磁路在两板间失败的概率。真实中面上允许用 $O(R)$ 枚针令相接的两层 FK 簇同色；若所迫出的站与少数可定号的原簇能以固定概率截断穿越，即有非高斯子列。也可在双板压力刷新新高时把针放遍整个三维中间盒，针数由原零场平方泡定标。这批半径可以独立于两点增长记录选择。[实际交换簇与适应割](work/plate-overlap-transmission.md) · [相对色针的中面费用](work/plate-replica-label.md) · [弱增强的有序厚片](work/ordered-plate-interaction.md)
 
-严格记录还有独立的信息入口。两份原自由自旋的乘积在稀疏已知位置读出时，全高斯迫使报告恢复宏观重叠。多给局部 FK 臂标记已经足以无条件恢复；须控制只凭乘积报告能从两个远处的隐藏标记恢复多少磁权。[实际稀疏数据和额外几何的差别](work/overlap-local-information.md)
+在剩余端点，双板、齐次热响应和完整格面的非线性预测仍可独立启动。严格记录上的稀疏乘积恢复已有精确的局部臂标记比较，转用边际尺度时须把远处磁权与发散的近处平方泡分开。[正质量峰与真实热响应](work/thermal-white-plateau.md) · [稀疏数据与额外臂标记](work/overlap-local-information.md)
 
 各类共享原模型、场规范和终点。每类都写出从原态到非高斯子列的整条推理。两类可共享已建立的节点。接合时应说明结论的测度、尺度列和误差如何满足另一处的需要。
 
