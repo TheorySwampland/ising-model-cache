@@ -95,3 +95,57 @@ $$
  \Pr_r^{(2)}\{W_h^{(2)}\ge \delta(t)^h a_r/2-1\}\ge c_2\delta(t)^h . \tag{10}
 $$
 因此任意固定层数 $h$，(1) 和 (7) 的泡权幂 $2/L$ 也必须出现在这些连续直穿的本色奇键上，常数可依 $h$。特别在 $L=2$，若某个固定 $h$ 上这批连续穿越的普通双源泡平均沿一列有界，原磁化场就有非高斯子列。尚未由原模型证明这个跨层计数的上盖。切向为偶仍允许原整数流在该边有非零偶数单位。
+
+## 真实壁号的线性斜率和一枚壁端的热浴
+
+沿右面 $F$ 将 $S=Q_{Lr}$ 与它的镜像以原耦合 $c$ 接成一枚自由长方盒 $D$，两中心为 $p=0,p'$。在每枚接缝键中插入度二号 $\eta_i$，它向两端的耦合均为 $\kappa=\operatorname{atanh}\sqrt{t}$。积掉该号恰好恢复原键。令 $\nu$ 为满缝的真实壁号律，$b(v;\eta)=\langle\sigma_p\rangle_{S,v\eta}$。已给定 $\eta$ 时两半盒条件独立，均在壁场 $\kappa\eta$。写
+$$
+ Y=\sum_{i\in F}g_i\eta_i,\quad \ell=\kappa\partial_v b(0;\eta)=\kappa Y,
+ \quad V=E_\nu Y^2,\quad D_0=E_\nu b(\kappa;\eta)^2=G_D(p,p'),
+ \quad W_r=\kappa^2 V/D_0.
+$$
+全高斯时，对每个充分大的固定 $T$ 及任意预定常数 $B>0$，
+$$
+ \liminf_N\mu_N\{W_r>B T^2\}\ge c_{L,B}T^{-2/L}[\log T]^{-1/L}.    \tag{11}
+$$
+验证两种泡分量。令 $K_{ij}=E_\nu\eta_i\eta_j$、$s=\tanh\kappa$。给定原长方盒自旋，壁号独立，条件均值为 $s(\sigma_i+\sigma_{\theta i})/(1+s^2)$。故 GKS 给 $K_{ij}\ge c'G_D(i,j)$，对角也成立。中央半面的自由腿总量为 $\gtrsim_L m_{Lr}$。在质量 $M\in[A,A+1]$ 的单质量切核上，固定大 $A$，将这片分成至多 $C_L(A+1)^2$ 个直径小于 $r/[4(A+1)]$ 的方胞。同胞两站的 $G_D(i,j)$ 至少为 $c(A+1)e^M q(r)$。全格近腿由 MMS 与纯核在 $1/(A+1)$ 的轴值下盖，六个外壁像均距两站 $\ge c_L r$，其和在大 $A$ 时可吸收。按各胞腿总量平方求和，并用 $D_0\le q(2Lr+1)$，得 $\liminf W_r/m_{Lr}^2\ge c_L e^{2LM}/(A+1)$。在非单质量切核 $C$ 上，$C(ae_1)\ge1/a$ 对 $0<a<1$ 成立。先选依 $C$ 的小固定胞宽，近腿同样超过六像，得 $W_r\ge c(C)m_{Lr}^2$ 于所取列。此时 $m_{Lr}\to\infty$。在单质量部分，(4) 之后的条件指数律允许选 $A=(\log T)/L+(\log\log T)/(2L)+O_{L,B}(1)$。先固定 $T$，取这段质量的泡份额，再与非单质量部分合并，即证 (11)。[自由盒的六面镜像费用](../../critical-3d-ising-lorentzian/work/free-cylinder-variance.md#两点的镜像费用)
+
+对普通壁号本身，同一泡下尾也适用于 $|\ell|\ge T(|b(\kappa;\eta)|+\sqrt{D_0})$ 的联合概率。因为正权的 $Y$ 满足 $E_\nu Y^4\le3V^2$，故 $|Y|\ge\sqrt V/2$ 至少占 $3/16$。Markov 给 $|b|>4\sqrt{D_0}$ 至多占 $1/16$。在 (11) 取足够大的 $B$ 即可。
+
+要单独读一条真实磁腿，令 $P_\tau$ 为 $\nu$ 的单位速率单站条件热浴半群，$p_i=\nu(\eta_i=+\mid\eta_{\ne i})$，$\Delta_i f=f(\eta^{i,+})-f(\eta^{i,-})$。在时间、壁端和其余壁号上用下式的概率标记，再按原条件律补上 $\eta_i$，得到实验 $\mathbb P_r^{\rm hb}$。
+$$
+     \frac{2 g_i p_i(1-p_i)\Delta_iP_\tau Y}{V}\,
+                     d\tau\ d\nu(\eta_{\ne i}),\qquad i\in F.       \tag{12}
+$$
+有限铁磁图的边际 $\nu$ 保留格 FKG 条件，故 $P_\tau$ 保持递增函数，(12) 非负。可逆热浴的逐站条件协方差公式给 $\operatorname{Cov}_\nu(f,Y)=\int_0^\infty\sum_i E_\nu[p_i(1-p_i)\Delta_i f\,\Delta_iP_\tau Y]d\tau$。取 $f=Y$ 正好给归一。标记只使用正磁腿与实际壁号的热浴，不使用 $b$ 的测量结果。
+
+取 $f=b(\kappa;\eta)$。临时将第 $i$ 站的场置零，其它号保持给定，记此单盒的磁化和截断磁腿为 $m_i,\Gamma_*(p,i)$。直接对该站的二值自旋求和，有 $\Delta_i b=2s\Gamma_*(p,i)/(1-s^2m_i^2)$。恢复任一原壁号后的截断腿为 $\Gamma_{\kappa\eta}(p,i)=(1-s^2)\Gamma_*(p,i)/(1\pm s m_i)^2$。于是
+$$
+ E_{\rm hb}\frac{\Gamma_{\kappa\eta}(p,i)}{g_i}
+     \le C_\kappa\frac{E_\nu[b(\kappa;\eta)Y]}{V}
+     \le C'_\kappa W_r^{-1/2}.                                      \tag{13}
+$$
+在 (11) 的半径上，选取 $B$ 足够大后，至少一半热浴标记使真实有号壁下的一枚截断磁腿不超过 $g_i/T$。这里的整面号按 (12) 的正影响权取样，补回的号保持实际条件概率。
+
+## 中心六枚临界热键的混合导数
+
+在同一盒、同一给定远壁场 $H$ 下，令 $\mathcal T_H(p,i)=\sum_{v\sim p}\partial_{J_{pv}}\Gamma_H(p,i)$，各项均在原耦合 $c$ 取值。对全部充分大盒和所有壁号，有与半径无关的
+$$
+ c_1\Gamma_H(p,i)\le \mathcal T_H(p,i)
+    \le \sum_{v\sim p}|\partial_{J_{pv}}\Gamma_H(p,i)|
+    \le C_1\Gamma_H(p,i).                                            \tag{14}
+$$
+第一式可不估计 $c$ 的数值。将六键同时置为 $u>0$，记中心磁化 $m=m_p(u)$。在 $S-p$ 定义 $A(a)=\sum_{v\sim p}\Gamma_{H+a\mathbf1_{N(p)}}(v,i)>0$。按 $\sigma_p=\pm1$ 条件化，严格有 $\Gamma_{H,u}(p,i)=(1-m^2)\int_{-u}^u A(a)da/2$。任意局部场改动 $k$ 使截断腿的比介于 $e^{-4\|k\|_1}$ 与 $e^{4\|k\|_1}$。确实，取两独立副本，给定其分歧站及所有同号站的值后，分歧符号是零场耦合 $2J$ 的 Ising。截断腿的条件贡献非负，而重权 $e^{\sum k_x(\sigma_x+\tau_x)}$ 只读同号站，上下界各付 $e^{2\|k\|_1}$。于是该积分的对数 $u$ 导数介于 $e^{-48u}/u$ 与 $e^{48u}/u$。在 $u=c$，$|m'|$ 由六个有界协方差支付，$|m|$ 由同一深度的正壁磁化一致上盖并趋零。$(1-m^2)$ 的对数导数随之趋零，得到 (14) 的下盖。[三维临界自发磁化连续性](https://arxiv.org/abs/1311.1937)
+
+逐枚绝对上盖用实际中心热浴。记 $E=\sigma_p\sigma_v$，重复端点恒等式给 $\partial_{J_{pv}}\Gamma_H(p,i)=\Gamma_H(v,i)-\langle E\rangle_H\Gamma_H(p,i)-m_p\operatorname{Cov}_H(E,\sigma_i)$。$\sigma_p+\sigma_v\pm E$ 都是递增函数，故最后一枚协方差的绝对值至多为 $\Gamma_H(p,i)+\Gamma_H(v,i)$。同时 $\tanh(c\sum_{w\sim p}\sigma_w)-a_c\sigma_v$ 对各邻站递增，$a_c>0$ 取单邻翻转的最小半差即可。用 FKG 与中心条件均值得 $\Gamma_H(p,i)\ge a_c\Gamma_H(v,i)$。这完成了 (14)。
+
+取 $H=\kappa\eta$。由 (11)–(14)，全高斯要求在上述同一标记律中
+$$
+ \liminf_N\int \mathbb P_r^{\rm hb}\!\left\{
+     0<\frac{\mathcal T_{\kappa\eta}(p,i)}{\mathcal T_0(p,i)}\le T^{-1},\quad
+     \max_{v\sim p}|\partial_{J_{pv}}\Gamma_{\kappa\eta}(p,i)|\le C g_i/T
+       \right\}d\mu_N\ \ge\ c_L T^{-2/L}(\log T)^{-1/L}.              \tag{15}
+$$
+当 $L=2$，若有一列截止使实际 $\mathcal T_0/\mathcal T_{\kappa\eta}$ 的联合一阶均值有界，原临界磁化场已有非高斯子列。这个有号壁上盖仍待证明。
+
+全正壁本身在平方边际已饱和。具体令 $k_i=(K g)_i$，则 $V=\sum_i k_i g_i$。仅用 $q(r)=r^{-3/2+o(1)}$，有 $\max_i k_i\le r^{-1+o(1)}$，因为 $g_j\le q(Lr)$，且 $K$ 的最大面行和至多为 $r^{1/2+o(1)}$。在中央半面按边长 $r^{1-\epsilon}$ 划胞，同胞的全格腿 $\ge r^{-3(1-\epsilon)/2-o(1)}$ 超过 $O(q(c_Lr))$ 的外壁像。对 $O(r^{2\epsilon})$ 枚胞的自由腿质量平方求和，再缩小 $\epsilon$，给 $V\ge m_{Lr}^2r^{-3/2-o(1)}$。另一方面 GHS 给 $\sum_i\Gamma_{+\kappa F}(p,i)\le b_+(Lr)/\kappa\le r^{-3/4+o(1)}$。因此 $\sum_i k_i\Gamma_{+\kappa F}(p,i)/V\le r^{-1/4+o(1)}$，由 (14) 正壁在同一方向的热导比也有此界。这是平方边际中确定全正壁自身的结论。(15) 保留热浴所选的真实有号壁。[平方边际的正壁磁化上盖 (1)](boundary-marginal.md)
