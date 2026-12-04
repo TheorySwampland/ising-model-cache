@@ -78,3 +78,40 @@ $$
 在齐次有序自由态将 $D$ 外层固定为正，GKS 使两点增大。盒内的截断部分由 GHS 受自由二点上盖，遂有 $q_o^{\rm T}(l)\le C[h_l+w(l)^2]\le C h_l(\log l)^{8\alpha+4}$。另一方面 (5) 的环磁量及 MMS 给 $q_o^{\rm T}(\lfloor L/2\rfloor)\ge c h_L$。$L/l$ 至多是 $\log s$ 的固定次幂，且 $L/l\to\infty$。将两式代入轴向指数长度的不等式 $q_o^{\rm T}(\lfloor L/2\rfloor)\le q_o^{\rm T}(l)\exp[-(\lfloor L/2\rfloor-l)/\xi_+]$，即证 (6)。
 
 例如若一列实际有序温度在上述原半径有 $d_s\lesssim(\log s)^{-\zeta}$、$\zeta>0$，则 $\xi_+/s\gtrsim(\log s)^{2\zeta/9}/(1+\log\log s)$。这排除了该列 $\xi_+=O(s)$ 的有序热历程。更一般地，若原模型在无界列上有 $\xi_+\le C s/(1+\log\log s)$，(6) 已直接给同列常数四阶缺口。全高斯的正对数幂端点仍可能有足够长的有序截断磁腿。
+
+## 外部加键必须为哪些原磁对恢复自发磁化的平台
+
+仍取 (4) 和 $h_s\asymp m^2$。若 $A_\delta=m^2/\delta$ 满足 $A_\delta/J_s\to\infty$，则 $\delta u_s\asymp J_s/A_\delta\to0$。对任意 $M\ge2$ 且 $\delta u_{C M s}$ 小于充分小的模型常数，令 $G_{\rm loc}$ 为仅将 $Q_{\lceil Ms\rceil}$ 内键增至 $\beta_o$ 的全格零场自由两点，$G_o^{\rm f}$ 为全格增至 $\beta_o$ 的自由两点。取 $M$ 至多为 $\log s$ 的任一预定次幂，则
+$$
+ \frac{1}{u_s}\sum_{x\in Q_s}
+       [m^2-(G_o^{\rm f}(0,x)-G_{\rm loc}(0,x))]_+
+    \le C\left[d_s^{1/3}+\delta u_s(1+\log M)\right].                \tag{7}
+$$
+例如在 $d_s\to0$ 的列上，可取 $M=c_0\min\{(\delta u_s)^{-1/2},d_s^{-1/24}\}\to\infty$。对每个固定 $\eta>0$，在 $Q_s$ 均匀取 $x$，有比例趋一的格点满足
+$$
+         G_o^{\rm f}(0,x)-G_{\rm loc}(0,x)\ge(1-\eta)m^2 .
+$$
+两张图在 $Ms$ 盒内已用完全相同的有序侧耦合。这个增量就是单调 FK 耦合中该指定磁对新接通的概率。在任一占盒体积固定正比例的指定子区也有同一结论。[同一局部加强的四阶差 (21)](thermal-field-amplitude.md#从低温有序侧的自发磁化接回临界窗)
+
+为证，把 (6) 中的两腿卷积比较用于 $Q_{\lceil Ms\rceil}$。稳定正预解给 $G_{\rm loc}(0,z)\le C G_c(0,z)$ 于加键盒，且
+$$
+  \sum_{x\in Q_s}(G_{\rm loc}(0,x)-G_c(0,x))
+    \le C\delta\!\!\sum_{\substack{z\sim z'\\z,z'\in Q_{\lceil Ms\rceil}}}
+                  G_c(0,z)\sum_{x\in Q_s}G_c(z',x)
+    \le C\delta u_s^2(1+\log M).
+$$
+第一步可直接展开 $G_c+\delta G_c A G_c+\cdots$，在首个加键端以前的正预解由上述两腿比较上盖。第二步在 $Q_{3s}$ 内以 $u_{Cs}$ 上盖磁势并对另一腿求和，在外面以 $C u_s(s/|z|_\infty)^{3/2}$ 和 $C h_s(s/|z|_\infty)^{3/2}$ 分别上盖两因子。所选对数倍数使整个环带的慢变因子一致可比，逐二幂环支付 $C u_s^2$。最后用 $G_o^{\rm f}=m^2+G_o^{\rm T}$，由 (1) 支付 $G_c-G_o^{\rm T}$ 的正部，即得 (7)。所举 $M$ 的稳定性由 $u_{C M s}\le C' M^2u_s$、$c_0$ 充分小得到，其上限借 $d_s\gtrsim1/\log s$ 也满足对数范围。
+
+同一大振幅支还迫使真实局部 FK 分量合并。另取 $L$ 使 $\delta u_{C L}\asymp\epsilon$，其中 $\epsilon>0$ 是预定的充分小常数。取 $Q=Q_L$、$D=Q_{4L}$，现在首先仅在 $D$ 内加强所有键，$g_{\rm loc}(e)$ 和 $g_o(e)$ 分别为这张零场图与齐次有序自由态的一枚键的自旋两点。$N_{\rm wall}$ 为局部加强图中同时接触 $Q$ 和 $\partial Q_{2L}$ 的不同完整 FK 分量数。有
+$$
+ E_{\rm loc}N_{\rm wall}
+  +(1-e^{-2\beta_o})\!\sum_{e\subset Q_{2L+1}}[g_o(e)-g_{\rm loc}(e)]
+      \ \ge\ c\,P,\qquad
+        P=\frac{m^2 L^3}{u_L}\asymp_\epsilon\frac{A_\delta}{J_L}.
+                                                                         \tag{8}
+$$
+在 (4) 中 $\log L\asymp\log s\asymp\log(1/\delta)$，所以 $A_\delta/J_s\to\infty$ 时 $P\to\infty$。若这些普通局部分量的穿越数为 $o(P)$，只在 $D$ 以外再增键，必须使 $Q_{2L+1}$ 内平均每枚最近邻键的能量升高至少 $c_\epsilon\delta m^2$。被测键离这次改动有 $O(L)$ 的正比例留白。
+
+具体在局部图与齐次有序图作单调 FK 耦合。齐次对称自由态的边际有唯一无限簇 $\mathcal I$，其密度为 $m$；正负纯相的边际相同。在局部图令 $a_K=|K\cap Q|$，记 $N$ 为与 $\mathcal I\cap Q$ 相交的不同局部分量数。单调耦合使这些分量都属于齐次图的无限簇。由正预解稳定性，$\sum_K E a_K^2=G_{\rm loc}(\mathbf1_Q,\mathbf1_Q)\le C L^3u_L$。逐样本应用 Cauchy–Schwarz，再取期望，得 $m^2|Q|^2\le E N\cdot E\sum_K a_K^2$。其中未到达 $\partial Q_{2L}$ 的每枚分量，须有一根原来关闭、最终开启的格键接向外部，该键在 $Q_{2L+1}$ 内，至多供两枚分量使用。两张图在这些键上均取 $\beta_o$，Edwards–Sokal 恒等式使其新开启概率恰为 $(1-e^{-2\beta_o})[g_o(e)-g_{\rm loc}(e)]/2$。求和即得 (8)。
+
+若同时有 $\chi_+\le C m^2 L^3$，上述合并在固定正概率上涉及至少 $cP$ 枚局部分量。事实上 $\operatorname{Var}|\mathcal I\cap Q|\le |Q|\chi_+$，因为无限簇占据的协方差逐项由纯相截断二点上盖。在该条件下，Paley–Zygmund 使 $|\mathcal I\cap Q|\ge m|Q|/2$ 的概率有正下界。再用 Markov 限制 $\sum a_K^2\le C'L^3u_L$，在同一事件上有 $N\ge cP$。目前一般有序温差上的 $\chi_+$、$\xi_+$ 和这项真实穿越供应仍容许 (3)、(5)–(8) 同时成立。
