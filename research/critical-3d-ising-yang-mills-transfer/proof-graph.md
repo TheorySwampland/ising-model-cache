@@ -24,6 +24,8 @@ $$
 
 在双侧 $q(r)\asymp r^{-3/2}(\log r)^a$ 的分支，只需有一列有序温度满足 $m_o^2\chi_+\lesssim[\log(1/\delta)]^{2a}$，就能从单温读回非高斯子列。若 $m_o^2/\delta\gg J_s$ 且 $d_s\to0$，可取 $M\to\infty$ 使 $Q_s$ 中比例趋一的站 $x$ 满足：把 $Ms$ 盒外的键也加强到同一齐次有序耦合后，$G(0,x)$ 必须再升高至少 $(1-o(1))m_o^2$。另在只按温差选的 $\delta u_{CL}\asymp\epsilon$ 上，局部图中穿越一层领圈的 FK 簇数，加上仅由远键引起的盒内近邻键能增量总和，至少同阶于 $m_o^2 L^3/u_L$。这给定了远处边界必须在原磁对及原热键上实际留下的量。[单温检验与远键恢复 (3)、(7)–(8)](work/ordered-magnetic-return.md)
 
+一张嵌在原格内部的磁面另给两种真实等温线。只在该面给单层原自旋均匀场 $t$，记 $m_j(t)$ 为距面 $j$ 的站磁化。平方边际本身给 $m_0(t)=t^{3/5+o(1)}$；在两点振幅创高半径，尖格层的归一四阶至多为 $C d_R^{1/7}$。双侧慢变边际上，令 $t_R$ 为面片磁矩标准差的倒数，全高斯还要求 $m_{\lfloor cR\rfloor}(t_R)/\sqrt{h_R}\to\infty$。另一种试验取两层原格，只在面上逐站加入强度 $g$ 的实键，$e_\Pi(g)$ 为同一枚跨键的两点，$B_\Pi=\sum_{x\in\Pi}G(0,x)^2<\infty$。平方边际要求 $e_\Pi(g)-gB_\Pi=O_\epsilon(g^{3-\epsilon})$。若 $q(r)\asymp r^{-3/2}(\log r)^a$ 而全高斯，这个有号余量还必须至少为 $c g^3[\log(1/g)]^{4a+1}$。它亦可用普通双真空分量在一面片的四次足迹与已知二点四圈的比值检验。薄层使第四热导的历史量可分辨，二次项可以用原两点完整减去。三维原态的实际余量仍须独立估计。[单磁面的等温线与离面一站 (1)、(3)–(7)](work/magnetic-plane-isotherm.md) · [弱同位键的面压力、单键能及双真空足迹 (1)、(7)–(9)](work/plane-overlap-pressure.md)
+
 ## 同时推进的证明类
 
 以 $G(x)=\langle\sigma_0\sigma_x\rangle_{\beta_c}$、$\chi_R=\sum_{|x|_\infty\le R}G(x)$ 表示未加场、未改耦合的原模型两点量。对固定非负磁窗记 $Y_R=M_R(\varphi)/\sqrt{\operatorname{Var}M_R(\varphi)}$、$d_R=3-\mathbb E Y_R^4$。若同列上 $\liminf d_R>0$，原场紧性和矩收敛把缺口带入场极限。以下每一行给出从同一原态出发的完整粗图。[公共的场极限接口](../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)

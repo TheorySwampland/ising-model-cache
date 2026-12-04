@@ -26,6 +26,8 @@
 
 **原两点与热力学。** 原自由盒出口、均匀磁场和有序侧可以独立启动。若 $q(r)\asymp r^{-3/2}\ell(r)$、$\ell$ 正且慢变，有原自由出口 $\phi_R\gtrsim d_R^{-1/8}$。一般边际要求固定近邻键能在临界两侧都满足 $|e(\beta_c\pm\delta)-e(\beta_c)|=\delta^{1+o(1)}$，有序侧自发磁化满足 $m_o=\delta^{1/2+o(1)}$。任一严格幂偏离都足以闭合。若 $\ell(r)=(\log r)^a$，上界 $m_o^2\chi_+\lesssim[\log(1/\delta)]^{2a}$ 在一列真实有序温度成立也已足够。应区分对真实两点或能量的独立上盖，与仅用归一另一种写法记录原四点的条件。[自由出口](work/graded-separator-absorption.md) · [单键能量](work/thermal-energy-endpoint.md) · [有序侧检验](work/ordered-magnetic-return.md) · [原场磁功](work/thermal-field-amplitude.md)
 
+单格面提供仅涉及实磁化或实键的检验。只在该面给原自旋均匀场 $t$，平方边际要求 $m_0(t)=t^{3/5+o(1)}$。双侧慢变包络下，全高斯还迫使距面 $cR$ 的磁化在面片单位场显著超过 $\sqrt{h_R}$。另在两份原格的同位面站之间加正键 $g$，每枚键能的精确线性项是 $g\sum_\Pi G^2$。在正对数幂 $a$ 下，扣除它后的本格余量若沿一列为 $o(g^3[\log(1/g)]^{4a+1})$，就给非高斯子列。有限面片有完全由原两点指定的压强及无源簇足迹振幅检验。[原磁面的等温线](work/magnetic-plane-isotherm.md) · [一张实耦合面与无源簇的足迹](work/plane-overlap-pressure.md)
+
 **边界与谱。** 在临界两点选定的无序侧温段，固定宽高比的真实自由领中，若 $d_R\to0$，有趋一概率至少 $c/d_R$ 枚不同的普通自由簇从中面到达 $R^\alpha$，对每个固定 $\alpha<3/7$ 成立。将同一批簇接到固定宏距处的费用仍开放。另一项充分条件只需同温双正壁膜中，改中面键强度后的磁化平方积分有宏观面积上盖。稀疏外针的空间分胞还给出集体方差转变；其中单次组号合并的宏观增量需要正比例的背景组。双侧慢变平方边际的原自由半空间与全格，可以用同一面片的 $m\asymp\sqrt{\log(1/d_R)}$ 层真实磁化以指数小误率区分；这些观测的相对熵若有统一上盖也会闭合。[同温自由簇的实际距离](work/visible-cluster-pressure.md) · [原膜中面降键](work/film-temperature-comparison.md) · [释放外针](work/wired-patch-magnetic-return.md) · [自由半空间的有限格检验](work/irreducible-magnetic-response.md#只用双侧振幅的有限格试验)
 
 其余独立入口，包括临界平方倾斜的局域动力学、整个格面的条件预测、稀疏重叠的可恢复性和有限圆柱磁态计数，按其启动条件和当前差额见[并行证明类](proof-graph.md#同时推进的证明类)。比较原磁根的普通近接、命中后多次访问和外场加标时，要先核对所用的是本色根还是补入独立真空后的完整分量。[原磁根的近接费用与外标](work/root-thermal-trace.md) · [指定近端的两种真实配对](work/magnetic-root-pair-return.md)
