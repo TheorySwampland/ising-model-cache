@@ -16,6 +16,8 @@ $$
 
 这一排除也可直接使用已有的热力学结论。若全部场切向高斯，剩余的 $p_*=3/2$ 已知同时迫出 $\chi(\beta_c-t)=t^{-1+o(1)}$ 和 $m_c(h)=h^{1/3+o(1)}$，两式各在全部小 $t$ 或小 $h$ 上成立。因此，易感率或临界等温线只要沿一列出现固定的幂次偏离，也足以证明非高斯。幂次相同时，下面的匹配场才需要追踪振幅。[原两点端点对两条热力学轴的推论 (1)](../critical-3d-ising-lorentzian/work/critical-field-alternative.md)
 
+低温有序侧也能独立启动。$\delta=\beta-\beta_c>0$ 时，记 $m_o=m(\beta,0+)$。GHS 给 $m_o\le m_c(6\delta m_o)$；结合有序侧的平方根下界，剩余 $p_*=3/2$ 要求 $m_o=\delta^{1/2+o(1)}$ 遍及所有小温差。因此只要自发磁化沿一列有 $m_o\ge\delta^{1/2-\epsilon}$，就得到精确临界的非高斯子列。在幂仍相同的正对数边际，令 $A_\delta=m_o^2/\delta$。若它至多为 $O((\log(1/\delta))^{2a})$，可检验从有序侧保持同一磁化回到临界等温线时，一枚实近邻键的归一场响应是否保留正份额。若振幅与这个对数幂之比趋无穷，原临界窗同尺度的有序自由态四阶已有正常数下盖；只在一个半宽比趋于无穷的内部盒加强真实耦合，对该窗四阶的贡献仍趋零。要回到临界原态，此时须限制远处键对内窗四阶的影响。[定磁化热路径、对称纯相混合与远处加强 (16)–(21)](work/thermal-field-amplitude.md#从低温有序侧的自发磁化接回临界窗)
+
 ## 同时推进的证明类
 
 以 $G(x)=\langle\sigma_0\sigma_x\rangle_{\beta_c}$、$\chi_R=\sum_{|x|_\infty\le R}G(x)$ 表示未加场、未改耦合的原模型两点量。对固定非负磁窗记 $Y_R=M_R(\varphi)/\sqrt{\operatorname{Var}M_R(\varphi)}$、$d_R=3-\mathbb E Y_R^4$。若同列上 $\liminf d_R>0$，原场紧性和矩收敛把缺口带入场极限。以下每一行给出从同一原态出发的完整粗图。[公共的场极限接口](../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)

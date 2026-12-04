@@ -235,3 +235,54 @@ $$
           \le \int_{\beta(w)}^c\sqrt{C^{\rm exc}_{\beta,h}}\,d\beta . \tag{15}
 $$
 这些热容均按 Gibbs 指数的 $\beta$ 参数取导。可先在有限周期宿主或严格亚临界的正场段取导，再由端点正场磁化取极限。取 $w=\varepsilon U$，任一固定 $0<\varepsilon<1$。若 $R^{3/2}$ 乘 (15) 的积分有界，则 $S_c(h)=O(U)$，分别如 (14) 返回。在 (3) 的分支，若实际 $\delta_w U\le C(\log R)^\tau$ 且全温段的 $C^{\rm exc}_{\beta,h}$ 平均不超过 $C(\log R)^\sigma$，则 $\tau+\sigma/2\le a$ 即足够。这里用 Jensen 和 $U/R^{3/2}\asymp(\log R)^a$。该条件允许原定场热容含有远大于所需上盖的共同背景，实际定磁化导数要在同一 $(\beta,h)$ 配准。正对数幂分支的一般情形仍缺 (12)、(13) 或 (14)–(15) 所需的上盖。
+
+## 从低温有序侧的自发磁化接回临界窗
+
+本节令 $\beta_o=\beta_c+\delta$、$\delta>0$，$m_o=m(\beta_o,0+)$ 为真实自发磁化。$h$ 始终是无量纲正场。定义 $h_\beta(m)$ 为给定磁化的正场反函数，取 $m=m(\beta,0+)$ 的右极限为零。对每个 $\delta>0$，
+$$
+       h_{\beta_c}(m_o)\le6\delta m_o,\qquad
+       m_o\le m_c(6\delta m_o).                                      \tag{16}
+$$
+在正场内，设 $e=(0,e_1)$、$E_e=\sigma_0\sigma_{e_1}$，$g_\beta(h)=\langle E_e\rangle_{\beta,h}$，$\chi_{\beta,h}=\partial_h m(\beta,h)$。平移及三轴对称给 $\partial_\beta m=3\partial_h g_\beta$。每个远磁端 $x$ 有
+$$
+ 0\le\operatorname{Cov}_{\beta,h}(\sigma_x,E_e)
+   \le m(\beta,h)\,[\operatorname{Cov}(\sigma_x,\sigma_0)
+                         +\operatorname{Cov}(\sigma_x,\sigma_{e_1})].
+$$
+两边来自 GKS、GHS。故 $0\le r_\beta(m):=3\partial_h g_\beta/(6m\chi_{\beta,h})\le1$，在 $h=h_\beta(m)$ 读取。定磁化实曲线上有 $\partial_\beta h_\beta(m)=-6m r_\beta(m)$。先在 $m>m_o$ 积分，再从上趋于 $m_o$，得到 (16) 及
+$$
+ \bar r_\delta:=
+    \lim_{m\downarrow m_o}\frac1\delta\int_{\beta_c}^{\beta_o}r_\beta(m)\,d\beta
+     =\frac{h_{\beta_c}(m_o)}{6\delta m_o},\qquad
+ K(h_{\beta_c}(m_o))=\frac{m_o^2/\delta}{6\bar r_\delta}.             \tag{17}
+$$
+这样处理只需要严格正场里的热导数。取热力学极限可先在平移不变有限环面验证响应恒等式，再用正场内的唯一性及解析性。这里的 $r_\beta$ 是一根实近邻键对场的响应与同温磁化率的比。
+
+特别在剩余的 $p_*=3/2$，临界等温线 $m_c(h)=h^{1/3+o(1)}$ 与 (16) 给所有充分小 $\delta$ 的 $m_o\le C_\epsilon\delta^{1/2-\epsilon}$，对任意 $\epsilon>0$。确实对任意 $a<1/3$ 有 $m_o\le C_a(\delta m_o)^a$，再令 $a\uparrow1/3$。尖锐性定理另一方面给 $m_o\ge\sqrt{1-(\beta_c/\beta_o)^2}$。因此
+$$
+             m(\beta_c+\delta,0+)=\delta^{1/2+o(1)}.                  \tag{18}
+$$
+若这根低温轴有一列 $m_o\ge\delta^{1/2-\epsilon}$、固定 $\epsilon>0$，即排除全高斯；这个推论不要求幂指数预先存在。[临界两点端点及全场等温线 (1)](../../critical-3d-ising-lorentzian/work/critical-field-alternative.md) · [Duminil-Copin–Tassion 的自发磁化下界，定理 2.1](https://www.ihes.fr/~duminil/publi/sharpness%20perco%20Ising.pdf)
+
+在所有 $\delta$ 的真实场 $h=h_{\beta_c}(m_o)$ 上，按临界割线选原零场半径 $R=R(h)$，有
+$$
+      d_R\ \ge\ c_f\,\frac{J_R}{m_o^2/\delta}\,\bar r_\delta .       \tag{19}
+$$
+这由原场匹配 $d_R\ge cJ_R/K(h)$ 和 (17) 得到。在 $q_c(s)\asymp s^{-3/2}(\log s)^a$ 的分支，(18) 及同一等温线给 $\log R\asymp\log(1/\delta)$。若 $m_o^2/\delta$ 沿一列至多为 $C[\log(1/\delta)]^{2a}$，沿此列的 $\bar r_\delta$ 有正下界便可证明非高斯。若有界的是 $m_o^2/\delta$ 本身，全高斯要求真实平均 $\bar r_\delta=o([\log(1/\delta)]^{-2a})$。下游需要低温正场中这笔有号三点损失之后仍有的近邻能量响应。[先给任意真实场再选原半径 (2a)](field-scale-matching.md#先指定真实外场的全部取值)
+
+还可读出 $m_o^2/\delta$ 很大时第一份四阶由何处给出。任取有限非负磁源 $F=\sum f_x\sigma_x$，$W=\sum f_x$，齐次有序侧的**无限自由态**总有
+$$
+                    -\kappa_{4,\beta_o}^{\rm f}(F)\ge2W^4m_o^4 .     \tag{20}
+$$
+将 $F$ 的所有立方平移取算术平均 $\bar F_L$。同温零场的四槽 Hölder 及平移不变性给 $D_{\beta_o}(\bar F_L^4)\le D_{\beta_o}(F^4)$。无限自由态平移不变且翻号对称，依 Bodineau 的相分解是等权的正负纯相。在各相内，空间遍历定理使 $\bar F_L$ 按四阶矩趋于 $\pm Wm_o$。再在对称混合中取矩即得 (20)。先固定 $\delta$ 和 $F$ 再送 $L$，不要求此温度的相关长度与窗宽可比。[Bodineau 的平移不变相分解](https://arxiv.org/abs/math/0409079) · [零场四槽 Hölder (2)](../../critical-3d-ising-lorentzian/work/linearized-fourpoint-spectrum.md#铁磁二次型给出的四线性-hölder-界)
+
+现在以另一枚原半径 $s$ 使 $h_s=u_s/s^3\asymp m_o^2$，例如首个 $h_{2^j}\le m_o^2$；一步至多下降八倍。在上述正对数幂包络，两种半径均有 $\log s,\log R\asymp\log(1/\delta)$。若沿一列 $A_\delta=m_o^2/\delta$ 满足 $A_\delta/J_s\to\infty$，则 $\delta u_s\asymp J_s/A_\delta\to0$。在全高斯反设中取
+$$
+            M=c_0\min\{(\delta u_s)^{-1/2},d_s^{-1/24}\}\to\infty .
+$$
+对支撑于固定 $O(s)$ 窗的 $F=M_s(\varphi)$，只在 $Q_{\lceil Ms\rceil}$ 内把所有原近邻键从 $\beta_c$ 加到 $\beta_o$，余下宿主仍在 $\beta_c$。这张真实非齐次图与全域 $\beta_o$ 的负四阶分别满足
+$$
+ \frac{D_{\rm loc}(F^4)}{V_{c,s}^2}\le C\sqrt{d_s},\qquad
+ \frac{D_{\beta_o,\infty}^{\rm f}(F^4)}{V_{c,s}^2}\ge c_f>0 .        \tag{21}
+$$
+有限图上将局部加键联到原四点输运 (1)。其转移正预解的行和有界，因为原支撑邻接矩阵度至多六，$\delta u_{C M s}\le C\delta M^2u_s\le Cc_0^2$，用的是原滑动红外界。在 $c_0$ 充分小时，转回的每个非负槽逐点不超过 $2\|\varphi\|_\infty$，且支撑均在加键盒和原窗内。以 $O(M^3)$ 枚原窗平移的平台覆盖它，四槽 Hölder 给 $D_{\rm loc}(F^4)\le C M^{12}d_s V_{c,s}^2$。取自由耗尽即得首式。次式直接由 (20) 和 $W^2/V_{c,s}\asymp1/h_s$。因此若有序侧振幅超过上述门槛，全高斯要求在相同的内盒已经全部加强后，单是再加强外面距离超过 $Ms$ 的键就使该原窗四阶增加一个临界方差平方量级。(19) 与 (21) 分别给较小、较大的有序侧磁化振幅留下一个真实可测的缺口。[原有限掩码上由正预解控制四阶 (1)](positive-coupling-transport.md#有限图的四阶输运)
