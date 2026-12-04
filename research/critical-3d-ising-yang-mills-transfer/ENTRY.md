@@ -30,7 +30,7 @@
 
 **原两点与热力学。** 原自由盒出口、均匀磁场和有序侧可以独立启动。若 $q(r)\asymp r^{-3/2}\ell(r)$、$\ell$ 正且慢变，有原自由出口 $\phi_R\gtrsim d_R^{-1/8}$。一般边际要求固定近邻键能在临界两侧都满足 $|e(\beta_c\pm\delta)-e(\beta_c)|=\delta^{1+o(1)}$，有序侧自发磁化满足 $m_o=\delta^{1/2+o(1)}$。任一严格幂偏离都足以闭合。若 $\ell(r)=(\log r)^a$，上界 $m_o^2\chi_+\lesssim[\log(1/\delta)]^{2a}$ 在一列真实有序温度成立也已足够。应区分对真实两点或能量的独立上盖，与仅用归一另一种写法记录原四点的条件。[自由出口](work/graded-separator-absorption.md) · [单键能量](work/thermal-energy-endpoint.md) · [有序侧检验](work/ordered-magnetic-return.md) · [原场磁功](work/thermal-field-amplitude.md)
 
-在平方边际，原单层的固定近邻键能相关在全部大距离上都是 $n^{-3+o(1)}$。若轴向两点有正对数幂修正 $a$，一列实际键能相关至多为 $C n^{-3}(\log n)^{-5a-4}$ 也足以给同尺度的正常数原四点。[同一真实热键的空间检验 (11)](work/critical-energy-correlation.md#从整个磁窗选出同侧的两个外端)
+平方边际的固定近邻键能相关在所有大轴距为 $n^{-3+o(1)}$，同站两个向前横键之差的相关则为 $n^{-5+o(1)}$。即使磁振幅任意振荡，振幅纪录的 $cR/B_R^{2/3}\le n\le R/10$ 中，也有**同一**距离在固定键与定向厚壳上都读出归一热量 $cJ_R/B_R^2$。正对数幂下，同一真实正磁场温段的远键相关若满足积分上盖也能闭合，短程比热可大到整泡。[实际热壳与有限窗四点](work/thermal-shell-separation.md) · [两种方向键能的不同空间幂](work/anisotropic-bond-channel.md) · [正磁场的远热尾](work/field-thermal-shell.md)
 
 单格面提供仅涉及实磁化或实键的检验。只在该面给原自旋均匀场 $t$，平方边际要求 $m_0(t)=t^{3/5+o(1)}$。双侧慢变包络下，全高斯还迫使距面 $cR$ 的磁化在面片单位场显著超过 $\sqrt{h_R}$。另在两份原格的同位面站之间加正键 $g$，每枚键能的精确线性项是 $g\sum_\Pi G^2$。在正对数幂 $a$ 下，扣除它后的本格余量若沿一列为 $o(g^3[\log(1/g)]^{4a+1})$，就给非高斯子列。有限面片有完全由原两点指定的压强及无源簇足迹振幅检验。[原磁面的等温线](work/magnetic-plane-isotherm.md) · [一张实耦合面与无源簇的足迹](work/plane-overlap-pressure.md)
 
