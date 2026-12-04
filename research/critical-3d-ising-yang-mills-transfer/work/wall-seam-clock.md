@@ -28,7 +28,7 @@ $$
  C(k)\ge \frac{a_t^2\|g\|_2^2}{1+2a_t^2\lambda/(1-t\lambda)},
                        \qquad a_t=\sqrt t/(1+t).                    \tag{3}
 $$
-逐端口加辅助符号 $\eta_z$，利用 $1+t\sigma_z^+\sigma_z^-=\frac12\sum_{\eta_z=\pm1}(1+\sqrt t\eta_z\sigma_z^+)(1+\sqrt t\eta_z\sigma_z^-)$。给定 $\eta$ 两自由半侧独立且镜像，故 $C(k)=\mathbb E[\mathbb E(A\mid\eta)^2]$；给定两半自旋时 $\eta_z$ 条件独立、均值为 $a_t(\sigma_z^++\sigma_z^-)$。有 $\langle A\eta_z\rangle\ge a_t g_z$。双半端口的对称自旋和的协方差算子范数至多 $2\lambda/(1-t\lambda)$，由同一骨架级数计入奇、偶穿越得到。对 $\sum g_z\eta_z$ 作 Cauchy–Schwarz 即证 (3)。取 $t_0=c/(\lambda+M)$ 且固定 $c/(1-c^2)<b_*$，由 (2) 必有 $\tanh k_*\ge t_0$；若 $t_0$ 超出物理耦合范围则本尺度本就没有硬阈值。软窗按 GKS 只增，在 $t_0$ 处使用 (3) 即证 (1)。[原骨架切割与镜面符号](../../critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md) · [未钉半图磁腿的双边估计](../../critical-3d-ising-free-tangent/work/defect-plane-propagator.md#真弱缝两侧的体传播) · [Ding–Song–Sun，外场影响比较](https://arxiv.org/abs/2107.09243)
+逐端口加辅助符号 $\eta_z$，利用 $1+t\sigma_z^+\sigma_z^-=\frac12\sum_{\eta_z=\pm1}(1+\sqrt t\eta_z\sigma_z^+)(1+\sqrt t\eta_z\sigma_z^-)$。给定 $\eta$ 两自由半侧独立且镜像，故 $C(k)=\mathbb E[\mathbb E(A\mid\eta)^2]$；给定两半自旋时 $\eta_z$ 条件独立、均值为 $a_t(\sigma_z^++\sigma_z^-)$。有 $\langle A\eta_z\rangle\ge a_t g_z$。双半端口的对称自旋和的协方差算子范数至多 $2\lambda/(1-t\lambda)$，由同一骨架级数计入奇、偶穿越得到。对 $\sum g_z\eta_z$ 作 Cauchy–Schwarz 即证 (3)。取 $t_0=c/(\lambda+M)$ 且固定 $c/(1-c^2)<b_*$，由 (2) 必有 $\tanh k_*\ge t_0$；若 $t_0$ 超出物理耦合范围则本尺度本就没有硬阈值。软窗按 GKS 只增，在 $t_0$ 处使用 (3) 即证 (1)。[原骨架切割与镜面符号](../../critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md) · [未钉半图磁腿的双边估计](../../critical-3d-ising-free-tangent/work/defect-plane-propagator.md#真弱缝两侧的体磁腿) · [Ding–Song–Sun，外场影响比较](https://arxiv.org/abs/2107.09243)
 
 ## 硬壁单臂平方和主导时的阈值渐近
 
