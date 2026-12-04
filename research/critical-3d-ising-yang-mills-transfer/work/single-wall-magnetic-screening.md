@@ -144,3 +144,29 @@ $$
                  d_b\ge \frac{c_\varphi b I_b(K)^2}{K^4B_b}.         \tag{14}
 $$
 其余壁号始终按同一原全格平衡律取样，只有被翻的站限制在面片。若 $q(b)\asymp b^{-p}\ell(b)$、$1<p<2$ 且 $\ell$ 正慢变，(7) 的远尾和 (8) 给 $I_b(K)\asymp bq(b)$ 于任意充分大的固定 $K$。
+
+## 真实壁号的影响落在哪些横向位置
+
+在全格，令 $\Delta_b(z)=G(0,(z,b))-G(0,(z,b+2))$。若 $n=|z|_\infty\ge1$，沿实现 $n$ 的横轴作正转移，剩余坐标的相关由横向非负谱的 Fourier 变换给出。各坐标可独立反射，法向频率为 $\omega$ 的两槽因子之差满足
+$$
+ |\cos(b\omega)-\cos((b+2)\omega)|
+           =2|\sin((b+1)\omega)\sin\omega|
+           \le (b+1)(1-\cos(2\omega)).
+$$
+其余横坐标的余弦绝对值至多一。所得谱积分就是轴向两枚反对称格差的磁腿；两格切差由 $C n^{-2}q(\lfloor a n\rfloor)$ 上盖，$a>0$ 固定。于是在三、四维均有
+$$
+ 0\le\Delta_b(z)\le C(b+1)n^{-2}q(\lfloor a n\rfloor),\qquad
+ \sum_{|z|_\infty\ge L}\Delta_b(z)
+               \le C(b+1)\sum_{n\ge L}n^{d-4}q(\lfloor a n\rfloor). \tag{15}
+$$
+以 $A_b$ 或 $I_b$ 归一为壁上的概率，用 (15) 扣除 $|z|>b^{1+\epsilon}$、用 (3) 的逐站界扣除 $|z|<b^{1-\epsilon}$，对每个固定 $\epsilon>0$，所余概率趋一。这在三维反设和四维实际临界都成立，所用的是各自 (9) 的总量。故一枚深度 $b$ 的探针将典型壁翻号的物理地址确定在横距 $b^{1+o(1)}$，三、四维不同的是总磁量。[横轴正谱与格切向二阶差](anisotropic-bond-channel.md#法向磁差及无迹量的全空间上盖)
+
+在三维，还能在已识别出径向切核的尺度上标定振幅。设同一列 $b$ 有 $u_b\le C b^3q(b)$、$q(\lfloor b/2\rfloor)\le Cq(b)$，并有 $G(0,\lfloor b y\rfloor)/q(b)\to K(|y|)$ 于每个 $y\ne0$，局部收敛到连续径向核。取 $K(1)=1$，$K$ 在 $[1,\infty)$ 可微、$K(s)\to0$；实际的 Riesz 或正质量 Yukawa 切核及满足这些条件的质量混合均可用。则
+$$
+ \frac1{b q(b)}\sum_{z\in\mathbb Z^2}\Delta_b(z)\,
+                   \delta_{z/b}(d\xi)
+    \ \longrightarrow\
+ \frac{-2K'(\sqrt{1+|\xi|^2})}{\sqrt{1+|\xi|^2}}\,d^2\xi,\qquad
+                         \frac{A_b}{bq(b)}\longrightarrow 4\pi.       \tag{16}
+$$
+为证，法向距离在 $[b/2,2b]$ 时，真实法向二阶格差统一至多 $Cq(\lfloor b/4\rfloor)/b^2$。这里 $q(\lfloor b/4\rfloor)\lesssim q(b)$ 亦由 $u_b\le C b^3q(b)$、MMS 在一个小立方的下盖得到。先用法向步长 $\lfloor\alpha b\rfloor$ 的差商逼近一步差，再送 $\alpha\downarrow0$，扣去的一阶差商误差除以 $q(b)/b$ 至多 $C\alpha$。于是在任意固定横向紧块可用有界收敛作黎曼和。对 $n\ge b/a$，滑动红外及 MMS 给 $q(\lfloor an\rfloor)\le C u_{C n}/n^3\le C u_b/(b^2n)\le C bq(b)/n$。故 (15) 在 $L=Tb$ 的尾除以 $bq(b)$ 至多 $C/T$，未让遥远横址的磁量逸出。在极限中令 $s=\sqrt{1+|\xi|^2}$，总积分为 $-4\pi\int_1^\infty K'(s)\,ds=4\pi$。$\Delta_b(z)$ 恰为当次真实背景下的截断腿均值，或 (6) 中翻号幅度乘上给定壁号可读的有界正系数再平均。未加该系数的 $I_b$ 在此只断言双侧可比。式 (16) 数出各个宏观壁块所能接收的真实磁量；系数 $4\pi$ 来自径向核，式 (9) 的维数差另用临界两点幂。[滑动红外，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) · [原泡尺度的径向质量切核](marginal-kinetic-matching.md)
