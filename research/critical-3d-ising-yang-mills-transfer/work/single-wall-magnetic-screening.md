@@ -121,3 +121,26 @@ $$
                                                                          \tag{12}
 $$
 所留原四点除以 $\Phi$ 仍至少为 $b^{3/2-o(1)}$。每个厚度都成立，一枚体端到另外三端的距离本来至少是 $b$。沿面行和有界的尺度，(11) 允许三组面间距均超过 $b^{3/4-\epsilon}$。若把 $v$ 在距该壁 $\asymp b$ 的体窗内求和，在稍宽固定比例横截面为每个 $v$ 嵌入上述立方，逐槽负四阶的增域单调性保留这些下盖。$\Phi$ 是体端到壁的单份磁权；与四个固定分离体窗的方差规范相比，这项下盖仍可趋零。
+
+## 在壁上只选两个相距很远的站
+
+两磁端也可都放在同一张自由面。令 $H(t)=G_{\mathbb H}((0,1),(te_1,1))$（横向 $e_1$），$\eta$ 仍为原全格第零面的平衡号。在给这张真壁后两点的保留比为
+$$
+ P(t)=\frac{E_\eta\operatorname{Cov}_{\mathbb H,c\eta}
+                   (\sigma_{(0,1)},\sigma_{(te_1,1)})}{H(t)}
+     =\frac{q(t)-G(0,te_1+2e_d)}{H(t)} .
+$$
+切向轴的两格二阶差上盖使 $P(t)\le Cq(\lfloor a t\rfloor)/[t^2H(t)]$ 于某一固定 $a>0$。取原平方泡 $\mu_N$ 抽 $r$，[多厚度表面检验 (9)–(10)](surface-magnetic-scale.md) 已由体两点指定 $Q_r=r^{o(1)}$。于是全高斯时
+$$
+ \min_{\lceil r/Q_r\rceil\le t\le r}
+       \frac{t P(t)}{u_t q(\lfloor a t\rfloor)}
+               \longrightarrow0\qquad\text{依 }\mu_N\text{ 的概率}.
+                                                                         \tag{13}
+$$
+确实在 $t u_tH(t)$ 取最大处，左边至多为 $C/[t u_t H(t)]$，而此最大值依泡概率发散。特别，若在一列泡的固定正份额上，于这些半径的全部所读 $t$ 有 $P(t)\ge c u_tq(\lfloor a t\rfloor)/t$，即得到原场非高斯子列。足够的严格幂版本是 $P(t)\ge t^{-1+\epsilon}$、$\epsilon>0$ 固定。实际判据对整个窗口取下界，不能只用其中一枚事后选出的 $t$。它需要的是单壁两枚普通表面站对于真实平衡壁号的截断腿保留率；两点首返磁路与独立双真空给出另一个可联测的热费。[切向磁差的轴向上盖](anisotropic-bond-channel.md#法向磁差及无迹量的全空间上盖) · [首返路在原图中实际接到的真空站 (5)–(7)](first-return-wall-pressure.md)
+
+对深部体端，若只翻动原全格中有限面片 $|z|_\infty\le Kb$ 的站，记 (6) 中所余振荡之和为 $I_b(K)$，$K\ge1$。逐站的正转移上盖直接给 $I_b(K)\le C K^2b q(\lfloor b/2\rfloor)\le C K^2u_b/b^2$。在三维每个 $b$ 无条件有
+$$
+                 d_b\ge \frac{c_\varphi b I_b(K)^2}{K^4B_b}.         \tag{14}
+$$
+其余壁号始终按同一原全格平衡律取样，只有被翻的站限制在面片。若 $q(b)\asymp b^{-p}\ell(b)$、$1<p<2$ 且 $\ell$ 正慢变，(7) 的远尾和 (8) 给 $I_b(K)\asymp bq(b)$ 于任意充分大的固定 $K$。
