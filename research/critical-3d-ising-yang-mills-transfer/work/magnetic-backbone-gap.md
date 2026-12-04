@@ -100,3 +100,47 @@ $$
 按 (7) 与 (6) 的头两式，全部 $Z$ 的二矩有界，且 $\sum_Q E Z_Q^2\le C\delta$。每个粗胞的保留贡献再截到 $A\delta$，总损失均值至多 $C/A$。取 $A$ 充分大后，以正常数概率保留的总量至少为正的固定数，故至少 $c/\delta$ 枚粗胞内有某个**同一细胞**两色均留下近骨架站。间隔着色及固定倍扩大后，两条本色迹间的距至多为 $C(t+l)$。这个证明同时保留细尺度的靠近与粗尺度的不同位置。
 
 在正质量 Yukawa 好列上，任给确定的、增长再快也可的函数 $T(M)\ge M$，均可取慢增的二幂 $M=M_R\to\infty$，同一普通报告有至少 $cM$ 枚互隔 $R/M$ 粗胞，其两迹各自相距至多 $C R/T(M)$。先固定 $M,T$，取 $s\asymp R/M,\ t\asymp l\asymp R/T$，网格可取二幂整比。无体接触使 $u_{vR}/u_R$ 的极限在 $v\le1$ 时为 $O(v^2)$，因 $C_m(x)\lesssim1/|x|$。同一核穿孔平方的三维积分在 $t/R$ 至 $C s/R$ 至多为 $C's/R$。故 (6) 的头两式可用与 $M,T$ 无关的常数，最后一式在各固定比例时由 $d_R(F)\to0$ 支付。慢对角即可。这个自由度控制两个宏观分辨率的相对大小，仍未给足以使 $R/T(M_R)\le\exp(c_0\sqrt{\log M_R})$ 的绝对格距。
+
+## 用两条原迹共同的邻界磁荷穿过删域
+
+给定同一份完整骨架报告，选若干相隔至少 $s_0$ 的有限自由立方 $V_j$；两迹全程相距至少四时使用以下公式。于 $V=V_j$ 内置 $P=\Gamma_1\cap V,T=\Gamma_2\cap V$，令 $A_V,B_V$ 为 $V-P-T$ 内与各自岸相邻的站。在 $P,T$ 上任取非负磁权 $f,g$，以 $G_V(f,z)=\sum_x f_xG_V(x,z)$ 记**未穿孔**的自由立方二点。定义
+$$
+ a_u=\beta_c\sum_{z\in P:z\sim u}G_V(f,z),\quad
+ b_v=\beta_c\sum_{w\in T:w\sim v}G_V(w,g).
+$$
+两次 Simon–Lieb 得到
+$$
+ G_V(f,g)\le \sum_{u\in A_V,v\in B_V}a_u\,G_{V-P-T}(u,v)\,b_v .
+                                                                    \tag{8}
+$$
+具体地，对 $x\in P,y\in T$，先在 $V$ 用包含 $x$ 的子图 $V-T$，将第一腿限制成 $G_{V-T}(x,v)$，另一端是 $w\in T$。然后在 $V-T$ 从 $v$ 向 $x$ 使用包含 $v$ 的子图 $V-T-P$。中腿为 $G_{V-T-P}(v,u)$，末腿 $G_{V-T}(z,x)\le G_V(z,x)$。两岸每步都是一枚实际格键；求和后得到 (8)。这个比较容许任意多站、分支和回环。所有磁腿均在同一温度。[有限图的 Simon–Lieb 不等式，引理 4.2](https://www.ihes.fr/~duminil/publi/2016EMSproceedings.pdf#page=12)
+
+在各局部端口上都用未删全格核 $G$ 计算自能 $E_a=a^{\mathsf T}G a,E_b=b^{\mathsf T}G b$，置 $\alpha_u=a_u/(G a)_u,\ \gamma_v=b_v/(G b)_v$；零权略去，分母只对本胞求和。把各胞的 $\alpha$ 拼作同一份报告的第一岸荷，$\gamma$ 同理。记 $U=\sum_{j,u}\alpha_u,\ W=\sum_{j,v}\gamma_v,\ b_0=q(\lfloor s_0\rfloor)$，胞的间隔用最大坐标距计。由 (2) 有
+$$
+ p_\Gamma\ \ge\ c\min\!\left(1,\
+ \frac{\displaystyle\sum_j
+  G_{V_j}(f_j,g_j)^2/(E_{a_j}E_{b_j})}
+ {(1+b_0 U)(1+b_0 W)}\right).                                       \tag{9}
+$$
+在一个对角块，$\sqrt\alpha\,G\sqrt\alpha$ 的正向量 $\sqrt{a(G a)}$ 有特征值一；Schur 检验使真正大余域 $D$ 的同岸块范数也至多一。异块由 $b_0\sqrt{\alpha_u\alpha_{u'}}$ 上盖，其总范数至多 $b_0 U$。另一岸同理。(8) 和 Cauchy–Schwarz 在对应交叉块给 $\sum_{u,v}\alpha_u\gamma_vG_D(u,v)^2\ge G_V(f,g)^2/(E_aE_b)$，因为 $\sum a^2/\alpha=E_a$，且 $G_D\ge G_{V-P-T}$。各交叉块的平方可直接相加。所需的原无源连接仍只试一次，出盒的同岸相关已在分母内。半宽 $L$ 的胞有 $\sum_{u\in A_V}\alpha_u\le\min(|A_V|,1/q(6L))$，分别由 $G(u,u)=1$ 和全胞内 $G(u,u')\ge q(6L)$ 得到。小的实际岸荷可以直接保留。
+
+取胞中两真站 $x\in\Gamma_1,y\in\Gamma_2$，$l=1+|x-y|_\infty$。在剩余平方边际 $G(z)=(1+|z|)^{-3/2+o(1)}$ 中，$V$ 可选以 $x$ 为心、半宽 $L=\lceil C_\epsilon l^{1+\epsilon}\rceil$ 的自由立方。六面镜像费用至多 $6q(cL)=o(q(3l))$，所以 $G_V(x,y)\ge c q(3l)$；有界 $l$ 用固定盒的正磁腿。点质量 $f=\delta_x,g=\delta_y$ 所给的 $a_u\le C G(x,u)$，这是邻站 GKS 和有界度。故
+$$
+ \sum a_u\le C u_{C L},\qquad
+ \sup_{u\in V}(G a)_u\le C B_{C L},\qquad
+ E_a\le C u_{C L}B_{C L} ,
+$$
+第二项由两条全格腿的 Cauchy–Schwarz 得到。$b$ 同理。于是在 (9) 的每个这种胞，给定任意 $\eta>0$，取 $\epsilon$ 足够小，即有
+$$
+          \frac{G_V(x,y)^2}{E_a E_b}
+                     \ \ge\ c_\eta l^{-6-\eta}.                       \tag{10}
+$$
+这里 $u_L=L^{3/2+o(1)}$、$B_L=L^{o(1)}$。端口荷把小盒内一个未穿孔的自由两点传给全体真实邻界，无需逐层指定接合站。[六面反射误差 (2)](../../critical-3d-ising-lorentzian/work/free-cylinder-variance.md#两点的镜像费用) · [边际的全格两腿及泡 (4)](bubble-four-point-bound.md#从原临界格点到场子列)
+
+例如在单质量共同胞报告取 $M=R^{o(1)}\to\infty$，只读间隔 $cR/M$ 且 $l_j\le M^A$ 的胞，$A$ 为任意固定常数。所用 $V_j$ 半宽为 $M^{O(1)}$，胞数至多 $O(M^3)$，故 (9) 两项异块费用均为 $R^{-3/2+o(1)}$。若两迹本已相距至多三，则 (1) 的常数也支付下式。由原四端换源，
+$$
+ E\min\!\left(1,\sum_{j:\ l_j\le M^A}
+                         (1+l_j)^{-6-\eta}\right)\le C_{\eta,A}d_R(F).
+                                                                    \tag{11}
+$$
+因此有正常数概率在 $\zeta M$ 枚以上互隔胞内靠近到 $M^\alpha$ 格，任意固定 $\alpha<1/6$ 即足够。比 (5) 容许的绝对格距多出了一个多项式范围。现有 (6)–(7) 的 $CR/T(M)$ 中，$M$ 的选取仍依赖预定的 $T$ 和切向收敛速度；它并未给 (11) 的格距供应。若能直接降低实际岸荷的自能或利用多枚源站，(9) 可以在更大的间隙上使用。
