@@ -38,6 +38,8 @@
 
 **原两点与热力学。** 原自由盒出口、均匀磁场和有序侧可以独立启动。若 $q(r)\asymp r^{-3/2}\ell(r)$、$\ell$ 正且慢变，原自由出口对每个小 $\epsilon>0$ 有 $\phi_R\gtrsim_\epsilon d_R^{-1/5+\epsilon}$，所选纪录上至少为 $c[d_R\log(e^2/d_R)]^{-1/4}$。一般边际要求固定近邻键能在临界两侧都满足 $|e(\beta_c\pm\delta)-e(\beta_c)|=\delta^{1+o(1)}$，有序侧自发磁化满足 $m_o=\delta^{1/2+o(1)}$。任一严格幂偏离都足以闭合。若 $\ell(r)=(\log r)^a$，上界 $m_o^2\chi_+\lesssim[\log(1/\delta)]^{2a}$ 在一列真实有序温度成立也已足够。应区分对真实两点或能量的独立上盖，与仅用归一另一种写法记录原四点的条件。[自由出口](work/graded-separator-absorption.md) · [单键能量](work/thermal-energy-endpoint.md) · [有序侧检验](work/ordered-magnetic-return.md) · [原场磁功](work/thermal-field-amplitude.md)
 
+原无序侧的单键能与易感率还须共同付一笔量。记 $a_-(t)=(e_c-e_{c-t})/t$，选 $u_R\asymp A\chi(c-t)$，$A$ 为充分大的固定常数。铺满临界磁胞并比较两实温的每站相对熵，得到 $a_-(t)[t\chi(c-t)]^2\ge cJ_R$。特别若 $q(r)\asymp r^{-3/2}(\log r)^\alpha$，即使无序单键热割线有界，同温 $t\chi(c-t)$ 也至少按 $[\log(1/t)]^\alpha$ 增长。另外把两侧实温匹配到同一易感率时，原硬自旋的同站、相邻站两条恒等式将至少固定份额的有序磁化平方定位到一个真实格动量带。这些是原热量之间的共同约束。[无序胞相对熵及等易感率格谱 (A)–(3)](work/free-wall-thermal-amplitude.md)
+
 平方边际的固定近邻键能相关在所有大轴距为 $r^{-3+o(1)}$。更直接的检验是自由边界的原键能。全高斯要求，距平壁 $r$ 的一枚键，或自由立方中心的键，相对全格的能量亏损都为 $r^{-3/2+o(1)}$；半空间从深度 $r$ 起的亏损之和为 $r^{-1/2+o(1)}$。其余耦合从始至终保持精确临界。对距测量键 $r$ 的任意一组弱化键，允许每键单定剂量，亏损由离散 $3/2$ 维内容乘 $r^{-3\pm\epsilon}$ 夹住。另一方向的同站两横键之差在轴上的相关为 $r^{-5+o(1)}$，振幅纪录及正磁场亦有独立热检验。[原键的确定剂量及两种自由边界 (9)–(11a)](work/local-bond-damage.md) · [实际热壳](work/thermal-shell-separation.md) · [方向键能](work/anisotropic-bond-channel.md) · [正磁场的远热尾](work/field-thermal-shell.md)
 
 在完整原格只对四枚近邻键施有限剪切，远处相隔的磁片可直接检测中心无迹键能。正对数幂下，若全高斯，把横向片距从 $R$ 加倍后，两点响应的特定差平方除以两星剪切的配分差，至多按 $L^{-11}$ 衰减（法向距 $LR$，先固定 $L$）。真实贡献由双镜下两种磁颜色的成对传播携带。[原键剪切及分离磁片判据 (7)](work/shear-magnetic-return.md)
