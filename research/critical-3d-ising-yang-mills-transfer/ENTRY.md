@@ -6,7 +6,7 @@
 
 主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
-已证明原宽窗四点缺口满足 $d_R\ge c_\varphi\chi_R^2/(R^3B_R)$，$B_R=\sum_{Q_R}G^2$。因此严格平方分支 $p_*<3/2$ 已有非高斯子列。若所有切向高斯，则原平方泡必须慢变，并且全部大半径的轴向两点均为 $R^{-3/2+o(1)}$。接手时先读[有限图定理与剩余端点](work/bubble-four-point-bound.md)，再按[当前证明图](proof-graph.md)推进。
+已证明原宽窗四点缺口满足 $d_R\ge c_\varphi\chi_R^2/(R^3B_R)$，$B_R=\sum_{Q_R}G^2$。因此严格平方分支 $p_*<3/2$ 已有非高斯子列。若所有切向高斯，则原平方泡必须慢变，并且全部大半径的轴向两点均为 $R^{-3/2+o(1)}$。进一步，记 $A(X)=2+\max_{1\le r\le X}r^{3/2}G(re_1)$。全高斯要求某个 $\alpha>0$ 使全部大 $X$ 都有 $A(X)\ge(\log X)^\alpha$。这对可能剧烈振荡的轴向二点同样成立。原模型本身至少有一列半径呈现固定正对数幂的增强。在较大振幅处，平方泡历史仍能掩盖当前壳的份额。接手时先读[有限图定理与剩余端点](work/bubble-four-point-bound.md)、[实际泡翻倍与对数幂峰值 (1)、(5)](work/adaptive-bubble-doubling.md)，再回[当前证明图](proof-graph.md)。
 
 在剩余边际令 $h_R=u_R/R^3$、$J_R=u_Rh_R$。三维有 $J_R\to\infty$ 的纪录，四维相应单位有界。在普通磁源电流中只看本色根 $P$ 访问了哪些边长 $s=J_R^A$ 的胞，$A>0$ 固定。若以固定正概率能在所访胞间分配单位荷，使平滑后的磁能加上 $s^{-3/2+o(1)}\sum_C\mu_C^2$ 至多 $C h_R$，原场便有非高斯子列。局部降温已能为荷提供每个保留胞所需的 $s^{3/2-o(1)}$ 个真站。余量取决于这枚根跨胞分布的磁能。另一种读法只看两个指定根：其宽窗远端在并图中的接通率 $1-\tau_{xy}$ 满足 $d_R\ge c\frac{h_R}{G(x,y)}(1-\tau_{xy})^2$。宏距上一对根的正常数接通即可。固定格距的根渐近接通，尚缺这一结论的距离范围。[实际访胞与单根容量](work/marginal-root-distribution.md) · [指定两根与有限剂量比较](work/positive-coupling-transport.md#一枚指定位移能否产生同样的磁响应) · [普通两根的位移回传](work/root-translation-volume.md)
 
