@@ -24,6 +24,8 @@
 * 两层仅加 $O(\rho/u_R)$ 的同位键，剪开单个真实跨键单位后，两侧完整整数分量与未加键的原磁根只差 $O(\rho^2)$。外窗各施平方剂量 $\lambda$ 时，$\lambda d_R+\rho\to0$、$\lambda\rho\to\infty$ 给同一图中 $(2+o_P(1))\lambda\rho$ 枚两外标、单跨键分量。这个结论容许平方泡发散。预定弱键却不能令两枚不同带标分量各用一键落在同一枚 $r\le R^{1-\eta}$ 的胞。取回四端要用未加键的物理臂或计过选择费用的返回。[完整根、计数与小胞限制](work/single-rung-magnetic-root.md) · [端号赔率](work/conditional-magnetic-link.md)
 * 留整胞的外部报告给出实际四端的条件律。两份自由 Ising 的乘积自旋可通过同岸端口认同，提供一枚或多枚胞的联合传输。在相应配准列，仅留弱的两端口边，即使允许任意长的中性中继也不能取得所需的正常数。当前要用原内奇点、同胞的多分量约束，或更强的实端口响应。[未读胞条件律及网络的适用界限](work/marked-quotient-transport.md) · [只冻结偶键的商图](work/connected-vertex-return.md)
 
+在双侧慢变平方边际，若 $d_R$ 很小，普通双无源电流以正常数概率有一枚真簇，在厚闭壳内、外各两张面片都留下至少 $c u_R/R$ 个站，在整个壳里却至多有 $C u_R d_R^{1/4}$ 个站。两份同带四源的原电流还可在这同一薄壳里实现相反的跨壳配对。正对数幂分支已有同簇的厚度下盖；在相同量纲上仍相差可发散的因子。粗略按所有壳站收热费，在一批真实温宽纪录上不足以闭合。[四端簇的薄穿越](work/vacuum-shell-crossing.md) · [原簇厚度的反向估计](work/marked-cluster-shell-thickness.md)
+
 保留两色各自的真实奇端，新出现一个跨胞机制。四外标分处四个外分量时，若两枚内胞因真实奇性作出不相容的局部配对，认回外部分量就可能被强迫四连；当仅有这四个共享节点时有精确条件公式。其在普通四端样本中的权重仍待下盖。[内奇源与跨胞配对 (4)–(8)](work/interior-parity-source.md)
 
 **原两点与热力学。** 原自由盒出口、均匀磁场和有序侧可以独立启动。若 $q(r)\asymp r^{-3/2}\ell(r)$、$\ell$ 正且慢变，有原自由出口 $\phi_R\gtrsim d_R^{-1/8}$。一般边际要求固定近邻键能在临界两侧都满足 $|e(\beta_c\pm\delta)-e(\beta_c)|=\delta^{1+o(1)}$，有序侧自发磁化满足 $m_o=\delta^{1/2+o(1)}$。任一严格幂偏离都足以闭合。若 $\ell(r)=(\log r)^a$，上界 $m_o^2\chi_+\lesssim[\log(1/\delta)]^{2a}$ 在一列真实有序温度成立也已足够。应区分对真实两点或能量的独立上盖，与仅用归一另一种写法记录原四点的条件。[自由出口](work/graded-separator-absorption.md) · [单键能量](work/thermal-energy-endpoint.md) · [有序侧检验](work/ordered-magnetic-return.md) · [原场磁功](work/thermal-field-amplitude.md)
