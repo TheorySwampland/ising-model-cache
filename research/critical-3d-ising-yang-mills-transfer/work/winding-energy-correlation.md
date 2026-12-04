@@ -146,3 +146,79 @@ $$
                       \ge c_{t_0}'\log M.                             \tag{12}
 $$
 这里用 $\sum_{j\ge n}(j-n+1)j^{-4}\le C n^{-2}$，不会因允许选择周长而多损失一份对数。相反，在这些固定截面与所需周长内，若 (10) 的对数相关或 (11) 的有号积分一致至多 $C|\Gamma|/j^4$，便得宏观面积上盖。该速率仍待原格给出。(8) 是固定周长的齐次近临界源试验，(12) 是确切临界、可调周长的两道单层测量。[各截面适用的正对数幂热迹上盖 (9)](periodic-film-magnetic-count.md#正对数幂下每宏观面积的热宽)
+
+## 在一张切片的各方片独立取对称部分
+
+设 $T=e^{-H_\Gamma}$ 已按 Perron 值归一，$\Omega>0$ 为单位真空。在 $\Gamma$ 内取互不相交的格方片，在每片独立允许 $D_4$ 的八个横向方形对称和一次全片自旋翻号。未入片的格点保持原位。记由它们在**同一张实际切片**的自旋格局上产生的有限置换群为 $G$，$\Pi=|G|^{-1}\sum_{g\in G}U_g$ 是到共同不变函数的正交投影。若有 $b$ 枚方片，则 $\log|G|\le b\log16$。对每个整数 $j\ge1$，有
+$$
+ \begin{gathered}
+  |G|^{-1}P_\Gamma(j)\le Z_\Pi(j):=\operatorname{Tr}(\Pi T^j)\le P_\Gamma(j),
+  \qquad |G|^{-1}\le w_0:=\langle\Omega,\Pi\Omega\rangle\le1,\\
+  a_j^\Pi=\log[Z_\Pi(j)/w_0],\qquad \kappa_j^\Pi=a_j^\Pi-2a_{j+1}^\Pi+a_{j+2}^\Pi\ge0,\\
+  \left|\sum_{j\ge n}(j-n+1)(\kappa_j-\kappa_j^\Pi)\right|
+               =|a_n-a_n^\Pi|\le \log|G| .                             \tag{13}
+ \end{gathered}
+$$
+确实，$\operatorname{Tr}(T^jU_g)=\sum_\sigma T^j(\sigma,g\sigma)>0$；单是恒等置换就给第一项下盖。用 $\Omega$ 的正坐标作同一比较即给 $w_0$ 下盖。$Z_\Pi(j)$ 的各谱权都是 $\langle\psi,\Pi\psi\rangle\ge0$，因而 $a_j^\Pi$ 递减凸，趋于零。两条有限截面谱各自望远镜即得 (13)。若只取整张正方形任何一个**全局**对称群，它与转移对易，$Z_\Pi$ 是实际不变子空间上的迹；对独立方片，所用的是压缩 $\Pi T^j\Pi$，原相邻方片之间的耦合仍在。
+
+相同的面积费用也可只在一个倍径窗内支付。令 $\phi\in C_c^2((1,2))$ 固定，令 $Q$ 为正整数。保持 $\Gamma,\Pi$ 固定，对 $a_j-a_j^\Pi$ 作两次离散分部求和，
+$$
+  \left|\sum_j Q\phi(j/Q)\,(\kappa_j-\kappa_j^\Pi)\right|
+                       \le C_\phi\log|G| .                             \tag{14}
+$$
+因为权函数的二阶差绝对和至多 $C_\phi$，而 $a_j-a_j^\Pi$ 总在长度 $\log|G|$ 的同一区间内。取三角权时相应差恰为 $(a_Q-a_Q^\Pi)-2(a_{2Q}-a_{2Q}^\Pi)+(a_{3Q}-a_{3Q}^\Pi)$，其绝对值至多 $2\log|G|$。这两式控制投影前后曲率差的有号累计值。
+
+$Z_\Pi$ 及其曲率有原格读法。在一条指定时间缝插入格局置换 $g$，以均匀先验对 $g$ 和自旋一起按其正 Boltzmann 权归一。等价地，可在普通齐次膜上用缝的转移权比 $T(u,gv)/T(u,v)$ 并对 $g$ 平均。每个 $g$ 实际出现的频率正比于它的配分。远离这条缝的两次真实添层仍按 (10) 读取，所得对数比恰为 $\kappa_j^\Pi$，因为每次插入把一个 $T$ 换成 $T^2$。
+
+对一般双侧正则包络 $q(r)\asymp r^{-3/2}\ell(r)$，可取 $\Lambda_n=2+\max_{1\le r\le n^4}r^{3/2}q(r)$、$N=\lceil n\Lambda_n^2\sqrt{\log(2+n)}\rceil=n^{1+o(1)}$。端点圆柱上盖直接给 $a_{\lfloor N/2\rfloor}\le C|\Gamma|/n^2$，因为所需包络半径不超过 $n^4$。在 (13) 选定一次投影后，$j\ge N$ 的投影曲率加权尾至多 $C a^\Pi_{\lfloor N/2\rfloor}\le C[|\Gamma|/n^2+\log|G|]$。因此令 $F(M)=\sqrt{\log M}$，在已有较强下盖的纯 Riesz 分支可令 $F(M)=\log M$。若原切向高斯，$n\sim t_0R$、$\Gamma=Q_{\lfloor MR\rfloor}^{(2)}$，且 $\log|G|=o_M(M^2F(M))$ 一致于所选大 $R$，则
+$$
+       \liminf_R\max_{n\le j<N}\frac{j^4}{|\Gamma|}\kappa_j^\Pi
+                              \ge c_{t_0} F(M)                         \tag{15}
+$$
+对每个充分大的固定 $M$ 成立。这里先送 $R$，再放大 $M$；投影可随 $R,M$ 改变，在整段 $j$ 上使用同一个。边长约 $R$ 的方片只需 $O(M^2)$ 枚，投影损失就是宏观面积阶。也可在中央以边长约 $R/(\log M)^\gamma$ 的方片铺盖，$0\le\gamma<1/4$ 时正则分支的超面积下盖仍保留。若对 $b=O(M^2)$ 的上述投影在所需窗内有 $\kappa_j^\Pi\le C|\Gamma|/j^4$，(13) 及尾估计即给原膜面积上盖。这里剔除的是横向方块上的非不变切片函数；时间轴与空间轴的互换另由下面的局部键观测检验。[一般正则磁谱的有限截面热迹 (2)](separated-magnetic-mass-count.md) · [原有限截面的端点迹上盖 (1)](../../critical-3d-ising-lorentzian/work/endpoint-cylinder-pressure.md)
+
+## 用弱竖缝隔出局部无迹的添层响应
+
+仍令 $c=\beta_c$。选取三种可放在同一个缝位的对称转移核。$A$ 保留原竖键 $c$，$B$ 只把这些竖键改成 $c_\sharp=\operatorname{atanh}(\tanh^2(2c))$，$C$ 插入一张全部邻键为 $c$ 的真实层。三者都按同一方式计邻近两端原横键的半权。$0<c_\sharp<c$，因为 $x=\tanh c<1/4$ 给 $\tanh^2(2c)=4x^2/(1+x^2)^2<x$。在 $j$ 周底膜上选相隔约半周的两个缝位，分别使用 $X,Y\in\{A,B,C\}$，记所得配分为 $Z_{XY}$，
+$$
+ \kappa_{XY}=\log\frac{Z_{XX}Z_{YY}}{Z_{XY}^2},\qquad
+ f(u)=1-e^{-u/2}.
+$$
+特别 $\kappa_{AC}=\kappa_j$。以下两项都是同一自由横截面上的真实响应：
+$$
+ \begin{aligned}
+ \kappa_{AB}
+     &=\int_{c_\sharp}^c\int_{c_\sharp}^c
+             \operatorname{Cov}_{s,t}(N_1,N_2)\,ds\,dt,\\
+ \kappa_{BC}
+     &=c^2\int_0^1\int_0^1
+             \operatorname{Cov}_{v,w}(Q_1,Q_2)\,dv\,dw .             \tag{16}
+ \end{aligned}
+$$
+首行的 $N_i$ 是第 $i$ 道**原竖缝**上的自旋键积总和。次行先将每枚 $c_\sharp$ 键拆为两枚串联的 $2c$ 键。新增层内横键为零时，积去新自旋精确恢复 $B$ 及逐站固定因子。每道新层独立令横键为 $vc$、两侧竖键为 $(2-v)c$；到 $v=1$ 即为 $C$。对一枚新层站 $z$ 写 $b_a(z)=\tfrac12\sum_{\pm:z\pm e_a\in V}\sigma_z\sigma_{z\pm e_a}$，第 3 轴为目前的法向。其真实得分为 $cQ_i$，其中
+$$
+ Q_i=\sum_{z\text{ 在第 }i\text{ 张新层}}
+        [b_1(z)+b_2(z)-2b_3(z)] .
+$$
+每层横键在这个和中恰数一次，每站两枚法向键各数一次且取负号。换取三种轴向时，对应三个局部式 $\sum_a b_a(z)-3b_d(z)$ 的和逐站恒为零，在自由棱边也按实际邻键计。抵消的是局部键算符在三个轴向上的标量系数，沿途几何和 Gibbs 态可各向异性。两道得分的支撑不交，故两次真实配分导数给 (16)，串联常数在四角差中消去。
+
+三种测量之间有一个无需估混合协方差的有限图不等式：
+$$
+  \big|\sqrt{f(\kappa_{AB})}-\sqrt{f(\kappa_{BC})}\big|
+   \ \le\ \sqrt{f(\kappa_j)}
+   \ \le\ \sqrt{f(\kappa_{AB})}+\sqrt{f(\kappa_{BC})}.               \tag{17}
+$$
+设两缝间未变的转移步数为 $h,k$，和为 $j-2$；可让两数至多差一。每个缝核 $K_X$ 实对称，把 $T^{h/2}K_XT^{k/2}$ 按 Hilbert–Schmidt 范数归一为 $v_X$。由迹的循环性及实对称性，$\langle v_X,v_Y\rangle=Z_{XY}/\sqrt{Z_{XX}Z_{YY}}>0$。故 $\kappa_{XY}\ge0$、$\|v_X-v_Y\|^2=2f(\kappa_{XY})$。(17) 是三向量的正反三角不等式；$h,k$ 若为奇数，其算子平方根只在这个有限矩阵证明中使用。
+
+在 (15) 的时窗，固定 $M$ 后一致有 $0\le\kappa_j\le a_j-a_{j+1}\le C a_{\lfloor j/2\rfloor}/j=o_M(1)$，由原迹的凸性和端点上盖可见。故 $f(\kappa_j)\ge\kappa_j/3$ 对该窗所有充分大 $R$ 成立。结合 (17) 得到明确的两报告上盖
+$$
+  \kappa_j\le6\,[f(\kappa_{AB})+f(\kappa_{BC})]
+         \le 6\,\big[\min(1,\kappa_{AB}/2)+\min(1,\kappa_{BC}/2)\big]. \tag{18}
+$$
+若 (16) 的弱缝和无迹剪切两项在同一时窗都由 $C|\Gamma|/j^4$ 上盖，则 (10)、(18) 与端点尾界给原膜宏观面积上盖。反之，在高斯反设下，取 (15) 的恒等投影，则每个充分大固定 $M$ 在同一原尺度列有
+$$
+ \liminf_R\max_{n\le j<N}\frac{j^4}{|\Gamma|}
+           \max\{f(\kappa_{AB}),f(\kappa_{BC})\}
+      \ \ge\ (c_{t_0}/12)F(M).
+$$
+这让任一个已获面积上盖的通道把必要超额全部交给另一个。现有结论尚未分别给出这两道实测的面积速率。
