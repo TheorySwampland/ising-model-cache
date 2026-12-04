@@ -93,3 +93,57 @@ $$
                   E_S(g)\le e_\Pi(g)\le E_S(g)+C_\delta R^{-2b}.
 $$
 边界站是否算入 $S$ 可统一取整个方片，上侧的正比较只会增大。对这个 $R$，按 (2) 及 $D_4\le2\min(A,B,E)$，$|\kappa_0(\eta_0,Q,Q,Q)|\le C_\delta R^{4\delta}$，$(C^6)_{00}\le C_\delta R^{1+6\delta}$、$\sum_{\Pi\setminus S}G^2\le C_\delta R^{-1+2\delta}$。代回 (9) 及上下盖，每一余项均为 $O_\delta(g^{3-O(\delta)})$。任意减小 $\delta$ 即证 (7)；(7) 不声称此余项总为正。
+
+## 真四阶压强与高斯两层之间的绝对差
+
+本节仍取两侧慢变的平方边际。令 $\mathcal E=D_4(2W-D_4)$，其中 $W,D_4$ 见 (2)。这是两份同协方差高斯场的乘积四阶与两份原 Ising 磁场的乘积四阶之差，逐格 $\mathcal E\ge W D_4\ge0$。在边长 $R$ 的原面片 $S_R$ 上有
+$$
+ \frac{6\operatorname{Tr}C_R^4-\kappa_{4,0}(Q)}{s_R^4}
+      \ \ge\ \frac{c}{J_R^2}
+          \sum_{\substack{r\le cR\\r\ \mathrm{为二幂}}}
+                   \frac{J_r^3}{B_{Cr}},\qquad s_R=u_R/R .          \tag{11}
+$$
+这项**原模型的正差无需假设体场高斯**。若 $\ell(r)=(\log(2+r))^\alpha$、$\alpha>0$，右侧在所有充分大 $R$ 有正常数下盖。因此在充分小而固定的 $\theta>0$ 及 $g_R=\theta/s_R$，写 $P_R^{\rm G}$ 为两份同协方差高斯向量的实际面乘积压强，则
+$$
+                  P_R^{\rm G}(g_R)-P_R(g_R)\ge c_\alpha\theta^4 .
+                                                                         \tag{12}
+$$
+两边都含真实面二点指定的完整二次背景，(12) 是绝对压强的差。在 (1) 所测的对数主量中，这个正常数仍只占趋零的比例。
+
+为证 (11)，在每个 $r$ 面方片 $S$ 给 $f={\bf1}_S$，在其周围的 $r$ 立方给体权 $a=1$。该体盒上 $Gf\ge c r^2 h_r$。原单图的反泡下盖给
+$$
+  \sum_{S^4}D_4
+           \ge c\, r^3(r^2h_r)^4/B_{Cr}.
+$$
+在大面片内铺 $\asymp R^2/r^2$ 个不交小片，将每片四阶乘 $h_r^2$ 后求和。一个固定元组跨各个尺度至多付 $C W$，因为同片直径至多 $Cr$，而 $\sum_{r\ge c\,\mathrm{diam}}^{\rm dyadic}h_r^2\le C h_{1+\mathrm{diam}}^2\le C'W$。这里用同一双侧包络及 Potter 界。所有 $D_4$ 同号，故可把各尺度供应加起来，再用 $R^2 J_R^2=s_R^4$，即得 (11)。对数幂时，第 $j$ 个二幂的和项与 $j^{4\alpha-1}$ 可比，求和给 $c J_R^2$。在稳定剂量内 $P_R^{\rm G}=-\tfrac12\log\det(I-g_R^2 C_R^2)$，四次以后的高斯展开余项为非负，原磁层的六次余项由 (6) 上盖于 $C_\alpha\theta^6$。缩小固定 $\theta$ 即得 (12)。[任意正磁窗的原反泡下盖 (1)](bubble-four-point-bound.md#在真实共同点选择配对)
+
+一般慢变包络也有一批大振幅尺度保有 (12)。置 $a_j=J_{2^j}$、$b_j=1+\sum_{k\le j}a_k$、$c_j=1+\sum_{k\le j}a_k^3/b_k$。原壳比较给 $b_j\asymp B_{2^j}$；相邻固定数目的 $a_j$ 可比，故 (11) 中固定倍数的半径截止及 $B_{Cr}$ 只改变常数，初始常数也由一枚固定小片支付。$a_j/b_j\to0$，因为可回看任意固定道数的近二幂壳，双侧慢变比较常数统一。又 $c_j\le C b_j^2$。逐项有
+$$
+ \sum_{j\le n}\frac{a_j^2}{c_j}\frac{a_j}{b_j}
+       =\sum_{j\le n}\frac{c_j-c_{j-1}}{c_j}
+       \le\log(c_n/c_0),\qquad
+               \sum_{j\le n}a_j/b_j\sim\log b_n .
+$$
+所以在权 $a_j/b_j$ 下，下极限至少一半的份额有 $a_j^2/c_j\le4$。而每个固定 $A$ 的 $a_j\le A$ 诸项总权至多 $A\sum_{j\le n}1/b_j=o(\log b_n)$，因为三维原泡给 $b_j/j\to\infty$。故能在 $J_R\to\infty$ 的半径上保住 (12)，并按这份增长平方泡的对数权计一批正份额半径。[三维原泡的对数改进](../../critical-3d-ising-lorentzian/work/marginal-shell-scale.md)
+
+## 这一正常数落在磁端的什么位置
+
+令 $f_i$ 为固定的有界 Lipschitz 紧支撑面测试。原平移不变性给一个只依赖 $R$ 的非负数
+$$
+        b_R^{\rm loc}=\frac{R^2}{s_R^4}
+              \sum_{\substack{z_2,z_3,z_4\in\Pi\\
+                     \mathrm{diam}(0,z_2,z_3,z_4)\le R}}
+                                \mathcal E(0,z_2,z_3,z_4).
+$$
+若原磁场所有子列均高斯，则在慢变包络上
+$$
+ \frac1{s_R^4}\sum_{z_i\in\Pi}\prod_i f_i(z_i/R)\,
+                          \mathcal E(z_1,z_2,z_3,z_4)
+       -b_R^{\rm loc}\int_{\mathbb R^2}\prod_i f_i(x)\,dx
+                       \longrightarrow0 .                            \tag{13}
+$$
+这里是绝对的 $o(1)$。在正对数幂分支，$c_\alpha\le b_R^{\rm loc}=o(\log R)$ 于全高斯反设下成立。若四个测试没有共同支撑，即使整片总压强有 (12) 的正差，(13) 中的四端差仍须趋零。
+
+为此固定首标，在直径 $\asymp r$ 的壳内，对 $\mathcal E$ 的求和至多 $C J_r^2$，由 $\mathcal E\le C(AB+AE+BE)$ 及 (4) 的长边估计得。在任何 $r\to\infty$ 的壳，这个上盖于全高斯时是 $o(J_r^2)$，固定首标的证明同 (9) 后的全组平移。把每个 $f_i(z_i/R)$ 替换为 $f_i(z_1/R)$ 时，四个因子之差至多 $C\min(1,r/R)$。按平移先计 $O(R^2)$ 个可能首标，$r\le\epsilon R$ 部分的总误差经归一至多 $C_\eta\epsilon^{1-\eta}$，因为 $J_r^2/J_R^2\le C_\eta(R/r)^\eta$。在 $\epsilon R\le r\le C_f R$，只余固定道数的壳，每道误差都是 $o(1)$。相同理由允许给共同点替换式改用任一固定倍数的直径截止。积分的 Riemann 和误差是 $O(1/R)$，而 $b_R^{\rm loc}=R^{o(1)}$。这证明 (13)。对数幂时各壳的 $o(J_r^2)$ 合计给 $o(\log R)$，下盖由 (11) 应用于较小固定比例的方片并平移首标得到。$b_R^{\rm loc}$ 还可用一个有界多边形片的常权确定，因为平均平移中的边缘份额至多 $C r/R$。
+
+由此，在三维实际面热响应中已经留下一个可独立定标的正差。它在全高斯假设下的容身处也由 (13) 限定为四个端点合并处。要把这笔差额用于原线性磁化四点，仍须证明有正常数能传到预先分离的磁端，或独立给 $b_R^{\rm loc}$ 一个与 (11) 不相容的上盖。
