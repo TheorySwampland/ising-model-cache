@@ -51,3 +51,20 @@ $$
                            \big[(2/3)\log n\big]^{2\gamma}.             \tag{6}
 $$
 这里需真正的正则变化；只有双侧对数包络时应逐个切核使用 (1)。在 (5) 的分支，独立证实际普通簇的体量尾违反幅度 $8\pi/3$ 的匹配，就能推翻全高斯。仅有既知的 $n^{-1+o(1)}$ 尾尚不足以判定该幅度。[普通双无源根的先前幂次及同邻端去标](parallel-line-current.md) · [单源磁量与同一根的无标体量](short-root-mass-transport.md)
+
+## 原格自身的双侧体量界与方差损选根
+
+这里先只设原两点有双侧包络 $q(r)\asymp r^{-3/2}[\log(2+r)]^\gamma$，$\gamma\ge0$，无需高斯性。对所有大整数 $n$ 已有
+$$
+        c\,\frac{[\log(2+n)]^{2\gamma}}{n}
+ \ \le\ \Pr_{00}(M\ge n)
+ \ \le\ C\,\frac{[\log(2+n)]^{2\gamma}}{n}.                           \tag{7}
+$$
+在 $s$ 尺度的紧窗内，原三访上盖使 $E_{00}|K_0\cap Q_s|^2\le C h_s u_s^2$。确实，固定原点后的三条磁腿构成同一三角形。上面的包络可取任意固定 $3/2<\alpha<2$，三维单圈壳积分 (2) 对 $m=3$ 的幂 $6-3\alpha>0$；逐最长边求和即给该上盖。由六面有 $P_{00}(\operatorname{rad}K_0>s)\le C h_s$。取 $u_s\asymp n$，将长根与留盒根相加便得上界。反向在一张距原点 $\asymp s$ 的远窗 $A$ 读 $N_A$。$E_{00}N_A=\sum_{x\in A}G(0,x)^2\asymp h_su_s$，而 $P(N_A>0)\le C h_s$。先扣 $N_A<c_0u_s$ 上的均值，用刚证的二访再作 Cauchy–Schwarz，得到 $P(N_A\ge c_0u_s)\ge c' h_s$。将 $s$ 放大一个固定倍率使 $c_0u_s\ge n$ 即得下界。最后 $u_sh_s\asymp[\log s]^{2\gamma}$ 且 $\log n\asymp\log s$。所以 (6) 中此前未知的匹配，在这个实际双侧原估计之外还差系数。
+
+再回到真宽磁窗 $Y=\sum_{Q_R}\sigma_x$，$V=G(Y,Y)$、$F_x=G(x,Y)$。按 $F_x/V$ 取根站，按删 $K_x$ 造成的窗方差损取权，记联合律为 $\nu_R$、$d_R=-\kappa_4(Y)/V^2$。由 (7) 和原根平方损，在同一双侧原两点包络下对 $0<w\le1$ 有
+$$
+ \nu_R(M\ge w u_R)^2\le C\,d_R/w,\qquad
+ d_R\le Cw+C\sqrt{\nu_R(M\ge w u_R)}.                               \tag{8}
+$$
+首式将[单根平方损 (3)](critical-vacuum-root-radius.md)用于平移协变事件 $M\ge wu_R$；$F_x\asymp u_R$ 使右侧的原事件权至多为 $C d_R P_{00}(M\ge w u_R)/h_R$。(7) 及 $\gamma\ge0$ 给 $P_{00}(M\ge wu_R)\le C h_R/w$，当 $wu_R<1$ 直接用 $u_Rh_R\gtrsim1$。反向由同篇 (4)，其 $L_x(K)$ 在 $M<w u_R$ 上至多 $Cw$，因为 $F_x/V\asymp R^{-3}$ 且盒内每条 $G(x,y)\ge c h_R$。其余用 $E_\nu L_x^2\le2$。于是在此分支，原四点缺口有正常数上极限，当且仅当 $\nu_R$ 下整根体量以固定正概率达一份固定正比例 $u_R$。若 $d_R\to0$，$M/(d_Ru_R)$ 在这份方差损取权律下紧。普通原点簇的 (7) 已经是双侧估计；取回四点需要确定这批有足额体量的簇，删去后实际负担的窗方差损。
