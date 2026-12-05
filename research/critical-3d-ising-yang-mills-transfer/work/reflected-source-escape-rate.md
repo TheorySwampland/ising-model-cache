@@ -121,3 +121,22 @@ $$
 每个 $R$ 有 $\Xi_R=d^{2/3}\le C D_R^{2/3}$。两处括号的次项都至少为一时，(7) 给 $1\lesssim L^{64}J^8D_R^{8/3}$；若内项至多一而外项较大，得到 $1\lesssim L^{16}J^{7/2}D_R^{7/6}$。外项有界时直接有正常数下盖。由此得 (1) 对整个邻近半径窗的结论。在原向后纪录有 $D_R\le Cd$，且 $\Xi_R\le C Ld$，后式用 $d\gtrsim1/\log R$。两项均大时得到 $1\lesssim L^{65}J^8d^3$；若内项有界则给 $1\lesssim L^{17}J^{7/2}d^{3/2}$。这完成 (1) 的纪录结论。单凭首出或热势各自的量级不能将这项纪录下盖放到每一枚原半径。
 
 例如在已有当前半径树图的记号中，$d_R\le C R^{-3/2}+C J_R e^{-c_3 k(R)}$，$k(R)$ 从原平方泡中数固定参数的好环。若分支要求 $\liminf c_3 k(R)/\log\log R>(22/3)\alpha$，在同一向后纪录使用 (1) 末式即有矛盾。若只在任意一列半径读好环，邻近窗中相差固定对数幂的半径至多损固定个好环；第二式给这列的必要上界 $\limsup c_3 k(R)/\log\log R\le 8\alpha$。这些系数保留原定理的 $c_3$，没有将它换成未经证明的数值。[好环的原格上盖 (6b)](thermal-peak-return.md#每个指定半径的温宽和它以前的好环)
+
+## 两点振幅在幂尺度可比时的逐半径下盖
+
+现去掉预定的对数幂。记 $W(r)=r^{3/2}q(\lfloor r\rfloor)$，假设有固定 $K$ 使每个充分大 $R$ 都有 $\sup_{[\sqrt R,R^2]}W\le K\inf_{[\sqrt R,R^2]}W$。令 $L=\log\log(10+R)$。则**每个充分大的整数半径**都满足
+$$
+  d_R\ \ge\ c_K J_R^{-8/3} L^{-65/3},\qquad
+  W(R)\ \ge\ c'_K(\log R)^{3/16}L^{-65/16}.                         \tag{9}
+$$
+特别地 $\liminf_{R\to\infty}\log W(R)/\log\log R\ge3/16$。若过去有更高的峰，另可保留实际历史量 $B_R$，得到 $J_R^{11}\gtrsim B_R^3 L^{-65}$。此处 $d_R$ 是与上文同形、同一原半径固定倍数上的缺口；固定倍率更换仅改常数。
+
+在此支，真实投影与反泡给 $d_R\asymp J_R/B_R\le C_K/\log R$。有 $u_R\asymp R^{3/2}W(R)$、$c_K\le J_R\asymp W(R)^2\le C_K(\log R)^p$，$B_R\le C_K(\log R)^{p+1}$，可先增大一次固定 $p$。任意固定 $0<b<B<\infty$，在 $R^b\le l\le R^B$ 上 $J_l\asymp_{b,B}J_R$、$B_l\asymp_{b,B}B_R$，从而 $d_l\asymp_{b,B}d_R$。例如 $B_R-B_{R^b}\le C_bJ_R\log R$ 于 $b<1$，而 $B_{R^b}$ 仅在其最后半段对数半径就已有 $c_bJ_R\log R$。这些比较容许更早的平方泡任意增加。特别 $d_R^{-1}\le(\log R)^{O_K(1)}$。[振幅可比时原场的双侧反泡图及历史比较 (10)–(12)](localized-magnetic-root-projection.md#两点振幅在相邻幂尺度可比时容许振荡)
+
+先核平方跳。令 $r_*=R d_R^2$，于是 $r_*\ge\sqrt R$ 于所有充分大的 $R$。在 $[r_*,CR]$ 的每个二幂壳，原四槽的正 Hölder 上盖为 $C(J_l/J_R)\sqrt{d_Rd_l}\le C'd_R$，总共只有 $O(\log(e^2/d_R))$ 个壳。更小距离用同一热核的 $G^{3/2}$ 上盖。$l\le\sqrt R$ 的 $G^{3/2}$ 行和至多 $R^{3/8}(\log R)^{O_K(1)}$，除以 $R^3h_R^{3/2}$ 后为 $R^{-3/8+o(1)}$；$\sqrt R\le l\le r_*$ 时 $G(z)/h_R\lesssim(R/l)^{3/2}$，对应归一行和至多 $C(r_*/R)^{3/4}$。乘 $\sqrt{d_R}$ 后合计 $O(d_R)$。故所需 $\Xi_R=C d_R\log(e^2/d_R)\le C_K L d_R$ 在每个 $R$ 可用。相同求和至 $CR$ 给整个 $G^{3/2}$ 归一行和有界。[原平方噪声的逐壳式 (3) 及近端上盖 (4)](magnetic-shell-noise.md#将两近槽合在同一枚小磁窗)
+
+再核格跳。原零横动量磁谱的 Stieltjes 函数记为 $F$，$\Psi=1/F$ 为完全 Bernstein 函数。在 $q(r)=r^{-3/2+o(1)}$ 时原格与 $F(\mathcal L)$ 的位置误差仍有严格小幂，且 $F(l^{-2})\asymp u_l$。对每个固定 $t>0$，$l=R/\sqrt t$ 最终位于 $[\sqrt R,R^2]$；因此 $u_R\Psi(t/R^2)$ 的每个聚点在**全正轴**均介于 $c_Kt^{3/4}$ 与 $C_Kt^{3/4}$ 之间，两个常数独立于 $t$。若原 Bernstein 表示的测度 $\kappa$ 无法在任何固定 $[c_1/R^2,c_2/R^2]$ 一致保住 $c/u_R$，逐步扩大紧区选出子列，按 $(1+\lambda)^{-1}$ 加权的缩放测度只能留在零与无穷两端。极限函数遂为仿射，与上述全轴幂界矛盾。有限质量带的格热核因而给 $R$ 至 $5R$ 距离上的归一跳率 $\jmath_R\ge c_K>0$。移回原格精度源所用的行和误差仍为 $R^{-\zeta}$ 量级。[全尺度原磁核误差 (1)](../../critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md) · [Bernstein 质量带与实际格跳率](separator-dose-rate.md#同一格上保住可变小球的跳跃)
+
+最后核对原出口。选固定 $M>10(p+2)$，取 $s_R=R/[\log(2+R)]^M$。在 $c s_R\le l\le C R$ 的近邻热模量 (4)–(5) 中，$u_l\asymp l^3q(l)$、$J_l\asymp J_R$、$d_l\asymp d_R$，及每个固定倍率三组构形的 $q$ 比都统一成立。又 $p_l\ge c/B_l$ 使 (5) 的截断阶数可取 $O_K(L)$；两远端的 Gram 链步数亦为 $O_M(L)$。于是本温度端口的 $\eta_R\le C_K L^8(d_R/J_R)^{1/4}$。在 (8) 的浅层求和，对 $j\ge\sqrt R$ 用 $q(2j)\lesssim W(R)(1+j)^{-3/2}$；更浅的 $j$ 在均摊至单个位移后只付 $R^{-3}R^{-1/4+o(1)}$。总计浅于 $2s_R+4$ 的密度至多 $C R^{-3}[J_R\sqrt{s_R/R}+R^{-1/4+o(1)}]$。以根为心的短裸核另付 $C J_R u_{2s_R+4}/u_R\lesssim J_R(s_R/R)^{3/2}=o(1/J_R)$。在距镜较深的区与分撒内胞的近远行和仍用实际的 $G,u_l$；$\lambda\asymp (1+J_R\eta_R)^{-1}$ 所选 $l\ge R/(\log R)^{O_K(1)}$，可比窗完全包含这些胞尺度。这样 (7) 的 $\Xi_R A^4 I_0^6\ge c_K$ 和内外两种费用保持原值，格上误差只乘固定对数幂。[实际首出的逐端口热上盖 (3)、(5)](critical-reflection-magnetic-excess.md)
+
+以 $L$ 代原固定幂情况下的 $\log(e+J)$，有 $A\le C(1+L^4J^{7/8}d^{1/8})$、$I_0\le C(1+L^8J^{3/4}d^{1/4})$。若两括号的次项都至少一，(7) 给 $1\lesssim L^{65}J^8d^3$。若只有外项较大，则 $1\lesssim L^{17}J^{7/2}d^{3/2}$，给更强下盖；外项有界会令 $I_0$ 亦有界，与 $\Xi_R\to0$ 冲突。故 (9) 的首式逐径成立。结合锐上盖 $d_R\lesssim J_R/B_R\lesssim1/\log R$ 即得其余各式。即使 $W(R)$ 在相邻固定倍率上没有极限，也无需再选向后纪录。
