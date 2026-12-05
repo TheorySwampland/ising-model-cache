@@ -86,3 +86,72 @@ $$
  \quad\text{且}\quad u_b\asymp\chi_\beta,                            \tag{8}
 $$
 这个结论就成立。将方括号再乘一个足够慢的发散因子作 $M$。暖两点的指数尾 $p_\beta(R)\le C e^{-cR/a}$ 使 (7) 第二项趋零，所选慢因子保住第一项。若实际两点远尾较轻，可直接用 (7)。这样即使磁量半径与最轻传播质量的长度之间有发散比值，也能在原磁量所属的尺度使用有限强度实验。
+
+## 在原格的一种自旋上测有限匀场磁功
+
+上述交换可用一个完全由原格零场自旋计算的插入测量，而且能在固定的块磁场单位看出放大。先取偶边长环面，记其站数为 $N$，分黑白两个子格。令 $P_1$ 为六个最近邻的均匀概率，$K_s$ 是 $Q_s$ 中偶宇称位移的对称均匀概率，$P=K_s*P_1$。此 $P$ 只取黑白异色位移、没有对角，$\|P\|_\infty\le Cs^{-3}$，支撑半宽不超过 $s+1$。设 $(J_t)(z)=6\beta P_1(z)+t[P(z)-P_1(z)]$。设 $L_x=\beta\sum_{y\sim x}\sigma_y$ 为黑站处由六枚白自旋给出的实际分子场，记
+$$
+ B_s=\frac12\sum_{x,y\ {\rm 黑}}K_s(y-x)
+                 (L_x-L_y)(\tanh L_x-\tanh L_y)\ \ge0 .
+$$
+这是用两处未改原格的局部场读出的平方差权，大小与相应的 $(L_x-L_y)^2$ 在固定常数内可比。以下保留写出的精确系数。令 $\lambda=t/(6\beta)$、$S=\sum_x\sigma_x$，定义每站磁功
+$$
+ W^{\rm obs}_s(h)=\frac1N\log
+   \frac{E_{\beta,0}\exp[hS-\lambda B_s]}
+        {E_{\beta,0}\exp[-\lambda B_s]} .
+$$
+$0\le\lambda\le1$、$\beta_c/2\le\beta\le\beta_c$ 时，和真实交换后模型在匀场的每站磁功 $W_{J_t}(h)$ 相比有体积一致的误差
+$$
+                  |W^{\rm obs}_s(h)-W_{J_t}(h)|
+                        \le C(\lambda^2+\lambda |h|).                \tag{9}
+$$
+确实给定全部白自旋，黑自旋条件独立。改变前后每个黑站所见场依次为 $h+L_x$ 与 $h+\bar L_x$，$\bar L_x=L_x+\lambda[(K_s*L)_x-L_x]$。在分配函数中消去这些黑自旋，两图的比逐份白报告为 $\prod_x\cosh(h+\bar L_x)/\cosh(h+L_x)$ 的原态均值。该乘积不超过一，由 $\log\cosh$ 的凸性及 $K_s$ 的平移性可见。其对数与 $-\lambda B_s$ 之差至多 $C N(\lambda^2+\lambda|h|)$，因为 $|L_x|\le6\beta$、$\log\cosh$ 的二阶导数至多一，且 $\tanh$ 为一阶 Lipschitz。平移及对称性使一次差之和准确等于 $B_s$。在场 $h$、零场各估一次即证 (9)。先作热力学极限仍成立，固定 $s$ 时各作用有限程。
+
+具体取 $\chi=\chi_\beta\asymp u_a$、$g=D_\beta/(a^3\chi^2)$、$Q=\|P\|_\infty D_\beta/(2\chi^2)$。假定 $g,Q,\epsilon_\beta\to0$；如 (6) 所示，在这条热匹配的全高斯温列上 $s=\lceil a d^\gamma\rceil$、$0<\gamma<1/3$ 就可。选实际参数
+$$
+ \eta=\max\{\sqrt{\epsilon_\beta}, Q^{1/4}, g^{1/4}\},\qquad
+       t=(1-\eta)/\chi,\qquad h=1/\sqrt{a^3\chi}.
+$$
+在原总交换不变的这一模型，$\chi_{J_t}\gtrsim\chi/\eta$、$D_{J_t}\le D_\beta/\eta^4$。第一式从 $\beta-t/6$ 用 (4)，此时 $1-t\chi_{\beta-t/6}$ 介于 $\eta$ 和 $\eta+C\epsilon_\beta$；第二式是上文同一真实四阶传播。均匀 Lee–Yang 乘积给 $W_{J_t}(h)\ge h^2\chi_{J_t}/2-h^4D_{J_t}/24$，故
+$$
+       a^3W_{J_t}(h)\ge c/\eta,\qquad
+       a^3W_{\beta}(h)\le\tfrac12.                                  \tag{10}
+$$
+因为剩余的绝对费用至多 $g/(24\eta^4)\le1/24$，而 $\eta\to0$。第二式只用未改原态的 GHS。这里已经把无穷小易感率的放大移到了真实有限匀场；即使放大后的模型在更小的场迅速弯曲，(10) 也须成立。
+
+写 $J_a^\beta=\chi^2/a^3$。在 $\inf J_a^\beta>0$ 的这条分支上，(9) 对 $a^3W^{\rm obs}$ 的误差至多 $C/J_a^\beta+o(1)$，其中 $\lambda |h|a^3\le C a^{3/2}/\chi^{3/2}\to0$。若 $J_a^\beta\to\infty$，误差实际趋零。正对数幂 $q_c(r)\asymp r^{-3/2}(\log r)^\alpha$、$\alpha>0$ 且 $\chi_\beta\asymp u_a$ 时正有这个余量。于是只用原三维态、一批白站局部磁场差以及同一个总自旋 $S$，全高斯也要求 $a^3W^{\rm obs}_s(1/\sqrt{a^3\chi})\to\infty$。沿一列对该比值给出有界独立估计即可回原场。未加 $\lambda B_s$ 的普通磁功已被 (10) 上盖，尚需控制的是这批次相关尺度的场差与同一匀场磁化的共同分布。
+
+## 固定剂量下只用白自旋的准确预测
+
+还可不输入 $d$ 来选择实验参数。固定 $0<\eta<1$、$0<r<1$ 及实数 $T$，令 $s=\lfloor ra\rfloor$、$t=(1-\eta)/\chi_\beta$、$h=T/\sqrt{a^3\chi_\beta}$。保留真正的凸性差
+$$
+ {\cal B}_{s,\lambda}=\sum_{x\ {\rm 黑}}
+       [\log\cosh L_x-\log\cosh\bar L_x]\ge0,\qquad
+ S_W=\sum_{y\ {\rm 白}}\sigma_y.
+$$
+只给白站施 $2h$ 场，给定白号后黑站始终处于零外场。故有限环面上有精确式
+$$
+ \frac1N\log
+    \frac{E_{\beta,0}\exp[2h S_W-{\cal B}_{s,\lambda}]}
+         {E_{\beta,0}\exp[-{\cal B}_{s,\lambda}]}
+         = W_{J_t}(2h\,{\bf1}_{W}).                                  \tag{11}
+$$
+左侧的两个函数都只看同一份未改最近邻零场图的白自旋，且每个 $\bar L$ 只需从预定半宽 $s$ 读数。用 $\lambda B_s$ 代替 $\mathcal B_{s,\lambda}$ 才花 (9) 的二阶费用。
+
+白磁化的零场方差可从上下同时标定。一般有限铁磁图上，对称逐项非负的增键方向 $A$ 满足
+$$
+        \frac{d}{dt}G_{J+tA}^{-1}+A\succeq0 .                        \tag{12}
+$$
+由两个单站的 Ding–Song–Sun 上盖，对每一对 $x,y$，矩阵 $[-\kappa_4(\sigma_x,\sigma_y,\sigma_i,\sigma_j)]_{i,j}$ 半正定，因为任意有号外场中两点截断关联在零场达到最大。把这些矩阵以 $A(x,y)/2$ 求和，再用固定正矩阵 $G_t^{-1}$ 在两侧相乘。零场的耦合微分 $G'_t=G_t A G_t-(A:D_t)/2$ 即给 (12)。这个序对任意有号线性磁测试成立。取平移不变的纯黑白异色作用 $J_t$，由零耦合一路增加到该作用，在棋盘动量 $\boldsymbol\pi=(\pi,\pi,\pi)$ 有 $\widehat G_{J_t}(\boldsymbol\pi)\le(1+6\beta)^{-1}$，因为新增总行和为 $6\beta$、此模的键乘子为 $-6\beta$。因此 $4\operatorname{Var}(S_W)/N=\chi_{J_t}+\widehat G_{J_t}(\boldsymbol\pi)$，而 $-\kappa_4(S_W)/N\le D_{J_t}$ 由零场负四点逐项非负给出。
+
+沿 $\chi_\beta\gtrsim u_a$ 的全高斯温列，对上述每一组**事先固定**的 $r,\eta,T$，(11) 给出的普通白号观测量满足
+$$
+ \lim_{\beta\uparrow c} a^3\lim_{N\to\infty}
+    \frac1N\log
+    \frac{E_{\beta,0}\exp[\,2h S_W-{\cal B}_{s,\lambda}\,]}
+         {E_{\beta,0}\exp[-{\cal B}_{s,\lambda}]}
+                   =\frac{T^2}{2\eta}.                               \tag{13}
+$$
+确实 (6) 使 $g\to0$，固定 $r$ 后 $Q=O_r(g)\to0$。在 (4) 的证明中保持 $\eta$ 固定，$0\le y(s')-(1-s')\le C_\eta Q$ 对 $s'\le1-\eta$ 一致。合并 $\chi_{\beta-t/6}/\chi_\beta\to1$ 后即得 $\chi_{J_t}/\chi_\beta\to1/\eta$，$D_{J_t}\le D_\beta/\eta^4$。对正白磁源的 Lee–Yang 磁功上下盖，二次项的棋盘余量为 $O_T(1/\chi_\beta)$，四次误差至多 $C_{\eta,T}g$，完成 (13)。$r$ 可任取很小的固定数，也可在这个极限之后令 $r\downarrow0$。若 $J_a^\beta\to\infty$，(13) 中可用一次项 $\lambda B_s$ 代替精确凸性差，因为每站的误差为 $O(\lambda^2)$。
+
+由此，对任意一组固定 $r,\eta,T$，若原三维模型在保住暖磁量的一列上偏离 (13) 的明确值一个正常数，原临界场即有非高斯子列。比如 $\eta=1/2,T=1$ 预言每个相关体积的值是一，撤去所加的白号代价时相同读数在全高斯下趋于 $1/2$。当前需要估计的全是原白号下两个明确可积函数之比；尚未由白自旋的几何证明真实偏离。
