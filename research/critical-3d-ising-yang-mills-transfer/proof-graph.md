@@ -4,6 +4,8 @@
 
 在三维最近邻零场 Ising 的临界无限体积自由态下，固定一个非负、在单位立方上等于一的 $\varphi\in C_c^\infty(\mathbb R^3)$。令 $M_R(g)=\sum_xg(x/R)\sigma_x$，$\Psi_R(g)=M_R(g)/\sqrt{\operatorname{Var}M_R(\varphi)}$。目标是存在 $R_j\to\infty$，使 $\Psi_{R_j}$ 在 $\mathcal S'(\mathbb R^3)$ 中依分布收敛到一个非高斯随机场。当前选择的充分读数是沿同一列尺度有 $-\kappa_4(\Psi_{R_j}(\varphi))\ge c>0$。
 
+在同一个原两点倍频实验中可先区分维数。对轴向 $F_D(k^2)$ 用平方磁谱乘 $D$ 维径向体元抽波数。四维真实临界低波数上，$F_4(k^2/4)/(4F_4(k^2))$ 依概率趋一；三维所余分支有一列截止使相同比值的平方均值趋于 $1/2$。因而两点类已经供应四维没有的固定谱差。下游在真实无限根上测这份谱差所需要的稀薄穿壳，在有限四端上测同一删簇的磁损半径，两者相接的强度见下。[两维原谱的倍频恒等式 (1)–(3)](work/four-dimensional-magnetic-frequency.md)
+
 **当前把两点切核、四点删簇和一枚真正的临界无限磁簇接在一起。** 在剩余的 $rG(re_1)\to0$ 分支，按删原点双无源簇对两枚远磁端造成的两点损失取权。两端趋于无穷时，任意固定盒中的总整数图收敛到两份同根有源 IIC 的总图。此处无需四阶假设。若所有子列高斯，记这枚无限根在厚壳 $r\le |x|\le2r$ 的占站数为 $N_r$，则对任一 $\gamma>0$，$\mathbb E[(u_r/N_r)^\gamma]$ 的平方泡平均都趋于无穷。一份有源 IIC 加真空也相同。在正对数幂支，每个尺度甚至有正常数概率使 $N_r\le C d_{Cr}^{1/8}u_r$；一般振荡在一份正泡比例上可取任意固定幂 $\eta<1/8$。反向在真实有限端窗中，按方差损选出的簇在适当纪录上对于每个固定 $\theta<1$ 已有正常数概率伸到 $R^\theta$。这两种律在先定内盒、再退远端时有准确的交接；沿原磁窗宽固定比例仍缺估计。独立控制前者的壳内低尾，或将后者推到 $\epsilon R$，分别给出完整证明。[双 IIC 的局部识别](work/incipient-vacuum-magnetic-loss.md) · [无限根的定量占站](work/incipient-shell-clock.md) · [全部平方泡截止的逆矩](work/incipient-magnetic-occupation.md) · [有限磁窗的实际半径 (1)–(7)](work/incipient-root-scale-transfer.md)
 
 无序侧在两点和四点之间已有一段独立的热比较。若相邻两份临界有源 IIC 在固定盒接通的概率可逼近一，则相邻两近源在真实无序侧对一切允许的相反指数倾斜都具有趋零的分离率。将同温最低奇极点的原磁权 $P_\beta$ 代入长度热导，得到两温实际长度比的对数至多 $o(1)\int\chi_\beta P_\beta\,d\beta$。剩余三维边际符合这个近源条件，故在足够晚的全部温度上 $P_\beta=O(1/B_\beta)$ 的历程可排除。若旧尺度为 Yukawa 且另有白加 Coulomb 的外尺度，还能在同一无序温度和同一真实长根上读取两枚停止 Brownian 端团，及站数超过 $zU$ 的概率 $\asymp\tau/\sqrt z$；此幂尾按先固定 $\tau,z$ 的格极限成立。热路线仍欠对真正极点磁积分或实际远绕行的反向估计。[含全部指数倾斜的质量热导及温段 (1)–(8)](work/warm-length-endpoint-weight.md) · [同温远根及谱带退出距离](work/thermal-two-scale-spectrum.md)
