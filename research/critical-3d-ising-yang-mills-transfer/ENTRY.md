@@ -18,6 +18,8 @@
 
 两点函数已有一个覆盖所有慢变振幅的全尾判据。令 $W(r)=r^{3/2}G(0,\lfloor r\rfloor e_1)$。若实际 $W$ 在全部大半径与某个正慢变函数双侧可比，则 $d_R\to0$，各个场极限高斯。在 $W(r)\asymp(\log r)^\alpha \exp[b(\log r)^\gamma]$、$b>0$ 的支，所有 $0<\gamma<1$ 都有 $d_R\asymp J_R/B_R\asymp(\log R)^{\gamma-1}$。决定这项推广的是同一余图上的估计：从外到内每删一簇，短磁腿损失乘当前还活着的远磁腿，再按受荷站自己的距离合计。若 $W$ 在所有大幂窗 $[\sqrt R,R^2]$ 的最大最小比一致有界，还有 $d_R\asymp J_R/B_R\le C/\log R$ 及 $W(R)\gtrsim(\log R)^{89/390}(\log\log R)^{-178/39}$。对数幂 $0\le\alpha<89/390$ 因此已排除。近邻三维格是否会落在其余慢变边际，或在幂次 $3/2$ 时违反全部慢变包络，仍需独立估计。[一般慢变、同域磁腿乘积与实际四点 (1)–(9)](work/ordered-shell-magnetic-charge.md) · [幂窗可比时的精确量级](work/localized-magnetic-root-projection.md) · [近邻热约束与端值](work/magnetic-exit-scale-balance.md)
 
+在真实轴向下幂次恰为 $3/2$ 时，甚至只需检查某列 $R$ 附近的两点。若该列宽窗有 $d_R\ge\delta>0$，则每个固定 $K>1$ 都要求在 $R^{1+o(1)}$ 邻域内有至多 $m(\delta,K)$ 个连续二幂距离，其两点振幅比超过 $K$。所查邻域的宽度由原二点确定。这样可以将可能的四点异常定位到它自己的尺度附近。[局部振幅与同列四点 (10)–(11)](work/ordered-shell-magnetic-charge.md#可逐个检查的近宏观窗口)
+
 原三、四维磁谱可用同一对波数比较。以轴向二点 $F_D(k^2)$ 的平方乘 $k^{D-1}dk$ 抽低波数，记 $L=F_D(k^2/4)/(4F_D(k^2))$。真实四维临界态有 $L\to1$ 于泡概率；三维所余分支 $E L^2\to1/2$。三维还可将动量泡和实空间平方泡配到同一对原谱质量。记 $D_R$ 为实际两源奇图在相距 $n$ 两端的分叉数协方差乘 $c_x^2n^4$ 后的实泡平均，则 $E[-s^2 F(s)(1/F)''(s)/2]=D_R/64+o(1)$，其中 $s=k^2$。$EL-2/3$ 与这笔热量双侧可比至 $o(1)$。因此在多质量支，真实两端的热响应还须由同一原温段内的三频热积分支付。四维的倍频端点项只花有界质量。[两维数的同一倍频](work/four-dimensional-magnetic-frequency.md) · [两端分叉、三频温积分与实距配准 (1)–(9)](work/bubble-frequency-thermal-transport.md)
 
 ## 当前调配
