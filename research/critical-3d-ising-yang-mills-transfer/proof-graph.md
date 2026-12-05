@@ -4,6 +4,8 @@
 
 在三维最近邻零场 Ising 的临界无限体积自由态下，固定一个非负、在单位立方上等于一的 $\varphi\in C_c^\infty(\mathbb R^3)$。令 $M_R(g)=\sum_xg(x/R)\sigma_x$，$\Psi_R(g)=M_R(g)/\sqrt{\operatorname{Var}M_R(\varphi)}$。目标是存在 $R_j\to\infty$，使 $\Psi_{R_j}$ 在 $\mathcal S'(\mathbb R^3)$ 中依分布收敛到一个非高斯随机场。当前选择的充分读数是沿同一列尺度有 $-\kappa_4(\Psi_{R_j}(\varphi))\ge c>0$。
 
+**当前优先解决两个尺度问题。** 旧两点估计已把四点缺口可能趋零的情形压到 $G_c(r)=r^{-3/2+o(1)}$ 的平方边际。三维无序侧的双电流提供了第一种启动方式。在每个固定温度，两条普通源随跨越距离增长以趋一概率接通，四维的避让率仍有正下界。需要证明沿趋临界的温列，端窗仍有可比的两点权，且两源在固定倍窗宽内已有固定接通率。即使一侧看完整根再挑最有利的一批格面，在正对数幂分支也有式 (20) 的联合命中上界。单侧选层须给同一对源留下足够多的候选高度。另一条路在无序侧选择使截断易感率减半的实际匀场 $h_\chi$。在全高斯反设下，四个实际磁端已能分开到 $a^{1-\epsilon}$，远离整枚源根的场仍保住半数效应。现须独立上盖归一场强 $h_\chi\sqrt{a^3 u_a}$，其中 $a=\lceil\xi_\beta\rceil$。前者缺近临界的复返距离，后者缺同温的磁场强度。双门扭转则把同温的一岸热响应送回四个固定宏观窗。翻号配分比和协方差符号已有控制，沿匹配温列还须证明一岸各门中点的归一热响应之和达到 $c b$。[两源复返的物理长度](work/warm-pair-return-length.md) · [普通磁源自行选层的上盖 (20)](work/aperture-return-response.md) · [真实匀场和原临界窗](work/warm-magnetic-field-scale.md) · [撤去近场后的四端](work/warm-root-distant-field.md) · [双门的热响应](work/twisted-aperture-spectrum.md)
+
 ## 已闭合的严格分支
 
 令 $u_R=\chi_R$、$B_R=\sum_{x\in Q_R}G(x)^2$。在原临界无限自由态，对所定光滑窗的全部尺度已有
