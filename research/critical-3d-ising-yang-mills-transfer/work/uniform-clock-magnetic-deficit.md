@@ -62,3 +62,41 @@ $$
                                                                          \tag{8}
 $$
 因为左边为 $(-1)^j h^j\bar\chi^{(j)}(h)/\bar\chi(h)$，将 $h\partial_h$ 的导数逐阶代回即可。若实际端宽还满足 $h u_{\lfloor w/C_1\rfloor}\ge C_1\epsilon(h)^{-1}$，$C_1$ 足够大，则对任何固定 $j\ge0$，$E_h[(h|K|)^j;|y|\ge w]\le C_j\epsilon(h)$。在 $h/2$ 用 (1) 选择同阶的 $l$，$\mathbf1_{\{|y|\ge w\}}\le(1-e^{-1})^{-1}(1-e^{-|y|^2/w^2})$ 控制其远端权，再用 $v^j e^{-v}\le C_j e^{-v/2}$。所以固定阶站数和实际远端的位置可在同一次全格试验配准。
+
+## 同一全格真钟的全部格动量
+
+上盖还可同时检验所有格动量。令 $g(k)=\widehat G(k)$，在 $k=0$ 约定 $g^{-1}(0)=0$。则在本页的双侧固定对数幂包络下，对全部 $k\in[-\pi,\pi]^3$ 一致有
+$$
+ 0\le \frac{h}{h+g(k)^{-1}}-h\,\widehat K_h(k)
+                 \le C\epsilon(h),\qquad h\downarrow0 .               \tag{9}
+$$
+这次测试允许远端按格动量取有号权；$K_h$ 始终含真实整簇的全部站。以下用 $\lambda_*(k)=1/F(\widehat{\mathcal L}(k))$ 表同一磁谱参照的格精度。
+
+首先，对任何确定站钟强度表 $v$，平均余磁核 $\overline G(v)=E G_{D_v}$ 满足
+$$
+ -\partial_{v_z}\overline G(v)
+             =E[G_{D_v}(\cdot,z)G_{D_v}(z,\cdot)]\succeq0.           \tag{10}
+$$
+这是同一真实删域的一次簇跳平均，在有限图每一实方向都可检验。因此将外部钟从 $h$ 增至无穷所得的 $E T_D$，作为二次型仍被全格 $\overline G(h)=K_h$ 上盖，允许复测试分取实、虚两部。终端平方漂移的比较还给 $0\preceq K_h\preceq (G^{-1}+h)^{-1}$。对紧支测试可先令钟在有限集合上再增加到整格。参照侧可在 $G^{1/2}$ 坐标用 $I+hG^{1/2}\mathbf1_{Q_L}G^{1/2}$ 的递增二次型取极限。真核侧用源插入及有限端权作有界收敛。平移不变性给 (9) 的第一侧。$K_h$ 的行和有限，其谱连续；原 $g^{-1}$ 在零点连续延为零，故可逐动量表述。
+
+选 $s=h u_l\asymp X_l^{-1/4}$ 如 (7)。取前述实光滑非负窗 $\phi_l(x)=\phi(x/l)$，$f_k(x)=e^{ik\cdot x}\phi_l(x)$，$V_0=\|\phi_l\|_2^2$。由 (5)–(6)，$1-h\langle\phi_l,K_h\phi_l\rangle/V_0\le C\epsilon(h)$。对 $a(z)=\langle\phi_l,\tau_z\phi_l\rangle/V_0\le1$ 用 $K_h(z)\ge0$，于是
+$$
+ \left|h\widehat K_h(k)-h\langle f_k,K_h f_k\rangle/V_0\right|
+       \le h\sum_z K_h(z)(1-a(z))\le C\epsilon(h).
+$$
+对 $|k|\ge l^{-1/3}$，原红外界给 (9) 左侧不超过 $h\,g(k)\le Ch l^{2/3}=l^{-5/6+o(1)}$。下只估 $|k|<l^{-1/3}$。
+
+对全格原精度能量 $\mathcal E_G(v)=\langle v,G^{-1}v\rangle$，(4) 的有限边界 Schur 比较先给 $\langle v,G_D^{-1}v\rangle\le\mathcal E_G(v)$，只需 $v$ 支撑于 $D$。确实可在删去 $\partial D$ 以后对其余坐标再取 Schur 补，这只会降低 $D$ 上的协方差；右边即把 $v$ 零延拓的逆能。原低动量磁谱满足 $g^{-1}(\xi)=(1+O(l^{-c}))\lambda_*(\xi)$ 于 $|\xi|\le2l^{-1/3}$，由全角误差 $O(|\xi|^{-1})$ 和 $F(\widehat{\mathcal L}(\xi))=|\xi|^{-3/2+o(1)}$ 即可。在其它格动量两个精度均有界。$\phi_l$ 的 Fourier 平方质量在距中心 $l^{-1/3}$ 之外的份额小于任一固定的 $l$ 负幂。因而只对光滑 $f_k$ 可得
+$$
+    \mathcal E_G(f_k)/V_0
+         \le (1+O(l^{-c}))[\lambda_*(k)+C/u_l]+O(l^{-5}).
+$$
+所用的调制估计对任意非负格函数 $v$ 均有
+$\mathcal E_*(e^{ik\cdot x}v)\le\lambda_*(k)\|v\|_2^2+\mathcal E_*(v)$。从对称跳率 $j(z)$ 的 Dirichlet 形式展开，余项为带 $\cos(k\cdot z)$ 的 $\sum_z j(z)[\|v\|_2^2-\langle v,\tau_zv\rangle]$，故有此上盖。
+
+对粗糙的真实孔势 $b_P$，只用 $\mathcal E_G\le C\mathcal E_*$。由 (2) 及盒内行和，$E\|\phi_l b_P\|^2/V_0\le C d_l$，其中 $d_l=J_l/B_l$。乘积差分给 $E\mathcal E_*(\phi_l b_P)/V_0\le C d_l/u_l$：含 $\nabla b_P$ 的项由容量支付，另一项先在每站对 $\min(1,|z|^2/l^2)$ 的跳率求和，再乘 $\|b_P\|^2$。沿刚才的调制估计，$E\mathcal E_G(f_k b_P)/V_0\le C d_l[\lambda_*(k)+1/u_l]$。把 $f_k$ 与 $f_k b_P$ 的能量范数相加，得到
+$$
+ E\langle f_k(1-b_P),G_D^{-1}f_k(1-b_P)\rangle/V_0
+ \le (1+C\sqrt{d_l}+O(l^{-c}))\lambda_*(k)+C/u_l .
+$$
+在 (5) 的变分式选 $v=[h/(h+\lambda_*(k))] f_k(1-b_P)$。同未乘 $(1-b_P)$ 的试探相比，线性项及普通范数平方在 $V_0$ 单位至多差 $C\sqrt{d_l}$。能量项中 $\lambda_*(k)/h$ 已乘 $[h/(h+\lambda_*(k))]^2\le1$，其乘积一致有界。于是 $h E\langle f_k,S_D f_k\rangle/V_0$ 至少是 $h/(h+\lambda_*(k))-C[s^{-1}+\sqrt{d_l}+l^{-c}]$。对 $f_k$ 用 (6) 的实、虚部，付 $C s^3X_l$；(10) 给同一真核的下盖。最后，低频的 $\lambda_*$ 换回 $g^{-1}$ 只差 $O(l^{-c})$ 的归一磁量，且 $\sqrt{d_l}=o(\epsilon(h))$。这证 (9)。[原磁谱与从属格核的全角比较](../../critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)
