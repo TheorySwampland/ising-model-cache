@@ -100,3 +100,32 @@ $$
  \le (1+C\sqrt{d_l}+O(l^{-c}))\lambda_*(k)+C/u_l .
 $$
 在 (5) 的变分式选 $v=[h/(h+\lambda_*(k))] f_k(1-b_P)$。同未乘 $(1-b_P)$ 的试探相比，线性项及普通范数平方在 $V_0$ 单位至多差 $C\sqrt{d_l}$。能量项中 $\lambda_*(k)/h$ 已乘 $[h/(h+\lambda_*(k))]^2\le1$，其乘积一致有界。于是 $h E\langle f_k,S_D f_k\rangle/V_0$ 至少是 $h/(h+\lambda_*(k))-C[s^{-1}+\sqrt{d_l}+l^{-c}]$。对 $f_k$ 用 (6) 的实、虚部，付 $C s^3X_l$；(10) 给同一真核的下盖。最后，低频的 $\lambda_*$ 换回 $g^{-1}$ 只差 $O(l^{-c})$ 的归一磁量，且 $\sqrt{d_l}=o(\epsilon(h))$。这证 (9)。[原磁谱与从属格核的全角比较](../../critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)
+
+## 从同一匀钟迁移到任意站址表
+
+在有限零场铁磁图，置 $A_v=E G_{D_v}$、$V=\operatorname{diag}v$，定义真实平均磁核的逆与匹配预解的逆之差 $Q_v=A_v^{-1}-G^{-1}-V$。这两个逆使用同一宿主。由 (10) 精确得到
+$$
+ \partial_{v_z}Q_v
+ =A_v^{-1} E[(G_{D_v}-A_v)e_z e_z^{\mathsf T}(G_{D_v}-A_v)] A_v^{-1}
+ \succeq0,\qquad
+      0\preceq Q_v\preceq Q_{h{\bf1}}\quad(0\le v_z\le h).           \tag{11}
+$$
+这里 $A_v$ 在有限剂量严格正定，$Q_0=0$。这使两份不均匀钟表都能由同一齐次原格的**逆磁响应**定价。每个地址的额外逆响应就是该站随机磁行的协方差经真实均核校准后的值。给任意确定 $f$ 及 $S_v=(G^{-1}+V)^{-1}$，还有 $0\preceq S_v-A_v\preceq S_v Q_{h{\bf1}} S_v$，由预解恒等式或变分式即得。
+
+在无限齐次三维原格及本页两点包络下，对任意固定 $0<\theta\le1$，任意确定表 $\theta h\le v_z\le h$，有全空间一致估计
+$$
+    h\|S_v-A_v\|_{2\to2}\le C\theta^{-2}\epsilon(h).
+                                                                         \tag{12}
+$$
+格址可以各自决定剂量。为证，记 $a(k)=g(k)^{-1}$、$q_h(k)=\widehat K_h(k)^{-1}-a(k)-h$。由 (11)，$q_h(k)$ 非负且随 $h$ 非减。若 $t=\max\{h,a(k)\}$ 小于充分小的固定数，(9) 在 $t$ 给 $t\widehat K_t(k)\ge1/4$，故 $q_h(k)\le q_t(k)\le C t\epsilon(t)$。其余 $k$ 有 $q_h(k)\le C$。后一上盖来自每张余图的 $G_D\succeq c\mathbf1_D$（对两个棋盘色轮流作条件方差），且原点在无源双流中孤立并无钟的概率有统一正常数下盖。孤立事件的概率可固定删除该站的至多六根键，以两份真空配分比的有限能下盖支付。分 $a(k)\le\sqrt h$ 与 $a(k)>\sqrt h$ 两区，有
+$$
+         h\sup_k\frac{q_h(k)}{(h+a(k))^2}\le C\epsilon(h).
+$$
+其中前区 $\epsilon(t)\le C\epsilon(h)$，后区额外有 $h/(h+a(k))\le\sqrt h$。最后 $\|(G^{-1}+h)S_v\|\le1+\|(h-V)S_v\|\le\theta^{-1}$，回 (11) 的变分上盖即得 (12)。固定 $h,\theta$ 传至无限格时，$A_v$ 的逐项上盖 $e^{-\theta h |x-y|_1}$ 来自真根的最近邻连通，孤站下盖在自由宿主上一致。因而实磁核和其逆均可强收敛；(11) 的两钟比较也可先把两端共有的 $G^{-1}$ 从两边消去。对 $A_v\preceq S_v$ 先只在有限站施钟，用初始全格磁核的终端漂移，再依 (10) 及递增的确定杀率形式耗尽。[真实站钟的终端正误差](critical-short-magnetic-root.md#当两头和中段都计时原两点的参照差几何级)
+
+另对任意 $k$ 令 $Z_h(k)=\sum_y e^{ik\cdot y}G_{D_h}(0,y)$。由 (10) 对所有地址求和、平移不变性及 (7) 的二矩可积性，$E|Z_h(k)|^2=-\partial_h\widehat K_h(k)$。在 (7) 的解析估计中，把标量 $D$ 换成 $D_k(z)=he^z/(a(k)+he^z)-he^z\widehat K_{he^z}(k)$。其复数带上界仍与 $k$ 无关，实段由 (9) 支付。于是
+$$
+ \sup_k E\left|h Z_h(k)-\frac{h}{h+a(k)}\right|^2
+                   \le C\epsilon(h)\log(e/\epsilon(h)).              \tag{13}
+$$
+左侧内的均方差等于 $D_k'(0)+(2h/(h+a(k))-1)D_k(0)$。由 Plancherel，这也是任意确定源的平均全格平方误差算子界。尤其在常数剂量处，沿任意有界实站权 $b$ 只改变钟量，实际导数 $-E[G_{D_h}\operatorname{diag}(b)G_{D_h}]$ 和匹配预解导数之差的算子范数，乘 $h^2$ 后至多为 $C\|b\|_\infty\epsilon(h)\log(e/\epsilon(h))$。写 $G_{D_h}=S_h+(G_{D_h}-S_h)$，两个一次项用 (9)，二次项用 (13)。温度和原电流图不随该站钟扰动改变。
