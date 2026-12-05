@@ -15,6 +15,8 @@
 
 旧仓的完整共形极限题面和第 89 题的非零场结论给出了不同范围的材料。本单元终点由[场命题](../proof-graph.md)规定。两点充分条件、在变形测度下得到的四点和有限体积信号，各自带着原有前提进入图。
 
+三维轴向两点的严格边界仍可直接对照原定理。Duminil-Copin–Panis 的定理 1.3 只用原格；代入 $q(r)\asymp r^{-3/2}(\log r)^\alpha$，式 (1.13) 容许 $\alpha>0$，定理 1.5 在指数存在时给 $\eta\le1/2$。Reehorst 的认证排除则从幺正共形理论及 $\Delta_\sigma\in[0.505,0.5405]$ 等谱条件启动，定理 2(iii) 另需把该理论认同为原格临界极限。这里需要排除的两点端点对应 $\Delta_\sigma=3/4$。两项结果都按原文的输入范围使用。[Duminil-Copin–Panis，定理 1.3–1.5](https://arxiv.org/html/2404.05700v2#S1.SS1) · [Reehorst，定理 2](https://arxiv.org/html/2610.20701v1#S8)
+
 ## Yang–Mills
 
 * 各子命题的结论、证明分工和迁移理由见[选用的 Yang–Mills 子命题](yang-mills.md)。YM 匹配类以 11 月稿 §54 的分离三点探针、§60.1 的物理定标和定理 71.1(2) 的原模型匹配为据。[11 月手稿 §54](../../../../../TopicRef/gauge-theory--manuscript--openai--20261115/continuum-yang-mills-theory.pdf#page=448)
