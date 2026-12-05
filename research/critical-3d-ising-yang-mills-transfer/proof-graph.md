@@ -4,6 +4,8 @@
 
 在三维最近邻零场 Ising 的临界无限体积自由态下，固定一个非负、在单位立方上等于一的 $\varphi\in C_c^\infty(\mathbb R^3)$。令 $M_R(g)=\sum_xg(x/R)\sigma_x$，$\Psi_R(g)=M_R(g)/\sqrt{\operatorname{Var}M_R(\varphi)}$。目标是存在 $R_j\to\infty$，使 $\Psi_{R_j}$ 在 $\mathcal S'(\mathbb R^3)$ 中依分布收敛到一个非高斯随机场。当前选择的充分读数是沿同一列尺度有 $-\kappa_4(\Psi_{R_j}(\varphi))\ge c>0$。
 
+两点类现在也能在容许振荡的整个边际上作判别。若 $W(r)=r^{3/2}q(r)$ 在所有 $[\sqrt R,R^2]$ 上的最大最小比有共同上盖，则 $d_R\asymp J_R/B_R\le C/\log R$。即使 $B_R$ 主要来自旧的振幅峰，按真实远端的壳势把相邻幂段相加，仍可把整个 $B_R$ 交给原窗的删根投影。此类中每个方差归一极限都高斯；宏观调配须独立排除这类齐次两点，或证明真实临界点进入另一个已闭合的分支。[从每段真壳回收整个实际平方泡 (10)–(12)](work/localized-magnetic-root-projection.md#两点振幅在相邻幂尺度可比时容许振荡)
+
 从有限两端原路直接做一次内外尺度交接，也能排除 $0\le\alpha<3/16$，这一途径不需要多块去耦。距 $0$ 为 $l$ 的真厚壳，近端在余图的平方耗散只需普通真空一臂 $O(h_l)$，远端按钟的实际时长只需 $O(l^3G(0,y)^2/n)$。这给每个 $|y|\ge5l$ 的过薄概率 $CJ_l x^{-1/2}e^{-c x^{-2/3}}$，数量门槛是 $x u_l/J_l^2$。再在内带势高、外带势低的同一普通大根上，把正平衡荷送给邻站，所得 $d_R^\square$ 的对数上幂为 $-\min(1,2-4\alpha)$，足以和纪录下盖相交。[真单格端壳低尾、有限磁腿与整根换荷 (1)–(9)](work/anchored-magnetic-shell-charge.md)
 
 **在全部固定对数幂包络上，原四点的反泡下盖就是准确量级。** 若三维原格在所有充分大半径有 $q(r)\asymp r^{-3/2}(\log r)^\alpha$，任一固定 $\alpha\ge0$，则每个大半径的 $c_\varphi J_R/B_R\le d_R(\varphi)\le C_\varphi J_R/B_R$，亦即 $d_R(\varphi)\asymp1/\log R$。原源的壳势在同一外钟条件下有小下尾，且可在每个确定格端使用。将整簇线性投影分入空间环，保住磁窗内的另一枚真访问，以四标环只补收低势站，便免去了原来在体量带和 Hölder 中损失的迭代对数。由此这整个两点类若实际发生，四点升至正常数的任务在类内不可能完成。独立的真实临界首出与热源估计已排除 $0\le\alpha<3/16$；剩余全尾包络、比所有固定对数幂增长更快的历程，以及缺少全尾包络的尺度振荡仍须由三维原模型决定。[多壳有限磁端与普通大根 (1)–(9)](work/magnetic-shell-potential-tail.md) · [真实占站和局部投影的同阶四点 (1)–(9)](work/localized-magnetic-root-projection.md) · [原临界纪录下盖 (1)](work/reflected-source-escape-rate.md)
