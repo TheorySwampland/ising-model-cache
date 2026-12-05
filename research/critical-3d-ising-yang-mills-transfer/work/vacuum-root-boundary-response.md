@@ -116,3 +116,27 @@ $$
                          \prod_{e\in\eta}\coth J_e ,
 $$
 $k$ 计全站集上的分量数，孤站也计。确实固定编号总单位后，两色均为偶源的分色数是总图圈空间的大小；再按正奇、正偶单位求和即得。在立方格保留相邻两站间三条内部不交的实路：直接键及其左右两枚方格绕路。令 $\omega_{12}$、$\omega_{13}$ 各由相应两条组成，其余键可条件均闭。记第 $i$ 路的 $\coth J_e$ 之积为 $w_i>1$。在并集乘交集与两个原配置相乘的格条件中，分量及单键因子完全相消；余下的差是 $w_2w_3(1-w_1^2)<0$。这是最近邻原图真正有限条件权违反格条件的构形。因此只有双无源的同比环穿越率小，尚不足以将其代入 (2) 的算法比较。
+
+## 对普通根先平均查键费，再恢复孔内的磁端
+
+上面的发散下端可以再提高。仍用完全相同的 $\nu_x$、$\epsilon_R$ 和 $Q_R$。若全高斯，对每个固定 $0<\gamma<1/3$ 有
+$$
+ \sup_{x\in Q_R}\nu_x(\operatorname{rad}_x C_x\le \epsilon_R^{-\gamma})
+                  \ \le\ \epsilon_R^{\,1/3-\gamma-o(1)}.              \tag{10}
+$$
+在 (4) 的振幅纪录，相应地可取任一 $\alpha<1/12$，排除 $\operatorname{rad}\le(J_R/d_{CR})^\alpha$ 的亏损权。只需改变同一棵普通 FK 决策树的记账。
+
+写 $B_s=\sum_{z\in Q_s}G(0,z)^2$、$T_s=\sum_{v,w\in Q_s}G(0,v)G(v,w)G(w,0)$。对 $3s+4\le t\le R/2$ 有逐锚上盖
+$$
+ \nu_x(\operatorname{rad}_x C_x\le s)
+ \le C\left[\frac{u_{2t}}{u_R}+
+          \epsilon_R\, B_s u_{3t}+
+          b_+(\lfloor t/4\rfloor)\,T_s\right].                       \tag{11}
+$$
+先将原正窗 $f$ 的两磁端都限于 $(x+Q_t)^c$，称此源为 $f_o$。把截去的磁端 $f_i=f-f_o$ 恢复时，逐簇差额非负。在所有根上求和恰为 $F_x(f)^2-F_x(f_o)^2\le2 F_x(f)u_{2t}$，这是单根删域二点的准确一访；限制为小根只会减小这笔费用。因此只付 (11) 首项，免去逐个孔上两枚磁端同时落在探查区的费用。
+
+令 $k=(2C_0 b_+(\lfloor t/4\rfloor))^{-1}$，$C_0$ 为 (2) 的一臂常数。给定实际小根 $A=C_x\subset x+Q_s$，若 $|A|\le k$，(2) 中 $p_B\ge1/2$。对 $f_o$ 作同一个独立探查，两外端都不在探查区，完全没有两端同时在 $U$ 的项。对这份 $A$ 的费用因而至多 $C\epsilon_R |A|u_{3t}$；删去的测试端不增加原热导，因每个近邻键的逐端响应非负。现在才按普通双无源根求和，$E[|A|;\, A\subset x+Q_s]\le\sum_{z\in x+Q_s}G(x,z)^2=B_s$。对 $|A|>k$ 的剩余报告用原来的 $Q_A/F_x^2\le C|A|$，三访给 $E|C_x\cap(x+Q_s)|^2\le 2T_s$，故只花 $C b_+(t/4)T_s$。这证明 (11)。
+
+在平方边际 $B_s=s^{o(1)}$、$T_s\le s^{3/2+o(1)}$、$u_t=t^{3/2+o(1)}$。取 $s=\lfloor\epsilon_R^{-\gamma}\rfloor$，$t=\lceil\epsilon_R^{-4/9}s^{2/3}\rceil$。由 $\epsilon_R\ge c/u_R$、$\gamma<1/3$，有 $t=o(R)$ 且 $t/s\to\infty$。代 $b_+(t/4)\le t^{-3/4+o(1)}$ 入 (11)，三个费用至多为 (10) 的量级。即使矩和及一臂的余量随尺度振荡，这里用的也只是沿发散的 $s,t$ 的次幂包络。
+
+若同一列普通自由 FK 在 $Q_s$ 到 $\partial Q_t$ 间的未穿率本来就至少为固定的 $\delta>0$，则每个 $A\subset x+Q_s$ 的 $p_B\ge\delta$，(11) 最后一项可整个撤去。于是当 $t\asymp s$ 且存在这一实测的未穿份额，有 $\nu_x(\operatorname{rad}\le s)\le C_\delta[u_{2t}/u_R+\epsilon_R B_su_{3t}]$。在相应的 $s=\lfloor\epsilon_R^{-\gamma}\rfloor$，任何固定 $\gamma<2/3$ 都已足够使其趋零。这个条件用普通未加场 FK 的环带，不假设三维临界有统一的固定宽高比穿越上盖。
