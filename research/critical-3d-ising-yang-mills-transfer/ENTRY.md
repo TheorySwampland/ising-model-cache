@@ -6,7 +6,7 @@
 
 ## 接手与压缩恢复
 
-主会话和各层子 agent 每次压缩后，重新打开并完整阅读本入口；较长时按连续行段读，回执有截断就补读该段。随后 Lacia 回到[当前证明图](proof-graph.md)，从原格的启动条件一路看到非高斯子列，决定哪一处差额可以用别处的余量补上。子 agent 回到获派节点及其上下游，交回推导及其对整条链的影响。这项约定随交接传至第二层。[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)按方法上的实际需要回看，例如重新选择某个 Yang–Mills 子命题的启动机制，或判断应当调整整张粗图时。
+主会话和各层子 agent 每次压缩后，重新打开并完整阅读本入口；较长时按连续行段读，回执有截断就补读该段。随后 Lacia 回到[当前证明图](proof-graph.md)，从原格的启动条件一路看到非高斯子列，决定哪一处差额可以用别处的余量补上。子 agent 回到获派节点及其上下游，交回推导及其对整条链的影响。这项约定随交接传至第二层。[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/archive/proof-universality-class.v2.zh.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh.md)按方法上的实际需要回看，例如重新选择某个 Yang–Mills 子命题的启动机制，或判断应当调整整张粗图时。
 
 截至主会话按本指令恢复的第 28 次，28 次均重开本入口，27 次当场读全。第 16 次漏了当时第 55 行后半和第 56 行，已按原版本补读。已查的 108 次子会话压缩中，第一层至少一次、第二层至少五次曾部分漏读，均已在对应会话补读。最后两份补读的入口版本为 `2cf534f` 和 `64ca8e8`。第 28 次主会话恢复时入口有 328 行，十一个连续行段完整显示。
 
@@ -319,7 +319,7 @@ $\Pr\{\max_{r/Q_r\le t\le r}t u_t H(t)\le K\}$ 趋零。一列泡中保住固定
 
 ## 研究分工
 
-**主会话由 Lacia 负责。** Lacia 持有各类的完整粗图，依据余量、差额和共享依赖调整各类的论证与投入。派发时给子 agent 本入口、节点前提和下游所需强度。收回结果后由 Lacia 决定改动哪些节点、在哪些类间转移估计，并在总图记下理由。新增一类时写明其独立的启动方式和通向终点的推论。若有证据表明 Owner 指定的整个类无法闭合，向 Owner 报告整体理由。[图的调整与记录](../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh-Hans.md)
+**主会话由 Lacia 负责。** Lacia 持有各类的完整粗图，依据余量、差额和共享依赖调整各类的论证与投入。派发时给子 agent 本入口、节点前提和下游所需强度。收回结果后由 Lacia 决定改动哪些节点、在哪些类间转移估计，并在总图记下理由。新增一类时写明其独立的启动方式和通向终点的推论。若有证据表明 Owner 指定的整个类无法闭合，向 Owner 报告整体理由。[图的调整与记录](../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md)
 
 **子 agent 负责具体实现。** 子 agent 自主选择完成获派节点或子图的办法，交回推导、估计或反例，说明成立的条件和相对于下游要求的余量或差额。若发现需要改动别的节点，随结果指出受影响的依赖和理由，由 Lacia 统筹决定。值得保留的长推导另存，由主图中的相应节点链接。
 
