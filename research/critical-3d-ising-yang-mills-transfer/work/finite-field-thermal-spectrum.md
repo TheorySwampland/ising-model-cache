@@ -73,3 +73,40 @@ $$
 依 (5)，沿整段对 $1-\int\widehat P_1(1-\widehat K_s)d\nu_\sigma$ 积分的值正是两端逆场与 $1-\eta$ 给出的非负余量。又对 $a_1=1-\widehat P_1\in[0,2]$、$b_1=\widehat K_s\in[0,1]$ 有 $1-\widehat P_1(1-\widehat K_s)=a_1(1-b_1)+b_1\ge(a_1+b_1)/3$。这给 (7)。
 
 在全高斯且暖磁量保重的列，$s=\lfloor r a\rfloor$、$r>0$ 固定时右边趋零。故在几乎全部剂量份额上，这份真实正场磁响应的谱既要避开每个离原点的固定格动量区，又要避开 $|k|\le c/s$。若能在一组固定正份额的剂量中证明这两个波段合计保有固定质量，就得到原临界非高斯子列。式 (7) 只使用真实等磁化处的正谱和原两点单位，仍须从三维磁源或单格层预测得到独立的波段供应。
+
+## 有限场和零剂量共用一枚普通双无源分量
+
+在有限连通零场宿主 $H$ 固定 $Y=\sum_y f_y\sigma_y$、$f\ge0$。写 $V=G_H(Y,Y)$、$F_x=G_H(x,Y)>0$，$g_{xy}=G_H(x,y)$。从普通零场双无源电流取 $x$ 的完整分量 $C_x$。对确定的 $C$，令 $\Phi_C(t)=\log\langle e^{tY}\rangle_H-\log\langle e^{tY}\rangle_{H-C}$、$Q_C=V-G_{H-C}(Y,Y)$；在删域内省去被删站上的场。以下两份律都只给同一普通分量重新取权：
+$$
+ \nu_{x,t}(dC)=\frac{1-e^{-2\Phi_C(t)}}{m_t(x)^2}\,P_{00}(C_x\in dC),
+ \qquad
+ \nu_{x,0^+}(dC)=\frac{Q_C}{F_x^2}\,P_{00}(C_x\in dC).             \tag{8}
+$$
+这里 $m_t(x)$ 是在真实场 $tf$ 的磁化。对有场图中的两份无源电流，先收齐鬼点的完整分量，令 $B$ 为其中的物理站。在 $H-B$ 的零场磁腿上作零延拓，得到两个精确式
+$$
+  \Gamma_t(x,y)=E_{00,t}G_{H-B}(x,y),\qquad
+  m_t(x)^2\,\nu_{x,t}(y\in C)=g_{xy}^2-E_{00,t}G_{H-B}(x,y)^2 .
+                                                                         \tag{9}
+$$
+第一式由 $xy+\varnothing$ 的联合源权中只留两端避鬼得到。给鬼分量时其内部两色均无源，余域一色插入 $xy$。第二式在普通零场双真空中以 $g_{xy}^2$ 计 $x,y$ 同簇。若该簇避免鬼点，先按 $x$ 的普通簇揭出，其未归一权乘 $e^{-2\Phi_C(t)}$；先揭鬼分量，则余图双真空同簇率是 $G_{H-B}(x,y)^2$。两种揭示给同一个概率。取 $y=x$ 得 (8) 第一份律归一，除 $t^2$ 后令 $t\downarrow0$ 得第二份律归一。由 $g\le g+G_{H-B}\le2g$ 有
+$$
+ \frac{g_{xy}[g_{xy}-\Gamma_t(x,y)]}{m_t(x)^2}
+ \ \le\ \nu_{x,t}(y\in C)
+ \ \le\ \frac{2g_{xy}[g_{xy}-\Gamma_t(x,y)]}{m_t(x)^2}.             \tag{10}
+$$
+因此 (3) 的实场核在同一枚普通簇上有逐点的几何读数。
+
+[删根磁功上盖 (2a)](field-current-sampling.md)给 $2\Phi_C(t)\le t^2Q_C$。记 $r_x(t)=m_t(x)/(tF_x)$、$k(v)=(1-e^{-v})/v$、$k(0)=1$。逐簇有 $r_x(t)^2\,d\nu_{x,t}\le k(t^2Q_C)\,d\nu_{x,0^+}$。特别
+$$
+ \|\nu_{x,t}-\nu_{x,0^+}\|_{\rm TV}\le1-r_x(t)^2,\qquad
+ 1-r_x(t)^2\ge E_{\nu_{x,0^+}}[1-k(t^2Q_C)] .                     \tag{11}
+$$
+后一项至少为一个普适正常数乘 $E_{\nu_{x,0^+}}\min(1,t^2Q_C)$。场强很小时，(10) 恢复[同一微观根在全部近胞的占站 (7a)–(7b)](magnetic-contact-width-flow.md)。在真实均匀场使易感率首次降至 $(1-\delta)\chi$ 时，GHS 给 $r_x\ge1-\delta$，故 (11) 可以一直用于这一实际剂量。无序无限态可先固定有限场窗，再扩窗；普通簇几乎必然有限，$Q_C\le |C|\chi^2$，其均值收敛由两点删域公式或其非负求和给出。
+
+例如取无序匀场和 $a=\lceil\xi_{\rm ax}\rceil$。在上述场 $h_\delta$，(10) 给
+$$
+ \frac{\delta\chi}{m(h_\delta)^2}\le
+ E_{\nu_{0,h_\delta}}\sum_{z\in C}\frac1{G_\beta(0,z)}
+ \le\frac{2\delta\chi}{m(h_\delta)^2}.                              \tag{12}
+$$
+若只在零场测得 $\nu_{0,0^+}$ 以概率至少 $p>0$ 有该逆磁腿和 $\ge c a^3u_a/\chi$，取固定 $0<\delta<p/4$。由 (11)，在 $\nu_{0,h_\delta}$ 该事件概率仍至少 $p/2$。式 (12) 及 $m(h_\delta)\ge(1-\delta)h_\delta\chi$ 给 $h_\delta^2a^3u_a\le C_{p,c}$，从而[暖实场原窗判据 (3)](warm-magnetic-field-scale.md)给非高斯子列。特别，若零场这枚亏损加权根以固定概率在 $|z|_\infty\ge\epsilon a$ 占 $c u_a$ 个站，也已足够，因为该区 $G_\beta(0,z)\le C_\epsilon\chi/a^3$。给定 $\chi\asymp u_a$ 时可用 $c\chi$ 个站。这些是用零场删域方差与原格几何独立上盖真场强的途径。
