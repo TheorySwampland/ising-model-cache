@@ -6,7 +6,7 @@
 
 ## 接手与压缩恢复
 
-主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。三篇各自完整显示；入口较长时按连续行段分别显示。如果回执有截断或省略，重读受影响的整个行段，再从下一行接续。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
+主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。三篇各自完整显示；入口较长时按连续行段分别显示。如果回执有截断或省略，重读受影响的整个行段，再从下一行接续。工具缓存中的全文还要按顺序显示到会话上下文；命令成功、首尾摘录及文件行数都不能确认中段已读。第一层转派时把这条恢复要求一并传给第二层。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
 
 ## 已知的分界
 
