@@ -6,7 +6,7 @@
 
 ## 接手与压缩恢复
 
-主会话和子 agent **每次上下文压缩后**，先重新打开并完整阅读本入口、[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)。三篇各自完整显示；入口较长时按连续行段分别显示。如果回执有截断或省略，重读受影响的整个行段，再从下一行接续。工具缓存中的全文还要按顺序显示到会话上下文；命令成功、首尾摘录及文件行数都不能确认中段已读。第一层转派时把这条恢复要求一并传给第二层。然后主会话回到[当前证明图](proof-graph.md)，查看各类的启动条件、最新调整和共同差额。子 agent 回到获派的节点及其上下游。交接摘要保留本入口的路径和这条指令。
+主会话和各层子 agent 每次压缩后，重新打开并完整阅读本入口；较长时按连续行段读，回执有截断就补读该段。随后 Lacia 回到[当前证明图](proof-graph.md)，从原格的启动条件一路看到非高斯子列，决定哪一处差额可以用别处的余量补上。子 agent 回到获派节点及其上下游，交回推导及其对整条链的影响。这项约定随交接传至第二层。[《证明普适类》V2](../../../../research-discussion/topic/ai-research-method/proof-universality-class.v2.zh-Hans.md)和[《三维临界 Ising 的非高斯子列》案例](../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh-Hans.md)按方法上的实际需要回看，例如重新选择某个 Yang–Mills 子命题的启动机制，或判断应当调整整张粗图时。
 
 截至主会话按本指令恢复的第 27 次，27 次均重开本入口，26 次当场读全。第 16 次漏了当时第 55 行后半和第 56 行，已按原版本补读。已查的 108 次子会话压缩中，第一层至少一次、第二层至少五次曾部分漏读，均已在对应会话补读。最后两份补读的入口版本为 `2cf534f` 和 `64ca8e8`。第 27 次主会话恢复时入口有 300 行，十个连续行段及两篇设计文档均完整显示。
 
