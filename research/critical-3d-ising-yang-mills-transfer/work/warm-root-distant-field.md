@@ -56,3 +56,28 @@ $$
  C h_\chi^2 E|K|\, r^3 B \ \le\ C r^3 B^4/\chi^2=o(1).              \tag{6}
 $$
 确实每个固定位移的两腿内积至多为 $B$，共有 $O(r^3)$ 个位移。上列两种 $r$ 均可用。去掉这批正项引起 $1-e^{-2\Phi_K}$ 的期望改动至多为其两倍，故 (1) 仍是实际的半数。这个四端读数已经在每个真实暖温度的普通根及其真实删域之间建立。将它送至固定宏观窗的临界四点还要支付场剂量和各端所在尺度；独立估到 $h_\chi\sqrt{a^3u_a}=O(1)$ 的一列即可闭合。
+
+## 在绝大多数原磁根上保住发散的远端磁功
+
+还可要求余磁易感率精确为 $\theta\chi$。令 $h_\theta$ 为到达该值的最小正场。取 $r=a^{1-\epsilon}$ 时，可选 $\theta=a^{-\iota}$，其中 $0<\iota<3\epsilon/8$；以下长度均取整。这时取 $L=C a\log(2+B+\theta^{-1})$。在 $r<|Y|_\infty\le L$ 的报告上，令 $P_K^{\rm sep}$ 为 (1) 的实际远域磁功只留 $|z-w|_\infty>r$ 的正项，剂量改为 $h_\theta$；其余报告置零。则
+$$
+ E e^{-2P_K^{\rm sep}}=(1+o(1))\theta,\qquad
+ \Pr\!\left(P_K^{\rm sep}\le t\log(1/\theta)\right)
+             \le(1+o(1))\theta^{\,1-2t}\quad(0<t<1/2).               \tag{7}
+$$
+对数磁功的增长现在发生在概率趋于一的**普通零场两源根**上；四个磁端依然两两分开。此式容许测试原根的一项低尾。例如只要在所选 $\epsilon,\iota,t$ 下，某温列上该低尾至少为 $a^{-o(1)}$，即可排除全高斯。
+
+在 $0<h\le h_\theta$，GHS 给 $m_\beta(h)/h\ge\chi_{\beta,h}\ge\theta\chi$。于是 $\tanh(h)B/m_\beta(h)\le B/(\theta\chi)=o(1)$。Aizenman–Fernández 的实微分不等式在整段给 $-\partial_h\chi_{\beta,h}\ge c_2 h\chi_{\beta,h}^4/B^3$，在端点前积分 $\partial_h(\chi_{\beta,h}^{-3})$ 得
+$$
+                        h_\theta^2\chi^3\le C B^3\theta^{-3}.         \tag{8}
+$$
+其余所需小场条件亦一致，因为 $h_\theta\le1/(\theta\chi)\to0$。这里不要求把两个固定分位的场强用常数倍相互比较。[实微分不等式的适用条件及同一积分](../../critical-3d-ising-lorentzian/work/ghost-crossover-scale.md#实场响应的两侧)
+
+将 (8) 代 (4)–(6)。撤去根邻域的平均费用至多 $a^{3\iota-3\epsilon/2+o(1)}=o(\theta)$；两场端过近的费用至多 $a^{3\iota-3\epsilon+o(1)}=o(\theta)$。外尾由 $CB^3\theta^{-3}e^{-c_1 L/a}$ 支付，$C$ 可预先取大。$|Y|_\infty\le r$ 的概率至多 $a^{-3\epsilon/2+o(1)}$，普通远尾也小于 $o(\theta)$。因此把 (2) 的真值 $\theta$ 改为所留指数期望时，总误差是相对小量。Markov 不等式给 (7) 第二项。
+
+在正对数幂支，对任一固定 $k>0$ 亦可改取 $\theta=(\log a)^{-k}$、$r=a/(\log a)^{10(1+\alpha+k)}$，$L=O(a\log\log a)$。由 (5) 的显式 $k_0$ 和 $\chi\gtrsim a^{3/2}(\log a)^{-\alpha/2}$，近域平均费用至多常数乘
+$$
+ \theta^{-3}\left[(r/a)^3(\log a)^{7\alpha+3}
+           +(r/a)^{3/2}(\log a)^{(19\alpha+11)/2}\right]=o(\theta).
+$$
+(6) 至多 $C\theta^{-3}(r/a)^3(\log a)^{9\alpha+4}$；近端和外尾也同前小于 $\theta$，所以 (7) 保持。这一取法迫出的是近宏观实端上的 $\log\log a$ 级磁功。它给共同选取远端或控制删一枚原根的费用留下空间；其归一化所用的实际场仍是 $h_\theta$。
