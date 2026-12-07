@@ -10,6 +10,8 @@
 
 Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](input/problem.md)。本单元基于 `ising-model` 仓库既有 unit 的成果继续推进，以[方向 9：格点应力张量、局域 Ward 恒等式与共形提升](input/direction.md)为主攻方向；输入的来源与读取方式见 [input/README.md](input/README.md)。
 
+先读新增的 [既有结论与原稿索引](input/foundation.md)，将已经取得的子列存在性、矩收敛、对称性及尺度流按适用范围接入当前路线；本单元研究目标保持如下。
+
 ### 研究目标
 
 证明完整联合命题（见 [input/problem.md](input/problem.md)），或给出针对其确切模型与量词的严格否定。

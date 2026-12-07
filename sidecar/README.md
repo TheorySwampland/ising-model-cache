@@ -1,5 +1,7 @@
 # 三维临界 Ising 研究方向入口
 
+2026-12-07 新增：[子列唯一性的三个研究单元](subsequence-uniqueness.md)。同步为三个 stress 单元与旧 session 6、8、9 补齐已知结果的本机原稿及固定版本链接。
+
 2026-12-07 新增：[局部应力与平移 Ward 的三个研究单元](stress-tensor.md)，分别采用原生算符重整化、携带几何源的受控近似重整化和区域通量重建。下文保留原十方向的历史总览。
 
 日期：2026-10-28（America/Los_Angeles）。本总览组织 `research/` 下十个并行研究单元的主攻方向，供后续 session 选择目标、接续成果和识别分工。本次方向编排的分析基线为任务开始时远端 `main` 的固定提交 `ACACIA0047/ising-model-cache@3c59dbc06cc14e7fffb018f342856b5fd86c85f2`。
