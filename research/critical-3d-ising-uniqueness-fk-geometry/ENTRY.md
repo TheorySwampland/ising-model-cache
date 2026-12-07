@@ -12,6 +12,8 @@
 
 完整读取 [研究问题](input/problem.md)、[既有结论](input/foundation.md)、[证明路线](input/direction.md)和[输入说明](input/README.md)，据此进入研究。
 
+本单元的推导、当前最强结论及剩余估计见 [STATUS.md](STATUS.md)。
+
 ### 研究目标
 
 证明原临界自由态在固定光滑窗方差归一化下具有唯一的非零全实格距场极限，并由既有接口取得全部混合矩收敛；或给出针对该确切模型的严格否定。完成标准见 [problem.md](input/problem.md)。持有从原模型到目标的完整证明粗图，随局部所得调整整体路线。
