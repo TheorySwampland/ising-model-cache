@@ -32,8 +32,28 @@
 
 ## 已有会话的通知提示词
 
-以下提示词分别发给 stress-renormalization、stress-scale-path、stress-reconstruction，以及旧 phase-2-session-6、8、9 的会话即可：
+六个已更新目录不等于六个当前会话。按 Owner 提供的侧栏及本地会话记录，当前对应如下；前三个 stress 入口已经在本次补充基础输入，其余四个 Atlas attempt 未在本次改动。
+
+| 会话名称 | 仓库 | 当前单元或 attempt |
+| --- | --- | --- |
+| 推进临界应力重建 | ising-model-cache | `research/critical-3d-ising-stress-reconstruction/` |
+| 研究进展总结 | ising-model-cache | `research/critical-3d-ising-stress-scale-path/` |
+| 推进三维伊辛研究 | ising-model-cache | `research/critical-3d-ising-stress-renormalization/` |
+| 推进三维伊辛缺口 audit | research-atlas-cache | `problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/` |
+| 推进平移Ward恒等式 | research-atlas-cache | `problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/` |
+| batch 12.2 - ising | research-atlas-cache | `problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/` |
+| batch 12.2 - ising 2 | research-atlas-cache | `problem/0013-three-dimensional-ising-limit/attempt/20261205-scale-polyline/` |
+
+旧 phase-2-session-6、8、9 是补充了引用的历史目录，未据此确认存在对应的当前会话。
+
+给上述三个 stress 会话：
 
 ```text
 本单元入口已更新到 main。读取最新 ENTRY.md、input/foundation.md 和 input/README.md，将所链接的既有结论按原稿条件接入当前证明路线，继续原目标。
+```
+
+给上述四个 Atlas 会话，可只读同一份基础索引：
+
+```text
+读取 https://github.com/ACACIA0047/ising-model-cache/blob/e036f4d4ab91589a7fcbc4ccf4ce92522dc933cb/research/critical-3d-ising-uniqueness-source-flow/input/foundation.md 及相关原稿，将适用的已知结论接入当前路线，继续当前 attempt 的原目标。
 ```
