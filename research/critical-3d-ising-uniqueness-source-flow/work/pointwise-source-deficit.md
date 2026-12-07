@@ -44,3 +44,20 @@ $$
 这些壳只用原二点及参考窗选择。因 $\sum_j x_j\le2c_1$，其中至少有一层 $v_j\ge c_4\sqrt{d_R}$。对任何直径至多 $c_2R d_R^{1/3}$ 的四端，固定这一共同尺度 $r_j$，再平移起始盒。上节在此时给 $K\le K_0$、每条 $m_i/L\ge c v_j$。式 (2) 给 $U(\mathbf x)/h_R^2\ge c d_R v_j^4\ge c' d_R^3$。由 $d_R\gtrsim R^{-5/3}$ 得直径范围的下界。
 
 由此，小尺度端点可直接给大窗缺口的反向约束。例如在直径 $o(R^{4/9})$ 的任意指定端点上，$d_R\le C[U(\mathbf x)/h_R^2]^{1/3}$。在固定宏观间距上，若一组端点的归一接通权 $\epsilon_R=U(\mathbf x)/h_R^2$ 很小，则 $d_R\le C[\log(1/\epsilon_R)]^{-3}$。后一式将真实逐点样本的稀缺程度传回完整源的非高斯误差。两式都没有选定 $d_R$ 的实际渐近行为。
+
+
+## 二点平台上的无对数损失及更高阶原位响应
+
+在 $q(\lceil D_0c_1R\rceil)\ge\eta h_R$ 的实际宽度上，第一种放盒构造在 (2) 已经给
+$$
+ U(\mathbf x)/h_R^2\ge c\,\eta^{14} d_R .
+$$
+当 $\eta>0$ 固定时它线性保留同宽缺口，包括 $d_R\to0$。对固定的宏观距离范围，这消去了[全部访问矩下界](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-port-moment.md)中的 $\log^{-6}(C/(\eta d_R))$ 损失；那一估计对变化的 $\eta$ 给较小的三次幂。沿每条有非零非接触协方差的收敛子列，(2) 的热位移下界保证上述固定平台存在。
+
+还能把这个逐点估计直接用于同一批实宽度的所有偶阶。设 $A,B,C,D$ 是指定的四个格自旋，所有距离至多 $MR$、$A,B$ 间距离至少 $\rho R$，$\rho>0$。对 $k\ge1$，原根展开给
+$$
+ \frac{(-1)^k\kappa_{2k+2}(A,B,C^k,D^k)}{h_R^{k+1}}
+ \ge k!\,\frac{(2U(A,B,C,D)/h_R^2)^k}{(G(A,B)/h_R)^{k-1}}
+ \ge k!\,c_{\rho,M}^{\,k}\,(\eta^{14}d_R)^k .
+$$
+$C^k,D^k$ 各表示 $k$ 枚标号槽；最后一步用 $G(A,B)\le C_\rho h_R$。若无统一平台，仍可将括号内换为 $c\exp[-C d_R^{-1/3}]$。该推论保留四个指定位置及实际场归一；其余槽重复在两枚指定端。[原根的逐阶 Jensen 比较，式 (2a)](https://github.com/ACACIA0047/research-atlas-cache/blob/37f5e4153ad350dd6ea080f2bd85add724be4963/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md)
