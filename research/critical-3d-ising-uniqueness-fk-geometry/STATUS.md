@@ -2,6 +2,19 @@
 
 2026-12-07。原三维最近邻临界自由态的全实格距唯一性仍开放。本批推导采用 [foundation](input/foundation.md) 列出的仓库研究结果，并在涉及精确指数界时链接相应原稿。以下结论采用同一个固定光滑窗归一化。
 
+## 本轮推进
+
+令 $R=1/a$、$G(x)=\langle\sigma_0\sigma_x\rangle_{\beta_c}$，$\chi_R=\sum_{|x|_\infty\le R}G(x)$、$B_R=\sum_{|x|_\infty\le R}G(x)^2$。$D_R=3-\mathbb E X_{1/R}(\psi)^4$ 是原归一化窗的四阶缺口。
+
+* **所有实格距上的四阶下界。** 对充分大的 $R$，有
+  \[
+    D_R\ge c\,\frac{\chi_R}{R^3}\max\!\left(1,\frac{\chi_R}{B_R^3}\right).
+  \]
+  第一项来自删去有源电流簇时簇内磁源的损失。第二项将自由盒方差的热导数与真实临界泡图相联，使用了 2026 年 11 月修复的 Ursell 耦合单调性。特别地 $R^{5/3}D_R\to\infty$。若盒磁化率的上增长指数 $\rho=2$，则亚临界全空间磁化率满足 $\limsup_{t\downarrow0}t\chi(\beta_c-t)=\infty$。这些结果仍容许 $D_R\to0$。[热估计及两种增长分支 (1)–(9)](work/thermal-bubble.md)
+* **连通四点来自哪些位置。** 在按真实 $-U_4$ 归一化的四元组律下，全部六个点距同时超过 $R^{4/9}$ 个格距的概率趋于一。对每个固定连通阶 $m\ge4$，归一化绝对质量落在任一对距离至多 $\varepsilon R$ 的部分，至多为 $C_m(\varepsilon+R^{-1})^3$。二阶用方差归一化消去接触质量后有 $O(\varepsilon^2)$ 误差。由此，对每个偶数阶只需在一片预先指定的分离开集比较相应连通核，即可识别整场。[原格点四元组及全阶碰撞界](work/separated-scale-response.md) · [二点消去与开集判据](work/anchored-covariance.md)
+
+在尺度经验分布的非高斯部分，已推出同一正窗的各阶连通矩在短距与长距具有相同的对数指数。该部分能否得到正权重，取决于实际前缀上的平均缺口；文中给出原格距单窗缺口与一整段格距上特征函数高斯误差的双边比较。[平稳四阶及其原格距判据](work/stationary-fourth.md)
+
 ## 已得到的原模型结论
 
 * 对几乎每个原临界 FK 键配置，直径超过 \(\varepsilon R\) 的簇所承载的归一化窗方差，在 \(R=2^j\) 上先取对数尺度平均的下极限、再令 \(\varepsilon\downarrow0\)，至少为 \(2/3\)。对 FK 律取期望后，方差几乎全由这类簇承载的尺度下密度也至少为 \(2/3\)，精确量词见 [尺度占比 (1)](work/logarithmic-selection.md)。逐样本结论使用了远距自由盒比较与不同尺度几何响应的协方差衰减。[逐样本证明 (8)](work/sample-scale-average.md)
