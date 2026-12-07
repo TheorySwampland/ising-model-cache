@@ -60,7 +60,7 @@ $$
 
 ## 多个质量的有限测量
 
-同一组等距球壳可移至 $j=0,\ldots,2n$。Hankel 矩阵 $H_n=(C_{j+\ell})_{0\le j,\ell\le n}$ 是正测度 $W\rho$ 下 $1,t,\ldots,t^n$ 的 Gram 矩阵，$t=e^{-hm}$。首次退化 $\det H_n=0$ 且 $H_{n-1}>0$ 等价于恰有 $n$ 个不同有限质量。核中首一多项式的零点就是 $t_i$，再解前 $n$ 个线性矩方程得各正权，除以 $W(m_i)$ 即得谱权。归一化给剩余的 $\gamma$。若全部 $t_i<1$ 则有严格正质量隙，[重建及 Baumann 判据](spectral-rigidity.md)给同一磁场子列的全部 Wick 矩和原自旋一次局部 Ward。若同时含零质量及其它质量，单靠这个有限秩判据未证明所有高阶旋转协变性。满秩只排除至多 $n$ 个质量；它本身不判定四点是否非零。
+同一组等距球壳可移至 $j=0,\ldots,2n$。Hankel 矩阵 $H_n=(C_{j+\ell})_{0\le j,\ell\le n}$ 是正测度 $W\rho$ 下 $1,t,\ldots,t^n$ 的 Gram 矩阵，$t=e^{-hm}$。首次退化 $\det H_n=0$ 且 $H_{n-1}>0$ 等价于恰有 $n$ 个不同有限质量。核中首一多项式的零点就是 $t_i$，再解前 $n$ 个线性矩方程得各正权，除以 $W(m_i)$ 即得谱权。归一化给剩余的 $\gamma$。若全部 $t_i<1$ 则有严格正质量隙，[重建及 Baumann 判据](spectral-rigidity.md)给同一磁场子列的全部 Wick 矩和原自旋一次局部 Ward。若同时含零质量及其它质量，[有限阶场方程与碰撞源消去](finite-spectrum.md)也给出 Gaussian 律和同一原格局部应力。满秩只排除至多 $n$ 个质量；它本身不判定四点是否非零。
 
 [mass]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
 [flow]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md
