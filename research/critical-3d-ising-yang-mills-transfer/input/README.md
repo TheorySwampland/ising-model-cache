@@ -7,7 +7,7 @@
 | 想找什么 | 从哪里进入 |
 | --- | --- |
 | 旧仓的历次尝试与相互依赖 | [旧仓全部研究单元](../../../../ising-model/research/) · [Finding DAG](../../../../ising-model/navigation/index/INDEX.md) · [全项目会话记录](../../../../../research-task/task/ising-model/session.md) |
-| 缓存仓历次尝试，包括未收入旧 DAG 的原稿 | [缓存仓全部单元](../../) · [第二阶段十个单元的方向索引](../../../sidecar/README.md) |
+| 缓存仓历次尝试，包括未收入旧 DAG 的原稿 | [缓存仓全部单元](../../) · [第二阶段十个单元的方向索引](../../../sidecar/history/20261028-direction.md) |
 | 启动和单步中已经做过的构造 | [第二单元的 Bałaban 异常区及真实带源律](../../critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) · [第五单元的精确分块与作用](../../critical-3d-ising-conformal-limit-phase-2-session-5/output/status.md) · [上一单元的 YM 迁移汇总](../../critical-3d-ising-free-tangent/output/ym-transfer.md) |
 | 原磁场的两点条件、动力学读数和子列证据 | [洛伦兹](../../critical-3d-ising-lorentzian/output/status.md) · [SPDE](../../critical-3d-ising-spde/output/status.md) · [非高斯切向](../../critical-3d-ising-non-gaussian-tangent/output/status.md) · [OPE 尺度](../../critical-3d-ising-ope-scale/output/status.md) · [磁化与几何连接](../../critical-3d-ising-magnetization-link/output/status.md) |
 | 有限盒数据、实验与检索线索 | [随机电流的有限盒数据](../../critical-3d-ising-current-numerics/output/result.md) · [SPDE 探针输出](../../critical-3d-ising-spde/output/) · [旧 DAG 的导航实验与原稿指针](../../../../ising-model-experiment/experiment/LOG.md) |

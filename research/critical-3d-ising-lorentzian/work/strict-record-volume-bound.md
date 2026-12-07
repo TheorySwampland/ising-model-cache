@@ -17,7 +17,7 @@ $$
 $$
 条件 (2) 允许两点没有正则变化，也允许其它真实尺度切向不满足平方核上盖。原模型的精确 $p_*$ 尚未确定。[原块规范、同步尺度紧性与各相邻尺度比](irregular-wick-amputation.md) · [跨记录的实际四磁质量及标量计数](strict-record-gap-drift.md)
 
-对题面预先固定的任一光滑紧支、非负非零探针 $\varphi$，令 $Y_R=M_R(\varphi)/\sqrt{\operatorname{Var}M_R(\varphi)}$。本文用立方平均定价的 $d_j$ 与 $3-EY_{2^j}^4$ 一致可比：四点按已有四槽 Hölder 的有限平移覆盖在 $\varphi$ 与立方体之间换包络，二点用相同覆盖与方差三角不等式。格平移取整数即可。因此下文若在一串记录上得到 $\limsup d_j>0$，再取子列就为这个固定的 $\varphi$ 给出常数缺口，场紧性及矩传递直接适用。[既有的四槽平移覆盖 (2)](fractional-retarded-defect.md#从原四端建立齐次一阶极限) · [方差归一与子列的共同题面](../../../sidecar/comment.md#两条路线都可引用的结果)
+对题面预先固定的任一光滑紧支、非负非零探针 $\varphi$，令 $Y_R=M_R(\varphi)/\sqrt{\operatorname{Var}M_R(\varphi)}$。本文用立方平均定价的 $d_j$ 与 $3-EY_{2^j}^4$ 一致可比：四点按已有四槽 Hölder 的有限平移覆盖在 $\varphi$ 与立方体之间换包络，二点用相同覆盖与方差三角不等式。格平移取整数即可。因此下文若在一串记录上得到 $\limsup d_j>0$，再取子列就为这个固定的 $\varphi$ 给出常数缺口，场紧性及矩传递直接适用。[既有的四槽平移覆盖 (2)](fractional-retarded-defect.md#从原四端建立齐次一阶极限) · [方差归一与子列的共同题面](../../../sidecar/history/20261201-unit-comment.md#两条路线都可引用的结果)
 
 ## 允许四枚磁根合并时的正截肢
 

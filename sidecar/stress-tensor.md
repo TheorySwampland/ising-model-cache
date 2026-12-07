@@ -2,7 +2,7 @@
 
 日期：2026-12-07。三条路线共同服务 Physics Atlas #13 的局部 stress tensor，先完成平移 Ward 恒等式。各单元持有从原模型到目标的完整证明粗图，可独立启动；其任务以各自 `ENTRY.md` 为准。本页提供非权威导航。
 
-三个入口均已补充各自的 `input/foundation.md`，可直接调用已取得的磁场子列、矩、Euclidean 对称、聚类、尺度流与接触分裂，并区分任意切线与选定特殊切线。更新后的会话通知提示词见 [子列唯一性入口](subsequence-uniqueness.md#已有会话的通知提示词)。
+三个入口均已补充各自的 `input/foundation.md`，可直接调用已取得的磁场子列、矩、Euclidean 对称、聚类、尺度流与接触分裂，并区分任意切线与选定特殊切线。2026-12-07 的更新范围与通知提示词见 [历史记录](history/20261207-foundation-notice.md)。
 
 ## 单元
 
