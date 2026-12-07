@@ -8,6 +8,8 @@ $$
 $$
 Here $m=0$ is allowed. No Gaussianity statement about the critical lattice measure or about other tangents follows. This section constructs mixed Schwinger distributions with **one** tensor insertion. On separated tests they are limits of local quadratic magnetic spin observables on the same subsequence, also when $\eta$ has infinitely many atoms or a continuous part. At coincident insertions we use a specified renormalized mixed-product prescription. A vacuum state for the tensor itself, two-tensor correlations, and convergence of unmodified lattice products at coincidence are separate questions.
 
+A subsequent [native contact-field construction](native-contact-stress.md) obtains ordinary unmodified mixed products at coincidence with a different local lattice insertion and also accommodates a white-noise covariance term.
+
 ## The same-mass kernel and its contacts
 
 Write $g_i=G_m(z-y_i)$, with the displayed derivatives acting on $z$. Define
