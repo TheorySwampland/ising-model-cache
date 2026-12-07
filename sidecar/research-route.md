@@ -1,11 +1,12 @@
 # 三维临界 Ising 的研究路线与启动入口
 
-更新：2026-12-07（America/Los_Angeles）。本页记录本轮讨论后的路线、建议来源、已有输入与启动入口。五个主单元已初始化，边际四次壳传递保留为备用；研究尚未从这些新入口启动，证明状态以各单元原稿为准。
+更新：2026-12-07（America/Los_Angeles）。本页记录本轮讨论后的路线、建议来源、已有输入与启动入口。此前五个单元及新增的两点近似重整化单元均已初始化，边际四次壳传递保留备用。本页维护设计与入口，实际研究状态以各单元原稿为准。
 
 ## 清单与来源
 
 | 建议名称 | 服务的目标 | 建议来源 | 本轮安排 |
 | --- | --- | --- | --- |
+| [ising - 两点近似重整化](../research/critical-3d-ising-two-point-renormalization/ENTRY.md) | 原二点的固定振幅纯幂、指数与方向一致性 | Owner 提出两点目标及方法；本会话 Lacia 设计粗图 | 已初始化 |
 | [ising - 共形反演](../research/critical-3d-ising-conformal-inversion/ENTRY.md) | 从全场律的球面反演推进完整共形协变 | 本会话 Lacia | 已初始化 |
 | [ising - 共形电流输运](../research/critical-3d-ising-conformal-current-transport/ENTRY.md) | 原电流的带符号响应抵消与特殊共形 Ward | 本会话 Lacia | 已初始化 |
 | [ising - 平面非线性读出](../research/critical-3d-ising-plane-readout/ENTRY.md) | 将已有的微观非线性信号变成宏观非高斯见证 | Astra Pro 明确建议重启，列为第一选择 | 已初始化 |
@@ -13,7 +14,7 @@
 | [ising - 无源电流簇重尾](../research/critical-3d-ising-vacuum-cluster-tail/ENTRY.md) | 用普通根的簇体量尾排除 $p_*=3/2$ | Astra Pro 明确建议重启，列为第三选择 | 已初始化 |
 | ising - 边际四次壳传递 | 对增长壳数控制混合四点，检验边际高斯候选 | Astra Pro 提出具体续做目标；本会话 Lacia 建议独立列为备用 | 备用候选 |
 
-这里区分的是**路线建议的来源**，原始引理及推导归于下文链接的既有研究稿。表格按研究目标组织，不是六条路线的总排序。两条共形路线继续服务完整 #13；聚焦 $3/2$ 端点时，新增会话优先选平面读出，其次热磁化转折。
+这里区分的是**路线建议的来源**，原始引理及推导归于下文链接的既有研究稿。表格按研究目标组织，不作总排序。两条共形路线继续服务完整 #13；聚焦 $3/2$ 端点时，新增会话优先选平面读出，其次热磁化转折。
 
 Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 贴回的[路线评估原文](https://chatgpt.com/share/6b1714ec-0634-83e8-bf5e-42149b01aaed)。其中 Ising cache 的评估快照为 `eb7fe6055152af4ab16f0c7c010594cf629c5ada`，Atlas 主快照为 `6d9e0cf9c413bc8513dcd1e572b48dcaef29c6a2`。下文同时给出本机原稿和关键固定版本，便于比较后续进展。
 
@@ -25,7 +26,7 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 [后续归一化核查](https://chatgpt.com/share/6b171b85-96c4-83e8-a6f5-bf5282760f8a)修正了此前讨论：旧仓确实证明过固定纯幂的**条件性**结论，但尚未无条件得到原模型的固定纯幂非零子列。具体见[端点紧性与高斯分支](../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md)。其中 $\Delta_\sigma=3/4$ 的全尺度结论需要相应磁化率上界；不能把该假设当成已有无条件输入。
 
-固定纯幂因此是另一个可继续的目标：记 $M_a(f)=a^3\sum_x\sigma_xf(ax)$、$Z_a^2=\mathbb E M_a(\psi)^2$，争取在适当的 OS 子列上有固定 $\Delta$ 及 $Z_a/a^\Delta\to\lambda\in(0,\infty)$。这与[旧 session 6](../research/critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)的职责重合，先明确子列振幅回返与全尺度振幅收敛的分工，再决定是否另建单元；暂不计入上表五主一备。
+新增的[两点近似重整化单元](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)接续[旧 session 6](../research/critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)的指数与振幅问题，目标收束为原二点 $G(x)\sim A|x|^{-p}$，其中 $A>0$、$1<p<3/2$，并对全部大距离和方向一致。它同时控制归一化形状与累计振幅；场律唯一性继续由已有单元推进。
 
 ## 当前方法基线
 
@@ -36,6 +37,14 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 采用近似轨迹时，各层可以调节模型并选择不同粗粒化方案。控制的是这些调节对所求性质的累积影响，并建立将结论传回原临界模型的比较。涉及磁源、归一化和带符号响应时，将它们纳入这一比较的完整记录。
 
 [2026-11-23 非高斯性研究原则](history/20261123-non-gaussian-principle.md)属于 BT27／SP17 的历史策略记录；其中适用的数学边界随具体命题核对，当前研究组织依照上述两篇文档。
+
+## 两点近似重整化
+
+**目标。** 在原临界 Ising 自由态证明 $G(x)=A|x|^{-p}(1+o(1))$，其中 $A>0$、$1<p<3/2$，误差对所有大距离和方向一致。方法采用 Owner 指定的两篇文档。
+
+**完整路线。** 从原模型出发逐层调节并粗粒化；可计算轨迹选择稳定二点形状与严格指数范围，原模型比较控制累计误差和真实归一化，二者共同给出固定振幅。已有径向展开、轴向判据、热流窗口比较和旧 session 6 的振幅研究均已链接在 [foundation.md](../research/critical-3d-ising-two-point-renormalization/input/foundation.md)。
+
+**本轮切入。** 选定一层具体模型调节，联合计算两源二次响应、临界参数与参考方差的变化，再将代价放回完整证明图。可求和误差的收缩递推是一种初始实现，随局部结果调整。正式任务见 [ENTRY.md](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)。
 
 ## 共形反演
 
@@ -138,6 +147,12 @@ $$
 ## 新单元启动提示词
 
 每条用于新会话；完整研究范围和输入链接在各自 `ENTRY.md` 中。
+
+### ising - 两点近似重整化
+
+```text
+/goal 在 https://github.com/ACACIA0047/ising-model-cache 的 main 推进 research/critical-3d-ising-two-point-renormalization/。完整读取 ENTRY.md。
+```
 
 ### ising - 共形反演
 
