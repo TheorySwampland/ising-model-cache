@@ -1,0 +1,18 @@
+# Monopole and dipole conditions for a symmetric two-source Ward correction
+
+On the selected non-Gaussian mass branch, [local collision corrections](local-collision-correction.md) realize arbitrary finite normal jets on the single partial diagonal, with distributions of the remote displacement as coefficients, on compact separated source ranges of the original ordinary mixed spin product. The following gives the exact algebraic conditions for those corrections to remove a **divergence** defect while retaining symmetry of the stress. The normal variable for the first diagonal is $u=x-y$, the tangential variables are $y,z$; differentiating $x$ at fixed $y,z$ differentiates $u$ only.
+
+Assume a translation-covariant two-source candidate has an ordinary mixed distribution on $y\ne z$ and its divergence defect against the specified Ward equation is supported on $x=y$ or $x=z$. This is an additional hypothesis: convergence only for most external point labels does not yet supply such a distribution. Locally on a compact range of $z-y\ne0$, a distribution supported on the single partial diagonal has the form
+$$
+           D_\nu(\partial_x;z-y)\delta(x-y)
+$$
+with a vector polynomial $D_\nu(\xi;r)$ of finite degree in $\xi$ and distribution coefficients in $r$. This follows by Taylor expansion in the normal coordinate to the support, using the finite distributional order on compacts. Exchanging the identical sources gives the partner at $x=z$. A local counterterm with symmetric coefficient polynomial $S_{\mu\nu}$ changes the first defect by $\xi_\mu S_{\mu\nu}$ in this notation. The constant part of $D$ is the integrated charge defect against a test equal to one near $y$ and zero near $z$. It cannot be changed by a contact term. The degree-one part must have a symmetric coefficient matrix to arise from a symmetric constant $S$.
+
+These two conditions suffice at every higher degree. For a vector homogeneous piece $D$ of degree $k\ge2$, with $\partial_i=\partial/\partial\xi_i$, take
+$$
+ S_{\mu\nu}=\frac{\partial_\mu D_\nu+\partial_\nu D_\mu}{k-1}
+       -\frac{\partial_\mu\partial_\nu(\xi\cdot D)}{k(k-1)} .
+$$
+Euler's identity gives $\xi_\mu S_{\mu\nu}=D_\nu$. The formula applies verbatim to distribution coefficients. Degree one uses its symmetric matrix directly. With the defect defined as the divergence of the original candidate minus the Ward right-hand side, add the negative of this polynomial tensor acting on $\delta(x-y)$, and its exchanged partner at $z$. The linked native construction realizes these corrections without changing measurements away from the two partial diagonals.
+
+If the actual mixed defect is $O(3)$ covariant, at degree one its coefficient is an ordinary two-index tensor distribution of a single nonzero displacement $r$. There is no equivariant antisymmetric part. At fixed direction the stabilizer is $O(2)$: mixed axial-transverse components cannot be invariant, and the transverse area form changes sign under a reflection fixing $r$. For distributions use rotational averaging of a smooth compact test tensor on each radial annulus; its equivariant antisymmetric part is identically zero by this pointwise stabilizer calculation, so its distribution pairing vanishes. Thus once a covariant symmetric candidate admits a distributional extension with the correct closed monopole and with the Ward failure confined to true source collisions, all further finite contact jets on separated two-source tests can be corrected in the lattice model on this branch. This gives no subtraction for an error supported on an entire time plane away from the physical source, makes no assertion at $y=z$, and uses covariance of the *new mixed defect* rather than Euclidean invariance of the magnetic law alone.

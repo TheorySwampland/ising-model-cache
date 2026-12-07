@@ -70,7 +70,7 @@ For large \(|y|\), isolate \(c_{y,\alpha}\) by testing \(L_x U\) against a unit 
 
 ## Higher moments and stress
 
-The [Ising all-order Wick-defect inequality](https://arxiv.org/abs/2112.04248) (Proposition 7.2; for the integrated use see the source for Coulomb rigidity above) bounds the higher Wick deficit by a finite sum of nonnegative fourth deficits times Wick products of the remaining two-point functions. It passes to the actual tangent on nonnegative product tests, and signed tests follow by domination. Thus the tangent is centered Gaussian at every magnetic order; the moment envelope gives determinacy. No reselection of the subsequence and no pointwise rate of microscopic convergence enter the proof.
+The [corrected Lee–Yang fourth-deficit criterion](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md) applies to this very tangent. On each nonnegative magnetic smear the scalar higher-moment estimate uses Gaussian spectator moments and vanishes when the fourth deficit vanishes. Polarization on positive tests, positive envelopes for signed tests, and moment determinacy identify the entire centered Gaussian law. This uses only the already established distributional identity for the fourth cumulant. The earlier upper bound with an actual lower Ising spectator moment was withdrawn in that source.
 
 For the stress with a single insertion at \(z\), use the same-mass kernel \(B^m_{\mu\nu}\) in the [spectral-face construction](spectral-face.md). For every choice of two attached external legs \(i,j\), the full tensor is the sum over these pairs of
 \[
