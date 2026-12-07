@@ -6,7 +6,7 @@
 
 | 建议名称 | 服务的目标 | 建议来源 | 本轮安排 |
 | --- | --- | --- | --- |
-| [ising - 两点近似重整化](../research/critical-3d-ising-two-point-renormalization/ENTRY.md) | 原二点的固定振幅纯幂、指数与方向一致性 | Owner 提出两点目标及方法；本会话 Lacia 设计粗图 | 已初始化 |
+| [ising - 两点近似重整化](../research/critical-3d-ising-two-point-renormalization/ENTRY.md) | 原二点下指数 $p_*<3/2$，纯幂渐近作为加强结果 | Owner 提出两点目标及方法；本会话 Lacia 设计粗图 | 已初始化 |
 | [ising - 共形反演](../research/critical-3d-ising-conformal-inversion/ENTRY.md) | 从全场律的球面反演推进完整共形协变 | 本会话 Lacia | 已初始化 |
 | [ising - 共形电流输运](../research/critical-3d-ising-conformal-current-transport/ENTRY.md) | 原电流的带符号响应抵消与特殊共形 Ward | 本会话 Lacia | 已初始化 |
 | [ising - 平面非线性读出](../research/critical-3d-ising-plane-readout/ENTRY.md) | 将已有的微观非线性信号变成宏观非高斯见证 | Astra Pro 明确建议重启，列为第一选择 | 已初始化 |
@@ -26,7 +26,7 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 [后续归一化核查](https://chatgpt.com/share/6b171b85-96c4-83e8-a6f5-bf5282760f8a)修正了此前讨论：旧仓确实证明过固定纯幂的**条件性**结论，但尚未无条件得到原模型的固定纯幂非零子列。具体见[端点紧性与高斯分支](../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md)。其中 $\Delta_\sigma=3/4$ 的全尺度结论需要相应磁化率上界；不能把该假设当成已有无条件输入。
 
-新增的[两点近似重整化单元](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)接续[旧 session 6](../research/critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)的指数与振幅问题，目标收束为原二点 $G(x)\sim A|x|^{-p}$，其中 $A>0$、$1<p<3/2$，并对全部大距离和方向一致。它同时控制归一化形状与累计振幅；场律唯一性继续由已有单元推进。
+新增的[两点近似重整化单元](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)接续[旧 session 6](../research/critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)的指数与振幅问题，主目标为原二点下指数 $p_*<3/2$，容许振荡与振幅漂移。固定指数、正则变化及固定振幅纯幂保留为加强结果；场律唯一性继续由已有单元推进。
 
 ## 当前方法基线
 
@@ -40,11 +40,11 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 ## 两点近似重整化
 
-**目标。** 在原临界 Ising 自由态证明 $G(x)=A|x|^{-p}(1+o(1))$，其中 $A>0$、$1<p<3/2$，误差对所有大距离和方向一致。方法采用 Owner 指定的两篇文档。
+**目标。** 证明原临界二点的 $p_*=\liminf_{n\to\infty}[-\log G(ne_1)/\log n]<3/2$。等价地，某个固定 $\epsilon>0$ 使无穷多个 $n$ 满足 $G(ne_1)\ge n^{-3/2+\epsilon}$。固定振幅纯幂作为加强结果。
 
-**完整路线。** 从原模型出发逐层调节并粗粒化；可计算轨迹选择稳定二点形状与严格指数范围，原模型比较控制累计误差和真实归一化，二者共同给出固定振幅。已有径向展开、轴向判据、热流窗口比较和旧 session 6 的振幅研究均已链接在 [foundation.md](../research/critical-3d-ising-two-point-renormalization/input/foundation.md)。
+**完整路线。** 从原模型出发逐层调节并粗粒化，使近似轨迹在无穷多个尺度前缀上取得正的累计二点增益；返回原模型的代价小于这份增益，便给出严格下指数。比较代价可以随层数增长，只需留下固定正比例的净增益。已有原谱、磁壳与模型比较输入见 [foundation.md](../research/critical-3d-ising-two-point-renormalization/input/foundation.md)。
 
-**本轮切入。** 选定一层具体模型调节，联合计算两源二次响应、临界参数与参考方差的变化，再将代价放回完整证明图。可求和误差的收缩递推是一种初始实现，随局部结果调整。正式任务见 [ENTRY.md](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)。
+**本轮切入。** 选定一层具体模型调节，联合计算两源二次响应、临界参数和真实归一化的变化，将结果带回整图的增益与代价预算。正式任务见 [ENTRY.md](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)。
 
 ## 共形反演
 

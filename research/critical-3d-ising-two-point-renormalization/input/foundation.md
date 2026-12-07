@@ -2,6 +2,12 @@
 
 初始化：2026-12-07（America/Los_Angeles）。这里的“已有”指仓内原稿已给出论证；本次初始化整理采用范围，不另作独立数学复核。每项链接本机文件与固定 GitHub 版本，采用时保留原文假设及后续更正。
 
+## 下指数与原磁壳的接口
+
+本单元使用 $p_*=\liminf[-\log q(n)/\log n]$。下指数容许尺度振荡；证明严格小于 $3/2$ 已完成主目标。
+
+[普通无源根与原磁谱，式 (13)–(14)](../../critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md)）明确处理无需完整幂极限的下指数。其原磁壳论证以 $a_j=2^{3j}q(2^j)^2$、$S_j=1+\sum_{i\le j}a_i$ 记录增长，再通过原反泡下界传入四阶缺口。这里接用指数与磁壳接口，模型调节仍围绕二点展开。
+
 ## 原二点与尺度选择
 
 | 输入 | 能直接接入的内容与范围 |
@@ -26,6 +32,6 @@
 
 ## 严格指数的接口
 
-目标包含 $1<p<3/2$。[原平方泡与严格异常幂的条件输入](../../critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)） 给出的严格异常幂依赖相邻稿尚待独立复核的四点下界，地位见 [源流单元的证明状态](../../critical-3d-ising-uniqueness-source-flow/output/status.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-source-flow/output/status.md)）。若采用它排除下端点，记录这项依赖；也可从近似轨迹的终端与原模型比较独立取得严格范围。
+主目标为 $p_*<3/2$。若进一步研究下端点，[原平方泡与严格异常幂的条件输入](../../critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)） 给出的严格异常幂依赖相邻稿尚待独立复核的四点下界，地位见 [源流单元的证明状态](../../critical-3d-ising-uniqueness-source-flow/output/status.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-source-flow/output/status.md)）。若采用它排除下端点，记录这项依赖；也可从近似轨迹的终端与原模型比较独立取得严格范围。
 
-严格 $p<3/2$ 可交给 [原磁窗反泡下界与非高斯子列](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)） 的原磁窗缺口桥梁。该非高斯应用是本单元成果的下游，当前证明图始终以原二点的固定振幅幂律闭合。
+严格 $p_*<3/2$ 可交给 [原磁窗反泡下界与非高斯子列](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)） 的原磁窗缺口桥梁。该非高斯应用是本单元成果的下游，当前证明图以原二点下指数的严格改善闭合。
