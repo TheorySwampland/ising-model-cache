@@ -1,0 +1,70 @@
+# Transporting the native Ward force through occupied source balls
+
+Take the window-normalized critical Ising spin field and finitely many disjoint closed balls as in the [chamber force and torque result](chamber-force-torque.md). Their strictly plane-separable subsets and the full set are assumed to span the chamber indicators. This always holds for two disjoint balls. Use any actual magnetic tangent whose regular kernel is integrable on a plane, in particular the selected nonzero one. A single ball needs no plane hypothesis and works on every actual magnetic tangent. Source slots are unrestricted smooth compact **volume** profiles supported in the balls, with arbitrary overlaps within a ball. A slot spanning several balls can be expanded by linearity. The magnetic slots are unchanged on the lattice.
+
+Fix an integer \(m\ge0\). There is a symmetric local spin tensor, depending on the fixed balls and \(m\), with a mixed distributional limit on **every** ordinary compact smooth tensor test, including throughout the interiors of the balls. The same candidate works at every magnetic order. For every compact velocity \(v\) polynomial of degree at most \(m+1\) on each ball neighborhood, it has the exact unit translation Ward pairing. The polynomials on distinct balls can be prescribed independently and the velocity is arbitrary outside them. In particular this includes independent full affine strains, and, at the next order, independent quadratic velocities. The error for an arbitrary unmodified smooth velocity is bounded by an explicit power of the diameters times the *actual magnetic force*, as in (5). The error has support only in the occupied balls. A further sequence realizes a single limiting tensor pairing for masks analytic only near those balls, with no restriction on the smooth exterior mask. Neither construction demands disjoint normal projections of the tensor and the sources.
+
+## The force measured by smooth magnetic profiles
+
+For a magnetic word \(D=\prod_i X(f_i)\), let \(m_i(y)\) be its moment with slot \(i\) pinned and all other slots smoothly smeared. As shown by [the single-site force and its compact-uniform limit](time-analytic-force.md#local-force-before-taking-a-primitive), the mixed density of \(-L_{p,\nu}/(2a^4)\) converges uniformly at lattice points on compact sets to
+\[
+                 g_\nu(y)=\sum_i f_i(y)\partial_\nu m_i(y).                 \tag{1}
+\]
+It vanishes identically outside the union of the source supports even before taking the limit. This compact signed force bound follows from the one-site conditional identity, the uniform pinned-spin estimate, and the \(O(R/\chi_R)\) multiple-hit error, on the very same meshes as the magnetic moments. The desired Ward value tested by the symmetric gradient \(e_{i\nu}(v)=(\partial_i v_\nu+\partial_\nu v_i)/2\) is \(\int g\cdot v\). With this sign the outward translation flux is minus the enclosed force. For rigid motions, \(\int_{B_j}g\) is the measured translation derivative of the entire chamber, and \(\int_{B_j} (y_i g_\nu-y_\nu g_i)\) is its angular derivative. These assertions follow directly by differentiating the smooth profiles, integrating by parts and using (1). They apply also to full fields with a white part. The total force and the total antisymmetric moment vanish by Euclidean invariance.
+
+## A symmetric stress on connecting paths
+
+Choose an anchor \(q_j\) on the boundary of each ball, a common exterior base point \(z\), and finite piecewise smooth paths from \(z\) to each \(q_j\) in the exterior except at their endpoints. Complete the path to \(y\in B_j\) by the straight segment \([q_j,y]\). For a symmetric smooth mask \(h\), write
+\[
+ C_{ik\nu}(h)=\partial_i h_{k\nu}-\partial_\nu h_{ki}.
+\]
+It is antisymmetric in \(i,\nu\). For any such piecewise smooth path from \(z\) to \(y\) put
+\[
+ J_\nu(h;y)=\int_{z\to y}
+       \{h_{k\nu}(s)+(y-s)_i C_{ik\nu}(h)(s)\}\,ds_k .                  \tag{2}
+\]
+Indeed with \(\omega_{i\nu}(v)=(\partial_i v_\nu-\partial_\nu v_i)/2\) one has \(C_{ik\nu}(e(v))=\partial_k\omega_{i\nu}(v)\). Integration by parts along the path gives
+\[
+ J_\nu(e(v);y)=v_\nu(y)-v_\nu(z)-(y-z)_i\omega_{i\nu}(v)(z).
+\]
+Multiplication by \(g_\nu(y)\) and integration eliminate the last two terms by total force and torque balance. Consequently \(\mathcal T(h)=\sum_j\int_{B_j}g_\nu(y)J_\nu(h;y)\,dy\) is a continuum right inverse on all compact masks. It is a distribution of order at most one for fixed smooth magnetic slots. The paths and anchors parametrize choices of divergence-free additions to these continuum data. The construction below specifies which pairings can be reached by the same native density.
+
+On the exterior segment, after integration in \(y\), the integrand in (2) is exactly
+\[
+ h_{k\nu}(s) A^j_\nu
+  +(q_j-s)_i C_{ik\nu}(h)(s) A^j_\nu
+  +\tfrac12 C_{ik\nu}(h)(s) M^j_{i\nu},
+ \quad A^j=\int_{B_j}g,\quad
+ M^j_{i\nu}=\int_{B_j}\big[(y-q_j)_i g_\nu-(y-q_j)_\nu g_i\big].
+                                                                    \tag{3}
+\]
+These six coefficients can all be read on arbitrary small native spin patches at **each** exterior quadrature node by the chamber theorem, uniformly on finite orders and compact families of uncut source profiles. No normal projection condition is imposed on the node. A Riemann quadrature on each piece of the exterior paths uses interior sample points, including in the subinterval touching an anchor. Uniformly on bounded \(C^2\) sets of masks, its error tends to zero by continuity of the path integrands on each smooth piece (one can use polygonal paths). Approximate the coefficients at these finitely many points with errors tending to zero times the inverse of one plus the total path length and its geometric coefficient bound. The increasing magnetic orders and smooth-profile compacts, including all chamber occupancies, are those of the cited chamber construction. Ordinary centered spin polynomials on the same magnetic subsequence realize these approximations. A derivative of a mask at a node is implemented by a centered lattice difference there. This produces a symmetric distribution supported on these paths in the limit and local ordinary spin readouts in arbitrarily small neighborhoods of the tested mask on the lattice. The paths can carry force even across a region where every conditional one-site force by itself has identically zero response. With only one ball both factors \(A^1,M^1\) vanish for every word. One then omits the entire exterior part, with no OS or spectral condition.
+
+## Crossing the source in ordinary distributions of fixed order
+
+Write \(r=y-q_j\), \(s=q_j+tr\) on the interior segment. In its integrand in (2) replace \(h(s)\) by its Taylor polynomial about \(y\) of order \(m\), and \(C(h)(s)\) by its Taylor polynomial of order \(m-1\). At \(m=0\) omit the second term. Call the resulting integral \(J^{\mathrm{int},m}_\nu(h;y)\). It is an explicit differential operator of order at most \(m\) on the mask at \(y\) with polynomial coefficients in \(r\). At order zero it is \(r_i h_{i\nu}(y)\). Multiply this operator on the original lattice by the negative one-site force in (1), sum with the cell volume \(a^3\), and add the exterior construction (3). One can restrict the sum to lattice sites in the ball, or use a fixed smooth cutoff equal to one on the ball and zero on the other balls: the force response already vanishes off the source supports. Centered differences give the required derivatives of the mask. Transposing them gives an ordinary mesh tensor of spin polynomials; all support radii go to zero. Symmetrize the coefficient of its two tensor indices, which leaves the prescribed action on symmetric masks unchanged.
+
+For fixed \(m\) the interior limit follows immediately from compact-uniform force convergence and Riemann summation. For a compact tensor test, its mixed response is continuous in \(C^{\max(1,m)}\) at fixed smooth magnetic slots. The proof also controls bounded smooth test families after finitely many more derivatives by the same estimates. The limit uses both the exterior data (3) and the actual interior forces contracted with \(J^{\mathrm{int},m}\). In particular tensor tests may vary arbitrarily through a magnetic support. The exact Ward pairing for independently polynomial velocities follows because the replacements in (2) are then exact on each interior segment.
+
+For general \(h\), the Taylor integral remainders on the convex ball give
+\[
+ |J^{\mathrm{int},m}_\nu(h;y)-J^{\mathrm{int}}_\nu(h;y)|
+ \le c_m |r|^{m+2}\,\|\nabla^{m+1}h\|_{\infty,B_j}.                     \tag{4}
+\]
+The first remainder costs a path length times \(|r|^{m+1}\); the second costs the squared path length times \(|r|^m\), also when \(m=0\). In particular if \(T^{[m]}\) denotes the limiting mixed distribution, its unit Ward defect obeys
+\[
+ \left|T^{[m]}(e(v))-\int g\cdot v\right|
+ \le c_m\sum_j (\operatorname{diam} B_j)^{m+2}
+         \|\nabla^{m+2}v\|_{\infty,B_j}\int_{B_j}|g(y)|\,dy.             \tag{5}
+\]
+For two disjoint compact source profiles \(f_1,f_2\) at distance at least \(d>0\), \(g=f_1\nabla(K*f_2)+f_2\nabla(K*f_1)\); a covariance contact has no cross contribution. Thus \(\int |g|\le 2\sup_{|s|\ge d}|\nabla K(s)|\,\|f_1\|_1\|f_2\|_1\). This constant stays bounded when either profile concentrates within its own ball at fixed separation. At fixed positive ball size the order-zero tensor already gives the exact integrated shear and compression for independent affine velocities through the sources. Comparing (4) for general masks also bounds the change in the open tensor data. The estimates concern one insertion, not its reflected self-norm.
+
+## One local sequence on analytic interior masks with arbitrary smooth exterior
+
+The high Taylor truncations need not converge up to the anchor if a complex singularity is closer to the force point. A different interpolation gives a **single** sequence reaching (2) on all compact smooth masks real analytic in a neighborhood of each occupied ball in the fixed calibration (more precisely assume this on every calibration ball that may carry a source). No analyticity, matching of polynomials, or approximation of the test is required in the spaces between the balls. One may independently use compact cutoffs and independent analytic functions on the different ball neighborhoods.
+
+For a single closed ball \(B\), at stage \(N\) take the restrictions to \(B\) of the componentwise holomorphic unit ball on the complex \(1/N\) neighborhood of \(B\), and its closure \(H_N\) in \(C^1(B)\). It is compact by Cauchy estimates. On a smaller complex neighborhood its elements extend holomorphically with a uniform bound, by normal families or the common local Taylor estimates. At a fixed \(y\in B\), the functional \(h\mapsto J^{\mathrm{int}}_\nu(h;y)\) on \(H_N\) is a uniform limit of finite linear combinations of component evaluations \(h_{ij}(s)\) with \(s\in \operatorname{int}(B)\cap B(y,1/N)\). To prove this, a finite signed measure on \(H_N\) annihilating those evaluations has a mean tensor analytic on \(\operatorname{int}B\), zero on an open subset, hence zero throughout \(B\) with its derivatives. It therefore annihilates the functional. Real and imaginary components or complexification give the claimed uniform closure by Hahn–Banach. Restrict to symmetric tensors throughout. For fixed \(N\), the interior integral depends uniformly continuously on \(y\), uniformly over \(H_N\). A finite sufficiently fine cover of \(B\) and a partition of unity therefore give formulas \(J_{N,\nu}(h;y)\) using only evaluations within \(2/N\) of \(y\), with error at most \(2/N\) on \(H_N\). Nodes lie strictly inside the ball. On meshes sufficiently fine for this finite formula they may be rounded with an additional error \(1/N\) by its coefficient bound and the uniform derivative estimates. Any fixed real analytic mask on a neighborhood of \(B\) extends boundedly to a smaller complex neighborhood of this compact real ball. It belongs after one fixed rescaling to all sufficiently late test families.
+
+Place these finite sums against the actual mesh force at \(y\), leaving the magnetic slots unchanged. Transposing point evaluations onto the mask sites defines a local spin tensor, since every evaluated mask site lies within \(2/N+O(a)\) of the force. For this part one can sum separately on the sites of each closed ball. The error is bounded by the approximation tolerance times the uniformly bounded total absolute *mixed* lattice force supplied by (1). It does not multiply the absolute coefficients of the interpolating sum. The limiting integral of the exact interior functional follows from (1) and ordinary quadrature. Join the exterior quadrature with the same slow stage on the same magnetic subsequence. On every test in the stated class the limit is the path tensor (2). Taking \(h=e(v)\) gives the full unit Ward pairing for analytic interior velocities, including nonlinear independent deformations of overlapping sources in each ball.
+
+For comparison, the procedure has a definite obstruction for unmodified arbitrary smooth masks at fixed ball size. In a two-ball geometry choose small bumps in the two interiors at separated centers with nonzero relative force (any nonzero regular Yukawa measure admits this). Take a compact smooth velocity equal to a constant parallel to the first force near the first bump, tapering to zero strictly inside that ball, with support disjoint from the exterior paths and from the second bump. The desired integral in (5) is nonzero. At all fine meshes every interior sample of the strain within shrinking distance of a nonzero force site is exactly zero, as are all the exterior path samples. This candidate has zero response on this test. The example localizes the missing transport to the source-free part of a ball whose magnetic occupancy can vary. It coexists with (5): such a velocity must change on the scale of the ball. Removing that defect would require a tensor that transports a measured subregion charge within the same bulk calibration.
