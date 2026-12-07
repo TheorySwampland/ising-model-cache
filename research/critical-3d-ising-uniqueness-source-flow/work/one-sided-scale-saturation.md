@@ -11,10 +11,10 @@ $$
  0\le S_V-\frac J{hkc}\le C_{h,k}d_r^{1/5}.                         \tag{1}
 $$
 误差随**内端单独**趋于高斯而消失。对很分离的两窗，更直接的误差分别是 $C_{h,k}(\sqrt{d_r}+c^2)$、$C_{h,k}(\sqrt{d_r}+c)$。若外端趋于高斯而位置分离，亦分别有 $0\le S_U-K/(hkc)\le C_{h,k}(d_R+c^2)$、$0\le S_U-J/(hkc)\le C_{h,k}(d_R+c)$。对外端也可消去分离假设。在所有 $R\ge r$ 上一致有
-$
+$$
  0\le S_U-\frac K{hkc}\le C_{h,k}d_R^{1/3},\qquad
  0\le S_U-\frac J{hkc}\le C_{h,k}d_R^{1/4}.                         \tag{3}
-$
+$$
 所有读数沿用原场规范和该尺度对实际的 $c$。
 
 ## 两源共用一份删根图
@@ -61,3 +61,28 @@ $$
 对 (3)，采用相邻单元[局部时钟的全尺度换腿式 (8)](../../critical-3d-ising-lorentzian/work/one-clock-four-leg-relay.md)。原式以盒平均量的方差 $g_i\asymp\chi_i/i^3$ 为分母，固定正窗比较后给 $d_r/g_r\le C d_R/g_R$。因 $g_R/g_r\asymp c^2$，有 $d_r\le C d_R/c^2$。代入完整相对损失上盖，并分别与删根所得 $C(d_R+c^2)$、$C(d_R+c)$ 取较小值。故在 $K$ 方向除 $O(d_R)$ 外只须估 $\min(c^2,\sqrt{d_R}/c)$，在 $J$ 方向为 $\min(c,\sqrt{d_R}/c)$。在 $c=d_R^{1/6}$ 或 $c=d_R^{1/4}$ 处分界即得 (3)。这里 (3) 的均匀速度沿用所引换腿输入的证明地位。
 
 因此沿任意两列实半径，只要一端趋于高斯，另端的实际单源非线性便能以同一份两源读数恢复。该非线性是否在所有晚半径上有共同极限仍须由原模型选择。
+
+## 仅用两种固定剂量判别两个半径
+
+不必另测零场交叉二点 $c$。存在一个与半径无关的常数 $a_0>0$，使每个固定 $0<a\le a_0$ 和任意充分晚的实半径对 $r\le R$ 都满足
+$$
+  c_1 a^2(A+B_1)
+  \ \le\ 1-\frac{K(2a,2a)}{4K(a,a)}
+  \ \le\ c_2 a^2(A+B_1).                                           \tag{4}
+$$
+$K(h,k)$ 表示相应两剂量下的精确有效耦合。$A=-\kappa_4(U,U,U,V)/c$、$B_1=-\kappa_4(U,V,V,V)/c$。两份实验各只取两个辅助自旋的乘积均值并施加 $\operatorname{artanh}$。由 $A\gtrsim d_r,\ B_1\asymp d_R,\ A\lesssim\sqrt{d_r}$，(4) 中同一个固定剂量比读数趋零，当且仅当两列半径上的所有场聚点均为高斯。这个判据允许两窗几乎完全失去相关；它比较精确概率的比值，有限样本精度还取决于信号大小。
+
+为证，写 $d=\max(d_r,d_R)$。两窗零场方差有统一上盖，故 $c,d$ 也有。足够小的 $0<\lambda\le2a_0$ 在所有尺度均满足
+$$
+ \frac{K(\lambda,\lambda)}{\lambda^2 c}
+  =1-\frac{\lambda^2}{6}(A+B_1)
+       +O\big(\lambda^4(A+B_1)\big),                                 \tag{5}
+$$
+这里余项对 $r,R,\lambda$ 一致。说明小剂量如何消除对 $d\to0$ 的要求。取前稿[删根等式 (5)–(6)](cross-scale-source-coupling.md)，设 $Y=sU+tV$、$|s|,|t|\le\lambda$。在每个删根图 $D$ 及宿主 $H$，正包络 $\lambda(U+V)$ 的四阶至多 $C\lambda^4d$，其最大逆平方零点至多 $C\lambda^2\sqrt d$。选 $a_0$ 使最后一项小于 $1/2$。用 Lee–Yang 乘积的几何尾，以及逐标记符号对带号 $Y$ 的 Taylor 系数的支配，两压力的六阶及以上余项各至多 $C\lambda^6 d^{3/2}$。因 $\Delta_Y$ 是方差差，$|\Delta_Y|\le C\lambda^2$。前稿 (6) 对纯源二阶损失平方及四阶损失的估计，连同 $0\le\Delta_{UV}\le c$ 对混合项的上盖，给
+$$
+ E_D[\Delta_Y^2+|\Delta B(Y)|]
+       \le C\lambda^4(A+B_1)(\sqrt d+c).
+$$
+故在删根指数式内展开至 $\Delta_Y$ 的一次项，二次误差取根期望后至多 $C\lambda^4(A+B_1)$。这里用 $\sqrt d+c\le C$、$d^{3/2}\le C(A+B_1)$；指数的余项在上述小剂量范围逐图一致有界。对 $s\in[0,\lambda]$、$t\in[-\lambda,\lambda]$ 积分时，$E_D\Delta_Y=(s^2A+2stE+t^2B_1)/2$ 的混合项消去，便得 (5)。
+
+设 $Y_\lambda=K(\lambda,\lambda)/\lambda^2$。由 (5)，$Y_a/c$ 一致介于 $1/2$ 与 $1$，而 $(Y_a-Y_{2a})/c=a^2(A+B_1)/2+O(a^4(A+B_1))$。缩小一次 $a_0$ 即得 (4)。同样两份读数还给零场二点的估计 $\widehat c=(4Y_a-Y_{2a})/3$，相对误差至多 $Ca^4(A+B_1)$。若取三个剂量对 $(a,a),(2a,a),(a,2a)$，前稿的矩形积分同样给两种方向四阶修正的分别估计，其误差以两种修正的总量来控制。实际发生高斯端点与否仍待用原格输入决定。
