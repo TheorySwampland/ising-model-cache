@@ -65,6 +65,19 @@
 \]
 这个结论只选择单臂概率的子列。数值 \(3/2\le\rho\) 来自[临界 bubble 发散与 MMS 比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)。
 
+在 \(3/4\) 端点还可以去掉子列下界的次幂损失：
+\[
+ \limsup_{j\to\infty}2^{3j/4}\pi(2^j)>0 .
+ \tag{1d}
+\]
+先证 \(\limsup_n\chi_n/n^{3/2}>0\)。反设此比趋零，令 \(q(k)=G(ke_1)\)。MMS 蕴涵 \(q(k)\le C\chi_{Ck}/k^3=o(k^{-3/2})\)，从而 \(H_n=\sum_{k\le n}(k+2)q(k)=o(\sqrt n)\)。反射两点下界 \(q(n)\ge c/(\chi_{4n}+nH_{4n})\) 随即给出 \(n^{3/2}q(n)\to\infty\)，矛盾。反射式及原论文出处见[磁化率原稿 (3)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。磁化率单调，故在二次幂上也有这个正上极限。
+
+其次取 (1b) 中的 \(R=2r,n=r\)，得到
+\[
+ \sqrt{\chi_{2r}}-\sqrt{\chi_r}\le C r^{3/2}\pi(r).
+\]
+若 \(2^{3j/4}\pi(2^j)\to0\)，在 \(r=2^j\) 望远镜求和即得 \(\sqrt{\chi_{2^N}}=o(2^{3N/4})\)。具体地，将任意固定初段的和除以 \(2^{3N/4}\) 后趋零，尾部则由 \(\sup_{j\ge J}2^{3j/4}\pi(2^j)\) 乘一个可求和几何级数控制。这和第一步矛盾，证明 (1d)。
+
 ## 在假设二点指数存在时
 
 若 \(G(x)=|x|^{-1-\eta+o(1)}\) 于所有 \(|x|\to\infty\)，则 \(\chi_R=R^{2-\eta+o(1)}\)，且已知 \(0\le\eta\le1/2\)。对任意固定 \(t>0\) 在 (1) 取 \(R=\lceil n^{1+t}\rceil\)，有 \(\chi_{2n}/\chi_R\to0\)。取对数后令 \(t\downarrow0\) 得到
