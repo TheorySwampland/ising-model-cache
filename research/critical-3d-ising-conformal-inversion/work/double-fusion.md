@@ -13,8 +13,7 @@ $$
 该极限对分裂方向一致。用实际点对的中点作 $x,y$，与参照组取相同的两条内部边。按六条平方边长作线性插值，整个 Gram 矩阵线段可由实际三维四面体实现。在内部边长固定时，四条会变的边的对边也全是交叉边。若 $r+s<d/2$，这些边长始终在 $[d/2,2d]$ 内。故镜面导数界给出
 $$
  |U_{\rm actual}-U_{\rm ref}|
- \le \max_{[d/2,2d]}g\;\sum_{e\ {
-m cross}}
+ \le \max_{[d/2,2d]}g\;\sum_{e\in\mathrm{cross}}
           |g_e^{\rm actual}-g(D)|
  \le C_\Delta A^2 d^{-4\Delta}(r+s)/d.                 \tag{1}
 $$
@@ -105,7 +104,7 @@ $$
  \epsilon^{4\Delta-3}\operatorname{Cov}(E_\epsilon(f),E_\epsilon(h))
  \longrightarrow v_\rho\int f h .
 $$
-故原规范的欧氏方差发散，另行缩放后得到白噪声形式的二点核。高阶场律需要额外论证。当 $4\Delta=3$ 时，将 $u$ 的积分按半径分段，利用 $k(u)=[b+o(1)]|u|^{-3}$，得
+故原规范的欧氏方差发散，另行缩放后得到白噪声形式的二点核。其高阶场律及与磁场的独立性由[二次倾斜估计](tilted-square.md)确定。当 $4\Delta=3$ 时，将 $u$ 的积分按半径分段，利用 $k(u)=[b+o(1)]|u|^{-3}$，得
 $$
  \frac{\operatorname{Var}E_\epsilon(f)}{\log(1/\epsilon)}
  \longrightarrow 4\pi b\int f^2 .
