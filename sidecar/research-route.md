@@ -32,7 +32,7 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 路线设计采用 Owner 指定的[受控近似重整化](../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)和[证明普适类](../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md)，正文在 `research-discussion` 维护。
 
-Owner 提出的进一步路线启发是：证明到了 IR，依然保留“短程相互作用”的信息。具体讨论及对局部应力、平面读出和近似重整化的建议，见[让短程相互作用的信息保留到 IR](locality-and-universality.md)。
+Owner 提出的进一步路线启发是：证明到了 IR，依然保留“短程相互作用”的信息。具体讨论及对局部应力、平面读出和近似重整化的建议，见[让短程相互作用的信息保留到 IR](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/locality-and-universality.md)。
 
 各单元已写下从原模型假设通向目标的完整证明粗图，并说明相信它能够闭合的理由。以下各条的“下一目标”是进入粗图的局部起点；细化得到的关系、余量与差额应带回整张图，据此调整节点及分工。一次局部估计失败后，仍需考察同一思想下的其他实现。
 
