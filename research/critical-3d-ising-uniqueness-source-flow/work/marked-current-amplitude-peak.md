@@ -62,3 +62,5 @@ $$
 四腿估计及方差规范可见[全尺度振幅的原格求和](all-scale-marginal-amplitude.md)。令 $N$ 为[固定正窗的 Binder 判据](binder-amplitude-rigidity.md)所给的常数，选择同一 $a>0$ 使 $(N+2)a<c_3/a$。反设和 (7) 给 $(2+A_R)^N d_R\to0$，所以原场在全部趋晚整数宽上趋于归一化无质量 GFF。
 
 写 $V_R=E(\sum_x\psi(x/R)\sigma_x)^2$，则 $V_{2R}/V_R=E X_{1/R}(\psi(\cdot/2))^2\to2^5$。沿二幂相乘，得 $V_R=R^{5+o(1)}$。但 $V_R\asymp R^3\chi_R$，振幅反设和 $\chi_R\ge cR^{3/2}$ 使同一方差为 $R^{9/2+o(1)}$，矛盾。这证明 (1)。目前仍需控制这些强振幅尺度与其它晚宽之间的归一化源响应差。
+
+相邻单元也用标记宽环建立了全前缀的峰值界，并给出当前平方和与历史最大值的联合不等式。本文从固定窗 Binder 判据另行得到 (1)；本单元进一步确定峰值所在的晚宽区间，见[有限窗口](magnetic-amplitude-window.md)。[相邻单元的标记环证明](../../critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)

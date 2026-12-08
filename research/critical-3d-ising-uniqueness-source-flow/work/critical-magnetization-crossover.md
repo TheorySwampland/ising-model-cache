@@ -59,3 +59,10 @@ $$
  \frac{m(H)}{H^{1/3}(\log\log(1/H))^{2\sigma/3}}\to\infty .
 $$
 这一步继承加权电流与壳清除输入的复核状态。只取[多环峰值的原宽度](marked-current-amplitude-peak.md)，两项振幅的上极限还超过每一个固定的 $\log\log(1/H)$ 幂。[原均匀压力的块下界](../../critical-3d-ising-lorentzian/work/marginal-bubble-response.md)
+
+还可把两个导数和长度的增益放在**同一个**趋零正场。对[晚窗口振幅定理 (1)](magnetic-amplitude-window.md)所给的格壳半径 $r$，选取满足 $m(H)=\sqrt{q(r)}$ 的正场。由 (1) 得 $r_H\asymp r$，故
+$$
+ \min\{[m(H)^2m'(H)]^{1/2},\ [m(H)^{4/3}\xi(\beta_c,H)]^{3/2}\}
+                          \ge c A_r .
+$$
+在每个足够晚的窗口 $(\log X)^b\le r\le X$（固定 $0<b<1$），同一真实场的两项因而都达到该定理的峰值预算。只涉及 $m(H)/H^{1/3}$ 本身时，相邻单元已有更强的全小场 $[1+\log B_{\lfloor H^{-1/31}\rfloor}]^{1/3}$ 下界；对该下界直接求导不能推出这里对每个场值的 $m'(H)$ 结论。[相邻单元的场窗及共同 FK 记录](../../critical-3d-ising-two-point-renormalization/work/tree-rate.md)
