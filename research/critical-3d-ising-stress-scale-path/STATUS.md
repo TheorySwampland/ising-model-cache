@@ -1,5 +1,7 @@
 # 当前进展
 
+[递归平面切分](work/cut-body-ward.md)将原格独立刚性荷推广到没有共同时间排序的凸体；规定有限维磁窗时，在几乎所有互离平移位置可处理任意紧支应变（固定窗类须满足体内限制条件）。[向外降秩的窗组](work/stratified-body-ward.md)允许同体中不同支撑的普通磁窗重叠并任意重复；位移在指定星形核心刚性时，核心内还可加入任意多只完全自由的光滑磁窗。
+
 [Wick 配对扣除](work/wick-magnetic-contact.md)给每条实际切线的高阶连通磁矩局部 \(W^{s,1}\) 正则性（\(2\le s<3\)），同一子列的格室密度带任意小于三阶的逆最短距权强收敛。由此各磁阶的 Ward 连续目标都可取为局部有限测度；没有白接触时全是普通密度。[原纵向核](work/longitudinal-log-threshold.md)本身的可积性有精确对数阈值。[调制磁窗](work/magnetic-carrier-limit.md)在每条固定切线上按其实际结构因子归一后趋于独立复白噪声，并与原磁场渐近独立。[直接格上读数](work/native-carrier-cumulant.md)的未加频率归一的高阶累积量一致消失直到格频边界。
 
 [有限频率质量重建](work/finite-frequency-reconstruction.md)把轴向行列式变成逐格尺度的误差条：取其中 \(2k-1\) 个频比与基准即可构造至多 \(k\) 个正分量，任意固定频比区间上各阶误差至多 \(C D_k^{1/k}\)。在应力主线上，[预定普通窗](work/prescribed-body-ward.md)允许每一分时凸体任取一只支撑占满该体、可变号的光滑磁窗并任意重复；[纵向核的联合局部可积性](work/magnetic-deformation-density.md)覆盖全部磁阶及碰撞。[原格熵代价](work/entropy-cost.md)和[高质量窄带刚性](work/spectral-band-rigidity.md)分别控制无白接触的应力方差障碍和满足谱集中条件的完整 Gaussian Ward 分支。
