@@ -32,6 +32,8 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 路线设计采用 Owner 指定的[受控近似重整化](../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)和[证明普适类](../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md)，正文在 `research-discussion` 维护。
 
+关于最近邻信息在粗粒化与估计中的保留，以及不同研究目标与长程比较对象的关系，见[局域信息与普适类](locality-and-universality.md)。
+
 各单元已写下从原模型假设通向目标的完整证明粗图，并说明相信它能够闭合的理由。以下各条的“下一目标”是进入粗图的局部起点；细化得到的关系、余量与差额应带回整张图，据此调整节点及分工。一次局部估计失败后，仍需考察同一思想下的其他实现。
 
 采用近似轨迹时，各层可以调节模型并选择不同粗粒化方案。控制的是这些调节对所求性质的累积影响，并建立将结论传回原临界模型的比较。涉及磁源、归一化和带符号响应时，将它们纳入这一比较的完整记录。
