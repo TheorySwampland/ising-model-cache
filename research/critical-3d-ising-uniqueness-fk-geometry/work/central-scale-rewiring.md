@@ -1,6 +1,6 @@
 # 在每站概率为窗体积平方根倒数时重写局部键
 
-设 $\omega$ 服从原三维临界自由 FK 律，取固定 $b,c$ 及非负光滑紧支窗 $h$，$w_x=b_Rh(x/R)$，记 $Q(\xi)=\sum_{C\ {m in}\ \xi}(\sum_{x\in C}w_x)^2$。在 $B_{cR}$ 的 $N=O(R^3)$ 个中心上独立作 Bernoulli 选取，中心集合 $M$ 独立于 $\omega$，各站概率不超过 $p_R$。允许任意改写至少一端在某个 $B_b(z),z\in M$ 的键；改写可依赖整份原图及中心。全开、全关的极端记为 $\omega^+,\omega^-$。只要
+设 $\omega$ 服从原三维临界自由 FK 律，取固定 $b,c$ 及非负光滑紧支窗 $h$，$w_x=b_Rh(x/R)$，记 $Q(\xi)=\sum_{C\in\mathcal C(\xi)}(\sum_{x\in C}w_x)^2$。在 $B_{cR}$ 的 $N=O(R^3)$ 个中心上独立作 Bernoulli 选取，中心集合 $M$ 独立于 $\omega$，各站概率不超过 $p_R$。允许任意改写至少一端在某个 $B_b(z),z\in M$ 的键；改写可依赖整份原图及中心。全开、全关的极端记为 $\omega^+,\omega^-$。只要
 \[
           \sup_R p_R R^{3/2}<\infty,
        \qquad  \mathbb E|Q(\omega^+)-Q(\omega^-)|^k\longrightarrow0
