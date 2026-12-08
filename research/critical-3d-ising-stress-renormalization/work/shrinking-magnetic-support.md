@@ -1,6 +1,6 @@
 # 收缩到面、棱与零容量集的原格磁读数
 
-固定[入口方差归一化的一条实际磁子列](../input/foundation.md)，令 $A_R^2=R^3\chi_R$、$u_R=A_R/R^3$，$X_R(f)=A_R^{-1}\sum_x f(x/R)\sigma_x$，极限为 $X$。可在每格任意选取实的、振荡的、有号的线性磁槽 $Y_R=\sum_x l_{R,x}\sigma_x$，无需控制系数绝对值和。设 $\mathbb E Y_R^2\le1$，系数支撑于预定紧集 $E\subset\mathbb R^3$ 的 $\epsilon_R$ 邻域，$\epsilon_R\to0$。以 $H_C$ 记原磁二点范数 $\|g\|_C^2=\int\widehat C|\widehat g|^2d^3\xi/(2\pi)^3$ 的完备空间，$H_C(E)$ 为其中分布支撑于 $E$ 的闭子空间。对任意固定原磁多项式 $P$，有下述**所有磁阶**的最优读数公式
+固定[入口方差归一化的一条实际磁子列](../input/foundation.md)，取 $A_R^2=\operatorname{Var}(\sum_x\psi(x/R)\sigma_x)$，此稿记 $\chi_R=A_R^2/R^3$（与锐盒磁化率同阶），令 $u_R=A_R/R^3$，$X_R(f)=A_R^{-1}\sum_x f(x/R)\sigma_x$，极限为 $X$。可在每格任意选取实的、振荡的、有号的线性磁槽 $Y_R=\sum_x l_{R,x}\sigma_x$，无需控制系数绝对值和。设 $\mathbb E Y_R^2\le1$，系数支撑于预定紧集 $E\subset\mathbb R^3$ 的 $\epsilon_R$ 邻域，$\epsilon_R\to0$。以 $H_C$ 记原磁二点范数 $\|g\|_C^2=\int\widehat C|\widehat g|^2d^3\xi/(2\pi)^3$ 的完备空间，$H_C(E)$ 为其中分布支撑于 $E$ 的闭子空间。对任意固定原磁多项式 $P$，有下述**所有磁阶**的最优读数公式
 $$
  \sup_{(Y_R,\epsilon_R)}\limsup_R|\mathbb E[Y_R P(X_R)]|
   =\sup_{q\in H_C(E),\ \|q\|_C\le1}|\mathbb E[X(q)P(X)]|.             \tag{1}

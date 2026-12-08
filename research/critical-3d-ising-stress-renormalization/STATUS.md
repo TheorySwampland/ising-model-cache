@@ -1,8 +1,18 @@
 # 研究状态
 
-**2026-12-07。已在原临界自由态构造同一个介观齐次四次 Wick 平移力。对任意紧支位移、任意固定磁阶、包括彼此重叠的磁窗，它在同一磁子列给出完整标量平移 Ward 接触。对这只力，刚体内盒中不能由任何盒外原读数消去的均方误差为 $R^5\chi_b/b^5$ 阶。将有号磁响应移到应变支撑，构造可接受一般张量测试的局部对称应力，仍是主缺口。**
+**2026-12-07。在每条实际磁子列上，现已从原自旋构造可逐面相加的球外局部对称通量。预设两个不交源球时，各球均可放任意固定数目的重叠磁窗；在任一避开两球的闭面上，同一张量恰给所包围全部磁根的平移 Ward 导数。对沿某轴投影分离的有限多个源球，每球的平移荷也可分别测量。球和通量路径进入这项构造的校准。对不依赖磁源位置的一般应力，以及应力与磁源相遇时的全部接触，仍需证明。**
 
 ## 当前进展
+
+1. **球外各面的通量。** 每条连接相邻源球的细管承受两组磁根的相对平移。通过沿曲线的对称张量，每条管的散度只在端点球内有贡献，在全部球外测试任意紧支对称张量或分片光滑闭面，都使用同一列原格插入。任意有限互异点可预先用一组满足投影条件的小球隔开。一球只有一只磁窗时，另有由真实磁矩和质量谱给定的开面核，适用于另一球中任意固定磁词；严格时间夹层内其原格模板对球与中心通用。[有序多球与任意磁词](work/magnetic-source-ball-flux.md) · [一个磁根对一组磁根的质量分解](work/magnetic-word-exterior-stress.md) · [两磁核及夹层模板](work/two-source-exterior-stress.md)
+2. **一片整面的原局部制备。** 给定平面、面上一点和位移方向，可把担负整面平移的原自旋插入缩到该点，同时匹配两侧所有有正缓冲的磁词。原 Gibbs 层给有界条带转移算子；对去白的体磁窗在稀疏时间片上重标取样，借正能谱和唯一真空得到任意小柱内的算子稠密性。这移除了尖时磁迹、全律高斯及质量谱条件。加强构造还匹配两平行切面的反射 Gram。在有界的中心化普通磁读数中，夹层算子范数的最佳误差等于目标自身的范数。若正则二点非零，单靠坐标平板中的原数据实现两只固定远磁窗的小范围移窗实验，所有普通 $L^p$ 范数（$p>1$）均须发散。$N$ 张经过同一点的不同取向切面可由 $N$ 个归一化一致的两磁实验独立辨认，故有限个点模板无法统一承担这些整面响应。[原层构造](work/magnetic-slab-transfer.md) · [薄条代数](work/zero-width-transfer-algebra.md) · [反射乘积与算子范数](work/reflected-plane-translation.md) · [分离平板的定量代价](work/separated-slab-translation-cost.md) · [取向的维数下界](work/plane-translation-direction.md)
+3. **控制单点平移力的方差。** 任意有限读取半径的单点三次条件得分实际只含最近六邻星，其立方标量恰成二维。允许五次即可严格降低三次类的最小体方差。对两份给定边界的 Gibbs 样本逐层交换时，重排权仅依赖截面上的 $O(l^2)$ 个格点。由此得到自旋次数 $O(\log R)$、承担任意紧支位移及所有固定磁阶接触的原格力。在 $b=\lfloor R^{27/29}\rfloor$、$l=\lfloor c\sqrt{\log R}\rfloor$，方差至多 $C_hR^5(\chi_b/b^5)/\chi_l$。另以有限原格补核精确去掉 Wick 二次项和常数项，慢增次数后仍有同一全阶响应，普通方差为 $o(R^5\chi_b/b^5)$。[三次槽分类](work/cubic-score-rigidity.md) · [单点得分方差](work/single-site-score-relaxation.md) · [正的摘腿权](work/positive-single-site-score.md) · [逐层重排](work/layer-ordered-score.md) · [去二次后的力](work/wick-force-relaxation.md)
+4. **原格面片及其磁响应。** 闭面刚体置换中心差的普通均方中，至少 $1-e^{-cR^2}$ 的比例无法用小直径原读数之和、或用总次数 $\le c'R^2$ 的任意原多项式拟合。在一对相反斜向的磁对上作最佳局部投影，其介观系数有非零上极限当且仅当存在实际 Coulomb 高斯子列；若没有，面积铺置后的双跨二点收缩在所有固定磁阶至多 $C(b/R)^\eta$。在无白且满足幺正离散四点径向展开、$1/2<\Delta<1$ 的条件分支，计算出这只投影的维三自旋二电荷。该权为正时，定标并补回标量接触即可得到重叠磁窗的两源 Ward。[闭面方差与次数](work/translation-patch-variance.md) · [真实磁对投影](work/magnetic-pair-seam.md) · [原格尺度判据](work/magnetic-seam-scale.md) · [高斯面片](work/gaussian-magnetic-seam.md) · [共形四点分支](work/conformal-magnetic-seam.md)
+5. **界面上可保留的磁信息。** 对逐格任意选取的有号线性磁槽，方差有界且支撑趋向紧集 $E$ 时，它对整个实际磁场的条件均值由支撑在 $E$ 上的有限协方差范数分布给出。面、棱或点的细管内保留一只远磁平移读数的最小方差由真实谱确定；例如无白 Coulomb 棱上代价为对数。两磁乘积在逐腿绝对系数预算下也有可由原四磁协方差达到的同阶界。高斯分支的整面通量只需局部二次槽，在整条磁 Fock 空间强算子收敛。[收缩支撑的条件均值](work/shrinking-magnetic-support.md) · [面、棱、点的代价](work/magnetic-interface-capacity.md) · [双磁界及其下界](work/two-leg-interface-capacity.md) · [平面质量分辨](work/plane-magnetic-mass-resolution.md) · [高斯点制备](work/point-supported-plane-translation.md) · [整个 Fock 空间的强逼近](work/gaussian-plane-transfer-norm.md) · [有尖时迹的直接制备](work/regular-trace-plane-translation.md)
+
+**下一项原格估计。** 需要从固定源球的闭面电荷进入同一内禀局部张量。可先在两个不同源球布置共有的外区，对相同开面及相同磁窗比较局部密度，用质量分解给出的开面核测出两种校准的散度自由差；再控制改变源球或使磁窗接触应变时的同一混合分布。普通范数在正间隙平板上已有发散下界，可用本阶段支付的平行反射 Gram 开始检验跨取向的相容性。[原证明路线](input/direction.md)
+
+## 前一阶段的齐次四次力与多面体环层
 
 1. **齐次四次力的全阶接触。** 交叉使用两只均有单位条件摘腿权的原格三次槽。其中一只的一次 Wick 系数和严格正，另一只的一次槽正比于原格 $\Delta\sigma$。反对称组合逐格消去远端磁对，短对对每个固定阶的真实混合响应至多为 $C\chi_R\chi_{Cb}/b^5$。留下的齐次四次部分独自给出完整 Ward，任意 $R^{2/3}\ll b\ll R$ 可用；在 $\chi_R/R^2\to0$ 时还可取 $b=\lfloor\sqrt{\chi_R}\rfloor$。原正核三次得分本身在远离应变处仍有可测的有号发散，改用高阶矩匹配可单独控制两点收缩。[带缓冲的有号发散](work/buffered-quartic-shear.md)；[磁腿的矩匹配](work/moment-matched-cubic-force.md)；[无散度位移的四次构造](work/antisymmetric-cubic-shear.md)；[一般位移的四次构造及误差](work/quartic-translation-force.md)
 2. **四次力的体涨落。** 在普通涨落单位，同一个四次力趋于与磁切线独立、强度严格正的白场。取位移在内盒等于常矢量，允许在盒外用任意原自旋函数作最佳拟合，刚体盒中留下的均方误差仍为 $R^5\chi_b/b^5$ 阶。投去所有二磁多项式后，力的协方差谱在整个格点 Brillouin 区、三个方向均为 $\chi_b/b^5$ 阶。在总动量零处定量非零的四磁顶角还排除了该候选逐格等于有限程散度；所有方差保持最优阶的有号磁腿也有这种顶角读数。[独立白涨落与顶角](work/quartic-force-fluctuation.md)；[内盒条件方差与全波数界](work/quartic-force-interior-variance.md)；[有号核的统一界](work/quartic-vertex-window-bound.md)
