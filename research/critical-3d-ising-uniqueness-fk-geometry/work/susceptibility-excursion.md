@@ -1,5 +1,7 @@
 # 磁化率低增长尺度前后的两个场极限
 
+采用相邻单元后来核对的[原格平面删键估计](../../critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)，所有充分大尺度都有 $\chi_R\ge cR^{3/2}$、$G(Re_1)\ge cR^{-3/2}$。再采用[逐尺度振幅定理](../../critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)，这两个边际振幅均趋于无穷。因此本文关于更深低谷的结论记录了只用反射与滑动界时的条件推论；在上述仓内输入下，其前提已从三维原模型排除。
+
 取原三维最近邻临界自由态，$\chi_n=\sum_{x\in[-n,n]^3}G(x)$。写
 \[
  u=\liminf_{n\to\infty}\frac{\log\chi_n}{\log n},\qquad
