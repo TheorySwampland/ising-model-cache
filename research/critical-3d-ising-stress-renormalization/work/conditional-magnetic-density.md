@@ -7,6 +7,8 @@ $$
 $$
 常数不依赖所选切线。原格上给定立方的全部外自旋，对按[局部磁矩矩阵稿](conditional-block-moment.md)定义的 $Z+\delta J$ 有相同的一致估计。该格点版本也允许固定多项式窗乘立方指示。格点律本身是离散的，加入的独立噪声只用于构造有限范数的对照和估计。
 
+所用的外部条件 Fourier 衰减亦见[原切线的外磁条件密度](https://github.com/ACACIA0047/ising-model-cache/blob/d991c6ef76f3c8e3cf3bcaf44b466373d17a20db/research/critical-3d-ising-uniqueness-scale-path/work/exterior-magnetic-density.md)。[有号窗的条件正密度](https://github.com/ACACIA0047/ising-model-cache/blob/d991c6ef76f3c8e3cf3bcaf44b466373d17a20db/research/critical-3d-ising-uniqueness-scale-path/work/positive-smooth-projection.md)还给出每个固定有限内窗族的几乎处处外边界上，各个紧集的密度下确界为正。式 (1) 的带权 Fisher 积分与下文形变得分只需要密度及其导数的上界。
+
 ## 外部条件与 Fourier 界
 
 对固定 $e\in S^{d-1}$，$e\cdot f$ 在一只严格内盒同号、模有正下界。由单位球紧性可统一盒宽、模的下界与梯度上界。故[条件特征函数估计 (2)](conditional-block-moment.md)的证明逐字适用。立方尺度 $l\asymp R$，入口单位 $A_R$ 与 $\sqrt{v_l}$ 之比上下有界，由固定倍率磁化率比较得到。于是对格点 $\varphi_\eta(t)$，$\mathbb E|\varphi_\eta(t)|\le C\exp(-c|t|^{2/5})$ 直至 $c A_R$。取严格在外的有限多个光滑磁测量的任一有界连续函数 $H$，其原格版本从充分细格起对 $\eta$ 可测。固定 $t$ 取极限便有
