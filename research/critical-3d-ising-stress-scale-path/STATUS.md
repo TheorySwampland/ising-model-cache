@@ -1,5 +1,7 @@
 # 当前进展
 
+[有限频率质量重建](work/finite-frequency-reconstruction.md)把轴向行列式变成逐格尺度的误差条：取其中 \(2k-1\) 个频比与基准即可构造至多 \(k\) 个正分量，任意固定频比区间上各阶误差至多 \(C D_k^{1/k}\)。在应力主线上，[预定普通窗](work/prescribed-body-ward.md)允许每一分时凸体任取一只支撑占满该体、可变号的光滑磁窗并任意重复；[纵向核的联合局部可积性](work/magnetic-deformation-density.md)覆盖全部磁阶及碰撞。[原格熵代价](work/entropy-cost.md)和[高质量窄带刚性](work/spectral-band-rigidity.md)分别控制无白接触的应力方差障碍和满足谱集中条件的完整 Gaussian Ward 分支。
+
 [分时凸体的局部原应力](work/radial-body-ward.md)允许每体独立选一边界中心及任意正光滑帽。每体磁窗的角剖面可自由变化，仅沿本体半径要求准解析；同一张量允许任意重复、重叠和源内应变。[普通磁律的平移得分](work/separated-fisher-score.md)在正白接触且规则协方差局部平方可积时，对足够小的分离源球给全阶有限方差。一般普通光滑磁窗仍缺乏不依赖窗类的共同局部张量；[法向频率预算](work/normal-frequency-ward.md)给出一个具体可检验的两磁目标。
 
 [原格结构因子](work/lattice-structure-factor.md)在每条磁子列的非零动量紧区有全阶导数极限；有限个轴向格动量的行列式趋零即可检出有限谱 Gaussian 切线以及进一步的白或 Coulomb 端点。[两磁源外延拓](work/normal-frequency-ward.md)在固定阶紧性下等价于九个法向上的二进频率测试。
