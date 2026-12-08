@@ -1,6 +1,12 @@
 # 热磁化转折振幅
 
-**本轮进展。** 以整盒四阶矩传递 Lee–Yang 热迹，证明每个相关体积至少有常数个体相零点落在 $[c(r^3D)^{-1/4},C\sqrt{B_\beta}/\chi^{3/2}]$。正则对数分支的上端降至 $C h_0(\log r)^{3a+1/2}$，去掉了原来的 $\sqrt{1+\log\log r}$。若真实首次转折相对这一上端仍推迟，固定宽度比自由盒的首零就须进一步提前。[体相零点计数](work/zero-transfer.md)
+**本轮进展。** 在平方边际分支，用真实高温态构造了同一列 $\beta_j\uparrow\beta_c$，使按磁化率加权的 Lee–Yang 零点逆平方的归一方差下极限严格超过 $1/3$。证明把各温度的磁化响应增量写成概率律，并比较其均值随温度的累计增长。在同一列上，实场 $\sqrt u\,h_b$ 处至少保留 $e^{-4u}-o(1)$ 比例的零场热斜率，其中 $h_b=\sqrt{6\chi/D}$。[实场响应与零点方差](work/thermal-sequence.md)
+
+在正则对数分支，精确临界热力学极限的累计正虚零点密度满足 $c h^{4/3}L_h^{(2a-2)/3}\le\mathfrak n_c((0,h])\le C h^{4/3}L_h^{2a+1}$，$L_h=1+\log(1/h)$。在满足温差条件的每个空间尺度 $k$ 上，还定位了至少 $c/k^3$ 的同温体相零点密度。仅有平方边际幂次时，仍得临界密度 $h^{4/3+o(1)}$。对有限自由盒，另证未加权累计计数的每站误差一致至多 $3/L$；在高温侧，按磁化率加权后，盒与体相在对数场轴上的 Lévy 距离至多 $C\sqrt{r/L}$。[临界与高温侧的零点密度](work/critical-zero-density.md) · [有限盒的谱分布误差](work/zero-budget.md)
+
+原零场双流的有源簇体积 $N$ 满足全阶矩界 $\mathbb E_*N^k\le k!C^k\chi(\chi+T)^{k-1}$，其中 $T=(G*G*G)(0)$ 是同温三角图。证明将同一簇的两种指数权重写成双层模型的磁化率，再以真实面内键的恢复代价控制配分函数比。[有源簇体积的指数矩](work/occupation-law.md)
+
+**热侧零点与首次转折。** 以整盒四阶矩传递 Lee–Yang 热迹，证明每个相关体积至少有常数个体相零点落在 $[c(r^3D)^{-1/4},C\sqrt{B_\beta}/\chi^{3/2}]$。正则对数分支的上端降至 $C h_0(\log r)^{3a+1/2}$，去掉了原来的 $\sqrt{1+\log\log r}$。若真实首次转折相对这一上端仍推迟，固定宽度比自由盒的首零就须进一步提前。[体相零点计数](work/zero-transfer.md)
 
 对真实首次转折也得到了以零场热数据表示的上界。令 $v=\chi(\beta)$，$s$ 为 $m_\beta(h)/h$ 降到 $v/2$ 时的场，$h_b=\sqrt{6v/D}$、$N=1+\lceil\log_2(4s/h_b)\rceil$。则 $H_1\le C\sqrt{N/v}\int_{\beta(cv/N)}^{\beta(v)}\sqrt{B_\gamma}\,d\gamma$，其中 $\beta(x)$ 是磁化率的反函数。在正则对数分支，若 $g$ 沿列有正下界，还得到 $H_1/h_0\lesssim (\log r)^a/\sqrt{1+\log\log r}$。[首次转折的温差界](work/thermal-width-turn.md) · [磁质量、矩半径与场强](work/length-comparison.md)
 
