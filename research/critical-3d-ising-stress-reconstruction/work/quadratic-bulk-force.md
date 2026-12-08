@@ -38,6 +38,18 @@ If \(c>0\) and \(D_v\in L^2(U^2)\), (2) makes \(Q(H)\mapsto\int D_v H\) a bounde
 \]
 For instance one constructs the vector by solving the finite Gram systems of a growing linearly independent list of symmetrized smooth product kernels dense in \(L^2(U^2)\), with right hand sides from (3). Coercivity in (2) gives invertibility. Approximate this vector by the corresponding finite quadratic sums of **unchanged original** lattice magnetizations and subtract their native means. For each stage the Gram norm and pair readings converge by ordinary magnetic moment convergence. A slow diagonal gives covariance convergence for all compact smooth magnetic tests and convergence of the ordinary variances to the minimum. To justify the common diagonal, enforce accuracy on a countable dense list of smooth pairs and on the variance at each stage. Bounded insertion norm, the common magnetic moment seminorm and Schwarz extend this to every smooth pair.
 
+## Relation to the score built from the white component
+
+In the same intrinsic positive-contact branch, the [earlier white-component score](https://github.com/ACACIA0047/ising-model-cache/blob/ca89f6650ad158b0610cae357dca73d272d00e58/research/critical-3d-ising-stress-renormalization/work/white-contact-shear.md) gives an explicit representative of variance \(\|D_v\|_2^2/(2c^2)\). In suitably small boxes the [all-order density score](https://github.com/ACACIA0047/ising-model-cache/blob/ca89f6650ad158b0610cae357dca73d272d00e58/research/critical-3d-ising-stress-renormalization/work/all-order-shear-score.md) goes further and acts on every magnetic moment. These results use the original Gibbs splitting. The minimization here needs only quadratic magnetic probes, on cubes of arbitrary size and on their exhaustion.
+
+In fact the right-hand inequality in (4) is **strict** on each bounded cube whenever \(K\ne0\) and \(D_v|_{U^2}\ne0\) is square integrable. Write \(X=Y+W\) with the independent white field \(W\), and denote by \(\Gamma_U\) the positive bounded operator representing the covariance of centered magnetic quadratics on the real symmetric Hilbert–Schmidt kernels. Decomposing into white degrees zero, one and two gives
+\[
+ \langle H,\Gamma_U H\rangle=
+     \operatorname{Var} Q_Y(H)+4c\|K_U^{1/2}H\|_{\rm HS}^2
+                      +2c^2\|H\|_{\rm HS}^2 .
+\]
+For finite rank this follows by conditioning on \(Y\) in the mixed term \(2YHW\). Equation (2) extends the three orthogonal pieces by density. The nonzero regular covariance operator \(K_U\) is injective: extending a compactly supported \(L^2(U)\) function by zero, each Yukawa quadratic form is strictly positive unless that function vanishes, by its strictly positive Fourier multiplier. Thus \(\Gamma_U-2c^2I\) has trivial kernel. The minimum variance is exactly \(\langle D_v,\Gamma_U^{-1}D_v\rangle\), attained by the original magnetic quadratic with kernel \(\Gamma_U^{-1}D_v\). The spectral theorem now gives strict inequality for every nonzero derivative. Equivalently the white-component score loses a strictly positive variance on orthogonal projection to the measured quadratic space. The size of that reduction is determined by the actual four-point function.
+
 ## The shear criterion, including all-space sources
 
 The diagonal multiplication in (3) is singular with respect to six-dimensional volume wherever \(c\operatorname{div} v\ne0\). For the regular term the upper bound above proves local square integrability when (1) holds. Conversely if \(e(v)=\operatorname{sym}\nabla v\ne0\) at an interior point of \(U\), choose a small ball and a cone of directions on which the quadratic form of \(e(v)\) has constant sign and magnitude bounded below on unit vectors. Integration along short segments gives
