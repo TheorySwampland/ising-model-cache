@@ -1,0 +1,38 @@
+# Four sharp cubes determine all translation Ward contacts
+
+Fix the native critical Ising state, the [single-window normalization and magnetic moment subsequence](../input/foundation.md), and the positive strain-pairing sign. Let \(F_a\) be any fixed product of unchanged smooth compact magnetic sources and write \(G_F(v)\) for its limiting Ward variation, including its magnetic contacts. Fix any physical length \(l>0\). For one proposed symmetric native tensor sequence, the full one-insertion **strain** identity on every compact smooth velocity follows from comparison with original closed translations of just the four axis-aligned cubes of side lengths
+\[
+                           l,\quad \sqrt2\,l,\quad \sqrt3\,l,\quad \sqrt5\,l .
+\]
+Each cube is tested in its translation variable against ordinary compact smooth scalar functions. The three displacement directions are independent. The proof gives a fixed compactly supported inversion of finite distributional order. It requires no prior convergence of the sequence on other strains and no behavior at spatial infinity. All tests and comparisons use the same tensor and magnetic subsequence. Construction of a local tensor passing these four comparisons remains a physical input. Additional tests of the tensor on general symmetric masks concern existence of its open components.
+
+## The actual regional readings
+
+Use anchored cubes \(Q_i=[0,L_i]^3\) and \(B_i=1_{Q_i}\). Let \(D_{a,y,i}\) be the lattice sites with \(ap\in y+Q_i\). For direction \(e_j\) use the signed one-step copy likelihood \(J_{a,j}(D)\) in the [closed regional shape identity](rough-collar-shape.md). Write \(e(v)=\operatorname{sym}\nabla v\). The proposed calibration is that for every compact smooth \(w\) the difference
+\[
+ \left\langle T_a(e(e_j(B_i*w)))F_a\right\rangle
+ -\int w(y)\left\langle J_{a,j}(D_{a,y,i})F_a\right\rangle dy
+                   \longrightarrow0 .                                   \tag{1}
+\]
+The candidate flux on a hard cube is thereby defined as a distribution in its center. Differentiation and the center integral take place before sampling the resulting smooth tensor mask on the mesh. Point evaluations of a stress on polygonal faces are unnecessary.
+
+The second term tends to \(G_F(e_j(B_i*w))\) on every tangent. Indeed the shape identity has leading term \(a^3\sum_{p\in D}g_{a,j}(ap)\) with the original smoothed pinned force. Its remainder is uniformly \(o(1)\) for sets in the compact swept by the cube, including all its translations; its bound uses only the enclosing volume and the original box susceptibility estimates. Integrating the leading term against \(w\) gives precisely the smooth convolution weights on the lattice. Magnetic convergence and the original force identity give the assertion. Uniform versions on fixed smooth compact test families follow from the same estimates. This argument allows either magnetic source of a pair, or every source at any fixed order, to meet any of the cube faces.
+
+## Compact inversion for the four lengths
+
+Convolution here is in real space. First take two one-dimensional intervals of lengths \(u,v\) from the list. Their ratio \(v/u=\alpha\) is quadratic irrational. For an integer \(k\ne0\), \(\operatorname{dist}(k\alpha,\mathbb Z)\ge c/|k|\), by applying the integer quadratic equation for \(\alpha\) at the nearest rational \(m/k\) and bounding its linear factor associated to the other root. The periodization of \(b_v=1_{[0,v]}\) to the circle of circumference \(u\) has convolution multiplier \((1-e^{-2\pi i k v/u})/(2\pi i k/u)\) of modulus at least \(c'|k|^{-2}\) at each nonzero Fourier index, with zero-frequency multiplier \(v>0\). Thus on this circle there is a finite-order distribution \(D\) with \(b_v*D=\delta_{\rm circ}\): the reciprocal multipliers grow at most quadratically. Use periodization as pushforward to the circle, with periodic convolution normalized consistently with ordinary Lebesgue convolution.
+
+Choose a smooth compact cutoff \(\theta\) whose translates by \(u\mathbb Z\) sum to one, obtained by normalizing a positive covering bump by its periodic sum. Let \(V=\theta D_{\rm per}\), where \(D_{\rm per}\) is the periodic lift of \(D\) to the line. The compact distribution \(H=\delta-b_v*V\) has zero periodization. Let \(U=\sum_{k\ge0}(\tau_{ku}H')\), where positive shifts move the support to the right. This is locally finite. Beyond the right end of \(\operatorname{supp}H\) the sum equals the full periodization of \(H'\), which vanishes; below the left end it is already zero. Hence \(U\) is compactly supported. Telescoping gives \((b_u*U)'=U-\tau_u U=H'\); the compactly supported difference is zero. We have proved the distributional identity
+\[
+                            b_u*U+b_v*V=\delta .
+\]
+
+Apply this identity on each coordinate axis to every pair of lengths in the four-element list, embedding the one-dimensional distributions with delta functions in the other coordinates. Convolve all eighteen identities. In each term of the expanded product, for each axis the set of chosen lengths meets every pair of lengths and hence misses at most one length. Across the three axes some length is present in every axis. Factor its three interval kernels out of the term. They form exactly one sharp cube. Grouping the remaining compact distributions proves that fixed finite-order compact distributions \(A_i\) satisfy
+\[
+                              \sum_{i=1}^4 B_i*A_i=\delta_0 .              \tag{2}
+\]
+For any compact smooth scalar \(v_j\), the four functions \(w_{ij}=A_i*v_j\) are compact and smooth. Their supports lie in a fixed enlargement of the original support, with seminorm bounds involving only a finite loss of derivatives. Equation (2) is an exact smooth identity before taking any lattice limit. Sum (1) over these finitely many weights and directions to obtain \(\langle T_a(e(v))F_a\rangle\to G_F(v)\). Conversely the full strain identity gives all comparisons in (1). If the magnetic arguments vary as joint tests, apply these same continuous operators in the velocity coordinate, independently of every magnetic label. Equivalently one may use the usual test-function tensor product theorem after jointly bounded convergence on product tests.
+
+The number four is minimal among finite families of unweighted axis-aligned cubes for this inversion on testing functions. For at most three lengths choose distinct coordinate directions and a momentum with the corresponding components \(2\pi/L_i\). Every cube multiplier vanishes there. The associated real plane wave is a nonzero tempered distribution invisible to all their translates. This sharpness is for reconstruction of general distributions from cube readings; it makes no claim that an actual Ising residual equals that plane wave.
+
+There is a lower-loss version on Schwartz center weights. In each coordinate, at most one of the four interval multipliers can have modulus smaller than \(c(1+|k|)^{-2}\) at frequency \(k\), with a common sufficiently small \(c>0\). On bounded frequency ranges this follows by compactness and the lack of common zeros for a pair. At large \(|k|\) simultaneous smallness for two lengths would put both \(u k/(2\pi)\) and \(v k/(2\pi)\) within \(C c/|k|\) of integers, contradicting the same quadratic irrational bound. One cube is therefore good in all coordinates, so \(\sum |\widehat B_i(\xi)|^2\ge c'(1+|\xi|)^{-12}\). The multipliers \(\overline{\widehat B_i}/\sum |\widehat B_j|^2\) give Schwartz weights since all their derivatives grow at most polynomially. Their norms from \(H^{s+6}\) to \(H^s\) are bounded. Compact support is provided by (2) when required.
