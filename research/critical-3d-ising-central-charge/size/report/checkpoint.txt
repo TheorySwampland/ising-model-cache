@@ -1,0 +1,6 @@
+warm-a: spin count 42144192; energy 0.32962220116 and magnetization 0.01143578693 agree.
+quick-a: spin count 42144192; energy 0.32982702180 and magnetization 0.02823753271 agree.
+full-a: spin count 42144192; energy 0.33029497082 and magnetization -0.06453506096 agree.
+warm-b: spin count 42144192; energy 0.33052219074 and magnetization 0.04674300079 agree.
+quick-b: spin count 42144192; energy 0.32971755634 and magnetization -0.00605654037 agree.
+full-b: spin count 42144192; energy 0.33052804366 and magnetization -0.06684826227 agree.
