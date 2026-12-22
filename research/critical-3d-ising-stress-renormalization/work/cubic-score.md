@@ -26,7 +26,7 @@ Here $k_b(0)=0$, $\sum|k_b|\le C/b$, $\|k_b\|_\infty\le Cb^{-4}$, and its discre
 
 ## Replacing the contact weight at the required normalization
 
-Write $F_i=X_a(f_i)$, $u_R=A_R/R^3$, and $Z_x=Rd_{b,x}/u_R$. The finite-order Ising pairing bound from the [pinned multipole calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md) gives, for fixed finite $t\ge 2$ and $|z|\le b$,
+Write $F_i=X_a(f_i)$, $u_R=A_R/R^3$, and $Z_x=Rd_{b,x}/u_R$. The finite-order Ising pairing bound from the [pinned multipole calculation](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md) gives, for fixed finite $t\ge 2$ and $|z|\le b$,
 $$
 \|Z_x\|_t\le C_t(R/b)^{5/2},\qquad
 \|Z_{x+z}-Z_x\|_t\le C_t (|z|/b)(R/b)^{5/2}.
@@ -47,7 +47,7 @@ R^{-3}\sum_x H(ax)\mathbb E[(w_x-\bar w) Z_x\prod_{j\in I}F_j].
 $$
 The fixed source product is the same on every site. Hölder, boundedness of $w$, and the increment estimate bound the freezing error by $C(R/b)^{5/2}(\ell/b+\ell/R)$. The block-mean bound and Cauchy–Schwarz bound the frozen term by $C(R/b)^{5/2}\ell^{-1/2}$. Use whole cubes covering the support, extending $H$ by zero. Taking $\ell=\lfloor b^{2/3}\rfloor$ gives $O(R^{5/2} b^{-17/6})$.
 
-Now expand $\prod F_i$ at $x$ as in the [pinned contact identity](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md). Replacing the omitted-site products with the full ones, including higher collisions, costs at most $C R/\chi_R$ after $R\sum_x$ because $d,w$ are uniformly bounded. The singleton contribution has $H=hf_i$ and exact prefactor $R/A_R$ for $d$, i.e. $R^{-3}$ for $Z$. The preceding bound replaces $w$ by its mean. For the constant weight the shift of $d$ onto $H$ gives $D_a(J_b*H)$ with samples at physical offsets $av$. Its error from $\partial_\nu H$ in sup norm on a fixed compact is $O((b/R)^2+R^{-2})$ by symmetry and Taylor expansion. Apply the magnetic pairing bound for this last replacement. Consequently
+Now expand $\prod F_i$ at $x$ as in the [pinned contact identity](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md). Replacing the omitted-site products with the full ones, including higher collisions, costs at most $C R/\chi_R$ after $R\sum_x$ because $d,w$ are uniformly bounded. The singleton contribution has $H=hf_i$ and exact prefactor $R/A_R$ for $d$, i.e. $R^{-3}$ for $Z$. The preceding bound replaces $w$ by its mean. For the constant weight the shift of $d$ onto $H$ gives $D_a(J_b*H)$ with samples at physical offsets $av$. Its error from $\partial_\nu H$ in sup norm on a fixed compact is $O((b/R)^2+R^{-2})$ by symmetry and Taylor expansion. Apply the magnetic pairing bound for this last replacement. Consequently
 $$
 R\sum_x h(ax)\,\mathbb E[L_x\prod_i F_i]
 =\sum_i\mathbb E[X_a(\partial_\nu(h f_i))\prod_{j\ne i}F_j]

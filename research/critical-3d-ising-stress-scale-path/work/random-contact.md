@@ -9,7 +9,7 @@ $$
      E_{\rm env}[d_e\mid(J_f)_{f\ne e}]\le t_R,\qquad
                  t_R\chi_R\le K(R),\quad M_R\to\infty .                \tag{1}
 $$
-$K(R)\uparrow\infty$ 可选充分慢且至多为 $\log(2+R)$。对各键在给定其余键后以概率至多 $p_R$ 完全删除的环境可取 $t_R=\beta_c p_R$。凸函数 $e^{2d}$ 的割线界把 (1) 变为[随机键磁场比较原稿](https://github.com/ACACIA0047/ising-model-cache/blob/07a8d7d34a8ed79329da0111a734af6b691c0f90/research/critical-3d-ising-uniqueness-source-flow/work/random-bond-window.md)的条件指数矩预算，$K$ 取相应较小常数倍。故给定环境的归一磁矩和原临界矩之差在环境 $L^1$ 中趋零，给定环境的磁矩始终受临界绝对窗配对支配。
+$K(R)\uparrow\infty$ 可选充分慢且至多为 $\log(2+R)$。对各键在给定其余键后以概率至多 $p_R$ 完全删除的环境可取 $t_R=\beta_c p_R$。凸函数 $e^{2d}$ 的割线界把 (1) 变为[随机键磁场比较原稿](https://github.com/TheorySwampland/ising-model-cache/blob/07a8d7d34a8ed79329da0111a734af6b691c0f90/research/critical-3d-ising-uniqueness-source-flow/work/random-bond-window.md)的条件指数矩预算，$K$ 取相应较小常数倍。故给定环境的归一磁矩和原临界矩之差在环境 $L^1$ 中趋零，给定环境的磁矩始终受临界绝对窗配对支配。
 
 在 $C_y=\{v:|y-v|_1<l\}$ 内，仍置 $V_y=2^{-|C_y|}\sigma_y/\pi^c_{C_y}(\sigma_{C_y}\mid\sigma_{C_y^c})$。写 $E_y$ 为触及此块的边集，$B_y=\sum_{e\in E_y}d_e$，$A_y$ 为中心至块外的全部不自交最短或更长的出块路的权重和，每条在块内行走至第一枚块外顶点，权重为所经过 $d_e$ 之积。图固定，$B_y,A_y$ 均有一致有限上界。源为 $bj$，在给定外部后的一个块上有
 $$
@@ -38,4 +38,4 @@ $$
 $$
 这里 $P$ 选正偶次数、$Q$ 选正奇次数，使张量磁偶；系数可逐项对称化。误差的环境 $L^1$ 与所有固定磁阶共用同一原磁子列。每个正距外部读数趋零；在原态，所有标号未被命中时，每个格距已严格为零。这使原态中把 $-j\partial_\nu m_j$ 改写为 $(\partial_\nu j)m_j$ 所需的局部迹项，以及完全重合的守恒改进，也可以用同一套自旋读数穿过强的随机删键。对任意高但固定的源次数无需将 $l$ 随次数加深，代价在不同标号的小块数及其系数。
 
-若另有一条位置已知的坐标直线，允许其触及的所有键任意删弱，可对任一上述锚求和只取所有小块都避开该线的锚。在固定物理档的紧区中，至多舍去 $O_{k,l}(R)$ 个格锚；对固定磁窗、固定磨光与有限源差分，它们在目标黎曼和中的总权为 $O_{k,l}(R^{-2})$。实际插入在临界与改键两侧均用这一确定性掩膜。其余小块仍用 (2)–(3)，远部 $Y$ 与普通源允许穿线，由[整条线缺陷与随机删键的磁律比较](https://github.com/ACACIA0047/ising-model-cache/blob/cc552f74cd5f53059a57f17a4280625f2fb36876/research/critical-3d-ising-uniqueness-source-flow/work/line-defect.md)给同一磁极限；此合并情形按该文全格的体内温差假设。掩膜随选定线的位置改变，未作掩膜的强线误差不由上述概率估计控制。
+若另有一条位置已知的坐标直线，允许其触及的所有键任意删弱，可对任一上述锚求和只取所有小块都避开该线的锚。在固定物理档的紧区中，至多舍去 $O_{k,l}(R)$ 个格锚；对固定磁窗、固定磨光与有限源差分，它们在目标黎曼和中的总权为 $O_{k,l}(R^{-2})$。实际插入在临界与改键两侧均用这一确定性掩膜。其余小块仍用 (2)–(3)，远部 $Y$ 与普通源允许穿线，由[整条线缺陷与随机删键的磁律比较](https://github.com/TheorySwampland/ising-model-cache/blob/cc552f74cd5f53059a57f17a4280625f2fb36876/research/critical-3d-ising-uniqueness-source-flow/work/line-defect.md)给同一磁极限；此合并情形按该文全格的体内温差假设。掩膜随选定线的位置改变，未作掩膜的强线误差不由上述概率估计控制。

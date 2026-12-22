@@ -580,7 +580,7 @@ variance contact.
 
 The larger spatial block is a distinct operation from the
 finite-time thermal quotient in the newly read
-[TQ](https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/thermal-response-quotient.md).
+[TQ](https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/thermal-response-quotient.md).
 The subsequent [TBS][TBS] note supplies an actual overlapping-block
 semigroup quotient with joint budget
 \((L_R+1)^4t_R=o(\Theta_R^{1/3})\). Its retained score
@@ -626,6 +626,6 @@ conformal-limit claim.
   coupling used in ERC24. No new external correlation
   inequality is assumed here.
 
-[GOP]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md
-[TBS]: https://github.com/ACACIA0047/ising-model-cache/blob/14498d1dd732da587d4f1fb170b9e32a9ef8da6e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/thermal-block-semigroup.md
+[GOP]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md
+[TBS]: https://github.com/TheorySwampland/ising-model-cache/blob/14498d1dd732da587d4f1fb170b9e32a9ef8da6e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/thermal-block-semigroup.md
 

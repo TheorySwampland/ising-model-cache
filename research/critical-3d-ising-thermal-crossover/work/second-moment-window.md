@@ -14,7 +14,7 @@ $$
  \le C\chi^2 E\big[\min(R_1,R_2)^3\,
                          \mathbf1_{\max(R_1,R_2)>L/3}\big].                  \tag{1}
 $$
-对全和去掉指标也成立。逐四端选一个距离最近的有标号端对并把第一端平移至零；原来的锚定求和对重标号及重锚不变，至多六种选择。将近对写为 $0,w$，余两端写为 $u,w+v$。换源给 $H\le2G_\beta(0,u)G_\beta(0,v)$。近对的定义给 $|w|\le\min(|u|,|v|)$，所以在保持 $u,v$ 时 $w$ 至多有 $C(1+\min(|u|,|v|))^3$ 种。四端由长度 $|u|,|w|,|v|$ 的三条边连通，直径条件使至少一条配对位移长于 $L/3$。去掉其余条件后，两条位移可各自独立求和。这也处理了重合标号。用最长配对支付直径会得到单根位移的三阶截尾矩。[原单腿直径尾界 (8)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/massive-sharp-window.md) · [四点换源上界](https://arxiv.org/abs/1912.07973)
+对全和去掉指标也成立。逐四端选一个距离最近的有标号端对并把第一端平移至零；原来的锚定求和对重标号及重锚不变，至多六种选择。将近对写为 $0,w$，余两端写为 $u,w+v$。换源给 $H\le2G_\beta(0,u)G_\beta(0,v)$。近对的定义给 $|w|\le\min(|u|,|v|)$，所以在保持 $u,v$ 时 $w$ 至多有 $C(1+\min(|u|,|v|))^3$ 种。四端由长度 $|u|,|w|,|v|$ 的三条边连通，直径条件使至少一条配对位移长于 $L/3$。去掉其余条件后，两条位移可各自独立求和。这也处理了重合标号。用最长配对支付直径会得到单根位移的三阶截尾矩。[原单腿直径尾界 (8)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/massive-sharp-window.md) · [四点换源上界](https://arxiv.org/abs/1912.07973)
 
 例如 $D\le C\chi^2(ER^{3/2})^2$，这项无截尾总量估计已见 Fernández–Fröhlich–Sokal (14.50)；(1) 保留的是直径与两条实际磁腿的联合约束。在 $R_1>L/3$ 上用 $\min(R_1,R_2)^3\le R_1 R_2^2$，独立性及二阶矩给
 $$
@@ -26,11 +26,11 @@ $$
 $$
  g\le C\big[((1+T)/r)^3+\alpha^2(1+\log(1/\alpha))^3\big].              \tag{3}
 $$
-确实 $E\min(R_1,R_2)^3$ 的层蛋糕积分含尾概率的平方。在 $v>1+T$ 用 $P(R>v)\le\min(\alpha,Ce^{-cv/r})$，在 $Cr(1+\log(1/\alpha))$ 分割积分即得 (3)。该指数尾来自原二点的加权可和性。尤其 $g\le C(s/r)^3$，$s/r\to0$ 时 $A=g z^2\to0$，由[原首次下降下界 (6)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md) 得 $H_1/h_0\to\infty$。这些结论不要求临界二点正则变化。
+确实 $E\min(R_1,R_2)^3$ 的层蛋糕积分含尾概率的平方。在 $v>1+T$ 用 $P(R>v)\le\min(\alpha,Ce^{-cv/r})$，在 $Cr(1+\log(1/\alpha))$ 分割积分即得 (3)。该指数尾来自原二点的加权可和性。尤其 $g\le C(s/r)^3$，$s/r\to0$ 时 $A=g z^2\to0$，由[原首次下降下界 (6)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md) 得 $H_1/h_0\to\infty$。这些结论不要求临界二点正则变化。
 
 ## 在二阶矩半径上返回临界
 
-Markov 给 $P(|X|\le 2s)\ge3/4$，故 $\chi\lesssim u_{2s}\lesssim u_s$，后一步为 MMS 的固定倍数比较。因而 $A_s\le C$。若 $A_s\ge a>0$，则 (2) 和近对费用允许先取只依赖 $a$ 的 $K$ 大、$\epsilon$ 小，使固定区域 $\epsilon s\le\min d_{ij}\le\max d_{ij}\le Ks$ 至少保有 $a s^3u_s^2/2$ 的逐根四点和。把根平移到边长 $s$ 的盒，对该区域作固定有限个小盒的覆盖并取子列，得到四个互离的固定光滑上包络。零场四点的温度单调性将其下界送到 $\beta_c$，公共临界方差的平方为 $\asymp s^6u_s^2$。混合四矩沿实际方差归一的场子列传递，给出所述见证。[原临界传递与共同归一](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
+Markov 给 $P(|X|\le 2s)\ge3/4$，故 $\chi\lesssim u_{2s}\lesssim u_s$，后一步为 MMS 的固定倍数比较。因而 $A_s\le C$。若 $A_s\ge a>0$，则 (2) 和近对费用允许先取只依赖 $a$ 的 $K$ 大、$\epsilon$ 小，使固定区域 $\epsilon s\le\min d_{ij}\le\max d_{ij}\le Ks$ 至少保有 $a s^3u_s^2/2$ 的逐根四点和。把根平移到边长 $s$ 的盒，对该区域作固定有限个小盒的覆盖并取子列，得到四个互离的固定光滑上包络。零场四点的温度单调性将其下界送到 $\beta_c$，公共临界方差的平方为 $\asymp s^6u_s^2$。混合四矩沿实际方差归一的场子列传递，给出所述见证。[原临界传递与共同归一](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
 
 在同一高温态，令 $B=Q_{\lceil 2Ks\rceil}$，$S_B=\sum_{x\in B}\sigma_x$。上述平移也给 $U_B=-\kappa_4(S_B)\gtrsim_a s^6u_s^2$；$V_B=ES_B^2\le |B|\chi$。原稿的局域 Lee–Yang 与 GHS 比较给
 $$

@@ -30,7 +30,7 @@ $$
 
 设 $f,g$ 是沿 $e_1$ 前后分离的非负非零小磁窗，取紧支无散度 $h$ 仅在第一窗上等于 $e_1$、在第二窗附近为零。例如在第一窗附近将产生常向量场的线性向量势乘以截断，再取旋度。接触原子在两窗间没有贡献，每一个正 Yukawa 核的定向导数在两支撑差集上严格同号；非零正质量测度积分后，$\langle\Phi(\partial_1 f)\Phi(g)\rangle\ne0$。由 (1)–(3) 原通量极限为零。对于 $M(s)$ 比 $s$ 小的尺度，(3) 不能决定角积分相对于 $M(s)$ 的幅度或符号。多质量 Gaussian 场也可能有严格非零的候选误差，其实际局部 Ward 须使用按质量分辨的另一原格插入。
 
-[fold]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
-[flux]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
+[fold]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[flux]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
 
-平行单元的[正径向核构造](https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/positive-shear-kernel.md)也给出这条消失界，并支付可随分裂比变化的内外截断核。
+平行单元的[正径向核构造](https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/positive-shear-kernel.md)也给出这条消失界，并支付可随分裂比变化的内外截断核。

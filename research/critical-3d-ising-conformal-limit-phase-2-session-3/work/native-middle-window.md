@@ -459,5 +459,5 @@ the ordered free-volume and lattice-scale limit explicitly retained.
 [NE]: native-entrance.md
 [NW]: native-window.md
 [SS]: source-separation.md
-[NI]: https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-intermediate-geometry.md
-[SI]: https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/history-source-incidence.md
+[NI]: https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-intermediate-geometry.md
+[SI]: https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/history-source-incidence.md

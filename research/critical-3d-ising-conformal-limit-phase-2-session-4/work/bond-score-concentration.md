@@ -720,7 +720,7 @@ conformal-limit target remain unresolved.
   disagreement-set proof. The finite nonnegative-field
   identity and sign are adopted in the exact scope already
   read in session 3's
-  [pin-driver-onset.md at f76b3397](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md),
+  [pin-driver-onset.md at f76b3397](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md),
   PO9--PO10. That note was read in full for this continuation.
   Section 2 here writes the uncontracted identity, its
   repeated-mark scope, the six-pair averaging, and the
@@ -762,7 +762,7 @@ conformal-limit target remain unresolved.
   theorem of Aizenman--Duminil-Copin--Sidoravicius,
   [primary text](https://www.unige.ch/~duminil/publi/Ising3d.pdf).
 - A targeted concurrent read covered session 6's complete
-  [quadratic-thermal-source-control.md at dbd7f421](https://github.com/ACACIA0047/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
+  [quadratic-thermal-source-control.md at dbd7f421](https://github.com/TheorySwampland/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
   blob c96f7d4840a6acfc7c7f2150628e8cb857963655.
   QT2--QT14 controls a symmetric zero-field spin-source
   response by its actual quadratic response using a

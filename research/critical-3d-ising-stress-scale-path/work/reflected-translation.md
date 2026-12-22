@@ -101,8 +101,8 @@ $$
 这两项结果说明，原单层磁剪切可以在产生非零 Ward 读数的同一序列上保持反射范数。谱带外的普通连续平移仍无全族 Ward 结论，两个磁腿的相对形状保持固定。两应力分布在碰撞处的伸张、全张量在所有镜面的共同控制与一般磁源位移的平移荷仍待证明。
 
 [orbit]: translation-orbit.md
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[cone]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[cone]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md
 
 ## 将同一非零接触和完整反射范数送到稀疏格墙
 

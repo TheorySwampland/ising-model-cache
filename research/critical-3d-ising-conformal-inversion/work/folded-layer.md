@@ -1,6 +1,6 @@
 # 自由半空间二点与四点反射差
 
-点自旋的共同归一化取 $s_x=b(a)a^{-3}\sigma_{x/a}$。同一场收敛子列上的格点二点、四点在互离点紧集一致收敛，见[原格高阶关联的式 (1)–(2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)。
+点自旋的共同归一化取 $s_x=b(a)a^{-3}\sigma_{x/a}$。同一场收敛子列上的格点二点、四点在互离点紧集一致收敛，见[原格高阶关联的式 (1)–(2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)。
 
 令 $H=\{x_3>0\}$，$P=\partial H$，$\theta$ 为关于 $P$ 的反射。考虑本单元的相似协变候选，二点 $g(x,y)=A|x-y|^{-2\Delta}$，取 $0<\Delta<1$。在同一最近邻临界格上去掉 $P$ 及负半空间，正半空间取自由边界。$G^f_{H,a}$ 表示这个独立系统的二点，乘与全空间磁自旋相同的平方归一化。记
 $$

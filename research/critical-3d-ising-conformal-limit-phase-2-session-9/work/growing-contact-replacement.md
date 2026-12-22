@@ -610,8 +610,8 @@ the original stress residual, resolves the exact critical exception
 for \(U\), proves a fixed pure-power normalization, or constructs the
 full non-Gaussian conformal limit.
 
-[BL]: https://github.com/ACACIA0047/ising-model-cache/blob/1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md
+[BL]: https://github.com/TheorySwampland/ising-model-cache/blob/1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md
 [ADCS]: https://arxiv.org/pdf/1311.1937
-[PC]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md
-[UP]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-resolvent-projection.md
-[CT]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/response-core-tilt-obstruction.md
+[PC]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md
+[UP]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-resolvent-projection.md
+[CT]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/response-core-tilt-obstruction.md

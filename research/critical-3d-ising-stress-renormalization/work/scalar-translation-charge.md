@@ -18,7 +18,7 @@ $$
 $$
  F(t,x)=\int e^{-tE+ipx}\,d\mu(E,p),\qquad |p|\le E,\quad t>0,
 $$
-其中 $F$ 是两端都用 $U_+$ 的分离核，$F(t,0)$ 即真实平方范数。可先留任意小正缓冲 $t_0$ 取已构造的 Hilbert 态，联合谱测度给 $t>t_0$ 的表示，然后由平移半群相容性拼接。原磁平面空间的[圆锥谱](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md)传给其中的强局部块。纯白接触剥离后同样保留，见[正则磁场的 OS 实现](spectral-rigidity.md)。
+其中 $F$ 是两端都用 $U_+$ 的分离核，$F(t,0)$ 即真实平方范数。可先留任意小正缓冲 $t_0$ 取已构造的 Hilbert 态，联合谱测度给 $t>t_0$ 的表示，然后由平移半群相容性拼接。原磁平面空间的[圆锥谱](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md)传给其中的强局部块。纯白接触剥离后同样保留，见[正则磁场的 OS 实现](spectral-rigidity.md)。
 
 在实转角下两端给相同的角因子 $e^{\pm iJ\theta}$。半群积分在 $\Re t>|\Im x|$ 内解析，将 $F(t\cos\theta,t\sin\theta)=e^{\pm2iJ\theta}F(t,0)$ 从零延至纯虚转角，沿虚轴的每个有限角都有严格圆锥缓冲。选使角因子增长的一侧，得
 $$

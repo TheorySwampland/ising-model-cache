@@ -79,7 +79,7 @@ $$
  \tag{4}
 $$
 
-这里 $d,\epsilon$ 可依赖 $\delta,k,K,\psi$。由[已证明的紫外磁谱刚性](https://github.com/ACACIA0047/ising-model-cache/blob/da7de22092e9695a80547e910cc114aae14c6fda/research/critical-3d-ising-uniqueness-source-flow/work/ultraviolet-magnetic-spectrum.md)，具有正 Binder 亏损的切线的非接触质量谱支撑无界。对任一这样的切线，在 $K+1$ 以上取 $k+1$ 个互不交、紧且 $\eta$ 质量为正的区间。次数至多 $k$ 的系数单位多项式 $p$ 在这些区间上的总 $L^2(\eta)$ 质量有正下界，否则极限多项式至少有 $k+1$ 个不同根。于是 $\int (m-K)m^{2d}p(m)^2\eta(dm)$ 的正部分至少为 $c(K+1)^{2d}$，负部分的绝对值至多为 $C K^{2d}$。故每个这样的切线都具有某个使矩阵严格正定的 $d$。
+这里 $d,\epsilon$ 可依赖 $\delta,k,K,\psi$。由[已证明的紫外磁谱刚性](https://github.com/TheorySwampland/ising-model-cache/blob/da7de22092e9695a80547e910cc114aae14c6fda/research/critical-3d-ising-uniqueness-source-flow/work/ultraviolet-magnetic-spectrum.md)，具有正 Binder 亏损的切线的非接触质量谱支撑无界。对任一这样的切线，在 $K+1$ 以上取 $k+1$ 个互不交、紧且 $\eta$ 质量为正的区间。次数至多 $k$ 的系数单位多项式 $p$ 在这些区间上的总 $L^2(\eta)$ 质量有正下界，否则极限多项式至少有 $k+1$ 个不同根。于是 $\int (m-K)m^{2d}p(m)^2\eta(dm)$ 的正部分至少为 $c(K+1)^{2d}$，负部分的绝对值至多为 $C K^{2d}$。故每个这样的切线都具有某个使矩阵严格正定的 $d$。
 
 若 $L_d$ 为该切线矩阵，则 $L_{d+1}-K^2 L_d\succeq0$，因为相应权重为 $m^{2d}(m-K)(m^2-K^2)\ge0$。严格正定的切线开集随 $d$ 增大。由 (1)–(2) 的连续性及 $B_\mu\ge\delta$ 切线集合的紧性，固定一个 $d$ 即覆盖此集，并给出一致正的最小特征值。若有无限多个实际尺度违反 (4)，从中抽切线即与此下界矛盾。若相应切线集为空，则充分晚的尺度已均有 $B_R<\delta$。因此 (4) 仅以一段固定长度的相邻轴向二点记录检验任意预定质量门槛上的谱展宽。
 

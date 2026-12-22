@@ -19,7 +19,7 @@ G(z)\le C\chi_m/m^3\le C\chi_R/(R^2m),\qquad
 m=|z|_\infty\ge s\ge R .
 $$
 
-正归一化 bump 内盒给 $b_R^{-2}\ge c R^3\chi_{cR}\ge c'R^3\chi_R$，第二步也用滑动红外界。[Aizenman–Duminil-Copin，式 5.24](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) · [原模型中 MMS 与归一化的组合，式 41](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
+正归一化 bump 内盒给 $b_R^{-2}\ge c R^3\chi_{cR}\ge c'R^3\chi_R$，第二步也用滑动红外界。[Aizenman–Duminil-Copin，式 5.24](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) · [原模型中 MMS 与归一化的组合，式 41](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
 
 将能带传递式 (3) 的两个 Chebyshev 次数截在 $N$，得向量 $v_{R,N}$，并去掉它的真空分量。因为 $v_R$ 本已垂直于真空，误差仍为 $C_j(1+N)^{-j}$，范数也一致有界。其平移内积是有限个欧氏两块对两块的**协方差**。其中省略了左端贴真空的转移幂，余下转移幂只平移插入时间。每个词仍由两组各两个平滑块组成；组间空间距至少 $|d|_\infty-C R$。由 GKS 和 Lebowitz 不等式，逐点两对自旋乘积的协方差介于零和两项交叉 Wick 配对之和之间。取绝对系数作包络，每块有权重总量至多 $C b_R R^3$。当 $|d|_\infty\ge (2C+2)R$ 时，每个词被 $C(R/|d|_\infty)^2$ 控制。该估计与词中时间平移的大小无关；带符号的滤波向量本身不具备这样的单调性。
 

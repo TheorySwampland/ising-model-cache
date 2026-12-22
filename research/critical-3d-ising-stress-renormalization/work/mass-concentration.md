@@ -9,7 +9,7 @@ $$
  0\le (2k-1)!!\,v^k-\mathbb E Y_h^{2k}
  \le \binom{2k}{4}(2k-5)!!\,v^{k-2}q,\qquad k\ge2.                \tag{1}
 $$
-这里的方差只含正则部分，可以比全窗方差小任意倍。证明要恢复正源的零点结构。按[修正原稿 (2.1)–(3.2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，有限格图近似的 $M_X(z)=\mathbb E e^{zX(h)}$ 在近似中有乘积 $\prod_j(1+b_jz^2)$、$b_j\ge0$、$\sum b_j=\operatorname{Var}(X(h))/2$（此处方差取该近似）。在有限体积、固定格距、随后原磁极限中可选择一个使所有固定阶矩收敛的对角，方差一致有界，配对支配使母函数整平面局部一致收敛。将每列系数依次降序，在一条子子列使每一项及总和收敛。因为第 $N+1$ 项至多 $C/(N+1)$，其后各项的平方和至多 $C^2/(N+1)$。乘积尾的对数在紧圆盘内等于 $z^2$ 乘剩余系数和再加一个 $O_z(1/N)$。故
+这里的方差只含正则部分，可以比全窗方差小任意倍。证明要恢复正源的零点结构。按[修正原稿 (2.1)–(3.2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，有限格图近似的 $M_X(z)=\mathbb E e^{zX(h)}$ 在近似中有乘积 $\prod_j(1+b_jz^2)$、$b_j\ge0$、$\sum b_j=\operatorname{Var}(X(h))/2$（此处方差取该近似）。在有限体积、固定格距、随后原磁极限中可选择一个使所有固定阶矩收敛的对角，方差一致有界，配对支配使母函数整平面局部一致收敛。将每列系数依次降序，在一条子子列使每一项及总和收敛。因为第 $N+1$ 项至多 $C/(N+1)$，其后各项的平方和至多 $C^2/(N+1)$。乘积尾的对数在紧圆盘内等于 $z^2$ 乘剩余系数和再加一个 $O_z(1/N)$。故
 $$
  M_X(z)=e^{a_X z^2}\prod_j(1+b_jz^2),\quad
  b_j\ge0,\quad\sum b_j<\infty,\quad a_X\ge0 .

@@ -4,7 +4,7 @@
 
 ## 原协方差的一个有限正矩阵
 
-写 $K(x)=\int e^{-m|x|}/(4\pi |x|)\,\rho(dm)$。任一切线若有正接触，向短距归一化伸缩即得纯接触切线，原磁白噪声端点定理辨认其场律。若无接触且 $0<\int\rho<\infty$，则 $rK(r)\to\int\rho/(4\pi)>0$ 于零点，归一化短距伸缩的协方差趋于 Coulomb；原四点刚性使每个这样的磁聚点为 Coulomb 高斯场。因此在 $\mathcal H$ 内均无接触，真实质量谱有无穷总质量和无限支撑。[两个端点与精确伸缩](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)
+写 $K(x)=\int e^{-m|x|}/(4\pi |x|)\,\rho(dm)$。任一切线若有正接触，向短距归一化伸缩即得纯接触切线，原磁白噪声端点定理辨认其场律。若无接触且 $0<\int\rho<\infty$，则 $rK(r)\to\int\rho/(4\pi)>0$ 于零点，归一化短距伸缩的协方差趋于 Coulomb；原四点刚性使每个这样的磁聚点为 Coulomb 高斯场。因此在 $\mathcal H$ 内均无接触，真实质量谱有无穷总质量和无限支撑。[两个端点与精确伸缩](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)
 
 令 $N=2S+1$，$t_i=i$（$1\le i\le N$），$p=(1,0)$ 为平面的二维动量。Yukawa 核沿平面的 Fourier 变换为 $e^{-|t|E_m}/(2E_m)$，$E_m=(|p|^2+m^2)^{1/2}$。定义
 $$

@@ -573,9 +573,9 @@ Sources and attribution:
   in this batch; its exact unbiased history and its count-moment
   limitations are retained in Section 7.
 
-[S3IP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
-[S3PS]: https://github.com/ACACIA0047/ising-model-cache/blob/03379889abc8a43153f23263f4d49e7928d4ee2e/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md
-[S3CT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
+[S3IP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
+[S3PS]: https://github.com/TheorySwampland/ising-model-cache/blob/03379889abc8a43153f23263f4d49e7928d4ee2e/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md
+[S3CT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
 [DCP]: https://arxiv.org/html/2404.05700v2
 [DSS]: https://arxiv.org/html/2107.09243v3
 [CONT]: https://arxiv.org/html/1311.1937v3

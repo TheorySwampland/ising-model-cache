@@ -15,7 +15,7 @@ average remains unpaid; a hard-pin Schur capacity is not substituted
 for free interaction deletion.
 
 Concurrent continuation at `d544628b`: session 3's
-[pin-complement-scale](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-complement-scale.md)
+[pin-complement-scale](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-complement-scale.md)
 was read in full. PC20 and PC26--PC32 strengthen the formation-likelihood
 comparison below to polynomial growing windows with error budget
 `T^3 M+T^2 b`, retaining the original complement and the actual iid
@@ -530,10 +530,10 @@ and neither result pays the missing fixed-time interaction-pressure floor.
   used only to distinguish its full integrated response law from the
   bounded fixed-time feedback weight in QD24.
 
-[PP]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
-[RR]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md
+[PP]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
+[RR]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md
 [PF]: pin-component-feedback.md
 [IP]: independent-pins.md
-[GG]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
-[MT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-transfer.md
-[NEWIP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
+[GG]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
+[MT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-transfer.md
+[NEWIP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md

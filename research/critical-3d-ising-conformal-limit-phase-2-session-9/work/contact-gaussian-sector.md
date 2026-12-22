@@ -585,10 +585,10 @@ signed thermal component of $D+\kappa T$. Growing contact blocks require
 tracking the support-dependent constants; the fixed-family theorem
 does not silently cover the growing predictors in the previous batch.
 
-[dynamic]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md
-[contacts]: https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-representatives.md
-[even]: https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-thermal-envelope.md
-[matched]: https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/matched-scalar-response.md
-[analytic]: https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/analytic-scalar-response.md
-[retained]: https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md
-[ho]: https://github.com/ACACIA0047/ising-model-cache/blob/3834f4e5dcebec5918a7cbb658a7b5bc925a9268/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md
+[dynamic]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md
+[contacts]: https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-representatives.md
+[even]: https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-thermal-envelope.md
+[matched]: https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/matched-scalar-response.md
+[analytic]: https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/analytic-scalar-response.md
+[retained]: https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md
+[ho]: https://github.com/TheorySwampland/ising-model-cache/blob/3834f4e5dcebec5918a7cbb658a7b5bc925a9268/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md

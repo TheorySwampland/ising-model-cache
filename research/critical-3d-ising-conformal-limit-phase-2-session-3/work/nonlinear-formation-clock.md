@@ -664,5 +664,5 @@ NF15 的新集中不会产生退火 law 本身尚未有的质量：
 [CR]: crossover-response.md
 [RP]: relative-pin-transport.md
 [PE]: pin-evolution.md
-[CS]: https://github.com/ACACIA0047/ising-model-cache/blob/5ac7ff843f664eb4213c0999b180b8ca491448d2/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
+[CS]: https://github.com/TheorySwampland/ising-model-cache/blob/5ac7ff843f664eb4213c0999b180b8ca491448d2/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
 

@@ -26,7 +26,7 @@ $$
  \ \le\ nQ(f,f)/\sigma^2 .
  \tag{1}
 $$
-常数可依赖缺陷和噪声。于是对每个固定 $f$，只需同一方向的熵满足 $\liminf_n D(P_n\Vert Q_n)/n=0$ 即可推出反演协变；允许取决于 $f$ 的子序列。此处的线性**下界**用到了来自原模型的双副本估计。旧稿从关联性与 Riesz 核得 $c n/\log(n+1)-C$，其线性上界仍适用。[原判据及自动上界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/kelvin-law-dichotomy.md) · [递归环带下界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md)
+常数可依赖缺陷和噪声。于是对每个固定 $f$，只需同一方向的熵满足 $\liminf_n D(P_n\Vert Q_n)/n=0$ 即可推出反演协变；允许取决于 $f$ 的子序列。此处的线性**下界**用到了来自原模型的双副本估计。旧稿从关联性与 Riesz 核得 $c n/\log(n+1)-C$，其线性上界仍适用。[原判据及自动上界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/kelvin-law-dichotomy.md) · [递归环带下界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md)
 
 ## 原格的非线性观测浓缩
 
@@ -74,7 +74,7 @@ $$
 
 取 $0\le j<n$ 使 $2^j\le \sqrt L$，取满时 $n\asymp\log L$。写 $h_j$ 为 $S_{2^j}f$ 的球面源，$\Pi_L$ 为截断。完整 $h_j$ 的 $Q$-Gram 矩阵由 (3) 的行和界控制算子范数 $B_g$，截断在 $Q$ 中正交，截断后的 $G_L$ 仍满足 $0\le G_L\le B_g\mathbf1$，这里 $\mathbf1$ 为单位矩阵。从球谐观测读出所有 $\Pi_L h_j$，然后独立加协方差 $\sigma^2\mathbf1-\varepsilon^2 G_L$ 的高斯向量，取 $\sigma^2>\varepsilon^2 B_g$。同一随机观测作用于两律，恰使这组环带源的观测噪声独立、方差均为 $\sigma^2$。这样使用了实际的球面噪声在各环带间的相关性。
 
-旧稿式 (11)–(14) 给 $s=3/2-\Delta$ 和任意整数 $m\ge2$ 时 $\|(1-\Pi_L)h_j\|_Q\le C_{m,f}(2^j/L)^{m+s}$。这由 $Q\asymp H^{-s}$ 及半径 $2^{-j}$ 的光滑球冠源的 $H^m$ 范数 $O(2^{j(m+s)})$ 得到。[球冠源的谱尾估计](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)
+旧稿式 (11)–(14) 给 $s=3/2-\Delta$ 和任意整数 $m\ge2$ 时 $\|(1-\Pi_L)h_j\|_Q\le C_{m,f}(2^j/L)^{m+s}$。这由 $Q\asymp H^{-s}$ 及半径 $2^{-j}$ 的光滑球冠源的 $H^m$ 范数 $O(2^{j(m+s)})$ 得到。[球冠源的谱尾估计](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)
 
 在每一律下耦合同一场与同一组独立观测噪声。完整和截断的余弦平均之差的 $L^1$ 范数至多 $C_{m,f} L^{-(m+s)/2}$，反演律也具有同一协方差。以 $\delta/4$ 为误差预算，Markov 不等式与 (4) 给截断中点检验两侧均为 $O(L^{-c'})$ 的误判率，某个 $c'>0$ 即足够。将其作为原球谐记录的随机化检验，Hellinger 亲和度至多两个误判概率平方根之和；二元熵的数据处理给出对数下界，调整常数得到 (5)。每个固定 $L$ 的格点高斯卷积密度依 Scheffé 引理在 $L^1$ 中收敛，故亲和度结论适用于先取格距极限的原记录。此结论给出了有限变换的判据；无穷小生成元仍只有入口登记的角 Fisher 信息上界。
 

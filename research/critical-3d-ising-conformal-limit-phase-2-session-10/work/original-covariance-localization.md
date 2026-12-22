@@ -885,23 +885,23 @@ No new numerical calculation is needed for these finite identities.
 A bounded status/frontier and selected-proof reading at main
 48c9ff93dc64f880e7aa12d64d5528021dff930c leaves OL's premises and
 Euclidean gap unchanged. Session 6's
-[GS27--GS29 and GS45--GS46](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md)
+[GS27--GS29 and GS45--GS46](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md)
 now reduce whole-Schwartz physical/own-sign matching at fixed
 critical quartic strength to one regression defect and its scalar
 drift; its product-sech profile connects to session 8's
-[CM22 and CM38--CM41](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md).
+[CM22 and CM38--CM41](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md).
 The latter pays complete-mark cluster-walk smoothing for
 t=o(R^2) and identifies an attainable invariant-mean criterion.
 The remaining common mark mean is not proved, and neither
 statement is a source-norm estimate for original Ising cube
 eigenvectors. Session 6's
-[RJ26--RJ30](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/replica-joint-decoupling.md)
+[RJ26--RJ30](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/replica-joint-decoupling.md)
 does give a genuine original-model conditional covariance
 concentration estimate: it is for finitely many overlap probes
 given a complete base spin replica, with error controlled by
 the stated signal-collapse quantity Q_R. That conditioning and
 observable differ from C_S(h). Session 8's
-[AS26--AS32 and Section 8](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/annular-source-decoupling.md)
+[AS26--AS32 and Section 8](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/annular-source-decoupling.md)
 pay complete fixed-window quadratic defect families, their fixed
 derivatives, and source-cluster record decoupling in the specified
 endpoint ranges. Their fixed observation window does not supply

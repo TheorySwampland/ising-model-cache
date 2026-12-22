@@ -901,13 +901,13 @@ endpoint theorem alone. The normalized weak endpoint,
 the hard endpoint and the source units are retained
 throughout the global continuation.
 
-[QMC]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
-[QSI]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
-[CI]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-limit-identification.md
-[QE]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-endpoint-mixing.md
-[UD]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/unrestricted-source-decoupling.md
+[QMC]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
+[QSI]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
+[CI]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-limit-identification.md
+[QE]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-endpoint-mixing.md
+[UD]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/unrestricted-source-decoupling.md
 
 
-[GWR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
-[UQR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
+[GWR]: https://github.com/TheorySwampland/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
+[UQR]: https://github.com/TheorySwampland/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
 

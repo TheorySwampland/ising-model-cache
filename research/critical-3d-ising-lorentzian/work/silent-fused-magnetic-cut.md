@@ -14,7 +14,7 @@ $$
 
 $S_R$ 是柱内整张中央厚带。证明先在全格作双标记 Palm 取样。其占据极限为两条给定相同端点后独立的稳定 Green 桥之和。两条桥均只在两端小球内停留并以跳跃跨越其间空带的权严格为正，记下界为 $d_0$。可在任意给定的有界横宽内用光滑紧支撑正包络读厚带，故每个固定的占据阈值都有该统一的全格概率下界。[双标记圈占据与独立桥](vacuum-loop-occupation.md#圈测度的识别与真实双标记律) · [直接跳跃项的正权](positive-shell-jump.md#一次跨过整个隔离壳的正贡献)
 
-为保留 (1) 与真实切面的共同几何，要另付从全格到柱的费用。对固定的确定障碍 $B$，以全格双真空清除所有碰到 $B$ 的分量，令 $Z$ 为剩余图的 $xy$ 磁腿除以原磁腿。单源加真空分量避开 $B$ 的概率是 $EZ$，同端双源分量的则是 $EZ^2$，$0\le Z\le1$。故后者碰 $B$ 的概率至多前者的两倍。这可先对有限靶证明，再增大到整张远面。单源加真空到一张远面的未归一命中权至多 $2G(x,\theta y)$。四面求和，$x,y$ 在上述紧窗时，同端标记簇离开横宽 $MR$ 的概率上极限随 $M\to\infty$ 趋零。取 $M$ 使它小于 $d_0/2$。[两种避障的清除式](vacuum-palm-occupation.md#同端点两份有源电流及两次独立真空增广) · [反射平面命中式 (10)–(14)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+为保留 (1) 与真实切面的共同几何，要另付从全格到柱的费用。对固定的确定障碍 $B$，以全格双真空清除所有碰到 $B$ 的分量，令 $Z$ 为剩余图的 $xy$ 磁腿除以原磁腿。单源加真空分量避开 $B$ 的概率是 $EZ$，同端双源分量的则是 $EZ^2$，$0\le Z\le1$。故后者碰 $B$ 的概率至多前者的两倍。这可先对有限靶证明，再增大到整张远面。单源加真空到一张远面的未归一命中权至多 $2G(x,\theta y)$。四面求和，$x,y$ 在上述紧窗时，同端标记簇离开横宽 $MR$ 的概率上极限随 $M\to\infty$ 趋零。取 $M$ 使它小于 $d_0/2$。[两种避障的清除式](vacuum-palm-occupation.md#同端点两份有源电流及两次独立真空增广) · [反射平面命中式 (10)–(14)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 在一枚完整标记记录 $C\subset D_R$ 上，未归一双源权等于其内部两色权乘 $(Z^0_{H-C}/Z^0_H)^2$。由 GKS，该比随外域 $H$ 扩大不增，故改在较小自由柱中取样后每份留存记录的未归一权只会增加。Palm 的归一分母 $\sum uvG_H^2$ 也只会减小。这将全格中同时静默、确实留柱的记录传回同一根有限宽柱。在每个 $R$ 先取自由耗尽，最后对占据阈值缓慢取零得 (1)。
 

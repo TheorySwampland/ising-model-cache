@@ -595,10 +595,10 @@ thermal direction, and the raw stress Ward residual remain separate
 problems. The original full critical conformal-limit target remains
 open.
 
-[moderate]: https://github.com/ACACIA0047/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/moderate-contact-tilts.md
-[even]: https://github.com/ACACIA0047/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-laplace-control.md
-[odd]: https://github.com/ACACIA0047/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
-[noise]: https://github.com/ACACIA0047/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
-[block]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md
-[continuous]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/continuous-score-source-flow.md
-[resampling]: https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-resampling-path.md
+[moderate]: https://github.com/TheorySwampland/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/moderate-contact-tilts.md
+[even]: https://github.com/TheorySwampland/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-laplace-control.md
+[odd]: https://github.com/TheorySwampland/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
+[noise]: https://github.com/TheorySwampland/ising-model-cache/blob/2b082f4daefcc7c6e6f7c627d61372c318f9f889/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
+[block]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md
+[continuous]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/continuous-score-source-flow.md
+[resampling]: https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-resampling-path.md

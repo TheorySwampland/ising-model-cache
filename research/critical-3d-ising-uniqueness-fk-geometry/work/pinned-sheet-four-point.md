@@ -37,7 +37,7 @@
 \[
             (y,-x[1+2\kappa(t+\kappa x^2)],2\kappa xy).
 \]
-在 $(a,0),(0,a),(a,a)$ 取足够小的 $a>0$，它们线性无关。加上三个点的六个独立切向自由度，九维映射在这里可逆。旋转不变性遂使带固定原点的缺口在开集上消失；实解析性及三维互异、离原点的有序三点配置空间连通，使它在全部分离插入处消失。各阶原矩测度受 Wick 配对控制且两点在近对角可积，四点无碰撞质量。故全部体窗四阶缺口为零，原 Ising 的[修正四点高斯识别](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给全场高斯。反向由 Wick 公式直接成立。上述可逆坐标还给定量的局部陈述：在所得九维开集内取一小紧盒，$D_X(0,\cdot,\cdot,\cdot)$ 的体积分至多 $C d(X)$，因为逆坐标的 Jacobian 有界，$w$ 在所用三个参数窗有共同正下界，旋转只引入有限体积。
+在 $(a,0),(0,a),(a,a)$ 取足够小的 $a>0$，它们线性无关。加上三个点的六个独立切向自由度，九维映射在这里可逆。旋转不变性遂使带固定原点的缺口在开集上消失；实解析性及三维互异、离原点的有序三点配置空间连通，使它在全部分离插入处消失。各阶原矩测度受 Wick 配对控制且两点在近对角可积，四点无碰撞质量。故全部体窗四阶缺口为零，原 Ising 的[修正四点高斯识别](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给全场高斯。反向由 Wick 公式直接成立。上述可逆坐标还给定量的局部陈述：在所得九维开集内取一小紧盒，$D_X(0,\cdot,\cdot,\cdot)$ 的体积分至多 $C d(X)$，因为逆坐标的 Jacobian 有界，$w$ 在所用三个参数窗有共同正下界，旋转只引入有限体积。
 
 也可固定一个正剂量 $v$，只比较磁源在单钉点条件下的非线性响应，
 \[

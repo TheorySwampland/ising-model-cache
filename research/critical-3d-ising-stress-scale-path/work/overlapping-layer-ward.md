@@ -34,7 +34,7 @@ $$
 $$
 右侧以 $b$ 在所属平面上的光滑延拓取值，$Y=(y_1,\ldots,y_n)$。以下证明包含任意重叠磁窗时所需的误差估计。
 
-从矩中减去 $\sum_i k(p-y_i) S(Q,Y\setminus i)$，记余项 $E$。对任一指定外根 $y_*$，原铁磁 GKS 与[偶组双跨配对界](https://github.com/ACACIA0047/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md)用于组 $\{p,y_*\}$ 及其余根，给
+从矩中减去 $\sum_i k(p-y_i) S(Q,Y\setminus i)$，记余项 $E$。对任一指定外根 $y_*$，原铁磁 GKS 与[偶组双跨配对界](https://github.com/TheorySwampland/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md)用于组 $\{p,y_*\}$ 及其余根，给
 $$
   |E|\le C_N\sum_{\pi:(p,y_*)\notin\pi}
                      \prod_{ab\in\pi} k(|a-b|).                         \tag{3}

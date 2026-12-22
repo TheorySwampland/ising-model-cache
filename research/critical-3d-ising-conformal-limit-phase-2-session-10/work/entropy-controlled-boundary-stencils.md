@@ -1,7 +1,7 @@
 # Boundary response stencils under an explicit entropy budget
 
 Date: 2026-10-28 (America/Los_Angeles). Research continuation from
-`ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
+`TheorySwampland/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 The root `AGENTS.md`, this unit's complete `ENTRY.md`, its direction,
 and the relevant session-2 source notes were read. Other units are
 read-only. This is a forward author derivation, not an independent audit

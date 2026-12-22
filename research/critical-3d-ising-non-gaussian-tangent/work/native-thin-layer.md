@@ -294,7 +294,7 @@ for the full sparse retained law.
 
 The contained-record comparison and its mass-concentration limitation were
 read through the GitHub connector from
-[native-energy.md at 861c981867f118e95c3e7448ed4e1948f3f7e4f2](https://github.com/ACACIA0047/ising-model-cache/blob/861c981867f118e95c3e7448ed4e1948f3f7e4f2/research/critical-3d-ising-non-gaussian-tangent/work/native-energy.md)
+[native-energy.md at 861c981867f118e95c3e7448ed4e1948f3f7e4f2](https://github.com/TheorySwampland/ising-model-cache/blob/861c981867f118e95c3e7448ed4e1948f3f7e4f2/research/critical-3d-ising-non-gaussian-tangent/work/native-energy.md)
 (blob `e48158abb64339527b9869dcce402f722e72e3f7`).
 The finite Simon–Lieb inequality is the external input cited after
 (WR12). The uniform squared-width contraction, half-distance terminal

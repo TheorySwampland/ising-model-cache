@@ -46,7 +46,7 @@ $$
 $$
 它是 $\sum_i\delta(x-y_i)\partial_{y_i^\nu}M_n$ 的分布配对，题面的散度取其反号。全体固定磁阶可共用一个 $\epsilon_a\downarrow0$。在每档把差分或导数移到普通窗、先完成固定半径的收敛，再对各紧集的有界测试族取有限网即可。具体地 (5) 的误差只用 $h,j$ 的上确界和 $Y$ 的矩界；其平滑窗振幅随档变化，可由原格门槛支付。在其主项中锚和普通源的极限由固定半径的磁测度兑现，测试正则度可统一多留一阶以处理主项的分部积分。因此可测试固定磁阶的通常联合紧支光滑窗。也可将 $Y$ 替换成任意一枚原磁奇磨光测试、或在 (5) 中省去 $Y$；后者在除以 $Ee^{X_a(j)}$ 后仅留线性响应 $\int hj$。
 
-取[增长降温窗口的原稿](https://github.com/ACACIA0047/ising-model-cache/blob/cc37d2ea2b511c4a4e9463c06b10015f7c25c186/research/critical-3d-ising-uniqueness-source-flow/work/thermal-current-window.md)所给 $K(R)\uparrow\infty$，可再以 $\log(2+R)$ 截小。只在 $Q_{M_R R}$ 内要求
+取[增长降温窗口的原稿](https://github.com/TheorySwampland/ising-model-cache/blob/cc37d2ea2b511c4a4e9463c06b10015f7c25c186/research/critical-3d-ising-uniqueness-source-flow/work/thermal-current-window.md)所给 $K(R)\uparrow\infty$，可再以 $\log(2+R)$ 截小。只在 $Q_{M_R R}$ 内要求
 $$
  \beta_c-K(R)/\chi_R\le J_e\le\beta_c,\qquad M_R\to\infty.
 $$

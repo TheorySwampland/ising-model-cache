@@ -185,7 +185,7 @@ This choice uses only the native susceptibility. Its physical radius tends to ze
 
 ## Several marked fields on one sharp row
 
-On the [actual plane-trace sequence](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/actual-plane-trace.md) all fixed smeared sharp traces and bulk fields converge jointly in moments. Here the tangential contact extends to the *ordinary product* of any fixed number of marked fields on the same row, including overlapping supports. In the skew-generator convention its limiting matrix element is
+On the [actual plane-trace sequence](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/actual-plane-trace.md) all fixed smeared sharp traces and bulk fields converge jointly in moments. Here the tangential contact extends to the *ordinary product* of any fixed number of marked fields on the same row, including overlapping supports. In the skew-generator convention its limiting matrix element is
 $$
  -\sum_i\left\langle F_+\,
     \Phi_0\big(\partial_e(k f_i)\big)

@@ -2,7 +2,7 @@
 
 对原三维临界 Ising 自由态，在一个有反射缓冲的半空间内施加两个空间支撑可以重叠的微小位移。按两种次序推前原律得到同一个磁源上的有序二阶 Ward 响应。两种次序之差给出矢量场的 Lie 括号。对有明确非零响应的实例，原律中两密度的普通乘积不能同时代替两个有序插入，差额在带磁源的 OS 范数中仍为正。
 
-平行单元已经给出单个任意速度场的一阶反射向量、允许源穿过边界的闭盒拼接、互相分离的多个速度及只移动空壳的局部改线障碍。这里沿用其一侧推前的 OS 辨认，新增内容是支撑重叠时的同一磁腿项、两个次序、真实条件密度补偿以及非零范数差额。[已有闭通量与反射估计](https://github.com/ACACIA0047/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-reconstruction/work/reflected-region-flux.md)
+平行单元已经给出单个任意速度场的一阶反射向量、允许源穿过边界的闭盒拼接、互相分离的多个速度及只移动空壳的局部改线障碍。这里沿用其一侧推前的 OS 辨认，新增内容是支撑重叠时的同一磁腿项、两个次序、真实条件密度补偿以及非零范数差额。[已有闭通量与反射估计](https://github.com/TheorySwampland/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-reconstruction/work/reflected-region-flux.md)
 
 ## 原律推前与尺度
 
@@ -21,7 +21,7 @@ $$
  \sup_x|a\pi_h(x)-\phi_h^s(ax)|\le C a,\qquad
  \sup_x|a\pi_h^{-1}(x)-\phi_h^{-s}(ax)|\le C a .
 $$
-$\pi_k$ 同理。这是[闭截面匹配法](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)在中间尺度的应用；无需随机平均匹配，无需不同矩阵的匹配相容。
+$\pi_k$ 同理。这是[闭截面匹配法](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)在中间尺度的应用；无需随机平均匹配，无需不同矩阵的匹配相容。
 
 规定搬移自旋使 $X(f;\pi_*\sigma)=X(f\circ\pi;\sigma)$，其中格点复合即 $f(a\pi(x))$。任何固定长度的置换及逆置换组合都在物理位置上一致逼近对应光滑流的组合至 $O(a)$，由逐步 Lipschitz 误差传播得到。故它在任一固定磁源积的反向作用，与按光滑流搬移全部源之积在 $L^2(P)$ 中相差 $O(a)$：每条源上的测试误差有固定紧支、sup 为 $O(a)$，用原铁磁偶矩配对上界和光滑正包络即可。这一步也允许完全重合的磁窗。
 
@@ -95,7 +95,7 @@ $$
 
 ## 重合插入的真空系数
 
-对完全重合的确定性位移还有一个不同于单应力原方差的界。取上面的不可压缩 $h$ 在一个有缓冲的内球上等于 $e_1$，外部恒等，并把 $s$ 取为 $a\lfloor a^{-2/3}\rfloor\asymp a^{1/3}$。所有前述误差仍成立。在内球的格胞中，此时流确切平移整数个格点，匹配别无选择。比较外部的恒等与内球内这一非零刚体平移，闭截面立方体刚性依旧迫使 $cR^2$ 条旧边在推前图中缺失。在原图及推前图合并的有界度图中选出其中固定份额的互不相连双点。给定其余自旋，两个模型在这些双点的条件律各自分解；一个有 $\beta_c$ 边，一个没有，条件对数优势比相差 $4\beta_c$ 且单点场一致有界，故每对 Hellinger 亲和度至多 $1-c_{\beta_c}$。相乘并对补集用 Cauchy–Schwarz 得 $\mathbb E_P\sqrt{\rho_h}\le e^{-cR^2}$。这沿用[确定性改线的面积界](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)，无需对变换后的键长作格点单位的一致控制。
+对完全重合的确定性位移还有一个不同于单应力原方差的界。取上面的不可压缩 $h$ 在一个有缓冲的内球上等于 $e_1$，外部恒等，并把 $s$ 取为 $a\lfloor a^{-2/3}\rfloor\asymp a^{1/3}$。所有前述误差仍成立。在内球的格胞中，此时流确切平移整数个格点，匹配别无选择。比较外部的恒等与内球内这一非零刚体平移，闭截面立方体刚性依旧迫使 $cR^2$ 条旧边在推前图中缺失。在原图及推前图合并的有界度图中选出其中固定份额的互不相连双点。给定其余自旋，两个模型在这些双点的条件律各自分解；一个有 $\beta_c$ 边，一个没有，条件对数优势比相差 $4\beta_c$ 且单点场一致有界，故每对 Hellinger 亲和度至多 $1-c_{\beta_c}$。相乘并对补集用 Cauchy–Schwarz 得 $\mathbb E_P\sqrt{\rho_h}\le e^{-cR^2}$。这沿用[确定性改线的面积界](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)，无需对变换后的键长作格点单位的一致控制。
 
 由 $1=\mathbb E\rho_h\le(\mathbb E\sqrt{\rho_h})^{2/3}(\mathbb E\rho_h^2)^{1/3}$，真实裸乘积在真空上满足
 $$

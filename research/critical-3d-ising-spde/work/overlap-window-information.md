@@ -125,6 +125,6 @@
  K''(0)=4B\left[\frac{3A+B}{(A+3B)^2}-\frac1{3B+C}\right]>0
  \qquad(0<t\le1/3).
 \]
-清分母后符号由 \(64x^2(1-6x-6x^2-6x^3+x^4)\) 决定，在 \(x\le1/9\) 为正。对称性给 \(K(-w)=K(w)\)、\(b(w)=O(w)\)，从而 \(q_w=\tanh K(w)=q_0+c_\beta w^2+O_\beta(w^4)\)。这个温区包括三维纯临界耦合；这里方格串本身始终只是原格的子图。[纯临界耦合的上界](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md#critical-coupling-bound)
+清分母后符号由 \(64x^2(1-6x-6x^2-6x^3+x^4)\) 决定，在 \(x\le1/9\) 为正。对称性给 \(K(-w)=K(w)\)、\(b(w)=O(w)\)，从而 \(q_w=\tanh K(w)=q_0+c_\beta w^2+O_\beta(w^4)\)。这个温区包括三维纯临界耦合；这里方格串本身始终只是原格的子图。[纯临界耦合的上界](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md#critical-coupling-bound)
 
 只在靠近两个端点的各四分之一段施上述场，中间一半不加场。在受影响的端口加普通场以抵消其相邻已施场方格的 \(b(w)\)。消元后端口便是严格零场的非齐次 Ising 链。若施场的方格数是 \(k\asymp n\)，两端口连通协方差为 \(q_w^k q_0^{n-k}\)，与零场量之比为 \((q_w/q_0)^k\)。即使 \(w=w_n\to0\)，只要 \(nw_n^2\to\infty\)，比值也发散。这是有限最近邻子图和两片宏观分离的确定普通场，所有局部场振幅都趋零。它说明 (7) 所需的新估计必须使用原全格或实际植入资料的概率；单靠铁磁性、局部场小及两个观察窗分离，不能逐现场将远点后验相关上盖为零场相关的常数倍。

@@ -4,7 +4,7 @@ SQ controls both test weights on a physical octave. For smooth dilated profiles,
 
 ## 1. Use the same SQ history at both endpoints
 
-Let \(n_j\) be the SQ record history from [SQ9–SQ15](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), with \(h_j=q_c(n_j)\). Fix a scaled geometry with a compact near parent window and far window in strictly opposite coordinate half-spaces, and a compact broad outer profile. Take \(R=R_j=\lfloor n_j/K\rfloor\), with one fixed \(K\) sufficiently large for this geometry. For every \(1\le\lambda\le2\) use the scaled windows at \(\lambda R\), with the same \(r/R=\rho>0\) and fixed shapes relative to \(R\). The unions of the near and far supports over the whole octave have all crossed distances between \(cR\) in max norm and \(n_j\) in one norm. Thus MMS and SQ give
+Let \(n_j\) be the SQ record history from [SQ9–SQ15](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), with \(h_j=q_c(n_j)\). Fix a scaled geometry with a compact near parent window and far window in strictly opposite coordinate half-spaces, and a compact broad outer profile. Take \(R=R_j=\lfloor n_j/K\rfloor\), with one fixed \(K\) sufficiently large for this geometry. For every \(1\le\lambda\le2\) use the scaled windows at \(\lambda R\), with the same \(r/R=\rho>0\) and fixed shapes relative to \(R\). The unions of the near and far supports over the whole octave have all crossed distances between \(cR\) in max norm and \(n_j\) in one norm. Thus MMS and SQ give
 \[
  c h_j\le G_c(x-a)\le C h_j
 \tag{1}

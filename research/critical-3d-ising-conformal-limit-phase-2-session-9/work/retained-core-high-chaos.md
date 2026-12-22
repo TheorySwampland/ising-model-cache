@@ -714,10 +714,10 @@ limit, or full conformal conclusion follows from these bounds.
   do not identify the signed thermal component considered here, and
   their conditional projection criteria are not assumed to converge.
 
-[retained]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md
-[core]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-thermal-envelope.md
-[contact]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
-[laplace]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-laplace-control.md
-[op]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md
-[st]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/score-transport-identities.md
-[boundary]: https://github.com/ACACIA0047/ising-model-cache/blob/1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md
+[retained]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md
+[core]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-thermal-envelope.md
+[contact]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
+[laplace]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-laplace-control.md
+[op]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md
+[st]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/score-transport-identities.md
+[boundary]: https://github.com/TheorySwampland/ising-model-cache/blob/1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md

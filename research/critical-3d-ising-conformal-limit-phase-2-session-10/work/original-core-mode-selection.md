@@ -686,7 +686,7 @@ The following relevant new sources were read at the frozen main
 specified in the header, without retesting their proofs:
 
 * Session 5,
-  [source-adapted-action-localization.md](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/source-adapted-action-localization.md),
+  [source-adapted-action-localization.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/source-adapted-action-localization.md),
   blob ecd8f9e3440aa905e540358c2aeee8373b94b8bc, Section 11,
   improves complete finite-probe source comparison by a paid,
   finite-window source-dependent modification of the approximating
@@ -694,7 +694,7 @@ specified in the header, without retesting their proofs:
   budgets. It does not decode the original unsmoothed high-band
   conditional Hessian.
 * Session 5,
-  [whole-field-source-barriers.md](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/whole-field-source-barriers.md),
+  [whole-field-source-barriers.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/whole-field-source-barriers.md),
   blob 5f3b196e7102f559254369a94115b07d4ca2c992, HB25--HB28,
   supplies a whole Hilbert-source-ball comparison using an actual
   exponential-square field budget and an added finite-window radial
@@ -703,7 +703,7 @@ specified in the header, without retesting their proofs:
   modified action and negative field norm are distinct from the
   conditional strong-direction source norm in OM18--OM21.
 * Session 8,
-  [block-projection-closure.md](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md),
+  [block-projection-closure.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md),
   blob 94b6443c8263b1722849eb6f316647bd41be2441, PC29--PC34
   and its concurrent scalar-frontier paragraph, distinguishes
   actual averaged response, all-boundary predictor defects and
@@ -711,7 +711,7 @@ specified in the header, without retesting their proofs:
   improved contact-scale budget do not supply orientation
   information for a growing conditional matrix.
 * Session 8,
-  [uniform-resolvent-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-resolvent-projection.md),
+  [uniform-resolvent-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-resolvent-projection.md),
   blob b56f60188af1d20bfb660494d694ba286fc06606, UP21--UP33,
   makes odd projection uniform on a compact critical resolvent
   parameter interval including the original NN endpoint. Its
@@ -735,7 +735,7 @@ complete nonlinear hidden spin kernel on the original retained-good
 chart, under its explicit activity condition
 \(t=Z_*Qe^{2\epsilon_n}\) and spatial column bound. This removes
 the earlier maximum-core-size restriction at that fixed scale.
-[balaban-nonlinear-kernel.md](https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-nonlinear-kernel.md),
+[balaban-nonlinear-kernel.md](https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-nonlinear-kernel.md),
 BNK1--BNK3 and Section 9, conditions on the retained interiors and
 integrates the separator, keeping the same exact strong retained
 law. Its canonical nonlinear kernel and local complete outputs do
@@ -744,7 +744,7 @@ cube-interior covariance in OM1. The status also records BAG's
 separate, rarity-free amplitude range of order \(n^{-1}\); that
 scope is not silently extended to the order-one chart module.
 
-[balaban-resampling-path.md](https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-resampling-path.md),
+[balaban-resampling-path.md](https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-resampling-path.md),
 BRP6--BRP8 and Section 10, does establish legitimate complete
 multistep local-reference control: exact stationary heat baths pay
 additive forward path entropy, and a separately paid higher moment

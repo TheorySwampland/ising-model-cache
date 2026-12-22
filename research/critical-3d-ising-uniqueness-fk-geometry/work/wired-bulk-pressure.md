@@ -28,7 +28,7 @@
  0\le P(y)-N^{-3}F_{Q_N}(y)
  \le \frac C N\sum_{j=0}^{N}\min\{P(y), y w(j)\}.                           \tag{2}
 \]
-在每一内点取完整包含于 $Q_N$ 的最大同心盒。在非负场下，原局部倾斜的一点磁化在零与 $M(t)$ 之间，与 $M(t)$ 之差又由 $2w(j)$ 上盖。按距边界的整数层求和即得 (2)。这给[键插值的表面比较 LP3](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/local-pressure-response.md)之外一个直接以原接线单臂计价的上界。
+在每一内点取完整包含于 $Q_N$ 的最大同心盒。在非负场下，原局部倾斜的一点磁化在零与 $M(t)$ 之间，与 $M(t)$ 之差又由 $2w(j)$ 上盖。按距边界的整数层求和即得 (2)。这给[键插值的表面比较 LP3](https://github.com/TheorySwampland/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/local-pressure-response.md)之外一个直接以原接线单臂计价的上界。
 
 ## 热力学磁化与零场完整簇
 
@@ -66,7 +66,7 @@ $S=|C(0)|$ 为无限自由 FK 原点簇。对每个 $r\ge1$ 和 $y>0$，
  \lim_j R_j^3 P(t b_{R_j})=
  \lim_{L\to\infty}L^{-3}\log\mathbb E\exp[tX(\mathbf1_{[0,L)^3})].           \tag{7}
 \]
-事实上 $s(t b_R)\asymp_t R$，$R^3P(t b_R)\asymp_t1$，故 $N=\lfloor LR\rfloor$ 的归一绝对误差 $O_t(L^{-1/2})$ 对充分大 $L$ 一致于 $R$。固定 $L$ 的锐盒矩母函数沿切线收敛，由平滑逼近及归一二点测度的局部质量上盖得到，详见[锐盒与切线的体压强](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-scale-path/work/recurrent-pressure-tail.md)。比较任意两个标量聚点再令 $L\to\infty$ 得 (7)。于是只要 $R^3P(t b_R)$ 对某一 $t$ 有两个聚点，原场就有两个不同的完整场律。
+事实上 $s(t b_R)\asymp_t R$，$R^3P(t b_R)\asymp_t1$，故 $N=\lfloor LR\rfloor$ 的归一绝对误差 $O_t(L^{-1/2})$ 对充分大 $L$ 一致于 $R$。固定 $L$ 的锐盒矩母函数沿切线收敛，由平滑逼近及归一二点测度的局部质量上盖得到，详见[锐盒与切线的体压强](https://github.com/TheorySwampland/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-scale-path/work/recurrent-pressure-tail.md)。比较任意两个标量聚点再令 $L\to\infty$ 得 (7)。于是只要 $R^3P(t b_R)$ 对某一 $t$ 有两个聚点，原场就有两个不同的完整场律。
 
 若原场沿全实格距唯一，则 $b_R$ 以指数 $-\kappa$ 正则变化。[精确尺度流](../input/foundation.md) 与 (7) 给 $q(t)=\lim R^3P(tb_R)$ 满足 $q(s^\kappa t)=s^3 q(t)$。这里用 $b_R/b_{sR}\to s^\kappa$，相邻强度的替换由 GHS 的压强倍率夹逼控制。因此 $q(t)=q(1)t^{3/\kappa}$。$b_R$ 连续、单调且趋零，所有小场强均可写作 $b_R$。故 (4) 下全场唯一必使热力学 $P(y)$ 正则变化，指数恰为 $3/\kappa$。等温线倍率若不收敛，可排除全场唯一。
 

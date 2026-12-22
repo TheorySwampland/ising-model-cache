@@ -9,7 +9,7 @@ $$
  cL^{-3}S^{-2}B_r\ \le B_R\ \le C L^{6}S^{-2}B_r .                 \tag{1}
 $$
 令 $F(P,Q,H,J)=-\kappa_4(P,Q,H,J)$ 对非负格源取值。Lebowitz 逐项正性和已有的四槽 Hölder 不等式给
-$0\le F(P_1,P_2,P_3,P_4)\le\prod_i F(P_i^4)^{1/4}$，这里的四次幂表示四槽填同一探针。此界来自丁–宋–孙的协方差比较：对非负 $H,J$，$F(v,v,H,J)\ge0$ 对任何实方向 $v$ 成立，逐对使用 Cauchy–Schwarz 即得。于是未归一四阶缺口的四次根在正源上既单调又次可加。[四槽 Hölder 的完整证明，式 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/scale-averaged-fourth-response.md)
+$0\le F(P_1,P_2,P_3,P_4)\le\prod_i F(P_i^4)^{1/4}$，这里的四次幂表示四槽填同一探针。此界来自丁–宋–孙的协方差比较：对非负 $H,J$，$F(v,v,H,J)\ge0$ 对任何实方向 $v$ 成立，逐对使用 Cauchy–Schwarz 即得。于是未归一四阶缺口的四次根在正源上既单调又次可加。[四槽 Hölder 的完整证明，式 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/scale-averaged-fourth-response.md)
 
 用 $O(L^3)$ 个小参考窗的整格平移及固定倍率从上支配大窗。各窗各有一块严格正的内部，故可如此覆盖，重叠数一致有界。反向在大窗的正内部放 $cL^3$ 个小窗的互不相交平移，缩小共同系数使其总和由大窗支配。后一构造在 $L$ 超过固定常数时直接适用；对紧倍率区间可用有限个大窗平移覆盖小窗取得同阶下界。前向用四次根次可加性，反向保留四槽都在同一小窗的项，再恢复 $b_r,b_R$，得到 (1)。因此 $B_r$ 趋零时，在 $R\ge r$ 且 $[D(R)/D(r)]^4 B_r\to0$ 的一整段扩张宽度上，任一进一步场极限均为高斯场。向内缩时用 (1) 的另一侧；例如 $r/L\to\infty$ 且 $L^7B_r\to0$ 即保证 $B_{r/L}\to0$。
 
@@ -32,7 +32,7 @@ $$
        \le C_f u^4 B_R .
  \tag{3}
 $$
-有限正包络先用仓内的逐项外场比较，再以绝对可和的覆盖尾和撤去截断。任一 Schwartz 有限组的实线性组合均可取作 $f$。除以 $u_i^2$ 即得可微的二次极限，有限维 Gärtner–Ellis 定理给出其 Legendre 速率。[带号外场误差的取等极值，式 (1)、(4)](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/signed-source-extremum.md)
+有限正包络先用仓内的逐项外场比较，再以绝对可和的覆盖尾和撤去截断。任一 Schwartz 有限组的实线性组合均可取作 $f$。除以 $u_i^2$ 即得可微的二次极限，有限维 Gärtner–Ellis 定理给出其 Legendre 速率。[带号外场误差的取等极值，式 (1)、(4)](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/signed-source-extremum.md)
 
 这里也可在强分布拓扑取得指数紧性。零场正窗高斯矩上盖给出一个固定 Schwartz 半范数 $p$ 及常数 $c,C>0$，使得 $E_0\exp[c\,X_R(f)^2/p(f)^2]\le C$ 对所有晚宽一致；实测试用绝对值包络，或在偶矩展开中逐项取绝对值。对三维 Hermite 基 $\phi_\ell$，$p(\phi_\ell)\le C(1+|\ell|)^k$。选 $m>k+3$，令 $\|X\|_{-m}^2=\sum_{\ell\in\mathbb N^3}(1+|\ell|)^{-2m}|X(\phi_\ell)|^2$。用概率权正比于 $(1+|\ell|)^{-2m+2k}$ 作 Jensen，得 $\sup_R E e^{c'\|X_R\|_{-m}^2}<\infty$。该 Hilbert 空间的有界球在权再减一阶的空间中有紧闭包，后者连续嵌入强 $\mathcal S'$。因此 $X_R/u_i$ 的指数紧性与有限维投影原理一道给 (2)：先在可数 Hermite 坐标的乘积拓扑取投影极限，再在这些指数紧集上提升拓扑。Hermite 展开在 Schwartz 空间中收敛，故对有限 Hermite 线性组合的速率上确界等于 (2)。
 
@@ -66,7 +66,7 @@ $$
 $$
 对 $t=h/b_r$ 使用 (4) 的压力下界再取 Legendre 上确界。对 $t>c/\sqrt{B_r}$，凸性使 $r^3P(tb_r)/t$ 至少为在 $t=c/\sqrt{B_r}$ 处的值；由 (4) 该值至少为 $c'B_r^{-1/2}>Y$，所以这部分不贡献正上确界。目标为正，负 $t$ 同样无需考虑。这在弱源不稳定的同一条高斯实现列上测出了实际代价的衰减速度。是否存在这种实现列仍由原零场的四阶响应决定。
 
-[原格压强、平铺与磁化率比较](magnetic-pressure-scale.md) · [平面删键给出的滑动下指数](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+[原格压强、平铺与磁化率比较](magnetic-pressure-scale.md) · [平面删键给出的滑动下指数](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 ## 一次稀有超阈值事件选择整个高斯中偏差
 

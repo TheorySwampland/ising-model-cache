@@ -68,7 +68,7 @@ $$
 
 最后取两个分离磁窗及仅移动第一窗的紧支无散度 $h$，使应变远离两窗。若从 (4) 仅保留在应变区 $o(R)$ 格邻域中的 $J_y$，其与这两个磁窗的期望在所有充分大的 $R$**精确为零**。原二点有非零 Yukawa 部分时，可选两窗使 (5) 的接触严格非零。因此从纯临界 Ising 的扩充模型去掉辅助层仍有一个可测的长程代价。这个构造获得了原磁边缘、终端局部性和全阶 Ward；条件投影 (4) 的空间支撑阻碍其给出单份原自旋的局部应力。
 
-[critical]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
-[mass]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
-[filter]: https://github.com/ACACIA0047/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
-[contact]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
+[critical]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+[mass]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+[filter]: https://github.com/TheorySwampland/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[contact]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md

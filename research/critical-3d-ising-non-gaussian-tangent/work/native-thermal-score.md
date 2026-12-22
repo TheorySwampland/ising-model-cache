@@ -562,7 +562,7 @@ paragraph before (IT21a) of the exterior note. The same-temperature
 susceptibility differential inequality, its differentiation scope, and
 the critical free-state divergence are NMT11--NMT12 in
 [the directly read upstream NMT file at commit
-36e3c9e22d37d20ee714ba5ce6797b92056a3e5d](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md).
+36e3c9e22d37d20ee714ba5ce6797b92056a3e5d](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md).
 The handoff's older upstream ref was unavailable as documented in the
 companion notes; this link does not assert byte identity to that ref.
 

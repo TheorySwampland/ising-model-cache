@@ -659,9 +659,9 @@ positive-bond payment to claim a bound on every CDS pair.
   in this note. No fixed-time capture, all-scale Binder floor,
   pure scaling exponent, or conformal-limit conclusion follows.
 
-[CE]: https://github.com/ACACIA0047/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
-[CDS]: https://github.com/ACACIA0047/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-star-decimation.md
-[MC]: https://github.com/ACACIA0047/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md
+[CE]: https://github.com/TheorySwampland/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
+[CDS]: https://github.com/TheorySwampland/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-star-decimation.md
+[MC]: https://github.com/TheorySwampland/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md
 [CJN]: https://arxiv.org/html/2207.12247v2
-[EA]: https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/exposure-amplitude-obstruction.md
-[RA]: https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/retained-contact-amplitude.md
+[EA]: https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/exposure-amplitude-obstruction.md
+[RA]: https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/retained-contact-amplitude.md

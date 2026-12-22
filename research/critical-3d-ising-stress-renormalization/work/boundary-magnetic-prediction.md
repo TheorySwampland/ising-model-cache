@@ -54,13 +54,13 @@ $$
 
 ## 已选原模型子列上的等式，以及远移的一致结论
 
-[原切线选择稿的 (10)–(15)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)实际上给出一条**无条件存在**的格点子列，可把 (3) 取为等式。用原稿的盒磁规范 $b_R=(R^3\chi_R)^{-1/2}$。两种选择中均有固定 $\alpha_0>1$、$\beta<3$，使 $\chi_m/\chi_R\le(m/R)^{\alpha_0}$ 于 $1\le m\le R$，归一的格点 $G$ 在原点格外受 $C(|x|^{\alpha_0-3}+|x|^{\beta-3})$ 控制。故裸等时平面的缩放协方差测度
+[原切线选择稿的 (10)–(15)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)实际上给出一条**无条件存在**的格点子列，可把 (3) 取为等式。用原稿的盒磁规范 $b_R=(R^3\chi_R)^{-1/2}$。两种选择中均有固定 $\alpha_0>1$、$\beta<3$，使 $\chi_m/\chi_R\le(m/R)^{\alpha_0}$ 于 $1\le m\le R$，归一的格点 $G$ 在原点格外受 $C(|x|^{\alpha_0-3}+|x|^{\beta-3})$ 控制。故裸等时平面的缩放协方差测度
 $$
                     \frac R{\chi_R}\sum_{z\in\mathbb Z^2}
                             G(z,0)\,\delta_{z/R}
 $$
 在 $|x|<s<1$ 的总质量至多 $C(s^{\alpha_0-1}+R^{1-\alpha_0})$，这是二维格环求和及原点一项的界。平面在原点外的真二点局部一致收敛，而远处有同一多项式界，遂得该平面测度在 Schwartz 测试上收敛至 $K(x,0)d^2x$。这次可以在水平正转移比较中用裸平面自旋本身作 $a$，因为其水平光滑包的方差已经有共同上界。两方向的格动量等连续性使 $C_0(p)\to D(p)$ 在非零开象限的紧矩形一致成立。这里 $D(p)$ 有限：$K$ 在平面近零可积且有 Yukawa 表示，积分正高斯水平测试并用正谱 Tonelli 即得，$int d\rho(m)/(2E_m)$ 在非零动量处处连续。由此 (1) 的三项在该实际子列上逐带都有极限，最后一项**等于** (3)。采用单窗方差规范时以同一正换标因子乘三个数即可。
 
-还有一个只用完整磁切线集的推论。若其中出现纯白或 Coulomb 高斯端点，已有[端点的原格应力构造](spectral-rigidity.md)。若两端点都缺席，则每条切线的磁质量谱都在零点附近有质量且没有零质量原子。若有正质量隙，$K$ 全空间可积，放大磁窗并按实际方差重标得到白协方差；若有零质量原子，$rK(r)$ 在无穷远趋该原子除以 $4\pi$，放大后得到 Coulomb 协方差。两种端点的磁律都由[原尺度流与端点刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)识别，均属于完整切线集。正白接触也会在缩小磁窗时给纯白端点。
+还有一个只用完整磁切线集的推论。若其中出现纯白或 Coulomb 高斯端点，已有[端点的原格应力构造](spectral-rigidity.md)。若两端点都缺席，则每条切线的磁质量谱都在零点附近有质量且没有零质量原子。若有正质量隙，$K$ 全空间可积，放大磁窗并按实际方差重标得到白协方差；若有零质量原子，$rK(r)$ 在无穷远趋该原子除以 $4\pi$，放大后得到 Coulomb 协方差。两种端点的磁律都由[原尺度流与端点刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)识别，均属于完整切线集。正白接触也会在缩小磁窗时给纯白端点。
 
 在这条无端点分支，固定紧动量带，上述外磁窗移远时，原格最佳线性边界自旋能够传递的平移比例**一致趋零**，即先取格距下的上极限，再送固定物理高度 $t\to\infty$。为见一致性，记 $u_t(E)=e^{-tE}V(E)$，$b_t=(\int u_t d\nu_p)^2/\int u_t^2d\nu_p$。即使 $D(p)$ 无穷，上节证明仍给 $b_t\to0$：在靠近谱底的一小段用该段的有限质量及 Schwarz，在严格较高的尾部用 $e^{-(t-t_0)E}\,u_{t_0}$ 与一个更低正质量带比较。每个 $t>0$ 的 $b_t$ 对切线和动量连续，因为缓冲的指数使各质量积分对[紧化的真实磁谱](finite-slot-plane-flux.md)连续，非白使分母严格正。$b_t$ 单调不增：对数求导给两倍 $u_t^2d\nu_p$ 与 $u_t d\nu_p$ 各自归一后的平均能量之差，$u_t$ 随能量递减，故该差非正。在紧切线集乘紧动量带上由单调收敛至连续零函数得一致收敛。又 $C_0$ 以任一固定缓冲正窗给出切线一致的正下界。结合 (1)–(2) 及磁子列紧性即得所断言的一致比例。即使不知临界模型落在哪个尺度分支，也得到这个选择：已有一条磁子列实现全 Ward，或所有充分远的固定高度磁窗实验中，几乎全部原平面平移都由非线性边界测量传递。这仍保留明确的局部密度缺口。

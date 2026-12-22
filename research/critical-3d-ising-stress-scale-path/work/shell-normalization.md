@@ -61,4 +61,4 @@ $$
 
 同一推导还能分辨其它局部项的责任。任何一列对所选磁律真正完成两源 Ward 的张量，减去预算一致有界的上述镜奇部分后，剩余部分在上述小而固定的无散度球壳上仍须给出 $w(\ell)$ 的 $1+o(1)$ 倍，按先 $R$ 再 $\ell$ 理解。因此对有限足迹的原键放大后需重新控制反射紧性和接触减除；允许足迹或自旋依赖增长时，(1) 中给出了相应预算。此处证明的是旧归一化的幅度障碍，没有据此选定放大后的正确应力系数。
 
-[fold]: https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[fold]: https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md

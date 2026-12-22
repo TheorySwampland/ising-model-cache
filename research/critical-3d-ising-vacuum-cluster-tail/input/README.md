@@ -15,11 +15,11 @@ Astra Pro 建议来自 Owner 贴回的[路线评估原文](https://chatgpt.com/s
 3. 读 [direction.md](direction.md)，持有完整证明粗图并选择进入点。
 4. 按下列顺序进入决定本路线的原稿，其余引用随所用节点读取：
 
-- [普通无源根的体量尾与磁谱](../../critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md)）。
-- [普通根三访、半径上盖与方差损](../../critical-3d-ising-yang-mills-transfer/work/critical-vacuum-root-radius.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/critical-vacuum-root-radius.md)）。
-- [普通根与带标根的体量输运](../../critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md)）。
-- [原磁窗反泡下界与非高斯子列](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)）。
-- [FK retained-cluster-growth](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/ATTEMPT.md)（[固定版本](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/ATTEMPT.md)）。
+- [普通无源根的体量尾与磁谱](../../critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md)）。
+- [普通根三访、半径上盖与方差损](../../critical-3d-ising-yang-mills-transfer/work/critical-vacuum-root-radius.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/critical-vacuum-root-radius.md)）。
+- [普通根与带标根的体量输运](../../critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md)）。
+- [原磁窗反泡下界与非高斯子列](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)）。
+- [FK retained-cluster-growth](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/ATTEMPT.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/ATTEMPT.md)）。
 
 ## 当前方法基线
 

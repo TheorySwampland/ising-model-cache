@@ -18,4 +18,4 @@ $$
 
 本单元采用的证明思想、从原模型通向目标的粗图及可调整的环节见 [direction.md](direction.md)。粗图中的待证节点是研究设计，已有推导的来源与适用范围见 [README.md](README.md)。
 
-[parent]: https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-9/input/problem.md
+[parent]: https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-9/input/problem.md

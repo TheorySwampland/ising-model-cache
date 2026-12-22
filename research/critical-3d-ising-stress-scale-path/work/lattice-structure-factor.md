@@ -13,7 +13,7 @@
 
 ## 在实际镜向上作格差分
 
-MMS 轴向比较给 \(|z|\asymp R\ge1\) 时 \(G(z)\le C\chi_R/R^3\)：用大坐标轴上的单调上界，再在尺度略小的内盒对下界求和。也得 \(\chi_{bR}\le C b^3\chi_R\)，\(b\ge1\)。在半径 \(R\) 的环上，选 \(d=e_i\) 或 \(e_i\pm e_j\) 满足 \(|d\cdot z|\ge cR\)。[九个原格镜的矩阵 Hausdorff 表示](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#one-lattice-cut)给 \(G(z+l d)=\int\lambda^{N\pm l}dQ_{12}(\lambda)\)，\(N\asymp R,\ 0\le\lambda\le1\)。切口两边保留 \(cR\) 缓冲，故两个对角总质量是正距反射二点，至多 \(C\chi_R/R^3\)。正定矩阵测度的 Schwarz 给 \(Q_{12}\) 的同一总变差界。对角镜的两道整数截距镜保证这里也有正的平移谱。由 \(\sup\lambda^{N-k}(1-\lambda)^k\le C_k R^{-k}\) 得
+MMS 轴向比较给 \(|z|\asymp R\ge1\) 时 \(G(z)\le C\chi_R/R^3\)：用大坐标轴上的单调上界，再在尺度略小的内盒对下界求和。也得 \(\chi_{bR}\le C b^3\chi_R\)，\(b\ge1\)。在半径 \(R\) 的环上，选 \(d=e_i\) 或 \(e_i\pm e_j\) 满足 \(|d\cdot z|\ge cR\)。[九个原格镜的矩阵 Hausdorff 表示](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#one-lattice-cut)给 \(G(z+l d)=\int\lambda^{N\pm l}dQ_{12}(\lambda)\)，\(N\asymp R,\ 0\le\lambda\le1\)。切口两边保留 \(cR\) 缓冲，故两个对角总质量是正距反射二点，至多 \(C\chi_R/R^3\)。正定矩阵测度的 Schwarz 给 \(Q_{12}\) 的同一总变差界。对角镜的两道整数截距镜保证这里也有正的平移谱。由 \(\sup\lambda^{N-k}(1-\lambda)^k\le C_k R^{-k}\) 得
 \[
            |\Delta_d^k G(z)|\le C_kR^{-k}\chi_R/R^3 .
 \]

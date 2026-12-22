@@ -158,7 +158,7 @@ $$
 在距原点大于 $\rho$ 的固定小球 $U$ 取远格点 $y$，另在 $Q_L(0)$ 中取与 $0,U$ 均分离的小球 $V$。固定 $y\in RU$，条件于 $0\leftrightarrow y$ 后，$C_0$ 在 $RV$ 的体积一阶矩至少 $cR^2$，二阶矩至多 $CR^4$。前者用三点同簇率至少 $G(0,y)G(y,z)G(z,0)$ 后除以 $G(0,y)^2$。后者用四点同簇的圈上盖，对 $z,z'\in RV$ 至多 $C(R^{-4}+R^{-3}G(z-z'))$，同样除以 $G(0,y)^2$ 并求和。故在此条件下取得 $bR^2$ 体积的概率至少 $c$，对 $y$ 一致。记 $X=|C_0\cap RU|$，于是 $E[X{\bf1}_{\{|C_0\cap RV|\ge bR^2\}}]\ge cR$。三点同簇上盖 $2G(0,y)G(y,y')G(y',0)$ 给 $EX^2\le CR^3$。Cauchy–Schwarz 便把相应的未加权概率下盖于 $c/R$。[三访的双向界，式 (5)](vacuum-palm-occupation.md) · [双真空四访的圈上盖](vacuum-multiple-disk.md)
 
 原两磁标记的反射上界同时给匹配的总臂率。将两个端点都标为 $0$，奇源模二抵消，留有标记的源分量正是 $C_0$。对距原点 $r$ 的每张坐标格面 $\Pi$，原源加真空命中屏障给
-$\Pr_{00}(C_0\cap\Pi\ne\varnothing)\le 2G(0,2re_1)$。对六面求和并用 Coulomb 上界，得 $\Pr_{00}(0\leftrightarrow\partial Q_r)\le 12G(0,2re_1)\le C/r$。结合 (10)、(11)，有效逃逸会使条件于普通长臂的真空原记录在同一尺度上有两个各具固定正比例的子群，在任一预定 $Q_{LR}$ 中一批有 $\ge bR^2$ 个点，另一批只有 $O(e_R(\chi)R^2)$ 个点。[含重复标记的原反射上界，式 (10)–(14)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [本单元的同图反射边界式](folded-brownian-barrier.md)
+$\Pr_{00}(C_0\cap\Pi\ne\varnothing)\le 2G(0,2re_1)$。对六面求和并用 Coulomb 上界，得 $\Pr_{00}(0\leftrightarrow\partial Q_r)\le 12G(0,2re_1)\le C/r$。结合 (10)、(11)，有效逃逸会使条件于普通长臂的真空原记录在同一尺度上有两个各具固定正比例的子群，在任一预定 $Q_{LR}$ 中一批有 $\ge bR^2$ 个点，另一批只有 $O(e_R(\chi)R^2)$ 个点。[含重复标记的原反射上界，式 (10)–(14)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [本单元的同图反射边界式](folded-brownian-barrier.md)
 
 一枚可直接保留的硬时钟上界如下。令有限图 $H$ 关于 $\Pi$ 的反射为 $\theta$，$M=\theta M$ 是与电流独立的任意硬标点集。固定 $M$ 后，
 

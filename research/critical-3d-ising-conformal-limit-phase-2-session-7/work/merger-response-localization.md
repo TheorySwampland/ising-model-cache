@@ -778,9 +778,9 @@ above. The finite Walsh coefficient calculation is
 exact rational algebra, without a numerical critical
 coupling or a claimed critical exponent.
 
-[UQR]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
-[GWR]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
-[CF]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-curve-first-shift.md
+[UQR]: https://github.com/TheorySwampland/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
+[GWR]: https://github.com/TheorySwampland/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
+[CF]: https://github.com/TheorySwampland/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-curve-first-shift.md
 
 **Sixteenth-batch continuation.** [ERC8--ERC18](exterior-response-channel.md) uses connected exterior carriers to improve the block drift projection and retains the complete variance-normalized exterior-score integral.
 

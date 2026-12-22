@@ -623,20 +623,20 @@ All historical repository imports below are pinned to
 ising-model@ad44e35149b82033b1705c47aabe30227b469c73. The files were
 read as proof sources, rather than inferred from navigation labels.
 
-- **[O1]** [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
+- **[O1]** [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
   blob 0737ca3d32e3fbb2078b86e61830b2560bdb92c7.
   Rooted fourth-cumulant PSD from arbitrary-field domination and
   the positive-source fourth-root triangle inequality.
-- **[O2]** [defect-norm-spatial-converse.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md),
+- **[O2]** [defect-norm-spatial-converse.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md),
   blob 89bc6c8a1a0dd6f2861d02f077dff9ab9f1bd7bf.
   Compact positive source domination and the spatial Gaussian
   converse.
-- **[O3]** [schwartz-defect-tangent.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md),
+- **[O3]** [schwartz-defect-tangent.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md),
   blob 27ef8230523c78b41ca443801188119f90d42d78.
   SD3--SD11 provide the uniform envelope and signed all-order
   cumulants; SD14--SD17 provide the complex-source radius and
   exact-prelimit-covariance expansion.
-- **[O4]** [lee-yang-history-criterion.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md),
+- **[O4]** [lee-yang-history-criterion.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md),
   blob d52eeb0590d7eadca6c9d28e588f1c6ee11d5e0a.
   LY20 and Section 6 already give qualitative whole-field
   bounded-Lipschitz comparison and the Gaussian alternative.

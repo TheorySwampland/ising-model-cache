@@ -25,7 +25,7 @@ $$
 $$
 取 $L=0$ 时可在两边分别计入全重合项，得到无截尾的总量界。
 
-旧稿对任意指定标号 $j$ 给出 $T\le \sum_{a,b\ne j,\,a<b} G_{ab}H(\text{其余四端})$。若六端直径 $d>0$，仅以长度 $<d/6$ 的边连接标号，则所得图不连通。取一个分量及其补集作割；在 $2+4$ 割时将 $j$ 放在两端的一侧。这样，每项要么 $ab$ 跨割，要么其余四端跨割。故 $d\le6\max(|x_a-x_b|,\mathrm{diam}_4)$。全重合时直接使用相同的核上界。[六点换源式 (4) 与选割](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+旧稿对任意指定标号 $j$ 给出 $T\le \sum_{a,b\ne j,\,a<b} G_{ab}H(\text{其余四端})$。若六端直径 $d>0$，仅以长度 $<d/6$ 的边连接标号，则所得图不连通。取一个分量及其补集作割；在 $2+4$ 割时将 $j$ 放在两端的一侧。这样，每项要么 $ab$ 跨割，要么其余四端跨割。故 $d\le6\max(|x_a-x_b|,\mathrm{diam}_4)$。全重合时直接使用相同的核上界。[六点换源式 (4) 与选割](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 把那四端的最近端对重锚为 $0,w$，另两端为 $u,w+v$。有 $H\le2G_\beta(u)G_\beta(v)$ 且 $|w|\le\min(|u|,|v|)$。设 $v_1=x_b-x_a$。给定 $v_1,u,v$，四端内部的 $w$ 至多有 $C\min(R_2,R_3)^3$ 种取法，其中 $R_2=1+|u|$、$R_3=1+|v|$。由于 $\mathrm{diam}_4\le3\max(|u|,|v|)$，$x_a$ 相对新根的位置有至多 $C\max(R_1,R_2,R_3)^3$ 种取法，$R_1=1+|v_1|$。对有限种标号选择分别重锚并求和，三条磁腿给 (1)。
 

@@ -737,7 +737,7 @@ identified with the source experiment on the retained spins.
 
 This is the correlated-covariance specialization of the elementary
 Gaussian source-transport mechanism also recorded concurrently by
-session 5 in [gaussian-source-transport.md, GT1–GT8](https://github.com/ACACIA0047/ising-model-cache/blob/118651f2bd7416932da190389cb9a93557bf682c/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/gaussian-source-transport.md).
+session 5 in [gaussian-source-transport.md, GT1–GT8](https://github.com/TheorySwampland/ising-model-cache/blob/118651f2bd7416932da190389cb9a93557bf682c/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/gaussian-source-transport.md).
 That opening source argument was read. Here the latent filter and
 its inverse come from the explicit critical resolvent comparison
 model. No exclusivity claim is made for the Gaussian tilt identity.
@@ -745,7 +745,7 @@ model. No exclusivity claim is made for the Gaussian tilt identity.
 ## 8. Sources and scope
 
 **Concurrent continuation.** Session 8's
-[soft-odd-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/soft-odd-projection.md)
+[soft-odd-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/soft-odd-projection.md)
 develops a fixed-resolvent-model odd projection and a conversion for
 the actual sitewise sign of the Gaussian physical field, beyond RP's
 latent-label conversion. Its opening result and model boundary were
@@ -754,7 +754,7 @@ derivation and is not used in RP1–RP39 or SW. The actual fixed-strength
 quartic projection and original-model universality remain distinct.
 
 
-- **[WE]** Session 6, [weak-even-fk-comparison.md](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md),
+- **[WE]** Session 6, [weak-even-fk-comparison.md](https://github.com/TheorySwampland/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md),
   WE1–WE29. This is a concurrent unit's complete author derivation, not a
   published theorem or independent certification. It was read in full.
 - **[ADC]** Aizenman and Duminil-Copin,
@@ -766,7 +766,7 @@ quartic projection and original-model universality remain distinct.
   to extend its proof to this specific auxiliary model; no general
   long-range extension is assumed.
 - **[QF]** Session 8,
-  [quantitative-full-law-coupling.md](https://github.com/ACACIA0047/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md),
+  [quantitative-full-law-coupling.md](https://github.com/TheorySwampland/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md),
   QF-A and its weighted-tail construction. This concurrent author
   derivation was read in full. Section 6 supplies the changed variance,
   finite-temperature and boundary inputs for the present application.

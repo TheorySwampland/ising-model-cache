@@ -23,7 +23,7 @@ $$
  c\,R/r\ \le\ \frac{q(r)}{q(R)}\ \le C(R/r)^b
                     \qquad(1\le r\le R).                            \tag{2}
 $$
-左边使用原滑动红外界及 $\chi_r\asymp r^3q(r)$，后者也使题面规范与 $H_j$ 的比例有正上下界。[旧稿 (HG3)–(HG5)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md) · [球、立方盒与轴规范的换算](stieltjes-four-leg-growth.md) · [滑动红外界](free-cylinder-variance.md)
+左边使用原滑动红外界及 $\chi_r\asymp r^3q(r)$，后者也使题面规范与 $H_j$ 的比例有正上下界。[旧稿 (HG3)–(HG5)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md) · [球、立方盒与轴规范的换算](stieltjes-four-leg-growth.md) · [滑动红外界](free-cylinder-variance.md)
 
 四点 Wick 上盖给 $d_j\le C$。另一方面，取四个预先分离的体磁窗，在红源外的一枚厚壳每个格层，从原红骨架选一枚格点，沿半径有 $\asymp R$ 枚且第 $i,k$ 枚距离至少 $|i-k|$。独立蓝源加真空对每枚的一访 $\asymp q(R)$，给定两枚的二访上界 $Cq(R)G(z_i-z_k)$。固定红骨架的二阶矩估计和单侧原磁接通比较给
 

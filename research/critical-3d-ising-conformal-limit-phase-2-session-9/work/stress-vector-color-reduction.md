@@ -405,7 +405,7 @@ full conformal-limit problem open.
 - [Boolean chain-defect reduction][vector], VD13--VD22 and VD26:
   the actual radius-two cubic/quintic vector and enhanced insertion.
 
-[ss]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/sign-score-response.md
+[ss]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/sign-score-response.md
 [annuli]: scalar-improvement-annuli.md
 [quotient]: combined-contact-quotient.md
 [vector]: stress-vector-chain-defect.md

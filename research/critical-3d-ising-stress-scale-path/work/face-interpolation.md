@@ -131,7 +131,7 @@ $$
 若 $Z(t)=\mu(e^{tB})$，将积分分为 $E,E^c$，分别用 Hölder，以
 $\mu(E)^{1-t}\nu(E)^t+\mu(E^c)^{1-t}\nu(E^c)^t$ 为上界，可得 $Z(t)\le C e^{-c\min(t,1-t)R^2}$。端点磁矩差仅是平移刻度的量，而面上的密度变化有面积量级的相对熵。这一估计尚不决定式 (5) 中磁三阶累积量的符号。
 
-[sharp]: https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/sharp-region-translation.md
+[sharp]: https://github.com/TheorySwampland/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/sharp-region-translation.md
 [fss]: https://math.caltech.edu/SimonPapers/65.pdf
 [critical]: https://arxiv.org/abs/2611.31872
 [shrink]: shrinking-contact.md

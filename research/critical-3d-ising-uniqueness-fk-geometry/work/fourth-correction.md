@@ -37,4 +37,4 @@
 \]
 对固定阶重复源累积量作极化，再用矩–累积量分划公式；恰有一个四元块而其余均配对给上式求和。含六元或更大块的项至少有 $D_R^{3/2}$，含两个四元块的项至少有 $D_R^2$。
 
-此前[累加原四点亏额的磁场方程 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/linearized-magnetic-equation.md)在经典规范的四点质量不可和假设下，对多个二进尺度加权后得到满足二进齐次及磁场方程的极限；其后有相应的[分布分类](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/linearized-fourpoint-spectrum.md)。这里每个原实尺度各自按自己的 $K_R$ 归一，不要求级数发散；(1)–(3) 描述任何实际近高斯尺度列上的场响应。不同子列的 $\Theta$ 是否相同、是否齐次及是否满足同一附加偏微分方程，仍需原模型的尺度选择信息。
+此前[累加原四点亏额的磁场方程 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/linearized-magnetic-equation.md)在经典规范的四点质量不可和假设下，对多个二进尺度加权后得到满足二进齐次及磁场方程的极限；其后有相应的[分布分类](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/linearized-fourpoint-spectrum.md)。这里每个原实尺度各自按自己的 $K_R$ 归一，不要求级数发散；(1)–(3) 描述任何实际近高斯尺度列上的场响应。不同子列的 $\Theta$ 是否相同、是否齐次及是否满足同一附加偏微分方程，仍需原模型的尺度选择信息。

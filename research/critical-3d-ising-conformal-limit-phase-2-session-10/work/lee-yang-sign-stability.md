@@ -1,7 +1,7 @@
 # Connected Lee–Yang sign obstructions and a positive-gap certificate
 
 Date: 2026-10-28 (America/Los_Angeles). Seventh exploration batch.
-Read baseline: `ACACIA0047/ising-model-cache@32083393201365103a4f30769edec0cf21c25e83`.
+Read baseline: `TheorySwampland/ising-model-cache@32083393201365103a4f30769edec0cf21c25e83`.
 The complete unit entry and root guide were read. Other units are
 read-only. These are author derivations and explicit applications of
 credited physical inputs; no independent review is claimed.

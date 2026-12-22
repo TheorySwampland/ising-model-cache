@@ -11,15 +11,15 @@
 
 ## 本路线原稿
 
-* [真实联合尺度律的有限簇表示及可求和删除](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)）。
-* [FK 四阶缺口的完整平衡](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md)）。
-* [几何捕获的条件与随机尾协方差](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md)）。
+* [真实联合尺度律的有限簇表示及可求和删除](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)）。
+* [FK 四阶缺口的完整平衡](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md)）。
+* [几何捕获的条件与随机尾协方差](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md)）。
 
 ## 共同的尺度选择与振幅参考
 
-* [条件带尺度重建：实际误差的小性与可积性仍待证](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)）。
-* [尺度相位和纯幂振幅；压力不塌缩另有条件](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)）。
-* [比较模型中的缓慢漂移：齐次切线本身不选择唯一律](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)（[固定版本](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)）。
+* [条件带尺度重建：实际误差的小性与可积性仍待证](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)）。
+* [尺度相位和纯幂振幅；压力不塌缩另有条件](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)）。
+* [比较模型中的缓慢漂移：齐次切线本身不选择唯一律](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)）。
 
 ## 方法
 

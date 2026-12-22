@@ -73,7 +73,7 @@
 \]
 该候选若要求有限反射真空范数，必须在同一固定镜距、同一光滑窗上满足 \(U_{\cal P,R}(h)/B_{\cal P}(h)=-1+O(1/B_{\cal P}(h))\)。这里与[一次两磁源的连通差额][native]使用同一模板，但两次插入共只有四个纯磁腿，系数、符号和归一化均可直接从原格测量。现有输入尚未给一般相互作用切线这种随谱箱数增长的消去，也未证明它对全部可能的应力代表都是必要的。
 
-[native]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[native]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
 [dr]: https://arxiv.org/abs/math-ph/0209035
 
 ## 允许有限微分阶的守恒改进

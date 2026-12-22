@@ -1,7 +1,7 @@
 # An exact Gaussian block flow and its normalization cocycle
 
 Date: 2026-10-28 (America/Los_Angeles). Session-5 exploration from
-`ACACIA0047/ising-model-cache@53cf77c3a579a643986171e287003d2462717fa8`.
+`TheorySwampland/ising-model-cache@53cf77c3a579a643986171e287003d2462717fa8`.
 The complete unit entry and root guide were read. This is an author
 derivation, not an independent review, a priority claim, or a solution
 of the original conformal-limit problem.

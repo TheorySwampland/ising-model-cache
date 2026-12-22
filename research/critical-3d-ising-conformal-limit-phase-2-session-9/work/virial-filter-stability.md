@@ -12,7 +12,7 @@ The inherited finite-star OS bridge proves an exact star-to-derivative reduction
 
 For primary-literature orientation: DTW's nonperturbative matching premise is Eq. (24) of [1501.01776v4](https://arxiv.org/pdf/1501.01776v4); its 2018 reply explicitly leaves that premise unproved beyond perturbation theory. Meneses et al. [1802.02319v5](https://arxiv.org/html/1802.02319v5), §2.3 and Appendix C, use operator matching for a numerical probe. The present calculation concerns one concrete uniformity requirement for such matching, without choosing a side in the broader debate.
 
-Pinned inherited sources, read at `ad44e35149b82033b1705c47aabe30227b469c73` of `ACACIA0047/ising-model`:
+Pinned inherited sources, read at `ad44e35149b82033b1705c47aabe30227b469c73` of `TheorySwampland/ising-model`:
 
 * `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md`, fully read; its quotient, quartic witness, kinematic mixing example, and contraction criterion are prior work.
 * `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md`, §§3–7 read; in particular (OS39)–(OS40) are the prior closure obligations.
@@ -395,8 +395,8 @@ The proofs use the spectral theorem, a finite trigonometric identity, elementary
 
 ## Pinned source links
 
-- [Prior hard-spin quotient and separated-channel contraction criterion](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md).
-- [Prior finite-star OS transfer and same-norm closure obligations](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md).
+- [Prior hard-spin quotient and separated-channel contraction criterion](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md).
+- [Prior finite-star OS transfer and same-norm closure obligations](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md).
 - [DTW 2016 matching premise, Eq. (24)](https://arxiv.org/html/1501.01776v4).
 - [DTW 2018 response](https://arxiv.org/abs/1802.07157).
 - [Meneses et al. structural test](https://arxiv.org/abs/1802.02319).

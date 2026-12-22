@@ -72,4 +72,4 @@ $$
  8\int_T^{AT}V\ge a_0[D(AT)-D(T)]-2\ge cT .
  \tag{6}
 $$
-这个附加条件在无白噪声切线时成立：否则 $u_{2R}/u_R\to1$ 的某列给零外壳质量，正 Yukawa 表示只许纯接触。式 (5)–(6) 以 (1) 替换此前的伸缩对数上盖，缩短了必须看见谱宽的区间；$T$ 始终是对数半径。[原轴谱方差恒等式与倍率比较](spectral-variance-window.md) · [原格全尺度下盖](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+这个附加条件在无白噪声切线时成立：否则 $u_{2R}/u_R\to1$ 的某列给零外壳质量，正 Yukawa 表示只许纯接触。式 (5)–(6) 以 (1) 替换此前的伸缩对数上盖，缩短了必须看见谱宽的区间；$T$ 始终是对数半径。[原轴谱方差恒等式与倍率比较](spectral-variance-window.md) · [原格全尺度下盖](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)

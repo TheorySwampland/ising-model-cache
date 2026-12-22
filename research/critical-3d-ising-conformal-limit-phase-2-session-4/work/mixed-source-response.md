@@ -3,8 +3,8 @@
 Date: 2026-10-29 (UTC). Continuation baseline: `56d8b6748f6528c962bb6f63b45124b61c485f04`. The complete unit `ENTRY.md` and current status were reread. This is an author derivation, without a literature-novelty claim or a separate verification batch.
 
 **Prior repository derivation, identified on continuation.** The complete
-[B41 mixed-cavity manuscript, MC3 and MC11--MC13](https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md)
-was read after the [existing forum report](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6140310071)
+[B41 mixed-cavity manuscript, MC3 and MC11--MC13](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md)
+was read after the [existing forum report](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6140310071)
 was located. It already proves the mixed positive-real/Stieltjes
 representation, the exact rational bound MR2, the cubic bound MR3, and
 the corresponding moment interpretation, including zero source

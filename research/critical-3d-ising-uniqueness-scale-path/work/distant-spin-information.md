@@ -21,7 +21,7 @@ $$
  \|E[e^{iv\cdot M_R}\mid\mathcal E_S]-E e^{iv\cdot M_R}\|_2
           \le C |v|\sqrt\eta .
 $$
-所用的是[原六面预测定理 (18)–(18b)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)及[滑动磁化率与归一化](localized-perturbation.md)。
+所用的是[原六面预测定理 (18)–(18b)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)及[滑动磁化率与归一化](localized-perturbation.md)。
 
 在整个奇偶对偶基本域上，另有 $C e^{-c |v|^{2/5}}$ 的 $L^2$ 上盖。[盒芯外全部自旋的条件 Fourier 估计](exterior-magnetic-density.md)给条件特征函数模的 $L^1$ 衰减；条件期望缩小到 $\mathcal E_S$，绝对值又至多一，故可取平方根并调整常数。反演格点密度，差商乘子的模至多 $|v|^{|\alpha|}$。先取格点上确界再用 Minkowski，在 $|v|\le C'(1+|\log\eta|)^{5/2}$ 内用第一界，外面用第二界，即得 (1)。即使该截止超过实际基本域也适用。
 

@@ -134,7 +134,7 @@ $\lambda>1$ 时 $A_\mu(\lambda)\ge1$。只要 $C_0\ne0$，已有正 Yukawa 质�
  -m(d-3)\right|\longrightarrow0.
  \tag{11}
 \]
-事实上，格点 GKS 下界把任意固定配对的二点函数乘积压在 $2m$ 点函数之下，Wick 配对和给出上界。沿构造这条场切线的同一格距子列，已有[分离点局部一致收敛](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)将两界传给点值。若 $a\le|y_i-y_l|\le b$ 对 $K$ 中所有不同标记成立，则
+事实上，格点 GKS 下界把任意固定配对的二点函数乘积压在 $2m$ 点函数之下，Wick 配对和给出上界。沿构造这条场切线的同一格距子列，已有[分离点局部一致收敛](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)将两界传给点值。若 $a\le|y_i-y_l|\le b$ 对 $K$ 中所有不同标记成立，则
 \[
  C_0(br e_1)^m\le s_{2m}(r y_1,\dots,r y_{2m})
  \le(2m-1)!!\, C_0(ar e_1)^m .
@@ -143,9 +143,9 @@ $\lambda>1$ 时 $A_\mu(\lambda)\ge1$。只要 $C_0\ne0$，已有正 Yukawa 质�
 
 ## 来源与剩余问题
 
-* [精确光滑窗尺度流与方差比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)。
-* [正 Yukawa 表示与锐块加倍率上界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md)。
-* [白噪声识别与全尺度无接触的严格加倍条件](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md)、[Coulomb 识别、标量比饱和与极小不变族](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)。
-* [$\rho\ge3/2$ 与选定的无接触切线](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)、[原 FK 短簇方差与有限簇近似](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)。
+* [精确光滑窗尺度流与方差比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)。
+* [正 Yukawa 表示与锐块加倍率上界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md)。
+* [白噪声识别与全尺度无接触的严格加倍条件](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md)、[Coulomb 识别、标量比饱和与极小不变族](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)。
+* [$\rho\ge3/2$ 与选定的无接触切线](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)、[原 FK 短簇方差与有限簇近似](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)。
 
 旧结果给出单条切线的端点识别、极小不变族的拓扑结论与短簇删除的磁化率界。本文在原格距轨道上求取不变概率，控制接触项所占的尺度比例，并把这个比例传回原 FK 簇的方差。仍须比较这些尺度上宏观簇质量的联合分布，并控制两次选定尺度之间的漂移。式 (1) 容许无限多例外尺度，式 (6) 容许不同的无接触场律。

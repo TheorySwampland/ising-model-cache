@@ -22,7 +22,7 @@ $$
         =\sum_i E_P\operatorname{Var}(Y_i\mid\mathscr E)
                         \ \ge c b_R^2 R^3\chi_r.                      \tag{3}
 $$
-这里采用相邻单元已给出证明的[原格核心条件方差 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/dd324ed78275a27427d766d0cf588f50752a51c3/research/critical-3d-ising-uniqueness-scale-path/work/block-fourier.md)，其六面反射屏蔽输入保留原证明地位。具体地，对盒中心边长 $r/K$ 的小立方，总磁化的条件均值方差至多 $C(r/K)^6\chi_r/r^3$，零场总方差至少 $c(r/K)^3\chi_{r/K}$。滑动比使前者至多为后者的 $C/K$ 倍。固定大 $K$，用条件铁磁 FKG 及盒中磁权的同号下界，得到每盒 $E\operatorname{Var}(Y_i\mid\mathscr E)\ge c_f b_R^2 r^3\chi_r$。实际外部自旋只以最近边界决定盒内核。
+这里采用相邻单元已给出证明的[原格核心条件方差 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/dd324ed78275a27427d766d0cf588f50752a51c3/research/critical-3d-ising-uniqueness-scale-path/work/block-fourier.md)，其六面反射屏蔽输入保留原证明地位。具体地，对盒中心边长 $r/K$ 的小立方，总磁化的条件均值方差至多 $C(r/K)^6\chi_r/r^3$，零场总方差至少 $c(r/K)^3\chi_{r/K}$。滑动比使前者至多为后者的 $C/K$ 倍。固定大 $K$，用条件铁磁 FKG 及盒中磁权的同号下界，得到每盒 $E\operatorname{Var}(Y_i\mid\mathscr E)\ge c_f b_R^2 r^3\chi_r$。实际外部自旋只以最近边界决定盒内核。
 
 现在允许从这份额外信息开始继续查询。每次给定全过程历史，再查一个尚未知的 $\sigma_x$，其平均条件方差降幅恰为
 $$

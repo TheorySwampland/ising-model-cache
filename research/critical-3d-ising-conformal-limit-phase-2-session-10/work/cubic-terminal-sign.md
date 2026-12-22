@@ -727,7 +727,7 @@ hidden network also remains outside the result.
   credited there to Shlosman; its sixth-order case is the input
   used in CS12. The theorem explicitly allows repeated marks.
 - **[SP]** Phase-1 unit 3.3.3,
-  [exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
+  [exact-singleton-product-transport.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
   Theorem 1 and Section 7. Its complete-defect transport is inherited,
   including repeated marks and critical free-state passage. It supplies
   the nonnegative coefficients in CS18.
@@ -736,7 +736,7 @@ hidden network also remains outside the result.
   single hidden-spin star are prior session-10 results. CS23--CS32
   supply their new paid cubic error and its source budget.
 - **[PE]** Session 3,
-  [pin-evolution.md at the continuation snapshot](https://github.com/ACACIA0047/ising-model-cache/blob/f6a4090f4d374749c4c7fc8757a9da56e3d029e4/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
+  [pin-evolution.md at the continuation snapshot](https://github.com/TheorySwampland/ising-model-cache/blob/f6a4090f4d374749c4c7fc8757a9da56e3d029e4/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
   PE12--PE13. The fixed-profile relative estimate `R/D->0` is inherited.
   It is used only under its actual critical free-state and diffuse-source
   assumptions. This note does not derive it anew.

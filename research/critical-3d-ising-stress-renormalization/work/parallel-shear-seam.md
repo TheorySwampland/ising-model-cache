@@ -4,7 +4,7 @@
 
 ## 原无限体积的层 Markov 性
 
-先支付无限平面分割可能涉及的远边界。记 $H_N$ 为格平面中半径 $N$ 的有限方形补丁，固定其全部符号。剩余自旋在自由盒穷尽时服从挖去 $H_N$ 并带其邻接磁场的 Ising 律；对固定有限的指定符号，条件概率由原自由盒收敛和有限能量传入。Ding–Song–Sun 任意外场协方差比较将每对剩余格点的条件协方差上盖于挖掉 $H_N$ 后的零场自由二点。[原态的任意场比较](https://github.com/ACACIA0047/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md) 当两点位于平面两侧，挖洞格中的连接必须绕过 $H_N$，故该二点由原自由 FK 中固定端点的簇达到离原点 $N-O(1)$ 的概率上盖，做法是恢复一切被删边再作单调耦合。临界无自发磁化使原自由 FK 无无限簇，该概率趋零。[临界磁化连续性](https://doi.org/10.1007/s00220-014-2093-y)
+先支付无限平面分割可能涉及的远边界。记 $H_N$ 为格平面中半径 $N$ 的有限方形补丁，固定其全部符号。剩余自旋在自由盒穷尽时服从挖去 $H_N$ 并带其邻接磁场的 Ising 律；对固定有限的指定符号，条件概率由原自由盒收敛和有限能量传入。Ding–Song–Sun 任意外场协方差比较将每对剩余格点的条件协方差上盖于挖掉 $H_N$ 后的零场自由二点。[原态的任意场比较](https://github.com/TheorySwampland/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md) 当两点位于平面两侧，挖洞格中的连接必须绕过 $H_N$，故该二点由原自由 FK 中固定端点的簇达到离原点 $N-O(1)$ 的概率上盖，做法是恢复一切被删边再作单调耦合。临界无自发磁化使原自由 FK 无无限簇，该概率趋零。[临界磁化连续性](https://doi.org/10.1007/s00220-014-2093-y)
 
 对每侧有界局部函数 $F,G$，取各侧支撑自旋的足够大正线性和 $V,W$，使 $V\pm F,W\pm G$ 都递增。条件 FKG 使 $|\operatorname{Cov}(F,G\mid\sigma_{H_N})|\le\operatorname{Cov}(V,W\mid\sigma_{H_N})$，为有限个上述条件二点的正系数组合。关于 $H_N$ 的有界鞅收敛遂给：原无限态给定整张平面后两侧条件独立。柱函数稠密把该结论传给两侧的全部数据。因此逐层的平稳链确实是 Markov 链。设层态为 $\pi$，转移为 $K(s,dt)$，层平移记 $U$。平移不变性允许取 $K(Us,U\,dt)=K(s,dt)$ 于 $\pi$ 几乎处处及所有整数次 $U$；平面自旋空间是可数乘积的标准 Borel 空间。此论证也给[厚层预测](thick-layer-magnetic-prediction.md)所用的无限层条件独立一个直接证明。
 

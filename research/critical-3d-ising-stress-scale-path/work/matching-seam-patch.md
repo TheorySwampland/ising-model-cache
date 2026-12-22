@@ -20,7 +20,7 @@ $$
   [h(y/R)-h((y-w)/R)]\operatorname{Cov}_0(C_y-\theta C_y,\mathcal F_R)\right|
             \le C_{h,\mathcal F}\frac{\chi_R}{R^2}.                      \tag{2}
 $$
-确实，每个 $C_y$ 是固定格距的三个自旋对之组合。将一对与其镜像的一端重锚到同一点，平移原磁窗 $O(1/R)$，用二跨配对控制其中心化读数 $O(U_R^2/R)$；余下相对位移的镜差由[原格单镜全磁阶角界](https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)也给 $O(U_R^2/R)$。格对自身的均值在镜差下精确抵消。面权格差 $O(1/R)$，求和 $O(R^2)$ 项，乘 $R$ 后为 $O(RU_R^2)=O(\chi_R/R^2)$。若 $\chi_R=o(R^2)$，两面片端点导数与该原面片轴键在此单位的差趋零。若全族没有 Coulomb Gaussian 切线，[尺度增长定理](recurrent-tangent.md)给某个 $\beta'<2$ 的全尺度增长上界，因而也满足这一条件。这项估计只支付 (1) 的边缘，不包括原文的路径曲率或移位测试修正。
+确实，每个 $C_y$ 是固定格距的三个自旋对之组合。将一对与其镜像的一端重锚到同一点，平移原磁窗 $O(1/R)$，用二跨配对控制其中心化读数 $O(U_R^2/R)$；余下相对位移的镜差由[原格单镜全磁阶角界](https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)也给 $O(U_R^2/R)$。格对自身的均值在镜差下精确抵消。面权格差 $O(1/R)$，求和 $O(R^2)$ 项，乘 $R$ 后为 $O(RU_R^2)=O(\chi_R/R^2)$。若 $\chi_R=o(R^2)$，两面片端点导数与该原面片轴键在此单位的差趋零。若全族没有 Coulomb Gaussian 切线，[尺度增长定理](recurrent-tangent.md)给某个 $\beta'<2$ 的全尺度增长上界，因而也满足这一条件。这项估计只支付 (1) 的边缘，不包括原文的路径曲率或移位测试修正。
 
 ## 各行独立的有限端点
 

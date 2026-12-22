@@ -150,9 +150,9 @@ $$
 这里的主方差使用同一原态在真实平滑磁场下的磁化 $E_h\sigma_x$。这项极限刻画随机空间采样的误差，磁化场本身仍可有非高斯响应。
 
 [base]: ../input/foundation.md
-[pair]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
+[pair]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
 [dss]: https://arxiv.org/abs/2107.09243
 [growth]: uniform-fourth-deficit.md
 [cell]: grid-source-pressure.md
 [separated]: separated-source-pressure.md
-[flow]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md
+[flow]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md

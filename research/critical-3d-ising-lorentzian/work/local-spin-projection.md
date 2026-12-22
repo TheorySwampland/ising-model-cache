@@ -10,7 +10,7 @@ $$
 
 ## 两个远端邻域的奇自旋乘积
 
-原仓已得到固定局部奇函数在两端的投影公式及其体平均。这里用这一公式在有限维函数单位球上的一致性，加入局部偶函数，并应用于允许逐点选取非线性预测器的分离壳。[原仓的局部奇观测定理，式 (1)–(8)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md)
+原仓已得到固定局部奇函数在两端的投影公式及其体平均。这里用这一公式在有限维函数单位球上的一致性，加入局部偶函数，并应用于允许逐点选取非线性预测器的分离壳。[原仓的局部奇观测定理，式 (1)–(8)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md)
 
 写 $\sigma_A=\prod_{v\in A}\sigma_v$，$\eta$ 为一份原整数电流各键的奇偶，$t=\tanh\beta_c$。对 $B_m$ 中每个奇数基数的 $A$，在固定格盒内取一组边 $P_A$ 使其模二边界为 $A\triangle\{0\}$。令
 $$

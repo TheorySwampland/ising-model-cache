@@ -107,10 +107,10 @@ $$
 
 下列仓库来源全部固定到分析基线；“已付”均指作者探索稿中的推导状态：
 
-- [R1：原题](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
-- [R2：Session 2 最新状态及当前边界](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md)。
-- [R3：BM，确定性边界模态、有限非线性源记录与重构范围](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-boundary-mode.md)。
-- [R4：BE，联合异常区尾、共同层级范围与零源活动量缺口](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-exceptional-response.md)。
-- [R5：HF，固定有限周期隐图与单锚自旋的完整局部轨道](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-hidden-flow.md)。
-- [R6：CF，原态高斯边流输入及临界态识别](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-fluctuation.md)。
-- [R7：BIL，有质量消元几何中的完整局部作用量及适用范围](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md)。
+- [R1：原题](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
+- [R2：Session 2 最新状态及当前边界](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md)。
+- [R3：BM，确定性边界模态、有限非线性源记录与重构范围](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-boundary-mode.md)。
+- [R4：BE，联合异常区尾、共同层级范围与零源活动量缺口](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-exceptional-response.md)。
+- [R5：HF，固定有限周期隐图与单锚自旋的完整局部轨道](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-hidden-flow.md)。
+- [R6：CF，原态高斯边流输入及临界态识别](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-fluctuation.md)。
+- [R7：BIL，有质量消元几何中的完整局部作用量及适用范围](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md)。

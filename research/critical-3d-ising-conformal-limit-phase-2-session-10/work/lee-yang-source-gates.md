@@ -1,7 +1,7 @@
 # Physical Lee–Yang source cuts and a one-copy scale gate
 
 Date: 2026-10-28 (America/Los_Angeles). Sixth exploration batch.
-Read baseline: `ACACIA0047/ising-model-cache@d544628bd040d602f735c20fbd9ace3ccf9d4d3a`.
+Read baseline: `TheorySwampland/ising-model-cache@d544628bd040d602f735c20fbd9ace3ccf9d4d3a`.
 Only this unit's `work/` and `output/` are writable. The complete
 entry was reread. These are author derivations and applications of
 explicitly credited theorems, not an independent review or a claim

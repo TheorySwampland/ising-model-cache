@@ -42,7 +42,7 @@ $$
 
 ## 原模型在边际指数处必有正偏差
 
-还可用实际振幅约束这些比值，而无需先假设比值收敛。记 $\lambda_m=w2^{-1/2}+(1-w)3^{-1/2}$。采用同一原模型的[全尺度边际振幅下界](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)及[平面删键壳比较](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)，有常数 $c>0$ 使全部充分大的 $N$ 满足
+还可用实际振幅约束这些比值，而无需先假设比值收敛。记 $\lambda_m=w2^{-1/2}+(1-w)3^{-1/2}$。采用同一原模型的[全尺度边际振幅下界](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)及[平面删键壳比较](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)，有常数 $c>0$ 使全部充分大的 $N$ 满足
 $$
  \sum_{2\le n\le N}\frac{(E_n/\lambda_m-1)_+}{n}
  \ \ge\ c\log(N^{3/2}G_N)-O(1)

@@ -33,7 +33,7 @@ $$
   =L^3\frac{u_S^2 S^{-m_l}}{u_R^2 R^{-m_l}} V_{l,S}(*)
   =\frac{\chi_S}{L^{m_l}\chi_R} V_{l,S}(*).                           \tag{2}
 $$
-单位测试固定，$|V_{l,S}(*)|\le C$ 对所有充分大实 $S$。真实尺度流的[无 Coulomb 端点与严格上增速等价](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)给 $\chi_S/\chi_R\le C(S/R)^{2-\eta}$ 于 $S\ge R\ge R_0$；原稿整数半径到实半径只用下整和固定倍保界。因 $m_l\ge2$，(2) 的整行 $v$ 的欧氏范数至多 $C\chi_S/(L^2\chi_R)$。取 $d=B_R(B_R^{\mathsf T}B_R)^{-1}v^{\mathsf T}$，有限维一致下界给 (1)；恢复任意场强时，两个等式各自乘完全相同的有效系数并求和。这个步骤已经同时处理无法以格距收敛速率控制的系数。
+单位测试固定，$|V_{l,S}(*)|\le C$ 对所有充分大实 $S$。真实尺度流的[无 Coulomb 端点与严格上增速等价](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)给 $\chi_S/\chi_R\le C(S/R)^{2-\eta}$ 于 $S\ge R\ge R_0$；原稿整数半径到实半径只用下整和固定倍保界。因 $m_l\ge2$，(2) 的整行 $v$ 的欧氏范数至多 $C\chi_S/(L^2\chi_R)$。取 $d=B_R(B_R^{\mathsf T}B_R)^{-1}v^{\mathsf T}$，有限维一致下界给 (1)；恢复任意场强时，两个等式各自乘完全相同的有效系数并求和。这个步骤已经同时处理无法以格距收敛速率控制的系数。
 
 ## 带符号原四源的趋近精度
 

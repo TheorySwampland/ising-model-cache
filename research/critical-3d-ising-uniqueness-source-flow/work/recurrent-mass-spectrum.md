@@ -8,7 +8,7 @@ $$
 
 采用[全尺度四点下界](uniform-fourth-deficit.md)中说明的相邻四点输入，有以下无预设增长指数的结论。如果没有总质量 $\rho([0,\infty))=\infty$ 的双向复返切线，那么**纯白噪声 $W$ 和无质量高斯自由场 $G$ 都是原场切线**。此外，离这两枚归一化场固定距离的二幂时刻，其上 Banach 密度为零。这里后一断言指在任意起点趋晚、长度趋于无穷的连续二幂时段内，所占比例都趋零。
 
-若 $c_0>0$，向短距离放缩时，$\delta_0$ 保持在位移原点，而半径趋零的球所含非接触质量趋零。在场律上用已有的独立白噪声分解，剩余场在这个归一化下对每个固定测试均方趋零；故 $T^{-m}\mu\to W$。若 $c_0=0$ 且 $\rho$ 有限，则 $\rho$ 非零，$r K(rx)\to\rho([0,\infty))/(4\pi|x|)$。核由同一个库仑上盖支配，归一化后得到 $G$ 的协方差，每个场聚点由库仑刚性均为 $G$。因此在这些情形中，负向复返使 $\mu$ 本身等于相应端点。[独立接触项与尺度流](../input/foundation.md) · [库仑切线刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
+若 $c_0>0$，向短距离放缩时，$\delta_0$ 保持在位移原点，而半径趋零的球所含非接触质量趋零。在场律上用已有的独立白噪声分解，剩余场在这个归一化下对每个固定测试均方趋零；故 $T^{-m}\mu\to W$。若 $c_0=0$ 且 $\rho$ 有限，则 $\rho$ 非零，$r K(rx)\to\rho([0,\infty))/(4\pi|x|)$。核由同一个库仑上盖支配，归一化后得到 $G$ 的协方差，每个场聚点由库仑刚性均为 $G$。因此在这些情形中，负向复返使 $\mu$ 本身等于相应端点。[独立接触项与尺度流](../input/foundation.md) · [库仑切线刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
 
 在无无限总质量双向复返点的假设下，紧集 $\mathcal K$ 上的每个 $T$ 不变概率由双向 Poincaré 复返都集中于 $\{W,G\}$。从真实格距的连续二幂长时段取经验测度，各聚点不变且支撑在 $\mathcal K$。由此即得上述零密度结论。可以先在原轨道的紧闭包上取极限，首末项除以时段长度趋零，任意固定的早尺度也无贡献。
 
@@ -16,7 +16,7 @@ $$
 $$
  A(\mu)=\log_2\mathbb E_\mu X(\psi_2)^2-3 .
 $$
-两个端点的值是 $A(W)=0$、$A(G)=2$。令 $V_R$ 为原格未归一的窗方差，有 $V_R\asymp R^3u_R$，$u_R=\chi_R$。原轨道上 $A$ 的 $n$ 步和为 $\log_2(V_{2^nR}/V_R)-3n$。从固定半径取前缀，$u_R\gtrsim R^{4/3}$ 使其平均下极限至少 $4/3$。因此任一前缀经验极限给 $G$ 至少 $2/3$ 的权重，$G$ 必在 $\mathcal K$。[原格磁化率下盖](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+两个端点的值是 $A(W)=0$、$A(G)=2$。令 $V_R$ 为原格未归一的窗方差，有 $V_R\asymp R^3u_R$，$u_R=\chi_R$。原轨道上 $A$ 的 $n$ 步和为 $\log_2(V_{2^nR}/V_R)-3n$。从固定半径取前缀，$u_R\gtrsim R^{4/3}$ 使其平均下极限至少 $4/3$。因此任一前缀经验极限给 $G$ 至少 $2/3$ 的权重，$G$ 必在 $\mathcal K$。[原格磁化率下盖](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 若 $W$ 不在 $\mathcal K$，则唯一不变概率为 $\delta_G$。任意晚的起始实半径、任意趋长的连续二幂时段，$A$ 的平均都趋于二，否则坏时段的经验测度给第二个极限。因此对充分大的固定 $n$ 及全部充分大的 $R$，$V_{2^nR}/V_R\ge 2^{(3+7/4)n}$。选 $n$ 足以吸收 $V_R\asymp R^3u_R$ 的常数，便有 $\liminf_R u_{2^n R}/u_R>2^{3n/2}$。全尺度四点下界排除了已得到的 $G$，故 $W$ 必须也出现。结论中两枚端点各自具有原归一化的非零方差，是可由不同原格距实现的场律。在所述谱假设下，这会严格否定全场唯一性；该谱假设对实际模型尚未确立。
 

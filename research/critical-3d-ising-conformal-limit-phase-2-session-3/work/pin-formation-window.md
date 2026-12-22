@@ -607,7 +607,7 @@ FW1–FW2 的更快 $1/3$ 期望上确界速率，以及直接针对全部
 指定宏观三盒的正质量、原单分量碰撞下界、固定纯幂归一化、
 全序列场律唯一性与完整共形极限均未由本稿证明。
 
-[OC]: https://github.com/ACACIA0047/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md
-[PFp]: https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-formation-profile.md
-[QC]: https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/quenched-marked-clock.md
-[EC]: https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-clock.md
+[OC]: https://github.com/TheorySwampland/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md
+[PFp]: https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-formation-profile.md
+[QC]: https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/quenched-marked-clock.md
+[EC]: https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-clock.md

@@ -464,7 +464,7 @@ remains open.
 [CT]: current-stress-local-transport.md
 [CW]: two-source-current-stress.md
 [QSC]: quantified-stress-collars.md
-[CF]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-curve-first-shift.md
+[CF]: https://github.com/TheorySwampland/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-curve-first-shift.md
 
 ## Fifteenth-batch continuation: a sharp bracket for the running ratio
 

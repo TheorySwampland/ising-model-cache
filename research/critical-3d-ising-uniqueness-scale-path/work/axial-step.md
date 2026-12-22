@@ -8,7 +8,7 @@ $$
 
 ## 一个陡降格步决定此前的空间范围
 
-轴向自旋二点有正转移谱，故 $\ell_n=\log(q(n)/q(n+1))$ 非负、非增。具体地，正 Laplace 表示给 $q(n+1)^2\le q(n)q(n+2)$；也可先在亚临界温度证明再传至临界。只需 $n\ge1$，有限个起始格步并入常数。另用 MMS 的 $q(|z|_1)\le G(z)\le q(|z|_\infty)$。[轴向谱表示和单调性的原模型推导](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md)
+轴向自旋二点有正转移谱，故 $\ell_n=\log(q(n)/q(n+1))$ 非负、非增。具体地，正 Laplace 表示给 $q(n+1)^2\le q(n)q(n+2)$；也可先在亚临界温度证明再传至临界。只需 $n\ge1$，有限个起始格步并入常数。另用 MMS 的 $q(|z|_1)\le G(z)\le q(|z|_\infty)$。[轴向谱表示和单调性的原模型推导](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md)
 
 以 $H_n$ 及 $E_n$ 表示原热权磁化率和位移律，如[球边界估计](ball-boundary.md)。对任意固定 $\alpha>0$，
 $$

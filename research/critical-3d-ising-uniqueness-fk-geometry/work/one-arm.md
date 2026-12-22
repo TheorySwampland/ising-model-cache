@@ -31,7 +31,7 @@
 \[
  \boxed{\displaystyle\lim_{n\to\infty} n^{5/4}\pi(n)=\infty .} \tag{2}
 \]
-若仅采用较弱的 \(\chi_R\ge cR^{4/3}\)，取 \(R=\lceil A n^{3/2}\rceil\) 和足够大的固定 \(A\)，已得到 \(\pi(n)\ge c' n^{-5/4}\)。这些结论均未假设 \(\eta\) 存在。输入见[严格磁化率下界及其反射、红外输入](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。
+若仅采用较弱的 \(\chi_R\ge cR^{4/3}\)，取 \(R=\lceil A n^{3/2}\rceil\) 和足够大的固定 \(A\)，已得到 \(\pi(n)\ge c' n^{-5/4}\)。这些结论均未假设 \(\eta\) 存在。输入见[严格磁化率下界及其反射、红外输入](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。
 
 **固定比例。** 在[磁化率记录尺度](logarithmic-selection.md) (8) 上，任取记录参数 \(0<q<4/3\)。选择仅依赖于 \(q,\psi\) 的小常数 \(\varepsilon>0\)，即对所有充分大的此类 \(R\) 有 \(C_\psi\chi_{2\lfloor\varepsilon R\rfloor}/\chi_R\le1/2\)。从而在正下对数密度的尺度上，
 \[
@@ -63,14 +63,14 @@
  \ \ge\ -(3-\rho)/2\ \ge\ -3/4.
  \tag{1c}
 \]
-这个结论只选择单臂概率的子列。数值 \(3/2\le\rho\) 来自[临界 bubble 发散与 MMS 比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)。
+这个结论只选择单臂概率的子列。数值 \(3/2\le\rho\) 来自[临界 bubble 发散与 MMS 比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)。
 
 在 \(3/4\) 端点还可以去掉子列下界的次幂损失：
 \[
  \limsup_{j\to\infty}2^{3j/4}\pi(2^j)>0 .
  \tag{1d}
 \]
-先证 \(\limsup_n\chi_n/n^{3/2}>0\)。反设此比趋零，令 \(q(k)=G(ke_1)\)。MMS 蕴涵 \(q(k)\le C\chi_{Ck}/k^3=o(k^{-3/2})\)，从而 \(H_n=\sum_{k\le n}(k+2)q(k)=o(\sqrt n)\)。反射两点下界 \(q(n)\ge c/(\chi_{4n}+nH_{4n})\) 随即给出 \(n^{3/2}q(n)\to\infty\)，矛盾。反射式及原论文出处见[磁化率原稿 (3)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。磁化率单调，故在二次幂上也有这个正上极限。
+先证 \(\limsup_n\chi_n/n^{3/2}>0\)。反设此比趋零，令 \(q(k)=G(ke_1)\)。MMS 蕴涵 \(q(k)\le C\chi_{Ck}/k^3=o(k^{-3/2})\)，从而 \(H_n=\sum_{k\le n}(k+2)q(k)=o(\sqrt n)\)。反射两点下界 \(q(n)\ge c/(\chi_{4n}+nH_{4n})\) 随即给出 \(n^{3/2}q(n)\to\infty\)，矛盾。反射式及原论文出处见[磁化率原稿 (3)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。磁化率单调，故在二次幂上也有这个正上极限。
 
 其次取 (1b) 中的 \(R=2r,n=r\)，得到
 \[

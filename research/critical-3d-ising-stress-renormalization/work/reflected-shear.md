@@ -46,7 +46,7 @@ $$
  R\sum_{x,\nu}h_\nu(ax)\langle B^{(4)}_{R,x,\nu}FG\rangle
  \longrightarrow \langle\Phi(\partial_1 f)\Phi(g)\rangle .           \tag{4}
 $$
-若极限二点函数含非零正 Yukawa 混合，在 $e_1$ 方向前后分开的两个非负非零小磁窗使右侧严格非零：核沿这条方向的导数在两球差集内同号，分部积分即可。前稿引用的[主题子列](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)在其已述输入下提供这样的实际磁场子列。在任何具有非零相对平移接触的子列，同一反例直接以该接触为条件成立。故尽管已经支付插入界，这个具体归一化留下的是完整的相对平移接触，而非一个未知的小量。
+若极限二点函数含非零正 Yukawa 混合，在 $e_1$ 方向前后分开的两个非负非零小磁窗使右侧严格非零：核沿这条方向的导数在两球差集内同号，分部积分即可。前稿引用的[主题子列](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)在其已述输入下提供这样的实际磁场子列。在任何具有非零相对平移接触的子列，同一反例直接以该接触为条件成立。故尽管已经支付插入界，这个具体归一化留下的是完整的相对平移接触，而非一个未知的小量。
 
 ## 对局部二次候选的定量限制
 

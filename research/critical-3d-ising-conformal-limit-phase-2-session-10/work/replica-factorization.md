@@ -1,7 +1,7 @@
 # Quadratic collar factorization and a physical affine variance repair
 
 Date: 2026-10-29 (UTC). Session-10 fourth exploration batch, from
-`ACACIA0047/ising-model-cache@15b515e7baef229dc48c925aa722bb5cb84227ca`.
+`TheorySwampland/ising-model-cache@15b515e7baef229dc48c925aa722bb5cb84227ca`.
 The complete unit `ENTRY.md` was reread. This note concerns a new
 factorization estimate for the actual mixed-DLR architecture; it does not
 rerun the preceding finite LP or certify a growing critical collar.

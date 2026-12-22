@@ -726,11 +726,11 @@ was written.
 [GS]: gaussian-scalar-projection.md
 [AM]: annular-scalar-matching.md
 [ADC]: https://arxiv.org/html/1912.07973v4
-[QMC]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
-[SC]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/cluster-mark-spectral-constraints.md
-[QSI]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
-[BD]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
-[CM]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md
+[QMC]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
+[SC]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/cluster-mark-spectral-constraints.md
+[QSI]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
+[BD]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
+[CM]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md
 
 ## Twelfth-batch continuation: the fixed-hardness contrast is selected
 

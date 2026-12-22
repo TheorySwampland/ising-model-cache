@@ -889,18 +889,18 @@ conditional-kernel estimates, and specified limiting arguments. No
 new numerical experiment was needed, no inherited checker was rerun,
 and no numerical critical-temperature fit or graph search is used.
 
-[IP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
-[MT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-transfer.md
-[CT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
-[FT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md
-[PE]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md
-[NS]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-separator.md
+[IP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
+[MT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-transfer.md
+[CT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
+[FT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md
+[PE]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md
+[NS]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-separator.md
 
 ## 8. Publication source synchronization
 
 At `2b4400ed76ca5dc281ce0b6d05c7d4be92691549`, session 4's current
 status and directly relevant new statements were read. Its
-[quenched-deletion-pressure.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md),
+[quenched-deletion-pressure.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md),
 QD17--QD23, whose hypotheses and displayed derivation were read,
 isolates a positive physical interaction-cut pressure on the retained
 original current component. Its bounded average reproduces the

@@ -18,7 +18,7 @@
 
 ### 资源权限
 
-* 文件操作：读写本单元 `research/critical-3d-ising-conformal-inversion/` 与临时目录；只读本仓库其它路径、`ACACIA0047/ising-model`、`ACACIA0047/research-atlas-cache`、`ACACIA0047/research-discussion`、`ACACIA0047/constructive-qft-comparator` 及输入说明所列参考。新增研究成果写入本单元。
+* 文件操作：读写本单元 `research/critical-3d-ising-conformal-inversion/` 与临时目录；只读本仓库其它路径、`TheorySwampland/ising-model`、`TheorySwampland/research-atlas-cache`、`ACACIA0047/research-discussion`、`ACACIA0047/constructive-qft-comparator` 及输入说明所列参考。新增研究成果写入本单元。
 * 联网：允许检索研究文献、读取参考仓库及获取所需工具。
 
 ## 问题界定

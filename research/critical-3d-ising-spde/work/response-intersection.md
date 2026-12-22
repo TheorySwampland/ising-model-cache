@@ -102,7 +102,7 @@
   \ge c^2\,\mathbb P(T_1\cap T_2\cap S\ne\varnothing)
   \ge c^2\,\mathrm{cap}_{H^2}(S).                                    \tag{4}
 \]
-因为两树共同存活的叶恰服从权 \(H_k^2\) 的树。此比较只用命中各确定集合的概率，无须逐点包含耦合。一条路径若换成独立的零场标记源电流加真空电流的完整根分量，其[一访、二访估计 (3)](deletion-capacity.md)同样给 (3)。两份各加真空电流的占用容量此前已有专门的[源电流容量分析](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md)。
+因为两树共同存活的叶恰服从权 \(H_k^2\) 的树。此比较只用命中各确定集合的概率，无须逐点包含耦合。一条路径若换成独立的零场标记源电流加真空电流的完整根分量，其[一访、二访估计 (3)](deletion-capacity.md)同样给 (3)。两份各加真空电流的占用容量此前已有专门的[源电流容量分析](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md)。
 
 ## 共同格点数与局域导数
 
@@ -162,6 +162,6 @@
 
 ## 静态返回的界面
 
-在严格记录和零场，取 \(p<\alpha<3-p\)，由单范围版 (7)，以正常数概率可在一条活动标记范围内选取概率电荷 \(\nu\)，使 \(\nu^\mathsf T G\nu\le C u^2\) 而 \(a^\mathsf T G\nu\ge c u\)。这是一个真实的静态实验。在该电荷上独立有放回抽取 \(m=\lceil u^{-2}\rceil\) 次，经验电荷的平均 \(G\) 能量至多 \(C u^2+1/m\)。因所有点在有效区，相关性下界逐样本保留。故有一组不超过 \(m\) 个被访问格点，向一份新自旋样本询问这些自旋的符号，可解释 \(Y\) 的固定正份额方差。已知的正场 Schur 比较还允许在这些点逐点施加同一个固定正场。其 ridge 能量额外项为 \(\sinh^{-2}(h)\|\nu\|_2^2\)，受该经验电荷的 \(G\) 能量控制。[原格点的有限场 Schur 比较式 (5)–(6)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md)
+在严格记录和零场，取 \(p<\alpha<3-p\)，由单范围版 (7)，以正常数概率可在一条活动标记范围内选取概率电荷 \(\nu\)，使 \(\nu^\mathsf T G\nu\le C u^2\) 而 \(a^\mathsf T G\nu\ge c u\)。这是一个真实的静态实验。在该电荷上独立有放回抽取 \(m=\lceil u^{-2}\rceil\) 次，经验电荷的平均 \(G\) 能量至多 \(C u^2+1/m\)。因所有点在有效区，相关性下界逐样本保留。故有一组不超过 \(m\) 个被访问格点，向一份新自旋样本询问这些自旋的符号，可解释 \(Y\) 的固定正份额方差。已知的正场 Schur 比较还允许在这些点逐点施加同一个固定正场。其 ridge 能量额外项为 \(\sinh^{-2}(h)\|\nu\|_2^2\)，受该经验电荷的 \(G\) 能量控制。[原格点的有限场 Schur 比较式 (5)–(6)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md)
 
 这个实验对每枚读到的自旋可以施加固定单点场强，总场的零场方差没有固定归一化。原四点缺口使用的是零场两源电流及自由删域损失，条件化一组自旋与直接自由删去这些点给出不同的协方差。一个校准取三维格点 Gaussian free field，作用量精度为 \(I-P\)，\(P\) 为被盒外吸收的简单随机游走转移矩阵。线性 Langevin 的积分导数就是 \(G=(I-P)^{-1}=\sum_{n\ge0}P^n\)，而删去固定点集后的 Green 函数恰数出避开该集的路径。因此 Gaussian 条件协方差的 Schur 公式也给相同的命中容量下界。三维游走的 \(G(x,y)\asymp(1+|x-y|)^{-1}\) 在自由场热力学极限中使上述树比较具有严格的 \(p=1\) 幂次。原场的四阶累积量恒为零。Ising 路径中新获得的是 (6) 的真实局域导数加权空间接触。要从它推出原题，仍须把此接触转为实际自旋四阶量中的正净损失。

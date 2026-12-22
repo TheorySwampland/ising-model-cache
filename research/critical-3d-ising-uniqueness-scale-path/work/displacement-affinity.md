@@ -38,7 +38,7 @@ $$
  |H_R-H^Y(R)|\le C R,\qquad
  \|P_R-P_R^Y\|_{\rm TV}\le C R/H_R\le C R^{-1/3}.                    \tag{5}
 $$
-最后使用原模型的全尺度 $H_R\gtrsim R^{4/3}$。[磁化率下界及固定倍率比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) 格胞均匀分布与球上均匀分布的总变差是 $O(R^{-1})$，平方根密度的 $L^2$ 差至多为总变差平方根的常数倍。因而 $A_R$ 与球内 $P_R^Y$ 对均匀律的亲和度 $A^Y(R)$ 相差至多 $C R^{-1/6}$。
+最后使用原模型的全尺度 $H_R\gtrsim R^{4/3}$。[磁化率下界及固定倍率比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) 格胞均匀分布与球上均匀分布的总变差是 $O(R^{-1})$，平方根密度的 $L^2$ 差至多为总变差平方根的常数倍。因而 $A_R$ 与球内 $P_R^Y$ 对均匀律的亲和度 $A^Y(R)$ 相差至多 $C R^{-1/6}$。
 
 在单位球的均匀概率 $U$ 下记 $p_0=dP_R^0/dU=2/(3s)$，$s=|x|/R$，相应 $p=dP_R^Y/dU$。有 $\int\sqrt{p_0}\,dU=A_*$。写 $x=mR$，$k(x)=2\int_0^1s e^{-xs}ds$。用 $k(mR)\nu(dm)$ 归一化得质量谱上的概率 $\pi_R$；条件于 $m$ 的径向概率密度为 $2s e^{-xs}/k(x)$。定义
 $$

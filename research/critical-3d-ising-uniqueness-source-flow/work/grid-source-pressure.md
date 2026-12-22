@@ -160,7 +160,7 @@ $$
 换成 $\lambda_{R,\ell}\|f\|_2^2$ 的导数只再付 $O_f(u^2)$。事实上 $\partial_t c(f,f)=2c(f,g_f)$，$\partial_t c(\psi,\psi)=2c(\psi,g_\psi)$。在 (8) 中两种测试均有一致的导数半范数；$\langle f,g_f\rangle=(3/2-k(t))\int f^2$，对 $\psi$ 也成立，故 $\lambda^*$ 的主项相消。最后沿 $u=\ell e^{-t}$ 积分 $\sqrt{H(u)}$ 得 (9)。尚缺的是同一张实际网的预测压力及上述参考窗校准量，合在一起从 $R_0$ 到 $S$ 的净变化是否趋零。单独比较两个都已收敛的切线内的预测，不能回答这个跨尺度问题。
 
 [base]: ../input/foundation.md
-[cell]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md
-[pair]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
+[cell]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md
+[pair]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
 [dss]: https://arxiv.org/abs/2107.09243
 [separated]: separated-source-pressure.md

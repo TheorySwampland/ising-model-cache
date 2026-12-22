@@ -911,9 +911,9 @@ nonzero conditional six-color pairings on this record.
   source susceptibility divergence and paid endpoint capture.
 
 Related conditional-source manipulations in session 9's
-[fixed-strength-contact-transport.md](https://github.com/ACACIA0047/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/fixed-strength-contact-transport.md)
+[fixed-strength-contact-transport.md](https://github.com/TheorySwampland/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/fixed-strength-contact-transport.md)
 and
-[retained-source-linearization.md](https://github.com/ACACIA0047/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-source-linearization.md)
+[retained-source-linearization.md](https://github.com/TheorySwampland/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-source-linearization.md)
 were inspected in the scope of their complete conditional kernel
 and score pairing. Their checkerboard contacts, original-state
 odd matching and normalization premises are not imported into the

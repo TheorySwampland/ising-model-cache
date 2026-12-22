@@ -35,7 +35,7 @@
  \frac{H_X(z)}{M(z)}=\sum_i\frac{w_i z}{1+\ell_i z^2},
  \quad \sum_i w_i=c,\quad \sum_i w_i\ell_i=D/6 .                  \tag{3}
 \]
-其中 $w_i\ge0$，每个 $\ell_i>0$ 是乘积中出现的一项 $\lambda_j$。确切地说，混合响应的实部在右半平面非负；它的 Herglotz 测度只支撑在响应的极点上，而这些极点须来自 $M$ 的零点。有限图实轴响应有界，表示中的线性漂移为零。重复零点只需移去一个因子。两个输入的证明分别见[正源乘积与四阶矩](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md) §2 和[混合源表示](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) MR7–MR14。
+其中 $w_i\ge0$，每个 $\ell_i>0$ 是乘积中出现的一项 $\lambda_j$。确切地说，混合响应的实部在右半平面非负；它的 Herglotz 测度只支撑在响应的极点上，而这些极点须来自 $M$ 的零点。有限图实轴响应有界，表示中的线性漂移为零。重复零点只需移去一个因子。两个输入的证明分别见[正源乘积与四阶矩](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md) §2 和[混合源表示](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) MR7–MR14。
 
 对 Taylor 系数逐项比较，得到
 \[
@@ -90,7 +90,7 @@
 
 ## 同一场子列上的判别
 
-取任一方差归一场律及全部混合矩收敛的实际子列，极限记 $P$。固定正窗自归一与共同窗归一均有双侧方差比较，比例在该场子列上收敛。若 $P$ 非高斯，[正光滑窗检测定理](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/compact-detector.md) (1.2) 应用于预先指定的 $X,Y,Y,Y$，给 $D$ 的严格正极限。其理由是负截断四点在分离配置上实解析、逐点非负，且无碰撞质量；它在任一非空开配置区上恒为零都会迫使整场高斯。由 (1)，这批原宽上的两档最大增益有正常数下界。反向，$P$ 高斯时 $D,d$ 都趋零，由 (5) 每一固定档的增益都趋零。因而**任何预先指定的正窗及其镜像、两档固定噪声，就足以辨别每一个实际高斯与非高斯候选**。给定极限后至少一档成功，亦可用固定噪声连续性逐档取极限。
+取任一方差归一场律及全部混合矩收敛的实际子列，极限记 $P$。固定正窗自归一与共同窗归一均有双侧方差比较，比例在该场子列上收敛。若 $P$ 非高斯，[正光滑窗检测定理](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/compact-detector.md) (1.2) 应用于预先指定的 $X,Y,Y,Y$，给 $D$ 的严格正极限。其理由是负截断四点在分离配置上实解析、逐点非负，且无碰撞质量；它在任一非空开配置区上恒为零都会迫使整场高斯。由 (1)，这批原宽上的两档最大增益有正常数下界。反向，$P$ 高斯时 $D,d$ 都趋零，由 (5) 每一固定档的增益都趋零。因而**任何预先指定的正窗及其镜像、两档固定噪声，就足以辨别每一个实际高斯与非高斯候选**。给定极限后至少一档成功，亦可用固定噪声连续性逐档取极限。
 
 同一列还有 $G_\eta\le C_\eta c^2 d$，由 $D\le c\sqrt{3d}$ 及 $0\le d\le2$。所以若真正找到正常数增益，该列 $c=E[X\theta X]$ 也有正下界。极限中这枚固定窗本身就给出非零 OS 反射范数，无须另换场候选。两档均有消失型下界时，还不能作此非高斯推断。
 
@@ -98,7 +98,7 @@
 
 写 $q(s)=G_c(0,se_1)$、$Q_R=[-R,R]^3\cap\mathbb Z^3$、$u_R=\sum_{Q_R}G_c(0,x)$、$B_R=\sum_{Q_R}G_c(0,x)^2$。固定正窗的未归一方差与 $R^3u_R$ 可比。采用[原格反泡下界](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) (2)，即 $d\ge c_f u_R^2/(R^3 B_R)$。
 
-* **端点的原残差尺度。** 当 $p_*=3/2$，在[整面残差稿](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)选出的每个充分大好宽上，$c\ge\delta_R\ge\delta>0$。对任意 $\epsilon>0$，轴向上包络及 MMS 给 $B_R\lesssim_\epsilon R^{2\epsilon}$。临界折叠下界 $q(R)\gtrsim [R\sum_{j\le CR}(j+2)q(j)]^{-1}$ 与同一上包络给 $u_R\gtrsim_\epsilon R^{3/2-\epsilon}$。代入 (1)，对每个 $s>0$ 都有 $\max(G_2,G_3)\ge c_{s,f} R^{-s}$。这是与原非线性残差同时成立的下界。
+* **端点的原残差尺度。** 当 $p_*=3/2$，在[整面残差稿](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)选出的每个充分大好宽上，$c\ge\delta_R\ge\delta>0$。对任意 $\epsilon>0$，轴向上包络及 MMS 给 $B_R\lesssim_\epsilon R^{2\epsilon}$。临界折叠下界 $q(R)\gtrsim [R\sum_{j\le CR}(j+2)q(j)]^{-1}$ 与同一上包络给 $u_R\gtrsim_\epsilon R^{3/2-\epsilon}$。代入 (1)，对每个 $s>0$ 都有 $\max(G_2,G_3)\ge c_{s,f} R^{-s}$。这是与原非线性残差同时成立的下界。
 * **一次独立的二幂选宽。** 取固定二幂整数 $K$ 足够大，使两窗任意跨窗站对的 $\ell^1$ 距离及 $Q_R$ 中各点到原点的 $\ell^1$ 距离均不超过 $S=KR$。MMS 给 $c\gtrsim R^3q(S)/u_R$、$u_R\gtrsim R^3q(S)$。新壳满足 $B_{2S}-B_S\lesssim S^3 q(S)^2$。于是在每一枚二幂原宽，
 \[
  \max_{j=2,3}\sqrt{G_j(R)}

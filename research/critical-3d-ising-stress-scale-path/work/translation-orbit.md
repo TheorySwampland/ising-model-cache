@@ -64,6 +64,6 @@ $$
 这给出了一个真实的连续磁对—位移检验族，有限格距的局部插入在其紧参数集上有一致读数。两磁窗之间的相对向量及各自的基础轮廓在该族中固定；更换二者的相对位置、把位移换成一般紧支向量场或恢复对角张量分量，尚需额外控制。上述稠密性也可逼近其它偶连续目标，因此本构造的归一化由所选 Ward 轨道规定；它没有给出全测试空间的反射范数或分布半范数界。
 
 [seed]: solenoidal-shear.md
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
 
-[reflection]: https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-stress-scale-path/work/midpoint-reflection.md
+[reflection]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-scale-path/work/midpoint-reflection.md

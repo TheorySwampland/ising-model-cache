@@ -13,4 +13,4 @@ $$
 
 这是 Physics Atlas #13 的全标度极限子问题。母题的固定纯幂振幅、非高斯性、OS 结构及完整共形协变要求保留在下列完整题面中。本单元以子列唯一性为完成标准；证明后可以继续研究正则变化的慢变因子如何收敛到正有限常数。高斯或非高斯的分支选择不作为启动唯一性证明的前提。
 
-[Physics Atlas #13 完整题面](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/problem.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-9/input/problem.md)）。本单元初始证明思想见 [direction.md](direction.md)，来源与读取顺序见 [README.md](README.md)。
+[Physics Atlas #13 完整题面](../../critical-3d-ising-conformal-limit-phase-2-session-9/input/problem.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-9/input/problem.md)）。本单元初始证明思想见 [direction.md](direction.md)，来源与读取顺序见 [README.md](README.md)。

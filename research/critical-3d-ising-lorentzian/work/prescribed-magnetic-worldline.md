@@ -34,7 +34,7 @@ $$
                      EU^m\le (C m^2)^m
                              \frac{[(GD)^mF](u)}{G(u,v)} .
 $$
-在 $\mu$ 的支撑内有 $m_z\asymp h_R$，$F(z)/G(u,v)\le C$，$\sum_zG(u,z)D_{zz}\le C$。每个后续行和由假设至多为 $C$，故右侧至多 $(C' m^2)^m$。用有限图占据式时可先在点源 $\delta_v$ 中添任意小的正背景、把所有测试率乘一个共同的小数，消去齐次因子后再撤背景；固定 $R$ 后自由耗尽。此处只需真源分量的矩上盖。[原有限图全阶占据矩 OM2](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) · [点根与固定远磁端的应用 (4)](thermal-current-survival.md#一枚根附近的确定性电势)
+在 $\mu$ 的支撑内有 $m_z\asymp h_R$，$F(z)/G(u,v)\le C$，$\sum_zG(u,z)D_{zz}\le C$。每个后续行和由假设至多为 $C$，故右侧至多 $(C' m^2)^m$。用有限图占据式时可先在点源 $\delta_v$ 中添任意小的正背景、把所有测试率乘一个共同的小数，消去齐次因子后再撤背景；固定 $R$ 后自由耗尽。此处只需真源分量的矩上盖。[原有限图全阶占据矩 OM2](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) · [点根与固定远磁端的应用 (4)](thermal-current-survival.md#一枚根附近的确定性电势)
 
 在 (2) 对 $p=EL>0$ 取 $m=\max(2,\lceil\log(1/p)\rceil)$，Hölder 给 $E[UL]\le C p[2+\log(1/p)]^2$；$p=0$ 时左边为零。令
 $$

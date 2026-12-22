@@ -29,7 +29,7 @@ $$
 $$
 四只外根各以任意预定的非零非负光滑窗积分、支撑两两有距，上式仍成立；格线随第一只窗中的真实格点一同平移。真实两副本配向余量在每段先测一次，再用同一盒规范的二点差定标。
 
-若此磁极限非高斯，[指定分离构形的负四阶与同宽原格传递 (1)](https://github.com/ACACIA0047/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/pointwise-magnetic-transfer.md)给每个已定分离紧集上 $-U_4$ 一致正下界。这里以[原分离点连续性](../input/foundation.md)将其几乎处处结论取为实际点值。故每个充分小的预定二倍壳，每个上述外点及方向，(3) 皆严格为正。反之若在任何一个预定分离四点或四只这些正窗的全小壳极限为零，该磁切线为高斯。原模型是否有非高斯切线仍取决于真实宽窗缺口。另对给定互异 $Y$，(2) 中的各向分量在 $x\notin Y$ 实解析；沿既定 $e$ 的上述严格正积分使该分量不能在任意远端开球上恒零，可选一只固定正测试测到非零，但如此解析传播不保留下界或符号。
+若此磁极限非高斯，[指定分离构形的负四阶与同宽原格传递 (1)](https://github.com/TheorySwampland/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/pointwise-magnetic-transfer.md)给每个已定分离紧集上 $-U_4$ 一致正下界。这里以[原分离点连续性](../input/foundation.md)将其几乎处处结论取为实际点值。故每个充分小的预定二倍壳，每个上述外点及方向，(3) 皆严格为正。反之若在任何一个预定分离四点或四只这些正窗的全小壳极限为零，该磁切线为高斯。原模型是否有非高斯切线仍取决于真实宽窗缺口。另对给定互异 $Y$，(2) 中的各向分量在 $x\notin Y$ 实解析；沿既定 $e$ 的上述严格正积分使该分量不能在任意远端开球上恒零，可选一只固定正测试测到非零，但如此解析传播不保留下界或符号。
 
 ## 在原宽度上选取端面，得到无条件的正偏向
 
@@ -53,7 +53,7 @@ $$
 $$
 $\sum w_j\le CR/q_N^2$，而 $\eta_R q_N\asymp A m_R^2$。在上述端面之间，以 $w_j/\sum w_j$ 取位置，所测的**整个**单数对三数真实事件概率差至少为 $c m_R^6/R$。因此至少一条边也达到同一下界。带窗时权与外点的相对位置无关，所以也可先按任意上述四个正窗作单位平均再选一条相对边。
 
-[原格共同宽度定理的首节式 (1)](https://github.com/ACACIA0047/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md)给无界二幂列上所有 $u+Q_{R/64}$ 中的四个点均有 $-U_4\ge c m_R^4/\log R$，包括本段上所用的全部 $u_1$。采用其中的无条件对数下界。临界红外界使 $m_R^2\le C/R$，故 $\eta_R=c/\log R$ 满足 (4)。又由原三维磁二点下界及 MMS，$q_j\ge c_d (1+j)^{-2}$，[见微观剪切稿的二点输入](polynomial-microscopic-shear.md)。因此所选 $J\ge c\eta_R/m_R\ge c'\sqrt R/\log R$。这就给无条件无界格距序列、四只真实分离磁窗、离最近外磁根至少上述格数的真实邻边（坐标向取 $|d|=1$）上的带符号偏向。端面随真实磁二点选取，其距第一窗的物理距离可以趋零；(5) 尚不能在一般临界态推出一只固定有缓冲宏观壳上存在正极限，亦未给完整应力的外磁六点 Ward。
+[原格共同宽度定理的首节式 (1)](https://github.com/TheorySwampland/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md)给无界二幂列上所有 $u+Q_{R/64}$ 中的四个点均有 $-U_4\ge c m_R^4/\log R$，包括本段上所用的全部 $u_1$。采用其中的无条件对数下界。临界红外界使 $m_R^2\le C/R$，故 $\eta_R=c/\log R$ 满足 (4)。又由原三维磁二点下界及 MMS，$q_j\ge c_d (1+j)^{-2}$，[见微观剪切稿的二点输入](polynomial-microscopic-shear.md)。因此所选 $J\ge c\eta_R/m_R\ge c'\sqrt R/\log R$。这就给无条件无界格距序列、四只真实分离磁窗、离最近外磁根至少上述格数的真实邻边（坐标向取 $|d|=1$）上的带符号偏向。端面随真实磁二点选取，其距第一窗的物理距离可以趋零；(5) 尚不能在一般临界态推出一只固定有缓冲宏观壳上存在正极限，亦未给完整应力的外磁六点 Ward。
 
 ## 同一原宽度上可给全部近根留多大的缓冲
 

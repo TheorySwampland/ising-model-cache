@@ -1,7 +1,7 @@
 # Physical source aggregation: a full microscopic doubling and the remaining invariant gate
 
 Date: 2026-10-28 (America/Los_Angeles). Session-10 sixth exploration batch, starting from
-`ACACIA0047/ising-model-cache@d544628bd040d602f735c20fbd9ace3ccf9d4d3a`.
+`TheorySwampland/ising-model-cache@d544628bd040d602f735c20fbd9ace3ccf9d4d3a`.
 The complete current `ENTRY.md` was reread locally before this work.
 These are author derivations and a new exact calculation, not an
 independent review. No unchanged checker was rerun.

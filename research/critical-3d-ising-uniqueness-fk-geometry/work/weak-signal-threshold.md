@@ -9,7 +9,7 @@
 \]
 $\Phi$ 为标准正态分布函数。若该比趋无穷，全变差趋一。因此临界信号强度为 $a_R^{1/4}$；其常数取决于 $h,v$。$B_R$ 是两份独立的实际 FK 原点簇在球中交集的期望质量。只用真实磁化两点核的一个二次统计在临界门槛达到最优判别率。本结论允许原磁化本身有不同的非高斯子列。
 
-同一弱随机外场的对数配分函数已有[原均匀高斯环境的二次混沌展开 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/bd9ecd4b69113e8c7f7b19d49255e9278fabf5fd/research/critical-3d-ising-uniqueness-scale-path/work/gaussian-random-field.md)。在白噪声参考律下它就是本地观测的对数似然。下面给出所有信号强度的最优检验误差，以及直接用原自旋矩上盖得到的有限尺度行列式差。
+同一弱随机外场的对数配分函数已有[原均匀高斯环境的二次混沌展开 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/bd9ecd4b69113e8c7f7b19d49255e9278fabf5fd/research/critical-3d-ising-uniqueness-scale-path/work/gaussian-random-field.md)。在白噪声参考律下它就是本地观测的对数似然。下面给出所有信号强度的最优检验误差，以及直接用原自旋矩上盖得到的有限尺度行列式差。
 
 ## 格点偶矩和高斯似然的定量比较
 

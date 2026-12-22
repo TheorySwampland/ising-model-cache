@@ -8,7 +8,7 @@ $$
        =e_j\big(\lambda_1(f)^2,\lambda_2(f)^2,\ldots\big).
  \tag{1}
 $$
-下标 $a$ 表示原格距。Lee–Yang 偶乘积中的高斯因子在 (1) 相消。已有[标量因子分解及系数](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给出有限格距 $\sum\lambda_n=V_a(f)/2$、$E_1(f)=B_a(f)/12$。沿切线，取收敛的各排名倒数平方，$\lambda_n\le V_a/(2n)$ 使二次及更高幂的尾一致可去；一阶失掉的质量恰补成高斯因子。这也直接证明了 (1) 的切线版本。
+下标 $a$ 表示原格距。Lee–Yang 偶乘积中的高斯因子在 (1) 相消。已有[标量因子分解及系数](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给出有限格距 $\sum\lambda_n=V_a(f)/2$、$E_1(f)=B_a(f)/12$。沿切线，取收敛的各排名倒数平方，$\lambda_n\le V_a/(2n)$ 使二次及更高幂的尾一致可去；一阶失掉的质量恰补成高斯因子。这也直接证明了 (1) 的切线版本。
 
 **结论。** 对任一非高斯场切线，$M(z;\psi)$ 有无穷多对有限虚零点。更确切地，给定 $d>0$、$j\ge1$，存在 $c_{d,j}>0$ 与 $a_{d,j}>0$，使
 $$
@@ -21,7 +21,7 @@ $$
 
 ## 增加同向磁源权重时每个正零点向原点移动
 
-逐零点的源单调性是原仓[源权重比较式 (3)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md)已证结果。下列局部论证也覆盖重根。先在有限自由图上取两个非负源 $w,v$，令
+逐零点的源单调性是原仓[源权重比较式 (3)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md)已证结果。下列局部论证也覆盖重根。先在有限自由图上取两个非负源 $w,v$，令
 $$
  F(z,s)=\mathbb E\exp(i z\sum_x(w_x+s v_x)\sigma_x).
 $$
@@ -46,7 +46,7 @@ $$
 $$
 作为零点附近的级数。若某个 $E_j(\psi)=0$，由 (3) 和齐次性，它在支于窗平台内任一开球 $U$ 的非负光滑源上恒零。对这类源的非负线性组合取系数，得到其极化后的整个 $4j$ 点分布在 $U^{4j}$ 为零；实测试可拆为非负测试之差。
 
-每个阶次大于二的累积量都是普通局部可积密度。这可从[独立 Gibbs 高斯接触分拆与剩余场的规则矩密度](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)直接读出：独立高斯无高阶累积量，而剩余场的所有矩具有普通密度。它们在有序分离点组上[联合实解析](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)。构成极化 $E_j$ 的每个乘积使用互不相交的标号子集，故同样是普通密度且在分离点组上实解析。三维有序分离点组空间连通。密度在 $U^{4j}$ 的分离点组上恒零，故处处为零；部分对角线无额外质量。因此 $E_j(f)=0$ 对所有紧支光滑 $f$ 成立。
+每个阶次大于二的累积量都是普通局部可积密度。这可从[独立 Gibbs 高斯接触分拆与剩余场的规则矩密度](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)直接读出：独立高斯无高阶累积量，而剩余场的所有矩具有普通密度。它们在有序分离点组上[联合实解析](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)。构成极化 $E_j$ 的每个乘积使用互不相交的标号子集，故同样是普通密度且在分离点组上实解析。三维有序分离点组空间连通。密度在 $U^{4j}$ 的分离点组上恒零，故处处为零；部分对角线无额外质量。因此 $E_j(f)=0$ 对所有紧支光滑 $f$ 成立。
 
 用原切线的多项式聚类检验这个结论。取 $j$ 个彼此远离的 $\psi$ 平移；逐个将下一份平移送向无穷，通过对每个固定阶矩的多项式聚类，使它们之和的矩直到 $4j$ 阶任意接近 $j$ 份独立同分布窗的和。后者的 $M(z)M(iz)$ 是单窗相应乘积的 $j$ 次方，故
 $$

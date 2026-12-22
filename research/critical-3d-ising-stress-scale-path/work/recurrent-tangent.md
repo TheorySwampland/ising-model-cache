@@ -84,11 +84,11 @@ $$
 $$
 对 $W$ 有同一变换律。取上文的 UV 回归比 $r_j\to0$。固定 $s$ 双槽响应随磁矩和盒质量连续（光滑紧支双槽核，原矩包络给一致逼近）。所以 $D_{r_js}^{\mu_*}-W_{\mu_*}$ 在这些同步缩小的磁窗和位移上，乘纯幂 $r_j^{1-n(3+p)/2}$ 后趋于原尺度 $D_s^{\mu_*}-W_{\mu_*}$。这同时回传真实连通响应和接触。式 (3) 从而可在同一实际切线的任意小物理磁尺度上重现。这个复现同时缩小磁窗与分裂半径；最终 Ward 对固定外窗要求的是另一种尺度次序，(3) 没有排除那个极限。
 
-[flow]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md
-[white]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
+[flow]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md
+[white]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
 [bubble]: https://arxiv.org/html/2404.05700v2#S1.Thmtheorem8
 [atk]: https://doi.org/10.1112/jlms/s2-13.3.486
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[stress]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
-[native]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
-[sus]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[stress]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[native]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
+[sus]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md

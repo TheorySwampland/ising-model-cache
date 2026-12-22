@@ -6,7 +6,7 @@ $$
 $$
 允许 $c>0$ 及任意非高斯正则场。两张坐标平面之间的任一预定点均有一列物理支撑缩到该点的中心化原格观测，给两平面外侧的全部固定阶磁窗以单侧刚体平移 Ward 响应。它可在一侧作用任一固定方向，多个同侧磁窗可相互重叠。内部观测只使用各阶段有限个原生 Gibbs 块预测的磁和及其多项式。磁次数可随阶段增大。位移只作用于一边的全部外部测试，跨过中间平板的窗不在此命题之内。
 
-[已有整面荷定理](https://github.com/ACACIA0047/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-stress-reconstruction/work/two-ball-flux.md)在选出的无白 $K(r)\le Cr^{-3/2}$ 子列上已经实现同一磁作用。以下核实其局部相位方法所需的精确二点迹条件，并将相位制备在有白接触的原磁场上。在有白且 $\rho\ne0$ 时，直接使用完整磁场的薄磁片，其普通方差会随片宽缩小而发散。
+[已有整面荷定理](https://github.com/TheorySwampland/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-stress-reconstruction/work/two-ball-flux.md)在选出的无白 $K(r)\le Cr^{-3/2}$ 子列上已经实现同一磁作用。以下核实其局部相位方法所需的精确二点迹条件，并将相位制备在有白接触的原磁场上。在有白且 $\rho\ne0$ 时，直接使用完整磁场的薄磁片，其普通方差会随片宽缩小而发散。
 
 ## 从 Gibbs 预测取尖时相位
 

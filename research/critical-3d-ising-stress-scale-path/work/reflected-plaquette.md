@@ -25,7 +25,7 @@ $$
 $$
  m(y,v)=\operatorname{Cov}(\sigma_y\sigma_{y+v},\mathcal F).
 $$
-原态两条跨对估计给 $\sup_{y,v}|m(y,v)|\le C U_R^2$。[立方反射估计](https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)给出，$y/R$ 在固定紧集、$O$ 为立方群元素时，
+原态两条跨对估计给 $\sup_{y,v}|m(y,v)|\le C U_R^2$。[立方反射估计](https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)给出，$y/R$ 在固定紧集、$O$ 为立方群元素时，
 $$
  |m(y,v)-m(y,Ov)|\le C U_R^2\min(1,|v|/R).
 $$

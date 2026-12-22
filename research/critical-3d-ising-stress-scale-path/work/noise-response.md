@@ -86,4 +86,4 @@ $$
 $$
 则对这对外磁源，所有超过二次的读数合计贡献 $o(1)$。对噪声积分后，保留的二阶 Hermite 多项式变成显式原格双线性项（及常数、对偶探针无贡献的线性项），可直接用原两点和四点函数计算。本归约需要实际几何方向具备上述分解与范数预算。原几何得分的精确输运公式不提供这两个条件。真实原态的平移通量及其连续局部插入仍须建立。
 
-Wick 与三维红外界的固定输入见[逐层输运](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/iterated-metric-source-transport.md)，磁源方差与临界下界见[原生接触](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)。
+Wick 与三维红外界的固定输入见[逐层输运](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/iterated-metric-source-transport.md)，磁源方差与临界下界见[原生接触](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)。

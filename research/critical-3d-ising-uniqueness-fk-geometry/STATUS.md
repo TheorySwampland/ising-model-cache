@@ -32,7 +32,7 @@
 
 ## 磁化率低谷与自旋读数
 
-写 $\chi_R=\sum_{|x|_\infty\le R}G(x)$。原格点反射不等式与滑动比较给出无条件下界 $\chi_R/R^{4/3}\to\infty$，并有 $|x|^2G(x)\to\infty$。若上下增长指数达到边界 $u=2D/(2D-1)<3/2$，在 $\chi_n=n^{u+o(1)}$ 的低谷之前和之后，两个等长对数区间分别以趋一的尺度比例选出白噪声和 Coulomb 高斯自由场。若另有匹配的幂振幅控制，同一枚低谷场切线在短距和长距分别趋向这两种场。相邻单元的平面删键定理已经给出全尺度的 $\chi_R\ge cR^{3/2}$，排除了这里假设的低谷。$4/3$ 的振幅改进在旧仓已有独立记录。[平面删键与当前下界](../critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md) · [旧仓振幅证明](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [磁化率与点态两点函数的推导](work/susceptibility-recovery.md)
+写 $\chi_R=\sum_{|x|_\infty\le R}G(x)$。原格点反射不等式与滑动比较给出无条件下界 $\chi_R/R^{4/3}\to\infty$，并有 $|x|^2G(x)\to\infty$。若上下增长指数达到边界 $u=2D/(2D-1)<3/2$，在 $\chi_n=n^{u+o(1)}$ 的低谷之前和之后，两个等长对数区间分别以趋一的尺度比例选出白噪声和 Coulomb 高斯自由场。若另有匹配的幂振幅控制，同一枚低谷场切线在短距和长距分别趋向这两种场。相邻单元的平面删键定理已经给出全尺度的 $\chi_R\ge cR^{3/2}$，排除了这里假设的低谷。$4/3$ 的振幅改进在旧仓已有独立记录。[平面删键与当前下界](../critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md) · [旧仓振幅证明](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [磁化率与点态两点函数的推导](work/susceptibility-recovery.md)
 
 令 $k_R=b_RR^3\asymp(R^3/\chi_R)^{1/2}$。从一份平衡样本自适应读取至多 $N$ 个格点自旋，对单位方差参考窗磁化所能预测的方差恰为 $N/(N+k_R^2)$ 量级。对 $k_R\ll N\ll k_R^2$，选定稀有的自旋总计可用 $k_R^2/N$ 量级的负对数概率代价产生有限磁源。预算达到 $k_R^2$ 时，总计给出磁化加独立高斯噪声的观测；冻结典型抽样位置后，对一整个区间的精确总计也可计算条件场，以及 FK 高斯剩余协方差的秩一修正。[自适应预测界](work/adaptive-magnetic-query.md) · [总计的条件场](work/rare-spin-transcript.md)
 

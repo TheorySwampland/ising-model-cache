@@ -13,7 +13,7 @@ $$
  D(t)=\int_0^t(2-\alpha(w))\,dw
       =2t-\log B(t)+\log B(0).
 $$
-由 $0\le\alpha\le2$ 得 $0\le D(t)\le2t$。$\chi_{\lfloor e^t\rfloor}\asymp B(t)$ 及上述红外界给 $D(t)\ge c t^{1/3}/[\log(2+t)]^{2/3}$ 于充分大的 $t$。另一方向，原格全尺度下盖 $\chi_R\gtrsim R^{4/3}$ 给 $\log B(t)\ge 4t/3-O(1)$。[盒磁化率和轴谱的比较](relative-momentum-profile.md) · [原格全尺度下盖](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+由 $0\le\alpha\le2$ 得 $0\le D(t)\le2t$。$\chi_{\lfloor e^t\rfloor}\asymp B(t)$ 及上述红外界给 $D(t)\ge c t^{1/3}/[\log(2+t)]^{2/3}$ 于充分大的 $t$。另一方向，原格全尺度下盖 $\chi_R\gtrsim R^{4/3}$ 给 $\log B(t)\ge 4t/3-O(1)$。[盒磁化率和轴谱的比较](relative-momentum-profile.md) · [原格全尺度下盖](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 记 $U=A T^3[\log(2+T)]^2$，取 $A$ 充分大使 $D(U/8)\ge3T$。存在 $w\in[U/8,U]$ 使 $\alpha(w)\ge7/6$。否则从零至 $U$ 的平均斜率至多 $2/8+(7/6)(7/8)=61/48<4/3$，违反上述下盖。真实谱恒等式
 $$

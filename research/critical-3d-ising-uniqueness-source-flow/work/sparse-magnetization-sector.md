@@ -19,7 +19,7 @@ $$
                          \ \Longrightarrow\ K_\mu(y)
                     \quad\text{依选点概率}.                            \tag{2}
 $$
-$K_\mu(y)$ 是用**全部**原自旋固定真实盒磁化在任一趋于 $y$ 的精确扇区所得的同一个整场条件律，允许再探测盒内。固定 Schwartz 源的混合矩及有限实源压力也这样收敛。这里采用相邻单元的[带磁源的精确扇区局部极限定理 (2)–(4)](https://github.com/ACACIA0047/ising-model-cache/blob/dd324ed78275a27427d766d0cf588f50752a51c3/research/critical-3d-ising-uniqueness-scale-path/work/exact-sector-field.md)，保留其六面反射屏蔽输入的证明地位。
+$K_\mu(y)$ 是用**全部**原自旋固定真实盒磁化在任一趋于 $y$ 的精确扇区所得的同一个整场条件律，允许再探测盒内。固定 Schwartz 源的混合矩及有限实源压力也这样收敛。这里采用相邻单元的[带磁源的精确扇区局部极限定理 (2)–(4)](https://github.com/TheorySwampland/ising-model-cache/blob/dd324ed78275a27427d766d0cf588f50752a51c3/research/critical-3d-ising-uniqueness-scale-path/work/exact-sector-field.md)，保留其六面反射屏蔽输入的证明地位。
 
 若改取 $\lambda_j\to l_j\in(0,\infty)$，同一稀疏直方图在总变差中趋于 $U_\mu+Z$ 的律，其中 $Z_j$ 为独立于整场的独立中心高斯变量，方差 $1/l_j$，收敛取选点平均。此时对每个 $y_R\to y$，(2) 右侧改为
 $$

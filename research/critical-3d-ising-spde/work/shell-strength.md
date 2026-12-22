@@ -39,11 +39,11 @@ $$
 \end{aligned} \tag{4}
 $$
 
-矩阵跳跃逐项非正，且 $\Delta K_t\mathbf1_{S_R}=\sqrt N\Delta f_t^s$，故第三行逐跳成立。$K_t$ 正半定，行和、算子范数和 $\sqrt N\|f_t\|_\infty$ 均由固定常数上盖。写 $Q_0(t)=t f_0^{\mathsf T}(I+tK_0)^{-1}f_0$；(2) 等于 $Q_0((e^{aT}-1)/a)\ge Q_0(T)$。从而只需上盖 $E\ell_T-Q_0(T)$。[三维体窗的清除、平方变差与自旋夹逼](../../critical-3d-ising-lorentzian/work/volume-mask-prediction.md) · [有限图清除公式 (5)、(6)、(25)–(27)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
+矩阵跳跃逐项非正，且 $\Delta K_t\mathbf1_{S_R}=\sqrt N\Delta f_t^s$，故第三行逐跳成立。$K_t$ 正半定，行和、算子范数和 $\sqrt N\|f_t\|_\infty$ 均由固定常数上盖。写 $Q_0(t)=t f_0^{\mathsf T}(I+tK_0)^{-1}f_0$；(2) 等于 $Q_0((e^{aT}-1)/a)\ge Q_0(T)$。从而只需上盖 $E\ell_T-Q_0(T)$。[三维体窗的清除、平方变差与自旋夹逼](../../critical-3d-ising-lorentzian/work/volume-mask-prediction.md) · [有限图清除公式 (5)、(6)、(25)–(27)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
 
 ## 三维 SQ 尺度上的幂次窗口
 
-这些记录在固定几何所需的 $|z|_\infty\le C_0R$ 内满足 $G(z)\le C h[R/(1+|z|_\infty)]^{3/2}$，$h=\chi_R/N$。对两种正源 $w$，原势 $\sup_{S_R}Gw\le Cb\chi_R\le C\sqrt h$。还有 $\mathcal D(w,w,w,e_y)\le C D_R/(bN)\le CD_R\sqrt h$，对 $y\in S_R$ 一致。事实上把 $y$ 同所有源一起平移到固定格块中各个 $y'$，用一枚 $b$ 倍的紧支撑正包络上盖所有平移源，在格块上包络至少为 $b$。对 $\asymp N$ 个 $y'$ 求和即得；包络的四点量由固定个探针正平台的平移覆盖与正锥三角不等式上盖于 $CD_R$。同一上盖也给 $b^2\sum_{y,z\in S_R}\mathcal D(w,w,e_y,e_z)\le CD_R$。[二点历史记录 WC4–WC6](../../critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md) · [紧支撑的单根四点预算](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#compact-source-plateau)
+这些记录在固定几何所需的 $|z|_\infty\le C_0R$ 内满足 $G(z)\le C h[R/(1+|z|_\infty)]^{3/2}$，$h=\chi_R/N$。对两种正源 $w$，原势 $\sup_{S_R}Gw\le Cb\chi_R\le C\sqrt h$。还有 $\mathcal D(w,w,w,e_y)\le C D_R/(bN)\le CD_R\sqrt h$，对 $y\in S_R$ 一致。事实上把 $y$ 同所有源一起平移到固定格块中各个 $y'$，用一枚 $b$ 倍的紧支撑正包络上盖所有平移源，在格块上包络至少为 $b$。对 $\asymp N$ 个 $y'$ 求和即得；包络的四点量由固定个探针正平台的平移覆盖与正锥三角不等式上盖于 $CD_R$。同一上盖也给 $b^2\sum_{y,z\in S_R}\mathcal D(w,w,e_y,e_z)\le CD_R$。[二点历史记录 WC4–WC6](../../critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md) · [紧支撑的单根四点预算](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#compact-source-plateau)
 
 固定配对 $(w,e_y)$ 的四点型正半定。Cauchy–Schwarz 及重复格点恒等式 $\mathcal D(e_z,e_z,w,e_y)=2(Gw)(z)G(z-y)$ 给
 
@@ -57,7 +57,7 @@ $$
  B_R\le C\big[\sqrt{D_R}\,\rho^{3/4}+D_R\rho^{-3/2}\big]\le C D_R^{2/3},\qquad \rho=\min(1,D_R^{2/9}). \tag{6}
 $$
 
-固定配对正性以及两种逐对四点界在原图上使用。清除以后仅调用 (4) 的退火界，不要求余图仍有平移对称性。[固定配对四点正性，§1](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+固定配对正性以及两种逐对四点界在原图上使用。清除以后仅调用 (4) 的退火界，不要求余图仍有平移对称性。[固定配对四点正性，§1](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 向后看剩余强度 $\tau=T-t>0$，以跳前 $K,f$ 定义 $\beta_\tau=(K+\tau^{-1}I)^{-1}f$。真实余图的增广协方差正半定，给 $f\in\operatorname{Ran}K$、$f^{\mathsf T}K^+f\le\operatorname{Var}_{H_{t-}}U\le C$。由谱演算 $\|\beta_\tau\|_2\le C\sqrt\tau$。为控制其坐标，令 $\rho=c(1+\tau)^{-2/3}$，按 $1+|i-j|_\infty\le\rho R$ 拆 $K=K_{\rm near}+K_{\rm far}$。余图逐项由原图上盖，故 $\|K_{\rm near}\|_{\infty\to\infty}\le C\rho^{3/2}\le (2\tau)^{-1}$。远区逐行平方和至多 $C N^{-1}\log(2+1/\rho)$，因为 $a^2G(d)^2\le C N^{-1}(1+|d|_\infty)^{-3}$。当 $\rho R<1$ 时全行的对数至多 $C\log(2+1/\rho)$，同一界适用。将 $\beta_\tau=\tau(f-K\beta_\tau)$ 的近区项吸收到左边，得到
 
@@ -72,7 +72,7 @@ $$
  [\Delta f_t-\Delta K_t\beta_{T-t}]\big\|_2^2 . \tag{8}
 $$
 
-左乘逆平方根取跳后矩阵，$\beta$ 取跳前。其算子范数至多 $\sqrt T$。由 (4)、(7) 得右侧至多 $C T^2(1+T^3\log(2+T))B_{R,H}$。固定 $R,T$ 耗尽自由外盒，再用 (6)，即证 (1)。有限图恒等式对任意查询集与正目标方差同次缩放。[有限图向后公式 (52)、(56)、(58)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
+左乘逆平方根取跳后矩阵，$\beta$ 取跳前。其算子范数至多 $\sqrt T$。由 (4)、(7) 得右侧至多 $C T^2(1+T^3\log(2+T))B_{R,H}$。固定 $R,T$ 耗尽自由外盒，再用 (6)，即证 (1)。有限图恒等式对任意查询集与正目标方差同次缩放。[有限图向后公式 (52)、(56)、(58)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
 
 ## 一般体窗的显式慢强度
 

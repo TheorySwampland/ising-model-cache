@@ -108,7 +108,7 @@ $$
  \le \langle(\sigma_p-\sigma_{\theta p})F\rangle\langle\sigma_xG\rangle .
                                                                          \tag{3}
 $$
-这将[固定星形及掩膜的折叠方法](https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-split.md)中的严格损失推广到两个外磁腿及面对角位移。[原全阶反射方向上界](https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)
+这将[固定星形及掩膜的折叠方法](https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-split.md)中的严格损失推广到两个外磁腿及面对角位移。[原全阶反射方向上界](https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)
 
 设 $D$ 是两侧自旋不同的正侧站点集，$A$ 为其补集。给定掩膜后，$D$ 与 $A\cup H$ 上是独立零场铁磁图。令
 $$
@@ -132,7 +132,7 @@ $\mathbb E[B\mid p\in A]\ge(1+c'')\mathbb E[B\mid p\in D]$。再用 $p\in A$ 的
 
 ## 同一固定磁窗在一个三维厚窗里的非零量级
 
-取原磁矩子列，其协方差位移测度含非零正径向 Yukawa 部分，其余至多是接触项。[已有子列输入](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md) 关于 $z_i=0$，取 $f=f_+-f_+\circ\theta_0$，其中 $f_+\ge0$ 非零，在 $z_i>1$ 的小球内；$g$ 为另一对反射远球上的非负偶源，各源与下述锚窗保持固定正距。取非负非零 $h$ 支撑于有界的 $|z_i|<\delta$，$\delta>0$ 足够小但固定。对每个锚点 $x$ 改按过 $x$ 的平面分解，写 $F=F_o+F_e$，$G=G_e+G_o$。因自旋对为奇，只有 $(F_o,G_e)$ 与 $(F_e,G_o)$ 两组保留。
+取原磁矩子列，其协方差位移测度含非零正径向 Yukawa 部分，其余至多是接触项。[已有子列输入](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md) 关于 $z_i=0$，取 $f=f_+-f_+\circ\theta_0$，其中 $f_+\ge0$ 非零，在 $z_i>1$ 的小球内；$g$ 为另一对反射远球上的非负偶源，各源与下述锚窗保持固定正距。取非负非零 $h$ 支撑于有界的 $|z_i|<\delta$，$\delta>0$ 足够小但固定。对每个锚点 $x$ 改按过 $x$ 的平面分解，写 $F=F_o+F_e$，$G=G_e+G_o$。因自旋对为奇，只有 $(F_o,G_e)$ 与 $(F_e,G_o)$ 两组保留。
 
 小 $\delta$ 下，$f_o$ 在正半侧仍非负：该侧只能见到正球而反射侧只能见到负球。$g_e$ 仍非负、远离局部手术。按原二点测度及光滑测试平移，式 (3) 中第一乘积一致可比于 $U_R^2/R$。具体地，单根与偶远源在单位 $U_R$ 下趋于协方差卷积，正 Yukawa 部分使其在该紧集有严格正下界。反射差与奇远源在单位 $2U_R/R$ 下趋于该卷积的法向导数（位移的固定切向部分只改变 $O(1/R)$ 的宏观锚点），正侧球和负号负侧球贡献同一正号。先在 $z_i=0$ 得严格正下界，再用光滑性与紧性选定 $\delta$。测度收敛对这些平移光滑源及其有限阶导数一致，故不需要点态两点导数界。
 另一方面，另一组 $f_e,g_o$ 的固定阶物理光滑范数均为 $O(\delta)$。用上一链接的带符号单反射上界及跨源二点界，其贡献至多 $C\delta^2 U_R^2/R$。缩小固定 $\delta$ 后，整个三维窗内，对于 $p=x+e_i$ 或 $x+e_i\pm e_j$，
@@ -144,4 +144,4 @@ $$
 $$
 沿上述子列的充分大尺度成立。归一化用的是 $R^3U_R^2=\chi_R$，两条磁腿取原 $A_R$。这是完整原四点累积量的方向差，采用相同的固定远磁窗。$p=x+e_i+e_j$ 与 $p=x+e_i-e_j$ 各自都有这个量级和同一符号；把它们相减得到另一角投影时可能抵消。式 (4) 的非零量级不能直接赋予 (1)–(2) 的双反射剪切。后者已经有确切符号，完整平移 Ward 仍须决定它的幅度及其与接触的匹配。
 
-对于介观相对位移的双反射中点以及与标量响应的比较，见平行单元的[中点双反射](https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/double-reflection.md)和[反射输运](https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflection-transport.md)。
+对于介观相对位移的双反射中点以及与标量响应的比较，见平行单元的[中点双反射](https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/double-reflection.md)和[反射输运](https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflection-transport.md)。

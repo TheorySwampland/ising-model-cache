@@ -13,7 +13,7 @@ $$
 
 为证明 (1)，选一组正交法向 $n_1,n_2,n_3$，使每个法向和每个点差都满足 $|n_\ell\cdot (x_i-x_j)|\ge b_m|x_i-x_j|$。对均匀旋转的标架，每个坏带的概率至多 $b_m$，故取 $3\binom m2 b_m<1$ 即可。对一根法向 $n$，把点按投影递增编号。令 $b_i=h(x_i)\cdot n$，把 $\sum_i b_i\,n\cdot\nabla_i$ 写成公共平移加各上簇平移之和。公共项由平移不变性消失，分在 $k$、$k+1$ 之间的系数为 $b_{k+1}-b_k$，绝对值至多 $b_m^{-1}\|\nabla h\|_\infty\gamma$，$\gamma=n\cdot (x_{k+1}-x_k)>0$。
 
-在该隙中点放置真平面反射镜，将右簇向左预移 $\gamma/4$。对左簇镜像及预移后的右簇，原[分离解析性稿的单切口 Laplace 表示](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)给出如下导数界。将右簇整体沿 $n$ 平移的导数，其绝对值至多 $C\gamma^{-1}$ 乘两个预备态的镜范数之积。这是 $\sup_{E\ge0} E e^{-\gamma E/4}\le 4/(e\gamma)$ 的直接结果。先对任意小径向窗取该界可避免点场乘积，最后依同稿分离解析极限取导。
+在该隙中点放置真平面反射镜，将右簇向左预移 $\gamma/4$。对左簇镜像及预移后的右簇，原[分离解析性稿的单切口 Laplace 表示](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)给出如下导数界。将右簇整体沿 $n$ 平移的导数，其绝对值至多 $C\gamma^{-1}$ 乘两个预备态的镜范数之积。这是 $\sup_{E\ge0} E e^{-\gamma E/4}\le 4/(e\gamma)$ 的直接结果。先对任意小径向窗取该界可避免点场乘积，最后依同稿分离解析极限取导。
 
 估镜范数时逐根保留尺度。在左簇中，每根至镜的法向距离至少是它与 $x_{k+1}$ 投影差的一半，故至少 $b_m d_i/2$。右簇的每根预移后也至少离镜 $b_m d_i/4$，因为预移仅为原隙的四分之一。由此同侧任意两点以及镜像间的任一 Wick 配对（包括自己与自己的镜像），其距离均至少为固定常数乘 $b_m\max(d_i,d_j)$。正窗平滑半径取小于 $b_m\min_i d_i/32$ 后，以上仍成立，适当缩小常数即可。在每个配对用径向单调性以 $[K(a_m d_i)K(a_m d_j)]^{1/2}$ 为上界；镜面矩每个原标签恰出现两次。取平方根后，两个镜范数之积至多 $C_m\prod_i K(a_m d_i)^{1/2}$。每个簇平移的 $\gamma^{-1}$ 由其系数的投影隙抵消。三根法向分别求和即为 (1)。
 

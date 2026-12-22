@@ -15,7 +15,7 @@ $$
  H_D P_D[L(C)]=\mathbb E_D\sum_C u_C^2 L(C).
  \tag{1}
 $$
-同一原模型上的平方质量偏置已用于[局部簇标记的 IIC 识别](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-iic-scalar-identification.md)。式 (1) 给出确定归一化的概率核；以下把核迭代于真实余域。给定 $x,y,C$，余域服从 $D\setminus C$ 上的自由 FK 律。固定该完整簇强制割边关闭，条件事件 $x\leftrightarrow y$ 已由簇记录决定。可如[标记簇推导](marked-remainder.md)在自由有限图分解权重，再对指定有限簇的柱事件穷尽。删域由自由全空间律支配，在临界点所有簇几乎处处有限。由当前域独立按上述核取一个簇，再转移到 $D\setminus C$，如此得到一条马尔可夫链。若 $H_D=0$，取吸收态并令后续带权项为零。
+同一原模型上的平方质量偏置已用于[局部簇标记的 IIC 识别](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-iic-scalar-identification.md)。式 (1) 给出确定归一化的概率核；以下把核迭代于真实余域。给定 $x,y,C$，余域服从 $D\setminus C$ 上的自由 FK 律。固定该完整簇强制割边关闭，条件事件 $x\leftrightarrow y$ 已由簇记录决定。可如[标记簇推导](marked-remainder.md)在自由有限图分解权重，再对指定有限簇的柱事件穷尽。删域由自由全空间律支配，在临界点所有簇几乎处处有限。由当前域独立按上述核取一个簇，再转移到 $D\setminus C$，如此得到一条马尔可夫链。若 $H_D=0$，取吸收态并令后续带权项为零。
 
 在固定 $D$ 上对 FK 颜色乘积 $\prod_C\cos(s m_C(g))$ 求导并用 (1)，得
 $$
@@ -105,4 +105,4 @@ $$
 
 对固定 $\delta,J$，需比较的是真实域方差、每个访问域的 $A_{D,\delta}$，以及有限步抽到的大质量簇方向与质量。更弱地，只须比较 (6) 的有界积分项。若在任意给定有限源的这些积分上能得出两条几何网格各自的 Cauchy 估计，(3)、(6) 使两网格场律各自唯一，再由既有全尺度接口升级。深度一已经含有原协方差的尺度选择。现有估计压低了小质量簇对域的影响，仍需证明大质量簇在原临界律下与删域协方差的跨尺度稳定性。
 
-参见[既有四阶 FK 分解](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md)、[双副本活跃簇删除时的边界补偿](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md)和[原尺度场的有限簇近似](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)。
+参见[既有四阶 FK 分解](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md)、[双副本活跃簇删除时的边界补偿](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md)和[原尺度场的有限簇近似](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)。

@@ -1,6 +1,6 @@
 # Full-overlap source response on arbitrary-depth trees of two-terminal blocks
 
-Nineteenth exploration batch for phase-2-session-1. Baseline: ACACIA0047/ising-model-cache at c2dee357a8aec69ab20467a588e44bd14622b964; own preceding batch ab8d2bbfa87bde96c8da181ec60da16875abf0a5. Author theorem development without an independent review. The unit ENTRY.md was reread in full. The unchanged FT and CY proofs were not audited again.
+Nineteenth exploration batch for phase-2-session-1. Baseline: TheorySwampland/ising-model-cache at c2dee357a8aec69ab20467a588e44bd14622b964; own preceding batch ab8d2bbfa87bde96c8da181ec60da16875abf0a5. Author theorem development without an independent review. The unit ENTRY.md was reread in full. The unchanged FT and CY proofs were not audited again.
 
 This note pays a two-terminal transport mechanism with a constant independent of the number and depth of the blocks. The source is supported on the vertices of a backbone forest, while every block-interior overlap remains observed. The original model may contain arbitrarily many cycles inside its two-terminal blocks. The result transports the pairwise source kernel and the complete rooted certificate to every backbone vertex, rather than iterating a scalar gluing bound.
 

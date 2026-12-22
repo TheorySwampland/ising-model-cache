@@ -657,7 +657,7 @@ identities do not prove its empirical concentration.
 ## 6. A complete quartic representative with one explicit quadratic degree
 
 **Concurrent input.** Session 8's
-[conditional-amplitude-mark-matching.md](https://github.com/ACACIA0047/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md)
+[conditional-amplitude-mark-matching.md](https://github.com/TheorySwampland/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md)
 (CM1--CM41) was read in full during the final concurrent refresh.
 It explicitly adopts CC's fixed-bond estimates and complete
 coefficient. Its new contributions are the configuration-uniform
@@ -940,7 +940,7 @@ Inherited records and exact uses:
   OP59--OP60: sampled source differences, common bump
   normalization and weighted Schwartz-field envelopes.
 - Session 8's
-  [conditional-amplitude-mark-matching.md](https://github.com/ACACIA0047/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md),
+  [conditional-amplitude-mark-matching.md](https://github.com/TheorySwampland/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md),
   read in full, CM1--CM41: its exact physical Ward contact and
   attained empirical constraints motivate BD38--BD47. The new
   all-moment score estimate, exact corrected mark and cancellation

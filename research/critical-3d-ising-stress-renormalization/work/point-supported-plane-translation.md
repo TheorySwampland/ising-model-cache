@@ -9,7 +9,7 @@ $$
 $$
 同侧磁窗可重叠，一只磁窗也可由两侧的窗相加。纯白分支的右侧为零；若 $\rho\ne0$ 且 $v\ne0$，这一构造必须承担[原平板的普通矩发散](separated-slab-translation-cost.md)。它在两侧磁源与插入之间保留固定间隙，与允许磁根穿过应变的[原格谱应力](spectral-contact.md)处理不同的局部化问题。这里同一个预定点承担整张面的外部磁响应。
 
-[平行单元的两球通量](https://github.com/ACACIA0047/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-stress-reconstruction/work/two-ball-flux.md)在选出的无接触 $K(r)\le Cr^{-3/2}$ 子列已用局部磁相位的有限乘积逼近整面荷，容许非高斯。下面的高斯结果把同一原格算符的磁次数固定为二，覆盖含白接触、没有平面磁迹及任意质量谱，并在上下两源的边界态空间取得有界的逼近型。
+[平行单元的两球通量](https://github.com/TheorySwampland/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-stress-reconstruction/work/two-ball-flux.md)在选出的无接触 $K(r)\le Cr^{-3/2}$ 子列已用局部磁相位的有限乘积逼近整面荷，容许非高斯。下面的高斯结果把同一原格算符的磁次数固定为二，覆盖含白接触、没有平面磁迹及任意质量谱，并在上下两源的边界态空间取得有界的逼近型。
 
 ## 小球内磁窗同时逼近上下两侧的质量坐标
 

@@ -1,6 +1,6 @@
 # 四枚介观磁盘的真实迟滞极限
 
-取精确临界三维最近邻 Ising 无限自由态，设 $h_R=q(R)=R^{-p}\ell(R)$、$1\le p<3/2$，$\ell$ 正慢变。沿一条方差归一磁化趋于高斯的子列，下面可以计算一整个固定正时间窗内的 Wick 减除交换子。$p=1$ 时，正则变化给无接触 Newton 二点，原磁化的 Coulomb 刚性已给固定测试的高斯性；这个分支的近根融合另用本单元尚待独立复核的可和轴向上界。[原场的 Newton 刚性](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [近根融合的范围与假设](two-ended-thermal-fusion.md)
+取精确临界三维最近邻 Ising 无限自由态，设 $h_R=q(R)=R^{-p}\ell(R)$、$1\le p<3/2$，$\ell$ 正慢变。沿一条方差归一磁化趋于高斯的子列，下面可以计算一整个固定正时间窗内的 Wick 减除交换子。$p=1$ 时，正则变化给无接触 Newton 二点，原磁化的 Coulomb 刚性已给固定测试的高斯性；这个分支的近根融合另用本单元尚待独立复核的可和轴向上界。[原场的 Newton 刚性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [近根融合的范围与假设](two-ended-thermal-fusion.md)
 
 固定横向向量 $x,y,z$，其中 $x\ne y,z$，允许 $y=z$。固定 $0<k<(3-2p)/(2-p)$，令 $s_R=\lfloor R^k\rfloor$。早层的两枚盘都在 $Rx$ 的 $O(s_R)$ 邻域，中心相隔 $s_R$，盘半径小于 $s_R/5$。晚层的两枚盘分别在 $Ry,Rz$ 的 $O(s_R)$ 邻域；$y=z$ 时照早层同样分开。每个盘的原格权 $\mu_i$ 是非负概率。可以取平滑盘内的格胞质量，也可以各读一枚真实格点。于是每对盘在格上相互分离，最小距离趋于无穷。以**跨组磁腿单位**归一，
 $$

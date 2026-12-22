@@ -9,7 +9,7 @@ $$
 
 ## 从真磁矩取得两端共同的幂界
 
-此处单磁协方差为 $C_\sigma |x|^{-2\Delta}$。其在零点的幂 $2\Delta$ 位于 $(1,2)$，且沿射线在无穷远可积。因此在实际磁矩原有的配对、反射、分离解析及圆锥谱条件下，[真实磁场点插入与旋转定理 (17)–(25)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)给出全阶欧氏协变，包含原六磁点。连续的磁对角投影、径向分裂及球面平移力都按旋转变换，逐阶段取同一分离强极限，故 $E$ 是极矢量。原格镜射排除赝张量项。
+此处单磁协方差为 $C_\sigma |x|^{-2\Delta}$。其在零点的幂 $2\Delta$ 位于 $(1,2)$，且沿射线在无穷远可积。因此在实际磁矩原有的配对、反射、分离解析及圆锥谱条件下，[真实磁场点插入与旋转定理 (17)–(25)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)给出全阶欧氏协变，包含原六磁点。连续的磁对角投影、径向分裂及球面平移力都按旋转变换，逐阶段取同一分离强极限，故 $E$ 是极矢量。原格镜射排除赝张量项。
 
 在 $|x|=r$ 处，两带根壳各取半径约 $r/10$。把实际磁族改写为 $S_n^{(r)}(Y)=r^{n\Delta}S_n(rY)$，其二、四点完全相同，各阶磁配对界与真镜性质一致。对单位间隔的两组带根壳，[两团分离估计](shell-force-extension.md)先给第一固定分裂的粗界，再在固定外球几何用同一四点真空误差及对侧磁配对预算对相邻壳差求和。可对所有 $r>0$ 一致选高阶，故单位壳的两个力的配对一致有界。换回实距离时，每个平移力的应力维数三及球面积给 $r^{-1}$，磁根另给 $r^{-\Delta}$；校准的单磁导数也是 $r^{-\Delta-1}$，交叉项由已知四点的同一校准计算或在严格分镜处用 Schwarz。因此
 $$

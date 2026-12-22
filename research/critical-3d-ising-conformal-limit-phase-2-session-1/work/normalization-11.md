@@ -21,7 +21,7 @@ The quantitative companion [interface-boundary-05.md](interface-boundary-05.md) 
 
 ## 2. An elementary FKG covariance domination
 
-This is the discrete coordinate-oscillation version of the association argument already recorded in session-2 [association-clustering.md, AC6](https://github.com/ACACIA0047/ising-model-cache/blob/9445dbf4a3770ca71967905a4138dee24d1b91f6/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/association-clustering.md). Its complete proof was read at concurrent main `9445dbf4a3770ca71967905a4138dee24d1b91f6`, blob `5dd869388d4254722d29bf5c60b93a1af82d9410`. It is an inherited elementary mechanism, recalled to specify the constants and its nonlinear hidden-model use.
+This is the discrete coordinate-oscillation version of the association argument already recorded in session-2 [association-clustering.md, AC6](https://github.com/TheorySwampland/ising-model-cache/blob/9445dbf4a3770ca71967905a4138dee24d1b91f6/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/association-clustering.md). Its complete proof was read at concurrent main `9445dbf4a3770ca71967905a4138dee24d1b91f6`, blob `5dd869388d4254722d29bf5c60b93a1af82d9410`. It is an inherited elementary mechanism, recalled to specify the constants and its nonlinear hidden-model use.
 
 For a function \(F\) of finitely many binary spins, define
 \[
@@ -269,7 +269,7 @@ This is a simultaneous field-level statement about actual local operators below 
 
 ## 6. The central-limit boundary is a conditional white-noise sector
 
-Session-2 [checkerboard-noise.md, CB17--CB22](https://github.com/ACACIA0047/ising-model-cache/blob/9445dbf4a3770ca71967905a4138dee24d1b91f6/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/checkerboard-noise.md) already identifies an independent ultraviolet white noise for the conditionally independent checkerboard spins. That complete note was read at `9445dbf4a3770ca71967905a4138dee24d1b91f6`, blob `00eab15265aeb2b34fc650e7377b71e7638e280f`. The result below extends that mechanism to a connected, interacting massive hidden graph, and to any fixed finite family of bounded local observables. Its proof replaces the conditional product calculation by uniform conditional cumulant summability. The basic white-noise separation is not being claimed as a first discovery of this batch.
+Session-2 [checkerboard-noise.md, CB17--CB22](https://github.com/TheorySwampland/ising-model-cache/blob/9445dbf4a3770ca71967905a4138dee24d1b91f6/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/checkerboard-noise.md) already identifies an independent ultraviolet white noise for the conditionally independent checkerboard spins. That complete note was read at `9445dbf4a3770ca71967905a4138dee24d1b91f6`, blob `00eab15265aeb2b34fc650e7377b71e7638e280f`. The result below extends that mechanism to a connected, interacting massive hidden graph, and to any fixed finite family of bounded local observables. Its proof replaces the conditional product calculation by uniform conditional cumulant summability. The basic white-noise separation is not being claimed as a first discovery of this batch.
 
 This section fixes \(m\); it does not assert a uniform quenched central limit theorem for arbitrary growing spacings. For the same finite collection of local observables, define
 \[

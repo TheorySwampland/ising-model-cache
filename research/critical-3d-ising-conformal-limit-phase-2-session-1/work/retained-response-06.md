@@ -431,7 +431,7 @@ Thus a boundary Gaussian channel with total right side \(o(|S|)\) cannot reconst
 
 The exact local posterior (BI24) is the session-2 separator posterior SF8–SF10. The new information estimate concerns this same original law. It can coexist with the already proved vanishing of the separator's contribution to a smooth continuum observable.
 
-The fully read session-2 [separator-observables.md](https://github.com/ACACIA0047/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/separator-observables.md), SO3–SO4, supplies the original-state estimate
+The fully read session-2 [separator-observables.md](https://github.com/TheorySwampland/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/separator-observables.md), SO3–SO4, supplies the original-state estimate
 
 \[
  \left\|b_a\sum_{x\in\Sigma_m}f(ax)\sigma_x\right\|_{L^p(\mu)}
@@ -563,9 +563,9 @@ The new lower bound in this manuscript is the information budget (BI3) and its r
 The following session-2 manuscripts were read in full at the fixed commit
 9935bd98d1aa26489af94be5e428729115ac0a9b:
 
-* [separator-flow.md](https://github.com/ACACIA0047/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/separator-flow.md), especially SF7–SF16: interior-moment coordinates, the exact product posterior and local retained Gibbs factors. The growing interface alphabet and the area bound for boundary interactions are existing results, not new claims here.
-* [separator-observables.md](https://github.com/ACACIA0047/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/separator-observables.md), SO3–SO8 and SO24–SO27: original-law small separator observables, scalar block approximation, global positive-linear source inheritance and the existing pin-budget transfer.
-* [conditional-nonlinearity.md](https://github.com/ACACIA0047/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md), CN3–CN19: the actual original single-pin diagnostic and its precise unconstrained source law. No new lower bound for that diagnostic is inferred from the source approximation.
+* [separator-flow.md](https://github.com/TheorySwampland/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/separator-flow.md), especially SF7–SF16: interior-moment coordinates, the exact product posterior and local retained Gibbs factors. The growing interface alphabet and the area bound for boundary interactions are existing results, not new claims here.
+* [separator-observables.md](https://github.com/TheorySwampland/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/separator-observables.md), SO3–SO8 and SO24–SO27: original-law small separator observables, scalar block approximation, global positive-linear source inheritance and the existing pin-budget transfer.
+* [conditional-nonlinearity.md](https://github.com/TheorySwampland/ising-model-cache/blob/9935bd98d1aa26489af94be5e428729115ac0a9b/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md), CN3–CN19: the actual original single-pin diagnostic and its precise unconstrained source law. No new lower bound for that diagnostic is inferred from the source approximation.
 
 Local [normalization-05.md](normalization-05.md), §9 and the complete §9.1 continuation, was read for its same-record source-transfer scope. Its full Mellin error remains a previous result. This manuscript neither repeats that transfer nor changes its normalization.
 

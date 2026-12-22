@@ -6,7 +6,7 @@ $$
 $$
 时，按同一 $b_R$ 归一的冷态与临界态在每条实半径子列上有相同的场极限及全部混合矩。特别地 $\delta\chi_R$ 可为任意固定正数。下文不对 $K$ 赋给具体发散速度；可要求 $K(R)=o(\chi_R)$。
 
-已知的原窗冷却估计 (W2) 给 $C\sqrt{\delta\chi_R}$ 的相对误差，另有一个涉及实际四阶缺口和平方泡的上盖。以下在所有分支将前一范围从趋零扩大至任意有界及某个缓慢发散的窗口。零经典振幅的分支使用相邻单元在 $rG_c(re_1)\to0$ 前提下给出的有源 IIC 并图一端性及两固定根几乎必然接通；结论沿用该仓内研究输入的证明地位。[原窗有限盒捕获及既有热估计 (W2)、(W5)、(W16)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md) · [实际有源 IIC 的接通](../../critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)
+已知的原窗冷却估计 (W2) 给 $C\sqrt{\delta\chi_R}$ 的相对误差，另有一个涉及实际四阶缺口和平方泡的上盖。以下在所有分支将前一范围从趋零扩大至任意有界及某个缓慢发散的窗口。零经典振幅的分支使用相邻单元在 $rG_c(re_1)\to0$ 前提下给出的有源 IIC 并图一端性及两固定根几乎必然接通；结论沿用该仓内研究输入的证明地位。[原窗有限盒捕获及既有热估计 (W2)、(W5)、(W16)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md) · [实际有源 IIC 的接通](../../critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)
 
 ## 只改有限边集时的未归一局部比较
 

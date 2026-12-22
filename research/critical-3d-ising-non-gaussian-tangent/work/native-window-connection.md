@@ -8,7 +8,7 @@ The new tool actually used is spatial reflection: it makes two independently sam
 
 ## What the defect result permits
 
-The requested [canonical defect note](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/residue-parity-response.md) and its [companion proof](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/msg/residue-parity-response.md) were read first. At the retrieved upstream head 36e3c9e22d37d20ee714ba5ce6797b92056a3e5d, RP8 and RP14 explicitly give
+The requested [canonical defect note](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/residue-parity-response.md) and its [companion proof](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/msg/residue-parity-response.md) were read first. At the retrieved upstream head 36e3c9e22d37d20ee714ba5ce6797b92056a3e5d, RP8 and RP14 explicitly give
 \[
  P_{\mathrm{aux},R}(E_4)=\frac{D_R}{2\mathcal M_{4,R}},
  \qquad
@@ -58,7 +58,7 @@ There is **no constraint \(b=\vartheta a,\ d=\vartheta c\)** on the sampled mark
 
 ## Paying localization before collision
 
-Use the inherited unbounded SQ sequence, with physical scales \(R\) and axial record heights \(h_R\). The relevant input is [SQ9–SQ15](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), already used in [the fixed-ratio path estimate](ope-current.md#a-fixed-ratio-path-payoff-on-actual-sq-scales). With \(n_R\asymp16R\), it gives
+Use the inherited unbounded SQ sequence, with physical scales \(R\) and axial record heights \(h_R\). The relevant input is [SQ9–SQ15](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), already used in [the fixed-ratio path estimate](ope-current.md#a-fixed-ratio-path-payoff-on-actual-sq-scales). With \(n_R\asymp16R\), it gives
 \[
  h_R=G_c(n_Re_1)\gtrsim R^{-3/2},\qquad
  G_c(z)\le C h_R\left(\frac{R}{1+|z|_\infty}\right)^{3/2}
@@ -72,7 +72,7 @@ At the same physical scale put
  w_R(x)=e^{-|x|_2^2/(2R^2)},\qquad
  V_{G,R}=\sum_{a,c}w_R(a)w_R(c)G_c(a,c).
 \]
-Let \(Q_{G,R}\) be its original Gaussian source mixture followed by its original single sourced current and complete native record. The already established [NMT4](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) states
+Let \(Q_{G,R}\) be its original Gaussian source mixture followed by its original single sourced current and complete native record. The already established [NMT4](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) states
 \[
  Q_{G,R}(S\not\subset Q_{MR})\le C_{\mathrm{CT}}/M
  \quad(M\ge4).

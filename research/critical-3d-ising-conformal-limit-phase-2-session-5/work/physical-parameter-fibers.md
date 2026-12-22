@@ -1,7 +1,7 @@
 # A common decoder for the physical magnetic and bond-energy parameter family
 
 Date: 2026-10-28 (America/Los_Angeles). Session-5 exploration from
-`ACACIA0047/ising-model-cache@53cf77c3a579a643986171e287003d2462717fa8`.
+`TheorySwampland/ising-model-cache@53cf77c3a579a643986171e287003d2462717fa8`.
 The complete unit entry and root guide were read. This is an author
 derivation, not an independent audit, a novelty claim, or a solution
 of the original conformal-limit problem.
@@ -671,11 +671,11 @@ their rescaled action or field-limit estimates.
 * Session 5, `boundary-information-barrier.md`, BI6--BI14: fixed-parameter
   boundary-kernel rank and sufficiency. PS30--PS35 adds an open physical
   parameter family and its exact reachable-statistic rank.
-* Session 8, [observable-quotient.md](https://github.com/ACACIA0047/ising-model-cache/blob/53cf77c3a579a643986171e287003d2462717fa8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/observable-quotient.md),
+* Session 8, [observable-quotient.md](https://github.com/TheorySwampland/ising-model-cache/blob/53cf77c3a579a643986171e287003d2462717fa8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/observable-quotient.md),
   OQ1--OQ17: the general shared-decoder source/tangent isometry and its
   obstruction to artificial contraction. Read in full; its principle
   is credited rather than renamed as a new RG contraction.
-* Session 2, [balaban-randomized-record.md](https://github.com/ACACIA0047/ising-model-cache/blob/53cf77c3a579a643986171e287003d2462717fa8/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-randomized-record.md),
+* Session 2, [balaban-randomized-record.md](https://github.com/TheorySwampland/ising-model-cache/blob/53cf77c3a579a643986171e287003d2462717fa8/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-randomized-record.md),
   opening through BRR10: an alternative exact stochastic magnetic-source
   generator with a true zero-source decoder. It does not assert that
   its naturally observed sourced record is the same joint experiment.

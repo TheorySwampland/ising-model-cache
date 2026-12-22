@@ -1,6 +1,6 @@
 # 自由 FK 原点簇的体积尾与协方差选择
 
-在原三维最近邻临界自由态，令 $S=|C(0)|$ 是整枚原点簇的体积，$T(n)=\mathbb E(S\wedge n)$，$\chi_r=\sum_{x\in[-r,r]^3}G(x)$，$v_r=(r^3\chi_r)^{1/2}$。所有量均在同一零场无限体积律中取值。以下端点结论使用仓库的[极小费用子列定理 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/c4475a0aeee8e19940a400c72da555cc38dade2f/research/critical-3d-ising-lorentzian/work/gaussian-scale-orbit.md)。有
+在原三维最近邻临界自由态，令 $S=|C(0)|$ 是整枚原点簇的体积，$T(n)=\mathbb E(S\wedge n)$，$\chi_r=\sum_{x\in[-r,r]^3}G(x)$，$v_r=(r^3\chi_r)^{1/2}$。所有量均在同一零场无限体积律中取值。以下端点结论使用仓库的[极小费用子列定理 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/c4475a0aeee8e19940a400c72da555cc38dade2f/research/critical-3d-ising-lorentzian/work/gaussian-scale-orbit.md)。有
 
 \[
  \limsup_n n^{1/3}\mathbb P(S\ge n)=\infty,\qquad

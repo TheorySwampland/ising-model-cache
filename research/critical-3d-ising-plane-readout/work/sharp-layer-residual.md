@@ -35,7 +35,7 @@ $m=0$ 按连续值。用同格参照的 $O_\alpha(|x|^{-2+\alpha})$ 位置误差
        \frac{\big(\int L(s)\,d\zeta_k\big)^2}{H(k)}\right]\frac{dk}{(2\pi)^2}.
                                                                          \tag{3}
 \]
-分母无穷时商为零。反射条件独立给完整面预测的平方范数为镜像协方差；逐切向动量投影到全部单站面自旋时，线性部分的谱密度为体面互谱平方除以 $b_{R,0}$。[原格整面投影式 (3)–(4)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)
+分母无穷时商为零。反射条件独立给完整面预测的平方范数为镜像协方差；逐切向动量投影到全部单站面自旋时，线性部分的谱密度为体面互谱平方除以 $b_{R,0}$。[原格整面投影式 (3)–(4)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)
 
 在每个紧环内对 (1) 按 $\psi$ 的层系数作一次或两次 Riemann 和：实际深度与 $R$ 可比，指数因子使无穷端贡献一致消失。体面互谱及镜像谱分别趋于 $\int L\,d\zeta_k$、$\int L^2d\zeta_k$。原反射谱是正测度且逐纤维支配线性投影谱，这是面条件均值的正交投影收缩，对原窗所有切向平移的线性组合也成立。原反射谱总质量收敛到由体切谱算出的镜像协方差，恰等于上面局部极限密度的全积分。故紧环之外（含切向零频附近）的余额可任意小；经离散 Fourier 周期化的横窗在紧环趋于 $\widehat h$。这证明 (3)，没有截去任何微观横频的预测器。
 
@@ -56,7 +56,7 @@ $L$ 严格递减，$\widehat h$ 不恒零。因此残差的极限为零当且仅
 \]
 $W$ 是中心高斯族；$\lambda_{ii}=\lambda$。这容许非高斯的 $\Phi$。对每一对，(1) 在 $k_*$ 的有界值给出子列极限，减去 $B(k_*)$ 即 $\lambda_{ij}$。差核在紧环的无穷端受 $C/m$ 支配（微分指数时用 $x e^{-x}\le1$），故 $\lambda_{ij}$ 与切向动量无关。高质量部分是协方差矩阵：对每个 $m$，核 $e^{-|j_i-j_j|s/R}$ 正定；先截 $m>K$，再取双极限，得到半正定的 $(\lambda_{ij})$。剩下的有限质量部分正是所有层共享的 $B$。原层与固定体窗的协方差是普通迹配对；可先对离面紧区用位置收敛，再以有界原尖层方差及薄体带的二阶矩去掉面附近。异层在紧切向位移集合的质量由同层上盖（平移窗的 Cauchy–Schwarz），离开位移零处则由穿孔位置收敛识别连续密度。由此或用一枚 Fourier 紧环测试识别各原点系数，互协方差测度即有上述极限。
 
-为说明完整场律，沿用[原格逐点高阶矩 (2)](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)与[磁矩的原格配对递推 (5)](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)。给每个标号以二维层或三维体的计数测度和各自系数，递推与 GKS 逐点有效，乘上这些正因子仍成立。混合偶数矩测度在紧集上受二点 Wick 配对和支配。各二点块的两个边际均在其各自维数中绝对连续；层层的奇异部分仅是 $\lambda_{ij}\,dx'\delta_{x'}(dy')$。若两标号分别属于两个独立的配对块，其物理位置相等的集合为零测。因此在指定两标号相撞的集合上，配对递推将该层对的接触测度准确乘以余下的矩测度；任一三重碰撞都无质量。递归处理不交的碰撞对。全体位置分离处的密度由原格逐点定理确定，正是体场高阶矩密度限制到这些平面。通常迹 $T$ 与体场的联合矩亦有同一离对角密度：先抹平层，在分离紧集使用密度连续性，再令厚度趋零。普通迹的配对核无原子，Wick 上盖保证没有其余碰撞项。均方取迹可借共同的各阶矩界插值到任一有限阶。于是格层与体的全部混合矩正是给通常迹加一份独立高斯族的 Wick 展开。非负包络的磁矩界保证有限维矩确定性，也处理带号测试。此处体场本身给出了通常迹的概率律。
+为说明完整场律，沿用[原格逐点高阶矩 (2)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)与[磁矩的原格配对递推 (5)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)。给每个标号以二维层或三维体的计数测度和各自系数，递推与 GKS 逐点有效，乘上这些正因子仍成立。混合偶数矩测度在紧集上受二点 Wick 配对和支配。各二点块的两个边际均在其各自维数中绝对连续；层层的奇异部分仅是 $\lambda_{ij}\,dx'\delta_{x'}(dy')$。若两标号分别属于两个独立的配对块，其物理位置相等的集合为零测。因此在指定两标号相撞的集合上，配对递推将该层对的接触测度准确乘以余下的矩测度；任一三重碰撞都无质量。递归处理不交的碰撞对。全体位置分离处的密度由原格逐点定理确定，正是体场高阶矩密度限制到这些平面。通常迹 $T$ 与体场的联合矩亦有同一离对角密度：先抹平层，在分离紧集使用密度连续性，再令厚度趋零。普通迹的配对核无原子，Wick 上盖保证没有其余碰撞项。均方取迹可借共同的各阶矩界插值到任一有限阶。于是格层与体的全部混合矩正是给通常迹加一份独立高斯族的 Wick 展开。非负包络的磁矩界保证有限维矩确定性，也处理带号测试。此处体场本身给出了通常迹的概率律。
 
 若 $\lambda>0$，可以在同一原宽上选一串渐近重合的层，彼此接触相关为零。先取 $j_i=-i\lfloor\epsilon R\rfloor$、$\epsilon>0$ 固定，异层由 (1) 得到 $e^{-|i-j|\epsilon s}d\zeta_k$ 的积分；再令 $\epsilon\downarrow0$ 得 $B(k)$。慢对角即给 $1\ll n_R\ll R$，对 $j_i=-i n_R$ 的任意固定组均有 $\lambda_{ij}=\lambda\mathbf1_{i=j}$。这与邻单元在单层方差发散时按其自身标准差得到的[介观层族](../../critical-3d-ising-uniqueness-source-flow/work/mesoscopic-plane-stack.md)使用不同的体场单位。
 

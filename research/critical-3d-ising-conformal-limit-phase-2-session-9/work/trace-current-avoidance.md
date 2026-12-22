@@ -637,5 +637,5 @@ lower bound, or any part of the full-limit quantifiers beyond
 the explicitly conditional comparisons. The exact hard-spin
 model and the original free-state prescription are unchanged.
 
-[NG]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-geometry.md
-[PR]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/pinned-current-physical-response.md
+[NG]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-geometry.md
+[PR]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/pinned-current-physical-response.md

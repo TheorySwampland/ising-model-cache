@@ -64,6 +64,6 @@
 
 经重建，这些矩给出磁正则部分在严格时间排序上的 Schwinger 函数；任意互异构形可选一时间方向严格排序。正则矩和 Wick 配对均无碰撞对角质量，所得等式作为完整分布成立。加回独立 Gaussian 白接触，再用磁场矩确定性，得到所述原磁律。
 
-此时[原格分辨质量的构造](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)的全部条件在原子列成立。取原归一化下的质量槽、秩二中心化梯度积、质量迹项及 \(-c_0\delta_{i\nu}:E^+E^-:/2\) 的 DLR 接触反项，按该稿的慢对角同时处理所有磁阶。两腿测试给 \(-\sum_m c_m(f\partial_\nu Y_m*g+g\partial_\nu Y_m*f)-c_0\partial_\nu(fg)\)，其余腿 Wick 配对，故可含任意重叠。计数函数满足 \(N(M)\le1+M\sum_{m>0}m^{-1}\)，从而对每个 \(d>0\) 及固定 \(k\)，\(\sum_m(1+m)^k e^{-dm}<\infty\)。[同一原格张量的反射平方](mass-resolved-charge.md)因而可与全部一次 Ward 在同一慢阶段实现。
+此时[原格分辨质量的构造](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)的全部条件在原子列成立。取原归一化下的质量槽、秩二中心化梯度积、质量迹项及 \(-c_0\delta_{i\nu}:E^+E^-:/2\) 的 DLR 接触反项，按该稿的慢对角同时处理所有磁阶。两腿测试给 \(-\sum_m c_m(f\partial_\nu Y_m*g+g\partial_\nu Y_m*f)-c_0\partial_\nu(fg)\)，其余腿 Wick 配对，故可含任意重叠。计数函数满足 \(N(M)\le1+M\sum_{m>0}m^{-1}\)，从而对每个 \(d>0\) 及固定 \(k\)，\(\sum_m(1+m)^k e^{-dm}<\infty\)。[同一原格张量的反射平方](mass-resolved-charge.md)因而可与全部一次 Ward 在同一慢阶段实现。
 
 在任意一条**非 Gaussian 实际切线自身**，上面的逆否命题与[单根可观测性](magnetic-observability.md)穷尽了谱支撑的两种情形。其传播谱必有有限聚点，或其正质量局部有限而倒数和发散。因而任意小探针球的磁卷积与 DLR 局部槽在每个紧球、长方体的各固定 \(C^k\) 测试空间中稠密。该结论允许其它尺度有 Gaussian 切线。对这类非 Gaussian 子列，单根稠密性到原态中同一多磁应力的闭合仍是问题。

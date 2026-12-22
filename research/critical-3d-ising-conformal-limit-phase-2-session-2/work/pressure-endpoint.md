@@ -364,10 +364,10 @@ The proof is compatible with ordinary massive interacting fields having a Gaussi
 
 ### Frozen imports, unchanged commit
 
-All frozen repository links use ACACIA0047/ising-model at **ad44e35149b82033b1705c47aabe30227b469c73**.
+All frozen repository links use TheorySwampland/ising-model at **ad44e35149b82033b1705c47aabe30227b469c73**.
 
-- [arbitrary-tangent-covariance.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md): the actual covariance tangent theorem, including its fixed-positive-smear application and spectral/radial conclusions.
-- [radial-mass-representation.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md), equations (3)--(8): the positive mass-mixture representation, weighted spectral integrability, Fourier normalization and identification of the entire contact-free distribution. This file was read in full for this derivation.
+- [arbitrary-tangent-covariance.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md): the actual covariance tangent theorem, including its fixed-positive-smear application and spectral/radial conclusions.
+- [radial-mass-representation.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md), equations (3)--(8): the positive mass-mixture representation, weighted spectral integrability, Fourier normalization and identification of the entire contact-free distribution. This file was read in full for this derivation.
 - The full-law rotation conclusion continues to depend on the precise frozen contact/regular-hierarchy sources enumerated in the current pressure-rotation bridge. The present argument does not replace those earlier proofs with cubic lattice symmetry.
 
 ### External reconstruction and massless rigidity

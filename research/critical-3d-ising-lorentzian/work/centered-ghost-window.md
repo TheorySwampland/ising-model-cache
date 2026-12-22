@@ -25,7 +25,7 @@ $$
 
 当 $\delta=1-V_{\mathbf H}/V>0$ 时，取 $u=3\mu/(\sqrt V\,\delta)$。如 $\mu=0$，原不等式在 $u\downarrow0$ 已给 $\delta=0$。有限源可先作自由耗尽，再以单调极限加入无穷范围正场，固定处的矩由有界收敛传递。式 (1) 也适用于由非负场升为正无穷得到的正钉。[混合实场三次下界，MR3](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) · [Griffiths–Hurst–Sherman](https://doi.org/10.1063/1.1665211)
 
-在 $t d_R=O(1)$，固定非负非零光滑块的 $V/V_c\to1$，$V_c$ 是该块在精确临界的方差。零场四点的铁磁耦合单调亦给 $D_c\ge D$。因此当 $\mu/\sqrt V\le K$、$\delta\ge\delta_0>0$ 时，临界同一块的 $D_c/V_c^2$ 下极限至少 $4\delta_0^3/(9K^2)$。这些块与题面原规范用固定倍数的相互方差比较即可相连。[齐次窗及方差比较](thermal-operator-weight.md) · [原格零场四点核的耦合单调性](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#the-fourth-only-coupling-sign-and-its-source-boundary)
+在 $t d_R=O(1)$，固定非负非零光滑块的 $V/V_c\to1$，$V_c$ 是该块在精确临界的方差。零场四点的铁磁耦合单调亦给 $D_c\ge D$。因此当 $\mu/\sqrt V\le K$、$\delta\ge\delta_0>0$ 时，临界同一块的 $D_c/V_c^2$ 下极限至少 $4\delta_0^3/(9K^2)$。这些块与题面原规范用固定倍数的相互方差比较即可相连。[齐次窗及方差比较](thermal-operator-weight.md) · [原格零场四点核的耦合单调性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#the-fourth-only-coupling-sign-and-its-source-boundary)
 
 ## 背景场中的完整中心化极限
 

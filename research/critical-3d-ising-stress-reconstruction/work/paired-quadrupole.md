@@ -16,7 +16,7 @@ $$
           \left(\frac{q(\lfloor c\rho R\rfloor)}{d_R^2}\right)^2,
  \qquad \rho=a|y-z|.                                           \tag{1}
 $$
-One can decrease ε or c in any of the estimates. In particular (1) is bounded on every fixed annulus, uniformly in both collapsing radii. On the [actual plane-trace sequence](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/actual-plane-trace.md) its ultraviolet upper bound is Cρ⁻⁵. The power before using the trace envelope is the square of the original annular magnetic covariance bound times ρ⁻².
+One can decrease ε or c in any of the estimates. In particular (1) is bounded on every fixed annulus, uniformly in both collapsing radii. On the [actual plane-trace sequence](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/actual-plane-trace.md) its ultraviolet upper bound is Cρ⁻⁵. The power before using the trace envelope is the square of the original annular magnetic covariance bound times ρ⁻².
 
 ## A fold inside an independent time reflection
 

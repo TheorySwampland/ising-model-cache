@@ -808,9 +808,9 @@ are proved analytically above, not inferred from
 these finite examples. Execution used
 UV_CACHE_DIR=/tmp/unit6-uv-cache uv run --no-project python.
 
-[FP]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
-[PM]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
-[TG]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/three-source-response-geometry.md
+[FP]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
+[PM]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
+[TG]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/three-source-response-geometry.md
 
 ## Thirteenth-batch continuation
 

@@ -12,7 +12,7 @@ $$
 
 ## 近 Coulomb 协方差与非共面切割
 
-[端点尺度流 (7)–(16b)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)给 $C=c\delta_0+K(x)dx$ 及正质量表示
+[端点尺度流 (7)–(16b)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)给 $C=c\delta_0+K(x)dx$ 及正质量表示
 $$
  K(x)=\int e^{-m r}[r J(m)]^{-1}\,dw(m),\qquad J(m)=\int_Q e^{-m|u|}|u|^{-1}du,quad r=|x|.
 $$
@@ -27,7 +27,7 @@ $$
 $$
                       |\Delta_x U|\le C d^{1/4} a^{-8}.               \tag{2}
 $$
-经过三个 $y$ 的平面总能取到，包括共线的情形。若 $x$ 到它的距离至少为 $t\le a$，取平行中面将 $x$ 与另外三点隔开。这里使用的是[对每条切线都成立的任意仿射平面反射正性及其复核](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)。$\Delta\Phi(x)$ 的反射平方范数至多 $Cdt^{-7}$。另外三磁点的反射平方范数由真实 Wick 上界至多 $C t^{-9}$。在严格缓冲处可以先平滑，再由分离核及其导数去平滑。因此 $|\Delta_x S_4|\le C d^{1/2}t^{-8}$。相同论证对协方差为 $C$ 的高斯比较场成立，故去 Wick 后仍有此界。
+经过三个 $y$ 的平面总能取到，包括共线的情形。若 $x$ 到它的距离至少为 $t\le a$，取平行中面将 $x$ 与另外三点隔开。这里使用的是[对每条切线都成立的任意仿射平面反射正性及其复核](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)。$\Delta\Phi(x)$ 的反射平方范数至多 $Cdt^{-7}$。另外三磁点的反射平方范数由真实 Wick 上界至多 $C t^{-9}$。在严格缓冲处可以先平滑，再由分离核及其导数去平滑。因此 $|\Delta_x S_4|\le C d^{1/2}t^{-8}$。相同论证对协方差为 $C$ 的高斯比较场成立，故去 Wick 后仍有此界。
 
 记录移过近共面构形需要的统一导数界。对任意 $j\ge0$，四点核的 $j$ 阶分离位置导数至多 $C_j a^{-6-j}$，Wick 核也如此。选一正交标架，使六条边在其三个轴上的投影长度均 $\ge c$ 倍原长。随机旋转的每个单位轴与固定边内积绝对值小于 $c$ 的概率是 $c$，故并界可取一个固定小 $c$。每轴按投影排序，从每个相邻投影间隙平移切口以上的整组。去掉共同平移，这九个嵌套平移构成相对位置的坐标基，基变换一致有界。其定比 $a$ 的坐标盒内保持严格切口；两侧端部反射后的磁点全有 $ca$ 缓冲。真平面 OS 表示中的中间正半群 $e^{-tH}$ 可留出 $t\asymp a$，$\|H^k e^{-tH}\|\le C_k a^{-k}$。两端范数乘积由磁配对控制在 $Ca^{-6}$。这给每个基方向任意阶纯导数的界。用尺度 $a$ 的光滑截断在稍小盒为一，缩放到单位盒，沿任一基方向作任意多次 Fourier 分部积分；反变换遂给相同损失的全部混合导数。这些常数独立于位置和切线。此处只用了普通磁点的[分离解析和点态极限](../input/foundation.md)，未给原格新复合算符假定任意镜面正性。
 
@@ -41,7 +41,7 @@ $$
 $$
 取 $e=c_B a d^{1/44}$、$L=C_B/e$，得到 $|U|\le C_B a^{-10}d^{1/44}$。特别这包括原先不能用单个中面隔开的共面四点。
 
-在 $B^4$ 中去掉任意两磁点间距小于 $h$ 的区域，余下的四点 Wick 缺口质量至多 $C_B h^{-10}d^{1/44}$。整个缺口是受 $\mathcal W_4[C]$ 支配的正测度。由于 $C-C_G$ 在有界位移集上总变差 $O_B(d)$，在这块小距区域的预算至多为 $C_B(d+h^2)$：在 Coulomb 配对中，同一配对内的位移积分 $\int_0^h r\,dr$，不同配对各留出另一变量后为 $O_B(h^3)$。这个估计同时计入 $C$ 的接触质量。取 $h=d^{1/528}$，得四点 Wick 缺口 $O_B(d^{1/264})$。再取大于 $B$ 上一的正光滑包络，在其紧支集重复此预算。用[修订的 Lee–Yang 正源不等式 (3.2)、(5.2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，普通矩与 Wick 矩之差的正测度在 $B^n$ 上的总质量即受同一幂控制。此处高阶因子是高斯方差的幂。每个 Wick 配对与 $C_G$ 那一项的总变差另为 $O_{B,n}(d)$，得到 (1)。
+在 $B^4$ 中去掉任意两磁点间距小于 $h$ 的区域，余下的四点 Wick 缺口质量至多 $C_B h^{-10}d^{1/44}$。整个缺口是受 $\mathcal W_4[C]$ 支配的正测度。由于 $C-C_G$ 在有界位移集上总变差 $O_B(d)$，在这块小距区域的预算至多为 $C_B(d+h^2)$：在 Coulomb 配对中，同一配对内的位移积分 $\int_0^h r\,dr$，不同配对各留出另一变量后为 $O_B(h^3)$。这个估计同时计入 $C$ 的接触质量。取 $h=d^{1/528}$，得四点 Wick 缺口 $O_B(d^{1/264})$。再取大于 $B$ 上一的正光滑包络，在其紧支集重复此预算。用[修订的 Lee–Yang 正源不等式 (3.2)、(5.2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，普通矩与 Wick 矩之差的正测度在 $B^n$ 上的总质量即受同一幂控制。此处高阶因子是高斯方差的幂。每个 Wick 配对与 $C_G$ 那一项的总变差另为 $O_{B,n}(d)$，得到 (1)。
 
 ## 同一个原磁多项式的范数与通量
 

@@ -16,27 +16,27 @@ $$
 
 ## 子列与矩
 
-[单窗紧性与非零子列](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/compactness-route.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)）的 “One-test compactness criterion”“Unconditional nonzero subsequence”“Moment convergence and determinacy” 已给出：
+[单窗紧性与非零子列](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/compactness-route.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)）的 “One-test compactness criterion”“Unconditional nonzero subsequence”“Moment convergence and determinacy” 已给出：
 
 * 任意 $a_n\downarrow0$ 有强 $\mathcal S'(\mathbb R^3)$ 律收敛子列，每个极限满足 $\mathbb E X(\psi)^2=1$。
 * 沿每条已经律收敛的子列，全部固定 Schwartz 混合矩收敛；无需为每个矩重新选择子列。
 * 共同 Schwartz 半范数控制、固定有限源的共同指数矩及矩确定性成立。完整特征泛函或一个稠密测试空间上的全部混合矩可识别场律。
 
-同仓接口见 [field-interface.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)）。其中非高斯性仍需要实际正的 Wick 缺口下界；基础紧性已经可用。
+同仓接口见 [field-interface.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)）。其中非高斯性仍需要实际正的 Wick 缺口下界；基础紧性已经可用。
 
 ## 对称性、聚类与分离点
 
 | 已有结论 | 原稿及适用范围 |
 | --- | --- |
-| 任意归一化切线的协方差形如 $c\delta_0+C_0(x)\,dx$，$C_0\ge0$、径向、局部可积，离原点连续，远尾至多 $C/|x|$；全部多项式 Schwartz 聚类成立 | [arbitrary-tangent-covariance.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)） 的 “All real meshes” 与 “Consequence and limitation”。允许接触项，未选择唯一径向核。 |
-| 任意切线的全场 Euclidean 不变性、任意仿射平面的多项式反射正性 | [axial-cone-tangent-rotation.md](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md)）；[独立采用复核](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)）。该结果更新早期稿中“任意旋转仍待证”的状态。 |
-| 各固定阶分离点 Schwinger 函数实解析；沿同一律收敛子列，格点关联在分离点紧集上局部一致收敛 | [higher-point-analyticity.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)）；[lattice-higher-point-convergence.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)）。分离点结论本身不控制新复合算符的碰撞。 |
+| 任意归一化切线的协方差形如 $c\delta_0+C_0(x)\,dx$，$C_0\ge0$、径向、局部可积，离原点连续，远尾至多 $C/|x|$；全部多项式 Schwartz 聚类成立 | [arbitrary-tangent-covariance.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)） 的 “All real meshes” 与 “Consequence and limitation”。允许接触项，未选择唯一径向核。 |
+| 任意切线的全场 Euclidean 不变性、任意仿射平面的多项式反射正性 | [axial-cone-tangent-rotation.md](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md)）；[独立采用复核](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)）。该结果更新早期稿中“任意旋转仍待证”的状态。 |
+| 各固定阶分离点 Schwinger 函数实解析；沿同一律收敛子列，格点关联在分离点紧集上局部一致收敛 | [higher-point-analyticity.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)）；[lattice-higher-point-convergence.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)）。分离点结论本身不控制新复合算符的碰撞。 |
 
-旋转论证的另一份复核见 [rotation-audit.md](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md)）。该复核已区分早期全阶累积量界的撤回与保留的旋转论证；需要高斯判据时读取修正后的 [gaussian-detection-repair.md](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)）。
+旋转论证的另一份复核见 [rotation-audit.md](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md)）。该复核已区分早期全阶累积量界的撤回与保留的旋转论证；需要高斯判据时读取修正后的 [gaussian-detection-repair.md](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)）。
 
 ## 尺度流与唯一性接口
 
-[normalization-flow.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)）给出精确归一化尺度流。记 $f_\lambda(x)=f(x/\lambda)$，则
+[normalization-flow.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)）给出精确归一化尺度流。记 $f_\lambda(x)=f(x/\lambda)$，则
 
 $$
 \mathcal R_\lambda\mu
@@ -47,15 +47,15 @@ $$
 
 分母在紧尺度比区间上一致远离零。全部切线组成非空、紧、连通的集合 $\mathcal K$，对这个连续乘法群双向不变。有限或全不连通的 $\mathcal K$ 必为单点；目前仍须证明相应刚性或选择机制。
 
-已有的全尺度升级：若 $\mu_{2^{-n}}$ 和 $\mu_{3^{-n}}$ 都收敛，就得到所有实格距的同一极限，两个网格的极限无需预先假设相同。一条几何网格收敛还允许对数尺度的周期相位。盒磁化率版见 [gaussian-endpoint-scale-flow.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)）。
+已有的全尺度升级：若 $\mu_{2^{-n}}$ 和 $\mu_{3^{-n}}$ 都收敛，就得到所有实格距的同一极限，两个网格的极限无需预先假设相同。一条几何网格收敛还允许对数尺度的周期相位。盒磁化率版见 [gaussian-endpoint-scale-flow.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)）。
 
 全律唯一性将推出 $b(a)=a^\kappa\ell(1/a)$ 的正则变化、$\Delta=3-\kappa\in[1/2,3/4]$ 及尺度协变。固定纯幂归一化还要求 $\ell(R)\to\ell_\infty\in(0,\infty)$。唯一协方差也会推出指数与齐次协方差，但全律唯一性仍需高阶信息。非高斯性、局部应力及特殊共形有各自的证明义务。
 
 ## 特殊切线与接触项
 
-[euclidean-tangent-field.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)）已选出至少一条非零、Euclidean、无接触项的切线，且小距协方差可取 $C(x)\le A|x|^{-3/2}$。在其磁化率上增长指数等于二的分支中，选择得到 Coulomb 高斯场。选择定理不意味着每条切线都无接触，也未证明该高斯分支在原模型中发生。
+[euclidean-tangent-field.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)）已选出至少一条非零、Euclidean、无接触项的切线，且小距协方差可取 $C(x)\le A|x|^{-3/2}$。在其磁化率上增长指数等于二的分支中，选择得到 Coulomb 高斯场。选择定理不意味着每条切线都无接触，也未证明该高斯分支在原模型中发生。
 
-[gibbs-contact-splitting.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)）已把任意切线实现为独立高斯白噪声与一个真实剩余场之和，剩余场具有规则矩层级并保留关联性；文末记录独立复核。它实现了早期形式接触矩分解，尚未排除白噪声系数。全簇 FK 捕获另有几何条件。
+[gibbs-contact-splitting.md](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)）已把任意切线实现为独立高斯白噪声与一个真实剩余场之和，剩余场具有规则矩层级并保留关联性；文末记录独立复核。它实现了早期形式接触矩分解，尚未排除白噪声系数。全簇 FK 捕获另有几何条件。
 
 ## 接入唯一性研究
 

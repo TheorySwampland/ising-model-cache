@@ -12,13 +12,13 @@ $$
        =\frac{t}{(1+t)\sinh^2\!\beta_c}
          P_{*,v}\{e\ \text{删去后两侧各有两个原标记}\}.              \tag{1}
 $$
-最后一个事件要求 $e$ 本是一条正支撑割桥。普通单磁 $vF$ 有源电流在同一对称条件下第一项概率恰为 $t/(1+t)$。因此 (1) 在一枚可观测的源边上把四端条件化造成的分枝变化写成实际磁腿剩余势的二矩。这一读数用四源已接通的整数双电流；旧空间宇称式 Q1–Q3 读的是两份原自旋的加权复时钟。[原单磁端的转移读数](root-bond-thermal-flux.md) · [旧复时钟及其归一](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md)
+最后一个事件要求 $e$ 本是一条正支撑割桥。普通单磁 $vF$ 有源电流在同一对称条件下第一项概率恰为 $t/(1+t)$。因此 (1) 在一枚可观测的源边上把四端条件化造成的分枝变化写成实际磁腿剩余势的二矩。这一读数用四源已接通的整数双电流；旧空间宇称式 Q1–Q3 读的是两份原自旋的加权复时钟。[原单磁端的转移读数](root-bond-thermal-flux.md) · [旧复时钟及其归一](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md)
 
 ## 移动一枚原根时的差额
 
 在反射不变的有限自由图上，先固定三枚软端的原物理标签。对于给出的外部两色整数，第一色在 $e$ 的容许奇偶 $\epsilon$ 随第四端从 $v$ 移到 $u$ 而反转，第二色奇偶不变。只须检查三枚软端是否在同一分量：若它们已同簇，握手引理强制第四端亦在其中。奇偶扇区按三枚物理标记计数，即使标签重复也按形式重数判断。两边均按 $Z_H^2$ 归一。
 
-若不借 $e$ 三端已经接通，全局连通不限制此边的正重数。该外记录在移根前的权乘 $t^{1-2\epsilon}$ 即为移根后的权。若强行开 $e$ 仍不能把三端接通，两个全连权都为零。所余外记录中，$v,u$ 在不同分量，一侧一枚软端，另一侧两枚；第二色在 $e$ 必为偶。把一枚软端落于 $v$ 侧的外部总权记为 $B_v$，另一种记 $B_u$，两者暂不乘 $e$ 的权。从给定 $vF$ 分量揭示起，再要求余下两枚软端的分量访问 $u$，旧两根拼合式 (3) 给上述 $B_v$；三种选择因同窗而等权。该式已含两分量互不交以及删域自己的磁势。[固定第一份有源分量后的双根式 (3)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md)
+若不借 $e$ 三端已经接通，全局连通不限制此边的正重数。该外记录在移根前的权乘 $t^{1-2\epsilon}$ 即为移根后的权。若强行开 $e$ 仍不能把三端接通，两个全连权都为零。所余外记录中，$v,u$ 在不同分量，一侧一枚软端，另一侧两枚；第二色在 $e$ 必为偶。把一枚软端落于 $v$ 侧的外部总权记为 $B_v$，另一种记 $B_u$，两者暂不乘 $e$ 的权。从给定 $vF$ 分量揭示起，再要求余下两枚软端的分量访问 $u$，旧两根拼合式 (3) 给上述 $B_v$；三种选择因同窗而等权。该式已含两分量互不交以及删域自己的磁势。[固定第一份有源分量后的双根式 (3)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md)
 
 记 $s=\sinh\beta_c,\ c=\cosh\beta_c$。在根为 $v$ 时，这两项对原权的贡献依次是 $(c^2-1)B_v=s^2B_v$ 与 $sc B_u$：两色都偶时要扣掉全零，第一色奇时已经开边。移根后交换这两个系数。因此
 $$

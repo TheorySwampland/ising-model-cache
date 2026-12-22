@@ -74,7 +74,7 @@ $$
 
 对于普通外磁积，(6) 的同一个证人却须由至少六条磁腿各击中星中的一个不同格点才产生读数。因此 $n<6$ 时 $\mathbb E[Y_xP]=0$；一般 $n$ 时用 $6$ 次点权 $O(A_R^{-1})$ 和其余室外磁腿的固定矩即得 $|\mathbb E[Y_xP]|\le C_{n,\mathbf f}A_R^{-6}$。每个 $Y_x$ 有界直接允许同星多次命中。式 (1) 与 (5) 将这里可见的体积噪声在同一原临界律内一并降到次体积阶，同时保留真实普通磁读数。要继续提取源外的可加局部张量，尚须把保留的室内一次磁函数与不同格室的面通量联系起来。
 
-[force]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
+[force]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
 
 ## 一枚内磁窗为何还需要室内一次通道
 

@@ -21,11 +21,11 @@
 
 ## 原磁谱怎样识别整条协方差
 
-[真实三动量径向比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)给 $|\widehat G(k)-\int(|k|^2+t)^{-1}\nu_0(dt)|\le C/|k|$。因此每枚固定光滑紧支测试 $f$ 的经典规范方差 $P_R(f)=R^{-5}\operatorname{Var}\sum_x f(x/R)\sigma_x$ 是相对于 Fourier 密度
+[真实三动量径向比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)给 $|\widehat G(k)-\int(|k|^2+t)^{-1}\nu_0(dt)|\le C/|k|$。因此每枚固定光滑紧支测试 $f$ 的经典规范方差 $P_R(f)=R^{-5}\operatorname{Var}\sum_x f(x/R)\sigma_x$ 是相对于 Fourier 密度
 \[
        |q|^{-2}u(s/|q|^2)                                             \tag{3}
 \]
-的连续方差加 $O_f(R^{-1})$，采用逆 Fourier 因子 $(2\pi)^{-3}$。[原格距格误差及其与实际方差的比较 (8)–(9)](spectral-thermal-budget.md)已给 $u(s)\asymp P_R(\psi)\asymp\chi_R/R^2\gtrsim s^{-1/3}$，故除以 $u(s)$ 后的格误差也趋零。以上对实 $R$ 的证明相同；它只用 $q=Rk$ 及固定测试的 Fourier 快降。$u(s)\to0$ 由[原磁振幅的无条件对数上界](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)给出。
+的连续方差加 $O_f(R^{-1})$，采用逆 Fourier 因子 $(2\pi)^{-3}$。[原格距格误差及其与实际方差的比较 (8)–(9)](spectral-thermal-budget.md)已给 $u(s)\asymp P_R(\psi)\asymp\chi_R/R^2\gtrsim s^{-1/3}$，故除以 $u(s)$ 后的格误差也趋零。以上对实 $R$ 的证明相同；它只用 $q=Rk$ 及固定测试的 Fourier 快降。$u(s)\to0$ 由[原磁振幅的无条件对数上界](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)给出。
 
 将 $\pi_s$ 经 $z$ 推到 $[0,1]$，记作 $\theta_s$。对每个 $y>0$，
 \[
@@ -33,7 +33,7 @@
 \]
 任一序列都可取 $\theta_s$ 弱收敛子列，其极限按 (3)–(4) 决定协方差。事实上归一前的谱密度除 $u(s)$ 后在 $q\ne0$ 局部一致收敛，并被 $\max(1,|q|^{-2})$ 控制；在任意固定探针方差中可直接取极限。反过来，从方差归一的协方差可识别 $\theta$：将 Fourier 径向密度再除其 $|q|=1$ 处的值，就准确给出 (3) 除 $u(s)$ 的极限，然后 (4) 在 $y=1$ 的全部导数识别紧区间概率的所有矩。因此协方差与紧谱概率的子列极限一一对应，允许 $\theta$ 在两端有原子，且格点归一化没有丢掉相对振幅。
 
-如全协方差唯一，(4) 的每个比率有极限 $F(y)>0$。由 $u(sxy)/u(s)=[u(sxy)/u(sx)][u(sx)/u(s)]$，$F$ 连续且乘法，故 $F(y)=y^{-b}$。又 $0\le b\le1$。当 $0<b<1$，唯一相应的 $\theta$ 是 $\operatorname{Beta}(b,1-b)$，其密度正比 $z^{b-1}(1-z)^{-b}$。可直接将 $w=z/(1-z)$ 代入 (4) 的积分验证；$b=0,1$ 分别给 $\delta_0,\delta_1$。于是 $J\to b(1-b)/2$。由 $u(R^2)\asymp\chi_R/R^2$，若比率指数存在，$\chi_R=R^{2-2b+o(1)}$；[原磁化率上增长指数至少 $3/2$](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)将 $b$ 限至 $[0,1/4]$。
+如全协方差唯一，(4) 的每个比率有极限 $F(y)>0$。由 $u(sxy)/u(s)=[u(sxy)/u(sx)][u(sx)/u(s)]$，$F$ 连续且乘法，故 $F(y)=y^{-b}$。又 $0\le b\le1$。当 $0<b<1$，唯一相应的 $\theta$ 是 $\operatorname{Beta}(b,1-b)$，其密度正比 $z^{b-1}(1-z)^{-b}$。可直接将 $w=z/(1-z)$ 代入 (4) 的积分验证；$b=0,1$ 分别给 $\delta_0,\delta_1$。于是 $J\to b(1-b)/2$。由 $u(R^2)\asymp\chi_R/R^2$，若比率指数存在，$\chi_R=R^{2-2b+o(1)}$；[原磁化率上增长指数至少 $3/2$](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)将 $b$ 限至 $[0,1/4]$。
 
 ## 中间谱权重的微分方程
 
@@ -53,7 +53,7 @@
 \[
               \limsup_{s\to\infty} (\log s) J(s)\ge\epsilon/2 .
 \]
-确实若此上极限有限，$J\to0$；积分右端若最终小于 $(\epsilon/2-\delta)/\log s$ 就与 $A(s)\ge\epsilon\log\log s-O(1)$ 矛盾。上极限为无穷时结论直接成立。$J\to0$ 的分支由 (2) 及[已证 Coulomb 协方差强制整场高斯](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)还得到全实格距 Coulomb GFF。
+确实若此上极限有限，$J\to0$；积分右端若最终小于 $(\epsilon/2-\delta)/\log s$ 就与 $A(s)\ge\epsilon\log\log s-O(1)$ 矛盾。上极限为无穷时结论直接成立。$J\to0$ 的分支由 (2) 及[已证 Coulomb 协方差强制整场高斯](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)还得到全实格距 Coulomb GFF。
 
 不假设 $J$ 收敛时，记 $j_-=\liminf J,j_+=\limsup J$。若 $j_+<1/8$，令 $b(v)=(1-\sqrt{1-8v})/2$，则
 \[
@@ -96,9 +96,9 @@
 
 事实上 (8) 是有限测度 $(1-z)d\theta$ 的二阶矩行列式。除非此测度为零，等号要求其归一化后方差为零。因此任何零点 $\theta$ 支持在 $\{c,1\}$，$c\in[0,1)$；纯 $\delta_1$ 同样允许。由 (3)–(4)，在 $|q|=1$ 归一的极限密度是一项常数加一项 $h/(|q|^2+m^2)$，其中 $m^2=c/(1-c)$、$h\ge0$。乘回 $\psi$ 方差归一后，位移空间的协方差是 $c_1\delta_0+c_2 e^{-m|x|}/|x|$，两系数非负。
 
-这个协方差识别整个 Ising 法则。以下拼合[无接触 Coulomb 证明 (30)–(32)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent)和[含接触的四阶测度 (11)–(12)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#connected-cumulant-and-a-separated-witness)。若 $c_2=0$，已证纯接触场为白噪声。否则令 $L=-\Delta+m^2$。对严格支撑在正半空间的光滑 $g$，$X(Lg)$ 的反射正范数为零：反射后的两个支撑有正距离，接触项在这里为零，Yukawa 项离原点满足 $LC_0=0$。与正半空间内三个磁场的乘积作 OS Cauchy–Schwarz，得 $L_{x_1}S_4=0$ 在一个分离开集上。分离构型实解析且空间连通，故该方程在全部分离构型成立。每个 Wick 配对在此亦满足同一方程。
+这个协方差识别整个 Ising 法则。以下拼合[无接触 Coulomb 证明 (30)–(32)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent)和[含接触的四阶测度 (11)–(12)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#connected-cumulant-and-a-separated-witness)。若 $c_2=0$，已证纯接触场为白噪声。否则令 $L=-\Delta+m^2$。对严格支撑在正半空间的光滑 $g$，$X(Lg)$ 的反射正范数为零：反射后的两个支撑有正距离，接触项在这里为零，Yukawa 项离原点满足 $LC_0=0$。与正半空间内三个磁场的乘积作 OS Cauchy–Schwarz，得 $L_{x_1}S_4=0$ 在一个分离开集上。分离构型实解析且空间连通，故该方程在全部分离构型成立。每个 Wick 配对在此亦满足同一方程。
 
-固定两两相异的 $x_2,x_3,x_4$。含接触版本的实际电流界给 $|u_4|\le 2\min C_{0,ij}C_{0,kl}$，其中只用离对角的 $C_0$。接近任一固定点时选不含该近对的配对，故 $u_4$ 保持有界；在无穷远处趋零。每个穿孔都是 $Lu_4=0$ 的可去奇点。具体地，在小球中将 $m^2u_4$ 的局部有界延拓与 Laplacian 的基本解卷积，减去所得局部有界 Newton 势后即为穿孔球上的有界调和函数，因而可延拓；再由椭圆正则性得经典解。全空间解由最大值原理（$m>0$）或有界调和 Liouville（$m=0$）为零。原稿 (11) 已将整个 $U_4$ 识别为局部可积密度，碰撞处不会添回连通质量。[修复的 Ising 四阶检测](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)遂给全场高斯，包含相应的全部混合矩。
+固定两两相异的 $x_2,x_3,x_4$。含接触版本的实际电流界给 $|u_4|\le 2\min C_{0,ij}C_{0,kl}$，其中只用离对角的 $C_0$。接近任一固定点时选不含该近对的配对，故 $u_4$ 保持有界；在无穷远处趋零。每个穿孔都是 $Lu_4=0$ 的可去奇点。具体地，在小球中将 $m^2u_4$ 的局部有界延拓与 Laplacian 的基本解卷积，减去所得局部有界 Newton 势后即为穿孔球上的有界调和函数，因而可延拓；再由椭圆正则性得经典解。全空间解由最大值原理（$m>0$）或有界调和 Liouville（$m=0$）为零。原稿 (11) 已将整个 $U_4$ 识别为局部可积密度，碰撞处不会添回连通质量。[修复的 Ising 四阶检测](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)遂给全场高斯，包含相应的全部混合矩。
 
 若原序列实际有 $J(s_n)\to0$ 且 $a(s_n)\to p$，则 $\theta_{s_n}\Rightarrow(1-p)\delta_0+p\delta_1$。全子列的场及全部固定混合矩于是收敛到 Fourier 核正比 $(1-p)|q|^{-2}+p$ 的确定高斯场。若 $0<p<1$，对这条切线作原归一化 dilation，长距趋 Coulomb GFF，短距趋高斯白噪声，两者都属于原切线集。$p=0,1$ 各自直接给一个端点。反过来，端点场的定义子列由 (4) 识别 $\theta$，必有 $J\to0$。因此 $\liminf_{s\to\infty}J(s)=0$ 精确等价于原切线集中至少有一个高斯端点。
 
@@ -126,7 +126,7 @@
   \liminf B=0\quad\Longleftrightarrow\quad\liminf J=0
     \quad\Longleftrightarrow\quad \mathcal K\cap\{\mathsf G,\mathsf W\}\ne\varnothing .
 \]
-因此 $\liminf B>0$ 也等价于[已有的原盒磁化率两侧严格倍增判据](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent)：存在 $\delta>0$ 使 $1+\delta\le\chi_{2R}/\chi_R\le4-\delta$ 对充分大的整数 $R$ 成立。
+因此 $\liminf B>0$ 也等价于[已有的原盒磁化率两侧严格倍增判据](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent)：存在 $\delta>0$ 使 $1+\delta\le\chi_{2R}/\chi_R\le4-\delta$ 对充分大的整数 $R$ 成立。
 
 若 $B(s)\to0$ 沿全实格距成立，前缀上 $m_I\le1/3+o(1)$ 由原磁化率全尺度下界给出，故至少一条原切线是 Coulomb GFF；每个前缀经验聚点中的 GFF 权重至少 $2/3$。任一非 Coulomb 的单质量加接触切线在其正向或负向轨道闭包中都有纯白噪声。因此此条件下，要么全原场唯一为 Coulomb GFF，要么两个纯高斯端点都在原切线集中，且全部实际切线仍为上述高斯场。对于任意起点的长区间，权重由 $m_I$ 给出；$2/3$ 的下界此处只用于固定起点前缀。
 

@@ -53,7 +53,7 @@ $$
 
 ## 回到原窗的协方差
 
-式 (4) 确定每条切线的径向累积质量为 $C w^p$。此累积质量非减且 $F(t)=t^p$ 非零，因而 $p\ge0$（也可直接由 $L$ 的正单调性）。$p=0$ 将迫使所有切线为纯接触协方差，与已选出的非零无接触切线矛盾。故 $p>0$，每条切线的径向密度与 $w^{p-1}$ 成正比，旋转不变性给出空间密度 $c|x|^{p-3}$。同一固定 $\psi$ 的方差一使所有 $c$ 相等。已选出的无接触切线在原点附近有 $C|x|^{-3/2}$ 上界，任意切线在远处有 $C/|x|$ 上界，故 $3/2\le p\le2$。若反过来已知协方差唯一，则每个 $A(tR)/A(R)$ 的子列极限由这个唯一的协方差确定，取 $t=2,3$ 即得 (1) 收敛。$p=2$ 时接入原模型的 Coulomb 刚性。若四点缺口消失，接入原窗全源高斯判据。[端点刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md) · [原窗四阶缺口](window-defect-propagation.md)
+式 (4) 确定每条切线的径向累积质量为 $C w^p$。此累积质量非减且 $F(t)=t^p$ 非零，因而 $p\ge0$（也可直接由 $L$ 的正单调性）。$p=0$ 将迫使所有切线为纯接触协方差，与已选出的非零无接触切线矛盾。故 $p>0$，每条切线的径向密度与 $w^{p-1}$ 成正比，旋转不变性给出空间密度 $c|x|^{p-3}$。同一固定 $\psi$ 的方差一使所有 $c$ 相等。已选出的无接触切线在原点附近有 $C|x|^{-3/2}$ 上界，任意切线在远处有 $C/|x|$ 上界，故 $3/2\le p\le2$。若反过来已知协方差唯一，则每个 $A(tR)/A(R)$ 的子列极限由这个唯一的协方差确定，取 $t=2,3$ 即得 (1) 收敛。$p=2$ 时接入原模型的 Coulomb 刚性。若四点缺口消失，接入原窗全源高斯判据。[端点刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md) · [原窗四阶缺口](window-defect-propagation.md)
 
 ## 单尺度就能辨认的两个端点
 
@@ -68,7 +68,7 @@ $$
 
 证明是对每条收敛子列使用上述严格等号条件，再接入白噪声与 Coulomb 两端的原场刚性。这里仅在单个中心尺度读取 (1)，无需 (6) 的长尺度带。[切线的质量混合表示](../../critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md) · [白噪声端点](white-endpoint.md)
 
-另外，若采用相邻单元依赖尚待独立复核四点下界的绝对估计 $\chi_R\le C R^{2-\eta_0}$，则 (1) 全尺度收敛时的指数还满足 $p\le2-\eta_0$。因为 $A(2r)/A(r)\to2^p$，沿二幂尺度取对数、求平均即得 $\log A(2^n)/(n\log 2)\to p$。这个额外输入只限制收敛时的指数，允许任意长的局部近 Coulomb 时段。[严格幂界及输入状态](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)
+另外，若采用相邻单元依赖尚待独立复核四点下界的绝对估计 $\chi_R\le C R^{2-\eta_0}$，则 (1) 全尺度收敛时的指数还满足 $p\le2-\eta_0$。因为 $A(2r)/A(r)\to2^p$，沿二幂尺度取对数、求平均即得 $\log A(2^n)/(n\log 2)\to p$。这个额外输入只限制收敛时的指数，允许任意长的局部近 Coulomb 时段。[严格幂界及输入状态](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)
 
 ## 有限尺度带中的误差
 

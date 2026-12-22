@@ -34,7 +34,7 @@ $z_R$ 一致有界。MMS、壳求和及固定倍径比较给 $Q(y)\asymp\sum_{|x
 \[
         \sup_{y\ge Y,\ w(y)\ge a}K(y)\longrightarrow0.                   \tag{3}
 \]
-否则取一列 $K\ge k>0$、$yv\ge a$，曲率给 $\delta_{\lfloor R\rfloor}\ge c_k$，镜像三次观测给 $\sqrt{G_*}\gtrsim c_R d_R$，其中 $c_R=E[X_R\theta X_R]\ge\delta_R$，这就实现 (1)。实宽取整损失 $o(1)$ 的曲率，$d$ 的上式直接对应取整宽度。[原谱曲率与整数宽](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md) · [两档镜像下界](mirror-regression.md)
+否则取一列 $K\ge k>0$、$yv\ge a$，曲率给 $\delta_{\lfloor R\rfloor}\ge c_k$，镜像三次观测给 $\sqrt{G_*}\gtrsim c_R d_R$，其中 $c_R=E[X_R\theta X_R]\ge\delta_R$，这就实现 (1)。实宽取整损失 $o(1)$ 的曲率，$d$ 的上式直接对应取整宽度。[原谱曲率与整数宽](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md) · [两档镜像下界](mirror-regression.md)
 
 ## 辅助抽宽下的谱斜率
 
@@ -104,7 +104,7 @@ $z_R$ 一致有界。MMS、壳求和及固定倍径比较给 $Q(y)\asymp\sum_{|x
 \[
  p(sR_n^{-2})/p(R_n^{-2})\longrightarrow (1+3s)/4.
 \]
-这里用了归一 Bernstein 测度表示：$K\to0$ 迫使测度只保留两个端点，而线性项端点的权正是 $\lim e$。所有场切线均高斯，于是这些宽的实际磁场，在参照频率 $|\xi|^2$ 约定下收敛到质量 $1/\sqrt3$ 的自由场；换真实参考窗方差只改变整体正因子。[参照到真实磁谱及其斜率](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md)
+这里用了归一 Bernstein 测度表示：$K\to0$ 迫使测度只保留两个端点，而线性项端点的权正是 $\lim e$。所有场切线均高斯，于是这些宽的实际磁场，在参照频率 $|\xi|^2$ 约定下收敛到质量 $1/\sqrt3$ 的自由场；换真实参考窗方差只改变整体正因子。[参照到真实磁谱及其斜率](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md)
 
 对固定 $\lambda>0$，因 $v\to0$，有 $A(y_n+\log\lambda)/A(y_n)\to1$，从而直接算出峰形
 \[
@@ -132,7 +132,7 @@ $z_R$ 一致有界。MMS、壳求和及固定倍径比较给 $Q(y)\asymp\sum_{|x
 \]
 这是在**一张格点平面**计数，涉及从一格到宏观半径的全部切向距离。
 
-写 $F_R=F(R^{-2})$，使用[整面投影的 Fourier 公式 (3)–(4)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)的等时谱 $b_R(k)=R\widehat G_\Pi(k/R)/F_R$、体面互谱 $u_R(k)$ 和两体窗反射谱 $v_R(k)$，这里的 $v_R(k)$ 是该投影公式中的记号。在正切向象限的任意紧矩形上，$u_R,v_R$ 几乎处处趋于相应单质量的 $u_m,v_m$，且 $\liminf b_R(k)\ge B_m(k)=(1+m^2)/(2\sqrt{|k|^2+m^2})$。单质量给 $v_m=u_m^2/B_m$ 且 $u_m>0$。原投影差 $v_R-u_R^2/b_R$ 非负，其与横向测试 Fourier 模平方的积分趋零。该 Fourier 变换是非零实解析函数，零集为零测。因此在每一矩形，先沿任一子列再抽使差几乎处处趋零的子列，便得 $b_R\to B_m$ 依测度收敛。各 $b_R$ 对正象限每个坐标递减，连续极限可用稍大矩形上的单调网格夹逼，得内矩形上一致收敛。
+写 $F_R=F(R^{-2})$，使用[整面投影的 Fourier 公式 (3)–(4)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)的等时谱 $b_R(k)=R\widehat G_\Pi(k/R)/F_R$、体面互谱 $u_R(k)$ 和两体窗反射谱 $v_R(k)$，这里的 $v_R(k)$ 是该投影公式中的记号。在正切向象限的任意紧矩形上，$u_R,v_R$ 几乎处处趋于相应单质量的 $u_m,v_m$，且 $\liminf b_R(k)\ge B_m(k)=(1+m^2)/(2\sqrt{|k|^2+m^2})$。单质量给 $v_m=u_m^2/B_m$ 且 $u_m>0$。原投影差 $v_R-u_R^2/b_R$ 非负，其与横向测试 Fourier 模平方的积分趋零。该 Fourier 变换是非零实解析函数，零集为零测。因此在每一矩形，先沿任一子列再抽使差几乎处处趋零的子列，便得 $b_R\to B_m$ 依测度收敛。各 $b_R$ 对正象限每个坐标递减，连续极限可用稍大矩形上的单调网格夹逼，得内矩形上一致收敛。
 
 取非负非零的光滑频窗 $J$，支撑在上述矩形及其中心反射内，$J(k)=J(-k)$。令 $j=\mathcal F^{-1}J$，则 $j(0)>0$。由 Fourier 配对，
 \[

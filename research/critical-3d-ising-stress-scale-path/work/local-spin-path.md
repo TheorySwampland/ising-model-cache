@@ -89,7 +89,7 @@ $$
 $$
 返回失败发生在归一化后的磁—几何混合读数，即使磁矩逐格距一致、模型相对密度一致趋一、相互作用只跨收缩物理距离，仍有上述完整差额。还可把应变支撑周围任一物理厚度趋零的邻域以外的附加因子全部关闭。对这些分离磁窗，每条通往有效终点的链至少缺少末因子，(3) 的展开证明给出局部截断后的响应精确为零。已有[辅助 Ising 层构造](anchored-layer.md)给同一个 Green 传递；此处测度与观测量均在一份原格二值自旋的样本空间中，传递发生在可逐项检出的局部高阶相互作用中。
 
-[contact]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
+[contact]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
 
 ## 有限阶磁边缘精确保留对相互作用的限制
 

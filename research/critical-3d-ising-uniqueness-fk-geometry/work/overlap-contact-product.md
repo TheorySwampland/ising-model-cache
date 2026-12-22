@@ -12,7 +12,7 @@
  (\Phi^1,\Phi^2,\ \Phi^1\Phi^2+\sqrt b\, W).
  \;}                                                                         \tag{1}
 \]
-$\Phi^1,\Phi^2$ 为独立同律的两份原磁切线，$W$ 是与它们联合独立的标准白噪声。收敛在温和分布成立，包含任意固定混合矩。采用 $(R^3B_R)^{-1/2}$ 的通常重叠归一化时，右端第三项还应乘 $\sqrt{\omega c}$。第三项中的连续乘积是两份场各自先平滑再逐点相乘的 $L^2$ 极限。强局部 $L^2$、无接触的[正则变化分支](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/replica-product-identification.md)及[严格增长记录](https://github.com/ACACIA0047/ising-model-cache/blob/91c1a3465162f33176cbb6b05b516534d1cb6b6b/research/critical-3d-ising-spde/work/overlap-reconstruction.md)已识别此乘积。(1) 的新增部分是在任意单列 $c>0$ 上分离集中在碰撞处的全部噪声。
+$\Phi^1,\Phi^2$ 为独立同律的两份原磁切线，$W$ 是与它们联合独立的标准白噪声。收敛在温和分布成立，包含任意固定混合矩。采用 $(R^3B_R)^{-1/2}$ 的通常重叠归一化时，右端第三项还应乘 $\sqrt{\omega c}$。第三项中的连续乘积是两份场各自先平滑再逐点相乘的 $L^2$ 极限。强局部 $L^2$、无接触的[正则变化分支](https://github.com/TheorySwampland/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/replica-product-identification.md)及[严格增长记录](https://github.com/TheorySwampland/ising-model-cache/blob/91c1a3465162f33176cbb6b05b516534d1cb6b6b/research/critical-3d-ising-spde/work/overlap-reconstruction.md)已识别此乘积。(1) 的新增部分是在任意单列 $c>0$ 上分离集中在碰撞处的全部噪声。
 
 ## 哪些原磁配对能在碰撞处留下质量
 
@@ -20,7 +20,7 @@ $\Phi^1,\Phi^2$ 为独立同律的两份原磁切线，$W$ 是与它们联合独
 \[
  k_R(u,v)=(R^3/H_R)G([Ru]-[Rv]).
 \]
-在任意固定有界立方 $D$ 上，$k_R$ 作为 $L^2(D)$ 的核，Hilbert–Schmidt 范数与算子范数都统一有界。更有逐行平方积分 $\sup_{u\in D}\int_D k_R(u,v)^2dv\le C_D$，因为相应的格和至多 $C_D R^3B_R/H_R^2$。非负对称核限制到 $|u-v|<\epsilon$ 的算子范数至多 $C_D\epsilon^{3/2}$，由逐行 Cauchy–Schwarz 和 Schur 界得出。离开对角，$k_R(u,v)\to K(u-v)$ 在紧集上一致。[磁极限规则性](../input/foundation.md)及[参与比的两种球质量极限 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/91f359d0730ed5ad3b612ea61b947801a9017d80d/research/critical-3d-ising-uniqueness-scale-path/work/participation-ratio.md)
+在任意固定有界立方 $D$ 上，$k_R$ 作为 $L^2(D)$ 的核，Hilbert–Schmidt 范数与算子范数都统一有界。更有逐行平方积分 $\sup_{u\in D}\int_D k_R(u,v)^2dv\le C_D$，因为相应的格和至多 $C_D R^3B_R/H_R^2$。非负对称核限制到 $|u-v|<\epsilon$ 的算子范数至多 $C_D\epsilon^{3/2}$，由逐行 Cauchy–Schwarz 和 Schur 界得出。离开对角，$k_R(u,v)\to K(u-v)$ 在紧集上一致。[磁极限规则性](../input/foundation.md)及[参与比的两种球质量极限 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/91f359d0730ed5ad3b612ea61b947801a9017d80d/research/critical-3d-ising-uniqueness-scale-path/work/participation-ratio.md)
 
 单个双边的测度满足
 \[

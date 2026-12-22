@@ -753,7 +753,7 @@ is concluded.
 [QD]: quenched-deletion-pressure.md
 [DG]: two-channel-deletion.md
 [SP]: spatial-pressure-response.md
-[SH]: https://github.com/ACACIA0047/ising-model-cache/blob/69d1536acfc2ee943bdc5aaec412ed5f2b7e5203/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/susceptibility-history-records.md
-[MD]: https://github.com/ACACIA0047/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md
-[CD]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/current-deletion-flow.md
-[SG]: https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md
+[SH]: https://github.com/TheorySwampland/ising-model-cache/blob/69d1536acfc2ee943bdc5aaec412ed5f2b7e5203/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/susceptibility-history-records.md
+[MD]: https://github.com/TheorySwampland/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md
+[CD]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/current-deletion-flow.md
+[SG]: https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md

@@ -23,7 +23,7 @@ $$
  \qquad \Delta_{\rm lat}\sigma_x=S_x-6\sigma_x.                         \tag{1}
 $$
 
-相同条件使 $s^\beta_x$ 在与反射面有空隙的 OS 空间为零。在有限自由盒的内部即可得 (1)，再按原自由耗尽传递。对临界单腿 IIC 系数，$\lambda(S)=6$ 及 (1) 给 $a_3\lambda(T_3)+a_5\lambda(T_5)=1-6a_1$，所以 $O_c$ 已经减去正确的一根磁腿。IIC 还给每个单独的 $T_j-\lambda(T_j)\sigma$ 在磁化尺度上的均方收敛。[有限邻域的 IIC 替换](local-spin-projection.md) · [邻居展开与单个三邻居的远端亏额](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/boundary-regression-bound.md)
+相同条件使 $s^\beta_x$ 在与反射面有空隙的 OS 空间为零。在有限自由盒的内部即可得 (1)，再按原自由耗尽传递。对临界单腿 IIC 系数，$\lambda(S)=6$ 及 (1) 给 $a_3\lambda(T_3)+a_5\lambda(T_5)=1-6a_1$，所以 $O_c$ 已经减去正确的一根磁腿。IIC 还给每个单独的 $T_j-\lambda(T_j)\sigma$ 在磁化尺度上的均方收敛。[有限邻域的 IIC 替换](local-spin-projection.md) · [邻居展开与单个三邻居的远端亏额](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/boundary-regression-bound.md)
 
 以下用临界方差确定 $b_R$，写 $\Psi_R(g)=b_R\sum_y g(y/R)\sigma_y$ 和 $h_R=(b_RR^3)^{-2}\asymp\chi_R/R^3$。设 $f,g_1,g_2,g_3$ 是四枚固定位形，支撑彼此有正距离。取 $X_i=\Psi_R(g_i)$，在实际温度 $\beta$ 用其自己的二点定义
 
@@ -51,7 +51,7 @@ $$
         \le \frac{C_f}{R^2 h_R}.                                    \tag{3}
 $$
 
-同一不等式乘以任意范数至多一的原谱滤波仍成立。这里把 (1) 用于反射面另一侧的全部圆柱函数，它们在原重建空间稠密。临界及 $\beta\le\beta_c$ 的范数由临界正包络二点控制。普通概率空间里的局部创新含对角涨落，(3) 使用正时间空隙。[易感率下界及原规范](gaussian-scale-orbit.md) · [局部创新的普通方差](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/composite-response.md)
+同一不等式乘以任意范数至多一的原谱滤波仍成立。这里把 (1) 用于反射面另一侧的全部圆柱函数，它们在原重建空间稠密。临界及 $\beta\le\beta_c$ 的范数由临界正包络二点控制。普通概率空间里的局部创新含对角涨落，(3) 使用正时间空隙。[易感率下界及原规范](gaussian-scale-orbit.md) · [局部创新的普通方差](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/composite-response.md)
 
 ## 五邻居留下的内部收缩
 

@@ -1,6 +1,6 @@
 # 两个原副本的异号域中，两个时间层能留下宏观四点缺口
 
-在精确 $\beta_c$ 的自由盒 $Q_{MR}$ 取独立原自旋 $\sigma^1,\sigma^2$，记 $q_x=\sigma_x^1\sigma_x^2$，$D_\pm=\{q=\pm1\}$，以及 $u=(\sigma^1+\sigma^2)/\sqrt2$、$v=(\sigma^1-\sigma^2)/\sqrt2$。给定全部 $q$ 后，$u$、$v$ 分别是各自域上 $\sqrt2$ 倍的零场自由 Ising 自旋，在域外为零，域内耦合为 $2\beta_c$，两域条件独立。此处的 $u,v$ 分别是旧稿 (21) 的 $a,b$ 乘 $\sqrt2$。[原双副本的条件域律 (21)–(23)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)
+在精确 $\beta_c$ 的自由盒 $Q_{MR}$ 取独立原自旋 $\sigma^1,\sigma^2$，记 $q_x=\sigma_x^1\sigma_x^2$，$D_\pm=\{q=\pm1\}$，以及 $u=(\sigma^1+\sigma^2)/\sqrt2$、$v=(\sigma^1-\sigma^2)/\sqrt2$。给定全部 $q$ 后，$u$、$v$ 分别是各自域上 $\sqrt2$ 倍的零场自由 Ising 自旋，在域外为零，域内耦合为 $2\beta_c$，两域条件独立。此处的 $u,v$ 分别是旧稿 (21) 的 $a,b$ 乘 $\sqrt2$。[原双副本的条件域律 (21)–(23)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)
 
 在两张固定的分离时间层各取一个非负光滑空间探针 $g,h$，都在盒内留有固定宏观余量，非零。切片测试乘 $b_RR$，$b_R$ 始终是[原无限体积磁场的方差归一化](../input/problem.md)。以 $v_i$ 表示抹平后的读数，定义 $m_{ij}(q)=E[v_iv_j\mid q]$，$d^-_{ijkl}(q)=\sum_{ij|kl}m_{ij}m_{kl}-E[v_i v_j v_k v_l\mid q]$，配对和含三项。写 $d^\sigma$ 为同盒同探针的单份原自旋缺口。
 
@@ -62,6 +62,6 @@ $$
 
 端点按域内各自二点乘探针权选取，零分母时本式两端取零。二点的任意固定阶矩可用条件 Jensen 及原切片矩上界控制，故 (2) 中还能同时要求两条腿的价格均有常数上界，以及该域内实际两源电流的接通率有正常数下界。
 
-对原磁腿，记 $m^+_{ij}=E[u_i u_j\mid q]$。另一个精确等式是 $d^\sigma_{ABCD}=-2\operatorname{Cov}(m^+_{AB},m_{CD})$，按旧稿 (27)，两枚条件二点各因 $\sqrt2$ 的场规范多一倍，原系数八相应成为二；给定 $q$ 后两张域 FK 图独立，故可先对它们各自积分。[四个探针的连接恒等式 (25)–(27)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)上面的常数下界控制同一域的四点以及该域二点的波动。将它传给相反两域二点的协方差仍缺一个比较。整个原图自由盒取任一固定宽高比 $M$ 均可，先定 $R$ 再增大外盒也保留 (1) 所用的原磁腿下界。
+对原磁腿，记 $m^+_{ij}=E[u_i u_j\mid q]$。另一个精确等式是 $d^\sigma_{ABCD}=-2\operatorname{Cov}(m^+_{AB},m_{CD})$，按旧稿 (27)，两枚条件二点各因 $\sqrt2$ 的场规范多一倍，原系数八相应成为二；给定 $q$ 后两张域 FK 图独立，故可先对它们各自积分。[四个探针的连接恒等式 (25)–(27)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)上面的常数下界控制同一域的四点以及该域二点的波动。将它传给相反两域二点的协方差仍缺一个比较。整个原图自由盒取任一固定宽高比 $M$ 均可，先定 $R$ 再增大外盒也保留 (1) 所用的原磁腿下界。
 
 [八自旋自由立方的精确枚举](../script/disagreement_slice_check.py)用 $\tanh\beta=2/9$ 的整数 Boltzmann 权，核对两个恒等式及 (1) 的重叠投影步骤。两层各取四点均值时，原缺口为 $.02433$，域缺口均值为 $.08407$，重叠投影单独支付 $.03867$。

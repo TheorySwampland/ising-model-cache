@@ -57,6 +57,6 @@ $$
  c (R/r)^{3/2+\delta}
  \le u_R/u_r\le C(R/r)^{2-\epsilon}\qquad (R\ge r\ge1).            \tag{4}
 $$
-其上界将严格反常幂落实到所有尺度比，即使增长指数自身尚未收敛。在该分支 (4) 和 MMS 也给 $G(x)\le C(1+|x|)^{-1-\epsilon}$。[原轴剖面和切线的对应](relative-momentum-profile.md) · [库仑协方差的高斯刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
+其上界将严格反常幂落实到所有尺度比，即使增长指数自身尚未收敛。在该分支 (4) 和 MMS 也给 $G(x)\le C(1+|x|)^{-1-\epsilon}$。[原轴剖面和切线的对应](relative-momentum-profile.md) · [库仑协方差的高斯刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
 
 还可得到 $\liminf_{u\downarrow0}\operatorname{Var}_{P_u}z>0$。否则一条子列上 $P_u\Rightarrow\delta_z$。$z=1$ 已排除；若 $z<1$，对固定 $c\downarrow0$，相继取极限所得 $S(cu)/S(u)=[1+(c-1)z]^{-1}$ 保持有界，违反 (4) 的下增长。因此在这里谱方差也不能沿子列退化为零。原题仍须在这个严格区间内选出同一个径向剖面和同一个非高斯源响应。

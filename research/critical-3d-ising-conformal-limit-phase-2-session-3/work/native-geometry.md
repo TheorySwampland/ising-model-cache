@@ -4,7 +4,7 @@
 
 本稿服务于 [方向 3](../input/direction.md) 的原始双电流事件。得到的是一个对原始源与奇偶配置一致的误差估计：在固定物理窗口内，可删除独立偶边补充中顶点数超过 $C\log R$ 的簇；原始连接事件的加性误差为 $O(R^{-\kappa})$，且没有添加无源电流。再结合本批 [pin-budget.md](pin-budget.md) 的实际衰减下界 PB28，取 $\kappa>2$ 可使这个原源平均误差为 $o(B_R)$，即使 $B_R\to0$ 也成立。这仍没有给宏观相互作用的正下界。
 
-来源边界需要先说明。Phase 1 的 [native-collision-bridge.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-collision-bridge.md)，以下简称 NB，已经证明了原始 parity/偶边分解、$5p<1$、确定性双种子的指数屏蔽、分枝过程质量尾，以及合法但罕见的条件化反例。本稿完整读取该稿，保留其归属。本批增加的是其小簇估计对**任意原始奇偶背景、整个固定窗口的耦合误差**的应用，以及相应的局部连接、源加权、外盒极限与相对误差边界；不把 NB 的结果重新登记为新发现。
+来源边界需要先说明。Phase 1 的 [native-collision-bridge.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-collision-bridge.md)，以下简称 NB，已经证明了原始 parity/偶边分解、$5p<1$、确定性双种子的指数屏蔽、分枝过程质量尾，以及合法但罕见的条件化反例。本稿完整读取该稿，保留其归属。本批增加的是其小簇估计对**任意原始奇偶背景、整个固定窗口的耦合误差**的应用，以及相应的局部连接、源加权、外盒极限与相对误差边界；不把 NB 的结果重新登记为新发现。
 
 ## 1. 固定模型与精确原始分解
 
@@ -50,7 +50,7 @@ $$
 
 这是原来两条电流的支撑表示；没有第三条或第四条电流。$O$ 含**全部**奇边分量，包括不含任何源的分量。不能把它换成两条选择的源路径。
 
-公开文献中的无源版本见 Klausen, *On monotonicity and couplings of random currents and the loop-O(1)-model*, [arXiv:2006.15897v2](https://arxiv.org/pdf/2006.15897v2)，式 (2)、(4)。NG1–NG3 的直接 $\sinh/\cosh$ 计算同时证明这里所需的带源版本。仓库中相同带源分解还见 NB 的 NB3 及 [frozen-parity-connection-flow.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md)，式 (1)–(3)。
+公开文献中的无源版本见 Klausen, *On monotonicity and couplings of random currents and the loop-O(1)-model*, [arXiv:2006.15897v2](https://arxiv.org/pdf/2006.15897v2)，式 (2)、(4)。NG1–NG3 的直接 $\sinh/\cosh$ 计算同时证明这里所需的带源版本。仓库中相同带源分解还见 NB 的 NB3 及 [frozen-parity-connection-flow.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md)，式 (1)–(3)。
 
 ## 2. 偶边簇具有统一指数尾
 

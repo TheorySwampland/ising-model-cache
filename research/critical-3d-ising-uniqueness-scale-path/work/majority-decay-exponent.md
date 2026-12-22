@@ -20,7 +20,7 @@ $$
  p_*<3/2\quad\Longleftrightarrow\quad
  \limsup_{n\to\infty}\frac{\log(Z_n^2/B_n)}{\log n}>0 .           \tag{2}
 $$
-上述磁化指数比较使用同一零场模型及已发表的 Aizenman–Fernández 磁化界。端点 $p_*=3/2$ 时，原轴点满足 $G_n=n^{-3/2+o(1)}$，且 $Z_n=n^{o(1)}$。这也可直接从反射电流的有限前缀估计得到：由轴点上盖令 $q=3/2+\eta$，则 $\chi_n\lesssim_\eta n^q$；[前缀界 (2)](axial-current-window.md) 再给 $\chi_n\gtrsim_\eta n^{2q/(2q-1)}$。令 $\eta\downarrow0$ 即可。在 (2) 代回，便有 $B_n\ge n^{-o(1)}$，即每个固定负幂最终都被超过。[两点单元，根簇尾与等温线的指数比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/627d802836a517b57d4f478e18d2ad61ccd0b49a/research/critical-3d-ising-two-point-renormalization/work/cluster-tail.md) · [分离四点树图系数的既有判据](https://github.com/ACACIA0047/ising-model-cache/blob/06e6f8dcd3549947cf2a949bd3c3fbb3a27bffa9/research/critical-3d-ising-two-point-renormalization/work/field-scale.md)
+上述磁化指数比较使用同一零场模型及已发表的 Aizenman–Fernández 磁化界。端点 $p_*=3/2$ 时，原轴点满足 $G_n=n^{-3/2+o(1)}$，且 $Z_n=n^{o(1)}$。这也可直接从反射电流的有限前缀估计得到：由轴点上盖令 $q=3/2+\eta$，则 $\chi_n\lesssim_\eta n^q$；[前缀界 (2)](axial-current-window.md) 再给 $\chi_n\gtrsim_\eta n^{2q/(2q-1)}$。令 $\eta\downarrow0$ 即可。在 (2) 代回，便有 $B_n\ge n^{-o(1)}$，即每个固定负幂最终都被超过。[两点单元，根簇尾与等温线的指数比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/627d802836a517b57d4f478e18d2ad61ccd0b49a/research/critical-3d-ising-two-point-renormalization/work/cluster-tail.md) · [分离四点树图系数的既有判据](https://github.com/TheorySwampland/ising-model-cache/blob/06e6f8dcd3549947cf2a949bd3c3fbb3a27bffa9/research/critical-3d-ising-two-point-renormalization/work/field-scale.md)
 
 ## 原格两票的多项式误差
 
@@ -65,4 +65,4 @@ $$
 $$
  p_*\le 1+\frac5{10+3\beta}.
 $$
-$p\le9/7$ 的区间因 $\beta\le2$ 也满足此界。这个加强只需平面删键比较及原格反射电流下界，无需加权树图的迭代对数增益。[平面删键给出的全尺度磁化率下界](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+$p\le9/7$ 的区间因 $\beta\le2$ 也满足此界。这个加强只需平面删键比较及原格反射电流下界，无需加权树图的迭代对数增益。[平面删键给出的全尺度磁化率下界](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)

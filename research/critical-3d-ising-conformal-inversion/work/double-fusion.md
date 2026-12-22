@@ -64,7 +64,7 @@ $$
  =2(1-\lambda) A^2 \iint f(x)h(y)|x-y|^{-4\Delta}\,dx\,dy .
  \tag{5}
 $$
-这给出连续的广义随机场（二阶均方意义）。采用径向核并用极限与核无关，可从原场直接传递 Euclidean 对称和尺度维数 $2\Delta$。在 $\lambda<1$ 时这个同副本偶场非零，其二点满足该维数的反演协变；$\lambda=1$ 时中心化平方在此规范下均方为零。高斯情形恢复通常的 Wick 平方。这里全程在连续候选上缩小磨光宽度；最近邻裸能量的尺度极限有独立的重整化问题。[既有高斯分支的格点 Wick 平方与裸键比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md)
+这给出连续的广义随机场（二阶均方意义）。采用径向核并用极限与核无关，可从原场直接传递 Euclidean 对称和尺度维数 $2\Delta$。在 $\lambda<1$ 时这个同副本偶场非零，其二点满足该维数的反演协变；$\lambda=1$ 时中心化平方在此规范下均方为零。高斯情形恢复通常的 Wick 平方。这里全程在连续候选上缩小磨光宽度；最近邻裸能量的尺度极限有独立的重整化问题。[既有高斯分支的格点 Wick 平方与裸键比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md)
 
 在整个入口范围 $0<\Delta<3/2$ 内，(2)–(3) 都有意义。即使 $g^2$ 在零点不可积，固定在反射面一侧、与反射面有正距离的平滑中心化平方仍有 OS 态极限。计算跨反射面的混合 Gram 内积时，两中心的距离有一致正下界，故直接应用 (2)，无需近对角积分。以不同磨光宽度展开范数平方差即可。具体地，对固定高度的单中心小窗平方减其期望，其 OS 范数平方趋于 $2(1-\lambda)g(|x-\theta x|)^2$，其中 $\theta$ 为平面反射。
 

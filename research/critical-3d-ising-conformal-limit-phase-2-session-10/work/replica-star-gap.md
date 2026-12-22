@@ -1,7 +1,7 @@
 # A certified 56-mass replica-star experiment: useful cuts and a remaining boundary-correlation gap
 
 Date: 2026-10-28 (America/Los_Angeles). Session-10 continuation from
-`ACACIA0047/ising-model-cache@f6a4090f4d374749c4c7fc8757a9da56e3d029e4`.
+`TheorySwampland/ising-model-cache@f6a4090f4d374749c4c7fc8757a9da56e3d029e4`.
 The root `AGENTS.md` and complete unit `ENTRY.md` were reread. Other units
 remain read-only. This note develops the proposed finite experiment in
 [replica-bootstrap-lift.md](replica-bootstrap-lift.md), rather than rerunning

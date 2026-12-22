@@ -49,6 +49,6 @@ $$
 $$
 任选前述固定 $v$，其应变支撑与两磁窗均有正距离，故 (5) 对所有 $m\ge1$ 皆须由应变区的应力读出。普通混合矩 Ward 若已对各阶成立，对正规化生成函数求系数等价地给出此连通 Ward。于是任何把固定应变的**连通磁响应**截在有限外磁阶的构造都无法通过此检验。有限次局部自旋多项式仍可通过非 Gaussian 磁矩产生无穷阶连通读数，(5) 对它所施加的是实际读数约束。各阶的原格收敛均沿给定同一条实际磁子列，(1) 未要求随阶统一的原格误差界。
 
-[ly]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-detection-repair.md
-[contact]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[ly]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md
+[contact]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md

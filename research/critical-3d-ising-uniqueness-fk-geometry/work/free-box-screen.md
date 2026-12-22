@@ -45,7 +45,7 @@
  \mathbb E D_w(\pi^-,\pi^\infty)\le C_h/L .
  \tag{4}
 \]
-第二式用 \(\sum_xw_x\le C_h b_RR^3\) 和 \(b_R^2R^3\chi_R\asymp1\)。把盒面取在整格点平面、把 \(R\) 取整于 \(\chi_R\) 只影响常数。输入见[反射像估计 (11)、(13)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md) 与[任意切线协方差 (40)–(43)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)。
+第二式用 \(\sum_xw_x\le C_h b_RR^3\) 和 \(b_R^2R^3\chi_R\asymp1\)。把盒面取在整格点平面、把 \(R\) 取整于 \(\chi_R\) 只影响常数。输入见[反射像估计 (11)、(13)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md) 与[任意切线协方差 (40)–(43)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)。
 
 若 \(F\) 在有序分划间的差至多 \(K D_w\)，记 \(F^-,F^0,F^\infty\) 为这三个分划上的取值。条件期望缩短 \(L^1\) 距离，给出两种不同的控制：
 \[

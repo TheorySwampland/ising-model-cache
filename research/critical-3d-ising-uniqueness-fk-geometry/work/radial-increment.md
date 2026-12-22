@@ -24,7 +24,7 @@ $$
 $$
  N_h(R)\ge a_R R^2/\sqrt X,\qquad a_R\longrightarrow\infty .         \tag{3}
 $$
-参见[原论文定理 1.3](https://arxiv.org/html/2404.05700v2)、[滑动插值 (7)–(8)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)及[原磁振幅上界](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)。
+参见[原论文定理 1.3](https://arxiv.org/html/2404.05700v2)、[滑动插值 (7)–(8)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)及[原磁振幅上界](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)。
 
 对 (2)、(3) 取权重 $1/(2h+3)$、$(2h+2)/(2h+3)$ 的几何平均，消去 $X$，得 (1) 的首式。半径 $s\ge1$ 内未归一质量至多 $C s^{2h+2}/R^{2h}$，从而得次式。特别地，原递推抽出的端点距离以趋于一的概率超过任何固定倍数的 $R^{4/5}$。提高权重阶数可把指数任意逼近一，各式仍只对固定 $h$ 使用。
 
@@ -46,7 +46,7 @@ $$
 $$
 特别地，对原增量 $h=1$，每个固定光滑探针的误差为 $o(R^{-1/5})$。方向渐近均匀且与当期半径渐近独立，这在可能出现接触型协方差的格距子列上仍成立。
 
-为证，取 $T(y)=w(|y|)^hF(|y|,y/|y|)$ 并置 $T(0)=0$。此函数在 $y=0$ 未必光滑，但 $|\widehat T(p)|\le C\|F\|_{C^6}(1+|p|)^{-5}$。事实上在半径 $s\le1$ 的二进环带，光滑分割后其 $j\le6$ 阶导数至多 $C\|F\|_{C^6}s^{2-j}$。每环对 Fourier 变换的贡献至多 $C\|F\|_{C^6}s^5\min(1,(s|p|)^{-6})$，两端分别求和。远离零点直接分部积分。由[三动量径向比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)，有
+为证，取 $T(y)=w(|y|)^hF(|y|,y/|y|)$ 并置 $T(0)=0$。此函数在 $y=0$ 未必光滑，但 $|\widehat T(p)|\le C\|F\|_{C^6}(1+|p|)^{-5}$。事实上在半径 $s\le1$ 的二进环带，光滑分割后其 $j\le6$ 阶导数至多 $C\|F\|_{C^6}s^{2-j}$。每环对 Fourier 变换的贡献至多 $C\|F\|_{C^6}s^5\min(1,(s|p|)^{-6})$，两端分别求和。远离零点直接分部积分。由[三动量径向比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)，有
 $$
  \sum_zG(z)T(z/R)
  =R^2\int \nu_0(dt)\int_{\mathbb R^3}

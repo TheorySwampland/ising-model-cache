@@ -27,7 +27,7 @@ $$
 $$
 这里的限制表示 $i,j$ 没有在该完美匹配中彼此相配。常数只依赖阶数。四阶可直接用 $0\le -U_4\le2\min_{\pi}\prod_{k\ell\in\pi}G_{k\ell}$。
 
-证明 (2)。使用[原格点矩的递归夹逼 (5)–(6)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)。对任一含 $i,j$ 的偶数块 $B$，
+证明 (2)。使用[原格点矩的递归夹逼 (5)–(6)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)。对任一含 $i,j$ 的偶数块 $B$，
 $$
  0\le S_B-G_{ij}S_{B\setminus\{i,j\}}\le
  \sum_{\pi\text{ 匹配 }B,\ ij\notin\pi}\prod_{k\ell\in\pi}G_{k\ell}.
@@ -75,7 +75,7 @@ $$
 $$
 事实上令 $Z=\sigma_z+\sigma_{z+e}$，有 $Z^3=4Z$，$\mathbb EZ^2=v$，$\mathbb EZ^4=4v$，$3v^2-4v=a$。跨块系数 $\mathbb E[\sigma_0Z]=G(0,z)+G(0,z+e)$ 由红外界控制，且方差分母至少一。主项导数为 $4t(a t^2-2v)/(1+v t^2)^3$，在 $(1+3\rho)^{-1/2}\in(0,1)$ 两侧严格变号。因此选定两侧的内点后，有限且充分大的 $|z|$ 已在真正原模型上实现两种符号。这个变权实验表明由点权的序和铁磁性不足以推出归一化四阶单调；单元指定的径向窗还具有特定的膨胀几何，须在 (1) 或 (4) 的真实带符号项中检验。
 
-相关输入见[四阶随机电流判据与分离点极限](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)与[既有紧性及共同归一化](../input/foundation.md)。
+相关输入见[四阶随机电流判据与分离点极限](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)与[既有紧性及共同归一化](../input/foundation.md)。
 
 ## 以真实缺口归一化后的四点位置
 
@@ -84,7 +84,7 @@ $$
  -U_{1234}\ge 2\max_i\prod_{j\ne i}G_{ij}.
  \tag{6}
 $$
-先在有限自由图上，固定 $x,y,z,w$ 互异。对源 $xy$ 加一份独立空源的双电流，记包含 $x$ 的并簇为 $T$。在记录 $z\notin T$ 时，将第二颜色的空源换成 $zw$，若 $w\in T$ 则此记录权变为零，否则其概率乘以 $G_{D\setminus T}(z,w)/G_D(z,w)\le1$。这是割边关闭后的原配分函数分解，见[电流删域公式](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-response-route.md)。所以 $P^{xy,zw}(x\leftrightarrow z)\ge P^{xy,\varnothing}(x\leftrightarrow z)=G_{xz}G_{zy}/G_{xy}$，最后一步为 switching。左边乘 $2G_{xy}G_{zw}$ 即为 $-U_{xyzw}$，于是得到以 $z$ 为中心的一项，其余由对称性获得。若有重复标签，例如 $x_1=x_2=u$，则 $-U_4=2G_{u3}G_{u4}$，直接用 $G_{ij}\le1$ 和 GKS 路径下界 $G_{uv}\ge G_{ua}G_{av}$ 可核 (6)。随后用自由穷尽。
+先在有限自由图上，固定 $x,y,z,w$ 互异。对源 $xy$ 加一份独立空源的双电流，记包含 $x$ 的并簇为 $T$。在记录 $z\notin T$ 时，将第二颜色的空源换成 $zw$，若 $w\in T$ 则此记录权变为零，否则其概率乘以 $G_{D\setminus T}(z,w)/G_D(z,w)\le1$。这是割边关闭后的原配分函数分解，见[电流删域公式](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-response-route.md)。所以 $P^{xy,zw}(x\leftrightarrow z)\ge P^{xy,\varnothing}(x\leftrightarrow z)=G_{xz}G_{zy}/G_{xy}$，最后一步为 switching。左边乘 $2G_{xy}G_{zw}$ 即为 $-U_{xyzw}$，于是得到以 $z$ 为中心的一项，其余由对称性获得。若有重复标签，例如 $x_1=x_2=u$，则 $-U_4=2G_{u3}G_{u4}$，直接用 $G_{ij}\le1$ 和 GKS 路径下界 $G_{uv}\ge G_{ua}G_{av}$ 可核 (6)。随后用自由穷尽。
 
 记 $F_R(x)=\sum_y h_R(y)G(x,y)$，$M_R=\sum_x h_R(x)$。对 (6) 的单个中心求和并作 Jensen，得
 $$
@@ -106,7 +106,7 @@ $$
 $$
 因此只要 $1+r_R=o(RD_R^{1/3})$，四个点的全部六个间距就以趋于一的概率同时超过 $r_R$。特别地，$r_R=O(R^{4/9})$ 在全部实尺度满足这一结论；若使用实测的 $\chi_R$，还可取任意 $r_R=o(\chi_R^{1/3})$。这里分离距离按晶格单位计，未得到固定正宏观间距下的概率一结论。
 
-另有带位置的下界。沿一条具有非零规则二点核的场收敛子列，在 $\psi>0$ 的区域内取四个互不相交的小开盒 $B_i$，使第一盒到其余三盒的极限二点核有正下界。这样的盒可选：非零规则径向核在正距离为正（见[切线协方差的谱表示](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)），且可把闭盒取在窗的正内部。由分离点的局部一致收敛，$x_i/R\in B_i$ 时三条指定格点两点函数均至少 $cV_R/R^6$。用 (6) 并对四个盒的格点求和，得到
+另有带位置的下界。沿一条具有非零规则二点核的场收敛子列，在 $\psi>0$ 的区域内取四个互不相交的小开盒 $B_i$，使第一盒到其余三盒的极限二点核有正下界。这样的盒可选：非零规则径向核在正距离为正（见[切线协方差的谱表示](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)），且可把闭盒取在窗的正内部。由分离点的局部一致收敛，$x_i/R\in B_i$ 时三条指定格点两点函数均至少 $cV_R/R^6$。用 (6) 并对四个盒的格点求和，得到
 $$
  \frac1{V_R^2}\!\sum_{x_i/R\in B_i}(-U_{1234})\prod_i h_R(x_i)
  \ge c_B\,\frac{V_R}{R^6}

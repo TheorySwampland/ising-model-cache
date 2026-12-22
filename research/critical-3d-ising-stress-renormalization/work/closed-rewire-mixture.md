@@ -6,7 +6,7 @@
 
 在包含所用截面的有限自由盒内写 $P$ 为格点 Ising 原律，取 $a=R^{-1}$。考虑格点的确定性置换：它在有固定物理缓冲的内区是一步平移，在有缓冲的外区是恒等。推前 $P_\pi$ 为原边集 $E$ 替换为 $\pi E$ 的零场 Ising 律，各键仍有同一耦合 $\beta=\beta_c$。相变与否不影响下述有限能量估计。置换位于盒的内部，检验的全部候选点在原图和推前图上均有六个邻居。取有限自由盒极限后可在题面无限自由态使用。固定 $R$ 时置换在有限区内，密度有原来的有限改键公式。
 
-允许各自随机选择向前或向后的实现。令 $P_+,P_-$ 是相应混合律，混合权重可依赖 $R$，每个方向在配置采样前指定分布。令 $\rho_\pm=dP_\pm/dP$、$J_R=(\rho_+-\rho_-)/(2a)$。每个置换在全部缓冲磁窗上的作用相同，故对任意固定磁窗积 $F$，$\mathbb E_P[J_R F]$ 仍是原矩中所有内窗一起平移 $\pm a$ 得到的中心差分，不依赖选了哪个置换、以及置换分布的熵。已给的原模型矩界和子列矩收敛把它送到标准相对平移接触。例如在非零径向 Yukawa 协方差子列取一内一外、沿平移方向有序的两个非负分离窗，接触非零。[闭截面构造及接触](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)
+允许各自随机选择向前或向后的实现。令 $P_+,P_-$ 是相应混合律，混合权重可依赖 $R$，每个方向在配置采样前指定分布。令 $\rho_\pm=dP_\pm/dP$、$J_R=(\rho_+-\rho_-)/(2a)$。每个置换在全部缓冲磁窗上的作用相同，故对任意固定磁窗积 $F$，$\mathbb E_P[J_R F]$ 仍是原矩中所有内窗一起平移 $\pm a$ 得到的中心差分，不依赖选了哪个置换、以及置换分布的熵。已给的原模型矩界和子列矩收敛把它送到标准相对平移接触。例如在非零径向 Yukawa 协方差子列取一内一外、沿平移方向有序的两个非负分离窗，接触非零。[闭截面构造及接触](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)
 
 同一原稿的立方体刚性给出以下几何输入：在一个预先知道的检验点集 $D_R$ 内，每个允许的推前图至少有 $A$ 个点的邻居表偏离原图。在固定宽度的宏观闭截面可取 $A\ge cR^2$、$n=|D_R|\le C R^3$，向前、向后两族共用这个区域。在已知的平整单切口或较薄的检验层，以下界直接使用实际 $A,n$。证明只用这些计数和度数，允许改变的键在空间中任意长。
 
@@ -103,4 +103,4 @@ $$
 $$
 各对条件方差相加，然后取期望，即证。
 
-应用于上面两幅度六图给出的系数，得到原律内 $\operatorname{Var}_P Q_R\ge c_\beta R^4$。[面积最优闭截面原稿](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/area-optimal-closed-collar.md)给出该设计的 $CR^4\sum_{|x|\le CR}G(x)^2$ 上界。下界直接针对向前、向后线性键增量之差，适用于任意确定性实现。把不同实现的线性键系数事先平均时，它们可能相互抵消；本段不评价这种平均后的系数平方和。
+应用于上面两幅度六图给出的系数，得到原律内 $\operatorname{Var}_P Q_R\ge c_\beta R^4$。[面积最优闭截面原稿](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/area-optimal-closed-collar.md)给出该设计的 $CR^4\sum_{|x|\le CR}G(x)^2$ 上界。下界直接针对向前、向后线性键增量之差，适用于任意确定性实现。把不同实现的线性键系数事先平均时，它们可能相互抵消；本段不评价这种平均后的系数平方和。

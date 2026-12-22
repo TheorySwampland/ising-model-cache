@@ -197,7 +197,7 @@ alone.
 
 **The growing scalar clock is already paid by session 6.**
 The complete
-[ordinary centered pin-production theorem](https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md)
+[ordinary centered pin-production theorem](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md)
 is adopted, including its required NP, GP and OD arguments. OC24 gives
 \[
  \sup_{0<t\le T}
@@ -215,7 +215,7 @@ absolute discrepancy \(O_f(\sqrt{\eta_R})\). This closes the growing
 scalar cumulative-capture question.
 
 The publication refresh also adopts session 3's
-[pin formation profile](https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-formation-profile.md).
+[pin formation profile](https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-formation-profile.md).
 Its finite characteristic bounds PFp17--PFp18 sharpen the cumulative
 error to \(\frac53MKT^3+3vM^2T^2\), and separately to \(7vMT\),
 in their stated \(MT<1\) and \(MT\le1/2\) ranges. PFp23--PFp24
@@ -229,13 +229,13 @@ Poisson rates on every growing window satisfying
 It does not pay unrestricted first-root or physical capture-clock
 rates; linearization additionally requires \(b_RT_R^2\to0\).
 
-Session 3's [marked response clock](https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-clock.md)
+Session 3's [marked response clock](https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-clock.md)
 uses an entrywise positive pair balance to couple all-time ordinary
 and magnetic clocks with the exact observed pair preserved outside
 the small regression mass, magnetic time no later than ordinary
 time, and vanishing matched logarithmic delay. Its total-covariance
 version has no unmatched mass. The companion
-[quenched marked clock](https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/quenched-marked-clock.md)
+[quenched marked clock](https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/quenched-marked-clock.md)
 retains the entire ordinary unselected history and compares
 macroscopic pair positions and log time in transport. With
 \(x_R=M_R\log(e/M_R)\), its expected position/time transport error
@@ -439,7 +439,7 @@ to identify the complete actual and independent record laws or to
 bound the coherent ordinary boundary load.
 
 Previously adopted concurrency: session 3's complete
-[independent-pin-flow at c2dee357](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md)
+[independent-pin-flow at c2dee357](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md)
 was read in full when it reached main during an earlier publication.
 The independent generator, whole-time budget, stochastic sandwich,
 growing horizon, observed-pair marginal, Gamma clock and uniform DSS
@@ -462,7 +462,7 @@ cost but still diverging. No positive Binder floor or upper boundary
 mean bound follows.
 
 In an earlier publication, session 3's concurrent
-[pin-poissonization at 15b515e7](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
+[pin-poissonization at 15b515e7](https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
 was read in full. It proves the stronger complete-record entropy and
 full-spin total-variation realization for an explicit independent pin
 law, and a scalar conditional distribution flow on compact time intervals.
@@ -533,8 +533,8 @@ is the ordinary box law; there is no extra fixed-plus inner shell.
 | Whole thermal screening response | A physical bond-odds tilt and positive-field energy variance estimate give \(0\le\Lambda\le\sqrt2\,t\sqrt{V_f\mathcal K}\). For the stated critical and cooling profiles, both the complete thermal derivative and its alternative-connection remainder are \(o(tV_R)\). The normalized value can still diverge. | [bond-score-concentration.md](../work/bond-score-concentration.md), BT2--BT13 |
 | Finite cooling mean envelope | The log screening ratio differs from \(t\) times the ordinary mean loss by explicit quadratic free-variance errors. Positive-field GHS pays the mean change by ordinary endpoint means and free rows. Includes complete internal cuts; no pointwise derivative is inferred from the endpoint error. | [cooling-mean-envelope.md](../work/cooling-mean-envelope.md), CM4--CM12 |
 | Current Palm, compensated surplus and thermal score | Exact visit-Palm switching and polarized row identities retain positive quadratic corrections. Source restriction improves CDS's surplus and bounds it by pure interaction loss. A parity-count calculation pays a physical-bond score correction under an explicit endpoint-load condition. The lower surplus and zero-bond creation measure remain open. | [current-thermal-palm.md](../work/current-thermal-palm.md), CTP4--CTP30 |
-| Adopted growing scalar cumulative capture | Session 6 pays cumulative Poisson and every iid count comparison on \(M_RT_R\to0\), relative comparison through the first-root clock, and same-clock positive capture at \(4W_R\eta_R\). This does not identify growing full records or unaveraged rates. | [ordinary-pin-centered-production.md](https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md), OC24--OC33 |
-| Adopted whole-time scalar and history transport | Session 3 sharpens the finite cumulative error, pays whole-time normalized CDF comparison and growing Poisson rates under PFp28's explicit window. EC preserves the exact observed pair in all-time clock transport; QC retains the ordinary history in macroscopic pair/log-time transport. These are not absolute three-mark actual-record TV statements. | [pin-formation-profile.md](https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-formation-profile.md), PFp17--PFp28; EC20--EC24; QC1--QC2/QC23 |
+| Adopted growing scalar cumulative capture | Session 6 pays cumulative Poisson and every iid count comparison on \(M_RT_R\to0\), relative comparison through the first-root clock, and same-clock positive capture at \(4W_R\eta_R\). This does not identify growing full records or unaveraged rates. | [ordinary-pin-centered-production.md](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md), OC24--OC33 |
+| Adopted whole-time scalar and history transport | Session 3 sharpens the finite cumulative error, pays whole-time normalized CDF comparison and growing Poisson rates under PFp28's explicit window. EC preserves the exact observed pair in all-time clock transport; QC retains the ordinary history in macroscopic pair/log-time transport. These are not absolute three-mark actual-record TV statements. | [pin-formation-profile.md](https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-formation-profile.md), PFp17--PFp28; EC20--EC24; QC1--QC2/QC23 |
 
 ### Retained star, overlap, transport and record batch
 
@@ -545,7 +545,7 @@ is the ordinary box law; there is no extra fixed-plus inner shell.
 | Screening transport and posterior bias budget | Mean increments telescope through the calibrated physical bias, giving long-screen entropy with an initial formation cost. In the actual fixed-terminal avoidance posterior, the bias is a nonnegative supermartingale and pays an explicit positive response integral at revealed stopping times. | [screening-transport-potential.md](../work/screening-transport-potential.md), ST3--ST12 |
 | Full-box direct bridge term is smaller than the variance budget | With exterior couplings fixed, all internal cooling profiles in the stated range satisfy direct bridge cost \(o(tV_R)\), uniformly for \(t\ge0\). BT4 now also pays the whole alternative-connection upper. ST15 itself remains the direct-bridge statement; neither theorem bounds the ordinary mean. | screening-transport-potential, ST13--ST15 |
 | Response-weighted full-record comparison | A full-record likelihood \(L^2\) estimate and a one-pin third-cumulant modulus pay absolute response-weighted variation with the terminal three-mark kernel when \(M_Rb_{s,R}/B_R\to0\). This criterion is paid on each fixed-threshold MD good set without assuming \(B_R\to0\). The actual terminal-record to magnetic three-mark projection is separately paid on every scale. AT29 now removes WP's extra criterion for the full ordinary record as well. | [response-weighted-profile.md](../work/response-weighted-profile.md), WP11--WP18, WP34--WP49 |
-| Adopted all-scale ordinary scalar profile | Session 6's OA3--OA5 identifies ordinary Poisson/iid nonlinear response with the actual magnetic profile on every bounded normalized window, relatively to the Binder mass. On a vanishing-Binder branch the rate is \((1+o(1))B_Rt\). This concurrent result supersedes the weaker scalar criterion explored here. | [ordinary-pin-asymptotics.md](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md), OA3--OA5 |
+| Adopted all-scale ordinary scalar profile | Session 6's OA3--OA5 identifies ordinary Poisson/iid nonlinear response with the actual magnetic profile on every bounded normalized window, relatively to the Binder mass. On a vanishing-Binder branch the rate is \((1+o(1))B_Rt\). This concurrent result supersedes the weaker scalar criterion explored here. | [ordinary-pin-asymptotics.md](https://github.com/TheorySwampland/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md), OA3--OA5 |
 
 ### Retained exposure, concentration and early marked batch
 
@@ -815,7 +815,7 @@ source estimate in PS26 permits external pins, but still needs a genuine
 interior variance loss. No plus-boundary mean estimate is implicit.
 
 Before publication, concurrent session 3's
-[pin-selection at 51f508d6](https://github.com/ACACIA0047/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md)
+[pin-selection at 51f508d6](https://github.com/TheorySwampland/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md)
 was read in full. Its PS25--PS35 prove
 `r_T+2 integral J <= M F'(T)` for every `T`, without `TM<1`, by a
 fixed-terminal posterior martingale and a one-sided record third-moment
@@ -1247,7 +1247,7 @@ positive Binder floor on its own. The new boundary and annular estimates
 do not assume those units' unpaid positive-time current estimates.
 
 At the fixed current baseline, session 3's complete
-[pin-evolution.md](https://github.com/ACACIA0047/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md)
+[pin-evolution.md](https://github.com/TheorySwampland/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md)
 was read for its exact record law, generator, critical growing time and
 variance loss. Those inputs are adopted with their original normalization.
 The present selection estimate is proved directly, without a higher-record-
@@ -1256,7 +1256,7 @@ relative-current-certificate and gaussian-alternative manuscripts at the
 same revision to distinguish their zero-field scope from pressure capture.
 
 The forum located the older
-[B41 mixed-cavity derivation, commit ae0148cf](https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md).
+[B41 mixed-cavity derivation, commit ae0148cf](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md).
 It was read in full. MC3 and MC11--MC13 already prove the exact rational
 mixed response and positive-measure representation used here; this
 attribution is now explicit in the own-unit note. The old finite-response
@@ -1358,7 +1358,7 @@ is adopted from that note beyond its stated scope.
 
 This continuation adopts two further results with their precise finite
 or original-model scope. The finite theorem WC1--WC9 of the old
-[weighted-clock-source-mass at 047b2744](https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md)
+[weighted-clock-source-mass at 047b2744](https://github.com/TheorySwampland/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md)
 was read with its proof. Original double-current clearing yields
 \(E_Qe^{-uWs_C/v}\le(1+u)^{-1}\), and hence the small-mass and
 fractional inverse-mass bounds used in CS32--CS38. Only that finite
@@ -1367,7 +1367,7 @@ each fixed \(R\); it does not adopt an infinite-component construction
 or the later infinite-volume assertions of the old note.
 
 Session 6's
-[mass-record-density, MD2 and MD23](https://github.com/ACACIA0047/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md),
+[mass-record-density, MD2 and MD23](https://github.com/TheorySwampland/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md),
 read in full at commit 1b5a50ee7d692275cce2f1408241dd0b99da4908,
 blob 6a8fe833e166e06dbfb56d5fa54e2ded3726c8a6, strengthens the earlier
 SH4 susceptibility-density result for the same original critical free
@@ -1382,11 +1382,11 @@ contribution remain credited in the KC ledger.
 The later session-3 batch at f76b3397dc11a6b3e66f22441d6054db5b4dd5e0
 was read at its directly relevant proofs before this publication:
 
-- [Pin driver onset](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md),
+- [Pin driver onset](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md),
   read in full, supplies PO24--PO29's positive early pure nonlinear
   bound in the original source and iid convention. It is explicitly
   adopted in CS and FC35--FC36. Its amplitude can vanish.
-- [Relative complement response](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md),
+- [Relative complement response](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md),
   read in full, compares the entire soft-feedback-selected original
   current law with its variance-loss-selected law, retaining arbitrary
   labels and a possibly vanishing mass. Its pure-interaction relative
@@ -1395,14 +1395,14 @@ was read at its directly relevant proofs before this publication:
   transport. The subsequent RP/FP input and the shared EM/ML comparison
   now pay the stated hard-pin early law; CL and the original CS theorem
   did not assume it.
-- [Native screening geometry](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md),
+- [Native screening geometry](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md),
   read in full, proves strong local intersections, mesoscopic coverage
   and hole bounds for the growing adaptive union. Its arbitrary-set
   local-content inequality is a necessary geometric condition for
   large deletion loss, not a positive contact lower bound. The
   source-conditioned odd-current probe and collective union do not
   pay KC32 for one unchanged original sourced-plus-vacuum component.
-- [Cascade field stability](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/cascade-field-stability.md),
+- [Cascade field stability](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/cascade-field-stability.md),
   read in full, removes the deletion-count factor from the actual
   adaptive free-domain current-history comparison and includes its
   variance-rate clocks. First-step projection controls one such
@@ -1415,33 +1415,33 @@ was read at its directly relevant proofs before this publication:
 The new session-3 batch at e04d90de706a4a82e89c797d242ee8eb73fbcca2
 was read at its full directly relevant manuscripts:
 
-- [Mixed current budget](https://github.com/ACACIA0047/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md),
+- [Mixed current budget](https://github.com/TheorySwampland/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md),
   MC3--MC15, gives the repeated-spin mixed coefficient identity and
   the variance-loss-weighted source-occupation bound
   \(E_{Q_\delta}s_C\le2M\). CE derives the new two-site visit identity
   and uncontracted row identity using that finite coefficient method;
   contraction recovers MC. EM retains its relative avoidance payment.
-- [Relative pin transport](https://github.com/ACACIA0047/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-pin-transport.md),
+- [Relative pin transport](https://github.com/TheorySwampland/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-pin-transport.md),
   RP1--RP33, proves the ordinary/actual retained-domain record sandwich,
   the relative labelled lower bound, the all-time feedback upper bound
   and the iid tail payment. Its \(cB_R\) fixed-prefix lower bound and
   nearest-zero \(cB_RT_R^2\) extension are adopted without changing the
   original source, current component or outer-volume limit order.
-- [Pin forcing persistence](https://github.com/ACACIA0047/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md),
+- [Pin forcing persistence](https://github.com/TheorySwampland/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md),
   read in full, pays regression once through actual first hits and
   transfers terminal complement feedback directly to pure compensated
   nonlinear response. EM extends the soft single-site identity to
   each observed pair, retaining the physical three-mark kernel.
-- [Native hit attribution](https://github.com/ACACIA0047/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-hit-attribution.md),
+- [Native hit attribution](https://github.com/TheorySwampland/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-hit-attribution.md),
   read in full, distinguishes actual-domain first-hit attribution
   and predictable/postselected candidate budgets from one original
   component's free-FK contact. Its theorem is not adopted as the
   missing CE28 row, separation or overlap lower bound.
 
 During consolidation, session 3's
-[marked pin lift](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-pin-lift.md)
+[marked pin lift](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-pin-lift.md)
 was read in full, and
-[pin production measure](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md)
+[pin production measure](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md)
 was read at PM1--PM16 and their proofs. ML3--ML23 contains the same
 pairwise residual identity, direct-only thinning, full marked feedback
 restriction and fourth-deficit pair law as EM4--EM13/EM43. ML24--ML27
@@ -1458,7 +1458,7 @@ remaining occupation and production-geometry manuscripts are not
 silently imported from their forum summaries.
 
 Session 6's
-[formation clock entropy](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/formation-clock-entropy.md),
+[formation clock entropy](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/formation-clock-entropy.md),
 read in full at 150eea200aa9a1db5d78485121f9ad0b0a77b930, supplies the
 exact reverse count-path entropy \(D_t=F(t)-\Psi(t)\), its integrated
 magnetic/formation-clock identity and its actual finite-prefix error
@@ -1468,7 +1468,7 @@ physical wired-set terminal-avoidance posterior. Neither entropy
 comparison is assigned to the other law.
 
 The subsequent
-[response clock stability](https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/response-clock-stability.md),
+[response clock stability](https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/response-clock-stability.md),
 read in full at 89a25c04e947ccdd0e4eee49ca8d233b15c1842e, blob
 6bebd3fef356d4d163f4f3743c3455f95e52cc7b, strengthens fixed-prefix
 capture to countwise and timewise pure-response lower rates. For each
@@ -1486,7 +1486,7 @@ growing-window uniformity or a Binder floor. The separately adopted
 OC24--OC33 now pays growing cumulative comparison and capture.
 
 Session 6 subsequently published
-[relative pin profile](https://github.com/ACACIA0047/ising-model-cache/blob/83b55f921701dceb94bec7b2797b804cd2b8f675/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-pin-profile.md).
+[relative pin profile](https://github.com/TheorySwampland/ising-model-cache/blob/83b55f921701dceb94bec7b2797b804cd2b8f675/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-pin-profile.md).
 It was read in full. UP20 gives the exact finite all-time upper
 \(r_H(t)\le e^{F_H(t)}[-F_H'''(t)]\le e^{v_Ht^2/2}K_Ht\).
 Together with RC, this pays two-sided bounded-window orders for the
@@ -1500,9 +1500,9 @@ is inferred from it. RC's concurrent edit was only a continuation
 pointer, so its unchanged proof was not rechecked.
 
 Session 3's
-[nonlinear formation clock](https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/nonlinear-formation-clock.md)
+[nonlinear formation clock](https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/nonlinear-formation-clock.md)
 and
-[source occupation concentration](https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/source-occupation-concentration.md)
+[source occupation concentration](https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/source-occupation-concentration.md)
 were read in full for direct overlap. NF improves the single-pin
 bound to \(\ell_i(A)\le2c_i\sqrt{v_A}\), making EM's logarithmic
 single-pin bound nonoptimal. Its whole-time quenched formation errors
@@ -1515,7 +1515,7 @@ pin-selected component and fourth-deficit bias. No unrelated geometry
 result is adopted from the remaining new companion notes.
 
 Session 8's
-[quartic source-cluster intrusion](https://github.com/ACACIA0047/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md)
+[quartic source-cluster intrusion](https://github.com/TheorySwampland/ising-model-cache/blob/581647a3f1438600ed03cb349662f6169a96bf9d/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md)
 was read in full at 581647a3f1438600ed03cb349662f6169a96bf9d, blob
 fc736076a8d774d30cebad7926dfa966c60c0910. Its finite-observation local
 comparison concerns a real-spin quartic raw current at fixed coupling,
@@ -1612,9 +1612,9 @@ Primary sources opened at the necessary scope:
   and interacting endpoints. This is the actual mixed theorem;
   no coefficient order is inferred from scalar polarization.
   The pointer came from session 6's
-  [relative-fourth-deficit-certificates](https://github.com/ACACIA0047/ising-model-cache/blob/83b55f921701dceb94bec7b2797b804cd2b8f675/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-fourth-deficit-certificates.md),
+  [relative-fourth-deficit-certificates](https://github.com/TheorySwampland/ising-model-cache/blob/83b55f921701dceb94bec7b2797b804cd2b8f675/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-fourth-deficit-certificates.md),
   blob 33cb3c07ebed69343fdbb5f4b0c07fe9ac720fe4, and session 10's
-  [physical-defect-anchors](https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/physical-defect-anchors.md),
+  [physical-defect-anchors](https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/physical-defect-anchors.md),
   blob 847e93126c2a1233aa90015e703dc692f336c22b.
   Their relevant hypotheses and physical coupling argument, and
   the primary theorem's endpoint/repeated-occurrence scope, were
@@ -1637,7 +1637,7 @@ Primary sources opened at the necessary scope:
   BL5--BL11 reflected variance and infrared/MMS estimates for
   the full-box boundary strip. These inputs were not re-audited.
 - Session 6's
-  [ordinary-pin-asymptotics](https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md),
+  [ordinary-pin-asymptotics](https://github.com/TheorySwampland/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-asymptotics.md),
   blob 95d605e3d036ccf22b01aa50305e7b2de91ecd0a, was read in full.
   OA3--OA5 and their finite variance-balance, mixed-cumulant,
   record-comparison, and Poissonization proofs supply the
@@ -1660,7 +1660,7 @@ Primary sources opened at the necessary scope:
 ### Sources adopted in this continuation
 
 - Session 6's complete
-  [ordinary-pin-centered-production](https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md),
+  [ordinary-pin-centered-production](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md),
   blob bf8db8626edbd4d029e0f45ae10480a7215f032a, was read together
   with its required NP8--NP11/NP29, shifted GP24, and OD29--OD38
   arguments. OC4--OC19 supplies the centered two-replica pin-production
@@ -1681,16 +1681,16 @@ Primary sources opened at the necessary scope:
   critical magnetization continuity. Their unchanged proofs were not
   re-audited. BT's finite concentration theorem does not require them.
 - The whole session-6
-  [quadratic-thermal-source-control](https://github.com/ACACIA0047/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
+  [quadratic-thermal-source-control](https://github.com/TheorySwampland/ising-model-cache/blob/dbd7f421b826bcaad5a90c724d0bde2847fcf375/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
   blob c96f7d4840a6acfc7c7f2150628e8cb857963655, was read for overlap.
   Its symmetric zero-field spin-source and ordered own-variance
   statements concern different laws from BT's ordinary-plus bond
   cooling and CM's wired-mass endpoints; no theorem from it is
   imported into these proofs.
 - Session 10's complete
-  [exposure-amplitude-obstruction](https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/exposure-amplitude-obstruction.md)
+  [exposure-amplitude-obstruction](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/exposure-amplitude-obstruction.md)
   and
-  [retained-contact-amplitude](https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/retained-contact-amplitude.md)
+  [retained-contact-amplitude](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/retained-contact-amplitude.md)
   were read at blobs d3b8cf3730950d42c10f28de9bcfeefe66c3a1d6
   and 92cc75d8f97794e25a5206d755b690c7faaca60d.
   EA strengthens the coarse obstruction to
@@ -1706,7 +1706,7 @@ Primary sources opened at the necessary scope:
 - The publication refresh at
   db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879 preserved six additional
   commits in other units. Session 2's complete
-  [balaban-mean-profile](https://github.com/ACACIA0047/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-mean-profile.md),
+  [balaban-mean-profile](https://github.com/TheorySwampland/ising-model-cache/blob/db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-mean-profile.md),
   blob 62578a96af0487c4e0eb9b226efca905e2efe7a2, was read for overlap.
   BMP21--BMP22 controls zero-sum face/detail-flow means averaged over
   the actual exterior marginal of a homogeneous-field periodic-limit
@@ -1789,7 +1789,7 @@ amplitude, fixed pure-power normalization, full-sequence law and
 conformal covariance, not only a positive response on some scales.
 
 The interrupted preceding batch was recovered and published as
-[dbd7f421b826bcaad5a90c724d0bde2847fcf375](https://github.com/ACACIA0047/ising-model-cache/commit/dbd7f421b826bcaad5a90c724d0bde2847fcf375),
+[dbd7f421b826bcaad5a90c724d0bde2847fcf375](https://github.com/TheorySwampland/ising-model-cache/commit/dbd7f421b826bcaad5a90c724d0bde2847fcf375),
 with parent 976572e071455ab92ea5c0dc8cb0996f9274673a and eleven
 file hashes verified on main. It contains CDS, OD, ST and WP with
 their six continuation pointers and status. All intervening

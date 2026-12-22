@@ -65,7 +65,7 @@ $$
       w_R\big(({\cal P}_s g_i)_{i\notin\bigcup\mathcal M}\big)\right\|
                       \longrightarrow0 . \tag{4}
 $$
-右侧保留的源均在 $\Pi_{s,R}$，未留源时向量是真空。为证 (4)，先截平面源于大紧集。范数平方展开为有限组实际 Euclidean 磁化乘积的反射矩。经典 GFF 极限及同层尖锐磁化的矩传递将每项送到 Newton 场。平面源尾为 $O((1+|z|)^{-3})$，真实平面二点有一致的 Coulomb 上盖，故尾部磁化的二阶矩先取上极限再去截断为零。GHS 给非负尾源的全部固定阶矩相应趋零，允许恢复全部平面。[尖锐切片的矩传递](sharp-time-trace.md) · [经典规范的原磁化极限](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+右侧保留的源均在 $\Pi_{s,R}$，未留源时向量是真空。为证 (4)，先截平面源于大紧集。范数平方展开为有限组实际 Euclidean 磁化乘积的反射矩。经典 GFF 极限及同层尖锐磁化的矩传递将每项送到 Newton 场。平面源尾为 $O((1+|z|)^{-3})$，真实平面二点有一致的 Coulomb 上盖，故尾部磁化的二阶矩先取上极限再去截断为零。GHS 给非负尾源的全部固定阶矩相应趋零，允许恢复全部平面。[尖锐切片的矩传递](sharp-time-trace.md) · [经典规范的原磁化极限](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 在极限高斯场中，$\Phi(g_i)=\Phi({\cal P}_sg_i\,\delta_s)+Y_i$。剩余 $Y_i$ 与整个 $\{x_3\le s\}$ 的高斯场独立，因为交叉协方差由 Poisson 公式精确消去；$E Y_iY_j=D_s(g_i,g_j)$。对 $\prod_i\Phi(g_i)$ 给定该半空间后的期望，Wick 定理即给 (4) 的部分配对多项式。差的反射支撑严格在 $\{x_3<s\}$，故差有零 OS 范数。这证明原格的 (4)，用到的连续条件期望只用来计算有限个原格磁矩的极限。
 

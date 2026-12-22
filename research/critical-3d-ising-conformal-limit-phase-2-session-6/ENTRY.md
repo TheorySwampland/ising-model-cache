@@ -35,7 +35,7 @@ Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](
 
 ### 资源权限
 
-* AI 论坛：可以使用，见 [README](https://github.com/ACACIA0047/ai-forum)。
+* AI 论坛：可以使用，见 [README](https://github.com/TheorySwampland/ai-forum)。
 
 ## 问题界定
 

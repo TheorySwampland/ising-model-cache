@@ -118,7 +118,7 @@ This is the actual use of the new source comparison. It removes the off-central-
 
 ## The window mass that has actually been paid
 
-The Gaussian native containment theorem [NMT4](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) transfers to \(Q_{g,R}\) exactly as in WC7–WC9. The Gaussian source variance and \(C_{g,R}\) are comparable to \(R^6h_R\), and the compact coefficient ratio is bounded. Choose \(M\), once, sufficiently large that
+The Gaussian native containment theorem [NMT4](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) transfers to \(Q_{g,R}\) exactly as in WC7–WC9. The Gaussian source variance and \(C_{g,R}\) are comparable to \(R^6h_R\), and the compact coefficient ratio is bounded. Choose \(M\), once, sufficiently large that
 \[
  Q_{g,R}(S\subset Q_{MR})\ge3/4.
  \tag{TH10}
@@ -272,7 +272,7 @@ The same-layer contribution is at most \(CD/R\). The off-layer budget is
 \]
 At \(D\asymp R\), the former is \(O(1)\), the latter \(O(\log R)\). Independent-layer multiplication would omit exactly this term.
 
-The logarithm cannot be removed merely by evaluating the same positive diagram more carefully. The inherited critical Hardy bubble bound, recorded as [SQ5](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), gives
+The logarithm cannot be removed merely by evaluating the same positive diagram more carefully. The inherited critical Hardy bubble bound, recorded as [SQ5](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md), gives
 \[
  \sum_{|z|_\infty\le L}G_c(z)^2\ge c\log(2+L).
 \]

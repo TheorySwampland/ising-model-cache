@@ -65,5 +65,5 @@ $$
 $$
 取球内小球中间距至少五的 $\asymp R^3$ 个中心，条件于所有其它自旋。各中心条件独立，两种自旋概率一致有正下界。每个 $J_z$ 至多依赖一个自由中心，故 $Y_R$ 是这些中心的仿射函数。对一个中心 $y$，其线性系数除去公共 $R$ 后是两格邻域上的多项式。该系数的一项 Walsh 单项式为 $\eta_{y+e_1}\eta_{y+e_2}\eta_{y-e_2}\eta_{y+e_3}\eta_{y-e_3}$。在求中心系数以前，六点形状有唯一的星形中心 $y$，只缺负一轴臂，因此仅 $J_{y,1}$ 贡献这一项。按[条件得分的六次展开][contact]，其系数绝对值为 $|V_{H,R}^1(y)|\sinh^4(2\beta_c)/4$。式 (3) 在内球趋于 $e_1$，故系数有统一正下界。有限能量给两格邻域的每种固定赋值统一正概率；有限立方上的 Walsh 正交性给这个线性系数平方的期望统一正下界。对所有自由中心加条件方差，即得 (4) 下界，因为 $B_R$ 在该条件下已确定。上界用 $\mathbb E[J_{y,i}J_{z,j}]=0$ 当 $|y-z|_1>1$（对中心 $y$ 条件积分），并用 $(I-\mu^2G_\mu)$ 的 $\ell^2$ 算子范数至多一。普通概率范数的这一结论没有给其它候选的 OS 范数下界。
 
-[contact]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
-[sep]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md
+[contact]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
+[sep]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md

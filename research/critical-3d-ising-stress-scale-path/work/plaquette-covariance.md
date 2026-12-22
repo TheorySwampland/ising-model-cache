@@ -68,8 +68,8 @@ $$
 
 这种尺度不相容在真正有限强度正耦合上也有量化形式。对非负 $h$ 与面对角 $Q$，比较原格上分别只增添 $\lambda_R h$ 的两种对角铁磁键。在两端间作凸插值，始终都为铁磁；端点相对于中点的参数为 $s=\pm\lambda_R/2$，其共轭量是 $\sum hQ$。若 $0\le\lambda_R\le\Lambda<\infty$，前述稀疏点比较在整段上一致，因为所有新局部耦合受 $\Lambda\|h\|_\infty$ 控制且没有新键连接被留的两个稀疏点。故 $\Psi''(s)=\operatorname{Var}_s(\sum hQ)\ge c_\Lambda R^3$，$\Psi$ 为相对原无限态的有限补丁对数配分函数。两端律的 Hellinger 亲和度恰为 $\exp\{\Psi(0)-[\Psi(\lambda_R/2)+\Psi(-\lambda_R/2)]/2\}\le\exp(-c_\Lambda R^3\lambda_R^2)$。当 $R^{3/2}\lambda_R\to\infty$，两端的全微观总变差趋一。这约束要求概率律本身接近的回传；它不阻止分别归一化后的有限磁响应接近。原两球 Ward 等号、剪切的非零分离幅度及高于两次应力的重合控制仍开放。
 
-[fold]: https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
-[point]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md
+[fold]: https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[point]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md
 
 ## 分离半空间中的磁窗连续性
 
@@ -88,4 +88,4 @@ $$
 
 对于归一化本身，可把[缩小两窗的尺度检验][zoom]直接用于这里的固定微观 $Q,D$。在[双向回归的实际磁切线](recurrent-tangent.md)上取 UV 回归比 $r_j$，$M(r_j)\sim r_j^p$，$p\ge3/2$。选有非零传播的这类切线和只移动一窗的固定无散度检验，其在归一化回归切线上的接触绝对值仍有下界。以原归一 $E_R$ 评价同时缩小的位移和两窗，换到 $rR$ 时，两个磁源的因子为 $r^3M(r)$，应变导数给 $1/r$，而几何系数另有 $(R/\chi_R)/[(rR)/\chi_{rR}]\to M(r)/r$。原角差界使 $rR$ 单位的读数有与 $r$ 无关的上界。真实 Ward 只有前两项因子。因而几何归一带来的额外比例沿回归比为 $O(r_j^{p-1})\to0$。若要让该原张量仅乘统一系数就通过全部这类固定检验，相对于 $R/\chi_R$ 的系数必趋于无穷（任一有界子列同样矛盾）。取极限时先固定 $r_j$ 再去原格距；不要求各格点同时等比自相似。这说明 (5) 控制的单位尚弱于实现全部平移接触所需的单位。
 
-[zoom]: https://github.com/ACACIA0047/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md
+[zoom]: https://github.com/TheorySwampland/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md

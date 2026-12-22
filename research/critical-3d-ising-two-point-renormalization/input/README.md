@@ -23,6 +23,6 @@ Owner 选择只攻原模型二点函数，并指定下列两篇方法文档；�
 
 ## 分工与记录
 
-[全场唯一性 Scale Path 入口](../../critical-3d-ising-uniqueness-scale-path/ENTRY.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-scale-path/ENTRY.md)） 继续研究完整场律。本单元优先推进原二点的固定振幅纯幂，以严格下指数界作为阶段目标，接用相邻单元的原谱与比较结果；高阶对象只按二点证明需要使用。
+[全场唯一性 Scale Path 入口](../../critical-3d-ising-uniqueness-scale-path/ENTRY.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-uniqueness-scale-path/ENTRY.md)） 继续研究完整场律。本单元优先推进原二点的固定振幅纯幂，以严格下指数界作为阶段目标，接用相邻单元的原谱与比较结果；高阶对象只按二点证明需要使用。
 
 本单元的新推导、状态与失败分析写入自身目录，输入所列其他单元只读。初始化只提供任务和输入，不登记新研究结论。总体路线与启动提示词见 [sidecar/research-route.md](../../../sidecar/research-route.md)。

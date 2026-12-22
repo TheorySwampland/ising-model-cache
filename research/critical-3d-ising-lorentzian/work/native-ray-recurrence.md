@@ -21,7 +21,7 @@ $$
                                                                   \tag{3}
 $$
 
-这里 (1) 包含两侧常数倍的 Coulomb 分支 $G(x)\asymp (1+|x|)^{-1}$。单凭 $p_*=1$ 并不能推出 (1)。正 Coulomb 振幅下 $(\beta_c-\beta)\chi(\beta)\to\infty$ 已由齐次降温窗口证明。此处的 (3) 扩至整个 (1) 分支，直接给逐温导数，并在两侧 Coulomb 界下提供双对数速率。原真实端点结论还允许近根按远距的次幂分开。[此前的齐次热窗口](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md)
+这里 (1) 包含两侧常数倍的 Coulomb 分支 $G(x)\asymp (1+|x|)^{-1}$。单凭 $p_*=1$ 并不能推出 (1)。正 Coulomb 振幅下 $(\beta_c-\beta)\chi(\beta)\to\infty$ 已由齐次降温窗口证明。此处的 (3) 扩至整个 (1) 分支，直接给逐温导数，并在两侧 Coulomb 界下提供双对数速率。原真实端点结论还允许近根按远距的次幂分开。[此前的齐次热窗口](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md)
 
 ## 径向采样与几乎必中的有限远端试验
 
@@ -135,4 +135,4 @@ $$
                             \longrightarrow0\quad\text{于 }L^2 . \tag{7}
 $$
 
-将两个平方分别展开成两个端点。中心距离大于 $\epsilon N$ 时，近根距至多 $Cl$，两个交叉配对的远距至少 $c\epsilon N$。由 (5) 及正的协方差换源式，其实际协方差相对两项 Wick 预算一致趋零。中心距不超过 $\epsilon N$ 时只用普通 Lebowitz 界；两项交叉积由平方和上盖，对中心差及格点位移求和时 $\sum_{|z|\le\epsilon N}(1+|z+s|)^{-2}\le C(1+\epsilon N)$ 一致于位移 $s$。乘回 $N^{-4}$ 及 $O(N^3)$ 个首中心，得到 $C\epsilon+o(1)$。同一个平方内的两枚端点重合时，该项为常数，协方差为零。最后去掉 $\epsilon$ 得 (7)。同样对固定 $0<\alpha<1$ 的 $l=N^\alpha$，方差的上极限至多 $C_f[1+\log(1/\alpha)]^{-1/2}$。若正 Coulomb 振幅的磁化子列同时为高斯，则先固定宏观平滑宽、再去平滑会得到非零的 GFF Wick 平方。(7) 说明所有 $N^{o(1)}$ 宽度的格上原平方都不能实现这个替换。这区分了次幂融合与原单场的固定测试极限，本批仍未解决磁化场非高斯问题。[已有的固定宽度结果及慢对角选取](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md)
+将两个平方分别展开成两个端点。中心距离大于 $\epsilon N$ 时，近根距至多 $Cl$，两个交叉配对的远距至少 $c\epsilon N$。由 (5) 及正的协方差换源式，其实际协方差相对两项 Wick 预算一致趋零。中心距不超过 $\epsilon N$ 时只用普通 Lebowitz 界；两项交叉积由平方和上盖，对中心差及格点位移求和时 $\sum_{|z|\le\epsilon N}(1+|z+s|)^{-2}\le C(1+\epsilon N)$ 一致于位移 $s$。乘回 $N^{-4}$ 及 $O(N^3)$ 个首中心，得到 $C\epsilon+o(1)$。同一个平方内的两枚端点重合时，该项为常数，协方差为零。最后去掉 $\epsilon$ 得 (7)。同样对固定 $0<\alpha<1$ 的 $l=N^\alpha$，方差的上极限至多 $C_f[1+\log(1/\alpha)]^{-1/2}$。若正 Coulomb 振幅的磁化子列同时为高斯，则先固定宏观平滑宽、再去平滑会得到非零的 GFF Wick 平方。(7) 说明所有 $N^{o(1)}$ 宽度的格上原平方都不能实现这个替换。这区分了次幂融合与原单场的固定测试极限，本批仍未解决磁化场非高斯问题。[已有的固定宽度结果及慢对角选取](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md)

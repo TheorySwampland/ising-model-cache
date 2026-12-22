@@ -41,7 +41,7 @@ $$
 $$
 若 $f$ 在外部，两侧指标随之互换。按全期望公式，(3) 精确等于 $\mathbb E[H_a(b)X_a(f^J-f)]$。$H_a$ 的线性扣除使后者逐项为原四阶累积量的差。球外磁化由同一个球层的自旋作边值；有跨过该层的长键时，上述两个独立边值问题的表示就失去依据。参见[短程性的跨尺度传递](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/short-range-transport.zh.md)。
 
-固定 $S,b,f$，式 (3) 沿磁子列趋于 $\int f(y)D_S(b,y)\,dy$。确实，[原格分离磁矩的局部一致收敛，第 (2) 式](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)从同一子列的磁窗联合矩收敛推出，对任意舍入的互离点均适用。因此 (3) 展开后各项的 Riemann 和收敛；再用 $w=Jy$ 换元及固定球面点的二点权即得结论。对 (1) 的曲率系数，先取磁子列极限，再把第四窗缩到一个分离可微构型，最后令 $t\to\infty$。这个顺序只用固定球上的格点收敛。
+固定 $S,b,f$，式 (3) 沿磁子列趋于 $\int f(y)D_S(b,y)\,dy$。确实，[原格分离磁矩的局部一致收敛，第 (2) 式](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)从同一子列的磁窗联合矩收敛推出，对任意舍入的互离点均适用。因此 (3) 展开后各项的 Riemann 和收敛；再用 $w=Jy$ 换元及固定球面点的二点权即得结论。对 (1) 的曲率系数，先取磁子列极限，再把第四窗缩到一个分离可微构型，最后令 $t\to\infty$。这个顺序只用固定球上的格点收敛。
 
 ## 在同一张固定球层上检出缺陷
 

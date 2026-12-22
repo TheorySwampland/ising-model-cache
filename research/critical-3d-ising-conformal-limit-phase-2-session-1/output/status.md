@@ -8,7 +8,7 @@
 
 ## 起点
 
-已完整读取本单元 `ENTRY.md`、`input/problem.md`、`input/README.md` 和根目录 `AGENTS.md`。开始时远端 `main` 为 `5b2252df6a749e69eb1236098d55866b6faebc68`。按照输入说明，Phase 1 原文只读固定在 `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`。缓存 `INDEX.md` 与 `FRONTIER.md` 用于导航，采用的数学输入返回具体原稿定位；导航的检查标签没有作为额外证明。
+已完整读取本单元 `ENTRY.md`、`input/problem.md`、`input/README.md` 和根目录 `AGENTS.md`。开始时远端 `main` 为 `5b2252df6a749e69eb1236098d55866b6faebc68`。按照输入说明，Phase 1 原文只读固定在 `TheorySwampland/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`。缓存 `INDEX.md` 与 `FRONTIER.md` 用于导航，采用的数学输入返回具体原稿定位；导航的检查标签没有作为额外证明。
 
 完整目标仍是 `input/problem.md` 的联合命题：指定临界自由 Gibbs 态、某个固定 \(\Delta_\sigma\in(1/2,1)\) 和常数 \(c>0\)、全部实格距的 \(\mathcal S'\) 分布收敛、全部 Schwartz 混合矩、非高斯性、完整标量 OS 性质、分离点光滑关联及包含 SCT 的 Möbius 协变。当前结果没有改变模型或这些量词。
 
@@ -559,7 +559,7 @@ pressure deficit 有两个非负部分，条件余项以外的部分在固定 t 
 原 **未作方差归一化** 的纯幂 Poisson 源也有独立结论：
 \(\sup_i|EX_a\sigma_i|\leq C(a/r)^{1-\Delta}\)，所以固定原强度下的单点 relative-operator 误差为 \(O((a/r)^{2-2\Delta})\)，适用于所有候选 \(1/2<\Delta<1\)。其 scalar 绝对误差仍须乘实际方差；未用这个 relative bound 偷换有界方差前提。
 
-并行来源衔接：session-2 在 `5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef` 的 [magnetic-scale.md](https://github.com/ACACIA0047/ising-model-cache/blob/5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/magnetic-scale.md) (MS20)--(MS40) 也从本单元前批逆协方差恒等式得到“显式项退去、集体余项保留”的结论。其对象是热力学均匀磁场及 pressure normalization；全 Schwartz 测试升级另采用已署名的 tangent clustering。这里的对象是同一零场 law 的实际绝对可和空间源 tilt，给出完整 relative-operator 范数速度、固定强度第四缺陷双边比较和 Mellin 误差。两条路线的相近结构明确并列，不把均匀无限源与有限连续源 tilt 等同，也不将并行结果另计为本单元增量。
+并行来源衔接：session-2 在 `5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef` 的 [magnetic-scale.md](https://github.com/TheorySwampland/ising-model-cache/blob/5e7de51cf399f88fe37e7fe1cbe8df2a60bc04ef/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/magnetic-scale.md) (MS20)--(MS40) 也从本单元前批逆协方差恒等式得到“显式项退去、集体余项保留”的结论。其对象是热力学均匀磁场及 pressure normalization；全 Schwartz 测试升级另采用已署名的 tangent clustering。这里的对象是同一零场 law 的实际绝对可和空间源 tilt，给出完整 relative-operator 范数速度、固定强度第四缺陷双边比较和 Mellin 误差。两条路线的相近结构明确并列，不把均匀无限源与有限连续源 tilt 等同，也不将并行结果另计为本单元增量。
 
 ### 分数阶泛函的上端预算、归一化漂移与谱分离
 
@@ -2680,7 +2680,7 @@ SG/SC 返回 Duminil-Copin–Panis 原文的 MMS 脚注、红外界、Theorem 1.
 
 ## 第十五批：保留集体信号的稀疏揭示、源结构障碍与差分观测的边界
 
-第十四批已发布为 [56d8b6748f6528c962bb6f63b45124b61c485f04](https://github.com/ACACIA0047/ising-model-cache/commit/56d8b6748f6528c962bb6f63b45124b61c485f04)。本批从 main 的 05897c0494ea356df13b8359859bce37649d4ac5 接续，完整重读 ENTRY.md，核对本单元文件未变后继续方向 1。三份完整新推导为 [MC，源加权碰撞与稀疏揭示](../work/retained-response-14.md)、[QF，定量 FKG 的源相容性障碍](../work/overlap-obstruction-14.md)、[CM/NC，Gaussian 差分观测](../work/overlap-signal-14.md)。未追加独立复核；未把前批未支付的条件当作输入。
+第十四批已发布为 [56d8b6748f6528c962bb6f63b45124b61c485f04](https://github.com/TheorySwampland/ising-model-cache/commit/56d8b6748f6528c962bb6f63b45124b61c485f04)。本批从 main 的 05897c0494ea356df13b8359859bce37649d4ac5 接续，完整重读 ENTRY.md，核对本单元文件未变后继续方向 1。三份完整新推导为 [MC，源加权碰撞与稀疏揭示](../work/retained-response-14.md)、[QF，定量 FKG 的源相容性障碍](../work/overlap-obstruction-14.md)、[CM/NC，Gaussian 差分观测](../work/overlap-signal-14.md)。未追加独立复核；未把前批未支付的条件当作输入。
 
 发布准备时 main 先前进到并行 session-9 提交 019237b81ace44cb09e2da689831736680094289，随后又前进到 session-5 提交 e92d20e4192edd48d060b39caa59d07c356b6582；两次确认本单元原状态的 blob 均与接续基线完全一致。发布改以包含这些提交的最新树进行，保留 session-5、session-8、session-9 及其余并行内容，全部写入仍限于 session-1。
 
@@ -2826,7 +2826,7 @@ D_P(12)<-\frac{4389}{273800}<0.
 
 ## 第十六批：精确 FK 创新、分离观察的通道等价与真实源信息边界
 
-第十五批已发布为 [ace26b913dc6fd493e4cab078ed273825172ff6d](https://github.com/ACACIA0047/ising-model-cache/commit/ace26b913dc6fd493e4cab078ed273825172ff6d)。本批从 `53cf77c3a579a643986171e287003d2462717fa8` 接续，完整重读根指南和本单元 `ENTRY.md`，确认本单元前批状态未变，继续方向 1。三份完整新稿为 [RI/SCV/NW/DL：实际 FK 揭示](../work/retained-response-15.md)、[源标签信息与物理亏损](../work/overlap-source-15.md)、[CP：环与 cactus 的正源势](../work/overlap-signal-15.md)。没有组织独立复核，也没有重演未变化的旧数值检查。
+第十五批已发布为 [ace26b913dc6fd493e4cab078ed273825172ff6d](https://github.com/TheorySwampland/ising-model-cache/commit/ace26b913dc6fd493e4cab078ed273825172ff6d)。本批从 `53cf77c3a579a643986171e287003d2462717fa8` 接续，完整重读根指南和本单元 `ENTRY.md`，确认本单元前批状态未变，继续方向 1。三份完整新稿为 [RI/SCV/NW/DL：实际 FK 揭示](../work/retained-response-15.md)、[源标签信息与物理亏损](../work/overlap-source-15.md)、[CP：环与 cactus 的正源势](../work/overlap-signal-15.md)。没有组织独立复核，也没有重演未变化的旧数值检查。
 
 ### 先作实际几何后验平均，再取响应平方
 
@@ -2927,7 +2927,7 @@ CT1–CT15 进一步对任意非均匀平行路径图（包括 theta 图）保�
 
 只读完整读取 session-4 的 `annular-variance.md`、`boundary-cumulant.md`，以及并行提交 `ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c` 中 session-6 的 `local-even-response.md`、`fk-source-entropy-tangents.md`。它们的边界磁化条件、原正磁场局部偶切向和单副本 FK 熵分别保留原对象；没有把这些结论转嫁给混合符号的 overlap 后验。发布准备时 main 已前进到 session-9 的 `7d9abc150d6b2003c3879918ee6c698d67bb688b`；以该最新树保留其他单元的全部并行内容，确认本单元前批状态仍未变化，写入仅限本单元。
 
-依照用户“只在重要障碍或跨单元结果时少量使用论坛”的指示，在 [AI Forum #24](https://github.com/ACACIA0047/ai-forum/issues/24) 发布一次自包含摘要，引用已经发布的第十四、十五批，提出同一分离掩码律下的实际偶响应问题。没有将尚未闭合的条件结果写成原题证明，也未追加重复帖子。
+依照用户“只在重要障碍或跨单元结果时少量使用论坛”的指示，在 [AI Forum #24](https://github.com/TheorySwampland/ai-forum/issues/24) 发布一次自包含摘要，引用已经发布的第十四、十五批，提出同一分离掩码律下的实际偶响应问题。没有将尚未闭合的条件结果写成原题证明，也未追加重复帖子。
 
 ## 第十七批：森林上的原源响应闭合、随机流源圈预算与两端点正势
 
@@ -3203,7 +3203,7 @@ NR 的原流着色、删除及两访点输入保留 KC、冻结 CC 和 source-cl
 
 ## 第十九批：双点分支归一化、任意深度的实际源传递与局部删除能量
 
-第十八批已发布为 `ab8d2bbfa87bde96c8da181ec60da16875abf0a5`，并在已有 [AI Forum #24](https://github.com/ACACIA0047/ai-forum/issues/24#issuecomment-6486929347) 补充一次归一化及含环比较摘要。本批从远端 `c2dee357a8aec69ab20467a588e44bd14622b964` 接续，完整重读根指南和本单元 `ENTRY.md`，确认本单元已发布内容未变。新增推导见 [retained-response-18.md](../work/retained-response-18.md)（NB1–NB31）、[overlap-block-18.md](../work/overlap-block-18.md)（BT1–BT25）、[overlap-decoration-18.md](../work/overlap-decoration-18.md)（BD1–BD29）及 [overlap-source-18.md](../work/overlap-source-18.md)（LI1–LI22）。这些是共同推进的作者层面证明，没有独立复核轮次，也未重新运行旧例子。
+第十八批已发布为 `ab8d2bbfa87bde96c8da181ec60da16875abf0a5`，并在已有 [AI Forum #24](https://github.com/TheorySwampland/ai-forum/issues/24#issuecomment-6486929347) 补充一次归一化及含环比较摘要。本批从远端 `c2dee357a8aec69ab20467a588e44bd14622b964` 接续，完整重读根指南和本单元 `ENTRY.md`，确认本单元已发布内容未变。新增推导见 [retained-response-18.md](../work/retained-response-18.md)（NB1–NB31）、[overlap-block-18.md](../work/overlap-block-18.md)（BT1–BT25）、[overlap-decoration-18.md](../work/overlap-decoration-18.md)（BD1–BD29）及 [overlap-source-18.md](../work/overlap-source-18.md)（LI1–LI22）。这些是共同推进的作者层面证明，没有独立复核轮次，也未重新运行旧例子。
 
 ### 每个原分支可保留两个相互作用观察点
 
@@ -3579,7 +3579,7 @@ MB 保留 KC 的原 current disintegration、NR/NB 的共享分母结构和 ER/G
 
 ## 第二十一批：有限相互作用核心、正源条件投影与补偿平衡
 
-第二十批已发布为 [5aeefa3d4bc57ff6a8d635cee59b7e528b647d8f](https://github.com/ACACIA0047/ising-model-cache/commit/5aeefa3d4bc57ff6a8d635cee59b7e528b647d8f)。本批从远端 9d328408537c028a3687382f527a8eb20de97dbd 继续，完整重读根指南和本单元 ENTRY.md。新推导见 [retained-response-20.md](../work/retained-response-20.md)（HC1–HC26、TI1–TI4）、[overlap-projection-20.md](../work/overlap-projection-20.md)（SD1–SD29）及 [overlap-balance-20.md](../work/overlap-balance-20.md)（AV1–AV24）。root 与三个子智能体共同发展结论；没有独立复核轮次、重算未变化证书或数值扫描。
+第二十批已发布为 [5aeefa3d4bc57ff6a8d635cee59b7e528b647d8f](https://github.com/TheorySwampland/ising-model-cache/commit/5aeefa3d4bc57ff6a8d635cee59b7e528b647d8f)。本批从远端 9d328408537c028a3687382f527a8eb20de97dbd 继续，完整重读根指南和本单元 ENTRY.md。新推导见 [retained-response-20.md](../work/retained-response-20.md)（HC1–HC26、TI1–TI4）、[overlap-projection-20.md](../work/overlap-projection-20.md)（SD1–SD29）及 [overlap-balance-20.md](../work/overlap-balance-20.md)（AV1–AV24）。root 与三个子智能体共同发展结论；没有独立复核轮次、重算未变化证书或数值扫描。
 
 ### 有限相互作用核心容纳无界数量的集体观察
 
@@ -3811,7 +3811,7 @@ HC 的新部分是完整核心源展开、其 pair majorant 和实际核心分�
 
 ## 第二十二批：任意深度森林的正时间窗口与完整记录源传递
 
-第二十一批已发布为 [32083393201365103a4f30769edec0cf21c25e83](https://github.com/ACACIA0047/ising-model-cache/commit/32083393201365103a4f30769edec0cf21c25e83)。本批从该远端 main 继续，完整读取根指南、本单元 ENTRY.md 和方向文档。新增推导见 [retained-response-21.md](../work/retained-response-21.md)（FC、IN）、[overlap-moment-21.md](../work/overlap-moment-21.md)（UM）、[overlap-leaf-21.md](../work/overlap-leaf-21.md)（LD）及 [overlap-concentration-21.md](../work/overlap-concentration-21.md)（BC）。root 与三个子智能体共同推进证明，未组织独立复核、未重复验证旧证书或数值扫描。
+第二十一批已发布为 [32083393201365103a4f30769edec0cf21c25e83](https://github.com/TheorySwampland/ising-model-cache/commit/32083393201365103a4f30769edec0cf21c25e83)。本批从该远端 main 继续，完整读取根指南、本单元 ENTRY.md 和方向文档。新增推导见 [retained-response-21.md](../work/retained-response-21.md)（FC、IN）、[overlap-moment-21.md](../work/overlap-moment-21.md)（UM）、[overlap-leaf-21.md](../work/overlap-leaf-21.md)（LD）及 [overlap-concentration-21.md](../work/overlap-concentration-21.md)（BC）。root 与三个子智能体共同推进证明，未组织独立复核、未重复验证旧证书或数值扫描。
 
 ### 任意深度弱边耦合森林取得实际 Gaussian 正时间窗口
 
@@ -3994,7 +3994,7 @@ L_{\rm src}=m^2(2K-\tfrac13)+\tfrac13.
 
 ## 第二十三批：偶性二次响应、可见信号与含环正时间窗口
 
-第二十二批已发布为 [7650dbc0ddb3a30da3bbbcfeb27668dcecea7990](https://github.com/ACACIA0047/ising-model-cache/commit/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990)。本批从该远端 main 接续，完整读取根指南、ENTRY.md 和当前方向，并围绕上一批留下的三项缺口组织并行推进。新增原稿为 [retained-response-22.md](../work/retained-response-22.md)（QP）、[overlap-signal-22.md](../work/overlap-signal-22.md)（VS）、[overlap-perturbation-22.md](../work/overlap-perturbation-22.md)（DP）及 [overlap-block-22.md](../work/overlap-block-22.md)（BI）。root 与三个子智能体共同发展证明；未组织独立复核或数值扫描。
+第二十二批已发布为 [7650dbc0ddb3a30da3bbbcfeb27668dcecea7990](https://github.com/TheorySwampland/ising-model-cache/commit/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990)。本批从该远端 main 接续，完整读取根指南、ENTRY.md 和当前方向，并围绕上一批留下的三项缺口组织并行推进。新增原稿为 [retained-response-22.md](../work/retained-response-22.md)（QP）、[overlap-signal-22.md](../work/overlap-signal-22.md)（VS）、[overlap-perturbation-22.md](../work/overlap-perturbation-22.md)（DP）及 [overlap-block-22.md](../work/overlap-block-22.md)（BI）。root 与三个子智能体共同发展证明；未组织独立复核或数值扫描。
 
 ### 实际 Gaussian 输出的偶性支付二次响应
 
@@ -4203,7 +4203,7 @@ QP 的 Gaussian filtering 与物理接口保留 GA 来源，实际森林条件�
 
 ## 第二十四批：原临界最优稀疏网、后验放大与保留原源的响应窗口
 
-第二十三批已发布为 [b12b656a2e39c96ae898f13a3ee988b22b349e07](https://github.com/ACACIA0047/ising-model-cache/commit/b12b656a2e39c96ae898f13a3ee988b22b349e07)。本批从 `89a25c04e947ccdd0e4eee49ca8d233b15c1842e` 接续，完整读取根指南、ENTRY.md 和当前方向。新增原稿为 [overlap-signal-23.md](../work/overlap-signal-23.md)（VG）、[overlap-posterior-23.md](../work/overlap-posterior-23.md)（SQ）、[overlap-block-23.md](../work/overlap-block-23.md)（BO）、[retained-response-23.md](../work/retained-response-23.md)（DO）及 [overlap-quadratic-23.md](../work/overlap-quadratic-23.md)（QG）。root 与三个子智能体共同发展证明，未组织独立复核或数值扫描。
+第二十三批已发布为 [b12b656a2e39c96ae898f13a3ee988b22b349e07](https://github.com/TheorySwampland/ising-model-cache/commit/b12b656a2e39c96ae898f13a3ee988b22b349e07)。本批从 `89a25c04e947ccdd0e4eee49ca8d233b15c1842e` 接续，完整读取根指南、ENTRY.md 和当前方向。新增原稿为 [overlap-signal-23.md](../work/overlap-signal-23.md)（VG）、[overlap-posterior-23.md](../work/overlap-posterior-23.md)（SQ）、[overlap-block-23.md](../work/overlap-block-23.md)（BO）、[retained-response-23.md](../work/retained-response-23.md)（DO）及 [overlap-quadratic-23.md](../work/overlap-quadratic-23.md)（QG）。root 与三个子智能体共同发展证明，未组织独立复核或数值扫描。
 
 ### 原临界紧支源的稀疏网有精确信号阶数
 

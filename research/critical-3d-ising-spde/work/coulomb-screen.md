@@ -11,7 +11,7 @@
  \qquad R u^2\ge cR^{-\epsilon_j},\qquad u^2\le C/R.                 \tag{1}
 \]
 
-中间一项取 \(z=0\)，末项用红外上界。格点高阶函数的离对角定理进一步给 \(G(x-y)/u^2\to C((x-y)/R)\) 的局部一致逼近，\( -\kappa_4(\sigma_a,\sigma_b,\sigma_c,\sigma_d)/u^4\to0\) 在两两分离的紧构型集上一致。归一化常数由单位立方体的易感率固定。[端点选尺度与内区上界 (3)–(6)](../../critical-3d-ising-lorentzian/work/coulomb-scale-selection.md) · [格点高阶函数的离对角定理](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+中间一项取 \(z=0\)，末项用红外上界。格点高阶函数的离对角定理进一步给 \(G(x-y)/u^2\to C((x-y)/R)\) 的局部一致逼近，\( -\kappa_4(\sigma_a,\sigma_b,\sigma_c,\sigma_d)/u^4\to0\) 在两两分离的紧构型集上一致。归一化常数由单位立方体的易感率固定。[端点选尺度与内区上界 (3)–(6)](../../critical-3d-ising-lorentzian/work/coulomb-scale-selection.md) · [格点高阶函数的离对角定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 固定四个小窗口，使 \(a,b\) 的物理中心距离为很小的固定正数，\(c,d\) 离 \(b\) 远得多，且四窗两两分离。选 \(b\) 中心、半径为 \(R\) 的固定小比例的立方壳，使 \(a\) 在内、\(c,d\) 在外，各有固定比例的余量。定义
 
@@ -31,7 +31,7 @@
 
 第二式用精确切换因子 \(2G(a,c)G(b,d)\)，末式用 \(q(l)\le C/(1+l)\)。因此对每个 \(\delta>0\)，所有充分大的入选 \(R\) 都有 \(e_R\ge R^{-\delta}\)。离对角四点收敛同时迫使 \(e_R\to0\)。在原题固定非零正探针 \(\varphi\) 的一处正值开球内安排这四个窗口，正核求和、再除以 \(\operatorname{Var}(X_R(\varphi))^2\) 得 \(D_R\ge c_\varphi e_R\)。同一列上 \(D_R\to0\)。单原生路径的容量及更早的 \(p_*=1\) 次幂下界均已有推导，此处在上述同一批长 Coulomb 窗口保留了它们，并可将四个位置限制在薄面上。[单壳容量式 (3) 及径向路径](../../critical-3d-ising-non-gaussian-tangent/work/ope-current.md#conditional-capacity-over-separated-shells) · [先前的稀子列次幂读数](../../critical-3d-ising-lorentzian/work/all-radius-pulse.md)
 
-另有一个更强的条件分支。若实际 SQ 半径上 \(\limsup R h_R>0\)，其中 \(h_R=q(n_R)\)、\(n_R\asymp16R\)，MMS 在固定小球内给 \(G(x-y)\ge h_R\)。正测试的经典归一化方差沿子列有正下界。按库中经典全场定理，其唯一振幅 \(A_c>0\)，故 \(G(z)\sim A_c/|z|\) 于全部大位移，\(\chi_R/R^2\to A_c I_Q\)。上面的归一化 GFF 收敛与内区上界遂覆盖全部大 \(R\)，且 \(e_R\asymp1/\log R\)。单有 \(p_*=1\) 时，以上只在所选 Coulomb 窗口使用。[SQ 记录的二点输入](../../critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md) · [经典归一化全场定理](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+另有一个更强的条件分支。若实际 SQ 半径上 \(\limsup R h_R>0\)，其中 \(h_R=q(n_R)\)、\(n_R\asymp16R\)，MMS 在固定小球内给 \(G(x-y)\ge h_R\)。正测试的经典归一化方差沿子列有正下界。按库中经典全场定理，其唯一振幅 \(A_c>0\)，故 \(G(z)\sim A_c/|z|\) 于全部大位移，\(\chi_R/R^2\to A_c I_Q\)。上面的归一化 GFF 收敛与内区上界遂覆盖全部大 \(R\)，且 \(e_R\asymp1/\log R\)。单有 \(p_*=1\) 时，以上只在所选 Coulomb 窗口使用。[SQ 记录的二点输入](../../critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md) · [经典归一化全场定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 ## 确定面网的接触方差
 
@@ -41,11 +41,11 @@
  V_{j,R}(t)=u\sum_{z\in\mathbb Z^2}t(mz)\sigma_{c_{j,R}+LEz}.
 \]
 
-固定有限组体、面读数联合收敛，含全部固定阶矩。极限为 GFF 的体读数以及各面上的 \(T_j(t)+W_j(t)\)。\(T_j\) 是同一 GFF 在 \(s\mapsto c_j+Es\) 上按参数面积 \(ds\) 积分的迹。\(W_j\) 是按 \(ds\) 的单位白噪声，各面独立，并与 GFF 独立。旧结果给出整坐标平面 Bernoulli 抽样的对应迹加白噪声，此处面网预先固定。下节的随机抽取在这张网中再作真实的全正条件化。[中间抽样密度的原态读数](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md)
+固定有限组体、面读数联合收敛，含全部固定阶矩。极限为 GFF 的体读数以及各面上的 \(T_j(t)+W_j(t)\)。\(T_j\) 是同一 GFF 在 \(s\mapsto c_j+Es\) 上按参数面积 \(ds\) 积分的迹。\(W_j\) 是按 \(ds\) 的单位白噪声，各面独立，并与 GFF 独立。旧结果给出整坐标平面 Bernoulli 抽样的对应迹加白噪声，此处面网预先固定。下节的随机抽取在这张网中再作真实的全正条件化。[中间抽样密度的原态读数](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md)
 
 证明时把每个读数写作 \(u^{-1}\int \sigma\,d\lambda_R\)，体原子权为 \(R^{-3}f(x/R)\)，面原子权为 \(u^2t(mz)\)。先取非负测试。核 \(H=G/u^2\) 在一方测度下的行和一致有界。对体测度用 (1) 的三维壳和；对面测度去掉最近的一个网点，半径 \(\eta R\) 内的余和至多 \(C\eta^{2-s}+o(1)\)，其中固定 \(1<s<3/2\) 且 \(1+\epsilon_j\le s\)。最近点自身的贡献至多 \(C\)，因 \(G\le1\)。同一面上两格均在网中时，最近项恰是相同点，给出 \(\int t(s)t'(s)\,ds\)。体与面配对可先对体积分，小球行和趋零。离开对角的 Riemann 和给全部其余二点量。
 
-对于四点核 \(U/u^4\)，遇到指定的一对坐标相距至多 \(\eta R\)，选将该对**分开**的配对。切换界 \(0\le U_{1234}\le2G_{13}G_{24}\) 可用任何配对。乘积核的两条独立边各自端点边际由刚才的行和控制。因此这对坐标接近的积分至多为 \(C\sup_x\lambda_R(B(x,\eta))=O(\eta^2)+o(1)\)，包括面网点完全相同的情形。离对角的积分由四点局部一致收敛趋零。任何固定非负线性组合的四阶累积量由此趋零。Lee–Yang 四阶判据和一致 Gaussian 矩界给标量高斯收敛，正系数开锥上的矩多项式确定全部混合矩，符号测试可拆成正负部。接触项留在二点函数中。[Lee–Yang 四阶判据与符号包络](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md)
+对于四点核 \(U/u^4\)，遇到指定的一对坐标相距至多 \(\eta R\)，选将该对**分开**的配对。切换界 \(0\le U_{1234}\le2G_{13}G_{24}\) 可用任何配对。乘积核的两条独立边各自端点边际由刚才的行和控制。因此这对坐标接近的积分至多为 \(C\sup_x\lambda_R(B(x,\eta))=O(\eta^2)+o(1)\)，包括面网点完全相同的情形。离对角的积分由四点局部一致收敛趋零。任何固定非负线性组合的四阶累积量由此趋零。Lee–Yang 四阶判据和一致 Gaussian 矩界给标量高斯收敛，正系数开锥上的矩多项式确定全部混合矩，符号测试可拆成正负部。接触项留在二点函数中。[Lee–Yang 四阶判据与符号包络](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md)
 
 ## 典型硬钉的自由能
 
@@ -93,4 +93,4 @@
 
 两张面分别均匀选择恰好 \(\lfloor n_j p_j\rfloor\) 点时，(4) 亦成立。令 \(\delta_R=e_R/\log(2+R)\)，在每张面按相同均匀随机数排序，用强度 \(h_j\pm\delta_R\) 夹住规定钉数。由 \(\delta_R\gg\sqrt u\) 和二项式浓缩，夹住概率趋一。\(I\) 随任一组钉的增加而单调，因加一点的对数增量如上非负；\(H\) 也逐项单调。两端的确定预测相差 \(O(\delta_R)=o(e_R)\)，以上估计对邻近强度一致，结论随之传递。
 
-同样的单壳下界适用于一张面两侧的固定光滑体包 \(F,G\)。令 \(a\) 在一侧靠近面上的 \(b\)，另一侧的 \(c\) 及第二片面源 \(d\) 均远离 \(b\)，四片仍有固定正间隔。由 (2) 求和得 \(K(F,G,B,B)\ge c e_R\)。逐根比较及原掩码相对集中遂给固定强度软面和典型硬面的两侧协方差损失至少为 \(c_h e_R\)，而上面的 Gaussian 移位给其极限为零。完整半空间的 Dirichlet 条件涨落已有证明。严格正的壳层非线性跳跃使用 \(p_*>1\)；原生路径的多圆柱判据仍需原电流穿越上界。有限张硬钉平面已可有常数级互作用、次幂级连通损失和 Gaussian 体场极限同时出现。[相离体包的硬钉协方差](separating-plane.md) · [Coulomb 半空间预测](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md) · [严格壳层跳跃](../../critical-3d-ising-lorentzian/work/positive-shell-jump.md) · [原生路径的多圆柱判据](native-tortuosity.md)
+同样的单壳下界适用于一张面两侧的固定光滑体包 \(F,G\)。令 \(a\) 在一侧靠近面上的 \(b\)，另一侧的 \(c\) 及第二片面源 \(d\) 均远离 \(b\)，四片仍有固定正间隔。由 (2) 求和得 \(K(F,G,B,B)\ge c e_R\)。逐根比较及原掩码相对集中遂给固定强度软面和典型硬面的两侧协方差损失至少为 \(c_h e_R\)，而上面的 Gaussian 移位给其极限为零。完整半空间的 Dirichlet 条件涨落已有证明。严格正的壳层非线性跳跃使用 \(p_*>1\)；原生路径的多圆柱判据仍需原电流穿越上界。有限张硬钉平面已可有常数级互作用、次幂级连通损失和 Gaussian 体场极限同时出现。[相离体包的硬钉协方差](separating-plane.md) · [Coulomb 半空间预测](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md) · [严格壳层跳跃](../../critical-3d-ising-lorentzian/work/positive-shell-jump.md) · [原生路径的多圆柱判据](native-tortuosity.md)

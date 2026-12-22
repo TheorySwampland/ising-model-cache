@@ -42,7 +42,7 @@ $\sum_{k=1}^L k[G(k-1,z)-G(k+1,z)]\le 2\sum_{k=0}^L G(k,z)$。
 
 ## 所有原始分裂项在同一个尺度上的形式
 
-从[固定原稿](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)的有限程余项出发，用原律累积量作 Wick 排序。各 Wick 单项式均可写成 $:d_x\sigma_{x+S}:$，其中 $|S|=3$ 或 $5$，所有 $S$ 中的 slot 都位于反射平面。反射使每个含 $d$ 的纯局部累积量为零，因而 $:d\sigma_I:=d:\sigma_I:$。把不同单项式及其实际系数 $b_S$ 保留下来。
+从[固定原稿](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)的有限程余项出发，用原律累积量作 Wick 排序。各 Wick 单项式均可写成 $:d_x\sigma_{x+S}:$，其中 $|S|=3$ 或 $5$，所有 $S$ 中的 slot 都位于反射平面。反射使每个含 $d$ 的纯局部累积量为零，因而 $:d\sigma_I:=d:\sigma_I:$。把不同单项式及其实际系数 $b_S$ 保留下来。
 
 两外部磁源分别进入两个累积量时，对包含 $d$ 的块，搭配 $S$ 的任一偶数大小子集 $I$，补集 $J=S\setminus I$ 为奇数大小。精确分裂项为
 $$
@@ -62,11 +62,11 @@ $$
 $$
 所以乘 $h(ax)/(2a)$ 再求和误差为 $o(\chi_R)$，主项为 $O(\chi_R)$。这一式同时包含 $3+3$ 型分组以及含单独 $d$ 的分组。特别地 $I=\varnothing$ 的标定部分为 $\alpha d_x$，$\alpha=\sum_S b_S c(:\sigma_S:)$。取二次散度修正 $-\alpha d_x\sigma_x$ 可从分裂主项去掉这部分。修正也会把其带符号 $\kappa_4(d_x,\sigma_x,F,G)$ 转入余项，两侧必须记在同一候选上。
 
-若使用[消去单 slot 的散度修正](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)，需加回平移差 $Q_{x-e_1}-Q_{x+e_1}$ 的实际贡献。对单个固定偶 Wick 单项式 $Q=:\sigma_V:$，其二源分裂为对所有奇子集 $I\subset V$ 的两组单磁腿乘积，按 $F$ 所在一侧枚举。由 (3)，该分裂等于 $c_Q U_x(F)U_x(G)+o(u_R^2)$，其中 $c_Q=\sum_{|I|\ \mathrm{odd}}c(:\sigma_I:)c(:\sigma_{V\setminus I}:)$。把平移差移到 $h$，差分系数有界；总误差仍为 $o(\chi_R)$。线性组合的其它有限 stencil 散度亦同。这里的计算始终追踪指定的 Wick 分裂，不改变其余全连通部分。
+若使用[消去单 slot 的散度修正](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)，需加回平移差 $Q_{x-e_1}-Q_{x+e_1}$ 的实际贡献。对单个固定偶 Wick 单项式 $Q=:\sigma_V:$，其二源分裂为对所有奇子集 $I\subset V$ 的两组单磁腿乘积，按 $F$ 所在一侧枚举。由 (3)，该分裂等于 $c_Q U_x(F)U_x(G)+o(u_R^2)$，其中 $c_Q=\sum_{|I|\ \mathrm{odd}}c(:\sigma_I:)c(:\sigma_{V\setminus I}:)$。把平移差移到 $h$，差分系数有界；总误差仍为 $o(\chi_R)$。线性组合的其它有限 stencil 散度亦同。这里的计算始终追踪指定的 Wick 分裂，不改变其余全连通部分。
 
 ## 一个固定宏观检验
 
-分别取中心在 $-2e_1,-4e_1,0$、半径小于 $1/8$ 的非负非零光滑磁窗 $f,g$ 和测试 $h$。在具非零正 Yukawa 混合的实际二点极限 $K$ 上，$U_x(G)/u_R\to(K*g)(ax)>0$，$\langle d_x F\rangle/(a u_R)\to-2\partial_1(K*f)(ax)>0$，在 $\operatorname{supp}h$ 上一致。卷积导数来自把差分移至光滑源，严格符号来自每个 Yukawa 核在这两个分离区域上的径向严格递减性。固定的格点偏移保留这两个极限。[已存的子列构造](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)给出这一类型的实际非接触子列。
+分别取中心在 $-2e_1,-4e_1,0$、半径小于 $1/8$ 的非负非零光滑磁窗 $f,g$ 和测试 $h$。在具非零正 Yukawa 混合的实际二点极限 $K$ 上，$U_x(G)/u_R\to(K*g)(ax)>0$，$\langle d_x F\rangle/(a u_R)\to-2\partial_1(K*f)(ax)>0$，在 $\operatorname{supp}h$ 上一致。卷积导数来自把差分移至光滑源，严格符号来自每个 Yukawa 核在这两个分离区域上的径向严格递减性。固定的格点偏移保留这两个极限。[已存的子列构造](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)给出这一类型的实际非接触子列。
 
 [直角三点的严格反射界](reflected-split.md)将 $-\kappa_4(d_x,\sigma_x,\sigma_{x+e_2},F)$ 在这些测试上双边比较于 $\langle d_xF\rangle$，常数与尺度无关。因此取原四次 Wick stencil 中 $d_x\sigma_x\sigma_{x+e_2}\sigma_{x+c_j}$ 的分裂，令 $c_j$ 是剩余横向邻点，单腿为 $\sigma_{x+c_j}$，完整相反取向已经包含于 $d_x$。该组带实际正系数及 $F\leftrightarrow G$ 的贡献在 Ward 归一化后为负，其绝对值为 $\Theta(\chi_R)$。这是指定原 stencil 的子和。这个测试的两处磁窗均避开 $h$，所以平移接触严格为零。需要其它分裂、全连通响应和候选散度在原权重下作抵消；(5) 尚未估计所需差额。
 

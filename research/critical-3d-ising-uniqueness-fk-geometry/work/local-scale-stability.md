@@ -15,7 +15,7 @@ $R,S$ 为任意充分大的实数，两者比例可以无界。这一估计可�
 
 写 $u_{m,R}=(b_R R^3)^m U_m$ 为格点连通核，$\eta=e_m(Q;R,S)+R^{-1}+S^{-1}$，只需考虑 $\eta$ 足够小。固定各坐标轴上 $m$ 个标记的次序，其余变量是 $p=3(m-1)$ 个以宏观长度计的相邻投影间距。对每个网格用 $\lfloor Rg_i\rfloor$ 或 $\lfloor Sg_i\rfloor$ 转为格点间距。这样平移重建的构型同取连续位置后逐点取整的构型仅相差每坐标 $O_m(1)$ 个格步。
 
-若各投影间距至少 $c\varepsilon$，改变一个轴向切口时，$u_{m,R}$ 有[四阶传播证明](defect-propagation.md)中的同一单变量全纯插值，绝对值界为 $C_{m,c}\varepsilon^{-3m/2}$。确实，每个连通核是有限个完整矩乘积之和。各偶数块若跨切口，用双反射的矩阵测度表示；未跨切口则为常数。所有因子共含 $m$ 个标记，故总的次数是 $3m/2$。当其余点保持格点时，这个论证在每条轴上独立成立。一个标记的一步格点位移可分解成至多两次切口变化和一次共同平移；因此在这样的局部区域，步进误差为 $C\varepsilon^{-P}/R$，其中 $P=3m/2+1$。取整 $S$ 同理。[有限格距插值的原稿](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+若各投影间距至少 $c\varepsilon$，改变一个轴向切口时，$u_{m,R}$ 有[四阶传播证明](defect-propagation.md)中的同一单变量全纯插值，绝对值界为 $C_{m,c}\varepsilon^{-3m/2}$。确实，每个连通核是有限个完整矩乘积之和。各偶数块若跨切口，用双反射的矩阵测度表示；未跨切口则为常数。所有因子共含 $m$ 个标记，故总的次数是 $3m/2$。当其余点保持格点时，这个论证在每条轴上独立成立。一个标记的一步格点位移可分解成至多两次切口变化和一次共同平移；因此在这样的局部区域，步进误差为 $C\varepsilon^{-P}/R$，其中 $P=3m/2+1$。取整 $S$ 同理。[有限格距插值的原稿](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 设各间距也小于一个固定 $b_m>0$，使四周有余量地放入 $Q$。对两种格距使用相同的连续中心，以同一非负单位积分光滑核在每个中心附近半径 $h=\eta^\gamma$ 磨光，其中 $\gamma=1/(4m+2)$。取 $h\ll\varepsilon$；下文的选择满足它。在 $Q$ 中各磨光测试的 $C^1$ 范数至多 $C h^{-4}$，故两组磨光值之差至多 $C h^{-4m}\eta$。将任一磨光值还原到格点中心时，核的变化至多 $C\varepsilon^{-P}(h+1/R)$。各磨光因子的格点求积总质量为 $1+O_m((Rh)^{-1})$，这是对随意平移的光滑核在宽度 $Rh$ 下的 Riemann 和界。这部分误差至多 $C\varepsilon^{-3m/2}/(Rh)$，另一格距亦然。故有局部逐点差界 $C\varepsilon^{-P}\eta^\gamma$，包含两种舍入误差。
 

@@ -63,7 +63,7 @@ $$
 $$
 时间间距小于 $R/\log^{16}(2R)$ 的块对已经消掉；余下是大时间间距上八自旋角差的集中。普通的两跨绝对值界在这一宽高比仍有增大的代价。以上定理决定细长盒的完整接触涨落，尚未决定 $R/\chi_R$ 的原单位剪切在两个分离宏观磁球上有无非零应变，也未推出原平移 Ward 等式。
 
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
 
 ## 用两层内的局部函数实现向外的传递
 

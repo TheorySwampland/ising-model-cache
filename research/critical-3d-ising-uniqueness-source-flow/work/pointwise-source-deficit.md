@@ -12,7 +12,7 @@ $$
 $$
 第二个直径至少有 $c'R^{4/9}$ 格步。两式都是在原端点上的下界，无需抽取方向或格点。在第一式加上六个距离都在 $[\rho R,MR]$、$\rho>0$ 时，以任意指定配对产生的两条原有源电流真正接通的条件概率也至少为 $c_\rho e^{-C d_R^{-1/3}}$，因为该配对的二点乘积至多 $C_\rho h_R^2$。
 
-在既有[逐点磁端传递](https://github.com/ACACIA0047/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/pointwise-magnetic-transfer.md)里，固定宏观比例的逐点下界指数为 $-C(1+d_R^{-1/3})\log(4/d_R)$。以下沿用相邻[局部时钟换端](../../critical-3d-ising-lorentzian/work/one-clock-four-leg-relay.md)的研究输入，用轴向转移谱去掉额外对数，并取得第二行的代数估计。
+在既有[逐点磁端传递](https://github.com/TheorySwampland/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/pointwise-magnetic-transfer.md)里，固定宏观比例的逐点下界指数为 $-C(1+d_R^{-1/3})\log(4/d_R)$。以下沿用相邻[局部时钟换端](../../critical-3d-ising-lorentzian/work/one-clock-four-leg-relay.md)的研究输入，用轴向转移谱去掉额外对数，并取得第二行的代数估计。
 
 ## 四个磁端都放在起始小盒外
 
@@ -52,7 +52,7 @@ $$
 $$
  U(\mathbf x)/h_R^2\ge c\,\eta^{14} d_R .
 $$
-当 $\eta>0$ 固定时它线性保留同宽缺口，包括 $d_R\to0$。对固定的宏观距离范围，这消去了[全部访问矩下界](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-port-moment.md)中的 $\log^{-6}(C/(\eta d_R))$ 损失；那一估计对变化的 $\eta$ 给较小的三次幂。沿每条有非零非接触协方差的收敛子列，(2) 的热位移下界保证上述固定平台存在。
+当 $\eta>0$ 固定时它线性保留同宽缺口，包括 $d_R\to0$。对固定的宏观距离范围，这消去了[全部访问矩下界](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-port-moment.md)中的 $\log^{-6}(C/(\eta d_R))$ 损失；那一估计对变化的 $\eta$ 给较小的三次幂。沿每条有非零非接触协方差的收敛子列，(2) 的热位移下界保证上述固定平台存在。
 
 还能把这个逐点估计直接用于同一批实宽度的所有偶阶。设 $A,B,C,D$ 是指定的四个格自旋，所有距离至多 $MR$、$A,B$ 间距离至少 $\rho R$，$\rho>0$。对 $k\ge1$，原根展开给
 $$
@@ -60,4 +60,4 @@ $$
  \ge k!\,\frac{(2U(A,B,C,D)/h_R^2)^k}{(G(A,B)/h_R)^{k-1}}
  \ge k!\,c_{\rho,M}^{\,k}\,(\eta^{14}d_R)^k .
 $$
-$C^k,D^k$ 各表示 $k$ 枚标号槽；最后一步用 $G(A,B)\le C_\rho h_R$。若无统一平台，仍可将括号内换为 $c\exp[-C d_R^{-1/3}]$。该推论保留四个指定位置及实际场归一；其余槽重复在两枚指定端。[原根的逐阶 Jensen 比较，式 (2a)](https://github.com/ACACIA0047/research-atlas-cache/blob/37f5e4153ad350dd6ea080f2bd85add724be4963/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md)
+$C^k,D^k$ 各表示 $k$ 枚标号槽；最后一步用 $G(A,B)\le C_\rho h_R$。若无统一平台，仍可将括号内换为 $c\exp[-C d_R^{-1/3}]$。该推论保留四个指定位置及实际场归一；其余槽重复在两枚指定端。[原根的逐阶 Jensen 比较，式 (2a)](https://github.com/TheorySwampland/research-atlas-cache/blob/37f5e4153ad350dd6ea080f2bd85add724be4963/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md)

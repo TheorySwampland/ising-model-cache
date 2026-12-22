@@ -22,7 +22,7 @@ $$
            =E_{Q^H_{uv}}\exp[-a_R\sum_{z\in K}W(z/R)] ,
                      \qquad u_R=b_Ru(\cdot/R),\ v_R=b_Rv(\cdot/R).
 $$
-每个 $R$ 先自由耗尽；时钟仅看有限窗，完整源分量及其有限访问可按已有的无穷体积换源与清除恒等式传递。[逐点任意标记概率的原等式 (3)–(4)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md)
+每个 $R$ 先自由耗尽；时钟仅看有限窗，完整源分量及其有限访问可按已有的无穷体积换源与清除恒等式传递。[逐点任意标记概率的原等式 (3)–(4)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md)
 
 说明为何变速时钟仍给 (1)。在[三维固定强度预测的证明](volume-mask-prediction.md)中改取
 $$

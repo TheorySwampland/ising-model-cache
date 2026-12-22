@@ -13,14 +13,14 @@ $$
 
 ## 删去一个电流分支
 
-用归一化自旋计数测度定义配分函数 $Z_D(F)$。沿用[带符号场分支分解 (6) 及其条件方差余项](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)，其中 $W_{xy}(C)\ge0$ 只含诱导图 $C$ 内使两份电流并集连通的权重，与实磁场无关。全图在 $F$ 下的截断二点为
+用归一化自旋计数测度定义配分函数 $Z_D(F)$。沿用[带符号场分支分解 (6) 及其条件方差余项](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)，其中 $W_{xy}(C)\ge0$ 只含诱导图 $C$ 内使两份电流并集连通的权重，与实磁场无关。全图在 $F$ 下的截断二点为
 $$
  C_{V,F}(x,y)=\sum_{C\ni x,y} W_{xy}(C)
           [Z_{V\setminus C}(F)/Z_V(F)]^2.                            \tag{3}
 $$
 给定 $\sigma_B=\eta$，余图的场为 $F|_I+h^\eta$，可变号，故必须使用所引的带符号恒等式。在条件截断二点的 (3) 中令 $R_C(\eta)=Z_{I\setminus C}(F+h^\eta)/Z_I(F+h^\eta)$。按真实 $F$ 边缘对 $\eta$ 求和，分母相消，$E_F R_C=Z_{V\setminus C}(F)/Z_V(F)$。Jensen 表明平均条件截断二点至少为 (3) 中 $C\cap B=\varnothing$ 的全部项之和。全协方差公式于是给两枚条件均值的协方差上盖为碰 $B$ 的项。对任何 $C$，沿 $sF,0\le s\le1$ 微分，$\log Z_{V\setminus C}(sF)-\log Z_V(sF)$ 非增，因为非负场下逐点磁化对自由图扩大非减（GKS），删去顶点自己的磁化项也非负。因此每一碰边项均不超过零场对应项，按 $w_x w_y$ 求和即得 (1)。外部观察集合任意，无须其边缘律可分解。由条件均值对边界递增和边缘 FKG，条件均值间的协方差非负。
 
-$B$ 上 $\partial_t\log d\lambda_t=E_t(Y\mid B)-E_tY$，其在 $\lambda_t$ 下的二阶矩即 (1) 左侧。在 $\lambda_t$ 下用 Cauchy–Schwarz 估计一阶绝对矩，沿强度积分即得 (2)。在原无限自由态可先对有限观测用同一反射对称环面的穷尽，并用既有[六面零场碰撞界 (14)–(18)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)；对立方外任一有限观测集，碰到它的电流必先碰一张面。固定格距和有限源时，局部倾斜与热力学极限可交换。用有限外部集穷尽和鞅收敛即得整个外部的 (2)。也可只看隔层，因为真正格点 Gibbs 核给定隔层后不再依赖更远自旋。
+$B$ 上 $\partial_t\log d\lambda_t=E_t(Y\mid B)-E_tY$，其在 $\lambda_t$ 下的二阶矩即 (1) 左侧。在 $\lambda_t$ 下用 Cauchy–Schwarz 估计一阶绝对矩，沿强度积分即得 (2)。在原无限自由态可先对有限观测用同一反射对称环面的穷尽，并用既有[六面零场碰撞界 (14)–(18)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)；对立方外任一有限观测集，碰到它的电流必先碰一张面。固定格距和有限源时，局部倾斜与热力学极限可交换。用有限外部集穷尽和鞅收敛即得整个外部的 (2)。也可只看隔层，因为真正格点 Gibbs 核给定隔层后不再依赖更远自旋。
 
 另有对确定自由图的推论。对 $C\subset I$，$Z_{V\setminus C}(F)/Z_V(F)\le Z_{I\setminus C}(F)/Z_I(F)$。把 $B$ 与 $I$ 之间的键从零插值到实际强度，分子和分母对数的导数分别为对应边自旋乘积均值（删去的边取零）。由非负场 GKS 及自由图单调性，分子的导数较小。于是对 $F\ge0$，$C_{V,F}(x,y)-C_{I,F}(x,y)\le H^0_{xy}(B)$，该差本身可有符号。沿 $tY$ 二次积分并用零场源均值为零，得
 $$

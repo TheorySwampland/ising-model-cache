@@ -18,7 +18,7 @@ $$
           = E_B[G_L(u,v) E_{Q^L_{uv}}F(K')]. \tag{2}
 $$
 
-两侧可以保留端点和源分量内部的实际两色记录。右侧先依穿孔域的原二点抽端点。设 $\zeta$ 是平面自旋，$r_C(\zeta)$ 是正半侧在该固定边界下的删 $C$ 配分比。Markov 性给 $Er_C=Z_{\Gamma-C}/Z_\Gamma$、$Er_C^2=Z_{\Gamma-(C\cup\theta C)}/Z_\Gamma$，且删一侧后的边际密度为 $r_C/Er_C$。故 (1) 成立。在不触面事件，完整原标记分量 $C$ 确实完全在 $H$ 中。除去其内部权重 $W_{uv}(C)$，左侧未乘 $h$ 的外部权为 $(Z_{\Gamma-C}/Z_\Gamma)^2$。右侧的外部权是 $E_B[\mathbf1_{C\cap B=\varnothing}(Z_{L-C}/Z_L)^2]$，它恰等于 $Z_{\Gamma-(C\cup\theta C)}/Z_\Gamma$，因为披露全部镜面附着记录后余下两半分别是 $L$ 的无源电流。逐记录相除得到 (2)。[折叠真空域的逐分量分解](folded-vacuum-dirichlet.md) · [原反射比较的边际配分式 (10)–(14)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+两侧可以保留端点和源分量内部的实际两色记录。右侧先依穿孔域的原二点抽端点。设 $\zeta$ 是平面自旋，$r_C(\zeta)$ 是正半侧在该固定边界下的删 $C$ 配分比。Markov 性给 $Er_C=Z_{\Gamma-C}/Z_\Gamma$、$Er_C^2=Z_{\Gamma-(C\cup\theta C)}/Z_\Gamma$，且删一侧后的边际密度为 $r_C/Er_C$。故 (1) 成立。在不触面事件，完整原标记分量 $C$ 确实完全在 $H$ 中。除去其内部权重 $W_{uv}(C)$，左侧未乘 $h$ 的外部权为 $(Z_{\Gamma-C}/Z_\Gamma)^2$。右侧的外部权是 $E_B[\mathbf1_{C\cap B=\varnothing}(Z_{L-C}/Z_L)^2]$，它恰等于 $Z_{\Gamma-(C\cup\theta C)}/Z_\Gamma$，因为披露全部镜面附着记录后余下两半分别是 $L$ 的无源电流。逐记录相除得到 (2)。[折叠真空域的逐分量分解](folded-vacuum-dirichlet.md) · [原反射比较的边际配分式 (10)–(14)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 特别地，记 $p_R=Q(K\cap\Pi\ne\varnothing)$，$j_R=G_\Gamma(u,\theta v)/G_\Gamma(u,v)$。由 (2) 取一及 $E_B G_L=G_\Gamma-G_\Gamma(\cdot,\theta\cdot)$ 得
 

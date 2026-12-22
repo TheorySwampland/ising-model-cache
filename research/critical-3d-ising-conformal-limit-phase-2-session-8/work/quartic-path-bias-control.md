@@ -641,6 +641,6 @@ three-dimensional quartic current IIC/mixing theorem open.
 
 ## 7. References
 
-[QCP]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md
+[QCP]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md
 [GPPS]: https://arxiv.org/html/2211.00319v2
 [FKG]: https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf

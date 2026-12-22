@@ -4,7 +4,7 @@
 
 ## 切口与原律
 
-沿用[转移电流原稿](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-transfer-current.md)的记号。在横向边长为 $N$ 的二维环面取 $T=DKD$，$K=\bigotimes_x K_x$，$(K_x)_{st}=e^{\beta_c st}$。$V=T^{-1/2}DK^{1/2}$ 是幺正算符，与第一方向的平移 $S$ 对易。端点的无量纲电流为 $J_{\rm end}=(S-S^{-1})/2$。一个只作用于横向集合 $A$ 的实矩阵 $J_A$ 可由原切口两层的实可测插入实现。只需将每个原来的转移矩阵元乘以
+沿用[转移电流原稿](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-transfer-current.md)的记号。在横向边长为 $N$ 的二维环面取 $T=DKD$，$K=\bigotimes_x K_x$，$(K_x)_{st}=e^{\beta_c st}$。$V=T^{-1/2}DK^{1/2}$ 是幺正算符，与第一方向的平移 $S$ 对易。端点的无量纲电流为 $J_{\rm end}=(S-S^{-1})/2$。一个只作用于横向集合 $A$ 的实矩阵 $J_A$ 可由原切口两层的实可测插入实现。只需将每个原来的转移矩阵元乘以
 $$
  b_A(s_A,t_A)=
  \frac{(K_A^{1/2}J_AK_A^{1/2})_{s_A,t_A}}{(K_A)_{s_A,t_A}},

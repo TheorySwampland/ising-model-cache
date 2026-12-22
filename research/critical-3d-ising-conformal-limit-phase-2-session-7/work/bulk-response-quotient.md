@@ -645,7 +645,7 @@ All new endpoint and response identities are derived above. Only this
 unit is modified.
 
 At final synchronization, the opening PCt1–PCt12 of session 6's
-[pressure-calibration-contact.md](https://github.com/ACACIA0047/ising-model-cache/blob/d2b01c344bc5b29269ca702f402468db5e27ae32/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-calibration-contact.md)
+[pressure-calibration-contact.md](https://github.com/TheorySwampland/ising-model-cache/blob/d2b01c344bc5b29269ca702f402468db5e27ae32/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-calibration-contact.md)
 was also read. It extends QG's radial velocity estimate to the complete
 bounded physical-source log-MGF and identifies its leading
 \(\|h\|_2^2/16\) contact. That concurrent result complements the

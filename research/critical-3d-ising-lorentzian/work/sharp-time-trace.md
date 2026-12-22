@@ -19,7 +19,7 @@ $$
 |G(z+e_3)-G(z)|\le (16/|z|_\infty) G(\lfloor |z|_\infty/4\rfloor e_1).
 $$
 
-结合 SQ 包络及轴向单调性，每个 $u$ 至多付 $C n h_R R^{3/2} r^{-5/2}$；超出原 SQ 半径但仍在固定 $C_0R$ 内时可增大依 $C_0$ 的常数。平面壳再求和仍至多 $C h_R R^{3/2}\sqrt n$。每个位移有至多 $C R^2$ 个起点。乘上切片系数平方 $(b_R R)^2$，用 $b_R^2R^6h_R\asymp1$ 得 (1)。$n=0$ 时两边同时为零。[加性梯度推导](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md) · [Aizenman–Duminil-Copin，§5.5](https://arxiv.org/html/1912.07973v4#S5.SS5)
+结合 SQ 包络及轴向单调性，每个 $u$ 至多付 $C n h_R R^{3/2} r^{-5/2}$；超出原 SQ 半径但仍在固定 $C_0R$ 内时可增大依 $C_0$ 的常数。平面壳再求和仍至多 $C h_R R^{3/2}\sqrt n$。每个位移有至多 $C R^2$ 个起点。乘上切片系数平方 $(b_R R)^2$，用 $b_R^2R^6h_R\asymp1$ 得 (1)。$n=0$ 时两边同时为零。[加性梯度推导](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md) · [Aizenman–Duminil-Copin，§5.5](https://arxiv.org/html/1912.07973v4#S5.SS5)
 
 将 $X_b\Omega$ 关于 $D=RH$ 的正谱测度记作 $\rho_b$。对 $\Lambda\ge1$ 取 $n=\lceil R/\Lambda\rceil$，有 $1-e^{-n y/R}\ge1-e^{-1}$ 于 $y\ge\Lambda$。于是
 

@@ -772,7 +772,7 @@ obstruction remains true.
 ## Seventeenth-batch baseline and historical scope
 
 The preceding publication is
-[14498d1](https://github.com/ACACIA0047/ising-model-cache/commit/14498d1dd732da587d4f1fb170b9e32a9ef8da6e).
+[14498d1](https://github.com/TheorySwampland/ising-model-cache/commit/14498d1dd732da587d4f1fb170b9e32a9ef8da6e).
 The following retains its original scopes and derivations.
 AFI/FSA add conditional contraction and complete-action
 approximation; QSL adds spatial control under a stronger
@@ -4428,7 +4428,7 @@ endpoint, exterior-record, and local-physical extensions.
 The thirty-seven notes from the first nine batches are unchanged in
 this tenth batch. The following table records the earlier baseline.
 The fifth batch is committed at
-[3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
+[3834f4e](https://github.com/TheorySwampland/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
 
 | Proof group | Result still used | Scope retained |
 | --- | --- | --- |
@@ -4588,20 +4588,20 @@ No result here refutes the fixed-model joint proposition.
 ## 8. Publication and continuation record
 
 Earlier commits:
-[05897c0](https://github.com/ACACIA0047/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5),
-[59bf22b](https://github.com/ACACIA0047/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34),
-[f6a4090](https://github.com/ACACIA0047/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4),
-[339bf7d](https://github.com/ACACIA0047/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb),
-[3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268),
-[2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549),
-[50b67e3](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c),
-[ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52),
-[632e6fe](https://github.com/ACACIA0047/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820),
-[581647a](https://github.com/ACACIA0047/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d),
-[5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac),
-[40a552f](https://github.com/ACACIA0047/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796),
+[05897c0](https://github.com/TheorySwampland/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5),
+[59bf22b](https://github.com/TheorySwampland/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34),
+[f6a4090](https://github.com/TheorySwampland/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4),
+[339bf7d](https://github.com/TheorySwampland/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb),
+[3834f4e](https://github.com/TheorySwampland/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268),
+[2b4400e](https://github.com/TheorySwampland/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549),
+[50b67e3](https://github.com/TheorySwampland/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c),
+[ee7b125](https://github.com/TheorySwampland/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52),
+[632e6fe](https://github.com/TheorySwampland/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820),
+[581647a](https://github.com/TheorySwampland/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d),
+[5246e07](https://github.com/TheorySwampland/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac),
+[40a552f](https://github.com/TheorySwampland/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796),
 and
-[fc79a57](https://github.com/ACACIA0047/ising-model-cache/commit/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf).
+[fc79a57](https://github.com/TheorySwampland/ising-model-cache/commit/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf).
 
 The tenth batch started from
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8 and published four
@@ -4864,7 +4864,7 @@ scale-Cauchy mechanism remain open.
 
 The fifteenth batch began at main
 72fac8dfd3ce22046613bbb7708529c565556f4f, after own-unit commit
-[1b06ccb](https://github.com/ACACIA0047/ising-model-cache/commit/1b06ccbc400418ef9e568767ae95ea48c3e18d9f).
+[1b06ccb](https://github.com/TheorySwampland/ising-model-cache/commit/1b06ccbc400418ef9e568767ae95ea48c3e18d9f).
 Root AGENTS.md and the complete unit ENTRY.md were read remotely.
 All sixty-one existing work notes and the two navigation files
 matched their remote blobs before editing. Historical local
@@ -4924,7 +4924,7 @@ and the complete original conformal-limit target remain open.
 The sixteenth batch began at main
 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676, two concurrent commits
 after the own-unit fifteenth publication
-[b488475](https://github.com/ACACIA0047/ising-model-cache/commit/b488475ddcf8af3bd41010a646d909d8e4ab5515).
+[b488475](https://github.com/TheorySwampland/ising-model-cache/commit/b488475ddcf8af3bd41010a646d909d8e4ab5515).
 Root AGENTS.md and the complete ENTRY.md were read remotely.
 All sixty-four previous work notes, README and status matched
 their remote blobs before editing. Historical local ENTRY/input
@@ -4999,7 +4999,7 @@ The full fixed-model conformal-limit proposition remains open.
 The seventeenth batch began at main
 6a41cfee1244e2ca767db896370cc0484056e14f, one unit-10 commit after
 the own-unit sixteenth publication
-[6aa997d](https://github.com/ACACIA0047/ising-model-cache/commit/6aa997da88f5d52d99ed8c0cf85285baad8deb34).
+[6aa997d](https://github.com/TheorySwampland/ising-model-cache/commit/6aa997da88f5d52d99ed8c0cf85285baad8deb34).
 Root AGENTS.md and the full ENTRY.md were read remotely.
 All sixty-eight previous work notes, README and status matched
 their remote blobs before editing. Historical local ENTRY/input
@@ -5200,8 +5200,8 @@ conformal-limit proposition remains open.
 
 [RP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
 [WE]: ../../critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
-[NC]: https://github.com/ACACIA0047/ising-model-cache/blob/114837a7792bb32c1af6d35c535e0670de4f81aa/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md
-[CC10]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
-[GS11]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md
-[BD11]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
-[CMC12]: https://github.com/ACACIA0047/ising-model-cache/blob/3e47748c2bc4d44534e630a61731db6b62109660/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md
+[NC]: https://github.com/TheorySwampland/ising-model-cache/blob/114837a7792bb32c1af6d35c535e0670de4f81aa/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md
+[CC10]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
+[GS11]: https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md
+[BD11]: https://github.com/TheorySwampland/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
+[CMC12]: https://github.com/TheorySwampland/ising-model-cache/blob/3e47748c2bc4d44534e630a61731db6b62109660/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md

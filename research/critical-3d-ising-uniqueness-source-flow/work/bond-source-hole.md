@@ -129,5 +129,5 @@ $$
 [base]: ../input/foundation.md
 [bond]: bond-magnetization-response.md
 [dss]: https://arxiv.org/html/2107.09243v3#S1
-[lower]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+[lower]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
 [growth]: uniform-fourth-deficit.md

@@ -7,7 +7,7 @@
 \]
 因核在原点外连续，$(1)$ 中的 $r$ 可取任意有限值。这个结论也适用于各自独立叠加白噪声后的场律，用叠加后的接触强度。它给[局部尺度判别](local-tangent-separation.md)之外的约束：例如两个正则核在短距主阶之比趋一时，若其差的平方仍不可积，它们在每个球中已经互相奇异。
 
-对一条实际切场，按[独立接触分解及其矩公式 (3)–(4)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)记 $Y$ 为去掉接触白噪声的真实剩余场，协方差为 $C$。给定 $c>0$，独立加入强度 $c$ 的白噪声 $W_c$。若 $C\in L^2_{\rm loc}$，则 $W_c+Y$ 和 $W_c$ 的律在每个充分小的立方上相互绝对连续。若 $C\notin L^2_{\rm loc}$，则二者在每个开球上互相奇异。取 $c$ 为切场原有的正接触强度时，这是该切场自身的局部测度分类。
+对一条实际切场，按[独立接触分解及其矩公式 (3)–(4)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)记 $Y$ 为去掉接触白噪声的真实剩余场，协方差为 $C$。给定 $c>0$，独立加入强度 $c$ 的白噪声 $W_c$。若 $C\in L^2_{\rm loc}$，则 $W_c+Y$ 和 $W_c$ 的律在每个充分小的立方上相互绝对连续。若 $C\notin L^2_{\rm loc}$，则二者在每个开球上互相奇异。取 $c$ 为切场原有的正接触强度时，这是该切场自身的局部测度分类。
 
 记 $B$ 是边长 $b$ 的立方，$K_B$ 是 $L^2(B)$ 上以 $C(x-y)$ 为核的算子。平方可积时，相对于 $W_c$ 的局部卡方散度满足
 \[

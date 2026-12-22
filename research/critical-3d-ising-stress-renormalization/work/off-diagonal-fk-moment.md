@@ -1,6 +1,6 @@
 # 从真实 FK 图取出正则偶磁矩的协方差
 
-设实际磁切线 $X$ 的协方差为 $c\delta_0+K_0$，$Y$ 是去掉独立高斯接触的正则场。沿用[真实 Gibbs 方格分裂 (2)、(4)、(23)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)。以下在原 FK 正权上恢复[标量间隙计数所需的偶幂协方差界](scalar-gap-charge.md)，允许 $c>0$。不需要把 $Y$ 表示成某一类 FK 簇的符号和。
+设实际磁切线 $X$ 的协方差为 $c\delta_0+K_0$，$Y$ 是去掉独立高斯接触的正则场。沿用[真实 Gibbs 方格分裂 (2)、(4)、(23)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)。以下在原 FK 正权上恢复[标量间隙计数所需的偶幂协方差界](scalar-gap-charge.md)，允许 $c>0$。不需要把 $Y$ 表示成某一类 FK 簇的符号和。
 
 ## 非对角的条件二点测度
 

@@ -63,7 +63,7 @@
 
 令 \(T_R=R^{3/2}\sqrt{U_R}\)。每个二倍壳内原磁化率至多为 \(C T_R\)，由 Cauchy–Schwarz 可见。正则变化使 \(T_{2R}/T_R\to2^{(3+\gamma)/2}>1\)；向内做几何求和，得 \(H_R\le C T_R\)，且 \(H_{\epsilon R}/T_R\le C\epsilon^\kappa+o(1)\)，任取 \(0<\kappa<(3+\gamma)/2\)。相反的比较 \(H_R\ge c T_R\) 来自 \(U_R\le C H_R^2/R^3\)。因此以 \(T_R\) 校准原二点只改变固定窗校准的一个有统一正上下界的因子，且其位移测度在零点无接触质量。
 
-在穿孔环带上对格胞常数密度 \(h_R(u)=R^{3/2}G(\lfloor Ru\rfloor)/\sqrt{U_R}\) 使用[原格梯度与环带紧性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md)。因 \(H_R\asymp T_R\)，任一原场收敛子列再取子列后，\(h_R\) 在每个固定正环带局部一致趋向径向密度 \(h\)。对数半径上的 \(h_R^2\,d^3u\) 推前正好以上节的 \(\sigma_i\) 为极限：格胞半径与格点半径在紧环带相差 \(O(1/R)\)，局部有界与连续测试足以通过极限。由该唯一指数密度，
+在穿孔环带上对格胞常数密度 \(h_R(u)=R^{3/2}G(\lfloor Ru\rfloor)/\sqrt{U_R}\) 使用[原格梯度与环带紧性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md)。因 \(H_R\asymp T_R\)，任一原场收敛子列再取子列后，\(h_R\) 在每个固定正环带局部一致趋向径向密度 \(h\)。对数半径上的 \(h_R^2\,d^3u\) 推前正好以上节的 \(\sigma_i\) 为极限：格胞半径与格点半径在紧环带相差 \(O(1/R)\)，局部有界与连续测试足以通过极限。由该唯一指数密度，
 \[
               4\pi r^3 h(r)^2=C_\gamma r^\gamma,\qquad r>0 .
 \]

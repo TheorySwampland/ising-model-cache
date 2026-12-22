@@ -207,10 +207,10 @@ This is a scope/failure record, not a disproof of a suitable dependent-measure q
 
 ## Source ledger
 
-- GA: [frozen Gaussian-overlap manuscript](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md), read in full.
-- CC: [frozen marked-current/coloring manuscript](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md), read in full. CC12--CC13 identify the source coloring; CC21--CC22 are the occupation and whole-union connectivity inputs used here.
-- QB: [frozen allocation reveal manuscript](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md), relevant source moment, reveal and two-query sections read.
-- F: [frozen FK completion](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md), Sections 1--3 read; not used to replace either current law by independent FK samples.
+- GA: [frozen Gaussian-overlap manuscript](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md), read in full.
+- CC: [frozen marked-current/coloring manuscript](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md), read in full. CC12--CC13 identify the source coloring; CC21--CC22 are the occupation and whole-union connectivity inputs used here.
+- QB: [frozen allocation reveal manuscript](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md), relevant source moment, reveal and two-query sections read.
+- F: [frozen FK completion](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md), Sections 1--3 read; not used to replace either current law by independent FK samples.
 - DNS: [arXiv:2012.12216v1](https://arxiv.org/pdf/2012.12216), primary PDF directly inspected, especially pages 1--5 (PDF numbering 2--6). Product-space restriction retained; no unproved import into actual overlap law.
 
 

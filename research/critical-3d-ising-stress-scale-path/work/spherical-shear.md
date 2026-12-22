@@ -124,8 +124,8 @@ $$
 
 上述分离磁窗旋转族和固定镜距的 Gram 也保留在同一次[格墙条件积分](cell-wall.md)之后：两个外窗彼此以及和有效应变支撑之间有正欧氏间距，在整个旋转族统一；镜像与原支撑亦然。格室直径 $o(R)$ 时，各局部槽涉及的格室组与其余槽互离，给公共墙自旋条件化使不同格室内部独立，故每个混合读数和反射平方逐格距等于投影前的原值。若对墙相位作平均，两个镜像槽的相位可分别消去，由同一外部条件期望恒等式给出相同的 Gram。此处只将分离几何传给稀疏墙；单质量补迹所得的一般重叠读数另用上段的完整 Wick 回传。
 
-[rot]: https://github.com/ACACIA0047/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
-[ana]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[rot]: https://github.com/TheorySwampland/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
+[ana]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
 [fin]: finite-spectrum.md
 [ref]: reflected-translation.md
 

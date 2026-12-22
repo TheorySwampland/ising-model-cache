@@ -586,7 +586,7 @@ floor, full real-mesh uniqueness, and conformal target remain open.
   source losses when a reverse record reconstruction is needed.
 
 [QM]: ../../critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
-[LO]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
+[LO]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
 [MD]: magnetic-defect-window.md
 [SM]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/source-matching.md
 [OP]: ../../critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md

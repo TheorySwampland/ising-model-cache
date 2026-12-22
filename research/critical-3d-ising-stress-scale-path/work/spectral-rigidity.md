@@ -2,7 +2,7 @@
 
 设原磁矩子列的协方差为 $\gamma\delta_0+\int Y_m\,\rho(dm)$，$Y_m(x)=e^{-m|x|}/(4\pi|x|)$。若 $\rho$ 支撑于 $[m_-,m_+]$，$0<m_-\le m_+<\infty$，则原磁场的联合矩是该协方差的完整 Gaussian 配对。这包括有限多个严格正质量，也包括上述区间中的连续谱。它是已有重建与广义自由场判据在本子列的推论。无需对各质量分量的相互独立性作假设。
 
-平行单元也得到了同一刚性定理，并给出了 OS 重构及单质量解析延拓的证明。这里进一步用固定磁窗的实空间旋度给出候选误差的显式正下界。[平行单元的谱刚性证明](https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/spectral-rigidity.md)
+平行单元也得到了同一刚性定理，并给出了 OS 重构及单质量解析延拓的证明。这里进一步用固定磁窗的实空间旋度给出候选误差的显式正下界。[平行单元的谱刚性证明](https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/spectral-rigidity.md)
 
 **同一二点的两个可测条件。** 更一般地，设正则部分写成上述正 Yukawa 混合，仅假设协方差的局部有限性，等价于 $\int(1+m^2)^{-1}\rho(dm)<\infty$（在单位球积分 $Y_m$ 即可）。置 $F(r)=4\pi r C_{\rm reg}(r)=\int e^{-mr}\rho(dm)$。对这条实际子列，只要
 $$
@@ -63,14 +63,14 @@ $$
 
 若高阶完全欧氏不变性另有证明，(1) 第一项可以去掉。对于同时含零质量原子与另一质量的谱，该长程积分发散；仅凭已引的旋转定理不能消去完整欧氏不变这一前提。[单质量四点证明](single-mass.md)另行处理零质量及其白噪声叠加。没有断言原临界模型必有任何所列子列。
 
-[moments]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
-[split]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md
-[rotation]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md
-[regular]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md
-[compact]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
+[moments]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+[split]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md
+[rotation]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md
+[regular]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md
+[compact]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
 [ee]: https://fiteoweb.unige.ch/~eckmannj/ps_files/Eckmann-Epstein1979_Article_Time-orderedProductsAndSchwing.pdf
 [baumann]: https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Mathematical%20Physics/PDF/V27/JMP1986V27N03.pdf#page=168
 [ffs]: https://webspace.science.uu.nl/~ferna107/papers/root.pdf#page=408
-[four]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
-[sus]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
-[stress]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[four]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
+[sus]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
+[stress]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md

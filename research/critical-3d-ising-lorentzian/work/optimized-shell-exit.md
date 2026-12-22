@@ -42,7 +42,7 @@ $$
                   \le {V_v(H_0)\over h}\le C . \tag{3}
 $$
 
-零费用时相应零分子项置零。这里 $g_t$ 可随真空环境及清除历史改变。漂移等于各时钟根上协方差的平方和。[有限图原式 (5)、(66)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
+零费用时相应零分子项置零。这里 $g_t$ 可随真空环境及清除历史改变。漂移等于各时钟根上协方差的平方和。[有限图原式 (5)、(66)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
 
 还能在任何固定强度 $s$ 先看完真实余图，再给 $H_s$ 的所有后续删点图选择一个共同最优壳权。具体在这些图的所有线性不等式 $C_{H'}(u,v)\le C_{H'}(g,v)$、$g\ge0$ 下极小化 $\|g\|_2$，记所得值为 $N_s$。有限图上约束有限且可行，例如以固定核 $I_R$ 的整个边界作一次 Simon–Lieb。剩余图的双真空和将来时钟遵循同一清除律。条件于 $s$ 时的历史，用 [壳源方差耗散](stopped-shell-contact.md) 至 $t>s$，在 $R^{3/2}N_s\le L$ 上得到条件平均 $f_t/h\le C L/\sqrt{t-s}$；在补事件用 $f_t\le C_H(u,v)\le Ch$。因此在本页假定的正残余记录，对每个固定 $s,L$ 有
 

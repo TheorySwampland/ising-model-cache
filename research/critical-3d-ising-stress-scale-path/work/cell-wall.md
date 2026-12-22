@@ -52,4 +52,4 @@ $$
 
 对 $S_R(h)$，条件投影正交分解普通方差。原剪切在正应变小球内对稀疏选取的单点的条件方差之和，在取平均后至少为 $c_h R^3$，见[原单点有限能量证明](conditional-shear-noise.md)。对大 $L\ll R$ 可把所选离散点全置于离墙和模板边缘固定宽度以外：剩余内点占固定正比例，仍可取间距大于五的集合。给除这些点外的所有自旋，$P_a S_R$ 已固定。全方差公式因此给 $\mathbb E\operatorname{Var}(S_R\mid V_a)\ge c_h R^3$，常数无需随 $L$ 趋零。相隔读数完全相同的两个原单层插入因而可以相差一项体积阶方差。这里没有确定随着 $L\to\infty$ 留在稀疏墙上的体积方差比例，也没有从消元本身推出原单位剪切的平移荷非零。
 
-[fold]: https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[fold]: https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md

@@ -71,7 +71,7 @@ $$
  \le C G(z,0)[G(z,0)-G(z,2)]
  \le C\frac{q(cr)^2}{r^2}\le\frac C{r^4}.
 $$
-Here q(s) is the axial two-point function. The penultimate estimate is the coordinate-sheet reflection difference bound (2) of [the original exterior-variance calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/critical-exterior-variance-power.md), followed by infrared. This uses the two-point difference only *after* exhausting the transverse section at fixed x,y; no monotonicity of a difference in the finite section is needed. Summing over any finite S at lattice distance at least L from y and using additivity gives
+Here q(s) is the axial two-point function. The penultimate estimate is the coordinate-sheet reflection difference bound (2) of [the original exterior-variance calculation](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/critical-exterior-variance-power.md), followed by infrared. This uses the two-point difference only *after* exhausting the transverse section at fixed x,y; no monotonicity of a difference in the finite section is needed. Summing over any finite S at lattice distance at least L from y and using additivity gives
 $$
  \limsup_{\rm section}\langle B_y,K_a(S)B_y\rangle_\pi
  \le C/(aL^2).

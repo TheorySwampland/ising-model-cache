@@ -1,4 +1,4 @@
-请实际推进三维最近邻 Ising 的非高斯标度子列问题。先读新 unit 的 [ENTRY](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/ENTRY.md)、[问题](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/input/problem.md) 和 [固定版本的输入](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/input/source.md)。输入包含当前 backend unit 和更早的主仓、cache unit。只读旧 unit；新推导写在新 unit，若 WebUI 无法写仓库，就给出可直接保存的 Markdown。不要推送。
+请实际推进三维最近邻 Ising 的非高斯标度子列问题。先读新 unit 的 [ENTRY](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/ENTRY.md)、[问题](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/input/problem.md) 和 [固定版本的输入](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/input/source.md)。输入包含当前 backend unit 和更早的主仓、cache unit。只读旧 unit；新推导写在新 unit，若 WebUI 无法写仓库，就给出可直接保存的 Markdown。不要推送。
 
 目标：在精确临界耦合、零场、无限体积自由态中，证明一个方差归一化磁化场的非高斯子列。可以沿用已证紧性和矩收敛；不必先构造完整 CFT。
 

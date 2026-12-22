@@ -26,7 +26,7 @@ does not eliminate the degree-three or degree-five **spin** monomials:
 those monomials can, and do, have a one-color component.
 
 **Concurrent result.** During final synchronization, session 8 published
-[six-neighbor-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md),
+[six-neighbor-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md),
 SN1–SN42. The full note was then read. It independently derives the
 same complete-cluster radial-penalty comparison, distinct-cluster bound
 and higher-color decay, and additionally projects the correction onto
@@ -83,7 +83,7 @@ In particular,
 \]
 
 This is the amplitude/FK law also used in session 8's
-[actual quartic current note, QCP19--QCP23](https://github.com/ACACIA0047/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md).
+[actual quartic current note, QCP19--QCP23](https://github.com/TheorySwampland/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md).
 No claim about the law remaining after a **physical current source
 path** is made. Here an entire FK cluster is revealed, and its changed
 radial boundary potential is kept exactly.
@@ -433,7 +433,7 @@ Then
 
 The last inequality uses the newly inherited actual-sign lower
 bound from session 8,
-[block-projection-closure.md, PC7--PC9](https://github.com/ACACIA0047/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md).
+[block-projection-closure.md, PC7--PC9](https://github.com/TheorySwampland/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md).
 Its proof through Section 2 was read in full: the physical
 Duminil-Copin--Panis estimate is combined with infrared/MMS
 susceptibility interpolation, then the actual physical/sign variance
@@ -846,7 +846,7 @@ cluster-variance questions in NG29 and NG41 are unchanged.
   [QT](quartic-transfer.md): translated-cube, oscillation and
   full-Schwartz-field estimates. Their unchanged proofs are inherited.
 - Session 8 at
-  [50b67e30](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c),
+  [50b67e30](https://github.com/TheorySwampland/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c),
   quartic-current-projection.md, Sections 1--5 and QCP18--QCP24:
   exact annealed FK law, actual sign/physical comparison and no
   infinite critical FK cluster; and block-projection-closure.md,

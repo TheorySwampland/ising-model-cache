@@ -81,7 +81,7 @@ $$
                 \le {\|g\|_2^2\over ta_R}.
 $$
 
-该代数对任意有限查询集适用。也可由 $-\partial_t E V_g(H_t)=a_R E\sum_{z\in S_R}C_{H_t}(g,z)^2$、$g$ 完全支撑在 $S_R$ 和 Cauchy–Schwarz 直接积分。[有限图清除式 (66)、(69)、混合源 (74)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
+该代数对任意有限查询集适用。也可由 $-\partial_t E V_g(H_t)=a_R E\sum_{z\in S_R}C_{H_t}(g,z)^2$、$g$ 完全支撑在 $S_R$ 和 Cauchy–Schwarz 直接积分。[有限图清除式 (66)、(69)、混合源 (74)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
 
 由 (4)、协方差 Cauchy–Schwarz、$V_v(H_t)\le V_v(H)$ 和 Jensen，
 

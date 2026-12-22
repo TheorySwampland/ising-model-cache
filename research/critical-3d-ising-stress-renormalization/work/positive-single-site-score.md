@@ -12,7 +12,7 @@ $$
          \operatorname{Var}J_R(h)\le C_h R^5 V_b/\chi_l
                       =o\!\left(R^5V_b/(\log R)^{2/3}\right).           \tag{2}
 $$
-末步用原临界[全半径严格磁化率下界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。这给[增加磁次数的体白涨落消去](single-site-score-relaxation.md)一个显式格距速度。块内分配使用有界体积中的原条件 Gibbs 律，无辅助自旋留在最终算符中。
+末步用原临界[全半径严格磁化率下界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)。这给[增加磁次数的体白涨落消去](single-site-score-relaxation.md)一个显式格距速度。块内分配使用有界体积中的原条件 Gibbs 律，无辅助自旋留在最终算符中。
 
 ## 每个真实边界上的分解
 
@@ -54,7 +54,7 @@ $$
  \le\|k\|_\infty\operatorname{Var}_\eta M_D/s_l
  \le C b^{-4}.
 $$
-第一步用块内有外场的 FKG；第二步用任意实外场协方差由相同图零场协方差上盖，再用删边后的零场单调比较，故 $\operatorname{Var}_\eta M_D\le C l^3\chi_l$。[临界自由盒比较所用的外场定理](https://github.com/ACACIA0047/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md) 两块合计至多 $Cb^{-8}$，对相对位移求和至多 $C b^{-5}\le C V_b/\chi_l$。乘 $R^2$ 及锚数，结合 (4) 即得 (2) 的方差界，只须 $\delta$ 足够小。
+第一步用块内有外场的 FKG；第二步用任意实外场协方差由相同图零场协方差上盖，再用删边后的零场单调比较，故 $\operatorname{Var}_\eta M_D\le C l^3\chi_l$。[临界自由盒比较所用的外场定理](https://github.com/TheorySwampland/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md) 两块合计至多 $Cb^{-8}$，对相对位移求和至多 $C b^{-5}\le C V_b/\chi_l$。乘 $R^2$ 及锚数，结合 (4) 即得 (2) 的方差界，只须 $\delta$ 足够小。
 
 ## 同一增长半径上的所有磁接触
 

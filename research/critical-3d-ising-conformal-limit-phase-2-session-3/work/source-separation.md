@@ -666,6 +666,6 @@ $B_R$ 或 $Q_R(\varepsilon)$ 在指定无界尺度族上的严格正下界，
   §4–5、SP10 与 SP18。该稿支付完全重复源的 $O(a^3)$ 误差，
   保留其 M0 前提；本文的宏观近对剥离不以其 M0 为输入。
 
-[M]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md
-[S]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md
+[M]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md
+[S]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md
 

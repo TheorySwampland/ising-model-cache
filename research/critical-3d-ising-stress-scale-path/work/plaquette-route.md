@@ -68,4 +68,4 @@ $$
 $$
 严格号取自中心处 $U_f\partial_2U_g>0,\partial_2U_f=0$ 及连续性。两路各自的大一级不能被解释成非零原格应力幅度，式 (5) 给出两个真正分离正窗上的具体反例。
 
-[transport]: https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflection-transport.md
+[transport]: https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflection-transport.md

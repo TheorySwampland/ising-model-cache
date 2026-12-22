@@ -5,7 +5,7 @@
  L(n)=\frac{M(2n)+M(3n)}{M(n)},\qquad
  \rho=\limsup_{n\to\infty}\frac{\log\chi_n}{\log n}\in[3/2,2].
 \]
-指数范围用[原临界磁化率的上增长指数](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)及红外上界。下列两个结论适用于同一个未改变原点和温度的 FK 律：
+指数范围用[原临界磁化率的上增长指数](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)及红外上界。下列两个结论适用于同一个未改变原点和温度的 FK 律：
 \[
  \limsup_n L(n)\ \ge\ 2^\rho+3^\rho,                                      \tag{1}
 \]
@@ -43,7 +43,7 @@
  P_n\le C\chi_n/n ,\qquad
  E_n:=\chi_n P_n/n^2\le C(\chi_n/n^{3/2})^2 .                               \tag{5}
 \]
-有限多个小 $j$ 项由 $\chi_n/n\gtrsim n^{\alpha-1}$ 吸收。这里的 $P_n$ 是未经归一的平面积分。所用的外部研究输入是仓库同一精确临界态的[极小费用定理，式 (1)、(2)、(12)](https://github.com/ACACIA0047/ising-model-cache/blob/c4475a0aeee8e19940a400c72da555cc38dade2f/research/critical-3d-ising-lorentzian/work/gaussian-scale-orbit.md)。该定理给出：若 $\liminf E_n<\infty$，在实现这个下极限的序列上 $\chi_n/n^{3/2}\to0$，同时 $P_n/\sqrt n\to\infty$。其比值 $nP_n/\chi_n$ 遂无界，与 (5) 第一式矛盾。故 $E_n\to\infty$，(5) 第二式给 (2) 的第一项。
+有限多个小 $j$ 项由 $\chi_n/n\gtrsim n^{\alpha-1}$ 吸收。这里的 $P_n$ 是未经归一的平面积分。所用的外部研究输入是仓库同一精确临界态的[极小费用定理，式 (1)、(2)、(12)](https://github.com/TheorySwampland/ising-model-cache/blob/c4475a0aeee8e19940a400c72da555cc38dade2f/research/critical-3d-ising-lorentzian/work/gaussian-scale-orbit.md)。该定理给出：若 $\liminf E_n<\infty$，在实现这个下极限的序列上 $\chi_n/n^{3/2}\to0$，同时 $P_n/\sqrt n\to\infty$。其比值 $nP_n/\chi_n$ 遂无界，与 (5) 第一式矛盾。故 $E_n\to\infty$，(5) 第二式给 (2) 的第一项。
 
 用 (4) 取固定大整数 $K$ 使 $\chi_{Kn}\ge2\chi_n$。由于外壳上 $G(x)\le q(n)$，有 $\chi_n\le\chi_{Kn}-\chi_n\le C_K n^3 q(n)$。对 $n\le |z|_\infty\le sn$，MMS 的另一侧比较给 $G(z)\ge q(\lceil 3sn\rceil)\gtrsim_s\chi_n/n^3$。这使 (2) 对所有方向成立。在该壳上求平方和，下界是 $c_s\chi_n^2/n^3\to\infty$；再累加二进壳并取 Cesàro 平均，即得总泡图结论。此处的壳有固定相对厚度。
 

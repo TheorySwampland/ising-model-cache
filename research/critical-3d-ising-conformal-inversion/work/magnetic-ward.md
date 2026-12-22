@@ -46,7 +46,7 @@ $$
 
 在第 $a$ 个坐标中按投影大小排列端点，将相邻投影的正间距写为 $\gamma_{a,j}$。模掉共同平移后，用相对间距 $y_{a,j}$ 作坐标，把每个间距改为 $\gamma_{a,j}(1+y_{a,j})$。在固定的小实立方体内三套排序均保持，全部点对距离至少为原值的固定倍数。只改变一个 $y_{a,j}$ 即沿 $e_a$ 平移相应上半簇。正交性保证其余两套坐标不变。在任一实参数点，这个切口的宽度与原 $\gamma_{a,j}$ 可比。
 
-[原格反射正性的严格切口证明，第 (11)–(14) 式](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)于是给每个相对间距变量一个固定的单变量复邻域，其余变量取实，裸 $n$ 点矩的统一上界为 $C_n d^{-n\Delta}$。具体地，实际平移的圆盘半径正比于此切口的宽度，除以 $\gamma_{a,j}$ 后得到固定半径。反射后的各组点相距至少 $c_n d$，Riesz 配对上界给出所示幅度。取一个更小的实立方体，各变量都有共同的 Bernstein 椭圆。若椭圆参数为 $R>1$，维数为 $D=3(n-1)$，张量 Chebyshev 系数满足
+[原格反射正性的严格切口证明，第 (11)–(14) 式](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)于是给每个相对间距变量一个固定的单变量复邻域，其余变量取实，裸 $n$ 点矩的统一上界为 $C_n d^{-n\Delta}$。具体地，实际平移的圆盘半径正比于此切口的宽度，除以 $\gamma_{a,j}$ 后得到固定半径。反射后的各组点相距至少 $c_n d$，Riesz 配对上界给出所示幅度。取一个更小的实立方体，各变量都有共同的 Bernstein 椭圆。若椭圆参数为 $R>1$，维数为 $D=3(n-1)$，张量 Chebyshev 系数满足
 $$
  |b_\nu|\le C_n d^{-n\Delta}R^{-\max_a\nu_a}
           \le C_n d^{-n\Delta}R^{-|\nu|/D}.

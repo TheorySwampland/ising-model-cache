@@ -68,7 +68,7 @@ rate in three dimensions.
 ## 2. Precisely adopted original-model theorem
 
 The full frozen source
-[Local odd observable and the spin field](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md)
+[Local odd observable and the spin field](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md)
 was read in this continuation. Its statement, bounded parity
 insertion, two-distant-insertion argument, and bulk passage give
 the following original-model input.

@@ -160,7 +160,7 @@ $$
  \qquad c_tD_i\le\mu_c^{\otimes2}A_i\le C_tD_i . \tag{9}
 $$
 
-设 $a_J=\mu_c^{\otimes2}A_J$，则 $a_J\ge c_t b_J\to\infty$。所用的高阶符号只来自正磁化的 Lee–Yang 乘积。[Newman–Wu，正加权磁化的 Lee–Yang 性质](https://arxiv.org/html/1708.08820v3#S1) · [正源乘积的推导](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md)
+设 $a_J=\mu_c^{\otimes2}A_J$，则 $a_J\ge c_t b_J\to\infty$。所用的高阶符号只来自正磁化的 Lee–Yang 乘积。[Newman–Wu，正加权磁化的 Lee–Yang 性质](https://arxiv.org/html/1708.08820v3#S1) · [正源乘积的推导](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md)
 
 对每个实 $s$ 有真实的中心化指数上界，
 

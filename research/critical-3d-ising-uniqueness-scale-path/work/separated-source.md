@@ -18,7 +18,7 @@ $$
 $$
 这里 $z$ 可为复数；在特征函数中取 $z=it$。高斯因子是局部配对的生成函数。有符号源的 $v^{<}_{R,\epsilon}(f)$ 可以有符号，(1) 不依赖它的正性。
 
-证明使用[原格点配对递推 (5)–(6)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)。对指定一对标号 $i,j$，$S_n-S_2^{ij}S_{n-2}^{\widehat{ij}}$ 非负，且不超过配对中把 $i$ 连向 $j$ 以外标号的所有 Wick 项之和。记 $W_P$ 为一个完整标号配对 $P$ 的二点函数乘积测度，各因子用不相交的变量。上述原子测度递推允许重复坐标。
+证明使用[原格点配对递推 (5)–(6)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)。对指定一对标号 $i,j$，$S_n-S_2^{ij}S_{n-2}^{\widehat{ij}}$ 非负，且不超过配对中把 $i$ 连向 $j$ 以外标号的所有 Wick 项之和。记 $W_P$ 为一个完整标号配对 $P$ 的二点函数乘积测度，各因子用不相交的变量。上述原子测度递推允许重复坐标。
 
 在 (1) 右侧乘积按 $z$ 展开并乘回 $n!$，得到对部分配对 $M$ 求和。$M$ 中的每一对必须相距至多 $\epsilon$，剩余标号须两两相距大于 $\epsilon$。被积权重是 $M$ 的二点函数乘积与剩余标号的原自旋关联的乘积。对一组固定的坐标，连起所有距离至多 $\epsilon$ 的标号。
  

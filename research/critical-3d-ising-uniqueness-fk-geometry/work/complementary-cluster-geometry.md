@@ -42,7 +42,7 @@
 
 (3) 中一族可数的测试足以读出这种完整几何。$u^2$ 给 $Q$；对任意整数 $n\ge3$，把 $u^n$ 的二阶导数在 $T$ 以上截平，积分两次得到允许的 $\phi_{n,T}$。对质量趋零的簇，当 $T>0$ 时 $\phi_{n,T}(u)=u^n$，其总和至多 $\eta^{n-2}Q(w)$。故这些测试沿几何收敛列连续，且可先取格距极限再令 $T\to\infty$。对每枚极限样本 $\sup_C\mu_C(w)\le\sqrt{Q(w)}$，于是恢复 $\sum_C\mu_C(w)^n$。以非负有理组合改变窗 $w$ 并极化，恢复所有次数至少三的混合幂和。在一组有限窗的支撑上取保护窗 $W\ge1$，这些幂和就是有限测度 $\sum_C\mu_C(W)^3\delta_{(\mu_C(W),\mu_C(w_1),\ldots)}$ 的各阶矩。给定样本，各坐标有界，矩唯一确定这份测度；在 $\mu_C(W)>0$ 处除去三次权即可恢复点计数。可数窗穷尽给出所称无序族。
 
-若体场切线是高斯，所有 $\Delta_R(w,v)\to0$，由原磁化的均匀矩界即可传递四阶矩。式 (3) 使两类几何测试的联合 Laplace 变换因子化。因此**每个联合几何切线上，两类完整无色几何独立且同分布**。反过来，只要某一联合切线上两类 $Q$ 独立，(1) 和一致高阶矩就给 $\Delta(w,v)=0$。极化及非负窗的分解得所有四阶 Wick 缺口为零，Ising 的[四点高斯判别](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给出整场高斯。若一对有界的单调簇质量统计沿无穷多个尺度保持严格负协方差，(2) 则给出原模型四点缺口的定量下界。
+若体场切线是高斯，所有 $\Delta_R(w,v)\to0$，由原磁化的均匀矩界即可传递四阶矩。式 (3) 使两类几何测试的联合 Laplace 变换因子化。因此**每个联合几何切线上，两类完整无色几何独立且同分布**。反过来，只要某一联合切线上两类 $Q$ 独立，(1) 和一致高阶矩就给 $\Delta(w,v)=0$。极化及非负窗的分解得所有四阶 Wick 缺口为零，Ising 的[四点高斯判别](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给出整场高斯。若一对有界的单调簇质量统计沿无穷多个尺度保持严格负协方差，(2) 则给出原模型四点缺口的定量下界。
 
 ## 互斥在多小的尺度上消失
 

@@ -37,7 +37,7 @@ $$
 
 ## 用原格点磁压选择这样的分量
 
-写 $K_R=R^3P(b_R)$ 为均匀临界原格点自由能增量在原归一强度的读数。如一列真实场及其扩展非负标记收敛到 $(\mu,k)$，其中标记是 $K_R$、允许 $k=\infty$，则 $P_\mu(1)\le k$。对每个固定二幂盒，原格[单格棋盘磁源上界 SG1](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/source-growth.md)给盒压不超过 $\#(R Q_L\cap\mathbb Z^3)P(b_R)$；先传极限并除以 $L^3$，再取上述上确界即可。
+写 $K_R=R^3P(b_R)$ 为均匀临界原格点自由能增量在原归一强度的读数。如一列真实场及其扩展非负标记收敛到 $(\mu,k)$，其中标记是 $K_R$、允许 $k=\infty$，则 $P_\mu(1)\le k$。对每个固定二幂盒，原格[单格棋盘磁源上界 SG1](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/source-growth.md)给盒压不超过 $\#(R Q_L\cap\mathbb Z^3)P(b_R)$；先传极限并除以 $L^3$，再取上述上确界即可。
 
 在一列趋长的二幂前缀中，若存在固定 $K<\infty$ 使 $K_{2^j}\le K$ 的比例下极限为 $d>1/3$，便能选到 (1) 的非高斯复返切线。具体地，取带压力标记的前缀占据极限，其场边缘为不变概率。有限内禀压力的场所占权重 $e\ge d$：闭集标记 $[0,K]$ 用 Portmanteau，再用上一段的盒压传递。对球质量对数比的前缀均值，固定微观起点的望远镜求和及 $H_R\gtrsim R^{4/3}$ 给整份占据均值至少 $4/3$。这里格点位移球质量在每一固定倍率随场律收敛，球面无质量，原单位球与立方体可比，可用[球质量尺度比较](magnetic-tail-scale.md)。有限压力事件为不变集，其外的两点平均斜率至多为二。遍历分解中必有一枚有限压分量满足
 $$

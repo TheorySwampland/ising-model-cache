@@ -577,4 +577,4 @@ scopes; unchanged proofs were not independently audited.
 [PC7]: block-projection-closure.md
 [UD10]: unrestricted-source-decoupling.md
 [MBO]: mesoscopic-odd-observations.md
-[GF]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-geometric-flow.md
+[GF]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-geometric-flow.md

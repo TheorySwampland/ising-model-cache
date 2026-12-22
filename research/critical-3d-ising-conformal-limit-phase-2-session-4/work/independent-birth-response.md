@@ -720,11 +720,11 @@ ones. No signed Loewner comparison or independent-spin replacement
 is used.
 
 Sources: [DSS, Corollary 1.3](https://arxiv.org/html/2107.09243v3);
-[session 3 pin-poissonization, PP18--PP19](https://github.com/ACACIA0047/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
+[session 3 pin-poissonization, PP18--PP19](https://github.com/TheorySwampland/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
 for the full fixed-terminal path entropy;
-[session 4 pin-selection, PS21--PS23](https://github.com/ACACIA0047/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-selection.md)
+[session 4 pin-selection, PS21--PS23](https://github.com/TheorySwampland/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-selection.md)
 for the exact actual variance evolution;
-[session 3 response-record, RR4--RR6](https://github.com/ACACIA0047/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md)
+[session 3 response-record, RR4--RR6](https://github.com/TheorySwampland/ising-model-cache/blob/97a289a2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md)
 for full counts and the ordered triple-mark response convention.
 
 ## 8. The ordinary physical boundary has vanishing sequential regression
@@ -993,13 +993,13 @@ No other unit was modified. The manuscript records exploratory proofs
 and the exact remaining localization problem; it does not claim an
 independent audit or a solution of Physics Atlas #13.
 
-[PP]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
-[S3PS]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md
-[S3IP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
-[S3CT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
-[S3MT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-transfer.md
-[RR]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md
-[SCH]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md
+[PP]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
+[S3PS]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md
+[S3IP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
+[S3CT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
+[S3MT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/marked-response-transfer.md
+[RR]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md
+[SCH]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md
 [DSS]: https://arxiv.org/html/2107.09243v3
 [ADC]: https://arxiv.org/html/1912.07973v4
 [CONT]: https://arxiv.org/html/1311.1937v3

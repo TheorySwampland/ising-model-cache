@@ -473,7 +473,7 @@ The elementary fair-average truncation bound gives
 \]
 when \(\sum_i e^{\lambda_A|i|_\infty}\delta_iA<\infty\).
 The same device is recorded in session 9's
-[quasilocal-odd-matching.md](https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md),
+[quasilocal-odd-matching.md](https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md),
 QM10. That note's magnetic projection is under the original
 Ising law; no projection theorem from it is transferred to
 \(\nu_g\) here.
@@ -970,7 +970,7 @@ not impose a separate moment-convergence premise.
 ## 7. Relation to concurrent observable work and the remaining step
 
 The contemporaneous session 8
-[heatbath-observable-quotient.md](https://github.com/ACACIA0047/ising-model-cache/blob/3834f4e5dcebec5918a7cbb658a7b5bc925a9268/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md)
+[heatbath-observable-quotient.md](https://github.com/TheorySwampland/ising-model-cache/blob/3834f4e5dcebec5918a7cbb658a7b5bc925a9268/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md)
 was read through HO21 during this batch. HO7--HO13 already
 give a broader nonlinear-source and sub-Gaussian estimate
 for fields \(B_x(s)(s_x-q_x(s))\), with \(B_x\) independent

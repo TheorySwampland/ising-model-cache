@@ -4360,7 +4360,7 @@ Verification: `review`
 
 Upstream:
 
-* `rules_out` route: Rules out averaging the displayed coarse full-cut Q_K^(3/2) majorant as an unweighted proof step, including positive integrable initial-mark restrictions, and an unweighted positive Z_K(t) moment budget for change of measure at physical field strength. It does not rule out localized/current-dependent weighting or B41’s pointwise and t≈Q_K^(−1/2) normalized statements. · toward [https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md](https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md) (no entry)
+* `rules_out` route: Rules out averaging the displayed coarse full-cut Q_K^(3/2) majorant as an unweighted proof step, including positive integrable initial-mark restrictions, and an unweighted positive Z_K(t) moment budget for change of measure at physical field strength. It does not rule out localized/current-dependent weighting or B41’s pointwise and t≈Q_K^(−1/2) normalized statements. · toward [https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md) (no entry)
     * Evidence: Source 4
 
 Downstream: none recorded

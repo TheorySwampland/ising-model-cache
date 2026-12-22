@@ -619,7 +619,7 @@ The mathematical inputs adopted here are specific:
   family. CT10--CT17 instead use the original cubic kernel and its
   actual pin events, while explicitly changing the core law.
 * Session 2,
-  [balaban-boundary-mode.md](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-boundary-mode.md),
+  [balaban-boundary-mode.md](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-boundary-mode.md),
   blob `6b97d4ab3af8edade378ac925538d4fcf13a4053`, BM5/BM10,
   BM13--BM19 and BM37--BM38: original neutral-flow Laplace bound,
   deterministic polynomial frame, exponential-square estimate and
@@ -645,7 +645,7 @@ The fifth-batch source check read the relevant projection and scope
 sections of two concurrent notes at the stated frozen main:
 
 * Session 7,
-  [observable-projection-energy.md](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md),
+  [observable-projection-energy.md](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md),
   blob `24f36ca3dd163208c0e62f71b49653acf4e43ecc`, OP35--OP46
   and OP49--OP57. It gives a finite conditional-block/halo scalar
   projection test and a Poisson-energy Gram test under its actual
@@ -658,7 +658,7 @@ sections of two concurrent notes at the stated frozen main:
   **source regularity across the SH core tilt class**, including its
   exact entropy scale and full covariance control.
 * Session 1,
-  [retained-response-17.md](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-17.md),
+  [retained-response-17.md](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-17.md),
   blob `c7b491588e5f2406ada1c680a68c3504d8388031`, NR29--NR31
   and Section 8. Its paid articulation-class example allows a
   collective growing covariance mode, but its star degree grows
@@ -677,7 +677,7 @@ A bounded source synchronization at main
 `2b4400ed76ca5dc281ce0b6d05c7d4be92691549` read the new session-8
 and session-5 status summaries and directly relevant scope sections.
 Session 8's
-[changing-law-odd-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/changing-law-odd-projection.md),
+[changing-law-odd-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/changing-law-odd-projection.md),
 CP2--CP10, transports original-law odd projection under an all-record
 small conditional half-log-odds defect and its magnetic-response
 window. Its observable family is precompact in summed oscillations;
@@ -686,7 +686,7 @@ requires additional entropy control. These are substantial paid
 law-change results, but their defect hypothesis is not supplied by
 CT17, and they are not a source-weighted strong-projector estimate
 for the growing exterior-conditioned boundary covariance. Its
-[block-contact-source-flow.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md),
+[block-contact-source-flow.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md),
 BC21 and Section 8, upgrades OP's finite predictor certificate to
 whole nonlinear sources while retaining the unproved convergence
 of its predictor defect. The same status distinguishes the resolvent
@@ -695,13 +695,13 @@ even-law comparison from arbitrary core reweightings; EC retains
 thermal and phase costs.
 
 Session 5's
-[analytic-emission-compression.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/analytic-emission-compression.md),
+[analytic-emission-compression.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/analytic-emission-compression.md),
 AE30--AE31 and Section 9, controls complete specified scalar Gaussian
 source kernels with polylogarithmic expected record information,
 preserving the correlated prior and its natural-source reweighting.
 It explicitly leaves that prior's interaction and response
 uncontrolled. Its
-[quantitative-action-localization.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/quantitative-action-localization.md),
+[quantitative-action-localization.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/quantitative-action-localization.md),
 QL30 and Section 11, supplies a quantitative growing-window source
 comparison, rather than just compactness, with paid finite-boundary,
 magnetization and source costs. The required action range may greatly

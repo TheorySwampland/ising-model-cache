@@ -35,8 +35,8 @@ certification or a priority claim. Unchanged proofs were not
 re-audited.
 
 The preceding sixteenth-batch commit is
-[b40cb0aa](https://github.com/ACACIA0047/ising-model-cache/commit/b40cb0aa6ca8714bb22e7c1a26a20652c80cafc0);
-its full [handoff](https://github.com/ACACIA0047/ising-model-cache/blob/b40cb0aa6ca8714bb22e7c1a26a20652c80cafc0/research/critical-3d-ising-conformal-limit-phase-2-session-7/output/status.md)
+[b40cb0aa](https://github.com/TheorySwampland/ising-model-cache/commit/b40cb0aa6ca8714bb22e7c1a26a20652c80cafc0);
+its full [handoff](https://github.com/TheorySwampland/ising-model-cache/blob/b40cb0aa6ca8714bb22e7c1a26a20652c80cafc0/research/critical-3d-ising-conformal-limit-phase-2-session-7/output/status.md)
 retains ERC/PTC/IES/TMT and the earlier interfaces with
 their stated scopes.
 

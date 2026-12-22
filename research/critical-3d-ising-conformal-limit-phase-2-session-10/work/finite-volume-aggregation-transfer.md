@@ -1,7 +1,7 @@
 # Finite-volume aggregation: paid boundary errors and a stronger original base
 
 Date: 2026-10-28 (America/Los_Angeles). Eighth exploration batch.
-Read baseline: ACACIA0047/ising-model-cache at
+Read baseline: TheorySwampland/ising-model-cache at
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 The repository guide, complete unit entry, problem and direction were
 read. These are author derivations and new acceptance arithmetic, not

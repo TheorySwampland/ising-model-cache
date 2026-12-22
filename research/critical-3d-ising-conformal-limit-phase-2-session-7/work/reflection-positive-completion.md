@@ -612,7 +612,7 @@ For fixed \(N\ge2\), RC6 and LE3–LE4 show that the complete
 zero-source sign action of RC3 has the same first-order pair action
 as the quartic model, with an even connected remainder of norm
 \(O(g^{-2})\). Apply session 6's
-[WE30–WE35 at 756b875](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md)
+[WE30–WE35 at 756b875](https://github.com/TheorySwampland/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md)
 to that remainder. On a fixed compact positive \(\beta\) interval,
 the surrogate sign correlations are bracketed by the first-order
 ferromagnetic pair family at \(\beta\pm C_Ng^{-2}\).

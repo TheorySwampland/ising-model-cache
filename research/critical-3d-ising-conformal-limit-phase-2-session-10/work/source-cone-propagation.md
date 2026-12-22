@@ -1,7 +1,7 @@
 # Source-cone curvature and a mixed-moment aggregation certificate
 
 Date: 2026-10-29 (UTC). Session-10 seventh exploration batch, starting from
-ACACIA0047/ising-model-cache at
+TheorySwampland/ising-model-cache at
 32083393201365103a4f30769edec0cf21c25e83. The root instructions and the
 complete current unit ENTRY were reread before this work. These are new
 author derivations and an exact algebraic/analytic certificate, not an
@@ -680,7 +680,7 @@ Source boundaries are as follows.
 
 - The fixed-pair PSD theorem and positive-source convexity are
   inherited from
-  [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
+  [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
   Sections 1 and 7, blob
   0737ca3d32e3fbb2078b86e61830b2560bdb92c7. The exact
   two-source restriction, sharp curvature comparison, explicit

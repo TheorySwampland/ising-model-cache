@@ -588,7 +588,7 @@ Connectedness of the component, pin independence, or a count of
 visited sites alone establishes none of these estimates.
 
 Concurrent session 3's
-[current-deletion-flow at d544628b](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/current-deletion-flow.md)
+[current-deletion-flow at d544628b](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/current-deletion-flow.md)
 was read in full before publication. It proves growing-component
 collective deletion with near-total free variance loss, vanishing
 original-source removal, and a fixed-source interaction-pressure floor
@@ -615,7 +615,7 @@ row loss, and failure of free-cluster separation—and a quadratic
 budget for repeated contacts with the same cluster pair.
 
 KC35, using session 6's newly read
-[mass-record-density, MD2/MD23](https://github.com/ACACIA0047/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md),
+[mass-record-density, MD2/MD23](https://github.com/TheorySwampland/ising-model-cache/blob/1b5a50ee7d692275cce2f1408241dd0b99da4908/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/mass-record-density.md),
 pays the original-row reference floor on dyadic scales of lower
 index density at least any prescribed `0<delta<2/3`, with a fixed
 positive threshold depending on that choice and the source profile.

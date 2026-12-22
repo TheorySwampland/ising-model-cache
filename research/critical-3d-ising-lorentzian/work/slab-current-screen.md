@@ -25,9 +25,9 @@ $$
   = C_R(A,B)\,E_{Q_{AB}}e^{-t a_R |K\cap D_R|}+o_R(1) \tag{3}
 $$
 
-于每一固定 $t,D$。在任意有限尺度上，右侧的电流项只是左侧的下界。给定被观察点集 $B_0$，二者差是非负的外部配分函数比分散项。独立掩码的求和把真分量避开所有标记的概率变成 (3) 的指数。进入等式需要以下有限强度估计。[实际预测与完整分量的精确余项 (12)](https://github.com/ACACIA0047/ising-model/blob/5bfbe79dcf785fe7d791ebb30378a10915c806c4/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#prediction-and-its-exact-remainder)
+于每一固定 $t,D$。在任意有限尺度上，右侧的电流项只是左侧的下界。给定被观察点集 $B_0$，二者差是非负的外部配分函数比分散项。独立掩码的求和把真分量避开所有标记的概率变成 (3) 的指数。进入等式需要以下有限强度估计。[实际预测与完整分量的精确余项 (12)](https://github.com/TheorySwampland/ising-model/blob/5bfbe79dcf785fe7d791ebb30378a10915c806c4/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#prediction-and-its-exact-remainder)
 
-三维厚带可用[双真空逐根协方差流 (1)–(7)、(16)–(27)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)的有限图代数。说明使该证明对体积标记适用的全部空间估计。用未归一化的固定非负体形状 $w$，记 $V=E M_w^2\asymp R^6h$、$D_4=-\kappa_4(M_w)$、$h=R^{-3/2}$、$\delta=D_4/(2V^2)$。在固定半径比的标记区上，$\sup F_w\le C R^3h$，$\sup_z[-\kappa(M_w,M_w,M_w,\sigma_z)]\le C D_4/R^3$。后一式用共同平移平均及固定正形状的四阶范数覆盖，同样适用于长方体指示形状。[原证明的体源预算 (8)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#full-profile-on-the-selected-scale)
+三维厚带可用[双真空逐根协方差流 (1)–(7)、(16)–(27)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)的有限图代数。说明使该证明对体积标记适用的全部空间估计。用未归一化的固定非负体形状 $w$，记 $V=E M_w^2\asymp R^6h$、$D_4=-\kappa_4(M_w)$、$h=R^{-3/2}$、$\delta=D_4/(2V^2)$。在固定半径比的标记区上，$\sup F_w\le C R^3h$，$\sup_z[-\kappa(M_w,M_w,M_w,\sigma_z)]\le C D_4/R^3$。后一式用共同平移平均及固定正形状的四阶范数覆盖，同样适用于长方体指示形状。[原证明的体源预算 (8)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#full-profile-on-the-selected-scale)
 
 逐根清除完整真空分量后，将剩余图磁势剖面乘 $\sqrt{a_R/V}$。该剖面鞅的终时平方预算由原式 (6) 的
 
@@ -55,7 +55,7 @@ $$
 
 最优 $l$ 的 $\ell^2$ 平方至多 $C p/(1-p)$。故其格胞常值宏观形状 $l/b_R$ 在固定 $D$ 中有一致 $L^2$ 预算。取弱收敛子列，归一化协方差核在有界区上由三维 $|x-y|^{-3/2}$ 可积上包络、离对角梯度估计而在算符范数下预紧，极限算子紧。于是无 ridge 惩罚的前两项可用其弱极限形状的固定光滑带内逼近取上界，正是 $\|P_{2d} A_e\|^2$。这项近似处理全部精确掩码报告。[平面版本的同一紧性论证](plane-prediction-bound.md)
 
-在 $D$ 中取 $|k|\le dR$ 的有限横向方窗（体测试可在更宽的 $2d$ 带内光滑逼近）。(3) 因而给 $E_{Q_{-+}} e^{-t a_R |K\cap D_R|}$ 一个与固定 $t$ 及窗宽比无关的正下极限。把横窗扩大到所有空间时，只损失原完整源分量逃出 $\Lambda_{MR}$ 的概率，镜像界及强端点两点比较给 $CM^{-3/2}$，可在固定 $R$ 自由耗尽后应用。[源加真空整分量的六面估计](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-contact-localization) 因 $e^{-tX}\le\mathbf1_{X\le u}+e^{-tu}$，先固定大窗，再对任意 $u>0$ 令 $t\to\infty$，即得 (1)。不必在格距趋零前观察无穷强度。
+在 $D$ 中取 $|k|\le dR$ 的有限横向方窗（体测试可在更宽的 $2d$ 带内光滑逼近）。(3) 因而给 $E_{Q_{-+}} e^{-t a_R |K\cap D_R|}$ 一个与固定 $t$ 及窗宽比无关的正下极限。把横窗扩大到所有空间时，只损失原完整源分量逃出 $\Lambda_{MR}$ 的概率，镜像界及强端点两点比较给 $CM^{-3/2}$，可在固定 $R$ 自由耗尽后应用。[源加真空整分量的六面估计](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-contact-localization) 因 $e^{-tX}\le\mathbf1_{X\le u}+e^{-tu}$，先固定大窗，再对任意 $u>0$ 令 $t\to\infty$，即得 (1)。不必在格距趋零前观察无穷强度。
 
 ## 真正横贯厚层的原生质量下尾
 

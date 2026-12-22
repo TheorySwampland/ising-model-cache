@@ -37,7 +37,7 @@ $$
     =\int_0^1\int_0^1\sum_{e,f}\lambda_e\lambda'_f
        \operatorname{Cov}_{\beta+s\lambda+t\lambda'}(E_e,E_f)\,ds\,dt .
 $$
-右侧每个有缺陷键强度的协方差至多是对应未扰动原协方差的固定倍数。确实，对两个交叉配对的避让分子，把两份整数电流每条边按零、正偶、奇合并，权分别为 $1,\cosh J_e-1,\sinh J_e$。避让及源约束都只读这三种状态。只有固定数目的键改变，且强度在紧区间 $[\beta_c/2,\beta_c+\eta_0]$ 中，分子各项及无源分母的权比上下有界，常数与 $x,R,\beta$ 无关。有限盒先证明，固定观测后取自由耗尽即可。另外 $U,V$ 及其倒数有固定界，从对数比的界可还原到协方差本身。按有限个窗口基函数展开并用三角不等式，(1) 对所有所述偶函数成立。固定窗口大小时也对两函数的单位球一致。[已有偶单项式的两腿上界](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/local-vector-contact.md)
+右侧每个有缺陷键强度的协方差至多是对应未扰动原协方差的固定倍数。确实，对两个交叉配对的避让分子，把两份整数电流每条边按零、正偶、奇合并，权分别为 $1,\cosh J_e-1,\sinh J_e$。避让及源约束都只读这三种状态。只有固定数目的键改变，且强度在紧区间 $[\beta_c/2,\beta_c+\eta_0]$ 中，分子各项及无源分母的权比上下有界，常数与 $x,R,\beta$ 无关。有限盒先证明，固定观测后取自由耗尽即可。另外 $U,V$ 及其倒数有固定界，从对数比的界可还原到协方差本身。按有限个窗口基函数展开并用三角不等式，(1) 对所有所述偶函数成立。固定窗口大小时也对两函数的单位球一致。[已有偶单项式的两腿上界](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/local-vector-contact.md)
 
 例如在固定体窗中逐格点任取一致有界、支撑于固定邻域的偶函数 $F_x$。在同一联合极限，
 $$

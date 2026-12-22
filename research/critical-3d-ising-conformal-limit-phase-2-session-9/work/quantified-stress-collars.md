@@ -241,8 +241,8 @@ not a claim that a public theorem already states QSC8 or QSC9.
 
 [CT]: current-stress-local-transport.md
 [CG]: current-contact-growth.md
-[GWR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
-[UQR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
+[GWR]: https://github.com/TheorySwampland/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
+[UQR]: https://github.com/TheorySwampland/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
 
 ## Fourteenth-batch continuation: an unbounded contact at the paid radius
 
@@ -470,7 +470,7 @@ survive an additional factor `R` or `R^2`. No full-source theorem,
 derivative-enhanced vector estimate, global avoidance limit, or
 signed exterior Ward cancellation is obtained from this adoption.
 
-[GOP]: https://github.com/ACACIA0047/ising-model-cache/blob/fda7cbce9b472820753016f19dd642be9f3b9b9c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md
+[GOP]: https://github.com/TheorySwampland/ising-model-cache/blob/fda7cbce9b472820753016f19dd642be9f3b9b9c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/global-growing-odd-projection.md
 
 ## Fifteenth-batch continuation: full sources and adaptive radii
 

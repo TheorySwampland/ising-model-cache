@@ -1,6 +1,6 @@
 # 三维体磁化的中间动量功率趋于负 Wick 平方
 
-取三维最近邻临界零场 Ising 自由态，设 $q(R)=G(Re_1)=R^{-1}\ell(R)$，其中 $\ell$ 正慢变，且 $\Lambda_R=1+\sum_{j=1}^R q(j)\to\infty$。在 $q(R)$ 规范下，两点极限为 $C(x-y)=|x-y|^{-1}$。穿孔紧集上的二点收敛及局部 Potter 上界排除接触项，原场的 Coulomb 刚性继而给每个固定光滑磁化测试及其混合矩的高斯极限。记该连续场为 $\Phi$。[变化振幅下的协方差与接通估计](nonconstant-coulomb-response.md) · [原场的 Coulomb 刚性证明](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+取三维最近邻临界零场 Ising 自由态，设 $q(R)=G(Re_1)=R^{-1}\ell(R)$，其中 $\ell$ 正慢变，且 $\Lambda_R=1+\sum_{j=1}^R q(j)\to\infty$。在 $q(R)$ 规范下，两点极限为 $C(x-y)=|x-y|^{-1}$。穿孔紧集上的二点收敛及局部 Potter 上界排除接触项，原场的 Coulomb 刚性继而给每个固定光滑磁化测试及其混合矩的高斯极限。记该连续场为 $\Phi$。[变化振幅下的协方差与接通估计](nonconstant-coulomb-response.md) · [原场的 Coulomb 刚性证明](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 给定非零实非负 $a\in C_c^\infty(\mathbb R^3)$。以下三个坐标都作体积平均。写 $d\bar p=d^3p/(2\pi)^3$，定义
 

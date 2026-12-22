@@ -5,7 +5,7 @@ $$
  S(u)=d+\int_{[0,\infty)}\frac{\rho(dy)}{u+y},\quad
  B(u)=-uS'(u),\qquad \alpha_R=2B(u)/S(u).
 $$
-Here $g_c(se_1)=S(2(1-\cos s))$ is the canonical critical axial Fourier covariance. The [native momentum theorem](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) supplies this Stieltjes representation; [relative momentum profile, (2) and its proof](../../critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md) gives $H_R\asymp S(R^{-2})$ and the coordinate comparison below. For all sufficiently large real $R$,
+Here $g_c(se_1)=S(2(1-\cos s))$ is the canonical critical axial Fourier covariance. The [native momentum theorem](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) supplies this Stieltjes representation; [relative momentum profile, (2) and its proof](../../critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md) gives $H_R\asymp S(R^{-2})$ and the coordinate comparison below. For all sufficiently large real $R$,
 $$
                    c\alpha_R\le h_R\le C\alpha_R .                    \tag{1}
 $$
@@ -63,7 +63,7 @@ $$
              p_-(1+\delta/2)\le p_+(1-\delta/2),\qquad
              \delta\le\frac{2(p_+-p_-)}{p_++p_-}.                  \tag{6}
 $$
-In particular, any polynomially deep sequence of heat-weighted white-noise excursions would force different upper and lower susceptibility growth exponents. Existence of the susceptibility exponent at any admissible value suppresses such excursions, even without regular variation. The [strict all-scale growth input](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) yields $H_{R_+}/R_+^{4/3}\to\infty$, whereas the infrared bound gives $H_{R_-}\le C R_-^2$. With (5) this improves the unconditional floor to
+In particular, any polynomially deep sequence of heat-weighted white-noise excursions would force different upper and lower susceptibility growth exponents. Existence of the susceptibility exponent at any admissible value suppresses such excursions, even without regular variation. The [strict all-scale growth input](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) yields $H_{R_+}/R_+^{4/3}\to\infty$, whereas the infrared bound gives $H_{R_-}\le C R_-^2$. With (5) this improves the unconditional floor to
 $$
                               R^{2/5}h_R\longrightarrow\infty.     \tag{7}
 $$

@@ -17,13 +17,13 @@ $H_R$ 即本单元其余文稿的 $\chi_R$。用 $X(\beta)=\sum_xG_\beta(x)$ 区
 
 ## 删去簇内磁源的损失
 
-先在任意有限自由图上取非负 $w$，写 $Y=\sum w_x\sigma_x$，$v=\mathbb E Y^2$，$F_u=\mathbb E[Y\sigma_u]$。使用[有源电流删簇恒等式 (4)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-stability.md)，以 $\mu$ 记质量为 $v$ 的电流簇测度。则 $-\kappa_4(Y)=2\int(v-v_{V\setminus C})\,d\mu(C)$，且 $\mu[u\in C]=F_u^2$。对方差中的有序端点对，用 GKS 在删域外比较，凡第一端在 $C$ 中的项均全部失去。所以
+先在任意有限自由图上取非负 $w$，写 $Y=\sum w_x\sigma_x$，$v=\mathbb E Y^2$，$F_u=\mathbb E[Y\sigma_u]$。使用[有源电流删簇恒等式 (4)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-stability.md)，以 $\mu$ 记质量为 $v$ 的电流簇测度。则 $-\kappa_4(Y)=2\int(v-v_{V\setminus C})\,d\mu(C)$，且 $\mu[u\in C]=F_u^2$。对方差中的有序端点对，用 GKS 在删域外比较，凡第一端在 $C$ 中的项均全部失去。所以
 \[
  -\kappa_4(Y)\ge2\sum_u w_u F_u^3
  \ge 2\frac{(\sum_u w_u F_u)^3}{(\sum_u w_u)^2}
  =2\frac{v^3}{(\sum_u w_u)^2}.
 \]
-中间一步对 $w_u/\sum w$ 用 Jensen。固定格距并穷尽自由盒后，取原归一化 $w_x=b(1/R)\psi(x/R)$，$v=1$，$(\sum w)^2\le C R^3/H_R$，即得 (1) 的第一项。结合[严格磁化率增长](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) $H_R/R^{4/3}\to\infty$，已有 $R^{5/3}D_R\to\infty$。
+中间一步对 $w_u/\sum w$ 用 Jensen。固定格距并穷尽自由盒后，取原归一化 $w_x=b(1/R)\psi(x/R)$，$v=1$，$(\sum w)^2\le C R^3/H_R$，即得 (1) 的第一项。结合[严格磁化率增长](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) $H_R/R^{4/3}\to\infty$，已有 $R^{5/3}D_R\to\infty$。
 
 ## 在自由盒中积分热导数
 
@@ -33,7 +33,7 @@ $H_R$ 即本单元其余文稿的 $\chi_R$。用 $X(\beta)=\sum_xG_\beta(x)$ 区
 \]
 选定 $0<a<1/(4C_\psi)$。对充分大的 $R$，定义 $t_R>0$ 为 $X(\beta_c-t_R)=aH_R$ 的温差。亚临界磁化率连续、严格递增并在临界点发散，故 $t_R$ 存在，且最终 $t_R<\beta_c/2$。这样 $v(\beta_c)-v(\beta_c-t_R)\ge1/2$。
 
-对上述区间上的每个 $\beta$，在固定自由盒中对所有内部边同时改变耦合。[自适应稀释不等式 (1)、(9)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-stability.md)取 $q_e=1,K_e=\beta$，每条边的耦合有统一正下界，端点个数为 $O_L(R^3)$。GKS 将盒中二点函数压在 $G$ 之下，故
+对上述区间上的每个 $\beta$，在固定自由盒中对所有内部边同时改变耦合。[自适应稀释不等式 (1)、(9)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-stability.md)取 $q_e=1,K_e=\beta$，每条边的耦合有统一正下界，端点个数为 $O_L(R^3)$。GKS 将盒中二点函数压在 $G$ 之下，故
 \[
  0\le v'(\beta)\le C_L\sqrt{R^3 B_{C_L R}}\,
  \sqrt{-\kappa_{4,D,\beta}(Y)}
@@ -54,7 +54,7 @@ $H_R$ 即本单元其余文稿的 $\chi_R$。用 $X(\beta)=\sum_xG_\beta(x)$ 区
  \frac{|J|X^2}{1+2\beta |J| B(\beta)},\qquad |J|=6 .
  \tag{4}
 \]
-出处为 [Aizenman–Fernández (1986)，印刷页 434，式 (5.31)，及附录 A 的 (A.3)](https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf#page=42)。仓库[亚临界积分与零场适用范围](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#susceptibility-integration)给出同一归一化。
+出处为 [Aizenman–Fernández (1986)，印刷页 434，式 (5.31)，及附录 A 的 (A.3)](https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf#page=42)。仓库[亚临界积分与零场适用范围](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#susceptibility-integration)给出同一归一化。
 
 由 MMS 的 $G(x)\le C\chi_{4r}/r^3$（$r=|x|_\infty\ge1$）及[滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6)，
 \[
@@ -98,7 +98,7 @@ $H_R$ 即本单元其余文稿的 $\chi_R$。用 $X(\beta)=\sum_xG_\beta(x)$ 区
 第一条用 (6)，第二条独立于温差上界。
 
 * 若额外有 $X(\beta_c-t)\le C/t$ 对全部小 $t>0$ 成立，则 $t_R H_R\le C/a$。由 (8)，所有上述纪录尺度均有 $D_R\ge c>0$。故当 $\rho>3/2$ 时，原格距轨道存在一个给非高斯切线赋正权重的经验极限。更具体地，上述任一前缀序列的经验极限在 $D\ge c$ 上至少有 $(\rho-q)/(2-q)$ 的权重，因 $D$ 在紧闭包上连续。这里的单极点上界是附加条件。
-* 若 $\rho=2$，固定任意 $q\in(3/2,2)$，**同一批**达到指数二的前缀上，纪录时刻的比例趋于一。由[光滑窗尺度选择 (2)–(5)](logarithmic-selection.md)，这些前缀的场律经验分布趋于唯一的归一化 Coulomb 高斯场点质量，故 $D_{2^j}$ 在这些前缀上依密度趋零。具体机制是 $\Phi(\mu)=\log_2(2^{-3}\mathbb E_\mu X(\psi_2)^2)\le2$ 在所有切线上成立，其经验均值趋于二，等号由[端点识别](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)强制整个场为 Coulomb 高斯场。于是对每个定值 $M$，在这些前缀上 $t_{2^j}H_{2^j}>M$ 的时刻比例趋于一。这由纪录比例与小 $D$ 比例求交，再用 (8) 得到，无须分别从不同子列挑选。特别地，
+* 若 $\rho=2$，固定任意 $q\in(3/2,2)$，**同一批**达到指数二的前缀上，纪录时刻的比例趋于一。由[光滑窗尺度选择 (2)–(5)](logarithmic-selection.md)，这些前缀的场律经验分布趋于唯一的归一化 Coulomb 高斯场点质量，故 $D_{2^j}$ 在这些前缀上依密度趋零。具体机制是 $\Phi(\mu)=\log_2(2^{-3}\mathbb E_\mu X(\psi_2)^2)\le2$ 在所有切线上成立，其经验均值趋于二，等号由[端点识别](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)强制整个场为 Coulomb 高斯场。于是对每个定值 $M$，在这些前缀上 $t_{2^j}H_{2^j}>M$ 的时刻比例趋于一。这由纪录比例与小 $D$ 比例求交，再用 (8) 得到，无须分别从不同子列挑选。特别地，
 \[
  \rho=2\quad\Longrightarrow\quad
  \limsup_{t\downarrow0}t\,X(\beta_c-t)=\infty .
@@ -106,4 +106,4 @@ $H_R$ 即本单元其余文稿的 $\chi_R$。用 $X(\beta)=\sum_xG_\beta(x)$ 区
 \]
 因而单极点上界会排除 $\rho=2$。没有断言亚临界磁化率在所有温差都有这样的放大，也没有从中推出格距全序列的唯一性。
 
-对照旧[热稳定性稿 §Defect rate](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-stability.md)，其三维无条件二点上盖 $p=1$ 下的式 (22) 仍要求额外路径比较，所得速率为 $R^{-8/3}(\log R)^{-4/3}$。此处在先固定的临界自由盒中比较两个温度，并用实际临界泡图上界控制使亚临界方差坍缩的温差。式 (1) 对原临界无限自由态成立，式 (8) 的第二条给出可逐尺度检验的非高斯判据。
+对照旧[热稳定性稿 §Defect rate](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/thermal-stability.md)，其三维无条件二点上盖 $p=1$ 下的式 (22) 仍要求额外路径比较，所得速率为 $R^{-8/3}(\log R)^{-4/3}$。此处在先固定的临界自由盒中比较两个温度，并用实际临界泡图上界控制使亚临界方差坍缩的温差。式 (1) 对原临界无限自由态成立，式 (8) 的第二条给出可逐尺度检验的非高斯判据。

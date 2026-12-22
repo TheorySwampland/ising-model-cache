@@ -703,4 +703,4 @@ comparisons, and measure transformations. No simulation or
 independent re-audit of unchanged proofs was performed. Only
 this new own-unit note was written.
 
-[AM]: https://github.com/ACACIA0047/ising-model-cache/blob/b9a2b376ce246b89cb4991a86884643f8e1ee4e7/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/annular-scalar-matching.md
+[AM]: https://github.com/TheorySwampland/ising-model-cache/blob/b9a2b376ce246b89cb4991a86884643f8e1ee4e7/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/annular-scalar-matching.md

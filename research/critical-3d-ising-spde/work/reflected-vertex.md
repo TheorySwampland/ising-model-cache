@@ -4,7 +4,7 @@
 
 ## 平均所需的原模型输入
 
-经典场定理给 \(m_R\to0\)。在振幅为零的分支可直接用 \(m_R\le2(\mu S_R(\varphi)^2)^2\)；在正振幅分支用已证的高斯极限与矩收敛。红外界给同一固定体盒内光滑探针的二阶矩一致有界。对任意固定有限组这样的探针，允许符号，各四阶联合累积量绝对值至多 \(C m_R\)，各六阶至多 \(C m_R^{3/2}\)。这由四点正锥比较、单非负方向 Lee–Yang 系数界及极化得到。对被共同包络控制、随尺度变化的格点探针也成立。对任意固定有界复参数，写对数矩母函数至四阶的解析余项及固定阶参数导数均为 \(O(m_R^{3/2})\)。这些界直接用于 \(S_R\)，无需假设 \(V_R/R^5\) 有正下界。[经典场与矩极限](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [正锥、极化与解析余项](separated-deficit.md)
+经典场定理给 \(m_R\to0\)。在振幅为零的分支可直接用 \(m_R\le2(\mu S_R(\varphi)^2)^2\)；在正振幅分支用已证的高斯极限与矩收敛。红外界给同一固定体盒内光滑探针的二阶矩一致有界。对任意固定有限组这样的探针，允许符号，各四阶联合累积量绝对值至多 \(C m_R\)，各六阶至多 \(C m_R^{3/2}\)。这由四点正锥比较、单非负方向 Lee–Yang 系数界及极化得到。对被共同包络控制、随尺度变化的格点探针也成立。对任意固定有界复参数，写对数矩母函数至四阶的解析余项及固定阶参数导数均为 \(O(m_R^{3/2})\)。这些界直接用于 \(S_R\)，无需假设 \(V_R/R^5\) 有正下界。[经典场与矩极限](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [正锥、极化与解析余项](separated-deficit.md)
 
 设 \(B_J=\sum_{j_0\le j\le J}m_{2^j}\to\infty\)，沿一个子列取
 \[

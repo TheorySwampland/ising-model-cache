@@ -55,7 +55,7 @@ $$
 
 ## 原磁旋转与真镜散度
 
-取 $1/2<\Delta<1$。原格[欧氏切场的旋转推论](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)以两点无接触、径向 $K$ 和其两臂尾界推出同一实际磁矩子列在所有固定阶上的旋转协变。本分支 $K(r)=C_\sigma r^{-2\Delta}$，$1<2\Delta<2$，满足该推论的幂及尾积分条件。因两个应力块来自球壳的磁对角向投影，并且两侧 $E$ 来自守恒面在分离处的极限，力核亦旋转协变。因此 (1) 的 $f$ 为径向函数。对所有 $r>0$，重标实际磁子列到单位距离，依靠相同四点真空范数与原 Wick 界的双壳一致预算，得 $|f(r)|\le C r^{-2\Delta-2}$，并未假定 $f$ 齐次。
+取 $1/2<\Delta<1$。原格[欧氏切场的旋转推论](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)以两点无接触、径向 $K$ 和其两臂尾界推出同一实际磁矩子列在所有固定阶上的旋转协变。本分支 $K(r)=C_\sigma r^{-2\Delta}$，$1<2\Delta<2$，满足该推论的幂及尾积分条件。因两个应力块来自球壳的磁对角向投影，并且两侧 $E$ 来自守恒面在分离处的极限，力核亦旋转协变。因此 (1) 的 $f$ 为径向函数。对所有 $r>0$，重标实际磁子列到单位距离，依靠相同四点真空范数与原 Wick 界的双壳一致预算，得 $|f(r)|\le C r^{-2\Delta-2}$，并未假定 $f$ 齐次。
 
 在一条真镜轴上，$E$ 的横向分量给 $f(r)\ge0$。把 $E$ 的散度作为真镜偶标量，两端用带缓冲差分，真镜正性使其在轴线对称点的核非负。用 (1) 的径向形式直接求两端散度，
 $$

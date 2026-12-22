@@ -964,11 +964,11 @@ rerun of the earlier cubic checker was made in this batch.
   and the alternating Ursell sign; Theorem 1 explicitly includes
   repeated marks. The sign is credited there to Shlosman.
 - **[ST]** Phase 1 unit 3.3.3,
-  [exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
+  [exact-singleton-product-transport.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
   Theorem 1 and Section 7. This inherited theorem was read in the
   preceding batch and is not re-proved or re-audited here.
 - **[FL]** Session 1,
-  [interface-boundary-02.md at the current baseline](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md),
+  [interface-boundary-02.md at the current baseline](https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md),
   FL9--FL10; source blob `b2830de439cb46cd63cc6053975308c5c79a0162`.
   The rational bound proves `4 tanh(beta_c)<1199/1200`.
 - **[CS]** This unit,
@@ -976,12 +976,12 @@ rerun of the earlier cubic checker was made in this batch.
   nonnegative-source contraction. Published in the preceding batch
   `04eefb254068a393efea18badf1f41e3590d267e`.
 - **[PE]** Session 3,
-  [pin-evolution.md at the current baseline](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
+  [pin-evolution.md at the current baseline](https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
   PE4--PE5 and PE12--PE13, for actual fixed-profile normalization and
   relative regression negligibility from critical magnetization
   continuity.
 - **[NS]** Session 3,
-  [native-separator.md at the current baseline](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-separator.md),
+  [native-separator.md at the current baseline](https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-separator.md),
   NS8, for the recorded all-site source-convolution bound and all-scale
   susceptibility comparisons. No native-current collision theorem is
   needed in the proof above.

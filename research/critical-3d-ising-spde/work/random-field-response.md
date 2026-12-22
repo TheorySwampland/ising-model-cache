@@ -75,7 +75,7 @@
 \]
 的确，给定自旋时每项条件均值为 \(O_t(1/\chi_R)\)，故有权总和的绝对均值为 \(O_t(R^3/\chi_R^2)=O_t(1/J_R)\)。条件方差中只有固定距离内的场邻域相交，各协方差至多 \(C_t/\chi_R\)，给出 \(O_t(1/(\chi_R J_R))\)。这些估计允许度数和局域常数依赖已固定的步数。
 
-在原零场态中，\(\sum_iw_i\mathbf1_D(i)(f_i^0-\mu f_i^0)\to0\) 于 \(L^2\)。将每个局部偶函数展开为固定个数的偶自旋单项式，对相距超过各自固定支撑的两者，已有局部比较把协方差绝对值上盖于邻近原格键的能量协方差乘固定常数。相邻支撑只花 \(C/J_R\)。其余项用 \(w_i\le C/\chi_R\)、键协方差非负及严格记录上的 \(\operatorname{Var}(\sum_{\rm bonds}\sigma_e)=o(\chi_R^2)\)。这些静态输入仅用在零场单层。[固定偶单项式的局部比较 (2)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md) · [原格键能量方差 (6)](dynamic-wick-square.md)
+在原零场态中，\(\sum_iw_i\mathbf1_D(i)(f_i^0-\mu f_i^0)\to0\) 于 \(L^2\)。将每个局部偶函数展开为固定个数的偶自旋单项式，对相距超过各自固定支撑的两者，已有局部比较把协方差绝对值上盖于邻近原格键的能量协方差乘固定常数。相邻支撑只花 \(C/J_R\)。其余项用 \(w_i\le C/\chi_R\)、键协方差非负及严格记录上的 \(\operatorname{Var}(\sum_{\rm bonds}\sigma_e)=o(\chi_R^2)\)。这些静态输入仅用在零场单层。[固定偶单项式的局部比较 (2)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md) · [原格键能量方差 (6)](dynamic-wick-square.md)
 
 对 \(y\) 作条件期望是 \(L^2\) 压缩，故 \(\sum w_i(\mu_h f_i^h-\mu f_i^0)\to0\) 于植入数据概率。可以转回真正的独立白噪声外场。一个直接的单向换律界为 \({\rm KL}(\mathsf W\Vert\mathsf P)\le t^2\operatorname{Tr}K^2/4\)，其中 \(\mathsf W,\mathsf P\) 是相同标准化终端读数的白噪声和植入律。设标准 Brownian 坐标输入为 \(B_s\)，其似然为 \(\mu\exp(B_s\cdot X-s\operatorname{Tr}K/2)\)，因为 \(|X|^2=\operatorname{Tr}K\)。白噪声下对其对数作 Itô 给反向相对熵 \(\tfrac12\int_0^t\mathbb E_{\mathsf W}|m_s|^2ds\)。白噪声输入对均值的梯度为 \(\sqrt{s}H\)，均值关于输入为奇；Gaussian Poincaré 与 \(0\le H_{ij}\le K_{ij}\) 逐项给 \(\mathbb E_{\mathsf W}|m_s|^2\le s\operatorname{Tr}K^2\)。于是植入概率趋零的事件在未植入外场下也趋零。此处只传概率。
 
@@ -86,7 +86,7 @@
        n_R=\left\lfloor c[\min\{\log(1/d),\log J_R\}]^{1/3}\right\rfloor .
  \tag{5a}
 \]
-取常数 \(c\) 足够小。\(n\) 个完整刷新周期的依赖盒至多有 \(C(n+1)^3\) 个点。固定初始自旋，求 \(f_i^h\) 的场导数时，每一给定位置至多更新 \(3n\) 次，每次热浴转移的对数一、二阶场导数绝对值均有固定上界。因此任一场坐标的一阶偏导至多 \(C(n+1)\)，任意两坐标的二阶偏导至多 \(C(n+1)^2\)。上述条件 Taylor 的总均值误差至多 \(C_t(n+1)^8/J_R\)，条件方差至多 \(C_t(n+1)^8/(\chi_R J_R)\)，后者用 Gaussian Poincaré 及至多 \(C(n+1)^3\) 个相交邻域。零场的 \(f_i^0\) 振幅至多一，Walsh 系数绝对值和至多 \(2^{C(n+1)^3}\)。局部键比较的有限能补全常数亦至多 \(e^{C(n+1)^3}\)，因为只需在两座此大小的立方中补全，成本按点、边数计。由键能量方差 (6)，有权和的零场方差至多 \(C[e^{C(n+1)^3}d^{\alpha_0}+(n+1)^3/J_R]\)，其中 \(\alpha_0>0\) 取该能量估计的指数。代入 (5a) 即得各误差趋零，仍可作相同白噪声换律。[局部补全的显式成本 (5)–(9)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md) · [键能量方差 (6)](dynamic-wick-square.md)
+取常数 \(c\) 足够小。\(n\) 个完整刷新周期的依赖盒至多有 \(C(n+1)^3\) 个点。固定初始自旋，求 \(f_i^h\) 的场导数时，每一给定位置至多更新 \(3n\) 次，每次热浴转移的对数一、二阶场导数绝对值均有固定上界。因此任一场坐标的一阶偏导至多 \(C(n+1)\)，任意两坐标的二阶偏导至多 \(C(n+1)^2\)。上述条件 Taylor 的总均值误差至多 \(C_t(n+1)^8/J_R\)，条件方差至多 \(C_t(n+1)^8/(\chi_R J_R)\)，后者用 Gaussian Poincaré 及至多 \(C(n+1)^3\) 个相交邻域。零场的 \(f_i^0\) 振幅至多一，Walsh 系数绝对值和至多 \(2^{C(n+1)^3}\)。局部键比较的有限能补全常数亦至多 \(e^{C(n+1)^3}\)，因为只需在两座此大小的立方中补全，成本按点、边数计。由键能量方差 (6)，有权和的零场方差至多 \(C[e^{C(n+1)^3}d^{\alpha_0}+(n+1)^3/J_R]\)，其中 \(\alpha_0>0\) 取该能量估计的指数。代入 (5a) 即得各误差趋零，仍可作相同白噪声换律。[局部补全的显式成本 (5)–(9)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md) · [键能量方差 (6)](dynamic-wick-square.md)
 
 ## 把相遇位置扩成真正的格盒
 

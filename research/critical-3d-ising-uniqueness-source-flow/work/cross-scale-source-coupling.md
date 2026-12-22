@@ -42,7 +42,7 @@ $$
         m_V(z)/(zc)=\int(1+pz^2)^{-1}\nu(dp),\qquad
         \int p\,d\nu=A/6,\qquad 0\le p\le p_*:=\sqrt{B(U^4)/12}.       \tag{4}
 $$
-为证最后的支撑，上半虚轴第一枚 $E e^{zU}$ 的零点以内 $m_V$ 解析且边界纯虚，故该开段无 Herglotz 边界质量。正源 Lee–Yang 乘积的各逆平方零点 $p_i$ 满足 $12\sum p_i^2=B(U^4)$，从而 $1/|\operatorname{Im}z_1|^2\le p_*$。可能的线性项位于 $p=0$。[带标记的正谱推导](site-saturation.md) 这给 $A\le6p_*$。在实际固定强度 $h$，亦给 $1-m_V(h)/(hc)\asymp_h A$，互换 $U,V$ 得 $B_1$。GHS 在正象限给 $J\le\min(k m_V(h),h m_U(k))$。对 $K$，沿一枚耦合积分，任意背景下正负磁场差由无背景的正负磁场差上盖，故有相同的上界。[Ding–Song–Sun 定理 1.1](https://arxiv.org/abs/2107.09243) · [两枚磁星的单边比较](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/one-sided-star-response.md) 于是对任意宽度，(2) 两个左端实际都有 $c_{h,k}(A+B_1)$ 的下界。
+为证最后的支撑，上半虚轴第一枚 $E e^{zU}$ 的零点以内 $m_V$ 解析且边界纯虚，故该开段无 Herglotz 边界质量。正源 Lee–Yang 乘积的各逆平方零点 $p_i$ 满足 $12\sum p_i^2=B(U^4)$，从而 $1/|\operatorname{Im}z_1|^2\le p_*$。可能的线性项位于 $p=0$。[带标记的正谱推导](site-saturation.md) 这给 $A\le6p_*$。在实际固定强度 $h$，亦给 $1-m_V(h)/(hc)\asymp_h A$，互换 $U,V$ 得 $B_1$。GHS 在正象限给 $J\le\min(k m_V(h),h m_U(k))$。对 $K$，沿一枚耦合积分，任意背景下正负磁场差由无背景的正负磁场差上盖，故有相同的上界。[Ding–Song–Sun 定理 1.1](https://arxiv.org/abs/2107.09243) · [两枚磁星的单边比较](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/one-sided-star-response.md) 于是对任意宽度，(2) 两个左端实际都有 $c_{h,k}(A+B_1)$ 的下界。
 
 ## 在极小的跨尺度二点权上展开带场协方差
 
@@ -51,7 +51,7 @@ $$
  \operatorname{Cov}_{Y}(U,V)/c
              =\mathbb E_D \exp\{-2[P_H(Y)-P_D(Y)]\}.                  \tag{5}
 $$
-零场宿主为 $H$。该式先由正磁源的鬼点换源得到，有限图乘去分母后为整函数恒等式，故也可用于有符号磁场及零点附近复参数。重合端点保留载标站。[跨窗根分解](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/one-sided-star-response.md)
+零场宿主为 $H$。该式先由正磁源的鬼点换源得到，有限图乘去分母后为整函数恒等式，故也可用于有符号磁场及零点附近复参数。重合端点保留载标站。[跨窗根分解](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/one-sided-star-response.md)
 
 记 $\Delta_U=\operatorname{Var}_H U-\operatorname{Var}_D U$，$\Delta_V$ 类似，$\Delta_{UV}=c-E_D UV$。它们均非负，平均依次为 $A/2,B_1/2,E/2$，由 (5) 的二次项得到。在 (5) 中取 $Y=izU$，左侧为 $m'_V(iz)/c$；(4) 给其 $z^4$ 系数 $5\int p^2\,d\nu$。右侧逐项展开，故
 $$
@@ -59,7 +59,7 @@ $$
  \tfrac1{12}\mathbb E_D[B_H(U^4)-B_D(U^4)]
      =5\int p^2\,d\nu\le (5/6)p_* A.                                \tag{6}
 $$
-左边两项分别非负，使用带号 Ursell 函数的增域单调性。对 $V$ 有相同结论。[单窗删根的六阶分解](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/root-magnetic-loss.md) · [带标记累积量增键定理的修正证明](https://arxiv.org/abs/2611.09151)
+左边两项分别非负，使用带号 Ursell 函数的增域单调性。对 $V$ 有相同结论。[单窗删根的六阶分解](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/root-magnetic-loss.md) · [带标记累积量增键定理的修正证明](https://arxiv.org/abs/2611.09151)
 
 现取 $Y=sU+tV$，$|s|\le h, |t|\le k$。四槽的带号截断在正测试上逐槽非负且随宿主增加。故对 $D$ 和 $H$，权取绝对值的包络 $|s|U+|t|V$ 的四阶缺口均为 $O_{h,k}(d)$。其逆平方最大零点为 $O_{h,k}(\sqrt d)$，正源对数母函数中六阶及以上项的绝对值总和为 $O_{h,k}(d^{3/2})$，由 $\sum p_i^j\le(\max p_i)^{j-2}\sum p_i^2$ 求和即可。任意带号 $Y$ 的 Taylor 系数绝对值仍由此包络逐阶支配，因带符号 Ursell 核逐标签非负。因此在 $d$ 充分小时，两个实压力均有上述一致六阶余项。对有限图这同时保证对数的 Taylor 支在所用磁强处有效，因其系数绝对收敛且指数给原母函数的解析延拓。
 

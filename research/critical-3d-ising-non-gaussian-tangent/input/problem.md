@@ -15,4 +15,4 @@ B_R(\varphi)=3-\mu[\Psi_R(\varphi)^4].
 - [场接口](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)：固定正抹平下的紧性、混合矩收敛；§2–3。
 - [环带方差](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/annular-variance.md)：正密度好尺度、边界转四阶不等式；AV16–AV24。
 - [边界混合响应](../../critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)：边界到四阶亏损的证明；MR4–MR5。
-- [带源电流容量](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)：备选路线，区分已证的衰减下界与尚缺的非消失下界。
+- [带源电流容量](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)：备选路线，区分已证的衰减下界与尚缺的非消失下界。

@@ -150,7 +150,7 @@ $$
 严格正号亦由上面的格通量和 $q(R)/U_R^2\to k(e_1)>0$ 保证。体积应变和中非负 $h$ 给 $\sum h W_x\ge c_h R^4 q(R)^2/\chi_R$，亦即普适的至少 $c_h R^{-2}$；传播子列的量级至少是 $c_h\chi_R/R^2$。对总和可作同一个二择：若原轴键应变和小于该明确 $W$ 总和的一半，则真实墙协方差的反对称组合必为负，绝对值至少为另一半。这个结论给出三处宏观分离时、原四点需要怎样在一张墙的可测涨落中抵消跨配对及其付出的自然幂幅度。它未证明原两正窗在每一尺度都落在第一支。
 
 
-最后有一个直接联系原平移问题的全尺度选择。若 $R^3q(R)/\chi_R$ 沿某个尺度列趋零，则由[归一化磁场紧性与分离点收敛](../input/foundation.md) 抽取一个实际原磁切线，其 $k(1)=0$。正 Yukawa 质量表示迫使传播谱为零；固定磁归一使剩余接触方差严格正。[原 Gibbs 接触分解](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md) 因而给纯 Gaussian 白噪声切线，已有[原白体积得分](white-volume.md)在这条实际子列实现所需全阶一次平移 Ward。反之，只须排除实际纯白切线，就有 $q(R)\ge c\chi_R/R^3$ 在一切充分大尺度成立。代回 (7) 得三个固定分离区域上真正的全尺度判别
+最后有一个直接联系原平移问题的全尺度选择。若 $R^3q(R)/\chi_R$ 沿某个尺度列趋零，则由[归一化磁场紧性与分离点收敛](../input/foundation.md) 抽取一个实际原磁切线，其 $k(1)=0$。正 Yukawa 质量表示迫使传播谱为零；固定磁归一使剩余接触方差严格正。[原 Gibbs 接触分解](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md) 因而给纯 Gaussian 白噪声切线，已有[原白体积得分](white-volume.md)在这条实际子列实现所需全阶一次平移 Ward。反之，只须排除实际纯白切线，就有 $q(R)\ge c\chi_R/R^3$ 在一切充分大尺度成立。代回 (7) 得三个固定分离区域上真正的全尺度判别
 $$
  \max\{S_x,-\Gamma_x\}\ge c\,U_R^2/R^2,\qquad
  \max\Big\{\sum_x h(x/R)S_x,-\sum_x h(x/R)\Gamma_x\Big\}

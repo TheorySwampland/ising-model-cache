@@ -14,7 +14,7 @@ H_x=A_x+D_x,
 \tag{1}
 \]
 
-Thus `H_x` is the sum of all 15 unordered pairs of distinct neighbors of `x`. The [session 7 local effective action](https://github.com/ACACIA0047/ising-model-cache/blob/17bfe834bde303a3e7160783bdd00bc489076071/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/local-effective-action.md), Eq. (LE23), identifies the same direction in its leading hardening correction,
+Thus `H_x` is the sum of all 15 unordered pairs of distinct neighbors of `x`. The [session 7 local effective action](https://github.com/TheorySwampland/ising-model-cache/blob/17bfe834bde303a3e7160783bdd00bc489076071/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/local-effective-action.md), Eq. (LE23), identifies the same direction in its leading hardening correction,
 
 \[
 -\frac{3\beta}{8g}\sum_{\langle u,v\rangle}\sigma_u\sigma_v

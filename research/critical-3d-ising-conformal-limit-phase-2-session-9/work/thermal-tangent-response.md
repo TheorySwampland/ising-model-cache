@@ -656,8 +656,8 @@ remain open.
   mesh-dependent localized trace scores without
   its own required hypotheses.
 
-[CT6]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-tangent-geometry.md
-[TQ]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/thermal-response-quotient.md
+[CT6]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/critical-tangent-geometry.md
+[TQ]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/thermal-response-quotient.md
 [AC]: axial-contact-response.md
 [TR]: trace-contact-renormalization.md
 [QSC]: quantified-stress-collars.md

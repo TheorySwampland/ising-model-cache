@@ -1,7 +1,7 @@
 # Affine replica cells for a common-law scale gate
 
 Date: 2026-10-29 (UTC). Session-10 fifth exploration batch, from
-`ACACIA0047/ising-model-cache@c2dee357a8aec69ab20467a588e44bd14622b964`.
+`TheorySwampland/ising-model-cache@c2dee357a8aec69ab20467a588e44bd14622b964`.
 The complete current `ENTRY.md` was reread. This note adds a finite,
 proof-carrying way to use physical moment intervals without fixing the
 unknown physical marginal. Only the new checker described below was run.
@@ -582,15 +582,15 @@ checker above are unchanged.
 
 **Unit 1 supplies stronger structural comparisons, with the critical
 source budget still explicit.**
-[overlap-block-18.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-block-18.md),
+[overlap-block-18.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-block-18.md),
 BT5--BT9/BT24--BT25, proves depth-independent full-overlap response
 comparison on a forest of two-terminal blocks, with the source on its
 backbone. The distributed rooted-source extension in
-[overlap-decoration-18.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-decoration-18.md),
+[overlap-decoration-18.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-decoration-18.md),
 BD3--BD4, retains source-free transmission interiors and separately
 certified rooted attachments. Both explicitly exclude the general
 multi-attachment critical cubic geometry. The shared-output result in
-[retained-response-18.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-18.md)
+[retained-response-18.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-18.md)
 allows two interacting observations per articulation branch, with its
 two stated correlation caps. Separating observations in the cubic
 lattice does not create that articulation factorization. These results
@@ -598,7 +598,7 @@ therefore cannot be substituted for an original-lattice all-scale gate
 in (SG6).
 
 The graph-general new interface is
-[overlap-source-18.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-18.md),
+[overlap-source-18.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-18.md),
 LI2/LI8:
 `N <= d^T K d/4`, with `K_ij=G_ij^2` and `d_i` the maximal actual
 overlap-coordinate source-variance insertion cost. Its domain variances
@@ -615,21 +615,21 @@ summable family of `J_alpha` bounds.
 
 **Unit 2 supplies local representation and reconstruction errors while
 retaining the strong critical law.**
-[balaban-logarithmic-window.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-logarithmic-window.md),
+[balaban-logarithmic-window.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-logarithmic-window.md),
 BLW24--BLW26, controls a whole-window finite-range retained-action
 approximation with vanishing error and physical range. Its original
 strong interior marginal `nu_int` and common retained factor remain
 exact. The uncut locality theorem in
-[balaban-positive-locality.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-positive-locality.md)
+[balaban-positive-locality.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-positive-locality.md)
 has the explicit positive-amplitude restriction of order `n^-3`; its
 hidden-kernel uniqueness is not a contraction of the strong retained
 critical law. The local cutoff result in
-[balaban-uncut-activity.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-uncut-activity.md)
+[balaban-uncut-activity.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-uncut-activity.md)
 also distinguishes replacing a conditional insertion law under one
 common retained marginal from separately renormalizing that marginal.
 
 The particularly relevant consistency warning is
-[balaban-stopping-moment.md](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-stopping-moment.md),
+[balaban-stopping-moment.md](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-stopping-moment.md),
 BSM35--BSM41. Its finite local-reference resampling preserves the actual
 exterior marginal and has a paid symmetric-entropy error. Different
 window replacements are not asserted to be marginals of one new global

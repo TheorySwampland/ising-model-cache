@@ -84,7 +84,7 @@ $$
 
 由 (7) 和普通 Hölder 不等式，任何这样的完整候选在原态下都必须 $\|S_j(\operatorname{sym}\nabla v)\|_p\to\infty$ 对每个 $p>1$。对 $p=2$，先固定充分小的 $q$，下极限至少为 $c_v q^{-3/2}$。这只对待匹配的每个固定 $q$ 逐项取原格极限，不给任意候选预设格距收敛速率。障碍针对有正接触白方差的实际切线及有非零散度的**光滑紧支体位移**；与纯剪切、无接触切线或反射分离的 OS 范数分别相容。
 
-[split]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md
+[split]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md
 
 ## 何种规则场候选可以实际拉回
 

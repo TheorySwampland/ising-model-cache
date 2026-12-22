@@ -1,7 +1,7 @@
 # A field-removal GHS certificate for a positive local pinned response
 
 Date: 2026-10-28 (America/Los_Angeles). Session-10 author derivation from
-`ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
+`TheorySwampland/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 The entry, exact problem and direction were read in full. This note is a
 constructive continuation of the finite-support experiment, not an
 independent review or a literature-priority claim.

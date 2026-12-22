@@ -24,7 +24,7 @@ $$
 
 ## 分离构形的共同解析邻域
 
-若实构形的点距至少 $d\le1$，实际切线的 $S_m$ 在以它为中心、各复坐标半径 $c_m d$ 的多圆盘上有全纯延拓，且 $|S_m|\le C_m d^{-C_m}$。确实，对每对位移，随机正交标架的每个轴上的投影绝对值小于 $a$ 倍位移长的概率为 $a$。对所有 $3\binom m2$ 个坏事件取和，得到一个标架使每轴的所有投影差至少 $a_m d$。各实际切线都对这些方向的反射正。每轴按投影排序，对每个相邻分割同时移动其上方的点；对转移半群使用正矩阵 Laplace 表示，给此变量半径 $c_m d$ 的复圆盘。界只用镜面两侧各自的反射矩，由 Wick 以 $C_m \sup_{|z|\ge c_m d} K_\mu(z)^{m/2}\le C_m d^{-C_m}$ 支付。当其余实变量在固定小倍 $d$ 的盒内变化时所用投影间隙仍保留。各轴的嵌套平移和共同平移给逆矩阵范数只依 $m$ 的基底。对这些坐标用张量 Chebyshev 展开，分别有界的参数 $L>1$ 椭圆给系数上盖 $C_m d^{-C_m} L^{-|\alpha|/(3m)}$。由此得到共同多圆盘与界，同一估计用于两核之差 $F$。这里用到已有全场旋转性，以避开固定坐标轴投影相等时的退化。[原分割半群与 Chebyshev 证明，式 (11)–(14)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md) · [反射正性与全场旋转性](../input/foundation.md)
+若实构形的点距至少 $d\le1$，实际切线的 $S_m$ 在以它为中心、各复坐标半径 $c_m d$ 的多圆盘上有全纯延拓，且 $|S_m|\le C_m d^{-C_m}$。确实，对每对位移，随机正交标架的每个轴上的投影绝对值小于 $a$ 倍位移长的概率为 $a$。对所有 $3\binom m2$ 个坏事件取和，得到一个标架使每轴的所有投影差至少 $a_m d$。各实际切线都对这些方向的反射正。每轴按投影排序，对每个相邻分割同时移动其上方的点；对转移半群使用正矩阵 Laplace 表示，给此变量半径 $c_m d$ 的复圆盘。界只用镜面两侧各自的反射矩，由 Wick 以 $C_m \sup_{|z|\ge c_m d} K_\mu(z)^{m/2}\le C_m d^{-C_m}$ 支付。当其余实变量在固定小倍 $d$ 的盒内变化时所用投影间隙仍保留。各轴的嵌套平移和共同平移给逆矩阵范数只依 $m$ 的基底。对这些坐标用张量 Chebyshev 展开，分别有界的参数 $L>1$ 椭圆给系数上盖 $C_m d^{-C_m} L^{-|\alpha|/(3m)}$。由此得到共同多圆盘与界，同一估计用于两核之差 $F$。这里用到已有全场旋转性，以避开固定坐标轴投影相等时的退化。[原分割半群与 Chebyshev 证明，式 (11)–(14)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md) · [反射正性与全场旋转性](../input/foundation.md)
 
 ## 小范围读数和显式插值节点
 

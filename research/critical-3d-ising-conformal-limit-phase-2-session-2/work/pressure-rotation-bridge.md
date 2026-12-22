@@ -188,7 +188,7 @@ Equation (PB13) is a concrete connection from pressure compactness to the existi
 
 The frozen source
 
-[arbitrary-tangent-covariance.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
+[arbitrary-tangent-covariance.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
 
 has an actual-model application, not just an abstract hypothesis: every susceptibility-normalized covariance tangent is radial, and its concluding fixed-positive-smear comparison explicitly covers arbitrary real meshes. Its proof supplies the form
 
@@ -262,7 +262,7 @@ First let `epsilon -> 0`, then `t -> 0`. The result is `c||f||_2^2<=2||f||_2^2`.
 
 ### 5.1 The precise finite-mirror regularity theorem
 
-The frozen [higher-point-analyticity.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md) assumes:
+The frozen [higher-point-analyticity.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md) assumes:
 
 * a stationary random tempered distribution with finite continuous tempered moments;
 * covariance `c delta_0+C_0 dz`, with `C_0>=0` continuous away from zero and `sup_(|z|>=r) C_0(z)<infinity` for every `r>0`;
@@ -275,7 +275,7 @@ For the pressure tangent the first and third items are proved in [pressure-tange
 
 ### 5.2 Gaussian collision contractions, with the original order of limits
 
-The setting of the frozen [contact-moment-decomposition.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md) explicitly includes every field tangent obtained by a fixed positive smear. It therefore applies through (PB8). Its proof can also be transferred directly; the essential steps are recorded here to make clear that no residual probability law is assumed.
+The setting of the frozen [contact-moment-decomposition.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md) explicitly includes every field tangent obtained by a fixed positive smear. It therefore applies through (PB8). Its proof can also be transferred directly; the essential steps are recorded here to make clear that no residual probability law is assumed.
 
 At each mesh the GKS lower inequality and the random-current pairing recursion give inequalities of positive labelled moment measures
 
@@ -340,7 +340,7 @@ All these conclusions also follow by scalar transfer: under `Phi=sqrt(v)X`, one 
 
 ## 6. The actual chain row sum is now paid
 
-The frozen [logarithmic-chain-insertions.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md), Sections 2--5, is an analytic construction from regular hierarchy inputs. They are now all established for this pressure tangent:
+The frozen [logarithmic-chain-insertions.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md), Sections 2--5, is an analytic construction from regular hierarchy inputs. They are now all established for this pressure tangent:
 
 * nonnegative locally integrable Wick-majorized regular densities: (PB24);
 * separated continuity: Section 5.1;
@@ -407,7 +407,7 @@ This conclusion should update the earlier pending-bridge status only at the scop
 
 ## 8. Exact source ledger and unneeded assumptions
 
-Every frozen source below is in `ACACIA0047/ising-model` at commit `ad44e35149b82033b1705c47aabe30227b469c73`. The source statements and the proof portions used here were read. No new independent review was assigned.
+Every frozen source below is in `TheorySwampland/ising-model` at commit `ad44e35149b82033b1705c47aabe30227b469c73`. The source statements and the proof portions used here were read. No new independent review was assigned.
 
 | Source statement | Exact scope read | Use here | Additional unresolved model premise? |
 |---|---|---|---|

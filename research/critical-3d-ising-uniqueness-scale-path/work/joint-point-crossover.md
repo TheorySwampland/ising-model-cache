@@ -25,7 +25,7 @@ $$
           \operatorname{Var}\big(E_\eta\phi(\pm Z_\alpha)\big)
                          \le C K^6/B\qquad(B\ge 4K).                 \tag{2}
 $$
-事实上在小立方周围留半宽 $\asymp B r_i$ 的格立方，它仍包含于大立方；给定较小立方外部只会提高预测方差。[六面反射及 Lipschitz 包络估计 (18)、(18b)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)将此方差盖在若干镜像磁化协方差的常数倍之下。按[滑动红外与 MMS](block-fourier.md)，在距离 $\asymp B r_i$ 处有 $G\le C\chi_{r_i}/(B r_i^3)$，又有 $b_{r_i}^{-2}\asymp r_i^3\chi_{r_i}$，故得 (2)。先依 $K,q,\delta$ 固定很大的 $B$，再取 $D=nK$ 远大于 $B$。只有大立方的一圈靠外小盒要去掉；彼此相邻的小立方之间无需留缓冲带。
+事实上在小立方周围留半宽 $\asymp B r_i$ 的格立方，它仍包含于大立方；给定较小立方外部只会提高预测方差。[六面反射及 Lipschitz 包络估计 (18)、(18b)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)将此方差盖在若干镜像磁化协方差的常数倍之下。按[滑动红外与 MMS](block-fourier.md)，在距离 $\asymp B r_i$ 处有 $G\le C\chi_{r_i}/(B r_i^3)$，又有 $b_{r_i}^{-2}\asymp r_i^3\chi_{r_i}$，故得 (2)。先依 $K,q,\delta$ 固定很大的 $B$，再取 $D=nK$ 远大于 $B$。只有大立方的一圈靠外小盒要去掉；彼此相邻的小立方之间无需留缓冲带。
 
 由 (2) 和两次 Markov 估计，以概率至少 $1-\delta/3$ 的大胞外环境，至少半数小立方同时满足 $E_\eta\phi(\pm Z_\alpha)\ge q/2$。具体可将靠边层比例压在 $1/8$ 以下，再将每一内盒发生任一坏号的概率压到 $\delta/16$ 以下。称满足两侧界的内盒为好小盒。还有一致的 $E|E_\eta Z_\alpha|\le (EZ_\alpha^2)^{1/2}\le C K^{5/2}$，故
 $$

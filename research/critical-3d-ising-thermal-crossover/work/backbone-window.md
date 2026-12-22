@@ -26,7 +26,7 @@ $$
 
 ## 无足够步数时的位移尾
 
-以下取本单元的裸分支 $p_*=3/2$。写 $r=\lceil\xi_{\exp}(\beta)\rceil$。所用温度结论是 $\xi_{\exp}(\beta_c-s)=s^{-2/3+o(1)}$，以及 $\chi_\beta=r^{3/2+o(1)}$。前者亦可由 $\chi_{\beta_c-s}=s^{-1+o(1)}$ 与后者消去磁化率得到。[热微分与端点幂次，式 (2)、(3)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
+以下取本单元的裸分支 $p_*=3/2$。写 $r=\lceil\xi_{\exp}(\beta)\rceil$。所用温度结论是 $\xi_{\exp}(\beta_c-s)=s^{-2/3+o(1)}$，以及 $\chi_\beta=r^{3/2+o(1)}$。前者亦可由 $\chi_{\beta_c-s}=s^{-1+o(1)}$ 与后者消去磁化率得到。[热微分与端点幂次，式 (2)、(3)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
 
 固定 $0<\epsilon<1/2$。令 $L=R^{3/2-\epsilon}$，$\beta'=\beta-s$，$s=R^{-3/2+3\epsilon-d}$，其中 $d>0$ 充分小。指数质量界
 $G_{\beta'}(x,y)\le C\exp(-c|x-y|_\infty/\xi_{\exp}(\beta'))$

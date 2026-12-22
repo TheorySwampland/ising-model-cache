@@ -57,7 +57,7 @@ $$
                                                                         \tag{5}
 $$
 
-这也适用于实 $v$ 的几乎每条纤维；固定实频率的最终估计由原穿孔连续代表推广。角点项 $F(\pi+k_1,\pi+k_2,v)$ 在 $|k_i|<c$ 的共同复邻域解析且一致有界：对这两个坐标使用 $K=1$ 的同一图，$q_i$ 在一的固定邻域，幅角和留固定余量。因此面对角图可由 $2F_{\rm e}$ 减去这一项，认回同一原密度。[连续极限中的双图 Fourier 反演及角向消去](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
+这也适用于实 $v$ 的几乎每条纤维；固定实频率的最终估计由原穿孔连续代表推广。角点项 $F(\pi+k_1,\pi+k_2,v)$ 在 $|k_i|<c$ 的共同复邻域解析且一致有界：对这两个坐标使用 $K=1$ 的同一图，$q_i$ 在一的固定邻域，幅角和留固定余量。因此面对角图可由 $2F_{\rm e}$ 减去这一项，认回同一原密度。[连续极限中的双图 Fourier 反演及角向消去](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
 
 取 $M=\exp(2|h|)$。对每个实角可选原图或面对角图，使两分量在实方向均离轴一个固定角度。在 $M\ge2$ 时，两复分量的模都与 $d\sqrt M$ 常数倍可比；两分量平方的幅角绝对值之和离 $\pi$ 至少 $c/M$。后一项可用 $\tan|\arg k_1|\tan|\arg k_2|=\tanh^2h$，所选实角同时使两正切在固定比例内。面对角图只多固定放大 $\sqrt2$。由 $\tan(w/4)=(w/4)(1+O(w^2))$，换成两枚 $q_i$ 后幅角成本多 $O(d^2M)$。于是取 $M_*=c_0/d$，$c_0$ 足够小，整条 $1\le M\le M_*$ 位于相应联合图中。在重叠竖带按真实实角认同两张图；有界 $M$ 所需的实邻域直接由相同图给出。这在 $|\operatorname{Im}z|\le \tfrac12\log M_*$ 上给同一个角函数。
 

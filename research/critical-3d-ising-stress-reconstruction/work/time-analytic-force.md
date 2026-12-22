@@ -10,7 +10,7 @@ This is a time-strip analytic test class with unrestricted transverse bump funct
 
 ## Local force before taking a primitive
 
-For $p\in\mathbb Z^3$, let $m_p=\tanh(\beta_c\sum_{q\sim p}\sigma_q)$ and use the signs of the [original conditional spin identity](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md):
+For $p\in\mathbb Z^3$, let $m_p=\tanh(\beta_c\sum_{q\sim p}\sigma_q)$ and use the signs of the [original conditional spin identity](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md):
 $$
  L_{p,\nu}= (\sigma_{p-e_\nu}-\sigma_{p+e_\nu})
        \frac{\sigma_p-m_p}{1-m_p^2},\qquad

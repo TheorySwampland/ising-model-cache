@@ -19,7 +19,7 @@
 \]
 该比值可以趋于零，(1) 排除了沿此典型切线某个子尺度列的固定幂损失。$0<d_\mu<2$，因为两端极值的平稳扇区各自只含归一化白噪声或 Coulomb 高斯场。
 
-**证明。** 四阶负连通测度 $-U_4$ 非负。已有[接触收缩定理](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)给出其全空间局部可积密度，且离碰撞实解析。由[修正后的四阶判据](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，非高斯律恰有 $-U_4\ne0$。若 $D=0$，正性与 $\psi$ 在一个球内等于一迫使连通密度在包含分离构型的一片开集上为零；分离构型空间连通，实解析延拓遂使其处处为零。故 $D>0$ 精确检测非高斯性，这个扇区在归一化 dilation 下双向不变。
+**证明。** 四阶负连通测度 $-U_4$ 非负。已有[接触收缩定理](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)给出其全空间局部可积密度，且离碰撞实解析。由[修正后的四阶判据](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，非高斯律恰有 $-U_4\ne0$。若 $D=0$，正性与 $\psi$ 在一个球内等于一迫使连通密度在包含分离构型的一片开集上为零；分离构型空间连通，实解析延拓遂使其处处为零。故 $D>0$ 精确检测非高斯性，这个扇区在归一化 dilation 下双向不变。
 
 $\psi_r(x)=\psi(x/r)$，径向非增使 $K_\mu(r)$ 单调不减。归一化 dilation 与光滑窗二点上界给出
 \[
@@ -39,7 +39,7 @@ $0<D\le 3$，可取 $F=-\log(D/3)\ge0$。若非高斯扇区的 $\Pi$ 权重为�
 \[
  d\mathcal P_{\mu,r}=K_\mu(r)^{-1}\prod_{i=1}^4\psi(x_i/r)\,[-u_{4,\mu}(x_1,x_2,x_3,x_4)]\prod_i dx_i .
 \]
-它保留原 Ising 负四阶连通权重。对 $t\le r$ 及任一固定对（例如 $1,2$），用[有源电流四点上界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)的交叉配对 $-u_4\le2 C_{13}C_{24}$。先对 $x_3,x_4$ 积分，再对 $x_1$ 的窗及 $x_2$ 的 $t$ 球积分，得到
+它保留原 Ising 负四阶连通权重。对 $t\le r$ 及任一固定对（例如 $1,2$），用[有源电流四点上界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)的交叉配对 $-u_4\le2 C_{13}C_{24}$。先对 $x_3,x_4$ 积分，再对 $x_1$ 的窗及 $x_2$ 的 $t$ 球积分，得到
 \[
  \mathcal P_{\mu,r}\{\min_{i<j}|x_i-x_j|\le t\}
  \le\frac{C_\psi r^3 t^3 M_\mu(C_\psi r)^2}{K_\mu(r)}.
@@ -65,7 +65,7 @@ $0<D\le 3$，可取 $F=-\log(D/3)\ge0$。若非高斯扇区的 $\Pi$ 权重为�
  \le \frac{(-1)^{m-1}\kappa_{2m}(X(\psi_r))}{V_\mu(r)^m}
  \le C_m .
 \]
-所用 Lee–Yang 乘积及极限传递见[已修正稿 §§2、5](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)。结合 (1) 得同一切线上全部偶阶正源连通矩的两端指数 $m(3+d_\mu)$。交错符号与下界属于同一非负源，不能据此给不同源的任意高阶混合连通矩下界。
+所用 Lee–Yang 乘积及极限传递见[已修正稿 §§2、5](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)。结合 (1) 得同一切线上全部偶阶正源连通矩的两端指数 $m(3+d_\mu)$。交错符号与下界属于同一非负源，不能据此给不同源的任意高阶混合连通矩下界。
 
 ## 原格距上一个四阶数控制整段尺度的高斯误差
 
@@ -81,7 +81,7 @@ $0<D\le 3$，可取 $F=-\log(D/3)\ge0$。若非高斯扇区的 $\Pi$ 权重为�
 \]
 这也给出对数经验均值的双边比较，上界的端点误差至多 $3Ck/N$。例如沿某个前缀列 $N\to\infty$，使均值 $N^{-1}\sum_{j<N}D_j\to0$，则在密度一的尺度段上，各相位与上述全类有界源的特征函数都趋近各自同协方差高斯值。对于容差 $\eta>0$，误差超过容差的尺度段比例至多 $C(\sum_{j<N}D_j+3k)/(N\eta)$。若进一步有全格距协方差唯一性，紧性给出该高斯场律在对数密度一意义下的收敛。
 
-证明先记 $\mathsf W_{2m}-\mathsf S_{2m}$ 为 Wick 矩与真实矩之差。它是非负测度，此处对真实有限格距同样成立。若 $|g|\le h$ 且 $h\ge0$，其在 $g^{\otimes 2m}$ 的绝对值至多在 $h^{\otimes 2m}$ 的取值。由[修正的 Lee–Yang 各阶上界 (3.2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，将特征函数级数从 $2m=4$ 起按绝对值求和，得
+证明先记 $\mathsf W_{2m}-\mathsf S_{2m}$ 为 Wick 矩与真实矩之差。它是非负测度，此处对真实有限格距同样成立。若 $|g|\le h$ 且 $h\ge0$，其在 $g^{\otimes 2m}$ 的绝对值至多在 $h^{\otimes 2m}$ 的取值。由[修正的 Lee–Yang 各阶上界 (3.2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，将特征函数级数从 $2m=4$ 起按绝对值求和，得
 \[
  \left|\mathbb E e^{iX(g)}-e^{-\mathbb E X(g)^2/2}\right|
  \le\frac{-\kappa_4(X(h))}{24}\exp[\mathbb E X(h)^2/2].

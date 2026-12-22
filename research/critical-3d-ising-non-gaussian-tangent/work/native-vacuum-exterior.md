@@ -318,7 +318,7 @@ scope are those used in [ope-current.md, (59)–(65)](ope-current.md). The exact
 native attenuation identity is NMT18 as quoted in the predecessor. Its
 original `ising-model` ref `4883f0d3` returned a connector 404 in this session;
 the directly read upstream version is
-[`36e3c9e22d37d20ee714ba5ce6797b92056a3e5d`](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md),
+[`36e3c9e22d37d20ee714ba5ce6797b92056a3e5d`](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md),
 blob `5ad7e458f64370f09736db1a2f332cbbea56b368`.
 Equations (IT2), (IT14), and (IT21) are derived above; no unpublished
 near-critical exponent or assumed Coulomb amplitude is used.

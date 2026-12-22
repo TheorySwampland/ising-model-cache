@@ -90,7 +90,7 @@ $$
 
 于是原两源式的连通项与全部两点配对仍需共同匹配真实平移接触。原候选在某给定测试上若有不消失的差额，终端在同一测试保留该差额；若在某条已证分支匹配，也同样保留匹配。[原稿][sus]在无质量单一 Coulomb 高斯的条件分支已给一次散度的完整 Ward 值，本文对真实相互作用切线不提供该值。对一般张量测试不声称 (5) 已有一致混合界或等于原格某个指定通量代表；单应力分布及双应力范数仍是额外义务。
 
-[sus]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
-[tangent]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[sus]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
+[tangent]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
 [voter]: voter-transport.md

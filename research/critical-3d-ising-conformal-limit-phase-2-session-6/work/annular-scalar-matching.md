@@ -710,19 +710,19 @@ growing-window AS estimate, or independent audit of unchanged
 proofs is used. Only this new own-unit note was written.
 
 [GS]: gaussian-scalar-projection.md
-[CM]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md
-[QSI]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
-[AS]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/annular-source-decoupling.md
-[QEC]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-exploration-compression.md
-[CC]: https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
-[BD-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
-[LT-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/low-color-transport.md
-[CV-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/calibration-variation.md
-[HF-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-hardening-flow.md
-[CC-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
-[UD-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/unrestricted-source-decoupling.md
-[QMC-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
-[SC-refresh]: https://github.com/ACACIA0047/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/cluster-mark-spectral-constraints.md
+[CM]: https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/conditional-amplitude-mark-matching.md
+[QSI]: https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-source-cluster-intrusion.md
+[AS]: https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/annular-source-decoupling.md
+[QEC]: https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-exploration-compression.md
+[CC]: https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
+[BD-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-observable-response.md
+[LT-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/low-color-transport.md
+[CV-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/calibration-variation.md
+[HF-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-hardening-flow.md
+[CC-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/b2c4eaf1beab10d122b1e41e585ef6ad4ede2864/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
+[UD-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/unrestricted-source-decoupling.md
+[QMC-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
+[SC-refresh]: https://github.com/TheorySwampland/ising-model-cache/blob/5246e077dba8354740739c7d0d27eec7e71ed3ac/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/cluster-mark-spectral-constraints.md
 
 ## Eleventh-batch continuation: the ambient contribution is paid
 

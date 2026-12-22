@@ -203,7 +203,7 @@ This is the failed coercivity attempt: the unit diagonal of the DSS kernel suppl
 
 Exact \(\beta_c\) is used in (CC1): inherited SQ records provide arbitrarily large common windows with \(F_x\asymp h_R\), \(V_g\asymp h_R\), and uniform conductance comparison simultaneously for all cells and all smaller buffers. This is why (CC6), (CC14), and (CC15) have constants independent of both the record radius and the number of near layers. The variational walk calculation itself is not temperature-specific.
 
-For fixed \(\beta<\beta_c\) and \(R\gg\xi_\beta\), the pinned [disordered-phase cutoff](https://github.com/ACACIA0047/ising-model-cache/blob/963928ab8445ebc76d2e48413411afc271d107d8/research/critical-3d-ising-non-gaussian-tangent/work/critical-ope-cutoff.md#2-exact-native-cutoff-in-the-disordered-phase) instead suppresses the physical crossed gains. A direct bound also suffices for this test. Macroscopic separation and exponential decay give \(F_x\le C_\beta e^{-c_\beta R}\) on the parent. The positive plateau and \(G(x,x)=1\) give \(V_g\ge cR^{-3}\). Using only \(H_\tau\le1\),
+For fixed \(\beta<\beta_c\) and \(R\gg\xi_\beta\), the pinned [disordered-phase cutoff](https://github.com/TheorySwampland/ising-model-cache/blob/963928ab8445ebc76d2e48413411afc271d107d8/research/critical-3d-ising-non-gaussian-tangent/work/critical-ope-cutoff.md#2-exact-native-cutoff-in-the-disordered-phase) instead suppresses the physical crossed gains. A direct bound also suffices for this test. Macroscopic separation and exponential decay give \(F_x\le C_\beta e^{-c_\beta R}\) on the parent. The positive plateau and \(G(x,x)=1\) give \(V_g\ge cR^{-3}\). Using only \(H_\tau\le1\),
 \[
 \mathcal C_{\beta,R}(r)\le
 C_\beta R^3r^3e^{-2c_\beta R},\qquad

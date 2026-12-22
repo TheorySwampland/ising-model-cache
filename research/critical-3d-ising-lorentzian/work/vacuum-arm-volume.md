@@ -11,7 +11,7 @@ $$
  \qquad \Theta_x(1)=2G_H(x,\theta x).                                      \tag{1}
 $$
 
-固定一个完全在 $D$ 内的可行记录 $C$，令 $u(C)$ 为其内部双电流权。记 $r_C$ 为固定镜面自旋时 $D$ 删 $C$ 的半侧配分比，$r_0=Z_{D-C}/Z_D$，期望取原镜面自旋边际。令 $a=E r_C$、$b=E r_C^2$。同一记录在三测度中质量依次是 $u(C)a^2,u(C)r_0^2,u(C)b$。镜面边界多项式的非负 Walsh 系数与 GKS 给 $b\le r_0 a$，故这条记录的差至少为 $u(C)(a-r_0)^2$。凡真实碰镜面的记录只有 $P_H$ 有质量。最后 $P_L^*(1)=1-G_H(x,\theta x)$ 由一次折叠换源得到。这证明 (1)，也说明带权后该差仍逐记录非负。[边界配分比的原证明，式 (10)–(14)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [同图折叠与孔集的一访](folded-vacuum-dirichlet.md)
+固定一个完全在 $D$ 内的可行记录 $C$，令 $u(C)$ 为其内部双电流权。记 $r_C$ 为固定镜面自旋时 $D$ 删 $C$ 的半侧配分比，$r_0=Z_{D-C}/Z_D$，期望取原镜面自旋边际。令 $a=E r_C$、$b=E r_C^2$。同一记录在三测度中质量依次是 $u(C)a^2,u(C)r_0^2,u(C)b$。镜面边界多项式的非负 Walsh 系数与 GKS 给 $b\le r_0 a$，故这条记录的差至少为 $u(C)(a-r_0)^2$。凡真实碰镜面的记录只有 $P_H$ 有质量。最后 $P_L^*(1)=1-G_H(x,\theta x)$ 由一次折叠换源得到。这证明 (1)，也说明带权后该差仍逐记录非负。[边界配分比的原证明，式 (10)–(14)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [同图折叠与孔集的一访](folded-vacuum-dirichlet.md)
 
 对任意 $F\ge0$，把 $u(C)F(C)b\le u(C)F(C)r_0a$ 相加再用 Cauchy–Schwarz，可保留如下平方形式，其中 $P_D(F)>0$。
 

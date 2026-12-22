@@ -59,7 +59,7 @@ $$
 $$
 在固定物理场比较不同温度时，未归一化的 $-\partial_y f_\beta(\sqrt y)$ 随耦合增加。这由相邻温度之差关于 $y$ 完全单调得到，高温耗尽可先对增量取 Laplace 表示再求正点导数。[逐键完全单调性 (7)](free-cube-turn.md)
 
-平方边际分支有 $D=\chi^{4+o(1)}$、$D_6=\chi^{7+o(1)}$。后者下界由 $M\ge1$，上界由六点近远分离估计与 $r=\chi^{2/3+o(1)}$；所有温度幂次均在同一原模型中。[四阶幂次与磁化率权热记录](thermal-sequence.md) · [六点估计 (6)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)
+平方边际分支有 $D=\chi^{4+o(1)}$、$D_6=\chi^{7+o(1)}$。后者下界由 $M\ge1$，上界由六点近远分离估计与 $r=\chi^{2/3+o(1)}$；所有温度幂次均在同一原模型中。[四阶幂次与磁化率权热记录](thermal-sequence.md) · [六点估计 (6)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)
 
 于是 $\log D_6/\log d\to7/4$。对 $\epsilon_j\downarrow0$，取 $d_j\to\infty$，使本温度的 $D_6/d^{7/4-\epsilon_j}$ 不小于它从固定起点到 $d_j$ 的全部早期值。可这样选，因为每个固定 $\epsilon>0$ 时此比值趋于无穷。对任意固定 $0<b\le1$，较高温度 $d=bd_j$ 满足
 $$

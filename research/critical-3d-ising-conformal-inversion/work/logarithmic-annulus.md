@@ -9,7 +9,7 @@ $$
  U(1,2,3,4)\le 2\lambda
  \sqrt{g_{13}g_{14}g_{23}g_{24}}.                                      \tag{1}
 $$
-具体地，先以上界 $[U(1,1,3,4)U(2,2,3,4)]^{1/2}$ 控制左端，再将每一因子用两个双融合值的几何平均控制。重复点按连续候选磨光后取融合极限。输入的有限图矩阵定理及标记范围见[原格证明索引](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md)。
+具体地，先以上界 $[U(1,1,3,4)U(2,2,3,4)]^{1/2}$ 控制左端，再将每一因子用两个双融合值的几何平均控制。重复点按连续候选磨光后取融合极限。输入的有限图矩阵定理及标记范围见[原格证明索引](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md)。
 
 对实紧支测试 $f$，令 $q=Q(|f|,|f|)$，并在 $L^2(dx)$ 上取 Hilbert–Schmidt 核
 $$

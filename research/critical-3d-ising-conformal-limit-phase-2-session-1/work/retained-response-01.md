@@ -426,5 +426,5 @@ It does not contradict the coefficient order DG23–DG25 or its zero-strength so
 
 The finite tree has heterogeneous couplings and is not the specified homogeneous critical three-dimensional lattice. It is a counterexample to the proposed general transfer mechanism, not to the original conformal scaling-limit problem.
 
-The relevant prior finite-strength identity is TP19–TP23 in [Phase 1 unit 3.3.6, batch13-two-terminal-source.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md). This note preserves its common normalized observation law exactly. All new identities and the counterexample are derived above; no external numerical observation or unreproduced helper is a proof premise.
+The relevant prior finite-strength identity is TP19–TP23 in [Phase 1 unit 3.3.6, batch13-two-terminal-source.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md). This note preserves its common normalized observation law exactly. All new identities and the counterexample are derived above; no external numerical observation or unreproduced helper is a proof premise.
 

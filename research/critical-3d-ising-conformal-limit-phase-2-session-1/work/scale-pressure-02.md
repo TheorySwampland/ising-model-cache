@@ -2,7 +2,7 @@
 
 Date: 2026-10-27 (Asia/Shanghai). This note continues the exact Poisson source of `symmetry-01.md`, using the established Phase 1 signed positive-field covariance order, with a conditional-projection presentation in `normalization-02.md`. The finite-mesh statements concern the prescribed critical free Ising law itself. The new identities and conditional implications have complete author-level derivations below; no independent review or historical priority is claimed.
 
-**Source correction.** The full signed envelope comparison, including positive-field Loewner monotonicity, was already proved in [Phase 1 `fourth-cumulant-matrix-and-field-comparison.md`, Section 3](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), frozen blob `0737ca3d32e3fbb2078b86e61830b2560bdb92c7`. It is an inherited input here. The pressure, pair-angle, and scale deductions below retain their stated scope.
+**Source correction.** The full signed envelope comparison, including positive-field Loewner monotonicity, was already proved in [Phase 1 `fourth-cumulant-matrix-and-field-comparison.md`, Section 3](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md), frozen blob `0737ca3d32e3fbb2078b86e61830b2560bdb92c7`. It is an inherited input here. The pressure, pair-angle, and scale deductions below retain their stated scope.
 
 ## 1. Result and scope
 

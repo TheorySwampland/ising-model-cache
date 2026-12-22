@@ -650,6 +650,6 @@ problem remain open.
 [VC]: stress-vector-color-reduction.md
 [QM]: quasilocal-odd-matching.md
 [CB]: fk-color-retained-source.md
-[PR]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/pinned-current-physical-response.md
-[LD]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-defect-field-decoupling.md
+[PR]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/pinned-current-physical-response.md
+[LD]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-defect-field-decoupling.md
 

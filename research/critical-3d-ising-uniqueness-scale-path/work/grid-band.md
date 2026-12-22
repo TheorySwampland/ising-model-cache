@@ -14,7 +14,7 @@ Grid spins contribute to $Y_j$ with their actual source weights. By the finite-s
 
 ## The reflected-face budget
 
-The [reflected-current screen, (18) and (18b)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md) applies to these even-period cubes by translation. For a signed test $|f|\le H$, monotone boundary coupling makes $m_D(H)\pm m_D(f)$ increasing functions of the pins. Their zero-field means vanish and FKG gives $E m_D(f)^2\le E m_D(H)^2$. For the positive envelope,
+The [reflected-current screen, (18) and (18b)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md) applies to these even-period cubes by translation. For a signed test $|f|\le H$, monotone boundary coupling makes $m_D(H)\pm m_D(f)$ increasing functions of the pins. Their zero-field means vanish and FKG gives $E m_D(f)^2\le E m_D(H)^2$. For the positive envelope,
 $$
  e_j(T)=\sum_D E m_D(H)^2
  \le 2\sum_{D,F} E[X_D(H)\,\theta_F X_D(H)]

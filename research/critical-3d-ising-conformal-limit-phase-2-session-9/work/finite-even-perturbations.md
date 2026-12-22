@@ -563,7 +563,7 @@ in the parallel theorem, rather than reproposing its existence as a gap.
   pair-response theorems. All applications remain on ferromagnetic pair
   comparison measures.
 
-[even]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/local-even-response.md
-[thermal]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/thermal-pressure-window.md
-[spatial]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/spatial-response.md
-[parallel-even]: https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
+[even]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/local-even-response.md
+[thermal]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/thermal-pressure-window.md
+[spatial]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/spatial-response.md
+[parallel-even]: https://github.com/TheorySwampland/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md

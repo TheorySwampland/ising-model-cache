@@ -8,7 +8,7 @@ Reading the complete frozen Phase 1 manuscript identified an incorrect new-resul
 
 The authoritative source is:
 
-[Phase 1 unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+[Phase 1 unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 Frozen repository commit: ad44e35149b82033b1705c47aabe30227b469c73. File blob: 0737ca3d32e3fbb2078b86e61830b2560bdb92c7. The full original was read in this continuation.
 
@@ -36,7 +36,7 @@ The first-batch statement that the two-terminal sign newly closes a Phase 1 gap,
 
 The cached frontier recorded the stronger two-terminal variance sign as open in unit 3.3.6. That record is compatible with another frozen unit already proving a sufficient theorem. It is a navigation entry, not proof of a globally unresolved claim. The cache remains unchanged and read-only.
 
-A similar reconciliation was already recorded for one-leg transport: [Phase 1 unit 3.3.3, exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md), Theorem 1, proves the odd occurrence-list transport and its critical free-state passage. Its use in the new finite-support Markov bound is an application.
+A similar reconciliation was already recorded for one-leg transport: [Phase 1 unit 3.3.3, exact-singleton-product-transport.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md), Theorem 1, proves the odd occurrence-list transport and its critical free-state passage. Its use in the new finite-support Markov bound is an application.
 
 ## What remains useful in the earlier session manuscripts
 
@@ -67,7 +67,7 @@ Its source-sensitive form gives
 \sum_iw_i(Gw)_i(Gz)_i^2.
 \]
 
-The zero-strength fourth-form limit is inherited; the recorded development is the finite-strength bound, exact remainder, and its quantitative fractional-Hessian insertion. The earlier [thermal inverse flow](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md) is separately credited.
+The zero-strength fourth-form limit is inherited; the recorded development is the finite-strength bound, exact remainder, and its quantitative fractional-Hessian insertion. The earlier [thermal inverse flow](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md) is separately credited.
 
 ### Complementary Mellin range
 
@@ -79,7 +79,7 @@ F_p(w)=\frac1{c_p}\int_0^\infty
 \quad 2<p<4,
 \]
 
-and its exact signed magnetic covariance-gap Hessian, source stability, smoothing production, and uniformly controlled strength tails. Frozen [unit 3.3.8, pressure-mellin-flow-batch-06.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md) already develops an unsubtracted-pressure Mellin construction for \(1<p<2\); the complementary subtraction and open parameter range are explicitly distinguished. The fourth-root endpoint is inherited.
+and its exact signed magnetic covariance-gap Hessian, source stability, smoothing production, and uniformly controlled strength tails. Frozen [unit 3.3.8, pressure-mellin-flow-batch-06.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md) already develops an unsubtracted-pressure Mellin construction for \(1<p<2\); the complementary subtraction and open parameter range are explicitly distinguished. The fourth-root endpoint is inherited.
 
 ### A genuine tree response theorem
 

@@ -23,7 +23,7 @@ $$
     \le \frac1m\left[\frac{B_a(q,q,q,q)}{12}\right]^{m/2},
  \qquad t_j\ge0,\quad 12\sum_j t_j^2=B_a(q,q,q,q).
 $$
-高斯因子只贡献二阶项。这里采用正源的[修正 Lee–Yang 输入](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)。为处理任意实 $f=f_+-f_-$，写 $q_s=f_++s f_-$。在 $0\le s\le1$ 上 $q_s\le |f|$，故上界可统一取成 $[N(f)^4d_a/12]^{m/2}/m$。累积量 $\kappa_{2m,a}(q_s)$ 是 $s$ 的至多 $2m$ 次实多项式。Chebyshev 极值不等式将 $s=-1$ 的值控制为区间内上确界的 $|T_{2m}(-3)|\le(3+\sqrt8)^{2m}$ 倍（仿射映射 $[0,1]$ 到 $[-1,1]$）。因此取 $L_f=(3+\sqrt8)N(f)/12^{1/4}$，
+高斯因子只贡献二阶项。这里采用正源的[修正 Lee–Yang 输入](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)。为处理任意实 $f=f_+-f_-$，写 $q_s=f_++s f_-$。在 $0\le s\le1$ 上 $q_s\le |f|$，故上界可统一取成 $[N(f)^4d_a/12]^{m/2}/m$。累积量 $\kappa_{2m,a}(q_s)$ 是 $s$ 的至多 $2m$ 次实多项式。Chebyshev 极值不等式将 $s=-1$ 的值控制为区间内上确界的 $|T_{2m}(-3)|\le(3+\sqrt8)^{2m}$ 倍（仿射映射 $[0,1]$ 到 $[-1,1]$）。因此取 $L_f=(3+\sqrt8)N(f)/12^{1/4}$，
 $$
  \frac{|\kappa_{2m,a}(f)|}{(2m)!}
  \le \frac{(L_f^2\sqrt{d_a})^m}{m},\qquad m\ge2.                 \tag{2}

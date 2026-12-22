@@ -62,7 +62,7 @@ $$
 $$
  |J_R^\circ(f)-J_R(f)|\le C_f\, R\,\chi_{2r}/\chi_R .                       \tag{6}
 $$
-由 $\chi_r\le Cr^2$ 和 $\chi_R\ge cR^{4/3}$，可固定任意 $0<\delta<1/6$，取 $r=\lfloor R^\delta\rfloor$。改用无场格键读数产生的误差为 $O_f(R^{-1/3+2\delta})$，在两端半径之比任意时仍分别按这个幂付出。[原磁化率下界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+由 $\chi_r\le Cr^2$ 和 $\chi_R\ge cR^{4/3}$，可固定任意 $0<\delta<1/6$，取 $r=\lfloor R^\delta\rfloor$。改用无场格键读数产生的误差为 $O_f(R^{-1/3+2\delta})$，在两端半径之比任意时仍分别按这个幂付出。[原磁化率下界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 此时格键端点的全部局部磁化均可从十个邻点的真实边缘律读出。给定两端以外的配置，令 $H_0,H_1$ 为每个端点的其余五个邻点自旋和乘 $\beta_c$，$d=H_1-H_0$、$s=H_1+H_0$、$D=e^{\beta_c}\cosh s+e^{-\beta_c}\cosh d$。直接求和四个双自旋状态，有
 $$

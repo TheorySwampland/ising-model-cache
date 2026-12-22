@@ -615,7 +615,7 @@ PB13、独立源配对的相对预算 PB1，以及原三维临界模型的全尺
   两稿全文只读，使用其已展示的单 pin 代数与 GHS 处方，
   不采用其另行命名的 signed covariance 输入。
 - [R2] Phase 1，Ising 3.3.1，
-  [pinned-ghs-macroscopic-defect.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md)，
+  [pinned-ghs-macroscopic-defect.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md)，
   (3)–(6)。固定快照全文只读；PB24 的有限源 Jensen 下界已有于该稿，
   本稿新增的是与当前全尺度源分离及双 pin 预算的定量组合。
 - [R3] 本批 [source-separation.md](source-separation.md)，

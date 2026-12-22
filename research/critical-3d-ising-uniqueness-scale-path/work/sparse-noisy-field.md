@@ -12,7 +12,7 @@ $$
 $$
  \frac{\chi_r}{\chi_R}\le C(r/R)^{3/2+\eta},\qquad 1\le r\le R.       \tag{1}
 $$
-若 $p_*=\liminf_n[-\log G(ne_1)]/\log n<3/2$，则对每个 $0<\eta<3/2-p_*$，这样的宽度无穷多。由壳比较 $\chi_n\asymp n^3G(ne_1)$，$\chi_n/n^{3/2+\eta}$ 无界，取它刷新此前最大值的整数宽度即得 (1)，且可再抽取场收敛子列。以下结论也适用于任何另外得到的 (1) 子列。[原格壳比较](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+若 $p_*=\liminf_n[-\log G(ne_1)]/\log n<3/2$，则对每个 $0<\eta<3/2-p_*$，这样的宽度无穷多。由壳比较 $\chi_n\asymp n^3G(ne_1)$，$\chi_n/n^{3/2+\eta}$ 无界，取它刷新此前最大值的整数宽度即得 (1)，且可再抽取场收敛子列。以下结论也适用于任何另外得到的 (1) 子列。[原格壳比较](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 设 $s_k$ 是 $X_\mu$ 在 $D^k$ 上的 $k$ 点矩密度。对所有充分小的固定 $\lambda>0$，在 $Q_R$ 下有联合极限（$Y_R$ 可取任意有限批测试）
 $$

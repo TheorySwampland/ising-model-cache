@@ -1,6 +1,6 @@
 # Native vacuum compensator
 
-Work first in a finite free nearest-neighbor graph \(H\) at the actual critical parameter. For the complete native odd record \((a,c,S,\xi)\), let \(t_s=e^{-s}\tanh\beta_c\), and \(Z_A^{\rm ev}(s)\) be the sourceless parity partition function on \(A\) at this edge parameter. The exact [NMT18](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) factor on the record is \(\exp[-u|\xi|+C_u(S)]\), where
+Work first in a finite free nearest-neighbor graph \(H\) at the actual critical parameter. For the complete native odd record \((a,c,S,\xi)\), let \(t_s=e^{-s}\tanh\beta_c\), and \(Z_A^{\rm ev}(s)\) be the sourceless parity partition function on \(A\) at this edge parameter. The exact [NMT18](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) factor on the record is \(\exp[-u|\xi|+C_u(S)]\), where
 \[
  C_u(S)=
  \log\frac{Z^{\rm ev}_{H\setminus S}(u)/Z^{\rm ev}_{H\setminus S}(0)}

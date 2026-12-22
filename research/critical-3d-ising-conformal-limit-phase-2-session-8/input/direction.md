@@ -93,10 +93,10 @@ $$
 ## 来源
 
 - [P1：Ding–Song–Sun，任意外场相关不等式，arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3)。
-- [R1：固定题面](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
-- [R2：正 separator 源、保留相互作用及非收缩障碍](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/retained-interaction-response.md)。
-- [R3a：全记录条件源范数](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/uniform-fiber-source.md)；[R3b：局部源反项与重构](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/fiber-counterterm.md)。
-- [R4：压力切线、矩确定性及作用域](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-tangent.md)。
-- [R5：增量的三次谱预算与记录依赖障碍](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-retained-action.md)。
-- [R6：增量的精确源 jet 复合及终端误差](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-source-composition.md)。
-- [R7：增量的完整局部作用量、固定网络复合与强核分解](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md)。
+- [R1：固定题面](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
+- [R2：正 separator 源、保留相互作用及非收缩障碍](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/retained-interaction-response.md)。
+- [R3a：全记录条件源范数](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/uniform-fiber-source.md)；[R3b：局部源反项与重构](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/fiber-counterterm.md)。
+- [R4：压力切线、矩确定性及作用域](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-tangent.md)。
+- [R5：增量的三次谱预算与记录依赖障碍](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-retained-action.md)。
+- [R6：增量的精确源 jet 复合及终端误差](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-source-composition.md)。
+- [R7：增量的完整局部作用量、固定网络复合与强核分解](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md)。

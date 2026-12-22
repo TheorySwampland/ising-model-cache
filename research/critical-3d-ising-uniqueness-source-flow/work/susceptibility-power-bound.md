@@ -19,7 +19,7 @@ $$
 
 这一步使用原模型权重。原稿在共同访问点交换可辨电流单位，按首次命中对侧两条路径的时刻保留一条本色磁路，再用删簇配分比的条件 Jensen 将增广簇的命中概率付给原有源两色并图的四端接通。后者等于 $d_R/2$。此处采用该研究稿的结论，其有限图枚举可核对归一。Fernández–Fröhlich–Sokal §14.1.6 (14.76) 提出相应的体积积分猜想。本文的推导并不构成对原稿全链的独立复核。[原反泡不等式 (1)–(2) 与证明](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [原书 §14.1.6](https://webspace.science.uu.nl/~ferna107/papers/root.pdf#page=328)
 
-另用原模型场的子列紧性、固定测试矩收敛、任一尺度切线协方差的径向 Stieltjes 表示，以及纯无质量 Coulomb 协方差在此切线类内强制高斯的结论。后一个输入使用反射正性、分离点解析性、四点交叉配对上盖及消去对角接触的原磁矩控制。此处只需它给出固定光滑窗的 $d_R\to0$。[径向轴谱选择及出处](relative-momentum-profile.md) · [原模型 Coulomb 切线的刚性，式 (30)–(33)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
+另用原模型场的子列紧性、固定测试矩收敛、任一尺度切线协方差的径向 Stieltjes 表示，以及纯无质量 Coulomb 协方差在此切线类内强制高斯的结论。后一个输入使用反射正性、分离点解析性、四点交叉配对上盖及消去对角接触的原磁矩控制。此处只需它给出固定光滑窗的 $d_R\to0$。[径向轴谱选择及出处](relative-momentum-profile.md) · [原模型 Coulomb 切线的刚性，式 (30)–(33)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
 
 ## 格块二倍比及其等号
 

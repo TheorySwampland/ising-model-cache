@@ -23,7 +23,7 @@
 \]
 这里用到另一条独立上界：只将实际裂点柱所有缝全接通（不再把不同坐标相并）就恢复原临界自由柱，由 GKS 得 \(G_{\rm retained}\le q_n\)；\(q_n\) 是原无限体积轴向二点。
 
-原轴红外上界 [\(q_n\le C/(1+n)\)](https://github.com/ACACIA0047/ising-model-cache/blob/a92e34a0acf63343db8cb62051646ca0ad3ea34a/research/critical-3d-ising-two-point-renormalization/work/observed-spin-line.md) 使右侧至多 \(C(1+|A_R|)\)。因此要保住固定正份额，原 \(S(R)\gtrsim\sqrt R\) 要求 \(|A_R|\gtrsim\sqrt R\)。若按原缝合积分稿要排除的 \(p_*=3/2\) 分支工作，则任意 \(0<\epsilon<1/2\) 有 \(q_n\le C_\epsilon(1+n)^{-3/2+\epsilon}\)。对 \(|A_R|\) 个不同非负整数，递减幂 \((1+n)^{-1/2+\epsilon}\) 的和不超过最前 \(|A_R|\) 项之和，故
+原轴红外上界 [\(q_n\le C/(1+n)\)](https://github.com/TheorySwampland/ising-model-cache/blob/a92e34a0acf63343db8cb62051646ca0ad3ea34a/research/critical-3d-ising-two-point-renormalization/work/observed-spin-line.md) 使右侧至多 \(C(1+|A_R|)\)。因此要保住固定正份额，原 \(S(R)\gtrsim\sqrt R\) 要求 \(|A_R|\gtrsim\sqrt R\)。若按原缝合积分稿要排除的 \(p_*=3/2\) 分支工作，则任意 \(0<\epsilon<1/2\) 有 \(q_n\le C_\epsilon(1+n)^{-3/2+\epsilon}\)。对 \(|A_R|\) 个不同非负整数，递减幂 \((1+n)^{-1/2+\epsilon}\) 的和不超过最前 \(|A_R|\) 项之和，故
 \[
  S_{\rm retained}(R)\le C_\epsilon(1+|A_R|^{1/2+\epsilon}).
 \]

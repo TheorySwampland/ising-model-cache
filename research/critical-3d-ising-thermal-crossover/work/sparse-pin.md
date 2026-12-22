@@ -15,7 +15,7 @@ $$
 $$
 概率与期望只涉及点集的抽取。特别是存在常数 $0<c_\lambda<C_\lambda$ 使 $c_\lambda A\le S(P)/\chi\le C_\lambda A$ 的概率趋于一。这里 $A$ 可以趋于零。对 $S(P)/\chi$ 在某列温度上给出固定概率的固定正下界，就足以得到所求临界四点见证。
 
-以下使用原稿在端点的 $\chi=r^{3/2+o(1)}$、$h_0=r^{-9/4+o(1)}$、$B=1+\sum_xG_\beta(0,x)^2=r^{o(1)}$、$A\le C$ 及每个 $\eta>0$ 下最终 $A\ge r^{-\eta}$。记 $v=\sum_{x\in E}G_\beta(0,x)$。临界二点上界和同温指数加权磁化率分别控制内外两段，给出 $(\chi-v)/\chi\le r^{-3/8+o(1)}$。[端点幂次与反泡下界](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md) · [同温指数尾](cluster-mass.md)
+以下使用原稿在端点的 $\chi=r^{3/2+o(1)}$、$h_0=r^{-9/4+o(1)}$、$B=1+\sum_xG_\beta(0,x)^2=r^{o(1)}$、$A\le C$ 及每个 $\eta>0$ 下最终 $A\ge r^{-\eta}$。记 $v=\sum_{x\in E}G_\beta(0,x)$。临界二点上界和同温指数加权磁化率分别控制内外两段，给出 $(\chi-v)/\chi\le r^{-3/8+o(1)}$。[端点幂次与反泡下界](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md) · [同温指数尾](cluster-mass.md)
 
 ## 独立钉扎与真实正场
 
@@ -65,7 +65,7 @@ $$
 
 对纯删点项，把 $P$ 的顶点保留为孤立点，插值恢复所有与其相邻的键。零场 Lebowitz 不等式把每条键 $ij$ 上的二点导数上盖为 $G_\beta(0,i)G_\beta(x,j)+G_\beta(0,j)G_\beta(x,i)$，这里已用 GKS 换成原图二点。键被删的概率至多 $2p$，恢复的耦合为 $\beta$。先在 $x\in\mathbb Z^3$ 上求和，再按每点六个邻居求和，得到该项期望至多 $C p\chi^2$。这也适用于限制 $x\notin P$ 的非负和。因此 (4) 的整个期望至多 $\chi-v+pv+C p\chi^2=o(\chi A)$。与 (3) 合用即得 (1)，事实上其第一式在除以 $\chi A$ 后也在 $L^1$ 中收敛。
 
-为确定 (1) 的单位，写 $t=h^2a$。同一 Lee–Yang 表示下 $1-m'_\beta(h)/\chi$ 是 $t(3+t)/(1+t)^2$ 的平均，而 $1-m_\beta(h)/(h\chi)$ 是 $t/(1+t)$ 的平均。前者在后者的一至三倍之间，原稿的六点估计已给后者 $\asymp_\lambda A$。所以 (4) 的各项合起来也比要求的四阶读数低一个量级。余下的是在同温穿孔图上，证明钉正邻点场沿一列温度能消去固定比例的截断协方差和。[匹配场真实损失，式 (2)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+为确定 (1) 的单位，写 $t=h^2a$。同一 Lee–Yang 表示下 $1-m'_\beta(h)/\chi$ 是 $t(3+t)/(1+t)^2$ 的平均，而 $1-m_\beta(h)/(h\chi)$ 是 $t/(1+t)$ 的平均。前者在后者的一至三倍之间，原稿的六点估计已给后者 $\asymp_\lambda A$。所以 (4) 的各项合起来也比要求的四阶读数低一个量级。余下的是在同温穿孔图上，证明钉正邻点场沿一列温度能消去固定比例的截断协方差和。[匹配场真实损失，式 (2)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 这项损失可以进一步限制在远离任何钉的点对上。例如取 $k=\lfloor r^{1/3}\rfloor$。壳中两个不同钉相距 $\le 2k$ 的概率至多 $C |E|k^3 p^2=r^{-1/2+o(1)}$。原点到所有钉的距离超过 $r^{3/4}$。若从 $S(P)$ 再去掉距某个钉 $\le k$ 的观测点 $x$，由于各差值在 $[0,G_\beta(0,x)]$ 内，期望费用至多 $Ck^3p\chi=o(\chi A)$。于是以趋一概率，所有钉两两相距超过 $2k$，而仅用离钉超过 $k$ 的观测点仍有 (1) 的精度。在正则对数分支，[已有下界](first-turn.md)因此给这部分穿孔格子上的损失至少 $c_\lambda\chi(\log r)^{-6a-1}$，概率趋于一。
 

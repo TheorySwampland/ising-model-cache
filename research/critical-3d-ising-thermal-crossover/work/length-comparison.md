@@ -54,7 +54,7 @@ $$
 $$
 因此任何 $\chi/r^{3/2}=o(\sqrt{1+\log B})$ 的高温趋临界列上，$g\to0$、$A\to0$，首次转折 $H_1/h_0\to\infty$。此项排除不要求正则对数假设。[真实亚临界共同访问估计 (1)、(3)–(5)](../../critical-3d-ising-lorentzian/work/ghost-crossover-scale.md) · [首次转折与 $A$ 的关系](first-turn.md)
 
-在本节的正则对数分支有 $B\asymp l^{2a+1}$。上界由临界上盖及指数尾给出。为得下界，记 $t=\beta_c-\beta$。Lebowitz 温度积分给一致于 $x$ 的 $G_c(x)-G_\beta(x)\le6\int_0^t B(s)ds=t^{1-o(1)}=r^{-3/2+o(1)}$，其中 $B(s)$ 指温差 $s$ 的平方和，使用端点分支的幂次估计。在 $Q_{\lfloor r^{1/2}\rfloor}$ 上，MMS 和临界下盖使此误差一致为 $o(G_c(x))$。该盒的临界平方和已与 $l^{2a+1}$ 可比。[热微分与端点幂次 (2)、(3)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
+在本节的正则对数分支有 $B\asymp l^{2a+1}$。上界由临界上盖及指数尾给出。为得下界，记 $t=\beta_c-\beta$。Lebowitz 温度积分给一致于 $x$ 的 $G_c(x)-G_\beta(x)\le6\int_0^t B(s)ds=t^{1-o(1)}=r^{-3/2+o(1)}$，其中 $B(s)$ 指温差 $s$ 的平方和，使用端点分支的幂次估计。在 $Q_{\lfloor r^{1/2}\rfloor}$ 上，MMS 和临界下盖使此误差一致为 $o(G_c(x))$。该盒的临界平方和已与 $l^{2a+1}$ 可比。[热微分与端点幂次 (2)、(3)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
 
 于是沿 $g\ge c>0$ 的温度列，$z\gtrsim l^{-a}\sqrt{1+\log l}$；由已有 $H_1/h_0\asymp1/z$ 得到
 $$
@@ -66,7 +66,7 @@ $$
                     l^{7a/4}/\sqrt{1+\log l}
        \qquad (a>0,\ z\asymp l^{-3a/2}).                              \tag{6}
 $$
-这里首次转折比 $1/z$ 还多出一个发散因子。[原首次转折下界 (6)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)
+这里首次转折比 $1/z$ 还多出一个发散因子。[原首次转折下界 (6)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)
 
 仓内另一个临界结果已排除全尾 $a=0$：其无条件结论是 $\limsup_n \log(2+n^{3/2}q_c(n))/\log\log n>0$。式 (4) 的排除对象包括临界轴幅不固定时的高温子列。[轴幅峰值的无条件结论 (5)](../../critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)
 

@@ -14,7 +14,7 @@ $Y^\lambda$ 始终使用正则单窗方差。以 $G$ 表示独立、满足 $\mat
 $$
     X^\lambda\ \stackrel{\rm law}=          \sqrt{p_\lambda}\,Y^\lambda+\sqrt{1-p_\lambda}\,G .          \tag{1}
 $$
-$Y^\lambda$ 的二、四点均不随 $\lambda$ 变，高阶可随之变化。其全部固定阶矩由同一个 $K_0/v_0$ 的 Wick 和支配，故各固定 Schwartz 半范数和指数矩在尺度轨道上一致。弱极限紧性、矩确定性与所有混合矩收敛可按[单窗紧性原稿](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)的特征泛函证明直接应用于该正则场族。
+$Y^\lambda$ 的二、四点均不随 $\lambda$ 变，高阶可随之变化。其全部固定阶矩由同一个 $K_0/v_0$ 的 Wick 和支配，故各固定 Schwartz 半范数和指数矩在尺度轨道上一致。弱极限紧性、矩确定性与所有混合矩收敛可按[单窗紧性原稿](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)的特征泛函证明直接应用于该正则场族。
 
 ## 在原磁场上测一项比值
 

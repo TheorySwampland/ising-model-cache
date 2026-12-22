@@ -466,7 +466,7 @@ original Binder floor, and the full conformal-limit proposition
 remain open.
 
 During consolidation, session 3's
-[pin-driver-onset, PO29](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md)
+[pin-driver-onset, PO29](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md)
 was read in full. It pays a positive finite-scale pure nonlinear
 response within \(\lceil W_R\rceil\) ordinary iid visits, bounded
 below by \(c_f\min\{B_R^{5/4},B_R^{5/2}/M_R^2\}\), where
@@ -490,8 +490,8 @@ Sources and adopted scopes:
   RT9--RT14, and [pin-selection.md](pin-selection.md), PS21--PS23:
   exact positive variance budgets and their physical record conventions.
 * Concurrent session 3's
-  [independent-pin-flow at c2dee357](https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md)
-  and [pin-selection](https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md):
+  [independent-pin-flow at c2dee357](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md)
+  and [pin-selection](https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md):
   the sharper independent regression estimate and the actual nearly
   complete all-time nonlinear mass, already read and adopted in RI.
 * The zero-field Lebowitz pairing inequality and positive-field GHS,

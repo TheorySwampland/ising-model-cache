@@ -80,7 +80,7 @@
 
 取 \(u=0\)，再令 \(\delta\downarrow0\)、\(L\uparrow\infty\)，在每个紧动量测试上依次去除 \(J,Q\)。故对每个稠密测试向量，原真空交换子的总动量仅支撑在零。真空唯一性及总动量谱定理说明该交换子作用于真空是标量倍真空。将两个场以紧支测试涂抹，减去真空期望，所得算子在远处类空补的局部多项式作用于真空上为零；Reeh–Schlieder 与伴随的同样结论给公共域上的数值交换关系。由 Baumann 定理 1 证明末步的广义自由场判据，正则磁场按其二点作 Wick 配对。实时间 Wick 矩由重建返回严格时间排序区；任意互异欧氏点可以选择一个方向使之严格排序，且正则矩与 Wick 配对无碰撞对角质量。加回独立 Gaussian 白噪声，再用磁矩确定性，得到完整欧氏磁律。
 
-由[质量分解的单插入构造](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)所需的 Gaussian 子列条件随之满足，源与紧支张力可重叠。连续谱或有界区间内无限质量聚点的应力真空二次型须另行检验；(1) 自身不保证镜距真空范数有限。本判定也未选出具有 (1) 的实际临界尺度。
+由[质量分解的单插入构造](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)所需的 Gaussian 子列条件随之满足，源与紧支张力可重叠。连续谱或有界区间内无限质量聚点的应力真空二次型须另行检验；(1) 自身不保证镜距真空范数有限。本判定也未选出具有 (1) 的实际临界尺度。
 
 ## 高质量端的应力检验
 

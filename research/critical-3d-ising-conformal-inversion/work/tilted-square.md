@@ -14,7 +14,7 @@ $$
 $$
  0\le V_s\le W_s:=V(I-2sV)^{-1}\quad\text{逐项}.
 $$
-例如用 $W_s$ 的方程与非负右端作首穿越比较，先将初值和比较方程的右端作严格正扰动再取极限。对带符号的实际扰动，其边耦合绝对值逐条受正参考控制。在同一正参考下，任意两对自旋的协方差绝对值由两个交叉二点乘积上盖。见[任意有限图的带符号能量乘积比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)及[端点矩阵证明](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md)。直接对每个 $M_i$ 的非负系数求和，得沿任一方向的扰动方差至多 $2\operatorname{Tr}W_s^2$。积分两次即得 (1)。这个比较在读数 $i$ 上实施，两个端点的磨光均保留。如果某两个系数组对应不相交的读数组 $I,J$，组间协方差的绝对值同理至多
+例如用 $W_s$ 的方程与非负右端作首穿越比较，先将初值和比较方程的右端作严格正扰动再取极限。对带符号的实际扰动，其边耦合绝对值逐条受正参考控制。在同一正参考下，任意两对自旋的协方差绝对值由两个交叉二点乘积上盖。见[任意有限图的带符号能量乘积比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)及[端点矩阵证明](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md)。直接对每个 $M_i$ 的非负系数求和，得沿任一方向的扰动方差至多 $2\operatorname{Tr}W_s^2$。积分两次即得 (1)。这个比较在读数 $i$ 上实施，两个端点的磨光均保留。如果某两个系数组对应不相交的读数组 $I,J$，组间协方差的绝对值同理至多
 $$
   2\|1_I W_s1_J\|_{\rm HS}^2.                            \tag{2}
 $$

@@ -711,7 +711,7 @@ CO3 直接识别。NR20–NR23 按 SG/HA 已付的有限实验和原源盒
 没有以数值例子替代证明。新支付只在以上源法则、停止信息、
 方差归一化和有限外部盒顺序内成立。
 
-[NA]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md
-[QEC]: https://github.com/ACACIA0047/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-exploration-compression.md
-[FC]: https://github.com/ACACIA0047/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md
+[NA]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md
+[QEC]: https://github.com/TheorySwampland/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-exploration-compression.md
+[FC]: https://github.com/TheorySwampland/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md
 [ADC]: https://arxiv.org/html/1912.07973v4

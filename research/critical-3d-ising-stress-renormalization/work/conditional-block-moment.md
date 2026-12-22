@@ -9,7 +9,7 @@ $$
  \sup_{l\ge l_0(d,k,\phi)}\mathbb E\|B_\eta^{-1}\|^q<\infty
                          \qquad(1\le q<\infty).                         \tag{1}
 $$
-期望取实际临界自由态的边界边缘律。不同中心及格距用同一常数。式 (3a) 给出整个矩阵最小特征值的拉伸指数下尾。特别，对一只正的常数窗，$\operatorname{Var}_\eta(\sum_D\sigma)/v_l$ 的逆有全部一致有限矩。下文也给这个标量的下尾估计。这里需要[六面电流反射 (18)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)与[原临界磁化的 Fourier 估计 (2)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/dd324ed78275a27427d766d0cf588f50752a51c3/research/critical-3d-ising-uniqueness-scale-path/work/block-fourier.md)。这两项都按原态平均。
+期望取实际临界自由态的边界边缘律。不同中心及格距用同一常数。式 (3a) 给出整个矩阵最小特征值的拉伸指数下尾。特别，对一只正的常数窗，$\operatorname{Var}_\eta(\sum_D\sigma)/v_l$ 的逆有全部一致有限矩。下文也给这个标量的下尾估计。这里需要[六面电流反射 (18)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)与[原临界磁化的 Fourier 估计 (2)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/dd324ed78275a27427d766d0cf588f50752a51c3/research/critical-3d-ising-uniqueness-scale-path/work/block-fourier.md)。这两项都按原态平均。
 
 ## 条件特征函数的绝对值与光滑化
 

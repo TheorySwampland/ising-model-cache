@@ -60,7 +60,7 @@ $$
 
 ## 实现最小远场的张量
 
-对边 $e=(i,j)$ 取[已校准的两磁应力](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-stress-renormalization/work/fusion-regular-magnetic-ward.md) $T^e$，二点取 $g_e$。该构造的散度是两端各自的负平移力，迹是 $-\Delta g_e(\delta_{y_i}+\delta_{y_j})$。具体地，离根处置 $V=\nabla\log(|x-y_i|/|x-y_j|)$，则
+对边 $e=(i,j)$ 取[已校准的两磁应力](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-renormalization/work/fusion-regular-magnetic-ward.md) $T^e$，二点取 $g_e$。该构造的散度是两端各自的负平移力，迹是 $-\Delta g_e(\delta_{y_i}+\delta_{y_j})$。具体地，离根处置 $V=\nabla\log(|x-y_i|/|x-y_j|)$，则
 $$
  T^e=\frac{-3\Delta g_e}{8\pi}
      \left(|V|V\otimes V-\tfrac13|V|^3 I\right).
@@ -93,7 +93,7 @@ $$
 $$
 支在半径三以内，且湮灭全部欧氏共形 Killing 多项式。事实上平移、转动、膨胀的 $f_0$ 读数皆由相似协变给零，特殊共形读数为 $2b\cdot L$。$\operatorname{div}D$ 对这些场的读数由外球面通量给出；平移通量为零，转动与膨胀通量由球面对径奇性为零，特殊共形通量由 (5) 给同一个 $2b\cdot L$。
 
-可在同一只球中把 $q$ 写成无迹对称张量的散度。具体地，对向量测试 $v$ 在原点取其共形 Killing 多项式 $K[v]$，匹配 $v(0)$、反对称一阶导数、$\omega(0)$ 和 $\nabla\omega(0)$，$\omega=\operatorname{div}v/3$。置 $H=\mathrm{dev}\,\mathrm{sym}\,Dv$。存在作用在普通无迹张量测试上的线性算子 $\mathcal R$，在兼容应变上满足 $\mathcal R H=v-K[v]$，计算 $\mathcal R H(x)$ 只读取线段 $[0,x]$ 上 $H$ 的二阶及以下导数。为核查，把 $v-K[v]$ 在零点展开到二阶并保留三阶积分余项。其初值为零，一阶为 $H(0)$；二阶在原点由 $\partial_iH_{jk}+\partial_jH_{ik}-\partial_kH_{ij}$ 给出。在线段的三阶导数由该组合再微分，并加入 $\delta_{jk}\partial_l\partial_i\omega+\delta_{ik}\partial_l\partial_j\omega-\delta_{ij}\partial_l\partial_k\omega$。令 $N_{ij}=\partial_i\partial_l H_{lj}+\partial_j\partial_l H_{li}-\Delta_x H_{ij}$，则 $\partial_i\partial_j\omega=N_{ij}-\delta_{ij}\operatorname{tr}N/4$，由对称梯度的兼容恒等式得到。对任意输入的 $H$ 也照此 Taylor 积分定义 $\mathcal R$。[原格弱度量 Ward 的兼容计算](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-stress-scale-path/work/weak-metric-ward.md)
+可在同一只球中把 $q$ 写成无迹对称张量的散度。具体地，对向量测试 $v$ 在原点取其共形 Killing 多项式 $K[v]$，匹配 $v(0)$、反对称一阶导数、$\omega(0)$ 和 $\nabla\omega(0)$，$\omega=\operatorname{div}v/3$。置 $H=\mathrm{dev}\,\mathrm{sym}\,Dv$。存在作用在普通无迹张量测试上的线性算子 $\mathcal R$，在兼容应变上满足 $\mathcal R H=v-K[v]$，计算 $\mathcal R H(x)$ 只读取线段 $[0,x]$ 上 $H$ 的二阶及以下导数。为核查，把 $v-K[v]$ 在零点展开到二阶并保留三阶积分余项。其初值为零，一阶为 $H(0)$；二阶在原点由 $\partial_iH_{jk}+\partial_jH_{ik}-\partial_kH_{ij}$ 给出。在线段的三阶导数由该组合再微分，并加入 $\delta_{jk}\partial_l\partial_i\omega+\delta_{ik}\partial_l\partial_j\omega-\delta_{ij}\partial_l\partial_k\omega$。令 $N_{ij}=\partial_i\partial_l H_{lj}+\partial_j\partial_l H_{li}-\Delta_x H_{ij}$，则 $\partial_i\partial_j\omega=N_{ij}-\delta_{ij}\operatorname{tr}N/4$，由对称梯度的兼容恒等式得到。对任意输入的 $H$ 也照此 Taylor 积分定义 $\mathcal R$。[原格弱度量 Ward 的兼容计算](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-scale-path/work/weak-metric-ward.md)
 
 定义紧支无迹张量 $B$ 在测试 $h$ 上的读数为 $-q(\mathcal R(\mathrm{dev}\,h))$，则 $\operatorname{div}B=q$，因为 $q(K[v])=0$。故
 $$

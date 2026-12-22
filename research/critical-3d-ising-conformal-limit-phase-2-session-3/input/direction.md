@@ -95,16 +95,16 @@ $$
 
 新提交 `c394e0d3b62d4cf01af7377e8dff2867598377a1` 在原基线之后增加了 Bałaban 路线的作者推导；本节保留其尚未经独立复核的状态，不替换本文的分析基线。
 
-- [source composition，BC9–BC22](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-source-composition.md) 已提出任意有限嵌套阶段中固定阶混合源系数的精确组合律与终端误差控制。后续若传递四阶预算，应先接入其 $N\ge4$ 版本，避免重新研究同一源截断误差；它仍使用精确保留核，未给非高斯下界。
-- [interface locality，BIL24–BIL32](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md) 已给出固定有质量隐藏网络内的完整作用量局域表示，以及强有限程核加指数小远程余项。它为方向 5 的预算传递提供更具体接口，但不能据此把保留作用量当作铁磁二体 Ising，或直接沿用其 FK/switching 公式。
+- [source composition，BC9–BC22](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-source-composition.md) 已提出任意有限嵌套阶段中固定阶混合源系数的精确组合律与终端误差控制。后续若传递四阶预算，应先接入其 $N\ge4$ 版本，避免重新研究同一源截断误差；它仍使用精确保留核，未给非高斯下界。
+- [interface locality，BIL24–BIL32](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md) 已给出固定有质量隐藏网络内的完整作用量局域表示，以及强有限程核加指数小远程余项。它为方向 5 的预算传递提供更具体接口，但不能据此把保留作用量当作铁磁二体 Ising，或直接沿用其 FK/switching 公式。
 
-因此 RC 与正 pin 预算仍是本方向的核心未证目标。利用新的局域近似时，应明确实际测度的下界如何传递、误差相对于待保存亏损是否足够小，而不是仅凭绝对误差趋零宣布非高斯存活。新增 [status](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) 也明确保留临界非线性下界缺口。
+因此 RC 与正 pin 预算仍是本方向的核心未证目标。利用新的局域近似时，应明确实际测度的下界如何传递、误差相对于待保存亏损是否足够小，而不是仅凭绝对误差趋零宣布非高斯存活。新增 [status](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) 也明确保留临界非线性下界缺口。
 
 ## 来源
 
 - P1：Aizenman–Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and $\phi_4^4$ models*，§3.2，式 (3.11)–(3.14)：<https://arxiv.org/html/1912.07973v4>。
 - P2：Aizenman–Duminil-Copin–Sidoravicius, *Random Currents and Continuity of Ising Model's Spontaneous Magnetization*：<https://arxiv.org/abs/1311.1937>。
 - P3：Duminil-Copin–Panis, *New lower bounds for the (near) critical Ising and $\varphi^4$ models' two-point functions*，Theorem 1.5、1.8：<https://arxiv.org/html/2404.05700v2>。
-- R0：[固定题面](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
-- R1：[positive pinned-spin diagnostic](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md)。
-- R2：[pin-response density](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pin-response-density.md)。
+- R0：[固定题面](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
+- R1：[positive pinned-spin diagnostic](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md)。
+- R2：[pin-response density](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pin-response-density.md)。

@@ -24,7 +24,7 @@
  |\langle F,[T_k(2K-I)-I]G\rangle|
  \le 2A\|F\|_1\,7^m(6em/d)^d\le 2A\|F\|_1e^{-d}.                    \tag{3}
 \]
-\(m=0\) 时左端为零。设 \(S_{2n}\) 是 \(2n\) 个独立公平符号之和，谱演算给出 \(K^n=\mathbb E T_{|S_{2n}|/2}(2K-I)\)。这个等式来自 \(\mathbb E\cos(S_{2n}\theta/2)=\cos^{2n}(\theta/2)\)。小于等于 \(m\) 的阶数使用 (3)，其余每项误差至多 \(2\|F\|_2\|G\|_2\)。Hoeffding 界给尾概率至多 \(2e^{-(m+1)^2/n}\)，证明 (1)。先前工作中，奇偶子格层的局域多项式用于修正观测量；此处多项式直接作用在真实 \(P_a\) 上，(2) 足以支付其幂系数增长。[前批原稿](spatial-dissipation.md) · [局域修正的既有做法](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md)
+\(m=0\) 时左端为零。设 \(S_{2n}\) 是 \(2n\) 个独立公平符号之和，谱演算给出 \(K^n=\mathbb E T_{|S_{2n}|/2}(2K-I)\)。这个等式来自 \(\mathbb E\cos(S_{2n}\theta/2)=\cos^{2n}(\theta/2)\)。小于等于 \(m\) 的阶数使用 (3)，其余每项误差至多 \(2\|F\|_2\|G\|_2\)。Hoeffding 界给尾概率至多 \(2e^{-(m+1)^2/n}\)，证明 (1)。先前工作中，奇偶子格层的局域多项式用于修正观测量；此处多项式直接作用在真实 \(P_a\) 上，(2) 足以支付其幂系数增长。[前批原稿](spatial-dissipation.md) · [局域修正的既有做法](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md)
 
 ## 电流容量与真实频带
 

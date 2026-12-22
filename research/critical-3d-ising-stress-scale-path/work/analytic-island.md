@@ -17,7 +17,7 @@ $$
  \sum_i W_i(v)=\sum_{l<M}(K_l(v)-K_{l+1}(v))\cdot G_l
                      +\sum_i W_i(v-K_i(v)).                            \tag{2}
 $$
-第一项与 (1) 的差，在每个出入面只需读 $K_i(v)-P_{i,\pm}(v)$，再乘该空隙的 $G_l$。面上任一点均有实际原格的 $G_l$ 模板：所有规定的磁窗严格处于各源盒内部，故即使锚正好在端面，每个固定测试仍留正的时间缓冲。第二项由原单站条件力加权取得。定向取其对 $w$ 的混合矩极限为 $\sum_{y\ {\rm in}\ i}w(y)\partial_y C_n$；沿用[原条件力与重叠源估计](longitudinal-fusion.md)及其所引[原格接触式](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)。其中允许 $w$ 有散度。还差的是只从锚附近的**应变**取得上述两类权，才能得到局部的对称张量。
+第一项与 (1) 的差，在每个出入面只需读 $K_i(v)-P_{i,\pm}(v)$，再乘该空隙的 $G_l$。面上任一点均有实际原格的 $G_l$ 模板：所有规定的磁窗严格处于各源盒内部，故即使锚正好在端面，每个固定测试仍留正的时间缓冲。第二项由原单站条件力加权取得。定向取其对 $w$ 的混合矩极限为 $\sum_{y\ {\rm in}\ i}w(y)\partial_y C_n$；沿用[原条件力与重叠源估计](longitudinal-fusion.md)及其所引[原格接触式](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)。其中允许 $w$ 有散度。还差的是只从锚附近的**应变**取得上述两类权，才能得到局部的对称张量。
 
 ## 由小邻域的应变恢复所需系数
 

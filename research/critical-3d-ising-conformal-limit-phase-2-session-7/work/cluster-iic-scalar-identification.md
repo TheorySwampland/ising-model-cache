@@ -689,10 +689,10 @@ continuation.
   IM10--IM15 is given here, rather than attributed to
   a theorem about arbitrary cluster averages.
 
-[CI]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-limit-identification.md
-[QC]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-splitting-concentration.md
-[OS]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/odd-source-exterior-comparison.md
-[CMC]: https://github.com/ACACIA0047/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md
+[CI]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-limit-identification.md
+[QC]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-splitting-concentration.md
+[OS]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/odd-source-exterior-comparison.md
+[CMC]: https://github.com/TheorySwampland/ising-model-cache/blob/d114c32127d690f96d907e514caf86b5c4925922/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md
 [Panis]: https://arxiv.org/html/2406.15243v2
-[QE]: https://github.com/ACACIA0047/ising-model-cache/blob/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-endpoint-mixing.md
-[CQ]: https://github.com/ACACIA0047/ising-model-cache/blob/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/compact-quartic-projection.md
+[QE]: https://github.com/TheorySwampland/ising-model-cache/blob/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-endpoint-mixing.md
+[CQ]: https://github.com/TheorySwampland/ising-model-cache/blob/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/compact-quartic-projection.md

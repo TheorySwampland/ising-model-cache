@@ -238,7 +238,7 @@ With only the infrared value \(\gamma=2\), any entropy bound
 
 ## 5. A fixed-field screening estimate that is available
 
-The frozen prior note [FWB040](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md), Sections 2–6, proves a finite comparison with the ghost-last first-hit physical backbone retained in the same finite graph. Its two inputs, in the present notation, are
+The frozen prior note [FWB040](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md), Sections 2–6, proves a finite comparison with the ghost-last first-hit physical backbone retained in the same finite graph. Its two inputs, in the present notation, are
 \[
  m_{G,h+b}(0)-m_{G,h}(0)
  \le\Psi_{G,h}(S)\max_{y\in\partial_G^{\mathrm{ext}}S}m_{G,h+b}(y),

@@ -4,7 +4,7 @@
 $$
  \frac{H_1}{h_0}\le C(\log r)^{5a+3/2}(1+\log\log r)^{3/2}.                 \tag{1}
 $$
-此前同条件的上界为 $C(\log r)^{18a+3}$。下述证明用整段场强共同承担的磁化率损失，可以绕过起始差分 $D_f(h_0)$ 随 $A$ 变小的损失。[原首次下降估计 (2)–(6)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)
+此前同条件的上界为 $C(\log r)^{18a+3}$。下述证明用整段场强共同承担的磁化率损失，可以绕过起始差分 $D_f(h_0)$ 随 $A$ 变小的损失。[原首次下降估计 (2)–(6)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)
 
 ## 首次下降前积累了多少差分
 
@@ -29,7 +29,7 @@ $$
        \big[\chi + m\sum_{k\le m}(k+2)q_\beta(k)\big]
    \le C\frac{\chi}{m^3}\big[\chi + C m\chi/s\big].
 $$
-末步中，第一个因子用 MMS 和球和。和式在 $k\le s$ 用临界上盖求和，在 $k>s$ 用 MMS 壳和 $\sum(k+2)^2q_\beta(k)\lesssim\chi$。于是 $r\lesssim L_{1/4}+1\lesssim s(1+u_s/s^{3/2})\lesssim s(1+\log s)^a$，第一步由锐长度的指数衰减。此推导仅使用对数幂的上下盖，无须另设慢变振幅。若 $s\ge r$ 则 $z\gtrsim1$；若 $s<r$，有 $\log s\asymp l$、$s/r\gtrsim l^{-a}$，故 $z\gtrsim l^{-3a/2}$。结合 $h_b/h_0=\sqrt{6/A}\gtrsim1$，将这些界代入 (2) 得 (1)。同一个 $z$ 的估计还将原四点反泡界 $A\gtrsim z^4/l$ 改写为 $A\gtrsim l^{-6a-1}$。[锐长度反射估计 (7)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [原四点界 (8a)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+末步中，第一个因子用 MMS 和球和。和式在 $k\le s$ 用临界上盖求和，在 $k>s$ 用 MMS 壳和 $\sum(k+2)^2q_\beta(k)\lesssim\chi$。于是 $r\lesssim L_{1/4}+1\lesssim s(1+u_s/s^{3/2})\lesssim s(1+\log s)^a$，第一步由锐长度的指数衰减。此推导仅使用对数幂的上下盖，无须另设慢变振幅。若 $s\ge r$ 则 $z\gtrsim1$；若 $s<r$，有 $\log s\asymp l$、$s/r\gtrsim l^{-a}$，故 $z\gtrsim l^{-3a/2}$。结合 $h_b/h_0=\sqrt{6/A}\gtrsim1$，将这些界代入 (2) 得 (1)。同一个 $z$ 的估计还将原四点反泡界 $A\gtrsim z^4/l$ 改写为 $A\gtrsim l^{-6a-1}$。[锐长度反射估计 (7)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [原四点界 (8a)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 ## 六阶响应限制下降延迟
 
@@ -37,6 +37,6 @@ $$
 $$
  c s\le H_1\le C s\exp(C M).                                           \tag{3}
 $$
-在原稿的零点测度中 $t=h^2/\alpha^2$，线性权为 $\mu$，再以 $t$ 加权得 $\nu$。在 $h=s$ 恰有 $E_\mu t=1/M$、$E_\nu t=1$。在 $\nu(t\le2)\ge1/2$ 上对 $3/[(1+t)(1+4t)]$ 取下界，得 $D_f(s)/\chi\ge c/M$。首次下降前的望远镜预算至多容纳 $C M$ 次这样的差分。另一方面由原零点公式 $4-Q(h)\le60E_\nu t=60(h/s)^2$ 得到下界。上述期望可在固定温度的有限盒用盒中矩定义，再取其极限。[三场强的零点公式 (6)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+在原稿的零点测度中 $t=h^2/\alpha^2$，线性权为 $\mu$，再以 $t$ 加权得 $\nu$。在 $h=s$ 恰有 $E_\mu t=1/M$、$E_\nu t=1$。在 $\nu(t\le2)\ge1/2$ 上对 $3/[(1+t)(1+4t)]$ 取下界，得 $D_f(s)/\chi\ge c/M$。首次下降前的望远镜预算至多容纳 $C M$ 次这样的差分。另一方面由原零点公式 $4-Q(h)\le60E_\nu t=60(h/s)^2$ 得到下界。上述期望可在固定温度的有限盒用盒中矩定义，再取其极限。[三场强的零点公式 (6)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 具体地，若沿一列 $g\ge c>0$，原六点积分上界使 $M$ 有界，故 $H_1\asymp h_b\asymp 1/\sqrt{r^3\chi}$。这时 $H_1/h_0\asymp1/z$，该列的剩余问题全部归到热磁化率与临界窗磁化率之比。在一般平方边际分支，(1)–(3) 仍允许该比值或首次转折的场强比发生慢变。几何振幅与真实外场重加权可分别用[根簇估计](cluster-mass.md)检验。

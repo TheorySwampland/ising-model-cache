@@ -4,7 +4,7 @@ This lemma pays the physical normalization of the uniform dyadic-cell DSS averag
 
 ## Inherited critical input
 
-Use the infinite-volume free nearest-neighbor state at the exact critical coupling. The accessible pinned backend [critical-ope-cutoff, §3](https://github.com/ACACIA0047/ising-model-cache/blob/963928ab8445ebc76d2e48413411afc271d107d8/research/critical-3d-ising-non-gaussian-tangent/work/critical-ope-cutoff.md#3-the-critical-input-paid-so-far-and-the-one-that-is-still-missing) supplies an unbounded sequence of SQ radii and positive amplitudes \(h_R\). In any fixed bounded, separated geometry that lies inside its record margins,
+Use the infinite-volume free nearest-neighbor state at the exact critical coupling. The accessible pinned backend [critical-ope-cutoff, §3](https://github.com/TheorySwampland/ising-model-cache/blob/963928ab8445ebc76d2e48413411afc271d107d8/research/critical-3d-ising-non-gaussian-tangent/work/critical-ope-cutoff.md#3-the-critical-input-paid-so-far-and-the-one-that-is-still-missing) supplies an unbounded sequence of SQ radii and positive amplitudes \(h_R\). In any fixed bounded, separated geometry that lies inside its record margins,
 \[
 G(x-y)\asymp h_R,\qquad
 \chi(R)\asymp R^3h_R.
@@ -143,7 +143,7 @@ The order of quantifiers is \(K,\rho\) fixed, followed by \(j\to\infty\). No uni
 
 The algebraic positive-array comparison is valid whenever its covariance and variance bounds hold. Exact criticality enters through the inherited existence of arbitrarily large SQ records with the unsuppressed weights (1)–(2); the finite chain reuses a single such record.
 
-For fixed \(\beta<\beta_c\), the pinned backend [critical-ope-cutoff, §2](https://github.com/ACACIA0047/ising-model-cache/blob/963928ab8445ebc76d2e48413411afc271d107d8/research/critical-3d-ising-non-gaussian-tangent/work/critical-ope-cutoff.md#2-exact-native-cutoff-in-the-disordered-phase) gives for the same separated broad geometry
+For fixed \(\beta<\beta_c\), the pinned backend [critical-ope-cutoff, §2](https://github.com/TheorySwampland/ising-model-cache/blob/963928ab8445ebc76d2e48413411afc271d107d8/research/critical-3d-ising-non-gaussian-tangent/work/critical-ope-cutoff.md#2-exact-native-cutoff-in-the-disordered-phase) gives for the same separated broad geometry
 \[
 \frac{W_\beta(r,R)}{V_\beta(R)^2}\le Ce^{-cR/\xi_\beta},
 \qquad R\ge C_0\xi_\beta.

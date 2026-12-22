@@ -38,7 +38,7 @@ $$
  A_R^{-2}\sum_{s,t}|f_R(s)g_R(t)|[G(z,s)G(w,t)+G(z,t)G(w,s)]
  \le C(\chi_R/A_R)^2 .
 $$
-对平移到任意位置的固定大小宏观盒，行和界仍然统一：盒磁化的平移协方差不超过其方差；用扩大盒的重叠函数覆盖目标行和，再用有限覆盖和正性。这也是[原多极稿](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)使用的界。去掉两个交叉收缩仍有同阶上界。令 $p_u$ 为单粒热核，$L=\sqrt{1+u}$，则
+对平移到任意位置的固定大小宏观盒，行和界仍然统一：盒磁化的平移协方差不超过其方差；用扩大盒的重叠函数覆盖目标行和，再用有限覆盖和正性。这也是[原多极稿](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)使用的界。去掉两个交叉收缩仍有同阶上界。令 $p_u$ 为单粒热核，$L=\sqrt{1+u}$，则
 $$
  \|p_u\|_1=1,\quad \|\nabla_i p_u\|_1\le C/L,\quad
  \|\nabla_i\nabla_jp_u\|_1\le C/L^2 .
@@ -51,7 +51,7 @@ $$
 $$
  \sum_l G(z,y_l)\left\langle\sigma_w\prod_{j\ne l}\sigma_{y_j}\right\rangle .
 $$
-若 $y_l=z$，该项直接以 $G(z,z)=1$ 计；$z=w$ 时原协方差为零。对最后的矩用原 Ising 配对上界，$w$ 必配另一外腿。用外腿的绝对权求和，这两腿各付 $C\chi_R/A_R$，其余配对均有界。将这个估计代入 (1) 同样得到 $C_n\chi_R/(1+u)$。这是一个包含重叠源的混合矩结论，不以外磁场为高斯前提。[原电流配对输入](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)
+若 $y_l=z$，该项直接以 $G(z,z)=1$ 计；$z=w$ 时原协方差为零。对最后的矩用原 Ising 配对上界，$w$ 必配另一外腿。用外腿的绝对权求和，这两腿各付 $C\chi_R/A_R$，其余配对均有界。将这个估计代入 (1) 同样得到 $C_n\chi_R/(1+u)$。这是一个包含重叠源的混合矩结论，不以外磁场为高斯前提。[原电流配对输入](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)
 
 ## 同一终端磁场与可排除的时间段
 

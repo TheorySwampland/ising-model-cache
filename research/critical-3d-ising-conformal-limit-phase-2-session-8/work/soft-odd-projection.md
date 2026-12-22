@@ -50,7 +50,7 @@ The following are dependencies, not new claims proved by this note.
   We use its author-proof status without promoting it to an externally
   established theorem.
 * [Phase 1, local-odd-projection.md][LO], frozen at
-  `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`,
+  `TheorySwampland/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`,
   supplies the bounded parity-insertion argument for the original NN
   model. Its underlying primary current input is [Panis][P], Theorems
   2.5 and 3.1. Those stated theorems concern NN Ising; they are **not**
@@ -982,11 +982,11 @@ convergence left open in session 7's
   current extension, its true physical-sign consequence, and the
   explicit quartic endpoint/clone-passage analysis.
 
-[RP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
-[QM]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
-[OP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md
-[LO]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
-[LC]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md
+[RP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
+[QM]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
+[OP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/observable-projection-energy.md
+[LO]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
+[LC]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md
 [P]: https://arxiv.org/html/2406.15243v2
 [ADC]: https://arxiv.org/html/1912.07973v4
 [DT]: https://arxiv.org/html/1502.03050v3

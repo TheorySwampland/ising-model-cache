@@ -69,7 +69,7 @@ $$
  E[(Z-E[Z\mid\mathrm{ext}])^4\mid\mathrm{ext}]\le C(b_R^2 L^{9/2}K)^2. \tag{5}
 $$
 
-对下界，有限铁磁图的绝对场矩阵比较表明，任意实边界场给出的协方差二次型从下支配全正外边界的同一二次型。全正边界的未截断二点由 wired FK 边界单调性从下支配原无限态的 $G(x-y)$，边界外相连允许通过 wired 顶点计算。盒中央半盒的点磁化至多 $m^+_{\lfloor cL\rfloor}\le C K L^{-3/4}$，故中央两点的连通相关至少 $G(x-y)-CK^2L^{-3/2}$。当 $1+|x-y|_\infty\le c' L/K^2$ 时，(4) 使后项至多 $G(x-y)/2$。对中央固定比例的 $L^3$ 个 $x$ 及这些 $y$ 求和，保留全正场下其余各项的 FKG 正性，得 $c b_R^2L^3 K^{-1}(L/K^2)^{3/2}$。若 $L/K^2$ 太小，则单点有限能方差与 FKG 已给 $c b_R^2 L^3$，同样足够。[绝对场 Loewner 比较 (3.1)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+对下界，有限铁磁图的绝对场矩阵比较表明，任意实边界场给出的协方差二次型从下支配全正外边界的同一二次型。全正边界的未截断二点由 wired FK 边界单调性从下支配原无限态的 $G(x-y)$，边界外相连允许通过 wired 顶点计算。盒中央半盒的点磁化至多 $m^+_{\lfloor cL\rfloor}\le C K L^{-3/4}$，故中央两点的连通相关至少 $G(x-y)-CK^2L^{-3/2}$。当 $1+|x-y|_\infty\le c' L/K^2$ 时，(4) 使后项至多 $G(x-y)/2$。对中央固定比例的 $L^3$ 个 $x$ 及这些 $y$ 求和，保留全正场下其余各项的 FKG 正性，得 $c b_R^2L^3 K^{-1}(L/K^2)^{3/2}$。若 $L/K^2$ 太小，则单点有限能方差与 FKG 已给 $c b_R^2 L^3$，同样足够。[绝对场 Loewner 比较 (3.1)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 对上界，在该外部场以及再加任意实数倍的 $Z$ 后，Ding–Song–Sun 将每项连通二点上盖于自由零场二点，再由域单调性上盖于 $G$。格点系数均为正，行和给所有这些倾斜下的方差上界 $C b_R^2L^3\chi_{CL}\le C b_R^2 K L^{9/2}$。沿倾斜参数积分得到条件中心化次高斯界，尾积分即给 (5) 的四阶矩。[Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243)
 

@@ -47,7 +47,7 @@
 
 在递增锚紧集上作细分，以每格中心代表 $H$；在中心任意小球内挑有限组 (4) 使当档对偶误差趋零。把每格的相应固定原格探针作为该格的常值密度，固定档以普通 Riemann 和或格体积因子 $a^3$ 积分。先固定档趋近真实二点极限，再递进档数；缩小格径和探针球，使总误差在锚紧集趋零且物理支撑趋零。由此单一序列对所有 (1)、所有六个分量及任意紧支光滑张量测试实现 (2)。选定档时可使每格误差乘当档总体积后仍趋零。此段没有给出插入的多次矩或紫外范数控制。
 
-其余 Gaussian 切线在独立普通窗上的归一 Ward 已有[原格 Gaussian 应力](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)；这里没有将该张量的无散度部分认定为 (2)。
+其余 Gaussian 切线在独立普通窗上的归一 Ward 已有[原格 Gaussian 应力](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)；这里没有将该张量的无散度部分认定为 (2)。
 
 ## 短窗的真实分离电荷
 

@@ -35,7 +35,7 @@ $$
       \mathbb E\prod_i w_i(u_i),\qquad
  w_i(u)=\operatorname{Cov}(M_i,\sigma_u\mid\mathcal E).                \tag{3}
 $$
-条件 FKG 给 $w_i\ge0$；任意外场的 Ding–Song–Sun 协方差比较及自由图单调性给 $w_i(u)\le\sum_{z\in H_i}G(u-z)\le C\chi_l$。[原态的任意场比较](https://github.com/ACACIA0047/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md)
+条件 FKG 给 $w_i\ge0$；任意外场的 Ding–Song–Sun 协方差比较及自由图单调性给 $w_i(u)\le\sum_{z\in H_i}G(u-z)\le C\chi_l$。[原态的任意场比较](https://github.com/TheorySwampland/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md)
 另一方面 $\sum_{u\in H_i}w_i(u)=\operatorname{Var}(M_i|\mathcal E)$。[真实边界磁化方差的逆矩，式 (1)](conditional-block-moment.md)对任一中心同给 $\mathbb E[v_l/\operatorname{Var}(M_i|\mathcal E)]\le C$。以并界知概率至少 $1/2$ 时，全部 $n$ 只方差同时不小于 $v_l/(2nC)$；没有用盒边界相互独立。因此 (3) 的非负权的总质量介于只依 $n$ 的正上下界，而其每个原子权至多 $C_n l^{-3n}$。
 
 以常数 $t$ 替换 (3) 中的密度，误差取 $R\to\infty$ 上极限后至多

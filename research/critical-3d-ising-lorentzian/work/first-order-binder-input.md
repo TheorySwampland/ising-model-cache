@@ -44,7 +44,7 @@ $$
  D_4(a,b,c,d)\ge c\,
        \frac{R\,q(R)^3}{1+\sum_{i\le C R}q(i)}.                    \tag{3}
 $$
-四个宏观格窗内常数统一，所需外盒大小可依 $R$ 而定。更一般的原格路径估计亦可直接用于这些位置。[原对称磁源的逐层取点估计](tetrahedron-contact.md#精确临界的原生概率下界) · [有限图固定端点的路径容量，式 (13)–(17)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
+四个宏观格窗内常数统一，所需外盒大小可依 $R$ 而定。更一般的原格路径估计亦可直接用于这些位置。[原对称磁源的逐层取点估计](tetrahedron-contact.md#精确临界的原生概率下界) · [有限图固定端点的路径容量，式 (13)–(17)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
 
 ## 倍增尺度上的经典规范
 

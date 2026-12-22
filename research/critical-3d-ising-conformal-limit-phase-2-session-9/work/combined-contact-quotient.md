@@ -50,7 +50,7 @@ q_x=1-m_x^2,\qquad G_x=\sigma_x-m_x.
 \tag{CQ1}
 \]
 
-The preceding [contact-representatives note](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-representatives.md) proves the following finite conditional statement. If $S\subset\mathbb Z^3$ is finite, $K=S^+=S\cup\partial S$, and
+The preceding [contact-representatives note](https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-representatives.md) proves the following finite conditional statement. If $S\subset\mathbb Z^3$ is finite, $K=S^+=S\cup\partial S$, and
 
 \[
 \Pi_SF=E[F\mid\sigma_{S^c}],\qquad
@@ -69,7 +69,7 @@ Here and below the coupling is any fixed finite $\beta>0$. The conditional map i
 
 Let $\mathcal D_K^{\rm odd}$ be the span of all odd Walsh monomial translation differences whose two monomials have support in $K$. It includes every difference of odd functions with both translates supported in $K$. By the inherited translation-orbit characterization of finite Walsh divergences, it also equals the intersection with the algebra on $K$ of the global space of finite translation differences. The contact multipliers here are still restricted to functions on $K$; no assertion is made about the union of all growing contact dictionaries.
 
-The general conditional-observable and FKG tools used later are inherited methods, already used in the [retained scalar response](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md) and its cited original metric-response notes. The new use below is a susceptibility budget for this unit's radius-two representative inside its actual scalar-response pairing.
+The general conditional-observable and FKG tools used later are inherited methods, already used in the [retained scalar response](https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md) and its cited original metric-response notes. The new use below is a susceptibility budget for this unit's radius-two representative inside its actual scalar-response pairing.
 
 ## 2. Exact removal of common interiors from difference generators
 
@@ -512,7 +512,7 @@ C\,b_R^2R^3\chi(Cr)
 \tag{CQ34}
 \]
 
-This form should be retained when more information about the actual susceptibility becomes available. For an unconditional conservative rate, use the original-model bounds already adopted in [retained-scalar-response, §5](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md), from [Duminil-Copin--Panis, (1.6)--(1.7)](https://arxiv.org/html/2404.05700v2#S1.E7):
+This form should be retained when more information about the actual susceptibility becomes available. For an unconditional conservative rate, use the original-model bounds already adopted in [retained-scalar-response, §5](https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md), from [Duminil-Copin--Panis, (1.6)--(1.7)](https://arxiv.org/html/2404.05700v2#S1.E7):
 
 \[
 \frac{c}{(1+|x|)^2}\le G(x)\le\frac C{1+|x|}.
@@ -577,7 +577,7 @@ This pays one additional derivative factor for this **weak contact replacement**
 
 ## 8. Entire cylinders: a slightly different paid radius range
 
-The preceding susceptibility bound was proved for bounded second derivatives. For entire source cylinders, the [analytic scalar-response note](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/analytic-scalar-response.md) supplies the uniform exponential envelope at actual variance normalization. That envelope gives a useful extension without asserting a new correlation inequality for arbitrary signed exponential tilts.
+The preceding susceptibility bound was proved for bounded second derivatives. For entire source cylinders, the [analytic scalar-response note](https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/analytic-scalar-response.md) supplies the uniform exponential envelope at actual variance normalization. That envelope gives a useful extension without asserting a new correlation inequality for arbitrary signed exponential tilts.
 
 Let $L_R(z)=\sum_k z_k\Phi_R(f_k)$, with $z$ in a fixed compact complex set. For each fixed $p>1$, Hölder's inequality gives
 
@@ -613,7 +613,7 @@ The general condition $r=o(\sqrt R)$ from (CQ35) is **not** claimed for all enti
 
 ## 9. Scope and reproducibility
 
-The combined finite quotient is much larger than the magnetic scaling channel. The frozen fixed-local-odd theorem, already adopted in this unit's [matched scalar-response note](https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/matched-scalar-response.md), still says that every **fixed** odd local record has qualitative all-finite-$L^p$ projection onto the spin field at the declared normalization. The finite quotient gaps do not contradict that result. They show that the macroscopic null space is strictly richer than this one finite exact contact-and-difference dictionary.
+The combined finite quotient is much larger than the magnetic scaling channel. The frozen fixed-local-odd theorem, already adopted in this unit's [matched scalar-response note](https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/matched-scalar-response.md), still says that every **fixed** odd local record has qualitative all-finite-$L^p$ projection onto the spin field at the declared normalization. The finite quotient gaps do not contradict that result. They show that the macroscopic null space is strictly richer than this one finite exact contact-and-difference dictionary.
 
 The exact finite-family obstructions apply to the fixed seven-site contact block and its declared local multipliers. They do not obstruct an identity using contacts centered in arbitrary larger blocks. They also do not determine the coefficient or residual of the particular $U$, and they do not settle the even scalar response, a quantitative magnetic matching rate, operator completeness, or the original conformal-limit problem.
 

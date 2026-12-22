@@ -270,7 +270,7 @@ that result's bond-score variance budget is available.
   No mixed-sign GHS statement is used.
 
 Session 6's newly read
-[quadratic-thermal-source-control.md](https://github.com/ACACIA0047/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
+[quadratic-thermal-source-control.md](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
 blob c96f7d4840a6acfc7c7f2150628e8cb857963655, was inspected in
 full for overlap. Its zero-field positive-pair complete-source
 comparison and own-variance-normalized ordered-pair theorem are

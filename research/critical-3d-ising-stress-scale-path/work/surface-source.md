@@ -86,8 +86,8 @@ $G*(-2\partial_i H_{i\nu}+\partial_\nu\operatorname{tr}H)=h_\nu$
 例如 $h$ 在这一小柱与 $D$ 的邻域内取同一非零常速度、在 $B$ 附近为零。原磁 Ward 要求柱内的正体窗与远处正体窗给出非零接触，但所得局部序列在这些源上读数趋零。这是固定普通三维磁窗上的实测差额。还可选取球壳远离 $D,B$ 的一小片及其中的 $H$，使一般 $H$ 的面源测量非零，且有一个允许的水平镜面将这片与全部源隔开（将 $B$ 置于 $D$ 上方，取壳下方的片即可）。若这片上的 $T_R(H)$ 反射范数有有界子列，则将面窗从上述开柱中以一侧光滑窗逼近时，反射 Cauchy–Schwarz 强迫面读数也为零。所需外态差的 OS 范数平方只涉及面窗、远窗及其镜像；选窗在各自互异的紧片，四根的真实分离密度连续，先取格距极限再令厚度趋零即得差范数趋零。故该片的反射范数必发散。平面磁迹本身是真实有界磁态，发散发生在为这种选择性响应构造的几何插入上。
 
 [scale]: shrinking-contact.md
-[radial]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[radial]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
 
-[point]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md
+[point]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md

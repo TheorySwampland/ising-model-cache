@@ -26,7 +26,7 @@ $$
 \operatorname{Cov}_h(\sigma_x,\sigma_x)=E_{0,0}\exp(2\phi_K(h)).
 $$
 
-这是将带场协方差按避开 ghost 的根分量逐个求和；在源标签重复时真空根仍被标记。[带任意实外场的有限图恒等式 (6)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)
+这是将带场协方差按避开 ghost 的根分量逐个求和；在源标签重复时真空根仍被标记。[带任意实外场的有限图恒等式 (6)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)
 
 记 $\mathcal U_{2j}=(-1)^{j-1}\kappa_{2j,0}$。在零外场，$\phi_K$ 的奇阶导数为零，$(-1)^j\partial^{2j}\phi_K$ 是全图 $\mathcal U_{2j}$ 与零延拓的余图 $\mathcal U_{2j}$ 之差，逐标记非负。用到的外部定理是有限铁磁 Ising 有符号 Ursell 函数随耦合的单调性，含重复标记。在被删标记处，单个有符号 Ursell 的非负性也由从零耦合积分及单个自旋的符号得到。尤其 $-\partial_i^2\phi_K(0)=\mathbf1_{\{i\in K\}}$。[Camia–Jiang–Newman，定理 1](https://arxiv.org/abs/2207.12247) · [原作者的证明勘误](https://arxiv.org/abs/2611.09151)
 
@@ -45,7 +45,7 @@ $$
 \mathcal U(a,I)\mathcal U(b,L\setminus I) .
 $$
 
-此式由 $\partial_{J_{ab}}\mathcal U(L)\ge0$ 和 $\partial_{J_{ab}}\log Z=(\log Z)_{ab}+(\log Z)_a(\log Z)_b$ 求导得到。耦合不存在时从零取右导数；相同物理点用 $\sigma_a^2=1$，给同样的等式。这里只需至六阶的耦合单调性。[有标记槽的分拆式 OM9–OM13](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)
+此式由 $\partial_{J_{ab}}\mathcal U(L)\ge0$ 和 $\partial_{J_{ab}}\log Z=(\log Z)_{ab}+(\log Z)_a(\log Z)_b$ 求导得到。耦合不存在时从零取右导数；相同物理点用 $\sigma_a^2=1$，给同样的等式。这里只需至六阶的耦合单调性。[有标记槽的分拆式 OM9–OM13](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)
 
 把两个 $x$ 作为不同的形式端点，把每对 $y,z,w$ 形式槽分别接到一个度二变量。起初只有 (3) 中的一个八阶因子。在当前连通关联图上取一条端点到端点的 Euler 路，一个度数至少四的因子会被多次访问。取某次离开它和下一次回到它的两个槽为 $a,b$，二者在该因子之外已由路段相连。上述分拆把两槽放入不同子因子，每一项的图仍连通。反复到所有因子度数为二，必得到两个形式端点之间的一条链，三个内部变量各经过一次。由于端点的物理位置相同，每个末项都是 (2) 中的一项圈乘积。这一步在固定的物理点上进行，还未求和。
 

@@ -62,4 +62,4 @@ $$
 $$
 因为 (1) 中每个词是收缩，(2) 因此使 $M_0$ 在预算 $\epsilon$ 的全部词、其闭绝对凸包上都至多有同一个趋零误差。$M_0$ 湮灭 $K_0$，从上节的超弱稠密性得 $M_0=0$，半群的单射及稠密像给 $M=0$。对于紧参数化的上下向量对，若某有界算子的矩阵元无法被上述局部插入一致逼近，Hahn–Banach 及 Riesz 表示给紧参数空间上的有限分离测度；以此测度积分对应的秩一 ket-bra 算符得迹类 $M$，与刚证结论冲突。这给出了所称一致逼近。
 
-[有尖时相位的原论证](https://github.com/ACACIA0047/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-stress-reconstruction/work/two-ball-flux.md)直接使用零宽相位的酉性。上述预算极限允许每个单独的薄条传递都只有收缩性，且各词的宽度可以不同。在原格上如何实现这些局部读数和完整外磁 Ward 响应，见[原磁平板传递](magnetic-slab-transfer.md)。
+[有尖时相位的原论证](https://github.com/TheorySwampland/ising-model-cache/blob/61482e710e344f02c590ca5069ced398b5c2c7b1/research/critical-3d-ising-stress-reconstruction/work/two-ball-flux.md)直接使用零宽相位的酉性。上述预算极限允许每个单独的薄条传递都只有收缩性，且各词的宽度可以不同。在原格上如何实现这些局部读数和完整外磁 Ward 响应，见[原磁平板传递](magnetic-slab-transfer.md)。

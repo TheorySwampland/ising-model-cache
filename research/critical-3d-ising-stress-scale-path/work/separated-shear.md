@@ -83,7 +83,7 @@ $-n_*$ 球冠亦有同号。在 $n_1n_2<0$ 的全部方向，$n$ 到 $\pm n_*$ �
 
 在原格实现整球时，先固定 $t$，把 $d\Omega$ 换为光滑的非负单位质量薄径向壳乘角权，壳厚趋零按分离点连续性给 (4)。格点上使用式 (1) 的双端点体积元，对称反射求和等于原中心化自旋对的 $12$ 投影，符号按 (4) 取正。因为整格壳权对独立坐标反射不变，锚为半格时的相同奇偶子格在反射下亦不变，真内槽均值可逐锚消去。按阶段依次选 $t$、薄壳精度和格距，使两次误差小于 (3) 给出的读数的一半；无需假定单一格球上的点值极限。因此上节的 $\chi_R e_R$ 结论对完整球谐和这三个固定的非负窗也成立。相邻单元的[缩并旋度公式][curl]检验此类球谐的**中心二阶导数**。这里的非零幅度只控制球谐本身，散度、旋度及它们在应变积分中的抵消仍需另算。
 
-[curl]: https://github.com/ACACIA0047/ising-model-cache/blob/87b76c1ff26ce812e480eb09fb1833e0d707832b/research/critical-3d-ising-stress-reconstruction/work/coalescing-curl.md
+[curl]: https://github.com/TheorySwampland/ising-model-cache/blob/87b76c1ff26ce812e480eb09fb1833e0d707832b/research/critical-3d-ising-stress-reconstruction/work/coalescing-curl.md
 
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[sign]: https://github.com/ACACIA0047/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/double-reflection.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[sign]: https://github.com/TheorySwampland/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/double-reflection.md

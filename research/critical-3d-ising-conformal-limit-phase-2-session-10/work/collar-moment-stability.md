@@ -1,7 +1,7 @@
 # Linear source-moment stability for the full replica collar
 
 Fourth exploration batch, starting from
-`ACACIA0047/ising-model-cache@15b515e7baef229dc48c925aa722bb5cb84227ca`.
+`TheorySwampland/ising-model-cache@15b515e7baef229dc48c925aa722bb5cb84227ca`.
 This is an author derivation. The original conformal-limit problem
 remains open. The result strengthens the previous
 [collar bound](replica-collar-width.md) without adding a critical

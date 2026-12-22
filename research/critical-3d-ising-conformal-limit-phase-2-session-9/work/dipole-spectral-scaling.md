@@ -705,9 +705,9 @@ critical spectral measures used here.
 
 At publication refresh c87b45cd7996e3c28f2086a7e682204387cdc438,
 the relevant interfaces of session 6's
-[transverse dipole tail](https://github.com/ACACIA0047/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/transverse-dipole-tail.md)
+[transverse dipole tail](https://github.com/TheorySwampland/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/transverse-dipole-tail.md)
 (blob b997393dd6f7d5b8a555a4f92aa25ebdd63c570a) and
-[band-scale reconstruction](https://github.com/ACACIA0047/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)
+[band-scale reconstruction](https://github.com/TheorySwampland/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)
 (blob 4119e8feeffce3b15104058eb832a5d775d545b9) were inspected.
 TD27's improved screening is for fixed nonzero transverse
 momentum and supplies no uniform bound in the moving window

@@ -19,7 +19,7 @@ H_L=-\log(T_L/\lambda_0),\qquad
 Z_x(t)=e^{itH_L} Z_x e^{-itH_L}.
 $$
 
-$Z_x$ 是时间切片上的自旋乘法算符。整数 $t$ 给出离散实时间读数；同一个自伴生成元也规定了格点时间之间的插值。[原 Ising 转移矩阵及源矩阵元，P1、P5–P6](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#native-parity-transfer-and-the-missing-thermal-matrix-element)
+$Z_x$ 是时间切片上的自旋乘法算符。整数 $t$ 给出离散实时间读数；同一个自伴生成元也规定了格点时间之间的插值。[原 Ising 转移矩阵及源矩阵元，P1、P5–P6](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#native-parity-transfer-and-the-missing-thermal-matrix-element)
 
 宏观线性探针的一种选择是
 

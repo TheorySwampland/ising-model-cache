@@ -62,7 +62,7 @@ E_*\|Q_{H_e}-Q_\Gamma\|_{\rm TV}
 b_R^{\rm hit}:=\mathbb P_\Gamma(W\cap S\ne\varnothing)\le C\Delta_R. \tag{4}
 $$
 
-$b_R^{\rm hit}$ 取未标记独立树与原红记录的联合律，在零处右侧按连续延拓取值。为证 (4)，对固定删边集合 $F$，任意满足 $\xi\cap F=\varnothing$ 的原记录在删后仍合法，未归一化权重比由偶图配分比单调性至少为一，归一化常数又只会减小。故两律的公共质量精确为 $Q_\Gamma(\xi\cap F=\varnothing)$。此处沿用完整记录的总变差恒等式；固定删顶点时等于原记录的命中率，部分删边时至多是其所有候选删点的命中率。[完整记录式 (6)–(7)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [独立树的命中与实时间容量界](native-fk-cut.md)
+$b_R^{\rm hit}$ 取未标记独立树与原红记录的联合律，在零处右侧按连续延拓取值。为证 (4)，对固定删边集合 $F$，任意满足 $\xi\cap F=\varnothing$ 的原记录在删后仍合法，未归一化权重比由偶图配分比单调性至少为一，归一化常数又只会减小。故两律的公共质量精确为 $Q_\Gamma(\xi\cap F=\varnothing)$。此处沿用完整记录的总变差恒等式；固定删顶点时等于原记录的命中率，部分删边时至多是其所有候选删点的命中率。[完整记录式 (6)–(7)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [独立树的命中与实时间容量界](native-fk-cut.md)
 
 在独立树的环境律下写 $Z=|W|/(|V|\pi)$，$EZ=1$。均匀标 $v$ 再强制其祖先线开放，使树的边缘律恰好乘以 $Z$。这里 $Z$ 在所有 SQ 尺度有统一的正指数矩。确实，暂时保留整个根盒的所有合格叶，令 $N_i$ 为距根 $i$ 层的开放盒数，$a_i=EN_i=8^iu_J/u_{J-i}$，$a_0=N_0=1$。SQ 内包络及 $u_J\asymp h_R$ 给 $a_i\ge c 2^{3i/2}$；人工 $3/2$ 树也有相同界。每层在给定 $N_i$ 后独立产生 $\operatorname{Bin}(8N_i,u_{J-i}/u_{J-i-1})$ 个后代。因此将 $\exp(sN_{i+1}/a_{i+1})$ 的期望向上一层估计，只需把 $s$ 换成不超过 $a_{i+1}(e^{s/a_{i+1}}-1)$ 的数。对 $0<s<a_{i+1}$，它不超过 $s/(1-s/a_{i+1})$。从叶向根递推，参数倒数每层损失至多 $1/a_{i+1}$，而 $\sum_{i\ge1}1/a_i\le C$。选固定足够小的 $s>0$ 即有 $E\exp(sN_J/a_J)\le e^{2s}$。又 $Z\le(L^3/|V|)N_J/a_J$，故 $Ee^{cZ}\le C$。
 

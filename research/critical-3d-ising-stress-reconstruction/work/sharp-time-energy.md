@@ -27,7 +27,7 @@ The original reflected two-point difference and the IR/MMS bounds give
 $$
  0\le M(w)\le Cq(c|w|)/(1+|w|)^2\le C/(1+|w|)^3,
 $$
-with the axial correlation q(t)=G(⌊t⌋e₁) bounded by one near zero. In particular m_*:=∑_w M(w) is finite and strictly positive, since M(0)=1−G(0,2)>0 by finite energy. The two-dimensional sum over |w|>K is O(K⁻¹). The [coordinate-sheet reflection estimate](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/critical-exterior-variance-power.md) is used only in the full lattice.
+with the axial correlation q(t)=G(⌊t⌋e₁) bounded by one near zero. In particular m_*:=∑_w M(w) is finite and strictly positive, since M(0)=1−G(0,2)>0 by finite energy. The two-dimensional sum over |w|>K is O(K⁻¹). The [coordinate-sheet reflection estimate](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/critical-exterior-variance-power.md) is used only in the full lattice.
 
 At one reveal, conditional FKG, DSS arbitrary-field covariance domination, and GKS give 0≤c_x(B_y)≤G(x−y,0). At fixed A the conditional predictions of B_x and B_y after the earlier reveals are both increasing in the revealed spins, whose distribution is associated. Total covariance therefore gives E c_x(B_y)≤M(x−y). See the [one-spin leakage estimate](plane-energy-measure.md). This proves, with r=|x−y|≥1,
 $$

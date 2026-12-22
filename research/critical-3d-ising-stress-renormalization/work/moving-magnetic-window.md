@@ -6,7 +6,7 @@ $$
                   \longrightarrow S_{s_0}, \qquad
  S_{s_0}=\frac{\partial_s p_{s_0}(z|\mathcal A)}{p_{s_0}(z|\mathcal A)}. \tag{1}
 $$
-这里 $p_s$ 是给定 $\mathcal A$ 的内窗密度。相同的平方根差商在几乎每个固定外部条件律中也强收敛；条件二范数误差的每个固定外部 $L^q$ 都趋零。证明用到[原格 Fourier 条件估计](conditional-block-moment.md)及[原切线的有号磁窗在给定外场后的严格正性](https://github.com/ACACIA0047/ising-model-cache/blob/d991c6ef76f3c8e3cf3bcaf44b466373d17a20db/research/critical-3d-ising-uniqueness-scale-path/work/positive-smooth-projection.md)。正性原稿允许所有窗支撑重合，只要求它们限制到未揭示开集后线性无关。这里的平方根导数跟踪整条随 $s$ 形变的有限维磁律，内窗的微分一般可离开其原线性张成。
+这里 $p_s$ 是给定 $\mathcal A$ 的内窗密度。相同的平方根差商在几乎每个固定外部条件律中也强收敛；条件二范数误差的每个固定外部 $L^q$ 都趋零。证明用到[原格 Fourier 条件估计](conditional-block-moment.md)及[原切线的有号磁窗在给定外场后的严格正性](https://github.com/TheorySwampland/ising-model-cache/blob/d991c6ef76f3c8e3cf3bcaf44b466373d17a20db/research/critical-3d-ising-uniqueness-scale-path/work/positive-smooth-projection.md)。正性原稿允许所有窗支撑重合，只要求它们限制到未揭示开集后线性无关。这里的平方根导数跟踪整条随 $s$ 形变的有限维磁律，内窗的微分一般可离开其原线性张成。
 
 ## 参数导数的条件 Fourier 衰减
 

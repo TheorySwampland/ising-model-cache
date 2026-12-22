@@ -12,7 +12,7 @@ $\mathcal A_r$ 是一切格点直径至多 $r$ 的原自旋函数的和在 $L^2(
 
 ## 被更换的原键与条件乘积
 
-对一个允许的置换 $\pi$，其搬移律 $Q$ 与原律的图分别是 $E_Q=\pi E$、$E$，两者只差有限条边。$L=dQ/dP$ 为正且有界，等于两套同一耦合 Gibbs 边能之差的指数。有限置换的配分函数相同，故没有额外常数。按[闭环层重排的坏格胞论证](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)，可在 $E\setminus E_Q$ 中取 $m\ge c_1R^2$ 条原键，满足以下两个条件。
+对一个允许的置换 $\pi$，其搬移律 $Q$ 与原律的图分别是 $E_Q=\pi E$、$E$，两者只差有限条边。$L=dQ/dP$ 为正且有界，等于两套同一耦合 Gibbs 边能之差的指数。有限置换的配分函数相同，故没有额外常数。按[闭环层重排的坏格胞论证](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/closed-collar-rewire-ward.md)，可在 $E\setminus E_Q$ 中取 $m\ge c_1R^2$ 条原键，满足以下两个条件。
 
 * 在图 $E\cup E_Q$ 上，不同所选键的端点既不同又不互邻。
 * 横向投影落入任一边长 $r\ge1$ 方形或与该方形相交的所选键至多 $C_1(r+2)^2$ 条。

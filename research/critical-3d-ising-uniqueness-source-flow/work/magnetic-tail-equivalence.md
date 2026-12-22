@@ -54,6 +54,6 @@ $$
  B_j\le C2^{-3j/2}\chi_{2^j}\quad(j\ \text{充分大}).
  \tag{5}
 $$
-首式由 $1\lesssim q(n)[\chi_{4n}+n\sum_{k\le4n}(k+2)q(k)]$ 得到。以轴二点上盖逐壳求和控制第一项，将和从 $4n$ 收回 $n$ 只付固定倍数，再作二幂分组。次式用 $Q_{2^j/4}$ 内二点的轴下盖。由算术几何均值，(5) 右端两因子之和有正下界。乘 $w_j$ 并至 $N$ 求和，交换次序时 $w_j\le w_i$，得 $\sum_{j\le N}w_j2^{-3j/2}\chi_{2^j}\ge c\sum_{j\le N}w_j-O(w_0)$。由 (4) 完成证明。另一端，由红外上界 $\chi_r\le Cr^2$，$a_j=2^{-5j/2}\ell_j$、$\sum\ell_j^2<\infty$ 时等价。[Duminil-Copin–Panis，定理 1.3](https://arxiv.org/html/2404.05700v2#S1.SS1) · [相邻单元的逐壳折叠式](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/bubble-density.md)
+首式由 $1\lesssim q(n)[\chi_{4n}+n\sum_{k\le4n}(k+2)q(k)]$ 得到。以轴二点上盖逐壳求和控制第一项，将和从 $4n$ 收回 $n$ 只付固定倍数，再作二幂分组。次式用 $Q_{2^j/4}$ 内二点的轴下盖。由算术几何均值，(5) 右端两因子之和有正下界。乘 $w_j$ 并至 $N$ 求和，交换次序时 $w_j\le w_i$，得 $\sum_{j\le N}w_j2^{-3j/2}\chi_{2^j}\ge c\sum_{j\le N}w_j-O(w_0)$。由 (4) 完成证明。另一端，由红外上界 $\chi_r\le Cr^2$，$a_j=2^{-5j/2}\ell_j$、$\sum\ell_j^2<\infty$ 时等价。[Duminil-Copin–Panis，定理 1.3](https://arxiv.org/html/2404.05700v2#S1.SS1) · [相邻单元的逐壳折叠式](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/bubble-density.md)
 
 这些无限外场实验恢复了磁化率的幂比较类。它们仍容许有界的相对振幅振荡；完整源流的唯一性还需要跨半径比较。

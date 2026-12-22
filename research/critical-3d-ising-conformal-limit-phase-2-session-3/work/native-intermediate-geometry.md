@@ -658,4 +658,4 @@ NI20 另将 session-4 已证的 CE8–CE9 与这个全历史预算结合，
 源、删域核和非负余项。
 
 [ADC]: https://arxiv.org/html/1912.07973v4
-[CE]: https://github.com/ACACIA0047/ising-model-cache/blob/0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
+[CE]: https://github.com/TheorySwampland/ising-model-cache/blob/0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md

@@ -789,14 +789,14 @@ spatial information.
   source-dependent and is used only for the field comparison.
 
 Publication synchronization also found session 9's
-[growing contact replacement](https://github.com/ACACIA0047/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/growing-contact-replacement.md),
+[growing contact replacement](https://github.com/TheorySwampland/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/growing-contact-replacement.md),
 GR11--GR21. Its general local-record projection, full distribution
 comparison, and separately paid nonlinear-source range are credited.
 The present special linear-block construction adds the deterministic
 multiscale decoder-mean identities, rounding and source priors, and
 complete-spin comparison kernels; it does not claim the general
 conditional-projection mechanism as new. The companion
-[nonlinear contact actions](https://github.com/ACACIA0047/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/nonlinear-contact-actions.md),
+[nonlinear contact actions](https://github.com/TheorySwampland/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/nonlinear-contact-actions.md),
 NA18--NA24, retains a genuine even action at a larger contact strength.
 Removing the emission fluctuations in the weak magnetic window here
 is not permission to delete such a term from a finite action.

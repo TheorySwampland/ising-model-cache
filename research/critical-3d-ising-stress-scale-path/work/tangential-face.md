@@ -185,4 +185,4 @@ $$
 $$
 这里 $W_d$ 正是式 (7) 的面模板（第二方向由换轴得到）。法向面的时间差商仍须乘 $(4a^2)^{-1}$，$a=1/R$。因此它的二次侧流从 $(A,z)$ 移到 $(z,B)$ 的条件差可将式 (7) 的右侧按 $d$ 相加，再乘 $2C^3 S_\beta/(1+C^2+\gamma_d)$，各方向用自身的 $\gamma_d$。这给已按原自旋接触校准的法向面一个直接的局部接口。法向面本身的三、五自旋余项再乘另一层的一根自旋，仍由该式 (3) 单独承担；原法向接触的系数不能据此转作无余项的切向平移校准。
 
-[normal]: https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-reconstruction/work/local-face-motion.md
+[normal]: https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-reconstruction/work/local-face-motion.md

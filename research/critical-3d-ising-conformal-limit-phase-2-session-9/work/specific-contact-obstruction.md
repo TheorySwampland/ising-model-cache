@@ -17,7 +17,7 @@ growing supports.
 
 ## 1. The fixed local question
 
-Keep the notation and exact reduction of [combined-contact-quotient.md](https://github.com/ACACIA0047/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/combined-contact-quotient.md):
+Keep the notation and exact reduction of [combined-contact-quotient.md](https://github.com/TheorySwampland/ising-model-cache/blob/add195702d91f7dae77a9241d1560ee972a30d28/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/combined-contact-quotient.md):
 
 \[
 S=\{0,\pm e_1,\pm e_2,\pm e_3\},\qquad

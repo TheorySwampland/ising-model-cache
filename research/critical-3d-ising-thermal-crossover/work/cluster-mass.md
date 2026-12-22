@@ -4,7 +4,7 @@
 $$
              \phi^*(X>uM)\le C\exp(-c\sqrt u),\qquad u\ge1.             \tag{1}
 $$
-特别地 $E X^3\le Cr^3\chi^2$。旧稿在这个三阶矩上付出 $(1+\log r)^3$，它进入了真实场与冻结键图的响应比较。下述估计在每个温度成立，无需规定临界二点指数。[旧稿 (4)–(5) 与 FK 磁化公式](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/fk-field-scale.md)
+特别地 $E X^3\le Cr^3\chi^2$。旧稿在这个三阶矩上付出 $(1+\log r)^3$，它进入了真实场与冻结键图的响应比较。下述估计在每个温度成立，无需规定临界二点指数。[旧稿 (4)–(5) 与 FK 磁化公式](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/fk-field-scale.md)
 
 ## 体积尾
 
@@ -21,7 +21,7 @@ $$
 $$
  \phi^*(X>uM)\le C e^{-cK} + C e^{-cu^2/K^3}.
 $$
-取 $K=\sqrt u$ 即证 (1)。这里远区估计支付的是远区实际占据的质量；根簇即使越出盒子，其全部体积仍计入左端。[原二点指数加权界](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
+取 $K=\sqrt u$ 即证 (1)。这里远区估计支付的是远区实际占据的质量；根簇即使越出盒子，其全部体积仍计入左端。[原二点指数加权界](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
 
 ## 几何质量与键图重排
 
@@ -41,7 +41,7 @@ $$
 $$
  \frac{L(\lambda h_0)}{1-F(\lambda h_0)}\ge c_\lambda\eta\ge c'_\lambda g .
 $$
-在正则对数分支已有 $g\gtrsim z^2/\log r$，故保留比例的下界从 $c_\lambda z^2/(1+\log r)^4$ 提至 $c_\lambda z^2/\log r$。[真实磁化损失 (2)、反泡界 (8a)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+在正则对数分支已有 $g\gtrsim z^2/\log r$，故保留比例的下界从 $c_\lambda z^2/(1+\log r)^4$ 提至 $c_\lambda z^2/\log r$。[真实磁化损失 (2)、反泡界 (8a)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 ## 从同温单臂读出冻结场强
 
@@ -75,6 +75,6 @@ $$
 $$
  E[X^3-|C(0)\cap Q_L|^3]\le C r^3\chi^2e^{-c'L/r}.
 $$
-原四点核 $-u_4$ 在最大端距大于 $L$ 的同量纲尾界已由[热四点式 (5)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)给出。
+原四点核 $-u_4$ 在最大端距大于 $L$ 的同量纲尾界已由[热四点式 (5)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)给出。
 
 在 $Z(n)$ 的四点和中固定相对位移，记 $d_i$ 是第 $i$ 个坐标上的四端跨度。平移计数为 $\prod_{i=1}^3(n-d_i)_+$。当三个跨度均 $\le L$ 时，该计数在 $n=L,2L,3L,4L$ 上取同一首一三次多项式的值，故 $\mathcal T_L$ 给出的权重恰为 1。其余位移的权重绝对值有统一上界，且相对根至少一端距根超过 $L/2$，刚证的尾界适用（$K<2$ 可增大常数）。这就给 (2) 第一项。对每个 $n$，条件着色给 $2Z(n)-3W(n)=-\kappa_4(S_{B_n})$；对后者的核 $-u_4$ 作同一平移计数，得到第二项。若要从 (2) 推出常数缺口，还需在同一列温度上让两个实测贡献之差超过上述误差，并保留 $z$ 的振幅。

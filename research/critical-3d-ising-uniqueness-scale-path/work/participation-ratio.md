@@ -5,14 +5,14 @@
  H_R=\sum_{|x|_2\le R}G(x),\qquad B_R=\sum_{|x|_2\le R}G(x)^2,\qquad
  c_R=\frac{H_R^2}{\omega R^3 B_R},\qquad \lambda_R=\sqrt{\omega c_R}.    \tag{1}
 \]
-\(R\) 取实数。\(H_R\) 与既有立方体磁化率可按固定常数比较；(1) 的极限常数和下面的微分恒等式都使用欧氏球。\(B_R\) 是两份独立原自旋的逐点乘积的磁化率。下文只使用二点函数的已有紧性、任意切线的径向性、径向谱表示及 Coulomb 端点的原场刚性，保留各输入的研究地位。[原模型及归一化](../input/foundation.md) · [任意切线协方差的谱表示](../../critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md) · [原格梯度及环带紧性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md)
+\(R\) 取实数。\(H_R\) 与既有立方体磁化率可按固定常数比较；(1) 的极限常数和下面的微分恒等式都使用欧氏球。\(B_R\) 是两份独立原自旋的逐点乘积的磁化率。下文只使用二点函数的已有紧性、任意切线的径向性、径向谱表示及 Coulomb 端点的原场刚性，保留各输入的研究地位。[原模型及归一化](../input/foundation.md) · [任意切线协方差的谱表示](../../critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md) · [原格梯度及环带紧性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md)
 
 **正极限选择定理。** 若 \(c_R\to c>0\)，则原固定光滑窗归一化的二点函数沿全实格距有唯一极限，核为 \(C_\psi |x|^{p-3}\)，其中
 \[
         p=\frac{3}{1+\sqrt{1-c}},\qquad \tfrac32<p\le2,\qquad
         c=\frac{3(2p-3)}{p^2}.                                        \tag{2}
 \]
-反过来，若原二点函数有唯一极限，其指数 \(p\in[3/2,2]\)，则 (1) 全尺度收敛到式 (2) 的 \(c\)，包括 \(p=3/2\) 时的零。所以原轨道上若 \(c_R\) 有两个不同的聚点，就已给出题面全场的严格非唯一性。正极限配合原窗四阶缺口趋零给出全场高斯极限。另有单尺度端点 \(\limsup_R c_R\le3/4\)；沿任何 \(c_{R_n}\to3/4\) 的子列，原场趋于固定窗归一化的无质量高斯自由场，并有全部混合矩收敛。[唯一协方差的指数范围](ball-variance.md) · [Coulomb 原场刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)
+反过来，若原二点函数有唯一极限，其指数 \(p\in[3/2,2]\)，则 (1) 全尺度收敛到式 (2) 的 \(c\)，包括 \(p=3/2\) 时的零。所以原轨道上若 \(c_R\) 有两个不同的聚点，就已给出题面全场的严格非唯一性。正极限配合原窗四阶缺口趋零给出全场高斯极限。另有单尺度端点 \(\limsup_R c_R\le3/4\)；沿任何 \(c_{R_n}\to3/4\) 的子列，原场趋于固定窗归一化的无质量高斯自由场，并有全部混合矩收敛。[唯一协方差的指数范围](ball-variance.md) · [Coulomb 原场刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)
 
 ## 对一个中心尺度同时抽取两个径向累积量
 

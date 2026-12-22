@@ -5,7 +5,7 @@
  q_R:=V_R^{-n}U_N(F_{1,R},\ldots,F_{N,R})
        \ \ge\ \exp[-C\min\{R,\min(1,d_R)^{-B}\}].                                 \tag{1}
 \]
-所以在 \(d_R^{-1}=R^{o(1)}\) 的弱四阶分支上，每个充分大的原宽、每组预设的完全分离端口都有 (1)。传播包含任意 Lee–Yang 权形状。已有的前缀记录宽结论在最大根占平方权固定份额时给出更强的幂下界。[原高阶端口和重合带上盖](https://github.com/ACACIA0047/research-atlas-cache/blob/7c163206d81d12db08a67efe5be7e8cffabec9b9/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md) · [原固定几何传播及记录宽幂界](https://github.com/ACACIA0047/research-atlas-cache/blob/7c163206d81d12db08a67efe5be7e8cffabec9b9/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/weak-gap-even-port.md)
+所以在 \(d_R^{-1}=R^{o(1)}\) 的弱四阶分支上，每个充分大的原宽、每组预设的完全分离端口都有 (1)。传播包含任意 Lee–Yang 权形状。已有的前缀记录宽结论在最大根占平方权固定份额时给出更强的幂下界。[原高阶端口和重合带上盖](https://github.com/TheorySwampland/research-atlas-cache/blob/7c163206d81d12db08a67efe5be7e8cffabec9b9/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md) · [原固定几何传播及记录宽幂界](https://github.com/TheorySwampland/research-atlas-cache/blob/7c163206d81d12db08a67efe5be7e8cffabec9b9/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/weak-gap-even-port.md)
 
 ## 在原格上选一组分离的胞
 

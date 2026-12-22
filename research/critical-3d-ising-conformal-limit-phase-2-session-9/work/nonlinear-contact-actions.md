@@ -588,5 +588,5 @@ stress/thermal matching problem remain separate obligations.
 [odd]: quasilocal-odd-matching.md
 [laplace]: even-core-laplace-control.md
 [finite]: finite-even-perturbations.md
-[block]: https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md
+[block]: https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md
 [cumulants]: https://arxiv.org/pdf/1304.2934v4

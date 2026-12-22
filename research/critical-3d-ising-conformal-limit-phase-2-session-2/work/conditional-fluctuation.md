@@ -10,7 +10,7 @@ This note concerns the actual nearest-neighbor, unit-coupling, zero-field Ising 
 
 These statements do not establish an infrared fixed point, an exponent, a scaling limit, or any of the missing conformal-limit conclusions in `input/problem.md`. The exponent \(\Delta\) below is an arbitrary candidate in the required interval \((1/2,1)\), not a quantity constructed here.
 
-The source snapshot is `ACACIA0047/ising-model-cache@cc607915133250b682262c5385a8052277f363cc`. A narrow search of the supplied Frontier found the previous retained-grid/separator route and its warning about conditional-projection continuity. The present calculation uses pair-magnetization fibers and original-state Gaussian domination; it does not assume that weak convergence of joint laws gives convergence of conditioning on an entire retained record.
+The source snapshot is `TheorySwampland/ising-model-cache@cc607915133250b682262c5385a8052277f363cc`. A narrow search of the supplied Frontier found the previous retained-grid/separator route and its warning about conditional-projection continuity. The present calculation uses pair-magnetization fibers and original-state Gaussian domination; it does not assume that weak convergence of joint laws gives convergence of conditioning on an entire retained record.
 
 ## 1. A blocking with an exactly identifiable conditional measure
 

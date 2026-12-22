@@ -552,7 +552,7 @@ used.
 
 **Concurrent source synchronization.** At the publication refresh
 0b35017f27eac97fd89be654ee2716306f672ca7, session 7's
-[complete-source thermal calibration](https://github.com/ACACIA0047/ising-model-cache/blob/0b35017f27eac97fd89be654ee2716306f672ca7/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/thermal-entire-calibration.md),
+[complete-source thermal calibration](https://github.com/TheorySwampland/ising-model-cache/blob/0b35017f27eac97fd89be654ee2716306f672ca7/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/thermal-entire-calibration.md),
 blob 4ca7b05d03204b886052cfa4224f25f3d9f25ec9, was read.
 TEC3--TEC10 proves an overlapping response-relative entire-source
 envelope and the same reference-including determinant/precision
@@ -568,7 +568,7 @@ inputs to the present proof.
 
 The further refresh c87b45cd7996e3c28f2086a7e682204387cdc438
 also found session 6's concurrent
-[quadratic thermal-source control](https://github.com/ACACIA0047/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
+[quadratic thermal-source control](https://github.com/TheorySwampland/ising-model-cache/blob/c87b45cd7996e3c28f2086a7e682204387cdc438/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quadratic-thermal-source-control.md),
 blob c96f7d4840a6acfc7c7f2150628e8cb857963655.
 QT7--QT12 uses the same free-ghost identity and ODE as TSC9--TSC11,
 with a GHS-based supersolution; this overlap includes the proof

@@ -680,10 +680,10 @@ already paid source window. The full conformal-limit proposition,
 fixed pure-power normalization and fixed-time nonlinear lower bound
 remain open.
 
-[PE]: https://github.com/ACACIA0047/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md
+[PE]: https://github.com/TheorySwampland/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md
 [PS]: pin-selection.md
 [SP]: spatial-pressure-response.md
-[FI]: https://github.com/ACACIA0047/ising-model-cache/blob/25ae21286e9a5065ea943f6226ae63ccbe300daf/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md
-[PDN]: https://github.com/ACACIA0047/ising-model-cache/blob/25ae21286e9a5065ea943f6226ae63ccbe300daf/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pin-response-density.md
-[SCH]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md
-[PP]: https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
+[FI]: https://github.com/TheorySwampland/ising-model-cache/blob/25ae21286e9a5065ea943f6226ae63ccbe300daf/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md
+[PDN]: https://github.com/TheorySwampland/ising-model-cache/blob/25ae21286e9a5065ea943f6226ae63ccbe300daf/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pin-response-density.md
+[SCH]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md
+[PP]: https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md

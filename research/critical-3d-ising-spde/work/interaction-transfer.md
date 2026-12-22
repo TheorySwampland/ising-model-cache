@@ -13,7 +13,7 @@
       \mathbb E N_{12}=h^2\operatorname{Cov}_{hb}^{\Lambda}(W_1,W_2).
                                                                         \tag{1}
 \]
-可直接标记一枚来自第一源的鬼单位和一枚来自第二源的鬼单位，均取第一色。去掉这两个单位后，其边权和阶乘给 \(h^2 b_{1,x}b_{2,y}\)，剩下的两份电流有源 \(x\triangle y,\varnothing\)，并要求 \(x\) 在并支撑中不接鬼点。反向加回正好得到指定分量，两个不相交的源为标记定向，且这里只选一色。正场 switching 给其余总权为截断二点函数。全源、两色都计数的 \(\mathbb E C_2=h^2\operatorname{Var}_{hb}(W_1+W_2)\) 及完整 Palm 权重是已有结果。[正场 switching，§2.4](https://arxiv.org/abs/1810.06869) · [二腿计数 GG7–GG11](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md#2-exact-finite-field-two-leg-palm-identity)
+可直接标记一枚来自第一源的鬼单位和一枚来自第二源的鬼单位，均取第一色。去掉这两个单位后，其边权和阶乘给 \(h^2 b_{1,x}b_{2,y}\)，剩下的两份电流有源 \(x\triangle y,\varnothing\)，并要求 \(x\) 在并支撑中不接鬼点。反向加回正好得到指定分量，两个不相交的源为标记定向，且这里只选一色。正场 switching 给其余总权为截断二点函数。全源、两色都计数的 \(\mathbb E C_2=h^2\operatorname{Var}_{hb}(W_1+W_2)\) 及完整 Palm 权重是已有结果。[正场 switching，§2.4](https://arxiv.org/abs/1810.06869) · [二腿计数 GG7–GG11](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md#2-exact-finite-field-two-leg-palm-identity)
 
 只看第一色的普通奇边 \(\xi\)，其边际有显式权重
 \[

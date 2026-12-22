@@ -95,4 +95,4 @@ $$
 $$
 其中 $S_{\rm thin}$ 为已标记、直径 $>r$、$u_C\le\delta$ 的簇的顶点并。这一量非负；舍去余弦所用的质量平方界没有给出其上界。即便保留完整域核，原模型中显式簇向量与该核的联合特征响应仍需跨尺度选择。标记时间的单调性与鞅恒等式均在单个观察尺度内成立。
 
-输入为本单元 [foundation](../input/foundation.md)、[原 FK 四阶恒等式](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md) 和[实际联合尺度律、普通质量排序截尾的反例](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)。
+输入为本单元 [foundation](../input/foundation.md)、[原 FK 四阶恒等式](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md) 和[实际联合尺度律、普通质量排序截尾的反例](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)。

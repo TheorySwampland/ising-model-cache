@@ -4,7 +4,7 @@
 
 ## 带源调节与原磁归一化
 
-记格点坐标为 $x$，物理坐标为 $ax$，$a=1/R$，$A_R^2=R^3\chi_R$。初值 $\eta_0=\sigma$ 取指定的临界 Ising 态。$X_s(f)=A_R^{-1}\sum_x f(ax)\eta_s(x)$。以下使用输入基线的 $\chi_R\gtrsim R^{4/3}$、$G(x)\lesssim (1+|x|)^{-1}$ 和原 Ising 固定阶配对上界。[原格输入与归一化](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)
+记格点坐标为 $x$，物理坐标为 $ax$，$a=1/R$，$A_R^2=R^3\chi_R$。初值 $\eta_0=\sigma$ 取指定的临界 Ising 态。$X_s(f)=A_R^{-1}\sum_x f(ax)\eta_s(x)$。以下使用输入基线的 $\chi_R\gtrsim R^{4/3}$、$G(x)\lesssim (1+|x|)^{-1}$ 和原 Ising 固定阶配对上界。[原格输入与归一化](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)
 
 取 $v\in C_c^\infty(\mathbb R^3;\mathbb R^3)$，常数 $b>\max_i\|v_i\|_\infty$，$|\lambda|\le1$。在各 $x,i,\pm$ 以独立 Poisson 速率
 $$

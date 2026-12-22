@@ -20,7 +20,7 @@ $$
 $$
  |\mathbb E e^{zW_H}-1|\le \exp(V_+|z|^2/2)-1<1 .
 $$
-不等式在略大的圆盘也成立，故原点处的对数 Taylor 级数在 $is$ 绝对收敛。$\phi_\pm(s)=\mathbb E_\pm\cos(sW_H)\ge 1-s^2 V_\pm/2\ge1/2$。由 [Camia–Jiang–Newman 2026-11 勘误版定理 1 和注 1](https://arxiv.org/html/2611.09151v1)，对每个 $k$，带符号调整的格点累积量 $(-1)^{k-1}U_{2k}$ 在每条键强度下非负且不减，允许重复标签。勘误版给出新的完整证明，修复了[旧稿审查](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md)指出的原证明缺口。以非负源 $H$ 求和，得
+不等式在略大的圆盘也成立，故原点处的对数 Taylor 级数在 $is$ 绝对收敛。$\phi_\pm(s)=\mathbb E_\pm\cos(sW_H)\ge 1-s^2 V_\pm/2\ge1/2$。由 [Camia–Jiang–Newman 2026-11 勘误版定理 1 和注 1](https://arxiv.org/html/2611.09151v1)，对每个 $k$，带符号调整的格点累积量 $(-1)^{k-1}U_{2k}$ 在每条键强度下非负且不减，允许重复标签。勘误版给出新的完整证明，修复了[旧稿审查](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md)指出的原证明缺口。以非负源 $H$ 求和，得
 $$
  -\log\phi_\pm(s)=\sum_{k\ge1}|\kappa_{2k,\pm}(W_H)|s^{2k}/(2k)! .
 $$

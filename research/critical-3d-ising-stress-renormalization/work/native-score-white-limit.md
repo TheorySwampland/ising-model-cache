@@ -35,7 +35,7 @@ $$
  R^{-3k/2}R^{3(s+t)} A_R^{-s}
           =\chi_R^{-s/2} R^{-3d/2}.
 $$
-有单点或有三点及以上分量时，这是 (2) 允许的误差。这里用原临界 $\chi_R\to\infty$；同一[临界磁化率输入](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)还给出足以使 $R/\chi_R\to0$ 的下界。
+有单点或有三点及以上分量时，这是 (2) 允许的误差。这里用原临界 $\chi_R\to\infty$；同一[临界磁化率输入](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)还给出足以使 $R/\chi_R\to0$ 的下界。
 
 余下每个分量恰有两个标号。固定配对及各对的近距格位移 $v$，放开不同对之间的排斥，误差 $O(R^{-3})$：任意两对代表点靠近时至少少一个自由格点和，单项与 $P_R$ 的矩有统一界。现在每对只贡献一个随机平均
 $$
@@ -47,13 +47,13 @@ $$
 
 ## 两种原生得分的白强度均有正下界
 
-$E_x=\tfrac12\sigma_x(1+\cosh(2\beta_c S))-\tfrac12\sinh(2\beta_c S)$，$S=\sum_{z\sim x}\sigma_z$。令 $u=\sinh(2\beta_c)>0$。它的最高 Walsh 次数为七，中央点及全部六邻的系数为 $u^6/2$。对 $D_x^i E_x$，两轴向邻点相等时系数 $D_x^i$ 为零，相反时这两点在 $S$ 中抵消。把上式的 $S$ 换成四横邻之和再乘 $D_x^i$，最高次数为六。中央点、四横邻与一只轴邻构成的两只星的系数分别是 $u^4/4$ 与 $-u^4/4$。这也从[原平移得分的展开](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)直接读出。七点星的中心唯一；每只六点星的中心是唯一具有五个星内最近邻的点，缺的那只轴邻唯一确定方向及符号。
+$E_x=\tfrac12\sigma_x(1+\cosh(2\beta_c S))-\tfrac12\sinh(2\beta_c S)$，$S=\sum_{z\sim x}\sigma_z$。令 $u=\sinh(2\beta_c)>0$。它的最高 Walsh 次数为七，中央点及全部六邻的系数为 $u^6/2$。对 $D_x^i E_x$，两轴向邻点相等时系数 $D_x^i$ 为零，相反时这两点在 $S$ 中抵消。把上式的 $S$ 换成四横邻之和再乘 $D_x^i$，最高次数为六。中央点、四横邻与一只轴邻构成的两只星的系数分别是 $u^4/4$ 与 $-u^4/4$。这也从[原平移得分的展开](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)直接读出。七点星的中心唯一；每只六点星的中心是唯一具有五个星内最近邻的点，缺的那只轴邻唯一确定方向及符号。
 
 对标量权 $h$ 或向量权 $h_i$ 的未归一得分和，选上述一类星作块，中心取充分稀的固定子格。各块之间无原相互作用边，且任何得分支撑至多碰一块。冻结全部块外自旋，块条件律独立；未归一得分和成为常数加各块函数之和。有限能量使每个固定块的条件律以统一正因子支配均匀符号律。由方差的最小二乘定义和均匀 Walsh 正交，该块函数的条件方差下界为常数乘**全块单项系数的平方**。在标量和中该系数恰为 $h(x/R)u^6/2$，在纯向量和中是 $\pm h_i(x/R)u^4/4$。这是因相应单项在其和中已达最高次数，冻结别的自旋不会产生同一个全块单项，且该星唯一识别中心和方向。对非零权支撑附近的各稀疏块求和，除 $R^3$，Riemann 和给正下界，只需所选 $h$ 或 $h_i$ 非零。最后由全自旋反号，标量和向量间的二次项为零。坐标反射消去向量之间的非对角元，立方旋转使三个对角元相等。这证明 (1) 中所列两点强度均为正。
 
 ## Ward 归一化和普通涨落的尺度
 
-[精确标量接触](spectral-contact.md)用 $E_R(h)=(A_R/R^3)\sum h(x/R)E_x$；于是 $E_R/\sqrt{\chi_R}=Z_R^0$。它在原归一化对一磁窗的配对为 $R^{-3}\sum h(x/R)f(x/R)$；在归一白噪声尺度这个配对趋零。[平移条件分部积分](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)则用 $S_R(h)=R\sum_{x,i}h_i(x/R)D_x^i E_x$。其各固定磁阶的接触按原稿成立，普通涨落满足
+[精确标量接触](spectral-contact.md)用 $E_R(h)=(A_R/R^3)\sum h(x/R)E_x$；于是 $E_R/\sqrt{\chi_R}=Z_R^0$。它在原归一化对一磁窗的配对为 $R^{-3}\sum h(x/R)f(x/R)$；在归一白噪声尺度这个配对趋零。[平移条件分部积分](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)则用 $S_R(h)=R\sum_{x,i}h_i(x/R)D_x^i E_x$。其各固定磁阶的接触按原稿成立，普通涨落满足
 $$
       R^{-5/2} S_R(h)\ \Longrightarrow\
       \mathcal N\!\left(0,\gamma_1\int |h|^2\right)

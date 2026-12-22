@@ -126,12 +126,12 @@ $$
 
 - [P1：Aizenman–Duminil-Copin，四维 Ising/phi4 的边际平凡性，arXiv:1912.07973](https://arxiv.org/abs/1912.07973)。用于公开随机电流与四阶相互作用背景，不提供三维非高斯下界。
 - [P2：Ding–Song–Sun，外场相关不等式，arXiv:2107.09243](https://arxiv.org/abs/2107.09243)。采用前须核对实际 pair 图与外场假设。
-- [R0：固定题面](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/input/problem.md)。
-- [R1：session-1 最新状态](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md)。
-- [R2：WO，真实弱核心 overlap 响应与集体模障碍](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-12.md)，WO1–9、WO18–28、WO33–38。
-- [R3：RB，同输出律的精确响应与未支付接口](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-02.md)，RB23–31、RB44–45。
-- [R4：RF，实际磁实验及其与 overlap 后验的区别](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-11.md)，末节。
-- [R5：SF，单一局部稀疏场](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/symmetry-11.md)。
-- [R6：LC，局部复合场与磁热实验](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-11.md)，§1、§7–8。
-- [R7：WP，实际稀疏点边缘律及采样噪声边界](https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/symmetry-12.md)。
-- [R8：冻结 Phase 1 GA 原稿](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md)，GA7–9、GA15–26；该原稿属于另一固定仓库基线，未被本路线重新认证。
+- [R0：固定题面](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/input/problem.md)。
+- [R1：session-1 最新状态](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md)。
+- [R2：WO，真实弱核心 overlap 响应与集体模障碍](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-12.md)，WO1–9、WO18–28、WO33–38。
+- [R3：RB，同输出律的精确响应与未支付接口](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-02.md)，RB23–31、RB44–45。
+- [R4：RF，实际磁实验及其与 overlap 后验的区别](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-11.md)，末节。
+- [R5：SF，单一局部稀疏场](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/symmetry-11.md)。
+- [R6：LC，局部复合场与磁热实验](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-11.md)，§1、§7–8。
+- [R7：WP，实际稀疏点边缘律及采样噪声边界](https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/symmetry-12.md)。
+- [R8：冻结 Phase 1 GA 原稿](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md)，GA7–9、GA15–26；该原稿属于另一固定仓库基线，未被本路线重新认证。

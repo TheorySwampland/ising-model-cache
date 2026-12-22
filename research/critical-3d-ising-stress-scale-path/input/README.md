@@ -10,22 +10,22 @@
 
 ## 先读的已有工作
 
-读取当前 Ward attempt 的 [ATTEMPT.md](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md)，以及下列三份原稿。较长状态文档按当前问题定位相关部分。
+读取当前 Ward attempt 的 [ATTEMPT.md](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md)，以及下列三份原稿。较长状态文档按当前问题定位相关部分。
 
-1. [exact-spin-ward-contact.md](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)：原态精确接触与四次、六次体项。
-2. [native-ward-multipole.md](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)：已支付的单局部 slot 部分和剩余连通结构。
-3. [native-ward-split-orbit.md](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-split-orbit.md)：局部散度修正下的轨道障碍。
+1. [exact-spin-ward-contact.md](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)：原态精确接触与四次、六次体项。
+2. [native-ward-multipole.md](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md)：已支付的单局部 slot 部分和剩余连通结构。
+3. [native-ward-split-orbit.md](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-split-orbit.md)：局部散度修正下的轨道障碍。
 
 ## 本路线的主要原稿
 
-* [精确逐层 metric-source 输运](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/iterated-metric-source-transport.md)。
-* [宏观块有限精度源输运](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/macroscopic-metric-source-transport.md)。
-* [保持全部外源响应的条件滤波](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/checkerboard-exterior-filter.md)。
-* [完整源 collar 与热方向减除](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md)。
-* [热源校准及响应误差](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/thermal-source-calibration.md)。
-* [有条件 Gaussian/Coulomb 分支的局部应力与接触](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/coulomb-lattice-stress-contact.md)。
-* [有限磁场 jet 的 stress 障碍及其假设](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/finite-jet-stress-obstruction.md)。
-* [磁场可测局部应力的障碍及其适用范围](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/magnetic-locality-stress-obstruction.md)。
+* [精确逐层 metric-source 输运](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/iterated-metric-source-transport.md)。
+* [宏观块有限精度源输运](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/macroscopic-metric-source-transport.md)。
+* [保持全部外源响应的条件滤波](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/checkerboard-exterior-filter.md)。
+* [完整源 collar 与热方向减除](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md)。
+* [热源校准及响应误差](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/thermal-source-calibration.md)。
+* [有条件 Gaussian/Coulomb 分支的局部应力与接触](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/coulomb-lattice-stress-contact.md)。
+* [有限磁场 jet 的 stress 障碍及其假设](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/finite-jet-stress-obstruction.md)。
+* [磁场可测局部应力的障碍及其适用范围](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/magnetic-locality-stress-obstruction.md)。
 
 ## 来源与证明地位
 

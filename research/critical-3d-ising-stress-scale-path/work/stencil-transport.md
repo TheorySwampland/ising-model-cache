@@ -78,8 +78,8 @@ $$
 
 有符号合成的振幅无法一致有界。对任一非零分量及其 Fourier 值非零的固定频率 $\xi\ne0$，(5) 要求 $\sum_j|c_{jm}|\ge c_\xi e^{m|\xi|^2}$。非零紧支核在任意远的频带有非零值，故 $m^{-1}\log\sum_j|c_{jm}|\to\infty$。对一个固定非对角测试，最后时刻的箭头噪声甚至使这个实际读数在普通概率下不紧，证明见[单副本方差和区间概率](stencil-variance.md)。
 
-同一几何副本记录的局部联合律也可比较。在有限个格点和上述时刻反向追踪，到最早记录时刻时尚有至多 $k$ 条祖先，$k$ 为所读时空点总数。更早的箭头独立，故[单时刻多祖先界](voter-transport.md)逐条件适用，至平衡 voter 过程在**相同时间差**记录的总变差距离至多 $Ck^2/\sqrt{u_{\min}}$。对格边长 $R^\alpha$ 的方块，$k=O(J_m R^{3\alpha})$，每个固定 $\alpha<1/8$ 都使此界趋零。式 (3) 的混合矩比较来自带符号核证明，不能用这个总变差界乘无界记录代替。并行的[原格缩窗检验](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md)已在所选的一条实际磁子列上给出一对固定分离测试，使这个候选的差额至少为接触绝对值的一半。因此上述终端代表在同一测试上继承这一差额。按分裂半径的磁化率重新定标后得到另一候选，其完整散度的输运另见[磁化率定标](susceptibility-transport.md)。
+同一几何副本记录的局部联合律也可比较。在有限个格点和上述时刻反向追踪，到最早记录时刻时尚有至多 $k$ 条祖先，$k$ 为所读时空点总数。更早的箭头独立，故[单时刻多祖先界](voter-transport.md)逐条件适用，至平衡 voter 过程在**相同时间差**记录的总变差距离至多 $Ck^2/\sqrt{u_{\min}}$。对格边长 $R^\alpha$ 的方块，$k=O(J_m R^{3\alpha})$，每个固定 $\alpha<1/8$ 都使此界趋零。式 (3) 的混合矩比较来自带符号核证明，不能用这个总变差界乘无界记录代替。并行的[原格缩窗检验](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md)已在所选的一条实际磁子列上给出一对固定分离测试，使这个候选的差额至少为接触绝对值的一半。因此上述终端代表在同一测试上继承这一差额。按分裂半径的磁化率重新定标后得到另一候选，其完整散度的输运另见[磁化率定标](susceptibility-transport.md)。
 
-[running]: https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/running-shear.md
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
-[ref]: https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[running]: https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/running-shear.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[ref]: https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md

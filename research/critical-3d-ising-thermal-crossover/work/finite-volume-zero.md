@@ -26,14 +26,14 @@ $$
  \alpha_1(\Lambda)^2\le
  \min\{6V_\Lambda/U_\Lambda,\ 20U_\Lambda/T_\Lambda\}.              \tag{3}
 $$
-符号修正后的四点 Ursell 核非负且随增键单调，故 $U_\Lambda\le|\Lambda|D$；另有 $V_\Lambda\le|\Lambda|\chi$。用 $r^3Dh_0^4=Az^2$ 即得 (1) 下界。[零点乘积、Ursell 符号及其来源](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+符号修正后的四点 Ursell 核非负且随增键单调，故 $U_\Lambda\le|\Lambda|D$；另有 $V_\Lambda\le|\Lambda|\chi$。用 $r^3Dh_0^4=Az^2$ 即得 (1) 下界。[零点乘积、Ursell 符号及其来源](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 下述量在 $\Lambda$ 的自由边界态中计算。令 $F_x=\sum_{y\in I}G_\Lambda(x,y)$。同温六面镜像界和指数加权和分别给
 $$
  0\le G_\beta(x-y)-G_\Lambda(x,y)\le\sum_{i=1}^6 G_\beta(x-y^{(i)}),
  \qquad \sum_w e^{c|w|_\infty/r}G_\beta(w)\le C\chi .
 $$
-对 $x,y\in I$，每个像点都与 $x$ 相距至少 $n$。在 $y$ 上求和时每种反射均为单射，故每个 $x\in I$ 的镜像费用至多 $C\chi e^{-cK}$。对 $x\in J=Q_{\lfloor n/2\rfloor}$，全格中 $I$ 外的磁腿同样至多 $C\chi e^{-cK}$。取 $K$ 充分大，得到 $F_x\ge c\chi$ 于 $J$，各处有 $F_x\le\chi$，故 $V_I\asymp n^3\chi$。[Camia–Jiang–Newman 式 (58)，紧随其后的说明覆盖所有温度](https://arxiv.org/pdf/2011.02814#page=11) · [高温指数加权和](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
+对 $x,y\in I$，每个像点都与 $x$ 相距至少 $n$。在 $y$ 上求和时每种反射均为单射，故每个 $x\in I$ 的镜像费用至多 $C\chi e^{-cK}$。对 $x\in J=Q_{\lfloor n/2\rfloor}$，全格中 $I$ 外的磁腿同样至多 $C\chi e^{-cK}$。取 $K$ 充分大，得到 $F_x\ge c\chi$ 于 $J$，各处有 $F_x\le\chi$，故 $V_I\asymp n^3\chi$。[Camia–Jiang–Newman 式 (58)，紧随其后的说明覆盖所有温度](https://arxiv.org/pdf/2011.02814#page=11) · [高温指数加权和](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
 
 在同一有限自由图上应用原随机流首碰换源不等式，取端窗 $1_I$、相遇站权 $1_J$。两套独立有源总分量的共同站数 $N$ 满足
 $$
@@ -41,7 +41,7 @@ $$
  EN^2\le\frac{4\chi^4}{V_I^2}\sum_{x,y\in J}G_\Lambda(x,y)^2
        \le C\chi^2\mathcal B/n^3 .
 $$
-原不等式 $U_I/V_I^2\ge(EN)^2/(4EN^2)$ 因而给 $U_I\ge c n^3\chi^4/\mathcal B$。由四点核非负，$U_\Lambda\ge U_I$。代入 (3) 得 $\alpha_1(\Lambda)^2\le C\mathcal B/\chi^3$，即 (1) 上界。端点分支中 $g,z$ 有共同上界且 $h_0=t^{3/2+o(1)}$、$\mathcal B=t^{o(1)}$、$\chi=t^{-1+o(1)}$。正则对数分支用 $\mathcal B\lesssim(\log r)^{2a+1}$、$u_r/r^{3/2}\asymp(\log r)^a$ 及 $z\gtrsim(\log r)^{-3a/2}$ 即得所述对数幂。[有限图首碰估计 (12)–(13)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [本单元的磁化率比估计](first-turn.md)
+原不等式 $U_I/V_I^2\ge(EN)^2/(4EN^2)$ 因而给 $U_I\ge c n^3\chi^4/\mathcal B$。由四点核非负，$U_\Lambda\ge U_I$。代入 (3) 得 $\alpha_1(\Lambda)^2\le C\mathcal B/\chi^3$，即 (1) 上界。端点分支中 $g,z$ 有共同上界且 $h_0=t^{3/2+o(1)}$、$\mathcal B=t^{o(1)}$、$\chi=t^{-1+o(1)}$。正则对数分支用 $\mathcal B\lesssim(\log r)^{2a+1}$、$u_r/r^{3/2}\asymp(\log r)^a$ 及 $z\gtrsim(\log r)^{-3a/2}$ 即得所述对数幂。[有限图首碰估计 (12)–(13)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [本单元的磁化率比估计](first-turn.md)
 
 ## 将六阶响应保留在自由盒内
 
@@ -50,7 +50,7 @@ $$
  T_I^\infty\ge c|I|D_6\qquad
  \text{当 }K\ge C_0[1+\log_+(1/g)] .
 $$
-这些全格输入见[六点积分 (3)、(5)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)。
+这些全格输入见[六点积分 (3)、(5)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)。
 
 逐根求和六面镜像界给 $0\le V_I^\infty-V_I^\Lambda\le C|I|\chi e^{-cK}$。在嵌套自由 FK 图上耦合着色，先独立给各小簇上色，再让每个大簇按内部小簇在 $I$ 的质量比例选取一个代表色。条件于两张键图和小簇颜色，大簇磁化和的条件期望就是小簇磁化和，故
 $$
@@ -60,9 +60,9 @@ $$
 $$
  |T_I^\infty-T_I^\Lambda|\le C V_*^3 e^{-cK/2}.
 $$
-与 $|I|D_6$ 相比，此项至多占 $C K^6 e^{-cK/2}/g^2$。上调 $C_0$ 使比例足够小，便有 $T_\Lambda^\Lambda\ge T_I^\Lambda\ge c|I|D_6$，第一步只用六点核非负。再用 $U_\Lambda^\Lambda\le|\Lambda|D$ 和 (3)，得 $\alpha_1(\Lambda)^2\le C D/D_6$。[嵌套 FK 簇的磁化耦合 (5)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
+与 $|I|D_6$ 相比，此项至多占 $C K^6 e^{-cK/2}/g^2$。上调 $C_0$ 使比例足够小，便有 $T_\Lambda^\Lambda\ge T_I^\Lambda\ge c|I|D_6$，第一步只用六点核非负。再用 $U_\Lambda^\Lambda\le|\Lambda|D$ 和 (3)，得 $\alpha_1(\Lambda)^2\le C D/D_6$。[嵌套 FK 簇的磁化耦合 (5)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
 
-式 (2) 余下的一步使用同温实场界 $H_1\ge c\sqrt{20D/D_6}$。若 $H_1/h_0$ 沿一列有界，原首次下降判据给该列 $A\ge c>0$。因 $z\le C$，有 $g\ge c'>0$，于是上一段可在固定 $K$ 内完成，(2) 给 $\alpha_1/h_0$ 有界。反向，任一固定 $K$ 的自由盒若有 $\alpha_1\le C h_0$，(3) 的首项与 $U_\Lambda\le |\Lambda|D$ 强制 $A z^2\ge c_K>0$；用 $z\le C$ 及原首次下降判据返回 $H_1/h_0$。当前 (1) 的上盖尚容许零点相对 $h_0$ 发生慢变漂移。若能将一列此类零点压到固定倍数，就可从实际高温自由盒经全格 $D$ 返回精确临界分离四点。[首次下降及六阶响应](first-turn.md) · [返回临界的空间比较](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
+式 (2) 余下的一步使用同温实场界 $H_1\ge c\sqrt{20D/D_6}$。若 $H_1/h_0$ 沿一列有界，原首次下降判据给该列 $A\ge c>0$。因 $z\le C$，有 $g\ge c'>0$，于是上一段可在固定 $K$ 内完成，(2) 给 $\alpha_1/h_0$ 有界。反向，任一固定 $K$ 的自由盒若有 $\alpha_1\le C h_0$，(3) 的首项与 $U_\Lambda\le |\Lambda|D$ 强制 $A z^2\ge c_K>0$；用 $z\le C$ 及原首次下降判据返回 $H_1/h_0$。当前 (1) 的上盖尚容许零点相对 $h_0$ 发生慢变漂移。若能将一列此类零点压到固定倍数，就可从实际高温自由盒经全格 $D$ 返回精确临界分离四点。[首次下降及六阶响应](first-turn.md) · [返回临界的空间比较](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
 
 ## 首次转折附近的体相零点密度
 
@@ -81,7 +81,7 @@ $$
  2\int\frac{d\mathfrak n_L(y)}{h^2+y^2}
  =\frac{\langle S_L\rangle_h}{|L|h}\longrightarrow f(h).
 $$
-按周期求和使无穷远尾一致可忽略。因此每个子列极限都有同一个变换；在变量 $y^2$ 上由 Stieltjes 变换唯一性，得到唯一的 $\mathfrak n_\beta$。由于 $f(0+)=\chi<\infty$，原点没有原子。以下也可使用原稿已给的有限盒概率与固定温度的导数极限。[热力学极限与零点乘积](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
+按周期求和使无穷远尾一致可忽略。因此每个子列极限都有同一个变换；在变量 $y^2$ 上由 Stieltjes 变换唯一性，得到唯一的 $\mathfrak n_\beta$。由于 $f(0+)=\chi<\infty$，原点没有原子。以下也可使用原稿已给的有限盒概率与固定温度的导数极限。[热力学极限与零点乘积](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)
 
 写 $t=h^2/y^2$、$d(t)=3t/[(1+t)(1+4t)]$。由两次 Stieltjes 变换作差，
 $$
@@ -98,7 +98,7 @@ $$
 $$
  D_f(h')/\chi=\lim_{L}E_{\mu_L}d(t)\ge c/M .
 $$
-代回上一步即得密度的首个下界。再用 $H^2\ge c s^2$ 及[六阶积分上界 (3)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)即可完成 (4)。从每个相关体积中这些零点的位置和密度，仍需证明它们沿一列温度在 $h_0$ 的固定倍数以内出现，才能得到题面振幅。
+代回上一步即得密度的首个下界。再用 $H^2\ge c s^2$ 及[六阶积分上界 (3)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)即可完成 (4)。从每个相关体积中这些零点的位置和密度，仍需证明它们沿一列温度在 $h_0$ 的固定倍数以内出现，才能得到题面振幅。
 
 等价地，沿一列温度有 $A\ge a>0$，当且仅当存在固定 $0<c_1<C_1$、$c_2>0$ 使
 $$

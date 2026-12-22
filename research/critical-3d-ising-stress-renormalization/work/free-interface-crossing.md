@@ -27,10 +27,10 @@ $$
 $$
 确实以原入口窗单位除两边，协方差极限至少 $c u^6 K(4u)$。同时 $v_\ell/A_R^2$ 的上极限至多 $C u^3 F(4u)$，由位移二点测度在半径 $\sqrt3\,u$ 立方包络上的质量得到；边界不带质量且无白接触。第二个上界直接由原格正核。中心可按格点平移到每一只预定小盒，没有格点各向异性假设；固定几何的极限只使用径向 $K$。
 
-把两只窗置于边长 $\asymp L\ell$ 的原临界**自由边界**立方中央，$L$ 是待选有限数。有限盒使 (3) 的交叉协方差至多损失 $C v_\ell/L$。具体地对正源 $M_-+M_+$ 用[Ding–Song–Sun 比较及六面反射的自由盒方差损失界](https://github.com/ACACIA0047/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md)。六面像的每条跨对至少相距 $c L\ell$，MMS 及滑动红外使相应的 $G$ 至多 $C L^{-1}\chi_\ell/\ell^3$。源总重 $O(\ell^3)$，故得到所写损失。GKS 保证两只自方差及跨协方差的损失均非负，从总源界即可取出跨项。取 $L=C_*/q(4u)$，其中 $C_*$ 为充分大的绝对常数（$q\le2$），在充分细的格距每个这样的自由立方都有
+把两只窗置于边长 $\asymp L\ell$ 的原临界**自由边界**立方中央，$L$ 是待选有限数。有限盒使 (3) 的交叉协方差至多损失 $C v_\ell/L$。具体地对正源 $M_-+M_+$ 用[Ding–Song–Sun 比较及六面反射的自由盒方差损失界](https://github.com/TheorySwampland/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md)。六面像的每条跨对至少相距 $c L\ell$，MMS 及滑动红外使相应的 $G$ 至多 $C L^{-1}\chi_\ell/\ell^3$。源总重 $O(\ell^3)$，故得到所写损失。GKS 保证两只自方差及跨协方差的损失均非负，从总源界即可取出跨项。取 $L=C_*/q(4u)$，其中 $C_*$ 为充分大的绝对常数（$q\le2$），在充分细的格距每个这样的自由立方都有
 $\mathbb E_{\Lambda}^{\rm f} M_- M_+\ge c v_\ell q(4u)$。
 
-在这个有限自由 FK 盒内置 $Z=\mathbb E[M_-M_+\mid\omega]$，即逐个开簇把两窗落入本簇的权重相乘后求和。若两窗之间没有开路，$Z=0$。它非负，且条件 Jensen 与磁四矩给 $\mathbb E Z^2\le\mathbb E M_-^2M_+^2\le C v_\ell^2$。故自由盒内由一条开路连接两窗的概率至少 $c q(4u)^2$。这里的检测与[自由走廊中的两磁端点估计](https://github.com/ACACIA0047/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-lorentzian/work/slab-crossing-transfer.md)同样保留原 FK 键；目前几何要计的是铺满同一面片的不同自由盒。
+在这个有限自由 FK 盒内置 $Z=\mathbb E[M_-M_+\mid\omega]$，即逐个开簇把两窗落入本簇的权重相乘后求和。若两窗之间没有开路，$Z=0$。它非负，且条件 Jensen 与磁四矩给 $\mathbb E Z^2\le\mathbb E M_-^2M_+^2\le C v_\ell^2$。故自由盒内由一条开路连接两窗的概率至少 $c q(4u)^2$。这里的检测与[自由走廊中的两磁端点估计](https://github.com/TheorySwampland/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-lorentzian/work/slab-crossing-transfer.md)同样保留原 FK 键；目前几何要计的是铺满同一面片的不同自由盒。
 
 ## 铺满面片与选择宽度
 
@@ -68,4 +68,4 @@ $$
 $$
 因此可以选一只 $u$ 使 $g(u)^4/u^2\ge c/d^2$、$Lu\le C\sqrt{ud}\le Cd$。在边长为 $R$ 的方片排布互不接触的自由盒、恢复盒外键，二项下盖的均值至少 $cR^2g(u)^4/u^2$，得到 (5)。两盒的高度和切向尺寸只影响绝对常数。
 
-原模型的[严格全尺度磁化率界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)给 $\chi_n/n^{4/3}\to\infty$、$\chi_{4m}\le C m^2$。任给固定 $\epsilon>0$，当 $m$ 充分大时，在 $[\epsilon m^{3/2}/2,\epsilon m^{3/2}]$ 中取到的二进候选已满足翻倍，故 $d(m)=o(m^{3/2})$。若沿某些间距有 $g(m)\ge c_0$，直接取 $u=m$ 给实际面积阶 $(R/m)^2$。这样的二进间距有严格正的对数下密度，因为 $\log \chi_{4\cdot2^j}\ge(4/3)j\log2-O(1)$，而每个增量 $\log(1+g)$ 一致有上界。式 (5) 对中间的全部间距也有约束。
+原模型的[严格全尺度磁化率界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)给 $\chi_n/n^{4/3}\to\infty$、$\chi_{4m}\le C m^2$。任给固定 $\epsilon>0$，当 $m$ 充分大时，在 $[\epsilon m^{3/2}/2,\epsilon m^{3/2}]$ 中取到的二进候选已满足翻倍，故 $d(m)=o(m^{3/2})$。若沿某些间距有 $g(m)\ge c_0$，直接取 $u=m$ 给实际面积阶 $(R/m)^2$。这样的二进间距有严格正的对数下密度，因为 $\log \chi_{4\cdot2^j}\ge(4/3)j\log2-O(1)$，而每个增量 $\log(1+g)$ 一致有上界。式 (5) 对中间的全部间距也有约束。

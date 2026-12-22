@@ -4,7 +4,7 @@
 
 ## 实际磁空间的质量纤维
 
-这里需要用到全磁空间的平移谱型。依据[完整磁切线的 Euclidean 对称、反射正性及聚类](../input/foundation.md)和[原磁矩阶增长的原稿](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md)，原多项式磁 OS 空间上的时空平移有正能量 Poincaré 实现。具体用 Eckmann–Epstein 定理 2 和推论 3：原格给全部正半空间支撑的乘积测试反射正性，包括同侧重叠；共同磁矩界给其 S6 的固定半范数估计 $C^n n!\prod_i |f_i|_s$；平移、置换、Euclidean 旋转给 S1–S5 所余条件。该定理的 Hilbert 构造正是正半空间测试按原磁反射内积的稠密完备化，三个平移与原磁半群及横移一致。[Eckmann–Epstein，原文 pp. 97–99、§III.1](https://fiteoweb.unige.ch/~eckmannj/ps_files/Eckmann-Epstein1979_Article_Time-orderedProductsAndSchwing.pdf)
+这里需要用到全磁空间的平移谱型。依据[完整磁切线的 Euclidean 对称、反射正性及聚类](../input/foundation.md)和[原磁矩阶增长的原稿](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md)，原多项式磁 OS 空间上的时空平移有正能量 Poincaré 实现。具体用 Eckmann–Epstein 定理 2 和推论 3：原格给全部正半空间支撑的乘积测试反射正性，包括同侧重叠；共同磁矩界给其 S6 的固定半范数估计 $C^n n!\prod_i |f_i|_s$；平移、置换、Euclidean 旋转给 S1–S5 所余条件。该定理的 Hilbert 构造正是正半空间测试按原磁反射内积的稠密完备化，三个平移与原磁半群及横移一致。[Eckmann–Epstein，原文 pp. 97–99、§III.1](https://fiteoweb.unige.ch/~eckmannj/ps_files/Eckmann-Epstein1979_Article_Time-orderedProductsAndSchwing.pdf)
 
 去掉平移不变的真空，对 $H,P_1,P_2$ 取联合谱表示，可选为
 $$

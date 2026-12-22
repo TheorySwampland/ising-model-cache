@@ -1,6 +1,6 @@
 # 白噪声接触存在时，局部剪切的平方可积阈值
 
-固定原临界 Ising 的一条实际磁矩切线。记 $X=W_c+Y$，其中 $c>0$，白噪声 $W_c$ 与 $Y$ 独立，后者的协方差为 $k(|x-y|)$。[Gibbs 分拆](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)在同一组原格磁窗中实现了这份分拆。$Y$ 的各阶矩是没有碰撞测度的规则密度，在非对角与全磁场相同，故继承原 Ising 的正性与偶矩配对上界。[规则磁矩原稿](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)
+固定原临界 Ising 的一条实际磁矩切线。记 $X=W_c+Y$，其中 $c>0$，白噪声 $W_c$ 与 $Y$ 独立，后者的协方差为 $k(|x-y|)$。[Gibbs 分拆](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md)在同一组原格磁窗中实现了这份分拆。$Y$ 的各阶矩是没有碰撞测度的规则密度，在非对角与全磁场相同，故继承原 Ising 的正性与偶矩配对上界。[规则磁矩原稿](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)
 
 在小球 $D$ 观测普通磁场。若光滑保体积微分同胚 $\varphi$ 在球心改变某个方向的长度，则原律与标量拉回律在所有充分小的 $D$ 上满足下表。两行都不要求 $Y$ 高斯。
 

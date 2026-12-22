@@ -21,7 +21,7 @@
 \[
         a_R w(r)\sqrt{D_R}\ \ge\ \tfrac23[1-v_R(r)]^{3/2}.                   \tag{2}
 \]
-有限格距的非零有限正源有 $D_R>0$。式 (2) 直接以超出 $r$ 的真实端点对方差计量，并允许任意依格距变化的 $r$。例如在 $D_R\to0$ 而远对方差份额有正下界的尺度上，接线单臂相对于 $1/a_R\asymp\sqrt{\chi_R/R^3}$ 至少以 $D_R^{-1/2}$ 的速度发散。原有的固定内外源结论可见[接线局部磁量 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-lorentzian/work/wired-patch-pressure.md)。这里对截断半径取遍全程，也可在非高斯切线上用 (1) 读出强磁源。
+有限格距的非零有限正源有 $D_R>0$。式 (2) 直接以超出 $r$ 的真实端点对方差计量，并允许任意依格距变化的 $r$。例如在 $D_R\to0$ 而远对方差份额有正下界的尺度上，接线单臂相对于 $1/a_R\asymp\sqrt{\chi_R/R^3}$ 至少以 $D_R^{-1/2}$ 的速度发散。原有的固定内外源结论可见[接线局部磁量 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-lorentzian/work/wired-patch-pressure.md)。这里对截断半径取遍全程，也可在非高斯切线上用 (1) 读出强磁源。
 
 ## 切线上读出接触项的准确系数
 

@@ -21,7 +21,7 @@ $\rho$ 是该场律本身的 Yukawa 质量谱，场律先在被抽中的宽上�
 \]
 令 $V_N=\sum_{n=1}^N v_n$，则 $V_N\asymp\Lambda_N\to\infty$。所以按 $v_n/V_N$ 或 $\omega_N$ 取切线分布时，后一种的极限总由沿进一步子列的前一种极限乘同一有限常数支配。
 
-把单宽的场律及谱剖面 $f_n(s)=F(sR_n^{-2})/F(R_n^{-2})$ 联合记录。场用固定平滑测试的全部混合矩，剖面用 $(0,\infty)$ 上的局部一致收敛。二者联合预紧。记 $T$ 为倍宽并重新规范的伸缩；在谱上它将 $f(s)$ 送到 $f(s/4)/f(1/4)$。若第 $n_i$ 宽的联合记录趋于 $z$，则其后第 $j$ 宽的记录对每个固定 $j$ 趋于 $T^j z$。场上的结论直接来自同一离散场对伸缩测试的积分及规范因子的方差比。参照谱到真实协方差只差由方差规范确定的正常数。[参照与真实磁谱](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md)
+把单宽的场律及谱剖面 $f_n(s)=F(sR_n^{-2})/F(R_n^{-2})$ 联合记录。场用固定平滑测试的全部混合矩，剖面用 $(0,\infty)$ 上的局部一致收敛。二者联合预紧。记 $T$ 为倍宽并重新规范的伸缩；在谱上它将 $f(s)$ 送到 $f(s/4)/f(1/4)$。若第 $n_i$ 宽的联合记录趋于 $z$，则其后第 $j$ 宽的记录对每个固定 $j$ 趋于 $T^j z$。场上的结论直接来自同一离散场对伸缩测试的积分及规范因子的方差比。参照谱到真实协方差只差由方差规范确定的正常数。[参照与真实磁谱](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md)
 
 设 $\mu$ 是 $v_n/V_N$ 的任一联合记录弱极限。对固定正整数 $j$，精确比值及 $\log v$ 的单位区间控制给
 \[

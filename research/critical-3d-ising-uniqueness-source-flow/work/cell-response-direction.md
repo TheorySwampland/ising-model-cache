@@ -123,4 +123,4 @@ $$
        -R\log\frac{m_R(v+e_1;f)}{m_R(v;f)}\right|
                 \le C_f R^{-1/12}.                                   \tag{9}
 $$
-这保证同一指定增长方案的两个任意晚格距，真实格键差的替换误差为两个负幂之和。使用的绝对易感率下盖为 $\chi_R\gtrsim R^{4/3}$，此处无需严格异常幂。公式 (8)–(9) 支付边界磁响应的尺度及放大量，尚须确定共同留下的宏观磁化剖面。[原格易感率下盖](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+这保证同一指定增长方案的两个任意晚格距，真实格键差的替换误差为两个负幂之和。使用的绝对易感率下盖为 $\chi_R\gtrsim R^{4/3}$，此处无需严格异常幂。公式 (8)–(9) 支付边界磁响应的尺度及放大量，尚须确定共同留下的宏观磁化剖面。[原格易感率下盖](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)

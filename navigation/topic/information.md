@@ -7158,7 +7158,7 @@ Verification: `review`
 
 Upstream:
 
-* `proof_dependency` [https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md](https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) (no entry)
+* `proof_dependency` [https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md](https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) (no entry)
     * Evidence: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-pair-reweighting-on-h-scales.md#6-attribution-and-evidence-boundary`
     * Note: PR7 uses the adopted P25 exponential covariance lower envelope and original normalizers.
 
@@ -7186,7 +7186,7 @@ Upstream:
 
 * `proof_dependency` [A full-space Gaussian-row and reverse-density envelope](information.md#u333-fq-source-pair-row-envelope)
     * Evidence: Source 1
-* `proof_dependency` [https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md](https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) (no entry)
+* `proof_dependency` [https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md](https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) (no entry)
     * Evidence: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-pair-reweighting-on-h-scales.md#1-exact-original-quantities-and-credited-p25-input`
     * Note: PR6 imports all finite forward moments from P25.
 

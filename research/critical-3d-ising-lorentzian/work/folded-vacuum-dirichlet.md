@@ -82,7 +82,7 @@ $$
  I=A_c\iint f(u)g(v)[|u-v|^{-1}-|u-\theta v|^{-1}]\,d^3u\,d^3v>0 .
 $$
 
-在正振幅分支，$I_R(B)\to I$ 于孔集律的 $L^2$。为证先取一个非负源 $f$，记 $V_B(f)$ 为在 $L$ 的 $R^{-5/2}$ 规范下的单源方差。由 (3) 及两份条件独立，反射差场的第四累积量为 $\tfrac12 E_B\kappa_{4,L}(f)+3\operatorname{Var}_B V_B(f)$。全格固定光滑测试的正 Coulomb 极限是 Gaussian，差场的此累积量趋零。对每个 $B$，同一 $f$ 的原负四阶累积量在删去点及其关联键后只会降低，又由非负源的 Lebowitz 界非负。因此 $0\le-\kappa_{4,L}(f)\le-\kappa_{4,\mathrm{full}}(f)\to0$，方差也趋零。用 $f,g,f+g$ 极化并以 (1) 计算均值即得主张。[原钟变量的负四阶耦合单调性，式 (12)–(13)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md) · [原经典极限及矩识别](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+在正振幅分支，$I_R(B)\to I$ 于孔集律的 $L^2$。为证先取一个非负源 $f$，记 $V_B(f)$ 为在 $L$ 的 $R^{-5/2}$ 规范下的单源方差。由 (3) 及两份条件独立，反射差场的第四累积量为 $\tfrac12 E_B\kappa_{4,L}(f)+3\operatorname{Var}_B V_B(f)$。全格固定光滑测试的正 Coulomb 极限是 Gaussian，差场的此累积量趋零。对每个 $B$，同一 $f$ 的原负四阶累积量在删去点及其关联键后只会降低，又由非负源的 Lebowitz 界非负。因此 $0\le-\kappa_{4,L}(f)\le-\kappa_{4,\mathrm{full}}(f)\to0$，方差也趋零。用 $f,g,f+g$ 极化并以 (1) 计算均值即得主张。[原钟变量的负四阶耦合单调性，式 (12)–(13)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md) · [原经典极限及矩识别](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 令 $c_{\rm rw}$ 为全空间简单游走 Green 函数的 $|z|^{-1}$ 系数。在 $I_R(B)$ 中用 $(A_c/c_{\rm rw})K_L$ 换核，记为 $J_R(B)$。未打孔时同样的体源积分趋 $I$，故 $0\le J_R(B)\le I+o(1)$ 且 (6) 给 $EJ_R(B)\le(1-c)I+o(1)$。于是存在 $c_f>0$ 使
 

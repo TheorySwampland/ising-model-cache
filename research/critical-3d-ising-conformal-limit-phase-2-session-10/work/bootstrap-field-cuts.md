@@ -1,7 +1,7 @@
 # Affine certificates from field-removal GHS on the seven-site star
 
 Date: 2026-10-29 (UTC). Session-10 continuation from
-`ACACIA0047/ising-model-cache@b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`.
+`TheorySwampland/ising-model-cache@b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`.
 The root `AGENTS.md` and this unit's `ENTRY.md` were read in full for this
 round. This is a new finite-bootstrap calculation, not a repeated audit of
 the earlier witness or a claim about a conformal scaling limit.

@@ -12,7 +12,7 @@ $$
 常数只依固定窗、$d$ 及原模型。在每一应变位置 $x$，由正性，任一源腿
 $S^{-3}\sum_y |f(y/S)|G(y-x-i)\le C S^{-3}\chi_{cS}\le C u_S^2$；固定倍数 $c$ 的盒磁化率比一致有界，来自[盒规范的滑动红外界](joint-shear-scale.md)。第二腿同此，两磁窗共约去 $u_S^2$。逐个局部偶单项使用完整原协方差的两腿上界再求和，应变位置至多 $CS^3$ 个，即 (1)。尺度 $R$ 上的单窗磁方差规范换算成这里的盒规范时，目标和响应乘同一双磁因子。
 
-若完整盒规范磁切线集中无纯白端点，则 $Y_S\ge b>0$ 对一切充分大的实 $S$ 成立。否则由磁矩紧性取子列，非白切线上固定正窗的目标严格正，与 $Y_S\to0$ 或小于正下界抵触。还有 $\eta>0$ 使 $\chi_S/\chi_R\le C (S/R)^\eta$。事实上任一切线在 $[-2,2]^3\setminus[-1,1]^3$ 的质量均严格正，两立方体的边界质量为零；沿收敛子列按[真实磁盒比公式](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)取极限，故所有充分大实 $S$ 有 $\chi_{2S}/\chi_S\ge1+\eta'$。迭代并用单调性即得幂界。因此完整 Ward 缺陷满足
+若完整盒规范磁切线集中无纯白端点，则 $Y_S\ge b>0$ 对一切充分大的实 $S$ 成立。否则由磁矩紧性取子列，非白切线上固定正窗的目标严格正，与 $Y_S\to0$ 或小于正下界抵触。还有 $\eta>0$ 使 $\chi_S/\chi_R\le C (S/R)^\eta$。事实上任一切线在 $[-2,2]^3\setminus[-1,1]^3$ 的质量均严格正，两立方体的边界质量为零；沿收敛子列按[真实磁盒比公式](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)取极限，故所有充分大实 $S$ 有 $\chi_{2S}/\chi_S\ge1+\eta'$。迭代并用单调性即得幂界。因此完整 Ward 缺陷满足
 $$
  |A_{R,S}-Y_S|\ge \big[b-C B_R\chi_S/\chi_R\big]_+
                    \ge \big[b-C' B_R(S/R)^\eta\big]_+.                \tag{2}

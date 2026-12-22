@@ -1,6 +1,6 @@
 # 方向 6：标度刚性与固定纯幂归一化
 
-日期：2026-10-28。用途：供后续 session 研究指数、运行归一化和固定振幅。研究基线：`ACACIA0047/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。 总导航见 [十方向历史总览](../../../sidecar/history/20261028-direction.md)。
+日期：2026-10-28。用途：供后续 session 研究指数、运行归一化和固定振幅。研究基线：`TheorySwampland/ising-model-cache@f3af2a10360d98855dff441eec50ba8e9c18fbc2`。 总导航见 [十方向历史总览](../../../sidecar/history/20261028-direction.md)。
 
 **地位：非权威研究路线文档。** 公开结果、仓库作者推导与本文建议的待证目标分别说明。本文没有证明临界指数、固定振幅或场极限唯一性，也不把冻结导航的检查标签视为证明。具体执行范围由当次任务及仓库入口确定。
 
@@ -136,12 +136,12 @@ $$
 - [R3：pressure scaling，运行归一化与漂移][scaling]。
 - [R4：source growth，压力归一化和源控制][growth]。
 
-[problem]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md
+[problem]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md
 [wilson]: https://doi.org/10.1103/PhysRevB.4.3174
 [dcp]: https://arxiv.org/html/2404.05700v2
 [bootstrap]: https://arxiv.org/abs/2411.15300
-[dilation]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-dilation.md
-[tensor]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/symmetry-09.md
-[scaling]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-scaling.md
-[growth]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/source-growth.md
-[new-status]: https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md
+[dilation]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-dilation.md
+[tensor]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/symmetry-09.md
+[scaling]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-scaling.md
+[growth]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/source-growth.md
+[new-status]: https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md

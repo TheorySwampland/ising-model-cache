@@ -31,5 +31,5 @@
 给上述四个 Atlas 会话，可只读同一份基础索引：
 
 ```text
-读取 https://github.com/ACACIA0047/ising-model-cache/blob/e036f4d4ab91589a7fcbc4ccf4ce92522dc933cb/research/critical-3d-ising-uniqueness-source-flow/input/foundation.md 及相关原稿，将适用的已知结论接入当前路线，继续当前 attempt 的原目标。
+读取 https://github.com/TheorySwampland/ising-model-cache/blob/e036f4d4ab91589a7fcbc4ccf4ce92522dc933cb/research/critical-3d-ising-uniqueness-source-flow/input/foundation.md 及相关原稿，将适用的已知结论接入当前路线，继续当前 attempt 的原目标。
 ```

@@ -1,7 +1,7 @@
 # Gibbs-preserving finite replica completion and the shared-boundary obstruction
 
 Date: 2026-10-29 (UTC). Session-10 fourth exploration batch, from
-`ACACIA0047/ising-model-cache@15b515e7baef229dc48c925aa722bb5cb84227ca`.
+`TheorySwampland/ising-model-cache@15b515e7baef229dc48c925aa722bb5cb84227ca`.
 The complete unit `ENTRY.md` was reread. This develops the actual mixed-DLR
 hierarchy beyond the fixed-marginal seven-site benchmark. Other units are
 read-only; no previous checker was rerun.

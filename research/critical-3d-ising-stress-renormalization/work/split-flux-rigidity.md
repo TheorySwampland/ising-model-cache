@@ -50,7 +50,7 @@ $$
 
 具体地，先选择 $t_0>0$ 足够小，使 $0<t<2t_0$ 的一切两内根都与外根保持固定正间隙。由上节取有限组在 $t=t_0$ 取得两个绝对值均 $\ge d_0>0$；选择 $b(w)$ 只需把初始开集写成 $v=t_0 w$。对其中一组，记 $A_U(t),A_S(t)$ 为 (1) 右端相应固定方向在 $h(x)b(w)f(y_3)g(y_4)$ 上的积分。两应力槽的导数可对 $x,w$ 的联合光滑核分部积分，从而在每个固定 $t$ 仍是原格可实施的光滑测试。光滑取样的格距极限不改变 (1)。
 
-采用[定量分离解析性原稿 (3)–(4)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md)，四磁矩及其截断函数在每个构形上都延及半径为最小边固定倍的复球。盒规范及径向递减给 $K(r)\le C r^{-3}$ 于 $r\le1$，该复球上的原四点界至多 $C t^{-6}$，对 (1) 用 Cauchy 估计至多另付 $C_m t^{-3}$。因 $|w|$ 有统一上下界，令 $z=\log(t/t_0)$，可在 $\operatorname{Re} z<\log(3/2)$、$|\operatorname{Im}z|<a$ 的某个固定带内用这些复球拼接 $A_U(t_0 e^z),A_S(t_0 e^z)$；紧支窗的积分取实变量，唯一性保证相邻复邻域的值一致。于是
+采用[定量分离解析性原稿 (3)–(4)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md)，四磁矩及其截断函数在每个构形上都延及半径为最小边固定倍的复球。盒规范及径向递减给 $K(r)\le C r^{-3}$ 于 $r\le1$，该复球上的原四点界至多 $C t^{-6}$，对 (1) 用 Cauchy 估计至多另付 $C_m t^{-3}$。因 $|w|$ 有统一上下界，令 $z=\log(t/t_0)$，可在 $\operatorname{Re} z<\log(3/2)$、$|\operatorname{Im}z|<a$ 的某个固定带内用这些复球拼接 $A_U(t_0 e^z),A_S(t_0 e^z)$；紧支窗的积分取实变量，唯一性保证相邻复邻域的值一致。于是
 $$
  F(z)=c_1 e^{18z} A_U(t_0e^z)A_S(t_0e^z)
 $$

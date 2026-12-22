@@ -20,7 +20,7 @@ $$
 
 ## 同时选择斜率与此前的温度
 
-用 $v$ 参数化高温态，$x=\log v$，置 $b(x)=\log D(\beta(e^x))$。四点反泡下界与树图上界给 $c v^4/B_\beta\le D\le C v^4$。在平方边际分支 $B_\beta=v^{o(1)}$，故 $b(x)/x\to4$。高温态的导数可由亚临界解析性取得，$\chi'>0$。[原四点界](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md) · [端点热幂次](../../critical-3d-ising-lorentzian/work/critical-field-alternative.md)
+用 $v$ 参数化高温态，$x=\log v$，置 $b(x)=\log D(\beta(e^x))$。四点反泡下界与树图上界给 $c v^4/B_\beta\le D\le C v^4$。在平方边际分支 $B_\beta=v^{o(1)}$，故 $b(x)/x\to4$。高温态的导数可由亚临界解析性取得，$\chi'>0$。[原四点界](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md) · [端点热幂次](../../critical-3d-ising-lorentzian/work/critical-field-alternative.md)
 
 固定 $0<\epsilon<1$，在某个固定 $x_0>0$ 以后看 $k(x)=b(x)-(4-\epsilon)x$。因 $k(x)/x\to\epsilon$，可取其首次到达任意充分高新水平的时刻，导数非负。若当时 $k'>2\epsilon$，接着走到 $k'$ 首次降至 $2\epsilon$ 的时刻。该时刻存在，否则渐近斜率至少 $2\epsilon$；走过的这段上 $k$ 一直增加。故有任意大的 $x$ 同时满足 $k(x)=\max_{[x_0,x]}k$、$0\le k'(x)\le2\epsilon$。令 $\epsilon_j\downarrow0$ 并递增选 $x_j\to\infty$，便在 $v=e^{x_j}$ 得到
 $$

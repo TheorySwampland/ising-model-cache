@@ -59,11 +59,11 @@ E[G_xF]=E[q_x\partial_x^BF],
 \tag{C2}
 $$
 
-In particular $G_xg$ has zero conditional mean whenever $g$ is independent of $\sigma_x$. The exact finite-range covariance of the bare $G_x$, its white-noise behavior, and related contact methods are inherited: see `navigation/topic/dynamic.md`, entries `base2-heat-bath-force` and `base2-heat-bath-local-correction`, and the [pinned original dynamic-locality note](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md). They are not new results of this note.
+In particular $G_xg$ has zero conditional mean whenever $g$ is independent of $\sigma_x$. The exact finite-range covariance of the bare $G_x$, its white-noise behavior, and related contact methods are inherited: see `navigation/topic/dynamic.md`, entries `base2-heat-bath-force` and `base2-heat-bath-local-correction`, and the [pinned original dynamic-locality note](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md). They are not new results of this note.
 
 The root also adopts the fixed-local-odd theorem from
 
-[local-odd-projection.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md),
+[local-odd-projection.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md),
 
 as routed by `navigation/topic/local-projection.md`, especially `base-local-odd-bulk-projection` and `u337-m-local-odd-channel`. For every fixed bounded odd local record $F$, it gives a finite linear coefficient $\lambda_F$, normalized by $\lambda_{\sigma_x}=1$, and qualitative all-finite-$L^p$ matching at the original positive-bump variance normalization. The coefficient can also be read from its remote-spin correlation ratio.
 
@@ -394,7 +394,7 @@ This obstruction allows arbitrary nonlinear contact multipliers centered at the 
 
 ## 6. A different obstruction: bare contacts plus all differences
 
-Let $\mathcal D$ be the vector space of finite lattice translation differences. Its translation-orbit Walsh characterization is inherited from [virial-source-audit.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md), as routed by `u333-fq-hard-spin-orbit-quotient`. Let
+Let $\mathcal D$ be the vector space of finite lattice translation differences. Its translation-orbit Walsh characterization is inherited from [virial-source-audit.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md), as routed by `u333-fq-hard-spin-orbit-quotient`. Let
 
 $$
 \mathcal N_{\rm lin}=\operatorname{span}\{\tau_xG_0:x\in\mathbb Z^3\},

@@ -1,6 +1,6 @@
 # The stopped walk differs from a simple walk by an endpoint tilt
 
-This compares the deterministic walk in [Astra's stopped response](https://github.com/ACACIA0047/ising-model-cache/blob/53a5b50ad5299b3499fca139a1bb3eb42612c0aa/research/critical-3d-ising-ope-scale/work/stopped-scale-response.md) to the ordinary nearest-neighbor walk, with the same physical \(F_x=\langle\sigma_x M_R\rangle_c\) and fixed smooth positive far source. It removes the inhomogeneous path weight to order \(O((r/R)^2)\) if the endpoint tilt is retained, not the signed nonlinear forcing.
+This compares the deterministic walk in [Astra's stopped response](https://github.com/TheorySwampland/ising-model-cache/blob/53a5b50ad5299b3499fca139a1bb3eb42612c0aa/research/critical-3d-ising-ope-scale/work/stopped-scale-response.md) to the ordinary nearest-neighbor walk, with the same physical \(F_x=\langle\sigma_x M_R\rangle_c\) and fixed smooth positive far source. It removes the inhomogeneous path weight to order \(O((r/R)^2)\) if the endpoint tilt is retained, not the signed nonlinear forcing.
 
 Write \(M_R=\sum_a b_R(a)\sigma_a\) for the unit-mass sampled smooth far profile. On the buffered near SQ window \(F_x\asymp h_R\). Moreover,
 \[

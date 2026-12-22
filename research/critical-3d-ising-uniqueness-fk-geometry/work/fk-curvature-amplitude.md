@@ -26,7 +26,7 @@
 \]
 定义 $W(z)=\frac52(z^2-1)$ 于 $1\le z\le2$，$W(z)=\frac32(9-z^2)$ 于 $2\le z\le3$。分部积分给 $x U_R^0= R\int_1^3 W(z)[-L'(zR)]dz$。由于 $-L'$ 递减，$-RL'(2R)\le CxU_R^0$。内环恒等式亦给 $0\le v_R^0-L(2R)/(2x)\le C U_R^0$。在 $1\le s\le2$ 对 $(M_0(sR)-M_0(R))/M_0(R)=\int_1^s zL(zR)dz/x$ 用内环上界；$s\ge2$ 再用 $0\le L(2R)-L(zR)\le (z-2)R[-L'(2R)]$ 并积分，得 (1)。在所选分支 $v_R^0/v_R\to1$、$U_R^0\le C e_R$。因此对各固定 $\lambda>0$，于 $s_R$ 及 $\lambda s_R$ 用 (1)，所得两球质量比趋于 $\lambda^2$，相对误差为 $O(s_R e_R/v_R)+o(1)$。换回格球只用这两处的相对误差。任一原场聚点遂具纯 Coulomb 协方差，经[端点整场刚性](spectral-band-selection.md)得所述结论。
 
-这还给出以原格磁端表示的排除式。令 $q(k)=G(ke_1)$、$J_R=\sum_{k\le R}(1+k)q(k)$。原环 $R<|z|_2\le2R$ 上的 MMS 下界是 $G(z)\ge q(\lceil 4R\rceil)$。该环格点数至少为 $cR^3$，[Duminil-Copin–Panis 原格推论 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)给 $q(\lceil4R\rceil)\ge c/(R J_R)$，此处已用 $J_{5R}\le C J_R$。故 $v_R\ge c/[M(R)J_R/R^2]$。在无 Coulomb 切线的分支，所有充分晚半径均满足
+这还给出以原格磁端表示的排除式。令 $q(k)=G(ke_1)$、$J_R=\sum_{k\le R}(1+k)q(k)$。原环 $R<|z|_2\le2R$ 上的 MMS 下界是 $G(z)\ge q(\lceil 4R\rceil)$。该环格点数至少为 $cR^3$，[Duminil-Copin–Panis 原格推论 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)给 $q(\lceil4R\rceil)\ge c/(R J_R)$，此处已用 $J_{5R}\le C J_R$。故 $v_R\ge c/[M(R)J_R/R^2]$。在无 Coulomb 切线的分支，所有充分晚半径均满足
 \[
                  e_R\,[M(R)J_R/R^2]^{3/2}\ge c .
 \]
@@ -109,14 +109,14 @@ $U_R^0\le C e_R$ 的固定常数已吸收于 $C$。所选 $k$ 使 $E=o(1)$。第
 \]
 事实上原谱被积测度等于 $(F/x)d[-\log F]$。$-\log F\to\infty$，且与 $\log[R^2/M(R)]$ 之差有界，故得 (8)。若仅知没有白噪声切线，仍有 $0<c\le F/x\le C$ 于充分晚的半径。上界由 $L(R)\le2x(R)$；下界若失败，取实际协方差聚点，由正谱表示，归一正环积分为零只容许纯接触协方差（环与原点分离，且每个有限质量及 Coulomb 在此环严格正）。输运 $F/x$ 的连续性也可直接把 $\int W(z)L(zR)dz/z$ 写为对单位化球质量测度 $dM_0(zR)/M_0(R)$ 的有界连续环测试 $W(z)/z^2$。此时对每一段 $[R,S]$，$1+\log[x(R)/x(S)]$ 与 $1+\int_R^S(U_r)_+dr/r$ 双侧常倍可比，应用 (7) 于两端并吸收有界项即可。
 
-同一原模型的[磁化率对数上界 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)给 $x(R)\le C(\log R)^{-\epsilon_0}$。所以 (8) 右端至少为 $c\log\log R$，即使 $U_R\to0$ 也有这个费用。无条件地，
+同一原模型的[磁化率对数上界 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)给 $x(R)\le C(\log R)^{-\epsilon_0}$。所以 (8) 右端至少为 $c\log\log R$，即使 $U_R\to0$ 也有这个费用。无条件地，
 \[
         \int_2^\infty (U_r)_+dr/r=\infty,qquad
         \limsup_{R\to\infty}U_R\log R>0 .                                    \tag{9}
 \]
 若 $U$ 不趋零，(2) 的正向传播使每次固定正峰之前的一段固定对数宽度保有正值，选开这些小段便得发散；另一项此时为无穷。若 $U\to0$，由 (8) 和上列原对数估计同时得出两项。整数半径读数亦通用，几何取整误差相对可求和，或直接比较同一平滑 $M_0$。
 
-不采用反泡四点下界，还可用同一研究的[真实磁端长窗估计 (2)、(6)](https://github.com/ACACIA0047/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md)。该稿使用原有源电流、反射误差和两种尺度的近根比较，给 $x(e^t)\le C\exp[-c t^{1/3}/(\log t)^{2/3}]$。于是 (9) 的第二项可加强为
+不采用反泡四点下界，还可用同一研究的[真实磁端长窗估计 (2)、(6)](https://github.com/TheorySwampland/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md)。该稿使用原有源电流、反射误差和两种尺度的近根比较，给 $x(e^t)\le C\exp[-c t^{1/3}/(\log t)^{2/3}]$。于是 (9) 的第二项可加强为
 \[
        \limsup_{R\to\infty}(\log R)^{2/3}(\log\log R)^{2/3}U_R>0 .             \tag{10}
 \]
@@ -142,10 +142,10 @@ $\int_{a+\log3}^{4a} y(t)dt\ge (16/3-2)a-O(1)$，存在 $u\in[a+\log3,4a]$ 满�
 \[
       \int_2^\infty [f(3/2)-U_r]_+\,dr/r=\infty .
 \]
-更精确地，在充分晚的固定起点 $R_0$ 后，左边截至 $R$ 至少为 $c_1\log[M(R)/R^{3/2}]-C$，只需对 $\log V_d$ 积分并用 $H/V_d$ 的上界。上端 $d=2$ 的校正方向相反，其准确振幅由 (8) 给出。邻研究的[球方差漂移 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/ed85cc0720/research/critical-3d-ising-uniqueness-scale-path/work/ball-drift.md)对块方差的正系数两倍率平均给出有界权重；这里的有符号三球曲率使用 $f'(d)<0$ 的物理解支。
+更精确地，在充分晚的固定起点 $R_0$ 后，左边截至 $R$ 至少为 $c_1\log[M(R)/R^{3/2}]-C$，只需对 $\log V_d$ 积分并用 $H/V_d$ 的上界。上端 $d=2$ 的校正方向相反，其准确振幅由 (8) 给出。邻研究的[球方差漂移 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/ed85cc0720/research/critical-3d-ising-uniqueness-scale-path/work/ball-drift.md)对块方差的正系数两倍率平均给出有界权重；这里的有符号三球曲率使用 $f'(d)<0$ 的物理解支。
 
 ## 另采用反泡下界的推论
 
-本节额外采用原临界窗的[反泡四点估计 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。工作稿给出了证明，另稿[列明待独立复核的状态](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)。由前稿中间刻数 (5)、(8) 与本文 (5)，固定起点的每个晚前缀满足 $\int_{R_0}^R(U_r)_+dr/r\ge c\sqrt{\log R}-C$。若二幂格距的原窗四阶缺口趋零，此下界除以 $\sqrt{\log R}$ 后趋于无穷。
+本节额外采用原临界窗的[反泡四点估计 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。工作稿给出了证明，另稿[列明待独立复核的状态](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)。由前稿中间刻数 (5)、(8) 与本文 (5)，固定起点的每个晚前缀满足 $\int_{R_0}^R(U_r)_+dr/r\ge c\sqrt{\log R}-C$。若二幂格距的原窗四阶缺口趋零，此下界除以 $\sqrt{\log R}$ 后趋于无穷。
 
 采用该四点输入时，整个 $U_R\to0$ 的 Coulomb 分支已被排除。这也有直接验证：若全半径 Coulomb，则 $M$ 指数二正则变化，$\chi_R\asymp M(R)$。取任一 $q\in(3/2,2)$，Potter 比较给 $\chi_s/\chi_R\le C(s/R)^q$ 于所有 $1\le s\le R$（固定小半径用同一增长下界吸收）。MMS 壳比较 $G(z)\le C\chi_s/s^3$ 于 $s\le|z|_\infty\le2s$，逐二幂壳求和得 $\mathcal B_R\le C\chi_R^2/R^3$。反泡下界使四阶缺口有固定正下界，与纯 Coulomb 完整场的高斯四阶矩矛盾。因此 (8) 的非平凡应用是仅使用二点及原端点刚性的情形，本文的结论未确定原模型的实际 $Q_R$ 极限。

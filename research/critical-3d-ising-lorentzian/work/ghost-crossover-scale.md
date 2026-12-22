@@ -121,7 +121,7 @@ $$
        \left(\frac{hV_t}{Wm(t,h)}-1\right)_+ .
 $$
 
-在 $h=h_{1/2}(t)$ 括号至少为 $1/2$。零场负四点核关于铁磁耦合逐点单调，故临界负四点至少为同一 $R$ 的亚临界值，即得 (6)。该单调性只用两副本四态钟的四阶恒等式。[第四阶的时钟单调性，式 (10)–(13)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#the-fourth-only-coupling-sign-and-its-source-boundary)
+在 $h=h_{1/2}(t)$ 括号至少为 $1/2$。零场负四点核关于铁磁耦合逐点单调，故临界负四点至少为同一 $R$ 的亚临界值，即得 (6)。该单调性只用两副本四态钟的四阶恒等式。[第四阶的时钟单调性，式 (10)–(13)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#the-fourth-only-coupling-sign-and-its-source-boundary)
 
 因此只要存在一列 $t\downarrow0$ 使 $h_{1/2}(t)^2R^3\chi_{c,R}^2/\chi_0$ 有界，同一个固定 $f$ 就有尺度无关的归一化负四点。对题面指定的非负归一化探针和上述平台块，方差均与 $R^3\chi_{c,R}$ 在固定倍数内。由原场紧性和同列矩收敛，(6) 随后给一个非高斯子列。判据中的 $\chi_0,\ell,h_{1/2}$ 均是实际亚临界量，$\chi_{c,R}$ 是原临界二点量。[原场与矩收敛的适用次序](../input/problem.md)
 
@@ -151,7 +151,7 @@ $$
  \chi(t,h)\,[t+m(t,h)^4]\longrightarrow\infty .                       \tag{8}
 $$
 
-在 $t=0$ 将含 $1/t$ 的正量视作无穷。证明所用的零场输入是在 $0\le tR^2\le\Lambda$ 的**真实齐次**自由态中，对任意预先固定的有限 $\Lambda$，$X_R=R^{-5/2}\sum_x f(x/R)\sigma_x$ 的方差及全部矩趋于同一非退化 Coulomb 高斯值。[正 Coulomb 振幅下的齐次降温定理](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md)
+在 $t=0$ 将含 $1/t$ 的正量视作无穷。证明所用的零场输入是在 $0\le tR^2\le\Lambda$ 的**真实齐次**自由态中，对任意预先固定的有限 $\Lambda$，$X_R=R^{-5/2}\sum_x f(x/R)\sigma_x$ 的方差及全部矩趋于同一非退化 Coulomb 高斯值。[正 Coulomb 振幅下的齐次降温定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md)
 
 取固定 $0\le f\le1$ 光滑非零测试。对每个固定 $S_0<\infty$，零场对称性、上述矩收敛及 Wick 偶矩上盖，给
 

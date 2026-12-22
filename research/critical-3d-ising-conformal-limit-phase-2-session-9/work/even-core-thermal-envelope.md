@@ -748,8 +748,8 @@ remains genuine critical input.
 The derivations above do not rely on a numerical experiment or an
 independent review.
 
-[local-even]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/local-even-response.md
-[retained]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md
-[temperature]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-response-counterterms.md
-[fusion]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-fusion-response.md
-[analytic]: https://github.com/ACACIA0047/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/analytic-scalar-response.md
+[local-even]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/local-even-response.md
+[retained]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md
+[temperature]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-response-counterterms.md
+[fusion]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-fusion-response.md
+[analytic]: https://github.com/TheorySwampland/ising-model-cache/blob/64f94979ed2fff7b8623f0e20c02447b33f4c6db/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/analytic-scalar-response.md

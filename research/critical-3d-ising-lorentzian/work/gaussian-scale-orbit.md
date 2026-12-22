@@ -43,7 +43,7 @@
  \tag{4}
 \]
 
-正质量表示给 \(C_\mu=c_\mu\delta_0+k_\mu(|x|)\,dx\)，并有 \(r k_\mu(r)=\int e^{-mr}\,\nu_\mu(dm)\)，常数吸收在 \(\nu_\mu\) 内。\(M_\mu(s)/s^2\) 非增，对 \(s>1\) 有 \(1\le M_\mu(s)\le s^2\)。达到上端恰是 \(\mathsf G_\varphi\)，达到下端恰是归一白噪声。沿收敛子列，原二点梯度给 \(R^3q(\lfloor sR\rfloor)/\chi_R\to k_\mu(s)\) 在 \(s>0\) 的紧集局部一致。下文只在二点质量中使用 (4)，磁探针在每一尺度都用 (3)。[原方差换算及格点取整](coulomb-scale-selection.md) · [立方体质量和两个端点的原场刚性，式 (3)–(11)、(18)–(19)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md) · [原场的正质量表示](positive-shell-jump.md)
+正质量表示给 \(C_\mu=c_\mu\delta_0+k_\mu(|x|)\,dx\)，并有 \(r k_\mu(r)=\int e^{-mr}\,\nu_\mu(dm)\)，常数吸收在 \(\nu_\mu\) 内。\(M_\mu(s)/s^2\) 非增，对 \(s>1\) 有 \(1\le M_\mu(s)\le s^2\)。达到上端恰是 \(\mathsf G_\varphi\)，达到下端恰是归一白噪声。沿收敛子列，原二点梯度给 \(R^3q(\lfloor sR\rfloor)/\chi_R\to k_\mu(s)\) 在 \(s>0\) 的紧集局部一致。下文只在二点质量中使用 (4)，磁探针在每一尺度都用 (3)。[原方差换算及格点取整](coulomb-scale-selection.md) · [立方体质量和两个端点的原场刚性，式 (3)–(11)、(18)–(19)](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md) · [原场的正质量表示](positive-shell-jump.md)
 
 ## 有限费用的零质量谱权
 
@@ -162,7 +162,7 @@
 
 若 \(\gamma=0\)，因 \(M_\mu(2)\ge1\) 且等号仅在白噪声场，该分量集中在白噪声上。若 \(0<\gamma\le1\)，(15) 排除体接触和零质量原子。有质量的单一 Yukawa 核在大半径的质量有界，也被排除。于是逆谱非仿射，在固定隔离壳的两侧有严格正的高斯参考条件协方差。式 (7) 还说明，这个复返切向的每条格点实现均须有 \(E_R\to\infty\)。
 
-反设全部切向都高斯时，有限 \(d\) 分支由此产生一条 GFF 子列，以及白噪声或 (15) 的无接触高斯子列。后一非局部协方差有壳内外预测差，原格的 (9) 只在有限费用尺度上给这个差相反的结论。即使所有最小尺度族都复返，也没有迫使费用有界的论据。在 \(1<p<3/2\) 的常数倍 \(r^{-p}\) 二点包络下，(1) 本身就给 \(E_R\asymp R^{3-2p}\to\infty\)。已有二值格场对照也能有完全高斯的周期尺度轨道，保留两点正谱和配对上界。实际三维最近邻模型的非高斯子列仍待证明。[壳内外的原格预测误差](microscopic-shell-prediction.md) · [二值格场的周期尺度对照](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md)
+反设全部切向都高斯时，有限 \(d\) 分支由此产生一条 GFF 子列，以及白噪声或 (15) 的无接触高斯子列。后一非局部协方差有壳内外预测差，原格的 (9) 只在有限费用尺度上给这个差相反的结论。即使所有最小尺度族都复返，也没有迫使费用有界的论据。在 \(1<p<3/2\) 的常数倍 \(r^{-p}\) 二点包络下，(1) 本身就给 \(E_R\asymp R^{3-2p}\to\infty\)。已有二值格场对照也能有完全高斯的周期尺度轨道，保留两点正谱和配对上界。实际三维最近邻模型的非高斯子列仍待证明。[壳内外的原格预测误差](microscopic-shell-prediction.md) · [二值格场的周期尺度对照](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md)
 
 ## 费用极小列上整张原平面的预测
 

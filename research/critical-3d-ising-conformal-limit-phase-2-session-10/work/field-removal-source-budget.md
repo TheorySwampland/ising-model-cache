@@ -275,7 +275,7 @@ certificate is not by itself the required collective lower bound.
 - [field-removal-pin-certificate.md](field-removal-pin-certificate.md), FP2:
   exact field deletion and GHS in the remaining nonnegative-field model.
   The interval bound used in (FS8) is taken from that same note.
-- Session-2 [conditional-nonlinearity.md](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md), CN2--CN3 and CN12--CN16:
+- Session-2 [conditional-nonlinearity.md](https://github.com/TheorySwampland/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md), CN2--CN3 and CN12--CN16:
   definition of `K`, exact positive decomposition, and the pressure-scale
   bound for the largest one-spin source correlation.
 - [finite-scale-gates.md](finite-scale-gates.md): the complementary

@@ -20,7 +20,7 @@ $$
 $$
 这里保留自由半图的截断方差修正。非负场下完整图的磁化增大可能使截断方差下降。
 
-证明沿用[零场镜面分支比较 (5)–(11)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)。给定面自旋 $\eta$ 后的半图配分函数记 $Z_D(\eta)$，其中已包含内部场，$Z_D^{\rm f}$ 表示同一内部场的自由半图。对 $U_0\subset D$，$Z_{U_0}(\eta)/Z_{U_0}^{\rm f}$ 的面自旋 Walsh 展开仍逐项非负，并被 $Z_D(\eta)/Z_D^{\rm f}$ 的相应系数支配：每项的内部多点矩取在非负场下，可用 GKS 扩大自由半图。面自身各自旋矩也非负。于每一分支 $C\subset D$，记 $r_C(\eta)=Z_{D\setminus C}(\eta)/Z_D(\eta)$、$r_{\rm f}=Z_{D\setminus C}^{\rm f}/Z_D^{\rm f}$。所引面权计算因此仍给 $E r_C^2\le r_{\rm f} E r_C$，其中边缘面权含两份相同的半图因子。对单个源对用 $2r_{\rm f}Er_C\le r_{\rm f}^2+(Er_C)^2$，以非负分支系数求和。由条件独立和镜像，两侧截断的磁窗相关为 $q=\operatorname{Var}(E[Z\mid\Pi])$。三个分支和分别为平均条件方差、自由半图方差及带场不碰面质量，故 $2(g-q)\le g_{\rm f}+g-H$，即 (2)。
+证明沿用[零场镜面分支比较 (5)–(11)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)。给定面自旋 $\eta$ 后的半图配分函数记 $Z_D(\eta)$，其中已包含内部场，$Z_D^{\rm f}$ 表示同一内部场的自由半图。对 $U_0\subset D$，$Z_{U_0}(\eta)/Z_{U_0}^{\rm f}$ 的面自旋 Walsh 展开仍逐项非负，并被 $Z_D(\eta)/Z_D^{\rm f}$ 的相应系数支配：每项的内部多点矩取在非负场下，可用 GKS 扩大自由半图。面自身各自旋矩也非负。于每一分支 $C\subset D$，记 $r_C(\eta)=Z_{D\setminus C}(\eta)/Z_D(\eta)$、$r_{\rm f}=Z_{D\setminus C}^{\rm f}/Z_D^{\rm f}$。所引面权计算因此仍给 $E r_C^2\le r_{\rm f} E r_C$，其中边缘面权含两份相同的半图因子。对单个源对用 $2r_{\rm f}Er_C\le r_{\rm f}^2+(Er_C)^2$，以非负分支系数求和。由条件独立和镜像，两侧截断的磁窗相关为 $q=\operatorname{Var}(E[Z\mid\Pi])$。三个分支和分别为平均条件方差、自由半图方差及带场不碰面质量，故 $2(g-q)\le g_{\rm f}+g-H$，即 (2)。
 
 ## 将镜像放在真实源盒内
 

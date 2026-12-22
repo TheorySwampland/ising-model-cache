@@ -2,13 +2,13 @@
 
 Date: 2026-10-28 (America/Los_Angeles). Session 9, third exploration batch. Read baseline: `019237b81ace44cb09e2da689831736680094289`.
 
-The complete [ENTRY.md](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/ENTRY.md) was reread. This is an author derivation extending the concrete scalar response, not a review of the preceding batch.
+The complete [ENTRY.md](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/ENTRY.md) was reread. This is an author derivation extending the concrete scalar response, not a review of the preceding batch.
 
 ## 1. Result and inherited-method boundary
 
 The bounded-cylinder scalar response from the second batch extends to an entire family of magnetic sources. Its error is uniform on every fixed complex source compact set, so Cauchy's formula pays every fixed source derivative and every fixed polynomial response, including overlapping tests. At the original variance normalization these errors are $O(R^{-1})$ for every fixed derivative order on all real observation scales.
 
-The general moment input is inherited and stronger than the initially contemplated odd-Walsh spanning-tree argument. Coordinate-oscillation convex comparison already gives Gaussian exponential envelopes for signed spatial sums of fixed local odd observables. It is proved in the frozen [local odd moment comparison, Sections 1--4](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md), and its association-based form is also derived in session 7's [quartic-transfer.md, QT9--QT15](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-transfer.md). Only that sign-space comparison is used from session 7; no soft-spin expansion or universality result is adopted.
+The general moment input is inherited and stronger than the initially contemplated odd-Walsh spanning-tree argument. Coordinate-oscillation convex comparison already gives Gaussian exponential envelopes for signed spatial sums of fixed local odd observables. It is proved in the frozen [local odd moment comparison, Sections 1--4](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md), and its association-based form is also derived in session 7's [quartic-transfer.md, QT9--QT15](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-transfer.md). Only that sign-space comparison is used from session 7; no soft-spin expansion or universality result is adopted.
 
 The new specialization is the analytic and all-polynomial response of the explicit $P$ and temperature probes, with their correct scalar cores, half factors, and contact errors. The odd-field tightness and exponential-envelope arguments are recorded to justify the mixed-moment passages; they are not claimed as new general theorems.
 
@@ -24,7 +24,7 @@ $$
 
 where $\rho\in C_c^\infty(\mathbb R^3)$ is fixed, nonzero, and nonnegative. Neither $\rho$ nor $b_a$ is changed when the profiles or test lists change. All conclusions apply on the same sufficiently small meshes in $\mathcal A$.
 
-The translated-cube argument (M0a)--(M0c) in the [retained scalar note](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md) controls every fixed compact region at this normalization. Covering physical space by unit cubes and using the $L^2$ triangle inequality extends it to Schwartz weights: for some fixed $s>3$,
+The translated-cube argument (M0a)--(M0c) in the [retained scalar note](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md) controls every fixed compact region at this normalization. Covering physical space by unit cubes and using the $L^2$ triangle inequality extends it to Schwartz weights: for some fixed $s>3$,
 
 $$
 Q_a^+(f):=b_a^2\sum_{x,y}|f(ax)||f(ay)|G(x-y)
@@ -41,7 +41,7 @@ $$
 
 The derivative terms in this seminorm are convenient for the response estimates; the covariance bound itself needs only its zeroth-order term. The unit-cube sum is finite because $s>3$. Exact integer translations are taken at each fixed $a$, so (PR2) does not rescale $b_a$ or assume unsampled meshes.
 
-Use the precise probes from [scalar-response-counterterms.md](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-response-counterterms.md). For a fixed real $w\in C_c^2(\mathbb R^3)$, put $w_x=w(ax)$ and
+Use the precise probes from [scalar-response-counterterms.md](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-response-counterterms.md). For a fixed real $w\in C_c^2(\mathbb R^3)$, put $w_x=w(ax)$ and
 
 $$
 P_w=\sum_xw_xP_x,\qquad
@@ -379,10 +379,10 @@ No bound on the retained even scalar response is obtained. No temperature coeffi
 
 ## Sources and work record
 
-* [Session 9 retained-scalar-response.md, same baseline](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md): exact $P$ decomposition, M0 translated cubes, odd records, and variance-normalized rate. Adopted without rerunning its first- or second-batch work.
-* [Session 9 scalar-response-counterterms.md, same baseline](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-response-counterterms.md): complete temperature anchoring, $1/2$ factor, and the combined $\mathcal C,\mathcal B_\kappa$. Read in full.
-* [Frozen local odd moment comparison, Sections 1--4](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md): convex, exponential, and all-fixed-moment control of signed local odd fields. Its existing stronger result superseded the proposed new spanning-tree moment proof.
-* [Session 7 quartic transfer, Sections 2--4](https://github.com/ACACIA0047/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-transfer.md): directly read association-based convex comparison and oscillation application. No soft-sign/original-Ising law identification is used.
+* [Session 9 retained-scalar-response.md, same baseline](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/retained-scalar-response.md): exact $P$ decomposition, M0 translated cubes, odd records, and variance-normalized rate. Adopted without rerunning its first- or second-batch work.
+* [Session 9 scalar-response-counterterms.md, same baseline](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/scalar-response-counterterms.md): complete temperature anchoring, $1/2$ factor, and the combined $\mathcal C,\mathcal B_\kappa$. Read in full.
+* [Frozen local odd moment comparison, Sections 1--4](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md): convex, exponential, and all-fixed-moment control of signed local odd fields. Its existing stronger result superseded the proposed new spanning-tree moment proof.
+* [Session 7 quartic transfer, Sections 2--4](https://github.com/TheorySwampland/ising-model-cache/blob/019237b81ace44cb09e2da689831736680094289/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-transfer.md): directly read association-based convex comparison and oscillation application. No soft-sign/original-Ising law identification is used.
 * The fixed-local odd matching pointer was sent to root from the navigation source record; its primary/source adoption and rate boundary belong to the companion matching note, not to the proof of (PR11).
 
 These author derivations use no numerical fit or independent-review pass. Research edits are confined to session 9.

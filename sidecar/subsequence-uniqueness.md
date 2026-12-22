@@ -17,15 +17,15 @@
 ## 启动提示词
 
 ```text
-/goal 在 https://github.com/ACACIA0047/ising-model-cache 的 main 分支推进 research/critical-3d-ising-uniqueness-source-flow/。完整读取该单元的 ENTRY.md。
+/goal 在 https://github.com/TheorySwampland/ising-model-cache 的 main 分支推进 research/critical-3d-ising-uniqueness-source-flow/。完整读取该单元的 ENTRY.md。
 ```
 
 ```text
-/goal 在 https://github.com/ACACIA0047/ising-model-cache 的 main 分支推进 research/critical-3d-ising-uniqueness-scale-path/。完整读取该单元的 ENTRY.md。
+/goal 在 https://github.com/TheorySwampland/ising-model-cache 的 main 分支推进 research/critical-3d-ising-uniqueness-scale-path/。完整读取该单元的 ENTRY.md。
 ```
 
 ```text
-/goal 在 https://github.com/ACACIA0047/ising-model-cache 的 main 分支推进 research/critical-3d-ising-uniqueness-fk-geometry/。完整读取该单元的 ENTRY.md。
+/goal 在 https://github.com/TheorySwampland/ising-model-cache 的 main 分支推进 research/critical-3d-ising-uniqueness-fk-geometry/。完整读取该单元的 ENTRY.md。
 ```
 
 ## 历史记录

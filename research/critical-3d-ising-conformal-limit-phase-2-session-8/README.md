@@ -284,58 +284,58 @@ literal-carriage-return correction in PR18's LaTeX for “even.”
 
 The first batch started at main
 9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5 and is committed at
-[05897c0](https://github.com/ACACIA0047/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5).
+[05897c0](https://github.com/TheorySwampland/ising-model-cache/commit/05897c0494ea356df13b8359859bce37649d4ac5).
 The second started at
 b5775d1ec486153a2fba37a7ec23cbb7b6e922b5 and is committed at
-[59bf22b](https://github.com/ACACIA0047/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34).
+[59bf22b](https://github.com/TheorySwampland/ising-model-cache/commit/59bf22b6ffe6094164139cc7beddfd8183d5ab34).
 The third started at
 b83eb6c751a756325e393432cc83e0efe33dc5e1 and is committed at
-[f6a4090](https://github.com/ACACIA0047/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4).
+[f6a4090](https://github.com/TheorySwampland/ising-model-cache/commit/f6a4090f4d374749c4c7fc8757a9da56e3d029e4).
 The fourth started at
 25ae21286e9a5065ea943f6226ae63ccbe300daf and is committed at
-[339bf7d](https://github.com/ACACIA0047/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb).
+[339bf7d](https://github.com/TheorySwampland/ising-model-cache/commit/339bf7da1f8b61daac12acbd0fdc34834f2660bb).
 The fifth started at
 1f531937af2adc23b6327716f3c21a77b242da7f and is committed at
-[3834f4e](https://github.com/ACACIA0047/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
+[3834f4e](https://github.com/TheorySwampland/ising-model-cache/commit/3834f4e5dcebec5918a7cbb658a7b5bc925a9268).
 The sixth started at
 c2dee357a8aec69ab20467a588e44bd14622b964 and is committed at
-[2b4400e](https://github.com/ACACIA0047/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549).
+[2b4400e](https://github.com/TheorySwampland/ising-model-cache/commit/2b4400ed76ca5dc281ce0b6d05c7d4be92691549).
 The seventh started at
 2b4400ed76ca5dc281ce0b6d05c7d4be92691549 and is committed at
-[50b67e3](https://github.com/ACACIA0047/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c).
+[50b67e3](https://github.com/TheorySwampland/ising-model-cache/commit/50b67e305585cae5550b7b66f0e0ae0fdc65c13c).
 The eighth started at
 d544628bd040d602f735c20fbd9ace3ccf9d4d3a and is committed at
-[ee7b125](https://github.com/ACACIA0047/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52).
+[ee7b125](https://github.com/TheorySwampland/ising-model-cache/commit/ee7b1254488cc5b0127ad6350232ca9352404b52).
 The ninth started at
 534333a2609094e7afb9df3a50a9d7817a4a6dd9 and is committed at
-[632e6fe](https://github.com/ACACIA0047/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820).
+[632e6fe](https://github.com/TheorySwampland/ising-model-cache/commit/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820).
 The tenth started at
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8 and is committed at
-[581647a](https://github.com/ACACIA0047/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d).
+[581647a](https://github.com/TheorySwampland/ising-model-cache/commit/581647a3f1438600ed03cb349662f6169a96bf9d).
 The eleventh started at
 89a25c04e947ccdd0e4eee49ca8d233b15c1842e and is committed at
-[5246e07](https://github.com/ACACIA0047/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac).
+[5246e07](https://github.com/TheorySwampland/ising-model-cache/commit/5246e077dba8354740739c7d0d27eec7e71ed3ac).
 The twelfth started at
 b9a2b376ce246b89cb4991a86884643f8e1ee4e7 and is committed at
-[40a552f](https://github.com/ACACIA0047/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796).
+[40a552f](https://github.com/TheorySwampland/ising-model-cache/commit/40a552f42f1e9cab3f39244c310d57bcc18f3796).
 The thirteenth started at
 40a552f42f1e9cab3f39244c310d57bcc18f3796 and is committed at
-[fc79a57](https://github.com/ACACIA0047/ising-model-cache/commit/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf).
+[fc79a57](https://github.com/TheorySwampland/ising-model-cache/commit/fc79a57bdfffa2f19744fa361ed6b80da2e63ecf).
 The fourteenth started at
 2b532354e5aa6f78bc9cc850e06634421e28062e and is committed at
-[1b06ccb](https://github.com/ACACIA0047/ising-model-cache/commit/1b06ccbc400418ef9e568767ae95ea48c3e18d9f).
+[1b06ccb](https://github.com/TheorySwampland/ising-model-cache/commit/1b06ccbc400418ef9e568767ae95ea48c3e18d9f).
 The fifteenth started at
 72fac8dfd3ce22046613bbb7708529c565556f4f and is committed at
-[b488475](https://github.com/ACACIA0047/ising-model-cache/commit/b488475ddcf8af3bd41010a646d909d8e4ab5515).
+[b488475](https://github.com/TheorySwampland/ising-model-cache/commit/b488475ddcf8af3bd41010a646d909d8e4ab5515).
 The sixteenth started at
 63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676 and is committed at
-[6aa997d](https://github.com/ACACIA0047/ising-model-cache/commit/6aa997da88f5d52d99ed8c0cf85285baad8deb34).
+[6aa997d](https://github.com/TheorySwampland/ising-model-cache/commit/6aa997da88f5d52d99ed8c0cf85285baad8deb34).
 The seventeenth started at
 6a41cfee1244e2ca767db896370cc0484056e14f and is committed at
-[14498d1](https://github.com/ACACIA0047/ising-model-cache/commit/14498d1dd732da587d4f1fb170b9e32a9ef8da6e).
+[14498d1](https://github.com/TheorySwampland/ising-model-cache/commit/14498d1dd732da587d4f1fb170b9e32a9ef8da6e).
 The eighteenth started at
 14498d1dd732da587d4f1fb170b9e32a9ef8da6e and is committed at
-[be6c1ea](https://github.com/ACACIA0047/ising-model-cache/commit/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1).
+[be6c1ea](https://github.com/TheorySwampland/ising-model-cache/commit/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1).
 The nineteenth started at
 be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1.
 Each proof note records its date and timezone.

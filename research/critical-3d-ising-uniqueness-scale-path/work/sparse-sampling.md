@@ -5,7 +5,7 @@ $$
 s_a(u)=\sigma_{\lfloor u/a\rfloor},\quad f_a(u)=f(a\lfloor u/a\rfloor),\quad
 M_a=a^{-3}b(a),\qquad X_a(f)=M_a\int f_a(u)s_a(u)\,du .
 $$
-固定版本的[临界磁化率证明](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) 给出本文采用的 MMS、点态红外界、固定因子倍增及全尺度窗方差式 (2)。由此，
+固定版本的[临界磁化率证明](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) 给出本文采用的 MMS、点态红外界、固定因子倍增及全尺度窗方差式 (2)。由此，
 $c a^{-1/2}\le M_a\le C a^{-5/6}$。以下给出两条完全使用原自由态的比较。一条把完整稀疏观测律与独立公平符号比较；另一条在仍能恢复原场的样本数上，显式计算删去自旋产生的噪声。
 
 ## 保存位置与符号

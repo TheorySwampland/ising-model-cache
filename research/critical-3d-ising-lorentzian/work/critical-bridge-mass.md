@@ -18,7 +18,7 @@ $$
 +\beta_c\sum_{e=\{u,v\}}[G_\Gamma(z,u)^2+G_\Gamma(z,v)^2]T_e . \tag{2}
 $$
 
-第一项至多 $C_1 C h^2$，左侧至少 $c C h$。这些界来自切片与中间区的宏观间距、两条真实磁腿以及 $C\asymp m_A m_B h$。$h\to0$，故最后一项必须支付 $c C h$。在 $O(R^3)$ 个这样的 $z$ 上求和，每条键的平方核费用不超过 $C_M B_R$。用[精确桥导数](magnetic-current-bridge.md)替换 $T_e/C$ 即得 (1)。局部响应不等式在有限自由图上允许不同端点且保留切口两个方向。[有限图重构式 (1)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md) · [Björnberg，首次进入分解](https://arxiv.org/abs/1205.3385)
+第一项至多 $C_1 C h^2$，左侧至少 $c C h$。这些界来自切片与中间区的宏观间距、两条真实磁腿以及 $C\asymp m_A m_B h$。$h\to0$，故最后一项必须支付 $c C h$。在 $O(R^3)$ 个这样的 $z$ 上求和，每条键的平方核费用不超过 $C_M B_R$。用[精确桥导数](magnetic-current-bridge.md)替换 $T_e/C$ 即得 (1)。局部响应不等式在有限自由图上允许不同端点且保留切口两个方向。[有限图重构式 (1)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md) · [Björnberg，首次进入分解](https://arxiv.org/abs/1205.3385)
 
 ## 高度有界时，把桥强制留在远离两层的内区
 

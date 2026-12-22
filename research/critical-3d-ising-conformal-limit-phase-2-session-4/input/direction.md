@@ -119,17 +119,17 @@ $$
 
 新提交 `c394e0d3b62d4cf01af7377e8dff2867598377a1` 已推进与本路线相接的有效作用量表示；以下仅记录作者推导的新增接口，不构成独立证明认可，也不改变原分析基线。
 
-- [interface locality，BIL33–BIL40](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md) 已把固定压力大小分量中的真实膜外部边缘律局域化，给出有限程正密度近似的 TV $O(h^{10/9})$ 误差，并分别控制全部二进尺度上拼接压力的相对误差。后续应复用这一表示，直接研究其强短程核的临界响应；不再把获得该外部律的局域表示列为新的首要缺口。整个 TV 结论不统一覆盖任意大的拼接分量。
-- [retained action，BA1–BA2、BA21](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-retained-action.md) 给出固定外层尺度上有限个强边界响应方向及其嵌套预算；其子空间依赖边界记录，小源二次控制还不能推出 $u_R$ 上界或完整边界态压缩。
+- [interface locality，BIL33–BIL40](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md) 已把固定压力大小分量中的真实膜外部边缘律局域化，给出有限程正密度近似的 TV $O(h^{10/9})$ 误差，并分别控制全部二进尺度上拼接压力的相对误差。后续应复用这一表示，直接研究其强短程核的临界响应；不再把获得该外部律的局域表示列为新的首要缺口。整个 TV 结论不统一覆盖任意大的拼接分量。
+- [retained action，BA1–BA2、BA21](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-retained-action.md) 给出固定外层尺度上有限个强边界响应方向及其嵌套预算；其子空间依赖边界记录，小源二次控制还不能推出 $u_R$ 上界或完整边界态压缩。
 
-PS 的普通外边界 FK 分位条件与压力不塌缩仍未补上。有限程正近似未证明保留 FKG、Lee–Yang 或反射正性，因此 PS 仍须在原 FK 测度中证明；通过近似律转移时须另外证明所需结构或事件误差。新增 [status](https://github.com/ACACIA0047/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) 明确确认这些下界与完整极限目标不变。
+PS 的普通外边界 FK 分位条件与压力不塌缩仍未补上。有限程正近似未证明保留 FKG、Lee–Yang 或反射正性，因此 PS 仍须在原 FK 测度中证明；通过近似律转移时须另外证明所需结构或事件误差。新增 [status](https://github.com/TheorySwampland/ising-model-cache/blob/c394e0d3b62d4cf01af7377e8dff2867598377a1/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) 明确确认这些下界与完整极限目标不变。
 
 ## 来源
 
 - P1：Duminil-Copin–Tassion, *A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model*，Proposition 2.3、§2.6：<https://arxiv.org/html/1502.03050v3>。
 - P2：Aizenman–Duminil-Copin–Sidoravicius, *Random Currents and Continuity of Ising Model's Spontaneous Magnetization*：<https://arxiv.org/abs/1311.1937>。
-- R0：[固定题面](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
-- R1：[source-growth](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/source-growth.md)。
-- R2：[pressure-entropy criterion](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-entropy-criterion.md)。
-- R3：[scalar boundary entropy，尤其 SB4、SB14–SB16、SB23](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/scalar-boundary-entropy.md)。
-- R4：[pressure record selection](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-record-selection.md)。
+- R0：[固定题面](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md)。
+- R1：[source-growth](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/source-growth.md)。
+- R2：[pressure-entropy criterion](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-entropy-criterion.md)。
+- R3：[scalar boundary entropy，尤其 SB4、SB14–SB16、SB23](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/scalar-boundary-entropy.md)。
+- R4：[pressure record selection](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-record-selection.md)。

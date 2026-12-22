@@ -27,7 +27,7 @@
 
 具体地，对两个场分别附上半径 \(\epsilon\) 内真实紧支核、乘子 \(P_L(s(k))\widehat b_\epsilon(k)\)。其初时真空交换子仍在因果锥的 \(O(\epsilon)\) 邻域，辅助方程的导数初值为零。辅助参数 \(u\) 的传播乘子为 \(\cosh(u\sqrt{q^2})\)。对每个排序，真空一侧的指数预算保持 \(|u|<b/2\) 的温和性；另一侧整个物理平滑乘子是 Schwartz。先卷辅助核 \(j\)，再撤去 \(\widehat b_\epsilon\) 时，用上一段的类时和类空界。在紧支核构造、厚锥局部唯一性以及相反谱锥的双锥延拓中，均是对**同一**双腿乘积 \(P_L(s(k_+))P_L(s(k_-))\) 的交换子作操作。故前稿的严格类空消失结论、非零类时及光状总动量的排除依次成立。[辅助方程与双锥延拓的原始定理](https://doi.org/10.1063/1.527188)
 
-最后先撤去辅助核，再让 \(L\to\infty\)，只须 \(P_L\to1\) 在紧动量集上连同固定阶导数成立。剩下的真空交换子总动量为零，真空唯一性、局部交换及前稿引用的广义自由场判据给正则磁矩 Wick 配对，加回独立 Gaussian 白噪声即得原磁律。此处没有把仅在真空上定义的谱乘子当作局域场，也没有假设连续谱可由紧支磁窗精确截出。应用[原态质量分解的应力构造](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)只需该子列的全磁律为 Gaussian。
+最后先撤去辅助核，再让 \(L\to\infty\)，只须 \(P_L\to1\) 在紧动量集上连同固定阶导数成立。剩下的真空交换子总动量为零，真空唯一性、局部交换及前稿引用的广义自由场判据给正则磁矩 Wick 配对，加回独立 Gaussian 白噪声即得原磁律。此处没有把仅在真空上定义的谱乘子当作局域场，也没有假设连续谱可由紧支磁窗精确截出。应用[原态质量分解的应力构造](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)只需该子列的全磁律为 Gaussian。
 
 ## 任意权重的连续质量带
 

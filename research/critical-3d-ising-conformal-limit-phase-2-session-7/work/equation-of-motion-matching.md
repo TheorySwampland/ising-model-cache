@@ -288,7 +288,7 @@ The new estimates remove a specific cubic composite and show exactly how its con
 
 The first-order sign score in [local-effective-action.md](local-effective-action.md) remains a nontrivial even interaction. EM3 is an odd field equation, not a proof that this entire action perturbation is redundant. Replacing that score by zero would discard the unresolved thermal response.
 
-Parallel session 9, at commit 56d8b6748f6528c962bb6f63b45124b61c485f04, records a different Ising conditional-score subtraction for scalar anisotropy contacts. Its [status](https://github.com/ACACIA0047/ising-model-cache/blob/56d8b6748f6528c962bb6f63b45124b61c485f04/research/critical-3d-ising-conformal-limit-phase-2-session-9/output/status.md) was read for context. No theorem from it is imported here. The present identities are derived directly for the quartic lattice density.
+Parallel session 9, at commit 56d8b6748f6528c962bb6f63b45124b61c485f04, records a different Ising conditional-score subtraction for scalar anisotropy contacts. Its [status](https://github.com/TheorySwampland/ising-model-cache/blob/56d8b6748f6528c962bb6f63b45124b61c485f04/research/critical-3d-ising-conformal-limit-phase-2-session-9/output/status.md) was read for context. No theorem from it is imported here. The present identities are derived directly for the quartic lattice density.
 
 ### Sources and dependency scope
 

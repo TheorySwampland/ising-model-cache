@@ -12,7 +12,7 @@ In particular all real frequencies, including an arbitrary signed combination of
 \[
  |D e^{it\cdot M}|\le \tfrac12\sum_{ij}|t_i t_j|D(M_iM_j).           \tag{2}
 \]
-Any signed lattice profile can be split into its two nonnegative parts. More generally (1) controls a smooth cylinder with bounded Hessian by the corresponding sum of entrywise supremum norms times the masses. For a single nonnegative profile with \(D M^2>0\), \(-2D(e^{itM})/(t^2D M^2)\), continued by one at zero, is the characteristic function of a symmetric probability measure. Its law is fixed by the physical thermal readings. These real-frequency statements supplement the [entire magnetic-source estimate](https://github.com/ACACIA0047/ising-model-cache/blob/519a4c2125cb6c132c6bffc6900a6a020d0d623e/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/thermal-source-calibration.md).
+Any signed lattice profile can be split into its two nonnegative parts. More generally (1) controls a smooth cylinder with bounded Hessian by the corresponding sum of entrywise supremum norms times the masses. For a single nonnegative profile with \(D M^2>0\), \(-2D(e^{itM})/(t^2D M^2)\), continued by one at zero, is the characteristic function of a symmetric probability measure. Its law is fixed by the physical thermal readings. These real-frequency statements supplement the [entire magnetic-source estimate](https://github.com/TheorySwampland/ising-model-cache/blob/519a4c2125cb6c132c6bffc6900a6a020d0d623e/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/thermal-source-calibration.md).
 
 ## Positive measures from an actual FK cluster merger
 

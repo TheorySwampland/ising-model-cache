@@ -1,6 +1,6 @@
 # 横向分离的镜像体窗可以读到整面残差
 
-取[端点选宽稿的 (1)–(4)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)中的固定正窗 $h(x_\parallel)\psi(x_3)$，其中 $\operatorname{supp}\psi\subset[c,C]\subset(0,\infty)$。以下用该窗自身标准差归一，$E X_R^2=1$。在原宽 $R$ 上记 $M_R=E[X_R\mid\sigma_\Pi]$、$r_R=M_R-P_\Pi X_R$，其中 $P_\Pi$ 投影到整面单站自旋的闭线性张成。只取该稿给出的曲率见证列，因而 $\|r_R\|_2^2\ge\delta>0$（略去有限项）。对 $z\in\mathbb R^2$ 令 $j_R(z)$ 为 $Rz$ 的逐坐标最近整数，$Y_R(z)=\theta\tau_{j_R(z)}X_R$ 是普通负半空间体磁窗。给定 $\eta>0$，读 $Z_R(z)=Y_R(z)+\eta N$，$N$ 为独立标准正态。
+取[端点选宽稿的 (1)–(4)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)中的固定正窗 $h(x_\parallel)\psi(x_3)$，其中 $\operatorname{supp}\psi\subset[c,C]\subset(0,\infty)$。以下用该窗自身标准差归一，$E X_R^2=1$。在原宽 $R$ 上记 $M_R=E[X_R\mid\sigma_\Pi]$、$r_R=M_R-P_\Pi X_R$，其中 $P_\Pi$ 投影到整面单站自旋的闭线性张成。只取该稿给出的曲率见证列，因而 $\|r_R\|_2^2\ge\delta>0$（略去有限项）。对 $z\in\mathbb R^2$ 令 $j_R(z)$ 为 $Rz$ 的逐坐标最近整数，$Y_R(z)=\theta\tau_{j_R(z)}X_R$ 是普通负半空间体磁窗。给定 $\eta>0$，读 $Z_R(z)=Y_R(z)+\eta N$，$N$ 为独立标准正态。
 
 对任意预先指定的非空有界开集 $U\subset\mathbb R^2$，都有
 $$

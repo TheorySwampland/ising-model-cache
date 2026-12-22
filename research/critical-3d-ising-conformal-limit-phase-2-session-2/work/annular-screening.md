@@ -255,7 +255,7 @@ The finite FKG and domain-Markov inputs are the same ones already used in the cu
 
 ## 7. Read-only synthesis with the retained-response budget
 
-This short addendum uses session 1's [retained-response-02.md](https://github.com/ACACIA0047/ising-model-cache/blob/4c5e2dde76579b79e0cc926dbc13b7c40d3bd166/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-02.md), pinned at `4c5e2dde76579b79e0cc926dbc13b7c40d3bd166`, especially RB11, RB14, RB19 and RB39. That unit was read only. The link supplies the conditional-variance budget, not a boundary-entropy estimate or a theorem about the retained predictor being an ordinary Ising source.
+This short addendum uses session 1's [retained-response-02.md](https://github.com/TheorySwampland/ising-model-cache/blob/4c5e2dde76579b79e0cc926dbc13b7c40d3bd166/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-02.md), pinned at `4c5e2dde76579b79e0cc926dbc13b7c40d3bd166`, especially RB11, RB14, RB19 and RB39. That unit was read only. The link supplies the conditional-variance budget, not a boundary-entropy estimate or a theorem about the retained predictor being an ordinary Ising source.
 
 ### Exact mean transfer through a separating grid
 

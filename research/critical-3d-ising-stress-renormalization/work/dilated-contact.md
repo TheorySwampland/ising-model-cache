@@ -12,7 +12,7 @@ $$
 $$
                          M(\lambda)\ge c\lambda,\qquad 0<\lambda\le1.  \tag{1}
 $$
-特别地，在[已选出的临界磁场子列](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)上可以选出失败的固定光滑检验。该原稿的选择结论沿用其注明的紧性、径向协方差及端点等基线输入。它给出的内尺度质量指数 $\gamma\ge3/2$，包含 $\gamma=2$ 的 Coulomb 情形。这个应用没有使用未证的临界指数。
+特别地，在[已选出的临界磁场子列](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)上可以选出失败的固定光滑检验。该原稿的选择结论沿用其注明的紧性、径向协方差及端点等基线输入。它给出的内尺度质量指数 $\gamma\ge3/2$，包含 $\gamma=2$ 的 Coulomb 情形。这个应用没有使用未证的临界指数。
 
 ## 同一个分裂半径在较小磁窗上的预算
 

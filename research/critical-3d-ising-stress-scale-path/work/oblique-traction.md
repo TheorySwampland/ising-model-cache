@@ -71,5 +71,5 @@ $$
 
 例如若同侧一对真磁窗的有限 patch 有响应 $j$，且希望由原壁其余同模板单位键补成同侧零通量，在半径 $K$ 的物理盘内其余部分就必须贡献 $-j+O(C_P/K)$。对有固定非零 $j$ 的碰撞外测试，取 $K>2C_P/|j|$ 即将至少一半的有号补偿定位在有限盘内。若完整原模板自身不满足该抵消，则其差直接由真实同侧整壁零响应测得。此处远尾控制独立于完整原面是否已达到 Ward。
 
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
-[infrared]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/1ee952da7ca78ee5c264301ac8317e3580bf2f93/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[infrared]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md

@@ -47,7 +47,7 @@ $$
 
 ## 与跨壳原磁插入的投影差
 
-可精确说明最后的欠项。对一条边，取[闭区域的原自旋复制插入及其跨壳 OS 估计](https://github.com/ACACIA0047/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-reconstruction/work/reflected-region-flux.md)。取复制掩膜为 $I_v$，使 $I_v$ 中所有标号的原自旋读其一格平移，其余固定。记复制律相对于原律的全配置密度为 $L^{\rm copy}_v(e)$。单边刚体平移时，所有子树读取区都在 $I_v$，其余读取区均不在其中。故给定 $\mathcal O=\sigma(\sigma_x:x\in\bigcup_w B_w)$ 时有严格的概率投影
+可精确说明最后的欠项。对一条边，取[闭区域的原自旋复制插入及其跨壳 OS 估计](https://github.com/TheorySwampland/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-reconstruction/work/reflected-region-flux.md)。取复制掩膜为 $I_v$，使 $I_v$ 中所有标号的原自旋读其一格平移，其余固定。记复制律相对于原律的全配置密度为 $L^{\rm copy}_v(e)$。单边刚体平移时，所有子树读取区都在 $I_v$，其余读取区均不在其中。故给定 $\mathcal O=\sigma(\sigma_x:x\in\bigcup_w B_w)$ 时有严格的概率投影
 $$
  \mathbb E[L^{\rm copy}_v(e)\mid\mathcal O]=L_v(e).
 $$

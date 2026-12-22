@@ -16,7 +16,7 @@ $$
  E\operatorname{Var}(Y_i\mid\mathcal E)\ge c_g b_R^2 v_l,
  \qquad E Y_i^4\le C_g b_R^4 v_l^2 .                               \tag{2}
 $$
-第二项由非负包络和四点 Wick 上盖得出。为证第一项，在 $D_i$ 中央取边长 $k\asymp l/K$ 的小立方，$K$ 是足够大的**固定**常数。其无权磁化 $S$ 的零场方差至少 $c k^3\chi_k$。原条件均值的六面反射估计将 $\operatorname{Var}(E[S\mid\mathcal E])$ 盖在 $C k^6\chi_l/l^3$ 以下：每个像对距离 $\asymp l$，而实际条件核只依赖该盒外邻层。相对损失至多 $C/K$。故在全部足够大的 $l$ 上，$E\operatorname{Var}(S\mid\mathcal E)\ge c k^3\chi_k\ge c_K v_l$。同号和条件铁磁 FKG 将该核心的条件方差传给整盒，得到 (2)。此处平均取原态实际边界分布。[原反射屏蔽估计 (18) 及临界取极限](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)
+第二项由非负包络和四点 Wick 上盖得出。为证第一项，在 $D_i$ 中央取边长 $k\asymp l/K$ 的小立方，$K$ 是足够大的**固定**常数。其无权磁化 $S$ 的零场方差至少 $c k^3\chi_k$。原条件均值的六面反射估计将 $\operatorname{Var}(E[S\mid\mathcal E])$ 盖在 $C k^6\chi_l/l^3$ 以下：每个像对距离 $\asymp l$，而实际条件核只依赖该盒外邻层。相对损失至多 $C/K$。故在全部足够大的 $l$ 上，$E\operatorname{Var}(S\mid\mathcal E)\ge c k^3\chi_k\ge c_K v_l$。同号和条件铁磁 FKG 将该核心的条件方差传给整盒，得到 (2)。此处平均取原态实际边界分布。[原反射屏蔽估计 (18) 及临界取极限](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)
 
 令 $F_i=|E[e^{itY_i}\mid\mathcal E]|$。取小常数 $\alpha>0$，对给定 $t$ 选择最大的二幂 $l$ 使 $t^2 b_R^2 v_l\le\alpha$。由固定倍增，这一量也 $\ge c\alpha$。先取 $h_g$ 足够小，使 $|t|\le h_g/b_R$ 时 $l$ 至少可取到 (2) 的固定下限；再限于 $|t|$ 足够大，使各盒能放入平台。小频率由放大 (1) 的前常数覆盖。给定边界，$F_i^2$ 是两个条件独立副本之差 $D=Y_i-Y_i'$ 的余弦期望。用 $1-\cos u\ge u^2/2-u^4/24$、$ED^4\le16EY_i^4$ 及 (2)，得
 $$

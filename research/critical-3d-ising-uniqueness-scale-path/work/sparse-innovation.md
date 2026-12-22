@@ -5,7 +5,7 @@ $$
  S_R(f)=b_Rm^3\sum_{c\in\mathcal C} f(c/R)\sigma_c,\qquad
  \lambda_R=b_R^2R^3m^3\asymp m^3/\chi_R .
 $$
-相邻单元已证明，每条原磁场子列上，凡 $m\to\infty,m/R\to0$，单中心误差 $(S_R-X_R)/\sqrt{\lambda_R}$ 在强 $\mathcal S'$ 中趋于独立白噪声；同一周期内固定微观位移 $v,w$ 的噪声协方差系数为 $G(v-w)$，并已识别对应的全微观磁源倾斜距离。该单元也证明区分给定磁源与零场的最优裸自旋查询量级为 $R^3/\chi_R$。[周期抽样定理](https://github.com/ACACIA0047/ising-model-cache/blob/f981b255ac48a959f571364d16ef18a46fb21818/research/critical-3d-ising-uniqueness-source-flow/work/periodic-sampling-noise.md) · [查询预算定理](https://github.com/ACACIA0047/ising-model-cache/blob/f981b255ac48a959f571364d16ef18a46fb21818/research/critical-3d-ising-uniqueness-source-flow/work/spin-query-budget.md)
+相邻单元已证明，每条原磁场子列上，凡 $m\to\infty,m/R\to0$，单中心误差 $(S_R-X_R)/\sqrt{\lambda_R}$ 在强 $\mathcal S'$ 中趋于独立白噪声；同一周期内固定微观位移 $v,w$ 的噪声协方差系数为 $G(v-w)$，并已识别对应的全微观磁源倾斜距离。该单元也证明区分给定磁源与零场的最优裸自旋查询量级为 $R^3/\chi_R$。[周期抽样定理](https://github.com/TheorySwampland/ising-model-cache/blob/f981b255ac48a959f571364d16ef18a46fb21818/research/critical-3d-ising-uniqueness-source-flow/work/periodic-sampling-noise.md) · [查询预算定理](https://github.com/TheorySwampland/ising-model-cache/blob/f981b255ac48a959f571364d16ef18a46fb21818/research/critical-3d-ising-uniqueness-source-flow/work/spin-query-budget.md)
 
 这里量化谱包求和及条件中心化的误差，给出**用每胞小立方边界的中心预测数直接恢复原场**的格距范围，包括 $m=\lfloor R^{2/3-\epsilon}\rfloor$。另在同一份原构形上对两个任意实半径选取不同周期和彼此分开的格相位，构造与两个真实原场联合独立、且强度分别预先指定的两份白噪声。单尺度定性白噪声结论可直接引用前项定理；下面保留条件中心化的证明以跟踪预测误差及不同周期的共同条件边界。估计均不要求平方关联参与比有正下界。
 
@@ -33,7 +33,7 @@ $$
 $$
  P_R(f)=b_R m^3\sum_c f(c/R)a_c,\qquad I_R(f)=S_R(f)-P_R(f).
 $$
-[六面反射的单点预测估计 (18)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)给 $E a_c^2\le C G(2l e_1)\le C/l$；这一估计已用于[共同格胞条件比较](grid-band.md)。利用条件独立，
+[六面反射的单点预测估计 (18)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md)给 $E a_c^2\le C G(2l e_1)\le C/l$；这一估计已用于[共同格胞条件比较](grid-band.md)。利用条件独立，
 $$
  \lambda_R^{-1}E I_R(f)^2=(m/R)^3\sum_c f(c/R)^2(1-E a_c^2)
     =\int f^2+O_{f,N}(l^{-1}+(m/R)^N).

@@ -461,5 +461,5 @@ spin data, and its explicit finite and critical consequences.
 The full Ising conformal-limit proposition, a uniform Binder
 floor, and a sufficient retained-contact bound remain open.
 
-[MC]: https://github.com/ACACIA0047/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md
+[MC]: https://github.com/TheorySwampland/ising-model-cache/blob/e04d90de706a4a82e89c797d242ee8eb73fbcca2/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md
 [EGPS]: https://arxiv.org/html/2510.23423v2

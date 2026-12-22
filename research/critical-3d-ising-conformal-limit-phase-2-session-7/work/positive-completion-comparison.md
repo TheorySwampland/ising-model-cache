@@ -794,7 +794,7 @@ amplitudes.
 ## Sources and dependencies
 
 **Concurrent scope.** At publication we read the opening CP1–CP13 of
-session 8's [changing-law odd projection](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/changing-law-odd-projection.md).
+session 8's [changing-law odd projection](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/changing-law-odd-projection.md).
 Its inherited MD argument uses the same four-way magnetic-envelope
 mechanism around the original NN pair law and transports its odd
 projection in a magnetic-response window. That mechanism is not claimed

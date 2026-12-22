@@ -308,7 +308,7 @@ for the free-state convention and
 [(1.7)](https://arxiv.org/html/2404.05700v2#S1.E7) for the lower
 bound. The elementary same-bump moment control is also recorded
 in parallel session 3's
-[field interface, FI1--FI7](https://github.com/ACACIA0047/ising-model-cache/blob/56d8b6748f6528c962bb6f63b45124b61c485f04/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md).
+[field interface, FI1--FI7](https://github.com/TheorySwampland/ising-model-cache/blob/56d8b6748f6528c962bb6f63b45124b61c485f04/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md).
 No result about a fixed pure-power amplitude is imported from that
 variance-normalized work.
 

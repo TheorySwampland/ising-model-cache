@@ -4,7 +4,7 @@
 $$
  m_R=E_R(|z|/R),\qquad h_R=E_R(|z|^2/R^2),\qquad b_R=b(1/R).
 $$
-两个量都是原模型位移的矩。以下结论不使用定量角向估计或探索性的严格异常幂界。需要的严格增长为 $H_R/R^{4/3}\to\infty$。[严格增长的原稿](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+两个量都是原模型位移的矩。以下结论不使用定量角向估计或探索性的严格异常幂界。需要的严格增长为 $H_R/R^{4/3}\to\infty$。[严格增长的原稿](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 ## 第一位移矩及其两个尺度端点
 

@@ -48,7 +48,7 @@ E_l Y^m\le D_m\,\frac{[(G_\Gamma D_k)^m F](l)}{F(l)},\qquad
 D_k(z,z)={\bf1}_V(z)k_v(z),\qquad D_m^{1/m}\le C m^2. \tag{4}
 $$
 
-使用任意有限 $m$ 时，可先在源中加一枚趋零的正全盒背景并把测试率同乘足够小的数，齐次消去率因子后撤掉背景。它保留原来远处的源与固定的根。$F(z)/F(l)$ 在 $V$ 一致有上界。对实际二点树，取 $l$ 或 $V$ 中任一点 $x$，Cauchy–Schwarz 及固定倍半径的平方壳比较给 $\sum_{z\in V}G_\Gamma(x,z)k_v(z)\le C B_R$。固定树时有 $C S_R$ 上界：把 $G(x-z)$ 上盖为轴向单调的无穷范数径向函数，截到包含 $V-x$ 的固定倍半径。两份径向阶梯函数的平移乘积和在同心时最大，这由两个立方体交集的格点数直接得到。同心时用 $G(w)\ge q(|w|_1)$，把格点按固定倍数向内缩放，即可换回 $S_R$。故 (4) 至多为 $(C m^2 H_R)^m$，其中实际树 $H_R=B_R$、固定树 $H_R=S_R$。[原图全阶占据矩 OM1–OM2](https://github.com/ACACIA0047/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) · [本单元的有限图延拓](separated-retarded-bound.md)
+使用任意有限 $m$ 时，可先在源中加一枚趋零的正全盒背景并把测试率同乘足够小的数，齐次消去率因子后撤掉背景。它保留原来远处的源与固定的根。$F(z)/F(l)$ 在 $V$ 一致有上界。对实际二点树，取 $l$ 或 $V$ 中任一点 $x$，Cauchy–Schwarz 及固定倍半径的平方壳比较给 $\sum_{z\in V}G_\Gamma(x,z)k_v(z)\le C B_R$。固定树时有 $C S_R$ 上界：把 $G(x-z)$ 上盖为轴向单调的无穷范数径向函数，截到包含 $V-x$ 的固定倍半径。两份径向阶梯函数的平移乘积和在同心时最大，这由两个立方体交集的格点数直接得到。同心时用 $G(w)\ge q(|w|_1)$，把格点按固定倍数向内缩放，即可换回 $S_R$。故 (4) 至多为 $(C m^2 H_R)^m$，其中实际树 $H_R=B_R$、固定树 $H_R=S_R$。[原图全阶占据矩 OM1–OM2](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) · [本单元的有限图延拓](separated-retarded-bound.md)
 
 ## 对实际分离质量取条件平均
 

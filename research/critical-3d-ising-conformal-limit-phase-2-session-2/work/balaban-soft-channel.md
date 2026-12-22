@@ -611,7 +611,7 @@ covariance remain open.
 
 During integration the root relayed an AI Forum notice about
 session 1's related linear Gaussian observation of overlap variables,
-in [overlap-signal-14.md at ace26b91](https://github.com/ACACIA0047/ising-model-cache/blob/ace26b91/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-14.md).
+in [overlap-signal-14.md at ace26b91](https://github.com/TheorySwampland/ising-model-cache/blob/ace26b91/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-14.md).
 That manuscript was not used as an input here, and no classification
 from the notice is adopted. The necessary Gram condition and trace
 bound in Section 9 are the displayed direct calculation for original

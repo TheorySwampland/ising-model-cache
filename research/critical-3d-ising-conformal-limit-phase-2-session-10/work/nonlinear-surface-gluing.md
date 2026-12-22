@@ -625,7 +625,7 @@ fails, while keeping that unproved all-scale requirement explicit.
 * [SC](source-cone-propagation.md), Sections 2.1 and 7: the inherited
   fixed-pair PSD theorem for signed first sources and nonnegative
   last sources. Its frozen source is
-  [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
+  [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
   Sections 1 and 7, blob `0737ca3d32e3fbb2078b86e61830b2560bdb92c7`.
   The theorem is an explicitly inherited input, not independently
   re-proved here.

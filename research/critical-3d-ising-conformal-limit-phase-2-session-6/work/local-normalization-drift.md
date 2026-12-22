@@ -711,7 +711,7 @@ order-one coherent boundary, and the fixed local
 calculation does not remove an extensive critical
 interaction response.
 
-[LD]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-defect-field-decoupling.md
+[LD]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-defect-field-decoupling.md
 
 ## Thirteenth-batch continuation
 

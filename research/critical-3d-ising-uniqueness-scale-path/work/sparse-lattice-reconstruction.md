@@ -108,4 +108,4 @@ $$
 
 上面的确定格阵只用反射电流给出的 $R^{4/3}=o(\chi_R)$。若使用相邻源流单元更强的原格估计，则存在 $\sigma>0$ 使
 $\chi_R/[R^{3/2}(\log\log R)^\sigma]\to\infty$。在 (1) 的确定格阵取
-$m_j^3\asymp S_j^{3/2}(\log\log(e^e+S_j))^\sigma$，在普通多数票阵列 $A'$ 中用相邻的二次幂取整，使网格间距非减且整除下一格间距。两处证明均原样适用：归一误差平方至多 $C_f m_j^3/\chi_{S_j}$ 的同阶整窗上界，计数按二进环几何求和。故在 $B_r$ 内至多 $C r^{3/2}/(\log\log r)^\sigma$ 个永久固定格点已足以在均方中重建原场，并以不交的无权多数票区分切线。若只采用 $\chi_R/R^{3/2}\to\infty$，可取 $O(r^{3/2})$ 个格点。两种加强分别继承相邻工作的折叠壳及加权树图、清除估计的证明状态。[原格全尺度振幅定理 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)
+$m_j^3\asymp S_j^{3/2}(\log\log(e^e+S_j))^\sigma$，在普通多数票阵列 $A'$ 中用相邻的二次幂取整，使网格间距非减且整除下一格间距。两处证明均原样适用：归一误差平方至多 $C_f m_j^3/\chi_{S_j}$ 的同阶整窗上界，计数按二进环几何求和。故在 $B_r$ 内至多 $C r^{3/2}/(\log\log r)^\sigma$ 个永久固定格点已足以在均方中重建原场，并以不交的无权多数票区分切线。若只采用 $\chi_R/R^{3/2}\to\infty$，可取 $O(r^{3/2})$ 个格点。两种加强分别继承相邻工作的折叠壳及加权树图、清除估计的证明状态。[原格全尺度振幅定理 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)

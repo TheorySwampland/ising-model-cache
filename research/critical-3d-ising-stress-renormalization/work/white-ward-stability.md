@@ -9,7 +9,7 @@ $$
 
 ## 局部协方差成为近似恒等核
 
-用[端点原稿 (7)–(11)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md) 的 $C=c\delta_0+\int\mu_m\,dw(m)$，$c+w([0,\infty))=1$，$\mu_m(dx)=e^{-m|x|}dx/(|x|J(m))$ 各有单位盒质量。在 $2Q\setminus Q$ 内选一个 $|x|<2$ 的固定小球，因 $J(m)\le J(0)$ 有 $\mu_m(2Q\setminus Q)\ge c_1 e^{-2m}$。故 $w([0,L/4])\le C\sqrt u$。这些小质量的归一核在每个固定有界差坐标集内的质量一致有界，这是单位盒质量和径向递减性的结果。
+用[端点原稿 (7)–(11)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md) 的 $C=c\delta_0+\int\mu_m\,dw(m)$，$c+w([0,\infty))=1$，$\mu_m(dx)=e^{-m|x|}dx/(|x|J(m))$ 各有单位盒质量。在 $2Q\setminus Q$ 内选一个 $|x|<2$ 的固定小球，因 $J(m)\le J(0)$ 有 $\mu_m(2Q\setminus Q)\ge c_1 e^{-2m}$。故 $w([0,L/4])\le C\sqrt u$。这些小质量的归一核在每个固定有界差坐标集内的质量一致有界，这是单位盒质量和径向递减性的结果。
 
 对 $m>L/4$ 且 $L$ 充分大，$J(m)\asymp m^{-2}$。将径向积分与整空间 Yukawa 质量相比，得
 $$
@@ -21,7 +21,7 @@ $$
 
 ## 四磁缺口只能留在一个小团内
 
-[四源交换界](polynomial-microscopic-shear.md)使 $-U_4=\mathcal W_4[C]-S_4$ 成为正测度，并同时受每一种固定配对测度的两倍支配。这一支配在原格逐组成立，直接取正测度极限即可包括重复磁点；也可在全分离部分用交换，再用 Gibbs 接触分解，其余接触恰由 Wick 配对补齐。在 $B^4$ 中，若某一对距离 $>h$，就用含该对的一个配对支配；把六个这样的区域求并，得到至多 $C_B(\sqrt u+e^{-cL^{1/3}})$。在余区，四点两两相距都不超过 $h$，用 $(12)(34)$ 支配。除了各对的两个内部位移积分，两个配对的中心 $x_1,x_3$ 彼此距离也不超过 $h$，所以总质量至多 $C_B h^3=C_B L^{-2}$。原点原子也满足这个计数。由[修正后的 Lee–Yang 正源估计 (3.2)、(5.2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，在 $B$ 上取支撑稍大的单位正包络，所有固定偶阶的 Wick 缺口在 $B^n$ 的总变差都至多 $C_{B,n} L^{-2}$。与前段的配对估计相加即为 (1)。当 $c=0$ 时二点核完全连续而白噪声为原子，故 (1) 的测试范数在这里不可改写为两种矩测度间的小总变差。
+[四源交换界](polynomial-microscopic-shear.md)使 $-U_4=\mathcal W_4[C]-S_4$ 成为正测度，并同时受每一种固定配对测度的两倍支配。这一支配在原格逐组成立，直接取正测度极限即可包括重复磁点；也可在全分离部分用交换，再用 Gibbs 接触分解，其余接触恰由 Wick 配对补齐。在 $B^4$ 中，若某一对距离 $>h$，就用含该对的一个配对支配；把六个这样的区域求并，得到至多 $C_B(\sqrt u+e^{-cL^{1/3}})$。在余区，四点两两相距都不超过 $h$，用 $(12)(34)$ 支配。除了各对的两个内部位移积分，两个配对的中心 $x_1,x_3$ 彼此距离也不超过 $h$，所以总质量至多 $C_B h^3=C_B L^{-2}$。原点原子也满足这个计数。由[修正后的 Lee–Yang 正源估计 (3.2)、(5.2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，在 $B$ 上取支撑稍大的单位正包络，所有固定偶阶的 Wick 缺口在 $B^n$ 的总变差都至多 $C_{B,n} L^{-2}$。与前段的配对估计相加即为 (1)。当 $c=0$ 时二点核完全连续而白噪声为原子，故 (1) 的测试范数在这里不可改写为两种矩测度间的小总变差。
 
 ## 重叠源上的局部平方
 

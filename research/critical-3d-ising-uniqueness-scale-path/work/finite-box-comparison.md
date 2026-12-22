@@ -10,7 +10,7 @@ $$
  \ \le\ \mathbb E\,\#\{\text{连通指示改变的无序位置对}\}
  \ =\ \frac{r^2}{2}\big[\operatorname{Var}_+(M_w)-\operatorname{Var}_-(M_w)\big].       \tag{1}
 $$
-每个模型允许两个观测落在同一格点，二者在那里总是连通。对有限截断先作计算，再增加截断范围；总强度在每个固定格距有限。若只对一部分位置读出记录，右边使用相应的截断权重。标准 FK 单调耦合及原仓的自旋重着色证明见[有序耦合](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md)。式 (1) 直接比较尚未着色的完整位置划分。
+每个模型允许两个观测落在同一格点，二者在那里总是连通。对有限截断先作计算，再增加截断范围；总强度在每个固定格距有限。若只对一部分位置读出记录，右边使用相应的截断权重。标准 FK 单调耦合及原仓的自旋重着色证明见[有序耦合](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md)。式 (1) 直接比较尚未着色的完整位置划分。
 
 ## 统一去掉远处的体相
 
@@ -29,7 +29,7 @@ $$
  0\le \operatorname{Var}_\infty M_v-\operatorname{Var}^{\rm f}_\Lambda M_v
  \le \operatorname{Var}_\infty\big(\mathbb E[M_v\mid\sigma_{\Lambda^c}]\big).
 $$
-[六个面反射得到的估计 (18)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#critical-state-passage)将右边控制在 $2\sum_\theta\mathbb E_\infty[M_v\,\theta M_v]$。这里使用的是原临界自由态的已证估计。每个像与中央支集相距至少 $cLR$。MMS 及滑动红外界给出
+[六个面反射得到的估计 (18)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#critical-state-passage)将右边控制在 $2\sum_\theta\mathbb E_\infty[M_v\,\theta M_v]$。这里使用的是原临界自由态的已证估计。每个像与中央支集相距至少 $cLR$。MMS 及滑动红外界给出
 $$
  \sup_{|z|_\infty\ge cLR}G(z)
  \le C\frac{\chi_{\lfloor cLR\rfloor}}{(LR)^3}

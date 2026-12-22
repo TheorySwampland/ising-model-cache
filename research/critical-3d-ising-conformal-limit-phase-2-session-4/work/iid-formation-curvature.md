@@ -102,7 +102,7 @@ for FC near zero would be false. No growing-window equivalence follows.
 The magnetic source-record law and the ordinary FK terminal-avoidance
 posterior remain distinct experiments.
 
-[FE]: https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/formation-clock-entropy.md
+[FE]: https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/formation-clock-entropy.md
 
 ## 2. Fixed source and the ordinary iid experiment
 
@@ -650,7 +650,7 @@ tail in FC32 is a limitation of a moment-based argument, not a
 negative solution of the critical Ising problem.
 
 Concurrent session 3's
-[pin-synergy-scale at d544628b](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-synergy-scale.md)
+[pin-synergy-scale at d544628b](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-synergy-scale.md)
 was read in full. Its actual conditional-variance synergy takes both
 signs along the known sparse iid prefix. This concerns second set
 differences of conditional variance and is consistent with the decreasing
@@ -682,9 +682,9 @@ Sources and adopted scopes:
 No other research unit or status file was changed. The full
 non-Gaussian conformal-limit proposition remains open.
 
-[IP]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
-[CT]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
-[PP]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
+[IP]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md
+[CT]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/response-count.md
+[PP]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md
 
 ## 10. Direct early-response transfer — 2026-10-29 (UTC)
 
@@ -731,7 +731,7 @@ weights and finite \(\kappa_*\). It survives the usual free exhaustion.
 There is no total-variation or regression error subtraction in FC36.
 
 Session 3's new
-[pin-driver-onset, PO24--PO29](https://github.com/ACACIA0047/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md)
+[pin-driver-onset, PO24--PO29](https://github.com/TheorySwampland/ising-model-cache/blob/f76b3397dc11a6b3e66f22441d6054db5b4dd5e0/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md)
 was read in full, including its hypotheses and proof. For the original
 variance-one smooth source, put
 \(B_R=-\kappa_4(X_R)\) and \(M_R=\max_i\mu(X_R\sigma_i)\).

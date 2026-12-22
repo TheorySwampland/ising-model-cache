@@ -10,7 +10,7 @@
 \[
  0\le A_h(B)\le [\mu_{hB}Y]^2\le h^2[\mu(YB)]^2.                    \tag{1}
 \]
-此外，记 \(K_Z(B,C)=-\kappa_4(Z,Z,B,C)\)。对正 \(Z\)，核 \(K_Z\) 的格点元素非负且矩阵半正定。对 \(\mu B^2=1\) 与固定 \(h>0\)，已有的逐根外场估计给 \(c_h K_Y(B,B)\le A_h(B)\le C_h K_Y(B,B)\)，求和的根权为 \(Y\) 的系数对。[逐根比较式 (1)](source-geometry.md) · [四阶矩阵与正锥 Minkowski 不等式](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+此外，记 \(K_Z(B,C)=-\kappa_4(Z,Z,B,C)\)。对正 \(Z\)，核 \(K_Z\) 的格点元素非负且矩阵半正定。对 \(\mu B^2=1\) 与固定 \(h>0\)，已有的逐根外场估计给 \(c_h K_Y(B,B)\le A_h(B)\le C_h K_Y(B,B)\)，求和的根权为 \(Y\) 的系数对。[逐根比较式 (1)](source-geometry.md) · [四阶矩阵与正锥 Minkowski 不等式](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 ## 预定平面
 

@@ -11,7 +11,7 @@
      q_Q(A):=Q(K'\cap A\ne\varnothing)
                =\mathbb E_\eta\,\ell(S_\eta(A))\ \ge\ \ell(A).         \tag{1}
 \]
-重构的方法是先固定无源图中碰到 \(A\) 的所有完整分量。对避开 \(A\) 的有源样本，这些分量各自无源且均无奇边跨界；在余图把无源配分和换成两端点加权的有源配分和，恰乘上余图的探针方差。求和得 (1)。[原生空置恒等式与一层偶图补全](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md)
+重构的方法是先固定无源图中碰到 \(A\) 的所有完整分量。对避开 \(A\) 的有源样本，这些分量各自无源且均无奇边跨界；在余图把无源配分和换成两端点加权的有源配分和，恰乘上余图的探针方差。求和得 (1)。[原生空置恒等式与一层偶图补全](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md)
 
 固定洞的方向不能颠倒。在立方格的一个方环 \(x,u,z,v,x\) 上给 \(x\) 再接一条叶边 \(xy\)，探针只在 \(x,y\) 取正，所有键的 \(\tanh J=t>0\)。整个方环只通过 \(x\) 接到探针，给定 \(\sigma_x\) 的方环配分函数由自旋翻转而与其符号无关。故删去 \(A=\{z\}\) 不改变探针方差，\(\ell(A)=0\)。而在不同端点律 \(Q'\) 中，两个端点必为 \(x,y\)，其奇图则以 \(t^4/(1+t^4)\) 的概率带有整个方环并命中 \(z\)。
 
@@ -35,7 +35,7 @@
  \le \frac{\kappa_6(Y)-(45/2)\mathcal A_3}{15p^3}
  \le \frac{16}{12^{3/2}p^3}d^{3/2}.                                  \tag{3}
 \]
-三粒子独立同律。具体地，\(\kappa_6(Y)=15\,\mathbb E_{Q^{\rm aug}}\ell(C)^2+(45/2)\mathcal A_3\)，而 \(\mu e^{zY}=\prod_j(1+b_jz^2)\) 给 \(d=12\sum b_j^2,\ \kappa_6(Y)=240\sum b_j^3\)。[六阶正分解 GG22、Lee–Yang 系数 GG23–GG24](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)
+三粒子独立同律。具体地，\(\kappa_6(Y)=15\,\mathbb E_{Q^{\rm aug}}\ell(C)^2+(45/2)\mathcal A_3\)，而 \(\mu e^{zY}=\prod_j(1+b_jz^2)\) 给 \(d=12\sum b_j^2,\ \kappa_6(Y)=240\sum b_j^3\)。[六阶正分解 GG22、Lee–Yang 系数 GG23–GG24](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)
 
 进一步置 \(b_*=\max_j b_j\le\sqrt{d/12}\)，\(k\ge1\)。将已有的完整删域矩 CD14 用在 (2)，得到独立原生星形相遇的所有阶上界
 \[
@@ -43,7 +43,7 @@
           \le \frac{(2k+1)k!}{6p^2}\,d\left(\frac{b_*}{p}\right)^{k-1}.
                                                                          \tag{4}
 \]
-CD14 是在虚轴的原态响应式中保留删域方差损失的 \(k\) 次乘积，然后用 Lee–Yang 幂和得到的。有关零场交错累积量的删域单调性可取仓库单独的有限图证明，仅用 (3) 则完全无需全阶单调性。[实际删域损失的相对矩 CD14](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/current-deletion-flow.md) · [有限图标记块归纳 AM12–AM15](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md)
+CD14 是在虚轴的原态响应式中保留删域方差损失的 \(k\) 次乘积，然后用 Lee–Yang 幂和得到的。有关零场交错累积量的删域单调性可取仓库单独的有限图证明，仅用 (3) 则完全无需全阶单调性。[实际删域损失的相对矩 CD14](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/current-deletion-flow.md) · [有限图标记块归纳 AM12–AM15](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md)
 
 在已知 \(\theta\asymp d,\ p\to1\) 的原三维探针尺度上，令 \(Q^\star(dK)=q(K)Q'(dK)/\theta\)，即给定两粒相遇时任一端的边际。对固定 \(0<s<1\)，(4) 给
 \[
@@ -98,7 +98,7 @@ CD14 是在虚轴的原态响应式中保留删域方差损失的 \(k\) 次乘�
 
 ## 具有不同端点的锋利校准
 
-取一条长 \(L=n^2\) 个顶点的链作为基本块，\(\tanh J=1-L^{-3}\)，令 \(V_L\) 为其全链自旋和方差。在 \(1+n^4\) 份互不作用的同样链上，给一条链方差份额 \(w_0=1/n\)，其余 \(n^4\) 条均分 \(1-w_0\)。第 \(i\) 条链上每个顶点取同一探针系数 \(\sqrt{w_i/V_L}\)，总方差为一。已知单链 \(V_L\sim L^2\)、归一化四阶缺口趋向 2，原生奇边分量是两端点之间的区间。给定不同端点，其权重 \(t^{|x-y|}\) 一致趋一，故重标后成为两个独立均匀点给出的无序区间。两区间相遇概率趋向 \(2/3\)；对 \(x\le y\) 的区间，命中概率趋向 \(1-x^2-(1-y)^2\)，其平方在三角形上按密度 2 积分为 \(22/45\)。这些单链事实和使用不均匀方差份额的先例见[原生查询命中概率的异质性](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md)。
+取一条长 \(L=n^2\) 个顶点的链作为基本块，\(\tanh J=1-L^{-3}\)，令 \(V_L\) 为其全链自旋和方差。在 \(1+n^4\) 份互不作用的同样链上，给一条链方差份额 \(w_0=1/n\)，其余 \(n^4\) 条均分 \(1-w_0\)。第 \(i\) 条链上每个顶点取同一探针系数 \(\sqrt{w_i/V_L}\)，总方差为一。已知单链 \(V_L\sim L^2\)、归一化四阶缺口趋向 2，原生奇边分量是两端点之间的区间。给定不同端点，其权重 \(t^{|x-y|}\) 一致趋一，故重标后成为两个独立均匀点给出的无序区间。两区间相遇概率趋向 \(2/3\)；对 \(x\le y\) 的区间，命中概率趋向 \(1-x^2-(1-y)^2\)，其平方在三角形上按密度 2 积分为 \(22/45\)。这些单链事实和使用不均匀方差份额的先例见[原生查询命中概率的异质性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md)。
 
 各块相同，条件于根不同后其选择概率仍为 \(w_i\)。于是 \(p=1-L/V_L\to1\)、\(\max a_x^2/d\to0\)，并有
 \[

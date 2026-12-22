@@ -12,7 +12,7 @@ For every real Schwartz \(f\),
  \boxed{\qquad b_R^2\,\mathbb E\sum_C |A_C(f)-S_C(f)|^2
            \ \le\ C_f\,\frac{m^3}{\chi_n} .\qquad} \tag{1}
 \]
-Thus \(m^3=o(\chi_n)\) suffices. For example \(m=\max(1,\lfloor R^{4/9-\eta}\rfloor)\), \(0<\eta<4/9\), works from the bound \(\chi_n\ge c n^{4/3}\) in [BC1–6](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md). For a compact positive interval of scale ratios the same polynomial \(m(R)\) works simultaneously at all the individual radii \(\lambda R\), with uniform error bounds. Signs convert (1) to a same-scale \(L^2\) field estimate. It controls every fixed joint characteristic function, conditional covariance entries in \(L^1\), and the relative smooth-window standardization via Cauchy–Schwarz.
+Thus \(m^3=o(\chi_n)\) suffices. For example \(m=\max(1,\lfloor R^{4/9-\eta}\rfloor)\), \(0<\eta<4/9\), works from the bound \(\chi_n\ge c n^{4/3}\) in [BC1–6](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md). For a compact positive interval of scale ratios the same polynomial \(m(R)\) works simultaneously at all the individual radii \(\lambda R\), with uniform error bounds. Signs convert (1) to a same-scale \(L^2\) field estimate. It controls every fixed joint characteristic function, conditional covariance entries in \(L^1\), and the relative smooth-window standardization via Cauchy–Schwarz.
 
 ## Fourier comparison on the original lattice
 

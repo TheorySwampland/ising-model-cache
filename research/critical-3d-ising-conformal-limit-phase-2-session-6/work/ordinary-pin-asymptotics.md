@@ -830,7 +830,7 @@ a positive Binder amplitude, pure power scaling,
 or the required non-Gaussian conformal limit.
 
 Publication refresh: session 4's
-[initial-response-clocks.md](https://github.com/ACACIA0047/ising-model-cache/blob/0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/initial-response-clocks.md),
+[initial-response-clocks.md](https://github.com/TheorySwampland/ising-model-cache/blob/0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/initial-response-clocks.md),
 blob bc66502308ed2e17df9e221a6c7f584b46122054, was consulted
 through its opening statements and finite conventions.
 It independently gives the scalar nonlinear onset and a
@@ -841,10 +841,10 @@ a corresponding extension of that complete marked law.
 
 [UP]: relative-pin-profile.md
 [RC]: response-clock-stability.md
-[PM]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
-[RP]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-pin-transport.md
-[FP]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
-[TG]: https://github.com/ACACIA0047/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/three-source-response-geometry.md
+[PM]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
+[RP]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-pin-transport.md
+[FP]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
+[TG]: https://github.com/TheorySwampland/ising-model-cache/blob/1561a78047895d1c7b1fb505cf9f956014ef1dc8/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/three-source-response-geometry.md
 
 ## Twelfth-batch continuation: algebraic growing windows
 

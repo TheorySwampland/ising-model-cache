@@ -31,7 +31,7 @@
 \tag{3}
 \]
 
-$C,C^3$ 都是逐点非负的空间积分核以及非负自伴算子。求 (3) 时，先指定两层的 $q$ 符号，再沿实参数 $0\le\eta\le\eta_0$ 加上 $\eta(\pm q(X)\pm q(Y)+H(X)+H(Y))$。物理层间源为 $sI$，每层额外能量核的逐点绝对值由 $\eta(C+C^3)$ 控制。在有限格点实现中，所有读数的磨光权重均非负。采用全图、零外场、任意实边耦合的[有符号能量乘积比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)。其精确结论是当 $J_e\ge|\kappa_e|$ 时，$|\operatorname{Cov}_{\kappa}(\sigma_a\sigma_b,\sigma_c\sigma_d)|$ 至多为 $G_J(a,c)G_J(b,d)+G_J(a,d)G_J(b,c)$。端点允许重合。证明把有同一耦合的两个副本等价改写为四态钟模型，以和、差两个实特征函数的期望表示能量协方差和交叉积之和，再用奇偶类的平方和逐个比较归一化的实特征函数。
+$C,C^3$ 都是逐点非负的空间积分核以及非负自伴算子。求 (3) 时，先指定两层的 $q$ 符号，再沿实参数 $0\le\eta\le\eta_0$ 加上 $\eta(\pm q(X)\pm q(Y)+H(X)+H(Y))$。物理层间源为 $sI$，每层额外能量核的逐点绝对值由 $\eta(C+C^3)$ 控制。在有限格点实现中，所有读数的磨光权重均非负。采用全图、零外场、任意实边耦合的[有符号能量乘积比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)。其精确结论是当 $J_e\ge|\kappa_e|$ 时，$|\operatorname{Cov}_{\kappa}(\sigma_a\sigma_b,\sigma_c\sigma_d)|$ 至多为 $G_J(a,c)G_J(b,d)+G_J(a,d)G_J(b,c)$。端点允许重合。证明把有同一耦合的两个副本等价改写为四态钟模型，以和、差两个实特征函数的期望表示能量协方差和交叉积之和，再用奇偶类的平方和逐个比较归一化的实特征函数。
 
 记 $C_0=\operatorname{diag}(C,C)$，$D_0=\operatorname{diag}(C+C^3,C+C^3)$。正参考的二点函数逐项受
 \[

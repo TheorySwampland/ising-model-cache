@@ -10,7 +10,7 @@
 
 ## 从一根自由磁腿到原格探针
 
-先在非 Gaussian 的实际切线上做。由[稀疏谱刚性](sparse-spectrum-rigidity.md)和[单根识别定理](magnetic-observability.md)，对任一开小球 $U\Subset D$，若紧支分布 $b$ 在 $U$ 上满足 $b=K*b=0$，则 $b=0$。这里 $K$ 是含可能白接触的真磁协方差。此处不挑选时间片迹。Gaussian 实际切线已有原格分辨质量的全阶 Ward，包括白接触及所有普通窗，最后直接采用该构造。[Gaussian 原格构造](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)
+先在非 Gaussian 的实际切线上做。由[稀疏谱刚性](sparse-spectrum-rigidity.md)和[单根识别定理](magnetic-observability.md)，对任一开小球 $U\Subset D$，若紧支分布 $b$ 在 $U$ 上满足 $b=K*b=0$，则 $b=0$。这里 $K$ 是含可能白接触的真磁协方差。此处不挑选时间片迹。Gaussian 实际切线已有原格分辨质量的全阶 Ward，包括白接触及所有普通窗，最后直接采用该构造。[Gaussian 原格构造](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)
 
 对偶磁阶 $n\ge2$，在 $U$ 取 $n-1$ 个不同点 $u_i$，在最近格站放归一的条件创新 $b(a)^{-1}U_{p_i}$，互不相邻。另乘一只奇的普通原磁探针 $X_a(g)$，其光滑支撑在 $U$ 内并避开这些站，或再乘一只不同站的条件创新。实际奇探针和 $n-1$ 个奇创新的乘积为居中磁偶。以 $J$ 为外磁源，固定阶段取泰勒系数。逐站给余自旋条件后，前一探针的带源期望除以原生成函数趋于
 \[

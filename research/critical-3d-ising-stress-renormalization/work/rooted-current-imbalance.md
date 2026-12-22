@@ -51,4 +51,4 @@ $$
 $$
       D_{n+2}(Y,z,z+se;1)/K(s)\longrightarrow D_n(Y;1).
 $$
-凡两只旁观根同在的磁矩都用 (3)，只有一只旁观根的项则有界。归纳知非高斯时每个 $D_n$ 均不恒零。分离实解析性、构形空间连通及 $D_n\le0$ 进而保证，对**任意预先指定**、非负非零且支撑两两有正距的 $n$ 只光滑磁窗，$D_n$ 的积分严格负。固定这样一组窗，(2) 在所有充分小而固定的宏观 $r$ 上便有同一负号。对四个指定的分离点，另有[原四源的逐点严格性](https://github.com/ACACIA0047/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/pointwise-magnetic-transfer.md)。任一上述固定 $n$ 窗实验的迭代极限若为零，则该磁子列高斯，已有[原格质量分辨应力](spectral-contact.md)给出同一子列的全阶一次 Ward。一般非高斯分支中，(2) 测的是围绕外根的带符号输运，还须把它接入源无关局部对称应力的远场通量。
+凡两只旁观根同在的磁矩都用 (3)，只有一只旁观根的项则有界。归纳知非高斯时每个 $D_n$ 均不恒零。分离实解析性、构形空间连通及 $D_n\le0$ 进而保证，对**任意预先指定**、非负非零且支撑两两有正距的 $n$ 只光滑磁窗，$D_n$ 的积分严格负。固定这样一组窗，(2) 在所有充分小而固定的宏观 $r$ 上便有同一负号。对四个指定的分离点，另有[原四源的逐点严格性](https://github.com/TheorySwampland/research-atlas-cache/blob/22d6c41a909d9524f55c0ec7b61c9564d4e5f09f/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/pointwise-magnetic-transfer.md)。任一上述固定 $n$ 窗实验的迭代极限若为零，则该磁子列高斯，已有[原格质量分辨应力](spectral-contact.md)给出同一子列的全阶一次 Ward。一般非高斯分支中，(2) 测的是围绕外根的带符号输运，还须把它接入源无关局部对称应力的远场通量。

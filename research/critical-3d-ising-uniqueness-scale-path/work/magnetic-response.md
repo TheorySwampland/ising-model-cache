@@ -8,7 +8,7 @@
 $$
    0\le m_S(h)\le C S^3 m(C_0 h), \qquad C_0=\max(1,\|\psi\|_\infty).
 $$
-近似时先取包含源的自由盒，再按无限体积极限比较均匀正场。原仓[磁饱和估计式 (2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md)从 Lee–Yang 乘积和 Cauchy–Schwarz 已证 $m_S(h)\ge hV_S/(1+B_S V_S h^2/6)$，并用确定的自旋支撑界得到 $B_S\gtrsim\chi_S/S^3$。用上面的实际磁化代替支撑界，有
+近似时先取包含源的自由盒，再按无限体积极限比较均匀正场。原仓[磁饱和估计式 (2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md)从 Lee–Yang 乘积和 Cauchy–Schwarz 已证 $m_S(h)\ge hV_S/(1+B_S V_S h^2/6)$，并用确定的自旋支撑界得到 $B_S\gtrsim\chi_S/S^3$。用上面的实际磁化代替支撑界，有
 $$
  B_S\ge {6 b_S^2\over h^2}
      \left[ {c h\chi_S\over m(C_0h)}-1\right]_+. \tag{1}

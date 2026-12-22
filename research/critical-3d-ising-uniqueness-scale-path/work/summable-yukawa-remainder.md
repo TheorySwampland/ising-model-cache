@@ -14,7 +14,7 @@ $uS(u)$ 非减且在零处的极限为 $\rho(\{0\})$。因此原轴谱没有零�
 $$
                          \int_{[0,1]}\log(1+1/y)\,\rho(dy)<\infty,    \tag{2}
 $$
-则原格二点减去连续 Yukawa 混合的格胞平均是 $\ell^1(\mathbb Z^3)$ 中的一个**总和严格为零**的核。采用相邻单元尚待独立复核的[伸缩对数红外上盖 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md)时，(2) 对指定原模型成立，余项绝对值还可乘以 $\exp[c(\log(2+|z|))^\zeta]$ 求和，每个 $0<\zeta<1/3$ 可取某个 $c>0$。仅 (1) 不需要这个额外输入。
+则原格二点减去连续 Yukawa 混合的格胞平均是 $\ell^1(\mathbb Z^3)$ 中的一个**总和严格为零**的核。采用相邻单元尚待独立复核的[伸缩对数红外上盖 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md)时，(2) 对指定原模型成立，余项绝对值还可乘以 $\exp[c(\log(2+|z|))^\zeta]$ 求和，每个 $0<\zeta<1/3$ 可取某个 $c>0$。仅 (1) 不需要这个额外输入。
 
 ## 在复动量条带中保留真正的轴谱
 

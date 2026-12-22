@@ -13,7 +13,7 @@
  \chi_R\le C R^2\exp[-c_\alpha(1+K)^{-2}
                           (\log R)^{1-2\alpha}] .                      \tag{2}
 \]
-这在 $\alpha=0$ 给出上增长指数与二之间的正间隔。已有[原二点的无条件对数上界](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)适用于更一般的情形；(2) 的增量是给定亚临界偏离单极点的速度后，对原临界二点质量的定量约束。
+这在 $\alpha=0$ 给出上增长指数与二之间的正间隔。已有[原二点的无条件对数上界](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)适用于更一般的情形；(2) 的增量是给定亚临界偏离单极点的速度后，对原临界二点质量的定量约束。
 
 ## 有限前缀
 
@@ -48,7 +48,7 @@
 \]
 常数对切线和区间长度一致；以 $T^m\mu$ 为起点即可平移区间。
 
-先取 dyadic 切线 $\nu$。若它高斯，各项均为零。若非高斯，由[单窗四阶检测](stationary-fourth.md)有 $D(\nu)>0$。沿定义这条切线的子列 $R_{n_l}$，由[原格光滑窗上界 (1)](https://github.com/ACACIA0047/research-atlas-cache/blob/dcf2aad2092154c1f12017b6d33cacfbf773da66/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/window-bubble-bound.md) 的 $D_n\le C(H_n^2/R_n^3)/(1+\log B_{R_n})$ 及 $B_{R_n}\to\infty$，必有 $H_{n_l}/R_{n_l}^{3/2}\to\infty$。每个固定移位同样成立，因相邻固定尺度的磁化率上下可比。故该序列上 (3) 的 $P_{n_l+j}\asymp v_{n_l+j}$ 对每个固定 $j$ 最终成立，比较常数绝对一致，起始位置可以依 $k$。对长度 $k$ 的整段用 (3)，右边换成 $C[1+\log(P_{n_l}/P_{n_l+k})]$，只在两个端点支付比较常数。由
+先取 dyadic 切线 $\nu$。若它高斯，各项均为零。若非高斯，由[单窗四阶检测](stationary-fourth.md)有 $D(\nu)>0$。沿定义这条切线的子列 $R_{n_l}$，由[原格光滑窗上界 (1)](https://github.com/TheorySwampland/research-atlas-cache/blob/dcf2aad2092154c1f12017b6d33cacfbf773da66/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/window-bubble-bound.md) 的 $D_n\le C(H_n^2/R_n^3)/(1+\log B_{R_n})$ 及 $B_{R_n}\to\infty$，必有 $H_{n_l}/R_{n_l}^{3/2}\to\infty$。每个固定移位同样成立，因相邻固定尺度的磁化率上下可比。故该序列上 (3) 的 $P_{n_l+j}\asymp v_{n_l+j}$ 对每个固定 $j$ 最终成立，比较常数绝对一致，起始位置可以依 $k$。对长度 $k$ 的整段用 (3)，右边换成 $C[1+\log(P_{n_l}/P_{n_l+k})]$，只在两个端点支付比较常数。由
 \[
  \frac{P_n}{P_{n+k}}=
  \frac{2^{5k}}{V_{\mu_{1/R_n}}(2^k)}
@@ -69,7 +69,7 @@ $D(T^j\mathcal R_s\nu)\le 2^{10}D(T^{j+1}\nu)$。又 $1\le V_\xi(s)\le32$ 对所
 \]
 上确界取实光滑测试。可在可分连续函数测试类和相位的可数稠密子集中取上确界，得到相同值。对二次幂 dilation 下不变的一条场律，可直接取其点质量。若该场连续尺度协变、磁维数为 $\Delta_\sigma$，则 (5) 右边是 $C_{A,B}(2\Delta_\sigma-1)$。对原格距经验极限，可先取任意有限组固定测试与相位，由共同矩界传递；不需预设某个高斯分支发生。
 
-证明先将 (4) 对不变概率积分，由方差乘法公式，除以 $k$ 后取极限得 $\int D\,d\Pi\le C(2-\bar d)$。对每条切线，特征值距其同协方差高斯值的整段误差由[单窗上界 (4)](stationary-fourth.md)控制为 $C_{A,B}D(T^h\mu)$，其中 $h$ 固定。对于真正 Coulomb 协方差的偏差，用平滑窗复述[正谱的定量端点界 (10)–(16)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)。具体地，取 $H(z)=\int\psi(x)\psi(x+z)dx$，$K(m)=\int H(z)e^{-m|z|}/|z|\,dz$。每种单质量的归一核为 $e^{-m|z|}/(|z|K(m))$，加上归一接触核 $\delta_0/H(0)$，得到协方差的概率混合。在 $b_\mu=1-V_\mu(2)/32$ 中，接触核的成本为 $3/4$，单质量的成本为 $1-K(2m)/K(m)\ge c\min(m,1)$。后者由 $K'(0)<0$、严格递减以及 $K(m)\sim4\pi H(0)/m^2$ 得出。单质量核与 $m=0$ 核在固定有界集上的总变差至多 $C\min(m,1)$，小 $m$ 用局部一阶展开，大 $m$ 用有限的单质量核总质量，归一接触核的费用也足够。因此固定紧窗内有界 $f$ 的两方差差至多 $C_{A,B} b_\mu$。对 $\mathcal R_s\mu$ 的方差同时比较分子 $f_s$ 与分母 $\psi_s$，利用 $s\in[1,2]$ 和分母统一正下界，同一成本即可。最后 $b_\mu\le(\log2)(2-\log_2[V_\mu(2)/8])$，高斯特征值关于非负方差是 $1/2$-Lipschitz。合并得 (5)。
+证明先将 (4) 对不变概率积分，由方差乘法公式，除以 $k$ 后取极限得 $\int D\,d\Pi\le C(2-\bar d)$。对每条切线，特征值距其同协方差高斯值的整段误差由[单窗上界 (4)](stationary-fourth.md)控制为 $C_{A,B}D(T^h\mu)$，其中 $h$ 固定。对于真正 Coulomb 协方差的偏差，用平滑窗复述[正谱的定量端点界 (10)–(16)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)。具体地，取 $H(z)=\int\psi(x)\psi(x+z)dx$，$K(m)=\int H(z)e^{-m|z|}/|z|\,dz$。每种单质量的归一核为 $e^{-m|z|}/(|z|K(m))$，加上归一接触核 $\delta_0/H(0)$，得到协方差的概率混合。在 $b_\mu=1-V_\mu(2)/32$ 中，接触核的成本为 $3/4$，单质量的成本为 $1-K(2m)/K(m)\ge c\min(m,1)$。后者由 $K'(0)<0$、严格递减以及 $K(m)\sim4\pi H(0)/m^2$ 得出。单质量核与 $m=0$ 核在固定有界集上的总变差至多 $C\min(m,1)$，小 $m$ 用局部一阶展开，大 $m$ 用有限的单质量核总质量，归一接触核的费用也足够。因此固定紧窗内有界 $f$ 的两方差差至多 $C_{A,B} b_\mu$。对 $\mathcal R_s\mu$ 的方差同时比较分子 $f_s$ 与分母 $\psi_s$，利用 $s\in[1,2]$ 和分母统一正下界，同一成本即可。最后 $b_\mu\le(\log2)(2-\log_2[V_\mu(2)/8])$，高斯特征值关于非负方差是 $1/2$-Lipschitz。合并得 (5)。
 
 把 (5) 被积函数中的上确界记为 $e_{A,B}(\mu)$。上述逐条切线的估计给出 $e_{A,B}(\mu)\le C_{A,B}[D(T^h\mu)+b_\mu]$。由 $1-u\le-\log u$ 及方差乘法公式，
 \[
@@ -82,7 +82,7 @@ $D(T^j\mathcal R_s\nu)\le 2^{10}D(T^{j+1}\nu)$。又 $1\le V_\xi(s)\le32$ 对所
 \]
 特别地，只要实际切线在质量零处有正谱权重，右边在全部 $k$ 上有界。沿其每个充分大的尺度段，整场特征函数趋于同一个归一 Coulomb 高斯场，且各段的统一误差可求和。这一结论无须不变概率或复现性。
 
-上增长指数达到二时的密度一 Coulomb 选择、长双侧窗口及尖锐时间磁观测，已有[专门的尺度选择证明](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)。式 (4)–(6) 控制任意实际切线、任意不变扇区偏离该端点的费用。它们尚未限制不同内部扇区必须具有相同的协方差或四阶数。
+上增长指数达到二时的密度一 Coulomb 选择、长双侧窗口及尖锐时间磁观测，已有[专门的尺度选择证明](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)。式 (4)–(6) 控制任意实际切线、任意不变扇区偏离该端点的费用。它们尚未限制不同内部扇区必须具有相同的协方差或四阶数。
 
 ## 原格距与固定 Coulomb 场的有限前缀比较
 
@@ -97,7 +97,7 @@ $D(T^j\mathcal R_s\nu)\le 2^{10}D(T^{j+1}\nu)$。又 $1\le V_\xi(s)\le32$ 对所
 \]
 固定阶的混合矩与 Coulomb Wick 矩的绝对差也满足 (7)，常数另依阶数，所有探针均可独立取自 $\mathcal F$。因而容差 $\eta$ 下原前缀中的不合格尺度段至多 $C_{A,L}\eta^{-1}[1+\log(C_0 4^N/H_N)]$ 个。这一估计包含任意选定的有限测试族，并在原格距上直接比较完整协方差。
 
-证明使用[原三动量比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)及[经典规范方差 (3) 的推导](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)。令 $H_f(z)=\int f(x)f(x+z)dx$，$K_f(m)=\int H_f(z)e^{-m|z|}/|z|\,dz$，$P_j(f)=R_j^{-5}\operatorname{Var}\sum_x f(x/R_j)\sigma_x$。真实格点 Stieltjes 谱 $\nu_0$ 与经典连续 Yukawa 比较给
+证明使用[原三动量比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)及[经典规范方差 (3) 的推导](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)。令 $H_f(z)=\int f(x)f(x+z)dx$，$K_f(m)=\int H_f(z)e^{-m|z|}/|z|\,dz$，$P_j(f)=R_j^{-5}\operatorname{Var}\sum_x f(x/R_j)\sigma_x$。真实格点 Stieltjes 谱 $\nu_0$ 与经典连续 Yukawa 比较给
 \[
  \left|P_j(f)-\frac1{4\pi}\int K_f(R_j\sqrt t)\nu_0(dt)\right|
  \le C_{A,L}/R_j .                                                      \tag{8}
@@ -122,7 +122,7 @@ $D(T^j\mathcal R_s\nu)\le 2^{10}D(T^{j+1}\nu)$。又 $1\le V_\xi(s)\le32$ 对所
 
 具体地，取 $u_j=\int(1+4^jt)^{-1}\nu_0(dt)$。正的单质量积分给 $c/(1+m^2)\le K_\psi(m)\le C/(1+m^2)$，故 $u_j\asymp a_j\asymp H_j/4^j\gtrsim 2^{-2j/3}$。这里用的是原格点下界，并已由 (8) 独立建立。经典规范的实际窗方差与 $u_j$ 因而上下可比。$u_j/4\le u_{j+1}\le u_j$。
 
-重新使用[磁振幅论证的式 (5) 及其后一节](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)，将磁场除以 $\sqrt{u_j}$。其反射范数平方估计变为
+重新使用[磁振幅论证的式 (5) 及其后一节](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)，将磁场除以 $\sqrt{u_j}$。其反射范数平方估计变为
 \[
  \big\|[X_j^{\rm cl}(\Delta f)/\sqrt{u_j}]\big\|^2
  \le C_f\left[\frac{u_j-u_{j+1}}{u_j}+\frac{2^{-j}}{u_j}\right],
@@ -154,4 +154,4 @@ $D(T^j\mathcal R_s\nu)\le 2^{10}D(T^{j+1}\nu)$。又 $1\le V_\xi(s)\le32$ 对所
   \le 1+\sum_{j=m}^n E_j
   \le C\big[1+|\log(P_m/P_{n+1})|\big].                                \tag{11}
 \]
-下界同样可用这两个读数。特别地，由[已有原磁化率的无条件对数改进 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)，$P_{N+1}\le C(1+N)^{-\epsilon}$，故对所有充分大的 $N$，$\sum_{j=j_0}^N E_j\ge c\log N-C$，其中仍只需上述两枚正源。即使某条实际切线按 (6) 可求和地趋向 Coulomb 场，原格距全前缀的误差至少按此速度积累；这里的下界由二点磁振幅的变化提供。
+下界同样可用这两个读数。特别地，由[已有原磁化率的无条件对数改进 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/running-magnetic-amplitude.md)，$P_{N+1}\le C(1+N)^{-\epsilon}$，故对所有充分大的 $N$，$\sum_{j=j_0}^N E_j\ge c\log N-C$，其中仍只需上述两枚正源。即使某条实际切线按 (6) 可求和地趋向 Coulomb 场，原格距全前缀的误差至少按此速度积累；这里的下界由二点磁振幅的变化提供。

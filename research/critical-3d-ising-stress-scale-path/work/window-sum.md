@@ -39,7 +39,7 @@ $B_i(r)=\sum_v s_L^i(v)[p_{l,t}(r-v)-p_{l,t}(r)]$。
 
 写 $m_0(y,v)=\operatorname{Cov}(\sigma_y\sigma_{y+v},\mathcal F)$，$U_R=\chi_R/A_R$。原两跨界给 $\sup_{y,v}|m_0(y,v)|\le C U_R^2$。先让乘积的两条祖先独立，(1) 的混合值即由 $B_i^{(t)}(r)B_j^{(t)}(s)m_0(x-r,r-s)$ 对 $x,r,s$ 求和给出，收缩 $H$ 后的显式迹项为零。记 $b=b_t$，(3) 给核积的绝对质量 $C/b^2$、两偏移的一阶绝对矩 $C/b$。锚定在 $y=x-r$，将 $H((y+r)/R)$ 换为 $H(y/R)$。用格点测试的 $\ell^1$ 平移差 $CR^3\min(1,|r|/R)$，求和的代价至多 $C\chi_R/(Rb)$。
 
-此时锚位于固定宏观紧集，使用[原态立方反射估计](https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)。对于任意固定磁阶，在 $m_0(y,v)$ 中减去 $v$ 的立方轨道平均后，剩余至多 $C U_R^2 |v|/R$。位移超过固定倍数的 $R$ 时直接用两跨界即可。轨道平均与立方协变向量核积求和产生的矩阵是单位阵的标量倍数，在每个 $y$ 上均被无迹 $H$ 消去。剩余项再次由核的一阶绝对矩给 $C\chi_R/(Rb)$。这里先按格锚支付平移，热尾没有乘上额外的体积损失。
+此时锚位于固定宏观紧集，使用[原态立方反射估计](https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md)。对于任意固定磁阶，在 $m_0(y,v)$ 中减去 $v$ 的立方轨道平均后，剩余至多 $C U_R^2 |v|/R$。位移超过固定倍数的 $R$ 时直接用两跨界即可。轨道平均与立方协变向量核积求和产生的矩阵是单位阵的标量倍数，在每个 $y$ 上均被无迹 $H$ 消去。剩余项再次由核的一阶绝对矩给 $C\chi_R/(Rb)$。这里先按格锚支付平移，热尾没有乘上额外的体积损失。
 
 ## 相遇对角的真实贡献
 

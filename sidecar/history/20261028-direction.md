@@ -2,7 +2,7 @@
 
 2026-12-07 归档。下文保留 2026-10-28 的方向编排及其分析基线；文中“当前”指该基线。当前方法与路线见 [sidecar 入口](../README.md)。
 
-日期：2026-10-28（America/Los_Angeles）。本总览组织 `research/` 下十个并行研究单元的主攻方向，供后续 session 选择目标、接续成果和识别分工。本次方向编排的分析基线为任务开始时远端 `main` 的固定提交 `ACACIA0047/ising-model-cache@3c59dbc06cc14e7fffb018f342856b5fd86c85f2`。
+日期：2026-10-28（America/Los_Angeles）。本总览组织 `research/` 下十个并行研究单元的主攻方向，供后续 session 选择目标、接续成果和识别分工。本次方向编排的分析基线为任务开始时远端 `main` 的固定提交 `TheorySwampland/ising-model-cache@3c59dbc06cc14e7fffb018f342856b5fd86c85f2`。
 
 方向 1、2 根据两个老单元已积累的研究稿写定；方向 3–10 沿用既定文档及各自的历史分析基线。本次只整理研究任务与接口，没有开展新的数学推导，也没有更新已有结果的证明地位。实际接续时须同时阅读所在单元的最新状态，不能把历史路线文档中的旧缺口当作仍然未付的工作。
 
@@ -72,6 +72,6 @@ $$
 
 各方向的首轮成果应能明确接入相邻方向：正的实际响应差、原电流或压力下界、异常区非线性积分界、完整作用量稳定性、可求和归一化漂移、软硬桥梁误差、跨律收缩、局部 Ward 关系或有效有限尺度证书。它们是同一完整原题的协作接口，不能相互替代尚未证明的环节。
 
-[problem]: https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md
-[status1]: https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md
-[status2]: https://github.com/ACACIA0047/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md
+[problem]: https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/input/problem.md
+[status1]: https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md
+[status2]: https://github.com/TheorySwampland/ising-model-cache/blob/3c59dbc06cc14e7fffb018f342856b5fd86c85f2/research/critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md

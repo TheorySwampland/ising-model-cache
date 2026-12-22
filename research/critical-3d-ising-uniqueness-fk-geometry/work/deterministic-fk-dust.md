@@ -55,7 +55,7 @@ $$
 
 ## 任一联合切线的簇尘是确定高斯场
 
-取同一子列，对严格正的 Schwartz 包络 $h$ 同时提取全窗条件协方差的加权双点测度 $\mathsf Q$、按 $u_C$ 排序的加权簇测度 $\nu_i$，及各紧支探针。总质量 $\mathsf Q(1)$ 全阶有界，均值测度的紧性来自原二点矩收敛；有限簇保留的紧性及严格正包络的构造可参见[大小簇与接触质量](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md)。记
+取同一子列，对严格正的 Schwartz 包络 $h$ 同时提取全窗条件协方差的加权双点测度 $\mathsf Q$、按 $u_C$ 排序的加权簇测度 $\nu_i$，及各紧支探针。总质量 $\mathsf Q(1)$ 全阶有界，均值测度的紧性来自原二点矩收敛；有限簇保留的紧性及严格正包络的构造可参见[大小簇与接触质量](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md)。记
 $$
  \mathsf D=\mathsf Q-\sum_i\nu_i^{\otimes2}\ge0 .
 $$

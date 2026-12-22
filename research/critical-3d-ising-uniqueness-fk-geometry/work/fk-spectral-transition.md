@@ -17,13 +17,13 @@
 \]
 特别地 $Q(r)=[M_0(2r)+M_0(3r)]/M_0(r)+o(1)$，保留全部相对振幅。第一式将期望 FK 簇质量与轴谱联系；第二式对谱的一次快速下降与此前累积的谱质量施加联合约束。
 
-证明采用[原三动量径向估计 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)。对固定 $f\in C_c^\infty$，Poisson 求和和变量 $q=rk$ 给
+证明采用[原三动量径向估计 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md)。对固定 $f\in C_c^\infty$，Poisson 求和和变量 $q=rk$ 给
 \[
  r^{-2}\sum_xG(x)f(x/r)
  =r^{-2}\int_{\mathbb R^3}\! f(x/r)\frac{L(|x|)}{4\pi |x|}dx
        +O_f(r^{-1}).
 \]
-低动量处按 $C/(r|q|)$ 乘 $|\widehat f(q)|$ 积分，高动量与混叠由快降、原红外上界和有限总谱质量吸收。此处是单个位移测试，亦适用于支撑与原点分离的正源。[点态 Yukawa 稿的正平均计算](https://github.com/ACACIA0047/ising-model-cache/blob/01d47d72e683204faebe76f87dd9c3f7048d94b8/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-yukawa.md#positive-smoothing-and-its-absolute-error)
+低动量处按 $C/(r|q|)$ 乘 $|\widehat f(q)|$ 积分，高动量与混叠由快降、原红外上界和有限总谱质量吸收。此处是单个位移测试，亦适用于支撑与原点分离的正源。[点态 Yukawa 稿的正平均计算](https://github.com/TheorySwampland/ising-model-cache/blob/01d47d72e683204faebe76f87dd9c3f7048d94b8/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-yukawa.md#positive-smoothing-and-its-absolute-error)
 
 由于 $M_0(r)/r^2\asymp u(r^2)\asymp\chi_r/r^2\gtrsim r^{-2/3}$，上述格误差相对趋零。第一项比较由每一质量的核 $[1-(1+x)e^{-x}]/x^2\asymp(1+x^2)^{-1}$、$x=r\sqrt t$ 直接得出。其余比较见[格点磁振幅 (8)–(9)](spectral-thermal-budget.md)。在单位球的半径 $1\pm\epsilon$ 间取上下光滑截断，再由 $0\le rM_0'(r)/M_0(r)\le2$（$L$ 递减），两边的参考球质量仅差 $O(\epsilon)M_0(r)$。先 $r\to\infty$ 再 $\epsilon\downarrow0$，得 (1) 第一式及 $Q$ 近似。还可取 $\epsilon=r^{-1/27}$ 得到一致相对误差 $O(r^{-1/27})$。具体地，将半径 $1\pm\epsilon$ 的球指标与半径 $\epsilon$ 的非负单位光滑核卷积作上下夹逼，截断支撑统一有界、$C^8$ 范数为 $O(\epsilon^{-8})$。于是对两个截断，$|\widehat f(q)|\le C\epsilon^{-8}(1+|q|)^{-8}$，原角向误差和 Poisson 混叠的绝对上盖均至多 $C\epsilon^{-8}r^{-1}$。除以 $u(r^2)\gtrsim r^{-2/3}$，总相对误差为 $O(\epsilon+\epsilon^{-8}r^{-1/3})$。
 
@@ -31,7 +31,7 @@
 \[
                         kq(k)\le C[L(ck)+k^{-1}] .
 \]
-因此 $\sum_{k\le4r}(k+2)q(k)\le C[I(r)+\log(2+r)]$，此处 $L$ 的固定倍率积分由单调性比较。由[Duminil-Copin–Panis 定理 1.3](https://arxiv.org/html/2404.05700v2)，在三维原零场、临界点有 $1\le C r q(r)\sum_{k\le4r}(k+2)q(k)$；原定理中的 $\chi_{4r}$ 由 MMS 壳层求和压在余项的常倍内。[原定理到该形式的推导 (2)–(3)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md#input) 又 $I(r)\gtrsim r u(r^2)\gtrsim r^{1/3}$，且 $I(r)/r\to0$，后者来自 $u(s)\to0$ 排除零谱原子。代入即得 $L(cr)I(r)\ge c'>0$。用整数半径取整及 $I(Ar)\le A I(r)$（$A\ge1$），即得 (1) 第二式的全部实半径结论。
+因此 $\sum_{k\le4r}(k+2)q(k)\le C[I(r)+\log(2+r)]$，此处 $L$ 的固定倍率积分由单调性比较。由[Duminil-Copin–Panis 定理 1.3](https://arxiv.org/html/2404.05700v2)，在三维原零场、临界点有 $1\le C r q(r)\sum_{k\le4r}(k+2)q(k)$；原定理中的 $\chi_{4r}$ 由 MMS 壳层求和压在余项的常倍内。[原定理到该形式的推导 (2)–(3)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md#input) 又 $I(r)\gtrsim r u(r^2)\gtrsim r^{1/3}$，且 $I(r)/r\to0$，后者来自 $u(s)\to0$ 排除零谱原子。代入即得 $L(cr)I(r)\ge c'>0$。用整数半径取整及 $I(Ar)\le A I(r)$（$A\ge1$），即得 (1) 第二式的全部实半径结论。
 
 ## 近白噪声和近 Coulomb 的尺度段有多长
 
@@ -49,24 +49,24 @@
 \[
           c/\sqrt{\mathcal B_{2^j}}\le x_j\le C\sqrt{\mathcal B_{2^j}} .
 \]
-上界是盒内 Cauchy–Schwarz。下界用 $\chi_r\ge cr^3q(r)$ 及 $\sum_{k\le4r}(k+2)q(k)\le C\sqrt{r\mathcal B_{C r}}$，后一式由 MMS 三维壳比较与 Cauchy–Schwarz；固定倍数的泡与原泡可比。[DCP 的平方泡写法 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md#从原临界格点到场子列) 这对二点的推导不使用该稿的四点定理。由 $\log_2(x_{j+1}/x_j)=A_j-3/2$，每个完全留在某一端点邻域的连续段长度至多 $C[1+\log\mathcal B_{2^{n+1}}]$。删除 $K$ 个时刻后至多留下 $K+1$ 个这种段，得 (2)。
+上界是盒内 Cauchy–Schwarz。下界用 $\chi_r\ge cr^3q(r)$ 及 $\sum_{k\le4r}(k+2)q(k)\le C\sqrt{r\mathcal B_{C r}}$，后一式由 MMS 三维壳比较与 Cauchy–Schwarz；固定倍数的泡与原泡可比。[DCP 的平方泡写法 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md#从原临界格点到场子列) 这对二点的推导不使用该稿的四点定理。由 $\log_2(x_{j+1}/x_j)=A_j-3/2$，每个完全留在某一端点邻域的连续段长度至多 $C[1+\log\mathcal B_{2^{n+1}}]$。删除 $K$ 个时刻后至多留下 $K+1$ 个这种段，得 (2)。
 
 ## 采用反泡四点下界后的局部计数
 
-本节另采用仓内[有限图反泡下界 (1) 及其原临界窗推论 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。该稿在有限自由铁磁图上以非负窗及任意非负站权，证明共同访问点的换源、删域与二访比较，耗尽后对本题同一原临界窗得
+本节另采用仓内[有限图反泡下界 (1) 及其原临界窗推论 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。该稿在有限自由铁磁图上以非负窗及任意非负站权，证明共同访问点的换源、删域与二访比较，耗尽后对本题同一原临界窗得
 \[
        D_j=3-\mathbb E X_{1/r_j}(\psi)^4
        \ \ge c_\psi y_j,\qquad
        y_j=\frac{\chi_{r_j}^2}{r_j^3\mathcal B_{r_j}} .                 \tag{3}
 \]
-该稿给出完整证明；[后续采用的证明状态说明](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md#输入与证明状态)标为尚待独立复核。以下 (4)–(5) 保留这项依赖，(1)–(2) 无需它。
+该稿给出完整证明；[后续采用的证明状态说明](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md#输入与证明状态)标为尚待独立复核。以下 (4)–(5) 保留这项依赖，(1)–(2) 无需它。
 
 增大固定起点及必要时缩小 $\delta$ 后，有
 \[
          \log\frac{\mathcal B_{2^{n+1}}}{\mathcal B_{2^m}}
                  \le C\left[1+\sum_{j\in T_{m,n}}D_j\right].           \tag{4}
 \]
-已有[全区间四阶总和与泡增量](https://github.com/ACACIA0047/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/recurrent-interacting-field.md#原磁强在一段尺度上的累计偏离)不删时刻。这里仅向由原点 FK 观测筛出的中间尺度收费。
+已有[全区间四阶总和与泡增量](https://github.com/TheorySwampland/ising-model-cache/blob/ee48ad593b293d1f62366131df5bb90e7b41cd94/research/critical-3d-ising-uniqueness-source-flow/work/recurrent-interacting-field.md#原磁强在一段尺度上的累计偏离)不删时刻。这里仅向由原点 FK 观测筛出的中间尺度收费。
 
 为证，置 $b_j=\log_2(\mathcal B_{2^{j+1}}/\mathcal B_{2^j})$。MMS 给 $0\le b_j\le C y_j$，有准确的递推 $y_{j+1}/y_j=2^{2A_j-3-b_j}$；该商有全尺度固定的正上下界。原窗 $D_j$ 在场切线上连续，而两端点均为高斯。故端点邻域内可令 $D_j$ 小到 (3) 保证 $b_j\le1/4$。在靠 Coulomb 的连续段中 $y_{j+1}/y_j\ge2^{1/4}$，所以整段 $\sum y_j$ 至多为其后第一个中间时刻的 $Cy_j$；若恰到右端则以统一界 $y_{n+1}\le C$ 支付。在靠白噪声段，$y_{j+1}/y_j\le1/2$，和由左端 $Cy_j$ 支付。若左边紧邻中间时刻，可用一步比率比较将成本移至该中间时刻；达区间端点时由统一界支付。每个中间时刻至多负担两个邻段，且自己的 $b_j\le C y_j\le C' D_j$，得 (4)。
 
@@ -134,7 +134,7 @@
 2. 任意趋长实对数区间上 $\overline U\to0$，当且仅当其每个场占据极限均集中于两个纯端点 $\mathsf W,\mathsf G$；当 $d_I\to d$ 时其权重分别为 $1-d/2,d/2$。
 3. $U(r)$ 在全部实半径存在极限 $c$ 当且仅当原全格距协方差唯一。只取整数半径也等价。此时 $c=f(d)$，选择 $d\in[3/2,2]$ 的唯一根，极限协方差为 $c_{\psi,d}|x|^{d-3}$。若 $U(r)\to0$，则 $d=2$，全磁场沿全部实格距收敛到 Coulomb GFF，同时得到全部固定混合矩。本节均不采用 (3)。
 
-**曲率与等号。** 在 $M_0$ 中，内环 $[r,2r]$ 与外环 $[2r,3r]$ 的 $v\,dv$ 体积之比为 $3:5$。$L(v)$ 递减，故 $5[M_0(2r)-M_0(r)]-3[M_0(3r)-M_0(2r)]\ge0$，其左边正好是所需分子；换回原格点由 (1) 的相对精度支付。极限位移协方差中的接触项使所有球质量同时增加同一常数，在此分子消失。纯 Coulomb 的 $L$ 为常数也取等。每个严格正且有限的质量给出的 $L(v)=e^{-mv}$ 严格递减，两环平均值严格不等。正混合取等当且仅当没有这类质量，即只剩 Coulomb 与接触。归一谱坐标 $\theta$ 遂支撑在 $\{0,1\}$，恰是 $J=0$。两者都是实际切线的连续非负观测；沿任一序列取聚点就得到第一项的双向判据。全场高斯由[单质量与接触的证明](spectral-band-selection.md)给出，亦是更早的[有限谱刚性](https://github.com/ACACIA0047/ising-model-cache/blob/70901b1a5d16e146a50f09702db9d2afdeb0a933/research/critical-3d-ising-stress-reconstruction/work/finite-spectrum-rigidity.md)的特例。取长区间占据极限，$\int U=0$ 等价于支撑在此零集；真混合在正向 dilation 趋纯 Coulomb，不是复现点，故不变概率只留两端点，反向显然成立。二倍球的平均对数比给第二项所称权重。特别地，第一项的单列条件本身允许真混合，也不能按尺度平均的结论将其删掉。
+**曲率与等号。** 在 $M_0$ 中，内环 $[r,2r]$ 与外环 $[2r,3r]$ 的 $v\,dv$ 体积之比为 $3:5$。$L(v)$ 递减，故 $5[M_0(2r)-M_0(r)]-3[M_0(3r)-M_0(2r)]\ge0$，其左边正好是所需分子；换回原格点由 (1) 的相对精度支付。极限位移协方差中的接触项使所有球质量同时增加同一常数，在此分子消失。纯 Coulomb 的 $L$ 为常数也取等。每个严格正且有限的质量给出的 $L(v)=e^{-mv}$ 严格递减，两环平均值严格不等。正混合取等当且仅当没有这类质量，即只剩 Coulomb 与接触。归一谱坐标 $\theta$ 遂支撑在 $\{0,1\}$，恰是 $J=0$。两者都是实际切线的连续非负观测；沿任一序列取聚点就得到第一项的双向判据。全场高斯由[单质量与接触的证明](spectral-band-selection.md)给出，亦是更早的[有限谱刚性](https://github.com/TheorySwampland/ising-model-cache/blob/70901b1a5d16e146a50f09702db9d2afdeb0a933/research/critical-3d-ising-stress-reconstruction/work/finite-spectrum-rigidity.md)的特例。取长区间占据极限，$\int U=0$ 等价于支撑在此零集；真混合在正向 dilation 趋纯 Coulomb，不是复现点，故不变概率只留两端点，反向显然成立。二倍球的平均对数比给第二项所称权重。特别地，第一项的单列条件本身允许真混合，也不能按尺度平均的结论将其删掉。
 
 **全尺度极限选择较大特征根。** 假设 $U(r)\to c$；由首项 $c\ge0$。每条子列的归一球质量剖面 $h(x)=\lim M(re^x)/M(r)$ 取进一步子列后在紧集上收敛（可先用 $M_0$ 的对数 Lipschitz 界并用 (1)）。所得 $h>0,h(0)=1$，对 $t\ge0$ 满足 $1\le h(x+t)/h(x)\le e^{2t}$，且在所有 $x\in\mathbb R$ 满足
 \[
@@ -152,4 +152,4 @@
 \]
 只在纯根为零。对真实 $z_j=M(2^{j+1})/M(2^j)$，所有极限均在 $[2^{d_-},2^{d_+}]$，一步负增量趋零；而只要 $z_j$ 在此区间内部某个闭带，两步剖面的紧性使其一步增量在充分迟时统一严格为正。于是 $z_j$ 不可能有两个不同的聚点：在它们之间取内部小闭带，充分迟时无法向下穿越（一步负跳也不能越过整带）。若 $z_j$ 收敛于带内值，还会同一步正增量矛盾。因此 $z_j$ 趋向某个纯根；只有一个根时结论直接成立。
 
-对 $\log z_j$ 求和给出真实 $\log M(2^j)/(j\log2)$ 的极限等于所选根。$M\asymp\chi_r\gtrsim r^{4/3}$ 排除 $d\le d_* $ 的较小根和重根。由[原磁化率上增长指数至少 $3/2$](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)，实际选中的 $d\ge3/2$。每条二幂剖面因 $z_j\to2^d$ 只能是该纯幂，任一实格距取二幂加固定有界相位仍给同一剖面。由径向球质量和原方差归一即识别整个协方差。反向为唯一协方差的齐次性。若只知整数半径条件，(1) 与参考函数的统一对数 Lipschitz 性使取整误差趋零。最后 $c=0$ 的两根是 $0,2$，前者已被原模型增长排除；纯 Coulomb 协方差由已证 Ising 端点刚性唯一识别完整高斯律。这里用的是全半径的同一极限；$U$ 的下极限为零或某段时间平均为零分别有较弱的结论。
+对 $\log z_j$ 求和给出真实 $\log M(2^j)/(j\log2)$ 的极限等于所选根。$M\asymp\chi_r\gtrsim r^{4/3}$ 排除 $d\le d_* $ 的较小根和重根。由[原磁化率上增长指数至少 $3/2$](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/coulomb-scale-selection.md)，实际选中的 $d\ge3/2$。每条二幂剖面因 $z_j\to2^d$ 只能是该纯幂，任一实格距取二幂加固定有界相位仍给同一剖面。由径向球质量和原方差归一即识别整个协方差。反向为唯一协方差的齐次性。若只知整数半径条件，(1) 与参考函数的统一对数 Lipschitz 性使取整误差趋零。最后 $c=0$ 的两根是 $0,2$，前者已被原模型增长排除；纯 Coulomb 协方差由已证 Ising 端点刚性唯一识别完整高斯律。这里用的是全半径的同一极限；$U$ 的下极限为零或某段时间平均为零分别有较弱的结论。

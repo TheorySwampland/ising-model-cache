@@ -24,7 +24,7 @@ $$
 $$
              J_n\asymp_a t_{2,n}^2+t_{3,n}^2.                     \tag{2}
 $$
-常数可以依赖权重。[全宽壳比较及其输入](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)
+常数可以依赖权重。[全宽壳比较及其输入](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/all-scale-marginal-amplitude.md)
 
 使用本单元的正 Laplace 表示 $h_n=H(n)+O(n^{-2})$ 与 $h_n\gtrsim n^{-1}$。令 $f(t)=at+\log H(e^t)$。壳比较保证 $H(s)/H(2s)$ 有界（先比较整数再用单调性夹逼），而正 Laplace 积分的对数凸性给出 $-s(\log H)'(s)\le 2\log[H(s/2)/H(s)]$。故 $f$ 在 $[1,\infty)$ 一致 Lipschitz。令
 $$

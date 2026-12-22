@@ -23141,10 +23141,10 @@ Verification: `review`
 
 Upstream:
 
-* `proof_dependency` [https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md](https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md) (no entry)
+* `proof_dependency` [https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md) (no entry)
     * Evidence: Source 2
     * Note: RHC4–RHC5 adopt fixed-real-scale no loss before deriving the conditional future-loss budget.
-* `proof_dependency` [https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82](https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82) (no entry)
+* `proof_dependency` [https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82](https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82) (no entry)
     * Evidence: Source 1
     * Note: RHC6 uses XC3’s nonnegative predictable per-target loss. The positive good-clock premise remains conditional.
 

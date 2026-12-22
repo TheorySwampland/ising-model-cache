@@ -4,7 +4,7 @@
 
 ## 原磁场的 Newton 刚性
 
-任一实际场切向，只要其**完整**协方差为 $C(x)=a/|x|$、$a>0$，便是相应的无质量 Gaussian free field。取一个坐标反射 $\vartheta$，$g$ 紧支撑在严格正半空间。两反射支撑分离，Newton 核在其差集调和，故单磁 OS 范数 $\|\Phi(\Delta g)\|_{\rm OS}^2=0$。与正半空间三磁多项式配对，给出在一端与另外三端分居镜面两侧的开组态上 $\Delta_1 S_4=0$。实际 Ising 分离矩已由坐标与面对角镜的严格切割证明实解析，四个有序互异点的组态空间连通，故这个方程处处传到分离组态。整个推导只需该原场已有的反射正性和分离解析性。[原 Euclidean 零向量及四点引理，式 (30)–(33)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent) · [分离矩的镜面解析性](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)
+任一实际场切向，只要其**完整**协方差为 $C(x)=a/|x|$、$a>0$，便是相应的无质量 Gaussian free field。取一个坐标反射 $\vartheta$，$g$ 紧支撑在严格正半空间。两反射支撑分离，Newton 核在其差集调和，故单磁 OS 范数 $\|\Phi(\Delta g)\|_{\rm OS}^2=0$。与正半空间三磁多项式配对，给出在一端与另外三端分居镜面两侧的开组态上 $\Delta_1 S_4=0$。实际 Ising 分离矩已由坐标与面对角镜的严格切割证明实解析，四个有序互异点的组态空间连通，故这个方程处处传到分离组态。整个推导只需该原场已有的反射正性和分离解析性。[原 Euclidean 零向量及四点引理，式 (30)–(33)](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent) · [分离矩的镜面解析性](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)
 
 固定互异的 $x_2,x_3,x_4$。连通四点 $U_4$ 在第一变量除这三点外调和，且真实电流换源给
 
@@ -26,7 +26,7 @@ $$
           \frac{e^{-ms|u|}}{|u|}\,du\,\nu(dm),\qquad T(1)=1.         \tag{2}
 $$
 
-$T(2)=1$ 仅在 $c=0$ 且 $\nu$ 支撑于零质量时成立。由此对实际模型无条件有 $\limsup_R\chi_{2R}/(4\chi_R)\le1$ 及 $\liminf_R\chi_{2R}/(4\chi_R)<1$。[单次翻倍饱和，式 (18)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#one-scalar-saturation-determines-the-field-limit) · [原易感率增长的非高斯充分条件，式 (1)](stieltjes-four-leg-growth.md)
+$T(2)=1$ 仅在 $c=0$ 且 $\nu$ 支撑于零质量时成立。由此对实际模型无条件有 $\limsup_R\chi_{2R}/(4\chi_R)\le1$ 及 $\liminf_R\chi_{2R}/(4\chi_R)<1$。[单次翻倍饱和，式 (18)](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#one-scalar-saturation-determines-the-field-limit) · [原易感率增长的非高斯充分条件，式 (1)](stieltjes-four-leg-growth.md)
 
 ## 最慢指数为一时的两个尺度
 

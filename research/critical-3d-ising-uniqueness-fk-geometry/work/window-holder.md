@@ -19,7 +19,7 @@ $J_R=(D_{kR}-q_RD_R)/(1-q_R)$、$q_R=k^3(V_R/V_{kR})^2$ 用原临界归一化。
 \[
              0\le T(f_1,f_2,f_3,f_4)\le \prod_{i=1}^4 T(f_i^4)^{1/4}.         \tag{3}
 \]
-实际格点上不同槽允许同点。$-U_4\ge0$ 也使有符号权重的绝对响应至多为逐槽取绝对值后的正响应。[Ding–Song–Sun，推论 1.3](https://arxiv.org/html/2107.09243v3#S1) · [原格点四线性 Hölder 的完整推导 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/linearized-fourpoint-spectrum.md)
+实际格点上不同槽允许同点。$-U_4\ge0$ 也使有符号权重的绝对响应至多为逐槽取绝对值后的正响应。[Ding–Song–Sun，推论 1.3](https://arxiv.org/html/2107.09243v3#S1) · [原格点四线性 Hölder 的完整推导 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/2eae9725b005946878258d98bf6e1e145c62e891/research/critical-3d-ising-lorentzian/work/linearized-fourpoint-spectrum.md)
 
 $\psi$ 在一个固定开球上有正下界。用平移向量在 $\mathbb Z^3$、边长为 $cR$ 的网格覆盖 $S$ 窗，每个小盒都由一个平移后的 $\psi(\cdot/R)$ 的正下界部分覆盖。对不在原点的正球，将平移格向量取到最近整数，预留固定比例余量即可。于是存在至多 $C(S/R)^3$ 个整数平移 $b$，使 $\psi(x/S)\le C\sum_b\psi((x-b)/R)$。每个平移窗的自身 $T$ 均为 $K_R$。逐槽展开，用 (3) 得 $K_S\le C(S/R)^{12}K_R$。取方差比即得 (1) 第一式。完全相同的证明适用于任意固定有界紧支包络，也适用于依 $S$ 改变的有界测试族。
 

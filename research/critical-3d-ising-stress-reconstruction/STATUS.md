@@ -355,7 +355,7 @@ $$
 
 ## 从二点谱到局部应力
 
-取任一固定、非零、非负且严格支撑在时间正半空间的测试函数 $g$。测量两侧磁场 $X_a(\theta\Delta^p g)$、$X_a(\Delta^qg)$ 的协方差，$0\le p,q\le k$。极限矩阵是质量变量 $m^2$ 的 Gram 矩阵；其行列式为零当且仅当非接触谱至多有 $k$ 种质量。此时反射正性使四点累积量在分离点满足有限阶椭圆方程，Ising 四点不等式约束其碰撞奇性。交换两个磁场后，碰撞处的系数满足一个有限阶微分方程组，其解为多项式；让这两个磁场同时远离另两点即迫使系数全部消失。由四点到全律使用[修正的 Lee–Yang 四点判据](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，其中旁观矩取高斯矩。固定的正 Wick 偏差反过来迫使每个固定阶的上述行列式有严格正的渐近下界。此判据也允许二点函数有白噪声接触项。[有限谱刚性、行列式与证明](work/finite-spectrum-rigidity.md)
+取任一固定、非零、非负且严格支撑在时间正半空间的测试函数 $g$。测量两侧磁场 $X_a(\theta\Delta^p g)$、$X_a(\Delta^qg)$ 的协方差，$0\le p,q\le k$。极限矩阵是质量变量 $m^2$ 的 Gram 矩阵；其行列式为零当且仅当非接触谱至多有 $k$ 种质量。此时反射正性使四点累积量在分离点满足有限阶椭圆方程，Ising 四点不等式约束其碰撞奇性。交换两个磁场后，碰撞处的系数满足一个有限阶微分方程组，其解为多项式；让这两个磁场同时远离另两点即迫使系数全部消失。由四点到全律使用[修正的 Lee–Yang 四点判据](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，其中旁观矩取高斯矩。固定的正 Wick 偏差反过来迫使每个固定阶的上述行列式有严格正的渐近下界。此判据也允许二点函数有白噪声接触项。[有限谱刚性、行列式与证明](work/finite-spectrum-rigidity.md)
 
 在 Gaussian 分支，把局部条件自旋残差 $(\sigma_x-m_x)/(1-m_x^2)$ 加入用于构造应力的两个磁场因子，其中 $m_x$ 为给定近邻的条件均值。与远处格点自旋的二点函数严格为零，与同点自旋的二点函数为一。用它可逐因子消去质量滤波在重合处产生的多余接触项。两个因子的格点支撑先分开再一同缩到插入点，由此在普通格点乘积中实现全部平移接触，无须切除外磁源。有限谱的质量、权重和减除系数可由固定的原态二点测量恢复。如果另已知道子列是 Gaussian，这个构造也适用于连续质量谱，沿用质量对角应力的归一化。有界质量区间含无限谱支撑时仍有反射真空范数障碍。[局部格点修正与混合分布](work/native-contact-stress.md) · [质量对角核及范数检验](work/spectral-face.md)
 

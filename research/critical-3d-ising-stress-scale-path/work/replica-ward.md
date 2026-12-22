@@ -78,6 +78,6 @@ $$
 $$
 各槽和 $F_i$ 均取自旋翻转奇、中心化。证明是展开六个槽的矩分割：要把合在一起的 $AB$ 与全部外腿连为一组，至多有两个块；两个块各含一个内槽，偶性要求外腿数为 $1+3$。即使槽支撑重叠，代数恒等式仍成立。故给真实原格二次候选的要求是 (5) 的**总带符号响应**，其非零大小由同一原磁权重的 $d(0),d(L)$ 决定。各单项的极限及一般非 Gaussian 子列上的原格应力仍待确定。
 
-[filter]: https://github.com/ACACIA0047/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[wick]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent
+[filter]: https://github.com/TheorySwampland/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[wick]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent

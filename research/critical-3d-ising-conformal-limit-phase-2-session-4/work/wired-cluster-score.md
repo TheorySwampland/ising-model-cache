@@ -465,7 +465,7 @@ on the ordinary normalized boundary load `u_R`.
   estimate (1.6), already adopted in the unit: only the ordinary upper
   bound `V_R<=CR^5` is used in WC18.
 - Session 3's
-  [native-response.md at the baseline](https://github.com/ACACIA0047/ising-model-cache/blob/25ae21286e9a5065ea943f6226ae63ccbe300daf/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-response.md)
+  [native-response.md at the baseline](https://github.com/TheorySwampland/ising-model-cache/blob/25ae21286e9a5065ea943f6226ae63ccbe300daf/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-response.md)
   was read in full. Its direct-overlap and conditional contact entropy
   concern two independent native source records; neither is imported
   as a bound on this wired-cluster law. The present conditioning instead

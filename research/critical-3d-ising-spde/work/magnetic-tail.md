@@ -19,7 +19,7 @@ $$
  0\le1-v\le dh^2/2,\quad 0\le h-m\le dh^3/6\quad(h\ge0). \tag{2}
 $$
 
-确实，单因子的模平方比为 $1-v_j b^2+c_j^2b^4/(1+c_jh^2)^2$，其中 $v_j=2c_j(1-c_jh^2)/(1+c_jh^2)^2$。用 $\log x\le x-1$ 求和并加入高斯因子得第一式。后两式来自 $h-m=2h^3\sum_j c_j^2/(1+c_jh^2)$ 和 $1-v=2h^2\sum_j c_j^2(3+c_jh^2)/(1+c_jh^2)^2$。[正探针的原始 Lee–Yang 乘积](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md)
+确实，单因子的模平方比为 $1-v_j b^2+c_j^2b^4/(1+c_jh^2)^2$，其中 $v_j=2c_j(1-c_jh^2)/(1+c_jh^2)^2$。用 $\log x\le x-1$ 求和并加入高斯因子得第一式。后两式来自 $h-m=2h^3\sum_j c_j^2/(1+c_jh^2)$ 和 $1-v=2h^2\sum_j c_j^2(3+c_jh^2)/(1+c_jh^2)^2$。[正探针的原始 Lee–Yang 乘积](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md)
 
 沿 $d\to0$，普通实场下有一致的 Kolmogorov 估计
 
@@ -92,7 +92,7 @@ $$
 
 ## 真实单翻转响应端点的窄箱
 
-设 $Y^\star$ 为原方差一自旋磁化的零偏分布，定义为 $E g'(Y^\star)=E[Yg(Y)]$。它的一个密度版本为 $p^*(x)=E[Y\mathbf1_{Y>x}]$，可直接对指数积分或紧支撑测试的原函数取期望验证。原热浴响应测度中用非负 Poisson 方程梯度选一次翻转，在两个磁化端点之间均匀插值，所得恰为 $Y^\star$，且插值距任一端点至多 $2a_*$。另一种 FK 整簇插值有相同标量零偏律，其步长由整个被选簇的磁化质量决定。[热浴权与单翻转插值 (S12)、(S17)–(S18)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md) · [FK 插值与两种端点 (C10)–(C16)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md) · [Goldstein–Reinert，定义 1.1 与引理 2.1](https://arxiv.org/abs/math/0510619)
+设 $Y^\star$ 为原方差一自旋磁化的零偏分布，定义为 $E g'(Y^\star)=E[Yg(Y)]$。它的一个密度版本为 $p^*(x)=E[Y\mathbf1_{Y>x}]$，可直接对指数积分或紧支撑测试的原函数取期望验证。原热浴响应测度中用非负 Poisson 方程梯度选一次翻转，在两个磁化端点之间均匀插值，所得恰为 $Y^\star$，且插值距任一端点至多 $2a_*$。另一种 FK 整簇插值有相同标量零偏律，其步长由整个被选簇的磁化质量决定。[热浴权与单翻转插值 (S12)、(S17)–(S18)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md) · [FK 插值与两种端点 (C10)–(C16)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md) · [Goldstein–Reinert，定义 1.1 与引理 2.1](https://arxiv.org/abs/math/0510619)
 
 在 $1\le h\le T d^{-1/4}$，
 

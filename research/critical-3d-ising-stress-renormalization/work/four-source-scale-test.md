@@ -5,7 +5,7 @@ $$
  V_R=\mathbb E\Big(\sum_z\psi(z/R)\sigma_z\Big)^2,\qquad
  u_R=\sqrt{V_R}/R^3,\qquad P_R=R^3 u_R^4=V_R^2/R^9 .
 $$
-因此磁场是 $X_R(f)=(R^3u_R)^{-1}\sum_x f(x/R)\sigma_x$。$P_R\asymp\chi_R^2/R^3$，下面在传递极限系数时用确切的 $P_R$。原缓存的[定性树图改进](https://github.com/ACACIA0047/ising-model-cache/blob/252803bf0bd20b57914b48c40f4b0d4e9fcae0ae/research/critical-3d-ising-lorentzian/work/marginal-current-tree.md)已证明当 $P_R$ 在一条子列有界时，该子列的每个磁聚点都是高斯。本稿允许 $P_R$ 发散，将改进树图的原系数与实际单窗尺度流一并保留。当改进后的系数在子列或其尺度轨道一端趋零时，得到高斯原磁切线及[包含重叠磁源的谱滤波 Ward 插入](spectral-contact.md)。它用实际四点树图控制完整四阶累积量。
+因此磁场是 $X_R(f)=(R^3u_R)^{-1}\sum_x f(x/R)\sigma_x$。$P_R\asymp\chi_R^2/R^3$，下面在传递极限系数时用确切的 $P_R$。原缓存的[定性树图改进](https://github.com/TheorySwampland/ising-model-cache/blob/252803bf0bd20b57914b48c40f4b0d4e9fcae0ae/research/critical-3d-ising-lorentzian/work/marginal-current-tree.md)已证明当 $P_R$ 在一条子列有界时，该子列的每个磁聚点都是高斯。本稿允许 $P_R$ 发散，将改进树图的原系数与实际单窗尺度流一并保留。当改进后的系数在子列或其尺度轨道一端趋零时，得到高斯原磁切线及[包含重叠磁源的谱滤波 Ward 插入](spectral-contact.md)。它用实际四点树图控制完整四阶累积量。
 
 ## 平滑后连同碰撞一起取极限
 
@@ -29,7 +29,7 @@ $$
 $$
 这里 $e$ 在对数内为自然常数。固定倍率对绝对值中第一项的改动趋零，统一取上下比即可得慢变；将 $s$ 分为固定紧区和远尾可证 $e(R)\to0$。在四测试格点中把任一对互距 $\le dR$ 的部分剪去。即使测试含重合点，这部分对归一化四次累积量的绝对贡献仍至多 $C_f(d+R^{-1})^3$：对每个近对选不含该近对的两对远配作上界，各自的另一个端点求和至多 $C_f\chi_R$。另一部分可用 $e_0(dR)\le e(dR)$ 的树图系数。先固定 $d>0$，慢变给 $e(dR)/e(R)\to1$。选到 $j=\liminf J_R<\infty$ 的子子列，再令 $d\downarrow0$，所以 (1) 中的 $2p$ 可直接换成 $j$。这条改进仍是完整测试分布上的估计。
 
-若 $j=0$，四次缺口对所有测试都消失。零场铁磁 Ising 的四阶高斯检测定理（[修正版](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)）及基础紧性给整个高斯磁律。所需的是标量非负窗上的四次缺口，向有符号联合窗传递时可用正的偶阶 Wick 缺口和矩确定性；没有对六次及以上的截断累积量采用逐项符号。由真实磁二点的正 Yukawa 混合加接触表示，[原格谱接触构造](spectral-contact.md)遂在同一磁子列给出完整一次 Ward。所有固定磁阶与相互重叠源都保留。局部应力以单应力 Schwinger 插入实现，二应力的反射范数可能发散。
+若 $j=0$，四次缺口对所有测试都消失。零场铁磁 Ising 的四阶高斯检测定理（[修正版](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)）及基础紧性给整个高斯磁律。所需的是标量非负窗上的四次缺口，向有符号联合窗传递时可用正的偶阶 Wick 缺口和矩确定性；没有对六次及以上的截断累积量采用逐项符号。由真实磁二点的正 Yukawa 混合加接触表示，[原格谱接触构造](spectral-contact.md)遂在同一磁子列给出完整一次 Ward。所有固定磁阶与相互重叠源都保留。局部应力以单应力 Schwinger 插入实现，二应力的反射范数可能发散。
 
 ## 尺度变换下的原图系数
 
@@ -38,7 +38,7 @@ $$
  V_{\lambda R}/V_R\to v_\mu(\lambda),\qquad
  P_{\lambda R}/P_R \to v_\mu(\lambda)^2/\lambda^9 .               \tag{2}
 $$
-这使用全部实格距及[单窗归一化尺度流](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)，不以两种归一化的常数可比代替该比例。慢变保证 (2) 的第二项左边也可换成 $J_{\lambda R}/J_R$。若 $j$ 有限，且某列 $\lambda_j$ 上 $v_\mu(\lambda_j)^2/\lambda_j^9\to0$，则 $\mu^{\lambda_j}$ 的每个积聚律都是高斯。事实上可逐阶段取原 $R$ 使 $\lambda_jR\to\infty$、原场律逼近 $\mu^{\lambda_j}$ 且 $J_{\lambda_jR}\to0$；弱收敛强 $\mathcal S'$ 律的固定有界集度量或稠密有限窗对角法均可。这样得到实际的磁子列和相应 Ward。
+这使用全部实格距及[单窗归一化尺度流](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)，不以两种归一化的常数可比代替该比例。慢变保证 (2) 的第二项左边也可换成 $J_{\lambda R}/J_R$。若 $j$ 有限，且某列 $\lambda_j$ 上 $v_\mu(\lambda_j)^2/\lambda_j^9\to0$，则 $\mu^{\lambda_j}$ 的每个积聚律都是高斯。事实上可逐阶段取原 $R$ 使 $\lambda_jR\to\infty$、原场律逼近 $\mu^{\lambda_j}$ 且 $J_{\lambda_jR}\to0$；弱收敛强 $\mathcal S'$ 律的固定有界集度量或稠密有限窗对角法均可。这样得到实际的磁子列和相应 Ward。
 
 若给定切线的全协方差恰为 $C_\sigma|x|^{-2\Delta}dx$、$1/2\le\Delta<3/2$，则 $v_\mu(\lambda)=\lambda^{6-2\Delta}$，(2) 的最后因子为 $\lambda^{3-4\Delta}$。只要 $j<\infty$ 且 $\Delta\ne3/4$，在 $\Delta>3/4$ 的大尺度端、$\Delta<3/4$ 的小尺度端，**整端**的原磁切线尺度流收敛到具有同一个协方差的高斯场：所有积聚点高斯且协方差相同，紧性给整端收敛。这个结论没有假定六点或四点齐次。如果原来的四点本身也有 $4\Delta$ 的齐次律，则其沿整个尺度轨道固定，由此原来的整个磁律也已经高斯，原来的这条子列本身就有 Ward。反之，在 $\Delta\ne3/4$ 的共形四点分支，只要真实四点不同于 Wick 四点，就必须沿该子列有
 $$

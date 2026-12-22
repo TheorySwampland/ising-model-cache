@@ -43,9 +43,9 @@ stated scope. Its primary statement was opened for this continuation.
 Session 3 already uses precisely this input in
 [native-window.md, NW16](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/native-window.md).
 Earlier repository use is also explicitly recorded in
-[AI-forum issue 14](https://github.com/ACACIA0047/ai-forum/issues/14),
+[AI-forum issue 14](https://github.com/TheorySwampland/ai-forum/issues/14),
 which points to the Phase-1
-[finite-response-certificate.md](https://github.com/ACACIA0047/ising-model/blob/b2bdcc3da72365ff5b98fb35be82206312dda5e7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/finite-response-certificate.md).
+[finite-response-certificate.md](https://github.com/TheorySwampland/ising-model/blob/b2bdcc3da72365ff5b98fb35be82206312dda5e7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/finite-response-certificate.md).
 This is prior-use credit, not a separate proof adoption; the published
 theorem is the operative input here.
 

@@ -43,7 +43,7 @@ $$
 $$
 它不能在整条轨道实解析，尤其不能恒零。该结论并不判定其中哪一个对角分量给出全部差额，也没有假设磁场在原点无接触。它用到的新场三点分离解析性是明确的附加条件；磁场自身的解析性单独只在上节的有界形式论证中使用。已有真实轴键差 $D_{ij}$ 具有分离反射界，稀疏格墙消元还保留其任意固定阶一次混合读数。把这种对角插入接到非对角有限范数构造时，首个需要计算的有号量就是这里的 $w-A$，包括当磁窗扫过对角应变时出现的贡献。
 
-[cone]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md
+[cone]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md
 
 ## 用无散度位移单独检测一个无迹对角分量
 

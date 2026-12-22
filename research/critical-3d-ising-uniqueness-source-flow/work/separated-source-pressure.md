@@ -30,7 +30,7 @@ $$
  K(z)/z=\gamma z+\sum_\ell \int_0^{r_\ell}\frac{z}{1+s z^2}\,ds,\qquad
  \gamma\ge0,\quad r_\ell\ge0,\quad \sum_\ell r_\ell<\infty .
 $$
-对右半平面 $\Re [z/(1+s z^2)]>0$。于是 $Q=(K/z-1)/(K/z+1)$ 是有界解析函数。两个切线给相同整数读数时，$Q_1-Q_2$ 在每个正整数为零。有限 Blaschke 乘积 $B_l(z)=\prod_{j=1}^l(z-j)/(z+j)$ 给 $|Q_1-Q_2|\le2|B_l|$，这是反复应用 Schwarz 引理。对右半平面内每个固定 $z$，$B_l(z)\to0$，故两条完整标量律相同。对非紧的正高斯源，先用紧支正测试逼近，零点和乘积结论由局部一致指数矩收敛及允许高斯因子的闭性传递。[修复的正源因子分解](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)
+对右半平面 $\Re [z/(1+s z^2)]>0$。于是 $Q=(K/z-1)/(K/z+1)$ 是有界解析函数。两个切线给相同整数读数时，$Q_1-Q_2$ 在每个正整数为零。有限 Blaschke 乘积 $B_l(z)=\prod_{j=1}^l(z-j)/(z+j)$ 给 $|Q_1-Q_2|\le2|B_l|$，这是反复应用 Schwarz 引理。对右半平面内每个固定 $z$，$B_l(z)\to0$，故两条完整标量律相同。对非紧的正高斯源，先用紧支正测试逼近，零点和乘积结论由局部一致指数矩收敛及允许高斯因子的闭性传递。[修复的正源因子分解](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)
 
 对其它强度也有有限测量的界。令 $E_l=\max_{1\le j\le l}|\Delta K(j)|/j$。在正实点，Cayley 变换给 $|\Delta Q(j)|\le2E_l$。用 $B_l(z)/[(z-j)B_l'(j)]$ 对这些差值插值，其右半平面范数至多 $\binom lj\binom{l+j}j$（用 $|z+j|\ge j$ 及其余 Blaschke 因子至多一），用 $\binom{l+j}{j}\le 4^l$ 和 $\sum_j\binom lj=2^l$ 得所有基函数范数之和至多 $8^l$。减去插值后有 $l$ 个零，再除 $B_l$。故对固定实 $z>0$，
 $$

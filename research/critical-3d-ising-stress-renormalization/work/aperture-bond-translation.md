@@ -47,7 +47,7 @@ $$
  \qquad
  |\nu_R|(\{|x_\parallel|_\infty>L\})\le C L^{-1/2},                  \tag{5}
 $$
-$L$ 大于支撑直径及其到原点距离的固定倍数，常数统一于充分大的 $R$。两磁阶的尾界为 $C/L$。具体地，开完半径 $LR$ 的方片后，所得子图包含边长 $\asymp LR$、包住所有磁窗的原自由立方。因而尾部由完整原态与此自由立方的正窗 $n$ 阶矩之差上盖。二阶直接用[自由盒方差损失与六面像](https://github.com/ACACIA0047/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md)和[面片证明中滑动红外界的相同应用](free-interface-crossing.md)：所有面像对相距至少 $cLR$，其二点至多 $C\chi_R/(LR^3)$，总磁权平方除以 $A_R^2$ 至多 $C R^3/\chi_R$。如此也可直接控制二阶尾部的绝对值，毋须四磁有号抵消。
+$L$ 大于支撑直径及其到原点距离的固定倍数，常数统一于充分大的 $R$。两磁阶的尾界为 $C/L$。具体地，开完半径 $LR$ 的方片后，所得子图包含边长 $\asymp LR$、包住所有磁窗的原自由立方。因而尾部由完整原态与此自由立方的正窗 $n$ 阶矩之差上盖。二阶直接用[自由盒方差损失与六面像](https://github.com/TheorySwampland/ising-model-cache/blob/6a4bb61a5374379992ee181c27abcdb6a0253780/research/critical-3d-ising-uniqueness-scale-path/work/finite-box-comparison.md)和[面片证明中滑动红外界的相同应用](free-interface-crossing.md)：所有面像对相距至少 $cLR$，其二点至多 $C\chi_R/(LR^3)$，总磁权平方除以 $A_R^2$ 至多 $C R^3/\chi_R$。如此也可直接控制二阶尾部的绝对值，毋须四磁有号抵消。
 
 高阶的自由盒比较可直接从二阶得到。将较小子图与完整原格的自由 FK 配置单调耦合。每个大簇由小簇组成，以 $w(x/R)/A_R$ 计权，给有权重的大簇沿用其最大重量小簇的独立符号，其余小簇符号仍独立；零重簇按需独立赋号。在给定两图后，两边各自仍为正确的 Edwards–Sokal 符号律。在同一大簇写 $a_0$ 为最大小簇重量，$a_i$ 为其余小簇重量，则对 $|h|\le w$，该大簇对两图磁化之差的条件二阶矩至多
 $$

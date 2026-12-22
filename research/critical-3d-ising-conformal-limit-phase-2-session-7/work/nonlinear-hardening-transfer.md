@@ -269,7 +269,7 @@ At a fixed pure-power normalization, the same statements hold whenever its deter
 
 ### 5.1 Concurrent full-Hilbert refinement and a quantitative Schwartz corollary
 
-At synchronization, session 8's [quantitative-full-law-coupling.md at 339bf7da](https://github.com/ACACIA0047/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md) was read in full. Its QF-A is a concurrent author refinement of the preceding session-7 boundary/finite-box inputs. It keeps the boundary estimate at the original unit-scale variance before cutting off a summable Hilbert envelope. For
+At synchronization, session 8's [quantitative-full-law-coupling.md at 339bf7da](https://github.com/TheorySwampland/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md) was read in full. Its QF-A is a concurrent author refinement of the preceding session-7 boundary/finite-box inputs. It keeps the boundary estimate at the original unit-scale variance before cutting off a summable Hilbert envelope. For
 \[
  \mathcal H_q=\{f:\langle u\rangle^qf\in H^2\},\qquad q\ge7/2,
 \]
@@ -294,7 +294,7 @@ Applying the Cauchy–Schwarz argument of Section 2 directly to NL28 gives, for 
 \]
 Thus the qualitative Schwartz-tail conclusion NL26 has this quantitative version on whole \(\mathcal H_q\) source balls, in particular on bounded Schwartz families. All its fixed derivative and reweighting consequences follow as before.
 
-Session 8's concurrent [true-law-source-experiments.md](https://github.com/ACACIA0047/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/true-law-source-experiments.md), whose opening source-comparison argument was read, develops real-source experiments and Bayes-kernel comparison from this full coupling. Its Section 3 shares the exponential-coupling mechanism used here. QF Section 8.3 also independently records the Paley–Zygmund law-only upgrade. These overlapping concurrent results are credited, not represented as exclusive discoveries of this note.
+Session 8's concurrent [true-law-source-experiments.md](https://github.com/TheorySwampland/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/true-law-source-experiments.md), whose opening source-comparison argument was read, develops real-source experiments and Bayes-kernel comparison from this full coupling. Its Section 3 shares the exponential-coupling mechanism used here. QF Section 8.3 also independently records the Paley–Zygmund law-only upgrade. These overlapping concurrent results are credited, not represented as exclusive discoveries of this note.
 
 ## 6. What this pays in the infrared program
 

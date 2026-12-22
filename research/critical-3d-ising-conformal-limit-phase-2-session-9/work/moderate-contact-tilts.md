@@ -552,12 +552,12 @@ miss a valid continuum comparison. It does not choose the signed
 thermal projection of $D+\kappa T$, identify the original stress,
 or close its Ward residual.
 
-[ho]: https://github.com/ACACIA0047/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md
-[noise]: https://github.com/ACACIA0047/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
-[laplace]: https://github.com/ACACIA0047/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-laplace-control.md
-[matched]: https://github.com/ACACIA0047/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/matched-scalar-response.md
-[odd]: https://github.com/ACACIA0047/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
-[finite]: https://github.com/ACACIA0047/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/finite-even-perturbations.md
-[boundary]: https://github.com/ACACIA0047/ising-model-cache/blob/1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md
+[ho]: https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md
+[noise]: https://github.com/TheorySwampland/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
+[laplace]: https://github.com/TheorySwampland/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-laplace-control.md
+[matched]: https://github.com/TheorySwampland/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/matched-scalar-response.md
+[odd]: https://github.com/TheorySwampland/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
+[finite]: https://github.com/TheorySwampland/ising-model-cache/blob/759aefbf2c0f279aa57abd45a9f76de1020e1005/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/finite-even-perturbations.md
+[boundary]: https://github.com/TheorySwampland/ising-model-cache/blob/1ea8efde0e28fa41e1b2ce3ea51363e964b1cf6c/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/boundary-load.md
 [reflected]: https://arxiv.org/html/2404.05700v2
-[block]: https://github.com/ACACIA0047/ising-model-cache/blob/dfdf11dfcdcd4cdb95b8234ee7bff6d70e52a0fc/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md
+[block]: https://github.com/TheorySwampland/ising-model-cache/blob/dfdf11dfcdcd4cdb95b8234ee7bff6d70e52a0fc/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-contact-source-flow.md

@@ -10,13 +10,13 @@ $$
  \chi_L/\chi_R\le (L/R)^t\quad(L\ge R)
  \tag{1}
 $$
-（整数半径；取整只引入常数）。由 $\chi_r\gtrsim r^{4/3}$，可取 $\chi_r/r^s$ 的任意晚前向纪录 $r_0$。在 $r\ge r_0$ 上选使 $\chi_r/r^t$ 最大的 $R$，因为 $\chi_r\lesssim r^2$ 最大值可达。$R$ 具有未来的 $t$ 界。在 $[r_0,R]$ 上又因 $r^{t-s}\le R^{t-s}$ 得过去的 $s$ 界，对更早半径利用 $r_0$ 的纪录性质。两界均在同一 $R$ 成立。[原临界尺度输入](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/susceptibility-exponent-constraint.md)
+（整数半径；取整只引入常数）。由 $\chi_r\gtrsim r^{4/3}$，可取 $\chi_r/r^s$ 的任意晚前向纪录 $r_0$。在 $r\ge r_0$ 上选使 $\chi_r/r^t$ 最大的 $R$，因为 $\chi_r\lesssim r^2$ 最大值可达。$R$ 具有未来的 $t$ 界。在 $[r_0,R]$ 上又因 $r^{t-s}\le R^{t-s}$ 得过去的 $s$ 界，对更早半径利用 $r_0$ 的纪录性质。两界均在同一 $R$ 成立。[原临界尺度输入](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/susceptibility-exponent-constraint.md)
 
 沿这条序列抽取原磁矩子列及非负位移测度 $K_R=\chi_R^{-1}\sum_zG(0,z)\delta_{z/R}\to K$ 的模糊极限。对紧支光滑测试，格点 Riemann 和给 $E[\Phi(f)\Phi(g)]=\int f(x)(K*g)(x)dx$，只用局部统一质量界与 $K$ 的偶性。$K$ 在固定盒有正质量（单位盒的 $K_R$ 质量为一），小盒 $K(B_\rho)\le C\rho^s$，大盒 $K(B_L)\le C L^t$。小盒界排除集中于零的原子，大盒界排除任何非零常数密度。如果 $K$ 在原点外所有方向的分布导数都为零，它在连通的穿孔空间为常数，这与上述三条性质矛盾。因此某方向 $\nu$ 和某个支撑远离零的固定光滑 $g$ 满足
 $$
                         \partial_\nu(K*g)(0)\ne0 .
 $$
-可按立方对称性旋转坐标。此选择不预设临界指数、非高斯性或连续场的谱猜想。已有[非可和切线](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)提供了另一种选择好尺度的办法。
+可按立方对称性旋转坐标。此选择不预设临界指数、非高斯性或连续场的谱猜想。已有[非可和切线](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)提供了另一种选择好尺度的办法。
 
 取非负单位积分的 $f_\rho(x)=\rho^{-3}f(x/\rho)$，$f$ 支撑在单位球内；取 $v_\rho(x)=e_\nu h(x/\rho)$，紧支光滑 $h$ 在单位球邻域恒为一。$\rho$ 足够小时 $v_\rho$ 在 $g$ 的支撑为零。应变 $\partial_\mu v_\rho^\nu$ 在两个磁源外，有 $O(\rho^{-1})$ 幅值和 $O(\rho^3)$ 体积。所要求的 Ward 值（整体正负取决于配对散度的约定）绝对值趋于 $|\partial_\nu(K*g)(0)|>0$，因为 $\int \partial_\nu f_\rho (K*g)\to-\partial_\nu(K*g)(0)$。至此所有源都来自同一切线。
 

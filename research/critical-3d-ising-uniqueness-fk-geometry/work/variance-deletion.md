@@ -8,7 +8,7 @@
 \[
  P_D(U)=V_D^{-1}\sum_{u,v\in D}w_u w_v p_D^{uv}(U).
 \]
-$V_D=0$ 时令状态吸收。给定 $U$，计算下一级观测时使用 $H$ 上的自由图。这里的 $U$ 来自勘误式 (9) 的电流分量；若改取双副本颜色区域里的 Edwards–Sokal 键簇，条件外域有额外的[边界耦合因子](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md)。
+$V_D=0$ 时令状态吸收。给定 $U$，计算下一级观测时使用 $H$ 上的自由图。这里的 $U$ 来自勘误式 (9) 的电流分量；若改取双副本颜色区域里的 Edwards–Sokal 键簇，条件外域有额外的[边界耦合因子](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md)。
 
 令 $Z_D(t)=\mathbb E_D e^{tY_D}$。在原点附近把上述引理的虚场继续至实场，沿源方向求和并乘 $Z_D^2$，得
 \[

@@ -8,7 +8,7 @@ $$
 $$
                        D_S b_S^2\ge\tfrac32 v_S^3 .                   \tag{1}
 $$
-这是三个外端均落在 $S$ 中的原零场四点质量。对任何有限个不交集合 $S_i$ 同时使用 (1)，其三元组互不重叠，可把各下界直接相加。[原单截止比较用整窗四阶矩](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
+这是三个外端均落在 $S$ 中的原零场四点质量。对任何有限个不交集合 $S_i$ 同时使用 (1)，其三元组互不重叠，可把各下界直接相加。[原单截止比较用整窗四阶矩](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
 
 ## 单站读数的正测度
 
@@ -40,4 +40,4 @@ $$
               A\ge\tfrac32\sum_i p_i^3
                            [\chi h_0/b_{S_i}]^2 .
 $$
-薄壳只承载 $p_i$ 份磁化率时，右端要付三次方。现有 $p_*=3/2$ 下的临界加边界幂次估计容许慢变损失，尚不能让此和沿一列保持正值。可直接在承担磁化率的高温壳估计 $b_{S_i}$，并与[冻结根簇检验](cluster-mass.md)的自由单臂区分。[既有加边界估计 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [原热侧到临界的空间截取](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
+薄壳只承载 $p_i$ 份磁化率时，右端要付三次方。现有 $p_*=3/2$ 下的临界加边界幂次估计容许慢变损失，尚不能让此和沿一列保持正值。可直接在承担磁化率的高温壳估计 $b_{S_i}$，并与[冻结根簇检验](cluster-mass.md)的自由单臂区分。[既有加边界估计 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [原热侧到临界的空间截取](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)

@@ -12,7 +12,7 @@ $$
 $$
 u=T/(\ell+r).
 $$
-置 $V_u$ 为高度 $u>0$，以横向原点为中心、两端在 $\pm e/2$ 的二自旋乘积所给的 OS 态。用趋于点源的光滑窗定义此态。两种宽度在 OS 内积中的交叉矩趋于同一分离四点值，故近似在 OS 范数中为 Cauchy。真空期望为 $A$，置 $w_u=V_u-A\Omega$。OS 时间平移为 $e^{-hH}$（$h\ge0$），有 $w_{u+h}=e^{-hH}w_u$。这是反射正性与时间平移的正收缩半群；在这个子空间也可直接用[有限个反射面的原稿](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)式 (9)–(13) 的矩阵 Laplace 表示。
+置 $V_u$ 为高度 $u>0$，以横向原点为中心、两端在 $\pm e/2$ 的二自旋乘积所给的 OS 态。用趋于点源的光滑窗定义此态。两种宽度在 OS 内积中的交叉矩趋于同一分离四点值，故近似在 OS 范数中为 Cauchy。真空期望为 $A$，置 $w_u=V_u-A\Omega$。OS 时间平移为 $e^{-hH}$（$h\ge0$），有 $w_{u+h}=e^{-hH}w_u$。这是反射正性与时间平移的正收缩半群；在这个子空间也可直接用[有限个反射面的原稿](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md)式 (9)–(13) 的矩阵 Laplace 表示。
 
 横向平移记为 $\tau_z$，横向转动仍记为 $O_\theta$。$U_t$ 为以反射平面内原点为中心、倍率 $e^t$ 的酉膨胀。它在每个点自旋上带 $e^{t\Delta}$ 的因子。三者保持反射正内积及真空，横向 Euclidean 变换与 $H$ 对易，且
 $$

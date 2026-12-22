@@ -8,7 +8,7 @@ $$
 $$
 同一抽样有 $\mathbb E_*|C|=\chi$。直接去掉带 $C$ 内端点的点对，对 (1) 右端的贡献至多 $2\chi^2$。在平方边际分支，$D/\chi=r^{9/2+o(1)}$ 而 $\chi^2=r^{3+o(1)}$，所以主项来自两端都在簇外的协方差损失。
 
-有限支撑磁源的零场方差删除恒等式已有随机流推导。下文从同一个分量保留整段实场的配分比，取二、四阶系数，并处理均匀源的高温耗尽及硬钉标号。[既有有限源删除公式](https://github.com/ACACIA0047/ising-model/blob/ba9afde9f5d20f2fc6641e636dccfa7d51f17833/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md)
+有限支撑磁源的零场方差删除恒等式已有随机流推导。下文从同一个分量保留整段实场的配分比，取二、四阶系数，并处理均匀源的高温耗尽及硬钉标号。[既有有限源删除公式](https://github.com/TheorySwampland/ising-model/blob/ba9afde9f5d20f2fc6641e636dccfa7d51f17833/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md)
 
 对[稀疏钉扎](sparse-pin.md)的同温壳、密度 $p=\tanh(\lambda h_0)$ 及独立点集 $P$，也可在同一原零场流抽样上计算损失。对图 $J$ 和有限 $P\subset J$ 定义 $W_J(P)=2^{|P|}\Pr_{J,0}(\sigma_P=+)$。写 $W(P)$ 表示原图，定义
 $$
@@ -99,7 +99,7 @@ $$
    \ge \frac{3D^2}{4\chi D_6}
    \ge c\frac{\sqrt g}{(1+\log_+(1/g))^{3/2}} .
 $$
-第二步为[同温六点积分上界 (3)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)。在平方边际分支，此概率下界为 $r^{-o(1)}$ 或常数。直接去掉端点的代价超过 $D/(8\chi)$ 的概率至多 $16\chi^3/D=r^{-3/2+o(1)}$。因而仅计两端都在簇外的代价达到 $D/(8\chi)$ 的概率仍至少为上述下界的固定比例。这排除了由多项式稀有的流簇承担全部外部响应。
+第二步为[同温六点积分上界 (3)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md)。在平方边际分支，此概率下界为 $r^{-o(1)}$ 或常数。直接去掉端点的代价超过 $D/(8\chi)$ 的概率至多 $16\chi^3/D=r^{-3/2+o(1)}$。因而仅计两端都在簇外的代价达到 $D/(8\chi)$ 的概率仍至少为上述下界的固定比例。这排除了由多项式稀有的流簇承担全部外部响应。
 
 设 $M_\beta=r^3u_r^2/\chi$，只计两个端点都在 $C$ 外的代价为 $\mathcal V_{\rm out}(C)$。于是也有完全在原零场中检验的等价条件：沿一列温度 $A\ge a>0$，当且仅当存在固定 $c>0$ 使 $\Pr_*[\mathcal V_{\rm out}(C)\ge cM_\beta]\ge c$。必要方向由 $D/\chi=A M_\beta$、$A=g z^2$、$z\le C$ 及上面的概率界得到。充分方向是 (1) 的非负平均给 $A\ge2c^2$。
 

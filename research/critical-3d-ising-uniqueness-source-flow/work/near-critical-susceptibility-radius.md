@@ -24,7 +24,7 @@ $$
 
 ## 逆谱预算在各个温度统一
 
-在该温度区间，轴谱 $H_\beta(t)=\widehat G_\beta(te_1)$ 为格 Laplacian 变量的正 Stieltjes 函数。角向夹逼为 $H_\beta(\|p\|_1)-C\le\widehat G_\beta(p)\le H_\beta(\|p\|_\infty)$ 于小动量，常数统一。格两色条件方差给 $\widehat G_\beta\ge c_0$；对于 $H_\beta(\|p\|_1)\le2C$ 的频段用这条正下盖，另一些频段吸收加性的 $C$。超出小动量区用统一红外上盖及条件方差。因此封闭面构造所需的逆谱比较与定倍界均在同温成立。[亚临界轴夹逼及 Stieltjes 表示](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) · [Aizenman–Duminil-Copin 推论 5.5](https://arxiv.org/html/1912.07973v4#S5.SS3)
+在该温度区间，轴谱 $H_\beta(t)=\widehat G_\beta(te_1)$ 为格 Laplacian 变量的正 Stieltjes 函数。角向夹逼为 $H_\beta(\|p\|_1)-C\le\widehat G_\beta(p)\le H_\beta(\|p\|_\infty)$ 于小动量，常数统一。格两色条件方差给 $\widehat G_\beta\ge c_0$；对于 $H_\beta(\|p\|_1)\le2C$ 的频段用这条正下盖，另一些频段吸收加性的 $C$。超出小动量区用统一红外上盖及条件方差。因此封闭面构造所需的逆谱比较与定倍界均在同温成立。[亚临界轴夹逼及 Stieltjes 表示](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) · [Aizenman–Duminil-Copin 推论 5.5](https://arxiv.org/html/1912.07973v4#S5.SS3)
 
 这里还有 $H_\beta(1/r)\asymp\chi_r$，常数与温度无关。对固定非负光滑体窗的未归一磁化作方差，按格位移壳及 MMS 将其夹于 $c r^3\chi_r$ 与 $C r^3\chi_r$ 之间（定倍盒的磁化率至多相差常数）。另一方面 Fourier 窗在半径 $1/r$ 的小球上有正下盖，快速衰减和 $H_\beta(q/r)/H_\beta(1/r)\le C\max(1,q^{-2})$ 支付其余频率，给方差与 $r^3H_\beta(1/r)$ 可比。两个证明均可取同一个固定窗。MMS 的 $J_r\asymp\sum_{2^j\le r}2^{-j}\chi_{2^j}$ 同样有效。
 

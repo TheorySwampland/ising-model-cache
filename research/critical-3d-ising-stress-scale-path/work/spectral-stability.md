@@ -118,11 +118,11 @@ $$
 
 [single]: single-mass.md
 [finite]: finite-spectrum.md
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[higher]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
-[compact]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
-[stress]: https://github.com/ACACIA0047/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[higher]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+[compact]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
+[stress]: https://github.com/TheorySwampland/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
 [split]: spectral-window.md
 
-[native]: https://github.com/ACACIA0047/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
-[sus]: https://github.com/ACACIA0047/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
+[native]: https://github.com/TheorySwampland/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/tangent-four-point.md
+[sus]: https://github.com/TheorySwampland/ising-model-cache/blob/32bab4ef6321559f516090e46407660310561a39/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md

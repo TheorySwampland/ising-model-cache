@@ -10,7 +10,7 @@ E\left|E[U_R\mid Z]-
 \tag{1}
 $$
 
-其中 \(p=1-e^{-at}\)，\(F_R(z)=E[U_R\sigma_z]\)。右边的线性系数只取决于原二点函数、窗口和强度；带正负符号的实际观测值才是随机量。以下证明采用[有限图协方差流 (1)–(27)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)。三维所需的空间估计在下文给出。
+其中 \(p=1-e^{-at}\)，\(F_R(z)=E[U_R\sigma_z]\)。右边的线性系数只取决于原二点函数、窗口和强度；带正负符号的实际观测值才是随机量。以下证明采用[有限图协方差流 (1)–(27)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)。三维所需的空间估计在下文给出。
 
 ## 给三维时钟的协方差流付清噪声
 
@@ -92,7 +92,7 @@ $$
 E\sup_{s\le T}\|f_s-(I+sJ_0)^{-1}f_0\|_2^2\longrightarrow0 .
 $$
 
-两边的空间范数有一致上界。结合 (2) 得 \(E\ell_t-Q_R(t)\to0\) 在固定强度区间上一致，其中 \(Q_R(t)=t f_0^{\mathsf T}(I+tJ_0)^{-1}f_0\)。在真实单层自旋测度，投影到三值向量 \(Z\) 所张成线性空间的解释方差恰为 \(Q_R((e^{at}-1)/a)\)。给出全部 \(Z\) 的非线性解释方差，上界是同一掩码律的原双无源电流命中权 \(E\ell_t\)。因 \(Q_R\) 递增，真实后验与最佳线性统计的均方差至多 \(E\ell_t-Q_R(t)\)。这证明 (1)。固定 \(R\) 时真实自旋与掩码仅有有限个原子，非零自旋原子的分母由有限能控制。先令自由外盒耗尽再令 \(R\to\infty\)，无需在无限图上定义适应时钟历程。[精确自旋预测夹逼 (24)–(27)](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#actual-revealed-spin-posterior)
+两边的空间范数有一致上界。结合 (2) 得 \(E\ell_t-Q_R(t)\to0\) 在固定强度区间上一致，其中 \(Q_R(t)=t f_0^{\mathsf T}(I+tJ_0)^{-1}f_0\)。在真实单层自旋测度，投影到三值向量 \(Z\) 所张成线性空间的解释方差恰为 \(Q_R((e^{at}-1)/a)\)。给出全部 \(Z\) 的非线性解释方差，上界是同一掩码律的原双无源电流命中权 \(E\ell_t\)。因 \(Q_R\) 递增，真实后验与最佳线性统计的均方差至多 \(E\ell_t-Q_R(t)\)。这证明 (1)。固定 \(R\) 时真实自旋与掩码仅有有限个原子，非零自旋原子的分母由有限能控制。先令自由外盒耗尽再令 \(R\to\infty\)，无需在无限图上定义适应时钟历程。[精确自旋预测夹逼 (24)–(27)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#actual-revealed-spin-posterior)
 
 ## 宏观线性预测与完整时间带的差
 

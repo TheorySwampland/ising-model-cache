@@ -124,17 +124,17 @@ $$
 
 [相邻单元的一倍率定理][four] 主张 (7) 能推出实际磁场有非高斯子列，其[状态页][fourstatus]标示尚待独立复核。若采用此项输入，则全高斯反设迫使 $\limsup V\ge3/32$。若二点极限同时唯一，则 $V$ 收敛且 $p\in[3/2,2]$，公式 (4) 只允许 $p=3/2,\ \Delta=3/4$ 这一全高斯分支。相同依赖下，$A_c>0$ 所要求的全高斯、$p=2$ 组合也被排除。这里结论的证明地位继承 (7) 到非高斯子列的那一步；(1)–(7) 的二点推导和单质量识别均未使用它。
 
-[orth]: https://github.com/ACACIA0047/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-lorentzian/work/microscopic-shell-prediction.md
-[four]: https://github.com/ACACIA0047/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-lorentzian/work/stieltjes-four-leg-growth.md
-[fourstatus]: https://github.com/ACACIA0047/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-lorentzian/output/status.md
+[orth]: https://github.com/TheorySwampland/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-lorentzian/work/microscopic-shell-prediction.md
+[four]: https://github.com/TheorySwampland/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-lorentzian/work/stieltjes-four-leg-growth.md
+[fourstatus]: https://github.com/TheorySwampland/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-lorentzian/output/status.md
 
-[white]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
-[repair]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md
-[growth]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+[white]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
+[repair]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md
+[growth]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
 
-[mom]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md
-[classic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
-[rad]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
-[coul]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+[mom]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md
+[classic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+[rad]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+[coul]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
 [adc]: https://arxiv.org/html/1912.07973v4#S5.SS3
 [bubble]: https://arxiv.org/html/2404.05700v2#S1.Thmtheorem8

@@ -7,7 +7,7 @@ The model and normalization remain the specified critical nearest-neighbor
 Ising free state. Other units were read only.
 
 **Concurrent result identified before publication.** Session 3 published
-[its pin-selection manuscript at 51f508d6](https://github.com/ACACIA0047/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md)
+[its pin-selection manuscript at 51f508d6](https://github.com/TheorySwampland/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-selection.md)
 while this batch was being committed. Its complete proof was read. A
 different, fixed-terminal posterior-martingale argument gives the stronger
 all-time bound `r_T+2 integral_0^T J_t dt <= M F'(T)` and exhausts the full
@@ -617,4 +617,4 @@ pressure marginal is substituted for it.
   magnetic-scale work already establishes the corresponding boundary
   amplification.
 
-[PE]: https://github.com/ACACIA0047/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md
+[PE]: https://github.com/TheorySwampland/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md

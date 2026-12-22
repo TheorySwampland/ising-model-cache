@@ -1,6 +1,6 @@
 # 状态
 
-**BT27 仍未证明，精确临界点的非高斯标度子列仍未闭合。** 本轮从 [a71ecac](https://github.com/ACACIA0047/ising-model-cache/commit/a71ecac5247649f3bcd071c878efb8f96f98dd41) 继续，固定同一远源、正近远比、原生出口律和倾斜参数，使用已有的加权截尾，直接估计保留 FK 配置中的共同质量。
+**BT27 仍未证明，精确临界点的非高斯标度子列仍未闭合。** 本轮从 [a71ecac](https://github.com/TheorySwampland/ising-model-cache/commit/a71ecac5247649f3bcd071c878efb8f96f98dd41) 继续，固定同一远源、正近远比、原生出口律和倾斜参数，使用已有的加权截尾，直接估计保留 FK 配置中的共同质量。
 
 最小待证命题仍是：存在先固定的 \(\rho>0\)、\(0<\lambda\le1/4\)、\(\epsilon_0>0\)，使
 \[

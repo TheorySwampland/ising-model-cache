@@ -95,7 +95,7 @@ $$
 
 ## 所有半径始终使用同一批物理格线
 
-还有一种直接近似保留了原场的逐样本耦合。此处只用通常红外上盖 $G(x)\le C/(1+|x|)$ 和原临界全尺度下盖 $\chi_R\ge cR^{4/3}$，可独立于开头两条严格幂研究路线使用。[通常红外上盖 (1.6)](https://arxiv.org/html/2404.05700v2) · [原易感率下盖的推导](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+还有一种直接近似保留了原场的逐样本耦合。此处只用通常红外上盖 $G(x)\le C/(1+|x|)$ 和原临界全尺度下盖 $\chi_R\ge cR^{4/3}$，可独立于开头两条严格幂研究路线使用。[通常红外上盖 (1.6)](https://arxiv.org/html/2404.05700v2) · [原易感率下盖的推导](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 令 $0<\gamma<4/3,\ q_u=\langle u\rangle^{-\gamma}$，一次性保留 $J_u=\mathbf1_{\{U_u\le q_u\}}$ 的格线，整个研究中无需再随 $R$ 开关。写
 $$

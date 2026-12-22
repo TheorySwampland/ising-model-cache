@@ -1,6 +1,6 @@
 # Relative pointwise covariance in every lattice direction
 
-Use the critical infinite free state and assume the [quantitative angular momentum estimate (1)](https://github.com/ACACIA0047/ising-model-cache/blob/0dd18ade0ad6215cea7328773518aaeaf87253e4/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md). In its Fourier convention the finite positive zero-transverse-momentum measure $\rho$ has radial comparison multiplier $\int(|k|^2+y)^{-1}\rho(dy)$. Set
+Use the critical infinite free state and assume the [quantitative angular momentum estimate (1)](https://github.com/TheorySwampland/ising-model-cache/blob/0dd18ade0ad6215cea7328773518aaeaf87253e4/research/critical-3d-ising-lorentzian/work/spectral-binder-sum.md). In its Fourier convention the finite positive zero-transverse-momentum measure $\rho$ has radial comparison multiplier $\int(|k|^2+y)^{-1}\rho(dy)$. Set
 $$
  L(R)=\int e^{-R\sqrt y}\,\rho(dy),\qquad N_R=\rho([0,R^{-2}]).
 $$
@@ -8,7 +8,7 @@ From the [actual low-mass estimate](spectral-split.md), $N_R\sqrt{S(R^{-2})}\to\
 $$
     G(x)=\frac{L(|x|)}{4\pi |x|}(1+o(1)),\qquad R=|x|\to\infty,      \tag{1}
 $$
-uniformly in the lattice direction. Adopting also the [stretched infrared estimate (2)](https://github.com/ACACIA0047/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md), the condition on $N_R$ holds on all sufficiently large real radii. That input implies $S(R^{-2})/R^2\le C\exp[-c(\log R)^\zeta]$ for fixed $0<\zeta<1/3$, so $RN_R$ dominates every fixed power of $\log R$. This all-radius conclusion inherits the research status of both cited estimates. The radial amplitude $L(R)$ can tend to zero and need not be regularly varying.
+uniformly in the lattice direction. Adopting also the [stretched infrared estimate (2)](https://github.com/TheorySwampland/ising-model-cache/blob/1b5c6b95a32ef77e3d899b7b02b74aa10fb82838/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md), the condition on $N_R$ holds on all sufficiently large real radii. That input implies $S(R^{-2})/R^2\le C\exp[-c(\log R)^\zeta]$ for fixed $0<\zeta<1/3$, so $RN_R$ dominates every fixed power of $\log R$. This all-radius conclusion inherits the research status of both cited estimates. The radial amplitude $L(R)$ can tend to zero and need not be regularly varying.
 
 ## Positive smoothing and its absolute error
 

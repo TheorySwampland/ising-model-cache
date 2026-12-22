@@ -16,7 +16,7 @@ an independent audit or a proof of the original conformal-limit problem.
 ## 1. The inherited theorem resolves the earlier one-leg question
 
 The actual source is Phase 1, unit 3.3.3,
-[exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
+[exact-singleton-product-transport.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
 Theorem 1 and its Section 7. The whole source was read for this round.
 
 On a finite zero-field Ising graph with nonnegative pair couplings, let
@@ -227,7 +227,7 @@ weights. They do not discard an unsigned regression difference.
 ## 4. The latest relative pin estimate makes this accounting uniform
 
 This section uses, rather than re-proves, the new session-3 theorem in
-[pin-evolution.md](https://github.com/ACACIA0047/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
+[pin-evolution.md](https://github.com/TheorySwampland/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
 PE4 and PE10--PE13. Its setting is the original critical free state and a
 fixed nonzero nonnegative smooth compact profile `f`, with actual variance
 normalization
@@ -515,7 +515,7 @@ be promoted to a scale-uniform absolute lower bound merely by CT2 and
 repeated scalar block compression.
 
 **Publication-time scope comparison.** Session 8's concurrent
-[anchor-noise-threshold.md](https://github.com/ACACIA0047/ising-model-cache/blob/ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/anchor-noise-threshold.md),
+[anchor-noise-threshold.md](https://github.com/TheorySwampland/ising-model-cache/blob/ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/anchor-noise-threshold.md),
 AS17 and AS23, establishes a sampling threshold
 `b_a^2 a^-3 L^3 -> 0` for the cell-mass-preserving anchor source
 `sum_B (sum_{i in B}w_i) sigma_{a_B}`, with excess conditional noise at
@@ -662,13 +662,13 @@ attenuation; positive cubic information cannot simply be discarded.
 ## 7. Dependency and result ledger
 
 - **Inherited full one-leg theorem:** Phase-1 unit 3.3.3
-  [exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
+  [exact-singleton-product-transport.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
   Theorem 1 and Section 7. This resolves the earlier apparent one-leg gap.
 - **Existing pinned identity and pressure source input:** session-2
-  [conditional-nonlinearity.md](https://github.com/ACACIA0047/ising-model-cache/blob/b5775d1ec486153a2fba37a7ec23cbb7b6e922b5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md),
+  [conditional-nonlinearity.md](https://github.com/TheorySwampland/ising-model-cache/blob/b5775d1ec486153a2fba37a7ec23cbb7b6e922b5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md),
   CN2--CN3 and CN12--CN16.
 - **Newer relative regression input, credited to session 3:**
-  [pin-evolution.md](https://github.com/ACACIA0047/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
+  [pin-evolution.md](https://github.com/TheorySwampland/ising-model-cache/blob/39a4810d2c907ef780a912477bb43278d53adcad/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
   PE4 and PE10--PE13. That source also credits the original-model
   two-point bounds and its prior source-separation estimates. This note
   adopts its theorem and performs no independent audit.
@@ -679,7 +679,7 @@ attenuation; positive cubic information cannot simply be discarded.
   budgets remain valid; their earlier description of generic one-leg
   transport as open must be updated to the inherited theorem above.
 - **Related but distinct obstruction:** session-5
-  [scalar-influence-escape.md](https://github.com/ACACIA0047/ising-model-cache/blob/b5775d1ec486153a2fba37a7ec23cbb7b6e922b5/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/scalar-influence-escape.md)
+  [scalar-influence-escape.md](https://github.com/TheorySwampland/ising-model-cache/blob/b5775d1ec486153a2fba37a7ec23cbb7b6e922b5/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/scalar-influence-escape.md)
   concerns the effective interaction of raw sparse spins. The present
   ceiling instead concerns the explicit correlation-weighted source
   produced by CT1. No result from that obstruction is needed in the proof.

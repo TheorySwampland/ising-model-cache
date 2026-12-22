@@ -35,7 +35,7 @@ $$
  H_a(u)=\int_{[0,1]}\lambda^{(u-u_0)/a}\,dQ_{12}(\lambda),
  \qquad \operatorname{Re}u>u_0 .
 $$
-每个格点处表示的是同一源组随间距的实际矩。$0$ 处的谱原子取零于开半平面。正矩阵测度的非对角元总变差受两个对角质量几何平均控制。这两个质量是半边盒乘积的反射矩；普通 Wick 界与各单盒方差的共同上界即给 $|H_a|\le C_{k,D}$，和 $\ell,h$ 无关。平移后的盒方差也有同一界。这里使用的是有界盒磁化的矩，与格点自旋的逐点归一化界不同。[原格双反射与谱表示 (7)–(11)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+每个格点处表示的是同一源组随间距的实际矩。$0$ 处的谱原子取零于开半平面。正矩阵测度的非对角元总变差受两个对角质量几何平均控制。这两个质量是半边盒乘积的反射矩；普通 Wick 界与各单盒方差的共同上界即给 $|H_a|\le C_{k,D}$，和 $\ell,h$ 无关。平移后的盒方差也有同一界。这里使用的是有界盒磁化的矩，与格点自旋的逐点归一化界不同。[原格双反射与谱表示 (7)–(11)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 用 $v=u/g_\nu$ 比较 $H_a(g_\nu v)$ 和 $H_b(g_\nu v)$。两者在固定半平面 $\operatorname{Re}v>s/2$ 有共同界。若在 $v\in[s,2s]$ 上两个取整读数之差至多 $e$，Cauchy 导数界把两个全纯函数在这个实区间的差控制在 $e+C(a+b)/h$。取一个闭包包含在该半平面内的固定有界矩形，其内部包含整段 $[s,2s]$ 和点 $1$。从中删去该实线段。由最大值原理作用于差的对数，在 $1$ 处得到
 $$

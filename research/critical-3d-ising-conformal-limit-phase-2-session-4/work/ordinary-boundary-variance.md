@@ -40,12 +40,12 @@ exterior-source variance loss, but its variance-normalized source time
 diverges. No fixed normalized-time response floor is proved.
 
 The universal comparison used here is **inherited**, not new. Phase 1's
-[field-envelope-posterior-slack.md, Sections 1--2](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md)
+[field-envelope-posterior-slack.md, Sections 1--2](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md)
 already proves that all-plus pinning minimizes the covariance matrix
 among all patterns of any fixed observed set, and proves the associated
 nonlinear posterior and Gaussian-Schur comparisons. Its full proof was
 read for this continuation. The separate complete derivation in
-[fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+[fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 was also read. Both derive the comparison from Ding--Song--Sun's
 arbitrary-real-field covariance theorem by a Hessian and a two-ghost
 Schur complement. Ordinary GHS alone is not being used to compare
@@ -420,7 +420,7 @@ OB23--OB24 do not provide a floor for a fixed normalized source time.
 ## 6. A credited finite-annulus budget calibration
 
 Phase 1's
-[schur-pinning-capacity.md, equations (5)--(11)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md)
+[schur-pinning-capacity.md, equations (5)--(11)](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md)
 already proves the finite-field inverse-covariance comparison. For any
 finite observed set `I` containing `D`, let `C` be its zero-field
 covariance. Its consequence for a field `h>0` on `D` is

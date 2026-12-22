@@ -21,7 +21,7 @@ $$
 
 ## 有限泡积分时的似然
 
-在 $Q$ 记 $K_Q$ 为以 $K(x-y)$ 为核的算子，$K_n=P_n K_Q P_n$。设 $K_Q$ 为 HS，且 $\|K_Q\|_{\rm op}<\tau$。后一条件在缩小盒时自动成立，因为 $\|K_Q\|_{\rm op}\le\int_{Q-Q}K(z)dz$。$Y$ 有中心反号对称性。其偶阶矩密度 $s_{2j}$ 非负，几乎处处受仅由规则 $K$ 作成的 Wick 配对和支配。这一步只比较互不相同的连续点，完整接触收缩由独立分解另付。[规则矩的逐点 Wick 上盖 (4)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)
+在 $Q$ 记 $K_Q$ 为以 $K(x-y)$ 为核的算子，$K_n=P_n K_Q P_n$。设 $K_Q$ 为 HS，且 $\|K_Q\|_{\rm op}<\tau$。后一条件在缩小盒时自动成立，因为 $\|K_Q\|_{\rm op}\le\int_{Q-Q}K(z)dz$。$Y$ 有中心反号对称性。其偶阶矩密度 $s_{2j}$ 非负，几乎处处受仅由规则 $K$ 作成的 Wick 配对和支配。这一步只比较互不相同的连续点，完整接触收缩由独立分解另付。[规则矩的逐点 Wick 上盖 (4)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md)
 
 设 $L_n$ 是投影数据在 $Z$ 下相对于 $W_\tau$ 的密度。给定 $y_i=Y(e_i)$ 时它是普通平移高斯密度的混合。以 $y'$ 为独立副本，对高斯变量积分得
 $$

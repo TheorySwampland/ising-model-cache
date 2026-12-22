@@ -30,7 +30,7 @@ corresponding boundary multiplicities; the proof below works with
 these as well.
 
 Session 6's [weak-even-fk-comparison.md, WE30–WE35, at commit
-756b875](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md)
+756b875](https://github.com/TheorySwampland/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md)
 uses the complete remainder to bracket the actual sign law between
 pair models whose nearest-neighbor couplings differ from PR1 by
 \(O(g^{-2})\), and obtains

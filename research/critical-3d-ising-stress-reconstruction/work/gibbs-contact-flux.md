@@ -1,6 +1,6 @@
 # Removing the white part of the Ward problem on the original magnetic sequence
 
-Use the window and magnetic normalization in [the foundation](../input/foundation.md). Let the actual law along an arbitrary sequence of real meshes converge to $X$, and let its covariance be $c\delta+C_0$. The [Gibbs cell splitting theorem](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md) constructs fields on those very spins,
+Use the window and magnetic normalization in [the foundation](../input/foundation.md). Let the actual law along an arbitrary sequence of real meshes converge to $X$, and let its covariance be $c\delta+C_0$. The [Gibbs cell splitting theorem](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md) constructs fields on those very spins,
 $$
  Y_j(f)=\mathbb E[X_j(f)\mid\mathcal G_j],\qquad Z_j(f)=X_j(f)-Y_j(f),
  \qquad (Z_j,Y_j)\longrightarrow(W_c,Y).

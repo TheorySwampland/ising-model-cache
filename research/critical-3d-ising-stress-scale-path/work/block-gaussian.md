@@ -101,5 +101,5 @@
 
 在分离几何中，取几何支集与磁支集各有正宏观距离，且两磁支集彼此分离。对充分小的 $b/R$，各几何项接触的室不含磁源，两磁源也没有共室项。设 $Y_f=E[X(f)\mid\eta]$，则 (2) 精确化为 $E[(s_0-ES)Y_fY_g]$。原键通量的墙得分仍是它在真实临界墙边缘下的条件得分。这一项可随墙间距改变而放大。室内条件高斯性不控制它对两磁源的带符号响应，也不提供应力紧性。原生力在室内写作 (4) 时乘的是 $h$；要达到应力目标，仍须在 $\nabla h$ 的支集上提供统一局部通量，并返回同一磁极限。相同术语下，这两种几何源的支持和算符义务不同。
 
-[contact]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
-[multipole]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md
+[contact]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
+[multipole]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md

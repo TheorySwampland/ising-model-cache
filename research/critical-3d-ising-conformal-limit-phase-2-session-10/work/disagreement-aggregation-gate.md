@@ -1,7 +1,7 @@
 # A paid disagreement-curvature gate on a homogeneous critical rectangle
 
 Date: 2026-10-29 (UTC). Session-10 eighth exploration batch, starting at
-ACACIA0047/ising-model-cache,
+TheorySwampland/ising-model-cache,
 cda7b232ea2e2dd6aaf430f2127e4e5f292209d8.
 The root instructions and complete current unit ENTRY were read
 afresh. This is author exploration and a new exact computation.
@@ -649,27 +649,27 @@ remaining scale requirement.
 ### Publication source synchronization
 
 A bounded read-only synchronization at
-[48c9ff93dc64f880e7aa12d64d5528021dff930c](https://github.com/ACACIA0047/ising-model-cache/tree/48c9ff93dc64f880e7aa12d64d5528021dff930c)
+[48c9ff93dc64f880e7aa12d64d5528021dff930c](https://github.com/TheorySwampland/ising-model-cache/tree/48c9ff93dc64f880e7aa12d64d5528021dff930c)
 checked the new session-1
-[status](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md)
+[status](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md)
 and directly relevant statements. The
-[QP Gaussian parity theorem](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-22.md),
+[QP Gaussian parity theorem](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-22.md),
 QP1 and QP11--QP14, removes the earlier weak-coupling restriction
 on free forests, while its general cyclic interface still requires
 central symmetry of the original independent-overlap law, the
 actual posterior covariance budget, and the same-source even
 variance budget. The biased folded law (DG2) is not that centrally
 symmetric prior; (DG7) does not supply those channel hypotheses.
-[VS14--VS22](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-22.md)
+[VS14--VS22](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-22.md)
 pays them on forests of edge and triangle blocks, observing the
 original vertices and hiding the source-free star centers.
-[DP10--DP19](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-perturbation-22.md)
+[DP10--DP19](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-perturbation-22.md)
 also supplies a finite-budget cyclic Gaussian window: it applies
 to this fixed prism by adding the 33 edges outside a spanning
 tree, with total added coupling \(33\beta\). The corresponding
 budget grows extensively for growing cubic boxes and does not
 pay the variance capture needed to transfer (DG12).
-[BI8--BI9](https://github.com/ACACIA0047/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-block-22.md)
+[BI8--BI9](https://github.com/TheorySwampland/ising-model-cache/blob/48c9ff93dc64f880e7aa12d64d5528021dff930c/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-block-22.md)
 now retains both interior sources and complete interior records
 on two-terminal block forests, assuming a bounded transmission
 constant \(L_{\rm tr}\), positive uniform active-block terminal

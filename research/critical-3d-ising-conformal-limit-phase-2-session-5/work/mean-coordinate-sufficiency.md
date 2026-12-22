@@ -538,7 +538,7 @@ non-Gibbsianness in the usual continuity sense.
   retained mean field. The present note supplies the different,
   source-independent complete-spin reconstruction kernel.
 - At publication synchronization, session 9's
-  [growing contact replacement](https://github.com/ACACIA0047/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/growing-contact-replacement.md),
+  [growing contact replacement](https://github.com/TheorySwampland/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/growing-contact-replacement.md),
   GR11--GR21, was read at its precise scope. It already proves
   conditional boundary replacement in the distribution topology
   with a susceptibility budget, for general fixed local records
@@ -548,7 +548,7 @@ non-Gibbsianness in the usual continuity sense.
   blocks, the field-uniform DSS Hessian, and explicit comparison
   kernels for the complete spin experiment. No priority is claimed
   for conditional projection preserving a macroscopic field.
-- That unit's [nonlinear contact actions](https://github.com/ACACIA0047/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/nonlinear-contact-actions.md),
+- That unit's [nonlinear contact actions](https://github.com/TheorySwampland/ising-model-cache/blob/ee7b1254488cc5b0127ad6350232ca9352404b52/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/nonlinear-contact-actions.md),
   NA18--NA24, retains an even action and possible scalar source
   translation at its larger contact strength. The weak-source
   estimates here do not authorize deleting a vanishing zero-source

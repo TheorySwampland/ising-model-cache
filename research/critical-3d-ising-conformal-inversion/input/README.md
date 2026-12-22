@@ -13,11 +13,11 @@
 3. 读 [direction.md](direction.md)，持有完整证明粗图并选择进入点。
 4. 按下列顺序进入决定本路线的原稿，其余引用随所用节点读取：
 
-- [角向信息的二次增长与后验相消](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)）。
-- [球面角向响应的原格表示](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-response.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-response.md)）。
-- [正包络的损失与相消障碍](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)）。
-- [固定噪声的投影 Ward score](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/projected-ward-score.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/projected-ward-score.md)）。
-- [球面信息与全场共形刚性](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md)（[固定版本](https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md)）。
+- [角向信息的二次增长与后验相消](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)）。
+- [球面角向响应的原格表示](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-response.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-response.md)）。
+- [正包络的损失与相消障碍](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)）。
+- [固定噪声的投影 Ward score](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/projected-ward-score.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/projected-ward-score.md)）。
+- [球面信息与全场共形刚性](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md)）。
 
 ## 当前方法基线
 

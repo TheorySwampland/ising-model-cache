@@ -37,5 +37,5 @@ $\psi$ 是半径 $1/10$ 内的非负非零 bump。$h_1^0$ 就是前稿的 $h_0$�
 
 这个区别也可用原格有限矩阵直接检测。在可数族中额外预留一个两源测试 $\tau_*$，从稠密基的其它槽不删任何项。在该行右端固定增加一，其余所有行仍用原格接触；仍有同一满秩解、相同的缓慢系数预算和支撑界。在稠密集合的其它每一项上该序列最终通过原 Ward，却在 $\tau_*$ 上最终误配恰好一。若其两磁散度读数在相应紧支测试球上有一致的分布半范数界，由稠密性及真实 Ward 的连续性（乘积测试可逐槽逼近）将迫使这项误差也趋零，矛盾。因此如此制造的序列缺少该种统一界。即使系数可在原格 cutoff 中任意缓慢增长，有限实测归一化或稠密集的逐项收敛也不能支付这个代价。在未更改右端的正向构造中，如何既消去所有零接触位移的读数、又在同一组测试球上控制插入，仍是回传到完整原应力的关键。
 
-[contact]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/401945b6f20c605bc9c1f8377585992d3ca868fc/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[contact]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/401945b6f20c605bc9c1f8377585992d3ca868fc/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md

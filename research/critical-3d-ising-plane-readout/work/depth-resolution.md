@@ -11,7 +11,7 @@
  |\widehat h(k)|^2\left|\int l(u)e^{-u\omega}du\right|^2
  (e^{-s_1\omega}+\alpha e^{-s_2\omega})(e^{-s_1\omega}-e^{-s_2\omega}).
 \]
-接触项因两侧支撑分离而消失。曲率下界确保每个极限的非接触谱都非零，因此该积分严格正；切向窗在原点附近非零。由 $E[XY]\ge0$，$A-E[YA]Y$ 与 $X$ 的协方差在每个此类极限严格正。按[面投影的频带公式与归一紧性](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)从反例宽抽子列，得到统一正下界；两脉冲的二阶矩也一致有界。
+接触项因两侧支撑分离而消失。曲率下界确保每个极限的非接触谱都非零，因此该积分严格正；切向窗在原点附近非零。由 $E[XY]\ge0$，$A-E[YA]Y$ 与 $X$ 的协方差在每个此类极限严格正。按[面投影的频带公式与归一紧性](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)从反例宽抽子列，得到统一正下界；两脉冲的二阶矩也一致有界。
 
 **一个实数读数中的两个磁化。** 为使 $\alpha$ 的选择不影响下述计数，先用 $X_1$ 的标准差作公单位，此时两个镜像读数暂记 $(y_1,y_2)$；换回完整窗的自归一只需除以有一致正上下界的因子。每个 $R$ 的可能值对至多有 $2^{C_0 R^3}$ 个。在所有整数 $R$ 上排除可数多个斜率后，实数 $y_1+\alpha y_2$ 唯一确定这两个磁读数，故 $A$ 可从 $Y$ 精确求出。扣去 $E[YA]Y$ 后用 Cauchy–Schwarz，得 (1) 的无噪声式。
 

@@ -1,6 +1,6 @@
 # 近临界混合温场的去边骨架与热浴时钟
 
-2026-12-01。三维最近邻纯模型在 \(p_*=3/2\) 分支上的临界等温线 \(m(\beta_c,h)=h^{4/9+o(1)}\) 已由 *field-scale-orbit* 给出。它所引的 *magnetic-mass-bound* 已在临界等温线上保留任意预删物理键并证明三维折叠集判据。本文的 (5) 将代价写成实际的有限半径二点和，并对整段目标温度使用同一见证，用于混合温场、同一自由盒内的严格记录及热浴的物理时间。[已有的临界等温线](../../critical-3d-ising-lorentzian/work/field-scale-orbit.md) · [此前三维去边估计 (8)、(19)、(27)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md)
+2026-12-01。三维最近邻纯模型在 \(p_*=3/2\) 分支上的临界等温线 \(m(\beta_c,h)=h^{4/9+o(1)}\) 已由 *field-scale-orbit* 给出。它所引的 *magnetic-mass-bound* 已在临界等温线上保留任意预删物理键并证明三维折叠集判据。本文的 (5) 将代价写成实际的有限半径二点和，并对整段目标温度使用同一见证，用于混合温场、同一自由盒内的严格记录及热浴的物理时间。[已有的临界等温线](../../critical-3d-ising-lorentzian/work/field-scale-orbit.md) · [此前三维去边估计 (8)、(19)、(27)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md)
 
 取 \(t=\beta_c-\beta>0,\ h>0,\ a=\max\{t,h^{2/3}\}\)，其中 \(h\) 是每个站点相同的普通磁场，场项为 \(h\sum_x\sigma_x\)。记 \(C_{\beta,h}(x,y)\) 为无限体积截断二点，\(m=\lim_{r\to\infty}-r^{-1}\log C_{\beta,h}(0,re_1)\)，\(\chi=\sum_x C_{\beta,h}(0,x)\)，\(M(\beta,h)=\langle\sigma_0\rangle_{\beta,h}\)。在 \(p_*=3/2\) 分支上，沿任意 \(a\downarrow0\) 的混合温场序列，真正截断二点的轴向逆长度及磁化率满足
 \[

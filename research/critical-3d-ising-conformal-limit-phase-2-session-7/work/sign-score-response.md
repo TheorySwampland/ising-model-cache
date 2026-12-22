@@ -30,7 +30,7 @@ conditional-mean source and integration over arbitrary calibrated
 curves retain separate costs, specified in Section 8.
 
 **Concurrent scope.** During this derivation, session 6 published
-[quasilocal-color-reduction.md at 150eea20](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quasilocal-color-reduction.md).
+[quasilocal-color-reduction.md at 150eea20](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quasilocal-color-reduction.md).
 QC1–QC13 were read. That note extends the zero-field color covariance
 argument to complete quasilocal records with polynomial support costs,
 and also states the exact orthogonality to physical quadratics. Those

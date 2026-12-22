@@ -83,10 +83,10 @@ $$
 
 还有一个固定磁测试的结论。令 $\mu_j$ 为同一紧致归一化族中的实际切线，并使其完整二点分布趋于上述某个有限谱 $K$。任一子极限仍为实际磁场切线，既有统一矩界保证混合矩及二点都通过该极限。有限谱定理将该协方差纤维中的每一个子极限都识别为同一 Gaussian 律。因此 $\mu_j$ 的所有固定光滑磁腿矩均趋于 $K$ 的 Wick 值。在固定紧支的光滑测试球上，统一矩包络和较低范数有限网还给一致收敛。这里的紧致性推论没有给出关于谱误差的收敛速率；式 (4) 的局部分离测试才有写出的常数。
 
-[analytic]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
-[endpoint]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+[analytic]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+[endpoint]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
 [aiz]: https://arxiv.org/html/2112.04248
-[sus]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
-[stress]: https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
+[sus]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/susceptibility-shear.md
+[stress]: https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md
 
 [等距球壳的有限秩检验](spectral-window.md)中的 Hankel 矩阵一旦退化，本定理即适用，包括首一核多项式在 $t=1$ 有根且有其它根的情形。

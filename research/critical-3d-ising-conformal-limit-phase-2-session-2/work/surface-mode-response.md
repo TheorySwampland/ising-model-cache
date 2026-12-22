@@ -601,7 +601,7 @@ explicit/collective magnetic split are IA6--IA20 of
 named Phase 1 signed input retained in (SMR9).
 
 The concurrent session-1
-[magnetic-interface-01.md at c0d38e2](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-interface-01.md)
+[magnetic-interface-01.md at c0d38e2](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-interface-01.md)
 was previously read in full and is kept read-only. Its
 RC5--RC8 give odd-sector operator dissipation, a surface
 resolvent, and a finite-field extension under its stated
@@ -611,7 +611,7 @@ on the active face. It controls their exponential moments as
 well as their covariance. No priority claim is made for this
 finite reflection-positivity mechanism.
 
-During integration, session-1 [interface-boundary-01.md at 938e0e7](https://github.com/ACACIA0047/ising-model-cache/blob/938e0e7dfd1dc2bce65dcb9296a7456289573e51/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-01.md) was read in full and kept read-only. Its HB9--HB19 give the complementary even-sector inverse-covariance comparison and half-boundary magnetization feedback, with the actual-field threshold q_h=J||C_(H,h)|_(F x F)||_op below Q_J=2J/(1-e^(-2J)); HB22--HB29 identify a finite-graph obstruction to a graph-independent extension beyond that threshold. Those statements retain their named signed fourth-form input and their unproved critical-rectangle spectral hypothesis. The present public odd-source Gaussian bound does not imply that even-sector hypothesis. The one-bridge partition identity (SMR26) is an elementary one-edge instance of its complete boundary-subset formula HB5; here it is used only to exhibit the specific information absent from zero-field odd surface data, without a claim of a new bridge expansion.
+During integration, session-1 [interface-boundary-01.md at 938e0e7](https://github.com/TheorySwampland/ising-model-cache/blob/938e0e7dfd1dc2bce65dcb9296a7456289573e51/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-01.md) was read in full and kept read-only. Its HB9--HB19 give the complementary even-sector inverse-covariance comparison and half-boundary magnetization feedback, with the actual-field threshold q_h=J||C_(H,h)|_(F x F)||_op below Q_J=2J/(1-e^(-2J)); HB22--HB29 identify a finite-graph obstruction to a graph-independent extension beyond that threshold. Those statements retain their named signed fourth-form input and their unproved critical-rectangle spectral hypothesis. The present public odd-source Gaussian bound does not imply that even-sector hypothesis. The one-bridge partition identity (SMR26) is an elementary one-edge instance of its complete boundary-subset formula HB5; here it is used only to exhibit the specific information absent from zero-field odd surface data, without a claim of a new bridge expansion.
 
 The new paid statements are (SMR1), (SMR14)--(SMR20), and the
 logarithmic remainder (SMR2)/(SMR23). The exact response split

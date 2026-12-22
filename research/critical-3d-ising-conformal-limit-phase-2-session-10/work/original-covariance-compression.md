@@ -701,7 +701,7 @@ scope sections were read at main
 note depends on extending those results beyond their stated scope.
 
 Session 2's BNR1 and Section 7 of
-[balaban-nonlinear-response.md](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-nonlinear-response.md)
+[balaban-nonlinear-response.md](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-nonlinear-response.md)
 give an actual nonlinear covariance envelope and a paid real-source
 neighborhood. The open-cell interiors are fixed and the separator is
 hidden; the covariance of the retained means remains outside that
@@ -711,7 +711,7 @@ uniqueness and the normalization-preserving signed-suppression
 construction. Their explicit chart and boundary conditions are
 retained, rather than replaced by a new full-core regularity claim.
 
-[balaban-reference-measure.md](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-reference-measure.md),
+[balaban-reference-measure.md](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-reference-measure.md),
 Section 10, genuinely removes true initialization for its finite
 original-volume reference: the normalized law, direct sampler,
 complete spin reconstruction and exact rejection correction are
@@ -719,13 +719,13 @@ specified. Its strong interiors remain, and its exposed sampling
 cost can be exponentially poor. It would be incorrect to repeat the
 earlier claim that only a true-law-initialized trajectory is available.
 This reconstruction does not itself furnish a small orientation code.
-[balaban-retained-density.md](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-retained-density.md),
+[balaban-retained-density.md](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-retained-density.md),
 Section 7, controls the actual reweighted exceptional density on its
 comparable finite tilt/observation volumes; it does not assert local
 retained control under arbitrarily large distant tilts.
 
 Session 5's
-[mean-coordinate-sufficiency.md](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/mean-coordinate-sufficiency.md),
+[mean-coordinate-sufficiency.md](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/mean-coordinate-sufficiency.md),
 MS1--MS24 and MS25--MS27, supplies a global zero-source conditional
 reconstruction for weak macroscopic magnetic experiments. Exact
 means preserve off-diagonal block covariance with a stated diagonal

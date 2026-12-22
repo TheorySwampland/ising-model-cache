@@ -15,7 +15,7 @@ The external-to-unit input is PC1 and PC20 of the native-path exploration. On it
  L_R=\min\{\log(2+R),\,1+\chi_R^{2/3}/R\}.
  \tag{1}
 \]
-Their \(\delta_R\) is one half of the normalized fourth deficit. These bounds use the proposed Ising proofs at their recorded scope; the critical-scale current and susceptibility estimates are adopted here. [Native-path floor PC1 and PC20](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md) · [Scope of the written audit](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-binder-floor.md)
+Their \(\delta_R\) is one half of the normalized fourth deficit. These bounds use the proposed Ising proofs at their recorded scope; the critical-scale current and susceptibility estimates are adopted here. [Native-path floor PC1 and PC20](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md) · [Scope of the written audit](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-binder-floor.md)
 
 The very same \(R\) work for every fixed nonzero nonnegative smooth compact \(\varphi\). Let \(\mathcal Q(w)=(-\kappa_4(\sum_x w_x\sigma_x))^{1/4}\) on nonnegative summable weights. The signed four-point inequality gives coordinatewise monotonicity of \(\mathcal Q\). The positive-cone Minkowski theorem gives its triangle inequality and translation invariance. Choose a lattice cube of side \(m\asymp_\varphi R\) on which \(\varphi(\cdot/R)\ge c_\varphi>0\); tile the lattice by its translates. For each tile an integer translate of \(\varphi(\cdot/R)\), multiplied by \(c_\varphi^{-1}\sup_{\rm tile} g_R\), dominates \(g_R\) on that tile. Gaussian decay gives a uniformly bounded sum of the multipliers. Apply positivity, Minkowski, and summable truncation to deduce \(\mathcal Q(g_R)\le C_\varphi\mathcal Q(\varphi(\cdot/R))\). In the other direction \(\varphi(x/R)\le C_\varphi g_R(x)\) everywhere. Covariance positivity gives \(V_R\le C_\varphi^2\operatorname{Var}(\sum g_R\sigma)\). Hence
 \[
@@ -23,7 +23,7 @@ The very same \(R\) work for every fixed nonzero nonnegative smooth compact \(\v
  \qquad D_R\ge c'_\varphi R^{-1/2}
  \tag{2}
 \]
-on the sequence of (1). [Positive-cone triangle inequality, §7](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) · [Compact-probe tiling](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+on the sequence of (1). [Positive-cone triangle inequality, §7](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) · [Compact-probe tiling](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 We use \(\chi_{AR}\le C_A\chi_R\) for every fixed \(A>1\). Indeed, a cube of side at least \(4AR\) has block variance at least \(c_A R^3\chi_{AR}\) by counting overlaps. Cover it by a bounded number of translates of a cube of side \(\lfloor R\rfloor\); positivity and the \(L^2\) triangle inequality bound the same variance above by \(C_A R^3\chi_R\). Applying the lower overlap estimate inside the positive cube of \(\varphi\) and this doubling comparison yields \(d_R\le C_\varphi/\chi_R\). In particular \(d_R\le C_\varphi R^{-3/2}\) on (1).
 
@@ -77,7 +77,7 @@ In particular \(\mathcal C_R(t,0)=-\mathbb E[Y_t h_3(Y_0)]/6\) for the stationar
                  \le\ \frac{D_R}{6}.
  \tag{6}
 \]
-The factor of \(h^3\) and the normalization \(M(h)\) in this definition remove the exactly calibrated linear response at every \(R\). [Lee–Yang comparison CA9](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
+The factor of \(h^3\) and the normalization \(M(h)\) in this definition remove the exactly calibrated linear response at every \(R\). [Lee–Yang comparison CA9](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
 
 Fix \(H_0<\infty\). Uniformly on \(|h|\le H_0\), the positive-probe sub-Gaussian moment bound \(1\le M(h)\le e^{h^2/2}\), Taylor's formula and the bounds on \(\cosh\) give
 \[

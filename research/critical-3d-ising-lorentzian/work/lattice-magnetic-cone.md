@@ -27,7 +27,7 @@ $$
     F(\tau,k_1,k_2)+F(\tau+\pi,k_1+\pi,k_2)\big] .             \tag{3}
 $$
 
-从原 Fourier 积分作环面群同态的两条原像求和即可。原格在 $t+x=j$、$t-x=j$ 上都关于任一整数 $j$ 反射正；这些顶点平面将最近邻图切开，给定平面自旋后两侧为反射副本，反射积的期望是条件期望的平方。可取对称有限自由域后耗尽。这两个反射族在偶子格上恰为 $u\mapsto j-u$、$v\mapsto j-v$，含整数切面与半整数切面。另一坐标和 $y$ 在各自的反射中保持原值。[原论文的偶子格转移与折叠，命题 5.4 及式 (5.21)](https://arxiv.org/html/1912.07973v4#S5.SS3) · [原格点对角反射的条件平方](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md)
+从原 Fourier 积分作环面群同态的两条原像求和即可。原格在 $t+x=j$、$t-x=j$ 上都关于任一整数 $j$ 反射正；这些顶点平面将最近邻图切开，给定平面自旋后两侧为反射副本，反射积的期望是条件期望的平方。可取对称有限自由域后耗尽。这两个反射族在偶子格上恰为 $u\mapsto j-u$、$v\mapsto j-v$，含整数切面与半整数切面。另一坐标和 $y$ 在各自的反射中保持原值。[原论文的偶子格转移与折叠，命题 5.4 及式 (5.21)](https://arxiv.org/html/1912.07973v4#S5.SS3) · [原格点对角反射的条件平方](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/reflection-rigidity.md)
 
 因此固定另一频率及 $k_2$ 后，$F_{\rm e}$ 关于每个法向频率 $z=\alpha,\beta$ 分别是圆周 Poisson 核的正混合：
 
@@ -43,7 +43,7 @@ $$
 
 给定非零的横频中心 $a\in[-\pi,\pi]$，取局部实提升，在 $(\alpha,\beta)=(a,-a)$ 附近考虑宽度 $\epsilon |a|$ 的固定比例方框。对任一纤维的 (4)，当实 $z_0$ 离 $2\pi\mathbb Z$ 的距离 $\asymp |a|$，它在复圆 $|z-z_0|<c_0|a|$ 全纯，模至多 $C F_{\rm e}(z_0)$。确实，对 $0\le\lambda<1$，两因子 $|1-\lambda e^{\pm i z_0}|$ 均为 $[(1-\lambda)^2+4\lambda\sin^2(z_0/2)]^{1/2}$；取足够小的绝对 $c_0$，复扰动不超过该分母的一半。用核的正性积分可得该界。若在纤维上只知几乎处处的实值，可在框中选典型实参考点，或由正核的实比值延拓。由 (2)、(3)，这两个方向的局部共同上盖为 $C/|a|^2$：未折叠一项的 $k_1$ 离零有固定比例 $|a|$，折入的一项的 $\tau+\pi$ 离零有固定距离。
 
-一维纤维的延拓须合成两个变量的同一全纯代表。缩小绝对常数 $\epsilon$，使框的每个实区间在固定另一变量时，各自有参数为 $8$ 的 Bernstein 椭圆延拓与上述共同模界。张量 Chebyshev 系数 $A_{mn}$ 按两种积分次序分别估计，得 $|A_{mn}|\le C|a|^{-2}8^{-\max(m,n)}$。故该级数在两个更小参数（例如 $3/2$）的椭圆乘积上正规收敛，实区域上由多项式完备性几乎处处等于原密度。由此在较小实框上共同向两个坐标复移 $z$，允许 $|z|<c_1|a|$。取可数个框覆盖 $k_1\ne0$，由 Fubini 对几乎每对 $(k_1,k_2)$，函数 $F_{\rm e}(\tau+k_1,\tau-k_1,k_2)$ 在 $|\tau|<c_2|k_1|$ 有全纯代表，与原实轴纤维几乎处处相等。这里 $k_2$ 只作参数。可数框的较小内区仍能覆盖，常数统一。[连续极限中同一张量系数论证，式 (26)–(27)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
+一维纤维的延拓须合成两个变量的同一全纯代表。缩小绝对常数 $\epsilon$，使框的每个实区间在固定另一变量时，各自有参数为 $8$ 的 Bernstein 椭圆延拓与上述共同模界。张量 Chebyshev 系数 $A_{mn}$ 按两种积分次序分别估计，得 $|A_{mn}|\le C|a|^{-2}8^{-\max(m,n)}$。故该级数在两个更小参数（例如 $3/2$）的椭圆乘积上正规收敛，实区域上由多项式完备性几乎处处等于原密度。由此在较小实框上共同向两个坐标复移 $z$，允许 $|z|<c_1|a|$。取可数个框覆盖 $k_1\ne0$，由 Fubini 对几乎每对 $(k_1,k_2)$，函数 $F_{\rm e}(\tau+k_1,\tau-k_1,k_2)$ 在 $|\tau|<c_2|k_1|$ 有全纯代表，与原实轴纤维几乎处处相等。这里 $k_2$ 只作参数。可数框的较小内区仍能覆盖，常数统一。[连续极限中同一张量系数论证，式 (26)–(27)](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
 
 在 (3) 中，$F(\tau+\pi,k_1+\pi,k_2)$ 本身由**原时间方向**的 (4) 在 $\tau=0$ 的一个固定复邻域全纯，因其法向中心是 $\pi$。从两倍折叠密度中减去它，得到原 $F(\tau,k_1,k_2)$ 在 $|\tau|<c_3|k_1|$ 的全纯代表。这一步没有假定两个被折叠的谱之差仍为正。
 

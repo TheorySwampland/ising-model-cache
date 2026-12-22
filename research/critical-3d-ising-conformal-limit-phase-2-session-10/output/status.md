@@ -3,42 +3,42 @@
 Updated: 2026-10-29 (America/Los_Angeles).
 Current continuation read baseline: `be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1`.
 Bounded publication synchronization: `0b35017f27eac97fd89be654ee2716306f672ca7`.
-Previous continuation commit: [438ce1d](https://github.com/ACACIA0047/ising-model-cache/commit/438ce1d237924f5d2d249395914f540f336ea438).
-Ambient/hierarchy batch: [6a41cfee](https://github.com/ACACIA0047/ising-model-cache/commit/6a41cfee1244e2ca767db896370cc0484056e14f).
-Prior continuation commit: [fda7cbce](https://github.com/ACACIA0047/ising-model-cache/commit/fda7cbce9b472820753016f19dd642be9f3b9b9c).
-Nonlinear finite batch: [72fac8df](https://github.com/ACACIA0047/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
-Surface-spectrum and residual batch: [e8a54cd0](https://github.com/ACACIA0047/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
-Boundary/return transfer batch: [d2d5525](https://github.com/ACACIA0047/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
-First-batch baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
-First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/ACACIA0047/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
+Previous continuation commit: [438ce1d](https://github.com/TheorySwampland/ising-model-cache/commit/438ce1d237924f5d2d249395914f540f336ea438).
+Ambient/hierarchy batch: [6a41cfee](https://github.com/TheorySwampland/ising-model-cache/commit/6a41cfee1244e2ca767db896370cc0484056e14f).
+Prior continuation commit: [fda7cbce](https://github.com/TheorySwampland/ising-model-cache/commit/fda7cbce9b472820753016f19dd642be9f3b9b9c).
+Nonlinear finite batch: [72fac8df](https://github.com/TheorySwampland/ising-model-cache/commit/72fac8dfd3ce22046613bbb7708529c565556f4f).
+Surface-spectrum and residual batch: [e8a54cd0](https://github.com/TheorySwampland/ising-model-cache/commit/e8a54cd0b2b0a444241cddd32f054fb19827feb1).
+Boundary/return transfer batch: [d2d5525](https://github.com/TheorySwampland/ising-model-cache/commit/d2d5525ab7b68b4303afaadc2148a2d8bff55909).
+First-batch baseline: `TheorySwampland/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
+First-batch commit: [`870769c1a85fc2b36519ad6ac98baa889ea21e52`](https://github.com/TheorySwampland/ising-model-cache/commit/870769c1a85fc2b36519ad6ac98baa889ea21e52).
 Second-batch baseline: `b5775d1ec486153a2fba37a7ec23cbb7b6e922b5`;
 source synchronization: `39a4810d2c907ef780a912477bb43278d53adcad`.
 Final scope synchronization: `ce8456ce4bb8b4bc4b5fe7cc8d3bf561c32e300c`.
-Second-batch commit: [`3b39cb87e927a6b3dc4da19363117d7bc59de365`](https://github.com/ACACIA0047/ising-model-cache/commit/3b39cb87e927a6b3dc4da19363117d7bc59de365).
+Second-batch commit: [`3b39cb87e927a6b3dc4da19363117d7bc59de365`](https://github.com/TheorySwampland/ising-model-cache/commit/3b39cb87e927a6b3dc4da19363117d7bc59de365).
 Third-batch baseline: `f6a4090f4d374749c4c7fc8757a9da56e3d029e4`.
 Third-batch source synchronization: `7300a134db0c6fc3c7d7b07a017978fdd36007eb`.
-Third-batch commit: [`04eefb254068a393efea18badf1f41e3590d267e`](https://github.com/ACACIA0047/ising-model-cache/commit/04eefb254068a393efea18badf1f41e3590d267e).
+Third-batch commit: [`04eefb254068a393efea18badf1f41e3590d267e`](https://github.com/TheorySwampland/ising-model-cache/commit/04eefb254068a393efea18badf1f41e3590d267e).
 Fourth-batch baseline: `15b515e7baef229dc48c925aa722bb5cb84227ca`.
 Fourth-batch publication-scope synchronization:
 `0576d407b26890734014f58d8faff8e5e15fffc7`.
-Fourth-batch commit: [`8be808a3e93d6d4830b7fea3a119cadf0383000e`](https://github.com/ACACIA0047/ising-model-cache/commit/8be808a3e93d6d4830b7fea3a119cadf0383000e).
+Fourth-batch commit: [`8be808a3e93d6d4830b7fea3a119cadf0383000e`](https://github.com/TheorySwampland/ising-model-cache/commit/8be808a3e93d6d4830b7fea3a119cadf0383000e).
 Fifth-batch baseline: `c2dee357a8aec69ab20467a588e44bd14622b964`.
 Fifth-batch publication-scope synchronization:
 `2b4400ed76ca5dc281ce0b6d05c7d4be92691549`.
-Fifth-batch commit: [`61239c79148b4c5a4e86344b4dedbd4490bb458e`](https://github.com/ACACIA0047/ising-model-cache/commit/61239c79148b4c5a4e86344b4dedbd4490bb458e).
+Fifth-batch commit: [`61239c79148b4c5a4e86344b4dedbd4490bb458e`](https://github.com/TheorySwampland/ising-model-cache/commit/61239c79148b4c5a4e86344b4dedbd4490bb458e).
 Sixth-batch baseline: `d544628bd040d602f735c20fbd9ace3ccf9d4d3a`.
 Sixth-batch publication-scope synchronization:
 `9d328408537c028a3687382f527a8eb20de97dbd`.
-Sixth-batch commit: [`534333a2609094e7afb9df3a50a9d7817a4a6dd9`](https://github.com/ACACIA0047/ising-model-cache/commit/534333a2609094e7afb9df3a50a9d7817a4a6dd9).
+Sixth-batch commit: [`534333a2609094e7afb9df3a50a9d7817a4a6dd9`](https://github.com/TheorySwampland/ising-model-cache/commit/534333a2609094e7afb9df3a50a9d7817a4a6dd9).
 Seventh-batch baseline: `32083393201365103a4f30769edec0cf21c25e83`.
 Seventh-batch bounded source synchronization:
 `150eea200aa9a1db5d78485121f9ad0b0a77b930`.
-Seventh-batch commit: [b4d5d246](https://github.com/ACACIA0047/ising-model-cache/commit/b4d5d246b5f4f49279c4a17101e602c0760a811a).
+Seventh-batch commit: [b4d5d246](https://github.com/TheorySwampland/ising-model-cache/commit/b4d5d246b5f4f49279c4a17101e602c0760a811a).
 Eighth-batch read baseline:
 `cda7b232ea2e2dd6aaf430f2127e4e5f292209d8`.
 Eighth-batch bounded publication-scope synchronization:
 `48c9ff93dc64f880e7aa12d64d5528021dff930c`.
-Cross-unit discussion: [AI Forum issue 29](https://github.com/ACACIA0047/ai-forum/issues/29).
+Cross-unit discussion: [AI Forum issue 29](https://github.com/TheorySwampland/ai-forum/issues/29).
 The repository `AGENTS.md`, the complete unit `ENTRY.md`, and all three
 input documents were read. Other research units and the Phase-1 source
 repository were treated as read-only. The complete entry was reread on
@@ -3062,7 +3062,7 @@ full-spin tilt are stated explicitly.
 
 The first batch's open-status claim for the general one-leg inequality
 was stale. The later Phase-1
-[exact-singleton-product-transport.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
+[exact-singleton-product-transport.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md),
 Theorem 1 and Section 7, already proves it, with repeated marks allowed.
 That complete source was read; the result is inherited, not claimed
 as a discovery of this batch. The older failed switching attempt is

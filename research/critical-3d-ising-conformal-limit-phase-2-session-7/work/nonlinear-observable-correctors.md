@@ -980,7 +980,7 @@ conformal-limit target remain open.
 ## Sources and work record
 
 **Concurrent law distinction.** The opening CP1–CP13 of session 8's
-[changing-law odd projection](https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/changing-law-odd-projection.md)
+[changing-law odd projection](https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/changing-law-odd-projection.md)
 was read at publication. It transports the original-law projection to
 changing laws under its explicit magnetic-defect window. It does not
 identify the fixed-strength quartic projection considered here, and its
@@ -1008,7 +1008,7 @@ The inherited inputs are:
   finite-block certificate and full-field
   normalization.
 - Session 8,
-  [heatbath-observable-quotient.md](https://github.com/ACACIA0047/ising-model-cache/blob/3834f4e5dcebec5918a7cbb658a7b5bc925a9268/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md),
+  [heatbath-observable-quotient.md](https://github.com/TheorySwampland/ising-model-cache/blob/3834f4e5dcebec5918a7cbb658a7b5bc925a9268/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md),
   HO11: nonlinear coefficient-times-heatbath
   sub-Gaussian contact estimate.
 - R. G. Edwards and A. D. Sokal,

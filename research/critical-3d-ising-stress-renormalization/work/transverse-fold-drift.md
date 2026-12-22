@@ -81,7 +81,7 @@ $$
 $$
 上稿的实反对称 $J_j$ 在 $Z$ 基中把整个 $I$ 反转，其矩阵元为 $(J_j)_{\sigma^I,\sigma}=\Delta_I/4$，再对全部行段相加。事实上，两个端点中一个给 $Z$，另一个给 $iY$ 并连同所有内部 $X$ 一起翻转；把相同翻转段的两项合并即得。纵向边界和 $\sigma_{s-1}\sigma_s+\sigma_{s+j-1}\sigma_{s+j}$ 与 $\Delta_I$ 的乘积恒等于零。
 
-记 $D=\exp[(bB_1+\eta B_2)/2]$。$J_j$ 与 $K$ 对易，将物理切口移动一层的正规化交换子在原配置基恰为 $F_j=D^{-1}[J_j,D^2]D^{-1}$，可沿用[最近邻电流的交换子恒等式](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-conservation-defect.md)。翻转 $I$ 的 $F_j$ 矩阵元为 $\Delta_I\sinh(\eta t_I)/2$。把它插在原转移 $T=DKD$ 的左侧，令 $\tau$ 是下一层配置、$\beta_t$ 是垂直键耦合，即得严格的经典密度
+记 $D=\exp[(bB_1+\eta B_2)/2]$。$J_j$ 与 $K$ 对易，将物理切口移动一层的正规化交换子在原配置基恰为 $F_j=D^{-1}[J_j,D^2]D^{-1}$，可沿用[最近邻电流的交换子恒等式](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-conservation-defect.md)。翻转 $I$ 的 $F_j$ 矩阵元为 $\Delta_I\sinh(\eta t_I)/2$。把它插在原转移 $T=DKD$ 的左侧，令 $\tau$ 是下一层配置、$\beta_t$ 是垂直键耦合，即得严格的经典密度
 $$
  \frac{(F_jT)_{\sigma,\tau}}{T_{\sigma,\tau}}
  =\frac14\sum_I \Delta_I\,

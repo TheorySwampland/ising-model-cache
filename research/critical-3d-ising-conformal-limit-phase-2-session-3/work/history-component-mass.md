@@ -641,7 +641,7 @@ was used.
 
 [NI]: native-intermediate-geometry.md
 [SI]: history-source-incidence.md
-[CE]: https://github.com/ACACIA0047/ising-model-cache/blob/0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
+[CE]: https://github.com/TheorySwampland/ising-model-cache/blob/0c4af499283e6d0e62f0a83a3a3ea7d336e8ea12/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
 [CO]: current-occupation-law.md
 [SO]: source-occupation-concentration.md
 [TN]: terminal-native-response.md

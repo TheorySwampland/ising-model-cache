@@ -26,7 +26,7 @@ $\mathbb E\sum_Cu_a^{2p-1}u_b\le\mathbb E X_a^{2p-1}X_b\le(2p-1)!!K_{ab}$；后�
 $$
  \kappa_4(S_r)=3\operatorname{Var}(Q_r)-2\mathbb E\sum_C c_r(C)^4.
 $$
-故 $\operatorname{Var}Q_r\le C r$，且 $0\le3-\mathbb E S_r^4/V_r^2\le C/r$。$S_r$ 本身也是原自旋的一个确定非负源。因此由[正源的全阶矩估计 (3.2)–(3.3)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，有 $0\le(2p-1)!!-\mathbb E(S_r/\sqrt{V_r})^{2p}\le C_p/r$，且归一化矩母函数在每个固定紧的复参数集上与 $\exp(z^2/2)$ 相差 $O(1/r)$。
+故 $\operatorname{Var}Q_r\le C r$，且 $0\le3-\mathbb E S_r^4/V_r^2\le C/r$。$S_r$ 本身也是原自旋的一个确定非负源。因此由[正源的全阶矩估计 (3.2)–(3.3)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)，有 $0\le(2p-1)!!-\mathbb E(S_r/\sqrt{V_r})^{2p}\le C_p/r$，且归一化矩母函数在每个固定紧的复参数集上与 $\exp(z^2/2)$ 相差 $O(1/r)$。
 
 在 $r=m^2$ 上用 Chebyshev 与 Borel–Cantelli，得到 $Q_r/V_r\to1$ 几乎处处；正权使 $Q_r$ 逐样本不减，$V_r$ 增量有界，故可填满相邻平方之间的所有整数。由 (1) 及 Markov 在 $r=2^k$ 上取充分大的 $p$，再用 $c_r$ 的单调性可得，对每个 $\eta>0$，几乎处处最终 $\max_C c_r(C)\le C_\eta r^\eta$。尤其最大颜色系数除以 $\sqrt{V_r}$ 趋零。
 

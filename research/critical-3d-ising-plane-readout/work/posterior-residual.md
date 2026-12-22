@@ -1,6 +1,6 @@
 # 有限精度报告后的平面热浴
 
-在 $p_*=3/2$ 的[曲率见证宽](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)上，将固定正体窗 $X$ 归一到方差一，令 $Y_0=\theta X$、$M=E[X\mid\Pi]$、$r=M-P_\Pi X$。原反射与线性投影给 $E[rY_0]=E r^2\ge\delta>0$，且 $\|r\|_2\le1$。读任意预定的有限维磁窗向量 $W$，其分量为原自旋的线性读数，满足 $\sup_R E|W|^2<\infty$。允许取负半空间体窗。令 $Z=W+\eta N$，$\eta>0$ 固定，$N$ 为独立标准高斯向量。写 $\nu_z$ 为观察到 $Z=z$ 后的平面自旋边际。
+在 $p_*=3/2$ 的[曲率见证宽](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)上，将固定正体窗 $X$ 归一到方差一，令 $Y_0=\theta X$、$M=E[X\mid\Pi]$、$r=M-P_\Pi X$。原反射与线性投影给 $E[rY_0]=E r^2\ge\delta>0$，且 $\|r\|_2\le1$。读任意预定的有限维磁窗向量 $W$，其分量为原自旋的线性读数，满足 $\sup_R E|W|^2<\infty$。允许取负半空间体窗。令 $Z=W+\eta N$，$\eta>0$ 固定，$N$ 为独立标准高斯向量。写 $\nu_z$ 为观察到 $Z=z$ 后的平面自旋边际。
 
 存在与原宽无关的 $K<\infty$。置 $q_z=\exp[-(|z|+K)^2/(2\eta^2)]$。对每个 $z$ 及 $1<p<3/2$，有
 $$

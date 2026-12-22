@@ -11,16 +11,16 @@
 
 ## 本路线原稿
 
-* [精确消元等距障碍及真正重标度的接口](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/observable-quotient.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/observable-quotient.md)）。
-* [改变条件核的源反项及已支付误差](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/rescaled-source-flow.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/rescaled-source-flow.md)）。
-* [保留记录输运及其尚缺的跨律估计](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/record-transport.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/record-transport.md)）。
-* [旧全律唯一性单元的现状与后续条件](../../critical-3d-ising-conformal-limit-phase-2-session-8/output/status.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/output/status.md)）。
+* [精确消元等距障碍及真正重标度的接口](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/observable-quotient.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/observable-quotient.md)）。
+* [改变条件核的源反项及已支付误差](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/rescaled-source-flow.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/rescaled-source-flow.md)）。
+* [保留记录输运及其尚缺的跨律估计](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/record-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/record-transport.md)）。
+* [旧全律唯一性单元的现状与后续条件](../../critical-3d-ising-conformal-limit-phase-2-session-8/output/status.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-8/output/status.md)）。
 
 ## 共同的尺度选择与振幅参考
 
-* [条件带尺度重建：实际误差的小性与可积性仍待证](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)）。
-* [尺度相位和纯幂振幅；压力不塌缩另有条件](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)）。
-* [比较模型中的缓慢漂移：齐次切线本身不选择唯一律](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)（[固定版本](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)）。
+* [条件带尺度重建：实际误差的小性与可积性仍待证](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/band-scale-reconstruction.md)）。
+* [尺度相位和纯幂振幅；压力不塌缩另有条件](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/4420b49c6f7c14967434b02254c5b3f5a324e0a8/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-phase-control.md)）。
+* [比较模型中的缓慢漂移：齐次切线本身不选择唯一律](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/drifting-conformal-tangents.md)）。
 
 ## 方法
 

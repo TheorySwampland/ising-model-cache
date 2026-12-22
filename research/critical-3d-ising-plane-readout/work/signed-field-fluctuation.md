@@ -16,7 +16,7 @@
  \Gamma_h(x,y)=\sum_{C\supset\{x,y\}} W_{xy}(C)
                          \left[Z_{V\setminus C}(h)/Z_V(h)\right]^2 ,
 \]
-其中 $W_{xy}(C)\ge0$ 与场无关。其证明在引鬼点后使用换源，只在两端分支未接鬼时计入；分支内只剩正的原键，外部两份配分之积仍为实场配分平方。[带号分支公式 (6)，含重合端点](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)
+其中 $W_{xy}(C)\ge0$ 与场无关。其证明在引鬼点后使用换源，只在两端分支未接鬼时计入；分支内只剩正的原键，外部两份配分之积仍为实场配分平方。[带号分支公式 (6)，含重合端点](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)
 
 对任一 $D\subset V$，先将不在 $D$ 内部的键全部置零。此时 $Z_V(h)/Z_D(h)=\prod_{i\notin D}\cosh h_i$，与绝对场的值相等。随后将这些键从零逐步恢复至原值。任一键强度的对数配分比导数是对应的 $\langle\sigma_i\sigma_j\rangle_h$，其值不超过 $\langle\sigma_i\sigma_j\rangle_{|h|}$。为见这个比较，用独立双份自旋 $\sigma,\tau$ 分别处于 $|h|,h$ 下，置 $s_i=(\sigma_i+\tau_i)/2$、$t_i=(\sigma_i-\tau_i)/2$。双份对数权中键系数为 $2J_{ij}$ 乘 $s_is_j+t_it_j$，场系数分别为 $|h_i|+h_i,|h_i|-h_i$，全部非负。$\sigma_i\sigma_j-\tau_i\tau_j=2(s_it_j+t_is_j)$；展开指数后每个单项在均匀双自旋测度下非负，因为同站 $s_it_i=0$，未成对奇幂的平均为零。积分恢复的键给
 \[

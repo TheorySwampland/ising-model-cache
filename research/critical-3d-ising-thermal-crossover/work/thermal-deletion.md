@@ -45,7 +45,7 @@ $$
 $$
              \mathcal V(C)\ \ge\ c\frac{(\chi')^2}{\chi B}.          \tag{4}
 $$
-常数与温度无关。三维中 $\chi'/\chi^2$ 趋于零，故保留实际热斜率的阈值可能低于 $\chi^3/B$。[近根电流的热斜率极限 (2)](../../critical-3d-ising-lorentzian/work/current-ergodic-intersection.md) 一般由 Aizenman–Graham 热微分下界，(4) 至少给 $c\chi^3/B^3$。平方边际时，以上阈值下仍可只计两个磁端都在 $C$ 外，减小常数即可；直接删去标号的期望贡献至多 $2\chi^2$，而 $B=r^{o(1)}$、$\chi=r^{3/2+o(1)}$。[热微分上下界](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
+常数与温度无关。三维中 $\chi'/\chi^2$ 趋于零，故保留实际热斜率的阈值可能低于 $\chi^3/B$。[近根电流的热斜率极限 (2)](../../critical-3d-ising-lorentzian/work/current-ergodic-intersection.md) 一般由 Aizenman–Graham 热微分下界，(4) 至少给 $c\chi^3/B^3$。平方边际时，以上阈值下仍可只计两个磁端都在 $C$ 外，减小常数即可；直接删去标号的期望贡献至多 $2\chi^2$，而 $B=r^{o(1)}$、$\chi=r^{3/2+o(1)}$。[热微分上下界](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md)
 
 给定 $C$，对每个 $z\in C$ 选同向的物理键 $e_z=(z,z+e_1)$，这些键各不相同。先只降低这些键的耦合，实际删簇会进一步降低原图二点。记
 $$
@@ -98,7 +98,7 @@ $$
 $$
 这一步对依赖于 $C$ 的分组也成立，因只上盖非负交叉项。于是较短距离的平方二点和不再进入组间误差；要取得固定振幅，还需真实组内代价的相应下界。
 
-若一个组只含一个顶点 $z$ 的六条关联键，它的真实代价在临界左邻域上与 $\chi'$ 上下可比。下界由其中一条键的精确删除式得到。上界逐条插值，在部分删除单个星形的图中，每键热导数至多 $e^{12\beta}$ 倍的原图热导数。具体地，$\operatorname{Cov}(\sigma_a\sigma_b,\sigma_i\sigma_j)$ 的换源式是两种交叉配对各自的两流权重乘上两对分离的指标，再除以两份无源和。对每个非负分子，用物理边原始 $J_e^{n_e}/n_e!$ 权重，增加铁磁键耦合只会增加每个固定流构型的权，事件仅依赖流支撑。把最多六条键恢复后，单个无源和之比至多 $e^{6\beta}$（自旋配分和的指数比较）。于是部分删除图的导数至多 $e^{12\beta}$ 倍完整图的导数。积分六条键并求磁端得到上界 $6\beta e^{12\beta} b_0$。被删顶点若保留为孤立自旋，全二点方差还包含其对角项 $1$；真正删点的代价因此再加 $1$。[热导数的非负换源式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/massive-kinetic-clock.md)
+若一个组只含一个顶点 $z$ 的六条关联键，它的真实代价在临界左邻域上与 $\chi'$ 上下可比。下界由其中一条键的精确删除式得到。上界逐条插值，在部分删除单个星形的图中，每键热导数至多 $e^{12\beta}$ 倍的原图热导数。具体地，$\operatorname{Cov}(\sigma_a\sigma_b,\sigma_i\sigma_j)$ 的换源式是两种交叉配对各自的两流权重乘上两对分离的指标，再除以两份无源和。对每个非负分子，用物理边原始 $J_e^{n_e}/n_e!$ 权重，增加铁磁键耦合只会增加每个固定流构型的权，事件仅依赖流支撑。把最多六条键恢复后，单个无源和之比至多 $e^{6\beta}$（自旋配分和的指数比较）。于是部分删除图的导数至多 $e^{12\beta}$ 倍完整图的导数。积分六条键并求磁端得到上界 $6\beta e^{12\beta} b_0$。被删顶点若保留为孤立自旋，全二点方差还包含其对角项 $1$；真正删点的代价因此再加 $1$。[热导数的非负换源式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/massive-kinetic-clock.md)
 
 ## 按实际删除代价抽取簇
 
@@ -202,4 +202,4 @@ $\sum_{jk}G_\Lambda(j,k)[\langle\sigma_a\sigma_b\sigma_j\sigma_k\rangle-G_\Lambd
 $$
  \frac{L}{\chi^3}\ge \frac{c g^2}{[1+\log_+(1/g)]^6}.
 $$
-结合 (12) 之前对 $L$ 本身的上界，在正则对数分支，$H_1/h_0$ 沿列有界恰等价于 $z^2 L/\chi^3$ 在该列有正下界。确实 $A\ge a>0$ 使 $g,z$ 各有正下界；反过来 $z^2L/\chi^3\le C z\sqrt g=C\sqrt A$。因此检验可只在零层间耦合处读取两份独立同温模型，并与原零场 $\chi,z$ 配合。[原热四点直径尾 (5)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)
+结合 (12) 之前对 $L$ 本身的上界，在正则对数分支，$H_1/h_0$ 沿列有界恰等价于 $z^2 L/\chi^3$ 在该列有正下界。确实 $A\ge a>0$ 使 $g,z$ 各有正下界；反过来 $z^2L/\chi^3\le C z\sqrt g=C\sqrt A$。因此检验可只在零层间耦合处读取两份独立同温模型，并与原零场 $\chi,z$ 配合。[原热四点直径尾 (5)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md)

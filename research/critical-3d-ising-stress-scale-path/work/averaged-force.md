@@ -21,7 +21,7 @@ $$
                      \prod_{k\ne l}X_R(f_k)\right\rangle\right|
        \le C\left[(m/R)^2+R/(m\chi_R)\right],\quad m=o(R).              \tag{1}
 $$
-按[原单站条件接触公式](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)，一次命中 $x$ 的项付 $f_l(x/R)D_x/A_R$；把其余磁腿补回及所有重复命中每站至多 $C A_R^{-2}/m$，因 $\|D_x\|_\infty\le C/m$ 及共同磁矩界。和后给第二项。一次命中项中把偏移 $v$ 移到 $hf_l$，奇性与精确一次矩给导数；三阶 Taylor 余项乘 $R$ 至多 $Cm^2/R^2$。原磁正包络传递系数误差。证明允许 $m$ 随 $R$ 任意缓慢逼近其物理上限，只要求 $m/R\to0$。整个向量位移可逐分量相加。
+按[原单站条件接触公式](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)，一次命中 $x$ 的项付 $f_l(x/R)D_x/A_R$；把其余磁腿补回及所有重复命中每站至多 $C A_R^{-2}/m$，因 $\|D_x\|_\infty\le C/m$ 及共同磁矩界。和后给第二项。一次命中项中把偏移 $v$ 移到 $hf_l$，奇性与精确一次矩给导数；三阶 Taylor 余项乘 $R$ 至多 $Cm^2/R^2$。原磁正包络传递系数误差。证明允许 $m$ 随 $R$ 任意缓慢逼近其物理上限，只要求 $m/R\to0$。整个向量位移可逐分量相加。
 
 ## 原态方差的上下界
 

@@ -40,7 +40,7 @@ concentration, exact responses and paid replacements; it does not
 infer the missing common scalar from unweighted Gibbs mixing.
 
 **Concurrent overlap.** Before integration, session 8 published
-[full-mean-color-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md).
+[full-mean-color-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md).
 Its FC1--FC18 were read with the following section through FC23.
 The exact representative \(s_xE[r_x\mid\omega]\), nested conditional
 expectations and annealed within-cluster covariance budget in
@@ -796,20 +796,20 @@ remain unpaid.
   source gradients, actual normalization, full-field envelopes and
   the surviving nonlinear scalar obstruction.
 - Session 8,
-  [quartic-current-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md),
+  [quartic-current-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md),
   Proposition 6, and
-  [block-projection-closure.md](https://github.com/ACACIA0047/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md),
+  [block-projection-closure.md](https://github.com/TheorySwampland/ising-model-cache/blob/50b67e305585cae5550b7b66f0e0ae0fdc65c13c/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md),
   PC9: absence of an infinite actual critical FK cluster and the
   fixed-\(g\) sign susceptibility bound. Their previously read proof
   scopes and author-proof status are retained.
 - Session 8's concurrent
-  [six-neighbor-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md),
+  [six-neighbor-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md),
   SN1--SN42, was read in full in this batch. Its matching cluster
   deletion, higher-color reduction and conditional sign projection
   are credited in NG. CC47--CC49 concern the additional locality
   under the selected-cluster bias.
 - Session 8's
-  [full-mean-color-projection.md](https://github.com/ACACIA0047/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md),
+  [full-mean-color-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/632e6fe8f9c0d4ae3abbbc6af4b4994145f82820/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md),
   FC1--FC23, was read on the concurrent refresh. Its exact
   conditional representative and annealed orthogonal budget overlap
   CC4--CC7 and the tower step in CC28. The latter's sharper

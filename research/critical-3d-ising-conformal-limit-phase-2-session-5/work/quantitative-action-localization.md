@@ -1,7 +1,7 @@
 # Quantitative growing-window localization from the original Ising boundary
 
 Date: 2026-10-28 (America/Los_Angeles). Session-5 forward exploration
-at `ACACIA0047/ising-model-cache@1f531937af2adc23b6327716f3c21a77b242da7f`.
+at `TheorySwampland/ising-model-cache@1f531937af2adc23b6327716f3c21a77b242da7f`.
 The current unit entry was read in full. Published CA, TH, and GT
 are used as established inputs; their unchanged proofs are not
 independently audited or retested here. This is an author derivation,

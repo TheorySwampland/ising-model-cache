@@ -35,7 +35,7 @@ $$
 
 对每个固定次数的交替黑白条件积分，同一个偶函数估计可在每步使用，支撑半径每次至多增加一格。于是次数可缓慢趋于无穷、物理支撑仍收缩，并对每个固定磁阶及紧测试球保留上述一次混合响应。此推论没有给随次数增长的速率，也没有断言全部接触噪声能由重复积分去除。
 
-[filter]: https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/checkerboard-exterior-filter.md
+[filter]: https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/checkerboard-exterior-filter.md
 
 ## 面对角和轴键差在不缩小系数时也保留全部磁读数
 
@@ -59,4 +59,4 @@ $$
 
 沿[全磁阶单镜估计][fold]分配外腿的两种颜色。乘一致色单项式后，对每种分配，取磁窗的非负包络。条件一致色的偶点矩随不一致集增大而减少，不一致色的偶点矩则增大，掩膜 FKG 将两因子的平均乘积上界为各自无条件平均的乘积；偶幂的成员指标保留该单调性。一致色这一因子含有限个局部一致色点及若干积分外腿。用原空间正半侧包络作正项展开，再用原配对界，得一致 $O(1)$ 上界（由奇偶性消失者略去）。不一致色因子只有一个局部奇根及奇数条外腿，正是原单镜证明中以 $[n\cdot(y-b/R)]_+$ 乘紧截断作 Lipschitz 包络的那一项。把 $(\sigma_{b+v}-\sigma_{b+\theta v})$ 的差移到这些外窗，每项有 $O(1/R)$ 的平移差，剩余单根配对至多 $C\chi_R/A_R$。由此得 (2)，没有假定 $w_b$ 本身随掩膜单调。乘公共系数并在黑端求和，$R^3\chi_R/A_R^2=1$ 给 (1)。这项角抵消使用两个原模板的具体键形，未用于反复投影的一般偶函数。
 
-[fold]: https://github.com/ACACIA0047/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[fold]: https://github.com/TheorySwampland/ising-model-cache/blob/0493a4221af26dc1d43e3e91373d399f5172f41c/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md

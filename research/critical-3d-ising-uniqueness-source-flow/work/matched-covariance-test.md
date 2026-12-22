@@ -7,7 +7,7 @@
 
 ## 六个标记的匹配几何
 
-对 $N=2k\ge4$ 枚互不重合的标记，记完全配对 $P$ 的权为 $w_P=\prod_{ij\in P}K(x_i-x_j)$。[预选一对的累积量抵消式 (3)](https://github.com/ACACIA0047/research-atlas-cache/blob/37f5e4153ad350dd6ea080f2bd85add724be4963/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md)给出对每条边 $e$ 都有 $|u_N|\le c_N\sum_{P:e\notin P}w_P$。这是规则点处原格不等式的极限。该来源还给出整份高阶累积量测度在重合对角没有质量，所以这里只需控制所列密度。选 $b_N=c_N(N-1)!!$。在 $|u_N|>0$ 处取权至少为 $|u_N|/b_N$ 的全部配对。它们的公共边集为空，因为对每条边都可从前述求和中选出一个避开它的配对。
+对 $N=2k\ge4$ 枚互不重合的标记，记完全配对 $P$ 的权为 $w_P=\prod_{ij\in P}K(x_i-x_j)$。[预选一对的累积量抵消式 (3)](https://github.com/TheorySwampland/research-atlas-cache/blob/37f5e4153ad350dd6ea080f2bd85add724be4963/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/even-magnetic-port.md)给出对每条边 $e$ 都有 $|u_N|\le c_N\sum_{P:e\notin P}w_P$。这是规则点处原格不等式的极限。该来源还给出整份高阶累积量测度在重合对角没有质量，所以这里只需控制所列密度。选 $b_N=c_N(N-1)!!$。在 $|u_N|>0$ 处取权至少为 $|u_N|/b_N$ 的全部配对。它们的公共边集为空，因为对每条边都可从前述求和中选出一个避开它的配对。
 
 对此族取一个包含意义下极小的无公共边子族，大小记作 $h$。若 $h\ge3$，对每个配对 $i$ 可取一条见证边 $e_i$，属其余全部配对却不属 $i$。这些边互不相同，且任意两条同在第三个配对中，所以两两不占用共同顶点。于是 $h\le k$。若 $h=k$，第 $i$ 个配对已含其余 $k-1$ 条见证边，仅余 $e_i$ 的两端未配，必含 $e_i$，矛盾。因此
 $$

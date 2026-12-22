@@ -4,7 +4,7 @@
 
 ## 同一批尺度的两个估计
 
-写 $\rho=\limsup\log\chi_R/\log R\in[3/2,2]$。沿二进尺度的上极限相同。所用的是临界泡图发散、MMS 和滑动红外界，见[磁切线原稿 (8)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)。[各距离的剪切下界](shear-record-scale.md)给每个 $P>52/3$ 及充分大的整数 $R$ 有 $c_P R^{-P}\le L(R)\le C R^{-2}$；仅用这两界及缓冲后的单调性。任取 $1<\alpha<\rho$，并取 $\theta>0$ 使 $\alpha+P\theta<\rho$。在二进尺度取
+写 $\rho=\limsup\log\chi_R/\log R\in[3/2,2]$。沿二进尺度的上极限相同。所用的是临界泡图发散、MMS 和滑动红外界，见[磁切线原稿 (8)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)。[各距离的剪切下界](shear-record-scale.md)给每个 $P>52/3$ 及充分大的整数 $R$ 有 $c_P R^{-P}\le L(R)\le C R^{-2}$；仅用这两界及缓冲后的单调性。任取 $1<\alpha<\rho$，并取 $\theta>0$ 使 $\alpha+P\theta<\rho$。在二进尺度取
 $$
        \chi_R L(R)^\theta R^{-\alpha}
 $$
@@ -20,7 +20,7 @@ $$
 $$
 取整与非二进尺度用单调性处理。对 $s\ge R$，剪切预算直接用 $L(s)\le L(R)$。
 
-先用盒磁归一化 $Y_R(f)=(R^3\chi_R)^{-1/2}\sum_z f(z/R)\sigma_z$。由[紧性与全矩](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)，所选记录内可取实际磁矩收敛子列。极限协方差 $K$ 的盒质量 $M(t)=K([-t,t]^3)$ 满足 $M(1)=1$、$M(t)\le C t^\alpha$（$0<t\le1$），据[盒归一化的比值公式 (3)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)。所以该磁切线没有对白噪声分量供给质量的原点原子；其非零径向 Yukawa 混合密度处处严格为正、严格递减，球质量比较给 $K(x)\le C |x|^{\alpha-3}$ 于 $0<|x|\le1$。特别地有两个分离固定磁窗及只平移其中一窗的紧支位移，磁二点的 Ward 目标严格非零：核在径向上严格递减，可将两个正磁窗各自置于小球并取沿中心连线的位移。
+先用盒磁归一化 $Y_R(f)=(R^3\chi_R)^{-1/2}\sum_z f(z/R)\sigma_z$。由[紧性与全矩](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)，所选记录内可取实际磁矩收敛子列。极限协方差 $K$ 的盒质量 $M(t)=K([-t,t]^3)$ 满足 $M(1)=1$、$M(t)\le C t^\alpha$（$0<t\le1$），据[盒归一化的比值公式 (3)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)。所以该磁切线没有对白噪声分量供给质量的原点原子；其非零径向 Yukawa 混合密度处处严格为正、严格递减，球质量比较给 $K(x)\le C |x|^{\alpha-3}$ 于 $0<|x|\le1$。特别地有两个分离固定磁窗及只平移其中一窗的紧支位移，磁二点的 Ward 目标严格非零：核在径向上严格递减，可将两个正磁窗各自置于小球并取沿中心连线的位移。
 
 用 (1) 的第二界在同一序列应用[剪切稿的镜面 Schwarz、转移差分与格点插值](critical-shear-state.md)，得原模板 $R^{-3}Z_R\sum_x O_{ij}(x)f(x/R)$ 的全部分离二点光滑子列极限，及真镜面以正缓冲隔开剪切和其余磁窗时、任意固定磁阶的联合配对。镜面 Gram 正且九法向的指定范数和等于一。这里得到的远距界是 $O(1)$；先前单独优化剪切的近距次数九和远距 $r^{-2}$ 不能从 (1) 搬至这条共同子列。若剪切 Gram 中存在零转移能量的部分，它对磁多项式的配对为零：沿任一固定真镜面，磁 OS 半群的零能投影只含真空，因磁多项式聚类可在稠密多项式上取远平移极限，再用谱定理；磁子空间由自伴半群约化，原剪切均值为零。因此常数的纯剪切极限也不能代付上述非零平移接触。
 
@@ -37,13 +37,13 @@ $$
  X^{(t)}(f)=v(t)^{-1/2}X(f_t),\qquad
  T^{(t)}(f)=t^{-3}\ell(t)^{-1/2}T(f_t).                            \tag{3}
 $$
-第二式仅用于已构成的带缓冲 Gram 和混合泛函。第一式是[原窗尺度流 (19)–(20)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)的精确方差比；剪切式来自同一格点和换测试与格体积。统一分布界允许测试随 $t_R$ 变化。一致正的 (2) 确保所有固定倍数都保有非零真空剪切；沿轨道下一次测量的剪切比恰为 $\ell(ts)/\ell(t)$。两式只传递现有数据，不假定这条联合轨道是固定点。
+第二式仅用于已构成的带缓冲 Gram 和混合泛函。第一式是[原窗尺度流 (19)–(20)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md)的精确方差比；剪切式来自同一格点和换测试与格体积。统一分布界允许测试随 $t_R$ 变化。一致正的 (2) 确保所有固定倍数都保有非零真空剪切；沿轨道下一次测量的剪切比恰为 $\ell(ts)/\ell(t)$。两式只传递现有数据，不假定这条联合轨道是固定点。
 
 [三个分离正窗](separated-window-state.md)的两磁投影估计同样只用过去剪切比、分镜正性和有限距幂下界，因此适用。取 $u_R^2=\chi_R/R^3$；若 $Z_Ru_R^2$ 在这条记录中沿子列有界，则存在真实非零磁投影，且在每个 $t_RR$ 上仍然存在：$Z_{t_RR}u_{t_RR}^2/(Z_Ru_R^2)\to \ell(t)^{-1/2}t^{-3}M(t)\in(0,\infty)$。窗方差换算只乘前述明确的常数。原模型的逆幂下界只控制该量不会比任意幂都大。
 
 ## 上增长指数二时的共同 Coulomb 序列
 
-上节的非零磁 Ward 目标还能在上增长指数 $\rho=2$ 的分支直接取成已知的 Coulomb 目标。选 $N_j\to\infty$ 使 $\log_2\chi_{2^{N_j}}=2N_j-o(N_j)$。由[正质量谱及端点刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)，$d_n=\log_2(\chi_{2^{n+1}}/\chi_{2^n})\le2+o(1)$，且沿任一 $d_n\to2$ 的序列，整个盒归一化磁场趋于 Coulomb 高斯场。若固定 $\varepsilon>0$，$d_n<2-\varepsilon$ 的时刻在 $[1,N_j]$ 中所占比例趋零：和式的平均趋二，而超二的正部平均趋零。
+上节的非零磁 Ward 目标还能在上增长指数 $\rho=2$ 的分支直接取成已知的 Coulomb 目标。选 $N_j\to\infty$ 使 $\log_2\chi_{2^{N_j}}=2N_j-o(N_j)$。由[正质量谱及端点刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)，$d_n=\log_2(\chi_{2^{n+1}}/\chi_{2^n})\le2+o(1)$，且沿任一 $d_n\to2$ 的序列，整个盒归一化磁场趋于 Coulomb 高斯场。若固定 $\varepsilon>0$，$d_n<2-\varepsilon$ 的时刻在 $[1,N_j]$ 中所占比例趋零：和式的平均趋二，而超二的正部平均趋零。
 
 剪切降量 $l_n=\log_2[L(2^{n-1})/L(2^n)]\ge0$ 在缓冲后满足 $\sum_{n\le N_j}l_n\le PN_j+O(1)$。每个固定 $D> P$，在这段时刻中，至少有比例 $1-P/D-o(1)$ 的 $n$ 满足 $\sum_{i=m+1}^n l_i\le D(n-m)$ 对所有缓冲后的 $m<n$ 成立。证明是在时间段内对 $S_n=\sum_{k\le n}(l_k-D)$ 取过去最小记录（可保留平台）：负的总净变化至少 $(D-P)N_j-O(1)$，而一次创造新低值最多下降 $D$。这些记录有 $L(2^m)/L(2^n)\le 2^{D(n-m)}$。与上述密度一的磁时刻相交并逐段令 $\varepsilon\downarrow0$，便得同一实际格距序列，磁场趋于 Coulomb，固定原剪切仍有非零带缓冲 Gram 及 (2)–(3) 的整条有限尺度轨道。对 $P$ 可取任意大于 $52/3$ 的数。同理，一个用 dyadic 时刻采样的磁态邻域若在所考察前缀中有一致正下密度，也能取足够大的 $D$ 与这样的剪切时刻相交；稀薄指定子列没有这个推论。
 

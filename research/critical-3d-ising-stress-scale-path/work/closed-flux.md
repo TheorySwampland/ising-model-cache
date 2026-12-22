@@ -1,6 +1,6 @@
 # 把闭区域 Ward 通量带过条件高斯化
 
-并行的[闭区域复制构造](https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/sharp-region-translation.md)给出了新的终端校准。固定方向 $e=e_\nu$，在区域 $D$ 内读取 $\sigma_{x+e}$，外部读取 $\sigma_x$。记复制律相对原临界自由态的密度 $\rho_D$。它是均值一的非负函数，只读边界周围固定格宽的自旋。闭通量为 $R(\rho_D-1)$。单个大立方体的密度二阶矩可以按边界面积指数增长，[条件高斯块](block-gaussian.md)的多项式得分估计不能直接用于这个量。
+并行的[闭区域复制构造](https://github.com/TheorySwampland/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/sharp-region-translation.md)给出了新的终端校准。固定方向 $e=e_\nu$，在区域 $D$ 内读取 $\sigma_{x+e}$，外部读取 $\sigma_x$。记复制律相对原临界自由态的密度 $\rho_D$。它是均值一的非负函数，只读边界周围固定格宽的自旋。闭通量为 $R(\rho_D-1)$。单个大立方体的密度二阶矩可以按边界面积指数增长，[条件高斯块](block-gaussian.md)的多项式得分估计不能直接用于这个量。
 
 ## 两个正测度的比较
 
@@ -18,7 +18,7 @@ $$
 
 目标是把任一给定 $v\in C_c^\infty$ 的闭梯度读数带过同一个模型调节。取上述细墙间距为二的幂 $b$，另取其整数倍 $d\asymp R^{1-\zeta}$ 为粗立方网格，固定 $0<\zeta<1/18$。所有粗格界面 collar 已包含在细墙里。用每个粗格中心的 $v$ 值定义阶梯函数 $v_d$，一致误差为 $O(d/R)$。对 $v_d$ 的正负超水平集各作闭复制，按水平参数的 Lebesgue 测度积分再取差，得 $Q_R^W(v)$。其读出的墙位于 $\operatorname{supp}\nabla v$ 的 $O(d/R+a)$ 邻域；邻格取值不同时，两个格心之间有导数非零的点。水平积分总长度有界，(1) 对每个水平一致。
 
-为核对原律下的标定，记单腿复制增量为 $Y_i=A_R^{-1}\sum_{x\in D} f_i(ax)(\sigma_{x+e}-\sigma_x)$。移位后其系数为体内 $O(a)$ 加边界一层的 $O(1)$。每个水平的格面数至多 $N\le C_v(R/d)^3$。单面与格球的交有 $O(r^2)$ 个点，三维红外上界给其两点行和 $O(R)$。故 $\|Y_i\|_p\le C_p(a+N/\sqrt{\chi_R})$，见[原闭通量的梯度重建](https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/reflected-region-flux.md)。展开磁积，至少两个增量的项在 $R$ 倍下由 $C(a+N^2R/\chi_R)=o(1)$ 控制，最后一步用 $6\zeta<1/3$。对单增量，水平积分等于用权 $v_d$ 对被标记那条磁腿作差。原稿的固定单点混合矩插值
+为核对原律下的标定，记单腿复制增量为 $Y_i=A_R^{-1}\sum_{x\in D} f_i(ax)(\sigma_{x+e}-\sigma_x)$。移位后其系数为体内 $O(a)$ 加边界一层的 $O(1)$。每个水平的格面数至多 $N\le C_v(R/d)^3$。单面与格球的交有 $O(r^2)$ 个点，三维红外上界给其两点行和 $O(R)$。故 $\|Y_i\|_p\le C_p(a+N/\sqrt{\chi_R})$，见[原闭通量的梯度重建](https://github.com/TheorySwampland/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/reflected-region-flux.md)。展开磁积，至少两个增量的项在 $R$ 倍下由 $C(a+N^2R/\chi_R)=o(1)$ 控制，最后一步用 $6\zeta<1/3$。对单增量，水平积分等于用权 $v_d$ 对被标记那条磁腿作差。原稿的固定单点混合矩插值
 $$
  m_{R,i}(z)=(R^3/A_R)E[\sigma_0\prod_{k\ne i}X(f_k(\cdot+z))]
 $$

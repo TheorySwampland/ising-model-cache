@@ -25,7 +25,7 @@ $$
   g(\lceil DR\rceil)\ge c_D/(R H_R),\qquad
   \chi_R\ge c R^2/H_R,\qquad b_R\ge cR^2/(\chi_R H_R).              \tag{4}
 $$
-中式用 $\chi_R\ge cR^3 g(\lceil DR\rceil)$（取足够大固定 $D$）；末式用所选两枚反射正窗各自的一个正内盒，每个点对二点至少为 $g(\lceil DR\rceil)$，而归一化总因子为 $\asymp(R^3\chi_R)^{-1}$。[折叠定理的原式 (1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1) · [原格求和比较](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [反射正窗的实际下盖](reflected-source-plateau.md)
+中式用 $\chi_R\ge cR^3 g(\lceil DR\rceil)$（取足够大固定 $D$）；末式用所选两枚反射正窗各自的一个正内盒，每个点对二点至少为 $g(\lceil DR\rceil)$，而归一化总因子为 $\asymp(R^3\chi_R)^{-1}$。[折叠定理的原式 (1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1) · [原格求和比较](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [反射正窗的实际下盖](reflected-source-plateau.md)
 
 用 (4) 的最后一项设 $L=cR^2/(b_R\chi_R)$，使 $H_R\ge L$。任意 $1\le u\le R$，有 $H_R-H_u\le C\chi_R/u$，又由二幂分壳
 $$
@@ -70,7 +70,7 @@ $$
 $$
 联同 (6) 左边的正指数 $3-2x$，先把 $\underline m$ 送到 $\min(m,1)$，可见 $m<1$。再把 $p,\bar q$ 送到 $P,q$ 即得 (2)。因 $m\ge0$，$(1-m)/(P-m)\le1/P$；由红外滑动界 $q\le2$，$(2q-3)/(q-1)\le1$。对 $P>3/2$ 两处分式分别只在 $m=0,q=2$ 取上界。故 (1) 的次边际等号同时要求这两个端点。
 
-最后，在 $m=0$ 时取[支撑谱定理式 (2)](supporting-momentum-tangent.md)的上比较切线。其 Stieltjes 比 $H_\mu(s)\le1$ 于 $s>1$，而谱表示本给 $H_\mu(s)\ge1$；取等使全部谱质量在白接触。独立接触分解遂给整场纯白噪声。在 $q=2$ 时相应下比较切线有 $H_\mu(s)\ge s^2$，表示的自然上盖恰为 $s^2$，取等使全部谱质量在无质量端点。由[原场库仑协方差的刚性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)得到无质量高斯场。这些结论给出可从原磁化率单独触发的严格否定条件；实际的下幅度是否趋近零、绝对与滑动指数是否分开，仍有待选择估计。
+最后，在 $m=0$ 时取[支撑谱定理式 (2)](supporting-momentum-tangent.md)的上比较切线。其 Stieltjes 比 $H_\mu(s)\le1$ 于 $s>1$，而谱表示本给 $H_\mu(s)\ge1$；取等使全部谱质量在白接触。独立接触分解遂给整场纯白噪声。在 $q=2$ 时相应下比较切线有 $H_\mu(s)\ge s^2$，表示的自然上盖恰为 $s^2$，取等使全部谱质量在无质量端点。由[原场库仑协方差的刚性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)得到无质量高斯场。这些结论给出可从原磁化率单独触发的严格否定条件；实际的下幅度是否趋近零、绝对与滑动指数是否分开，仍有待选择估计。
 
 ## 等号处相邻的两个完整源区间
 

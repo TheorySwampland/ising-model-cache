@@ -45,7 +45,7 @@ $$
 $$
  \log\frac{\mathcal B_{2R}}{\mathcal B_R}\asymp e_R .
 $$
-这是因为整个倍径壳内 $G(x)\asymp\chi_R/R^3$，且泡图的倍径比有界。固定倍半径内 $e$ 亦彼此可比。因此 $p_*=3/2$ 当且仅当对每个 $\epsilon>0$，$e_R>\epsilon$ 的半径集有零上对数密度：在二进半径求和即给 $\log\mathcal B_{2^j}+O(1)$，再除以 $j$。等价地，在某个对数密度一的半径集上 $N_{\rm det}/N_{\rm rec}\to0$（对各阈值逐段对角选取）。在该集上可以选 $N_{\rm det}\ll p|\Lambda_R|\ll N_{\rm rec}$，将原自旋与独立符号区分到误判率趋零，同时这些稀疏符号只能解释原窗磁化的趋零方差比例。随机预算的后一结论可由二项计数集中后截断于 $o(N_{\rm rec})$ 的确定预算得到。若 $p_*<3/2$，两预算之比在一组正上对数密度的宽度上离开零。[平面删键的壳比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+这是因为整个倍径壳内 $G(x)\asymp\chi_R/R^3$，且泡图的倍径比有界。固定倍半径内 $e$ 亦彼此可比。因此 $p_*=3/2$ 当且仅当对每个 $\epsilon>0$，$e_R>\epsilon$ 的半径集有零上对数密度：在二进半径求和即给 $\log\mathcal B_{2^j}+O(1)$，再除以 $j$。等价地，在某个对数密度一的半径集上 $N_{\rm det}/N_{\rm rec}\to0$（对各阈值逐段对角选取）。在该集上可以选 $N_{\rm det}\ll p|\Lambda_R|\ll N_{\rm rec}$，将原自旋与独立符号区分到误判率趋零，同时这些稀疏符号只能解释原窗磁化的趋零方差比例。随机预算的后一结论可由二项计数集中后截断于 $o(N_{\rm rec})$ 的确定预算得到。若 $p_*<3/2$，两预算之比在一组正上对数密度的宽度上离开零。[平面删键的壳比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/2467757261e98671404edc2fefc2df05cc296e83/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 ## 给定全部稀疏符号后的场律
 

@@ -5,7 +5,7 @@ $$
      h\in A,\quad h|_U=0\text{ 于某个非空开球 }U\Subset D
                   \quad\Longrightarrow\quad h=0.                         \tag{1}
 $$
-每一非零线性组合均须在整个球内局部可辨。沿[基础原稿](../input/foundation.md)任一已收敛方差归一实格距子列，有同一原临界态的局部对称张量列，使全部固定磁阶、全部普通紧支光滑位移获得真实平移 Ward。各阶的一只磁窗 $g\in C_c^\infty(D)$ 完全任选，其余各自在 $A$ 任取；也允许自由窗支撑于 $\bar D$ 并光滑延零。应变可在全空间取任意紧支光滑对称测试，各这样的混合源给一次插入的分布。允许窗口重叠。一般非 Gaussian 分支使用含条件创新的原格实现，对这一实现，(1) 同时是必要条件，包括变号磁窗。Gaussian 分支直接采用[质量分辨的原格全 Ward](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)。
+每一非零线性组合均须在整个球内局部可辨。沿[基础原稿](../input/foundation.md)任一已收敛方差归一实格距子列，有同一原临界态的局部对称张量列，使全部固定磁阶、全部普通紧支光滑位移获得真实平移 Ward。各阶的一只磁窗 $g\in C_c^\infty(D)$ 完全任选，其余各自在 $A$ 任取；也允许自由窗支撑于 $\bar D$ 并光滑延零。应变可在全空间取任意紧支光滑对称测试，各这样的混合源给一次插入的分布。允许窗口重叠。一般非 Gaussian 分支使用含条件创新的原格实现，对这一实现，(1) 同时是必要条件，包括变号磁窗。Gaussian 分支直接采用[质量分辨的原格全 Ward](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/spectral-contact.md)。
 
 ## 有限个局部评价与一个自由磁槽
 

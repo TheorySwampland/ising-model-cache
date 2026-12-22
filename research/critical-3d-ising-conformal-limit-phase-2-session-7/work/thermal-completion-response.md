@@ -768,5 +768,5 @@ original two- and four-spin response data; those conditional
 source budgets are not substituted for TC4 or for an infinite
 critical-temperature comparison.
 
-[ph]: https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-calibrated-hardening.md
-[tv]: https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-variance-source-budget.md
+[ph]: https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/pressure-calibrated-hardening.md
+[tv]: https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-variance-source-budget.md

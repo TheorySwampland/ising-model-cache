@@ -31,7 +31,7 @@
 
 这样替换[点核证明](pointwise-bulk-ward.md)中的多切口引理后，下降磁阶、对称化以及同一磁子列上的慢对角均保留。结论的适用域为所构造的分离构形紧集及其逐档耗尽。红外严格倍增不提供任意切线上短程 $\nabla K_\mu$ 的局部一阶可积性，也不提供坏构形邻域上的原应力统一可积性。把这样的开集极限扩为整个普通磁窗的含接触 Ward，仍需相应的碰撞与余项控制。
 
-[pulse]: https://github.com/ACACIA0047/ising-model-cache/blob/3cf11c5f08284445cbbc611d78fb7ec9f14a08e2/research/critical-3d-ising-stress-reconstruction/work/volume-pulse-slab.md
+[pulse]: https://github.com/TheorySwampland/ising-model-cache/blob/3cf11c5f08284445cbbc611d78fb7ec9f14a08e2/research/critical-3d-ising-stress-reconstruction/work/volume-pulse-slab.md
 
 ## 有重复磁根的实心源及其分布接触
 
@@ -57,4 +57,4 @@ $E$ 是所测应变分量，$S_n$ 是无接触的局部可积真实磁矩。上�
 
 **局部原模板及填帽。** 将源系数 Hilbert 空间的横截面因子取为 $H_0^4(C_i^\circ)$，即横向光滑紧支窗的闭包。它一致控制零延拓后的值与一阶导数；普通光滑全局磁窗若支撑于给定闭横截面，亦属于此空间。时间部仍用原文准解析 Hilbert 权，时间一阶导的评价同样有界。最终测试先乘临时的光滑帽；对每档的联合 Hilbert 球，磁窗及一阶导有界且支撑固定。光滑移动横截面的正则变换及其逆在该档的紧柱上保存此界。可先在锚变量把上述分布卷积到尺度 $\epsilon$。磨光误差由上式至多为 $C_j\epsilon\|E\|_{C^2}\|F\|_{C^1}$，因为 $E$ 与 $\partial E$ 同时受平移差控制。磨光后每一锚值是有界的磁 Hilbert 泛函，且在紧锚区随锚范数连续，故可取有限锚胞和单位分解，在各胞附近的小原球使用上述对偶稠密逼近，再以格距慢档返回。先在各档取足够小的 $\epsilon$ 即可。最后填入未来的时间帽时对 $C^1$ 范数作可和的小预算。原条件针的读数仅需一致范数预算；分布目标则正好由一阶预算支付，误差对 $E$ 的固定 $C^2$ 界统一。因此含任意固定数目重叠磁根的未删普通窗，逐档都用最后的严格正光滑帽读取，并给真实含接触平移 Ward。这个结果中的原应力仍可依整组柱、帽及切线选择。
 
-[doubling]: https://github.com/ACACIA0047/ising-model-cache/blob/3cf11c5f08284445cbbc611d78fb7ec9f14a08e2/research/critical-3d-ising-stress-reconstruction/work/two-window-ward-criterion.md
+[doubling]: https://github.com/TheorySwampland/ising-model-cache/blob/3cf11c5f08284445cbbc611d78fb7ec9f14a08e2/research/critical-3d-ising-stress-reconstruction/work/two-window-ward-criterion.md

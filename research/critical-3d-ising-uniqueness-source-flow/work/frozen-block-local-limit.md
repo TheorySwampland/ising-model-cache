@@ -17,7 +17,7 @@ $$
 
 原态下，每个固定胞的平均自旋依概率趋零，因为 $\chi_R/M\to0$。而两副本在胞中的平均乘积也依概率趋零，其零场二阶矩至多为 $C M^{-1}\sum_{|z|_\infty\le R}G(z)^2=o(1)$；三维红外上界已绰绰有余。两个独立的有限固定源倾斜通过 Cauchy–Schwarz 保留这些概率收敛。故一次有放回抽点所得两份读数向量的条件协方差依概率趋于两个相同的对角阵 $\operatorname{diag}(|B_j|)$，两副本间的块趋零。每步有界，条件中心极限定理可由特征函数展开至二次（总三阶余项 $O_k(n^{-1/2})$）得到；极限噪声彼此独立，也独立于二份原场。
 
-有放回样本可顺次碰重时改抽一个尚未用过的点，从而得到均匀不放回点序。耦合时，只要本次有放回抽到的是前面不放回样本已经使用的点才须替换，总替换数的期望至多 $n(n-1)/(2M)$。对归一化块和的误差至多常数乘替换数除以 $\sqrt n$，其期望为 $O(n^{3/2}/M)=o(1)$，这里用 $d_R^2\asymp M/\chi_R$ 和已知原格 $\chi_R\gtrsim R^{4/3}$。[磁化率的全尺度下盖](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+有放回样本可顺次碰重时改抽一个尚未用过的点，从而得到均匀不放回点序。耦合时，只要本次有放回抽到的是前面不放回样本已经使用的点才须替换，总替换数的期望至多 $n(n-1)/(2M)$。对归一化块和的误差至多常数乘替换数除以 $\sqrt n$，其期望为 $O(n^{3/2}/M)=o(1)$，这里用 $d_R^2\asymp M/\chi_R$ 和已知原格 $\chi_R\gtrsim R^{4/3}$。[磁化率的全尺度下盖](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 令 $\phi_{I,h}$ 为冻结点图后读数的特征函数。上面的一副本极限给 $E_I\phi_{I,h}(t)\to\phi_h(t)$，两份独立 $h$ 源副本用同一抽点给 $E_I|\phi_{I,h}(t)|^2\to|\phi_h(t)|^2$，其中 $\phi_h$ 是所声明连续读数的特征函数。这一步只给每个固定实频率的依概率收敛。
 

@@ -91,9 +91,9 @@ $$
  \left|\frac{\mathbb E[\eta_x\eta_{x+v}]}{H(v)}-1\right|
  \le C/\sqrt{m(R)}\longrightarrow0 .
 $$
-这是几何副本的近场两点结论。式 (4) 同时携带原无迹放大剪切的有界混合插入及其尚待确定的原四点方向差，支持半径为 $b/R\to0$。对无散度位移，原剪切与相对平移接触之间的差额，在终端模型仍是同一个差额。并行的[原格缩窗检验](https://github.com/ACACIA0047/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md)已在所选的一条实际磁子列上给出一对固定分离测试，使这个候选的差额至少为接触绝对值的一半。因此上述终端代表在同一测试上继承这一差额。按分裂半径的磁化率重新定标后得到另一候选，其完整散度的输运另见[磁化率定标](susceptibility-transport.md)。
+这是几何副本的近场两点结论。式 (4) 同时携带原无迹放大剪切的有界混合插入及其尚待确定的原四点方向差，支持半径为 $b/R\to0$。对无散度位移，原剪切与相对平移接触之间的差额，在终端模型仍是同一个差额。并行的[原格缩窗检验](https://github.com/TheorySwampland/ising-model-cache/blob/3b718bc148de09cdbfab53c702a3fa8ed5309aa8/research/critical-3d-ising-stress-renormalization/work/dilated-contact.md)已在所选的一条实际磁子列上给出一对固定分离测试，使这个候选的差额至少为接触绝对值的一半。因此上述终端代表在同一测试上继承这一差额。按分裂半径的磁化率重新定标后得到另一候选，其完整散度的输运另见[磁化率定标](susceptibility-transport.md)。
 
-[running]: https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/running-shear.md
-[reflection]: https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
-[cross]: https://github.com/ACACIA0047/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
+[running]: https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/running-shear.md
+[reflection]: https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/reflected-shear.md
+[cross]: https://github.com/TheorySwampland/ising-model-cache/blob/deafe5f7b0b51769aa9e094d157434fba8469ee9/research/critical-3d-ising-stress-renormalization/work/two-cross-contact.md
 [voter]: voter-transport.md

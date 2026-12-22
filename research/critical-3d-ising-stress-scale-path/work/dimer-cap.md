@@ -69,7 +69,7 @@ $$
 $$
 $\kappa$ 是三阶联合累积量。各 $V_s$ 可在这里展开为有界有限面片项，积分和端点都用同一组原磁窗。要从这条路径取得原局部应力，仍需控制这个归一化曲率，并证明有限面片的极限对一般对称应变相容。对数似然本身的可加性没有交换原态与倾斜态。
 
-[sharp]: https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/sharp-region-translation.md
+[sharp]: https://github.com/TheorySwampland/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/work/sharp-region-translation.md
 
 ## 原端点的面积和可以在普通两磁窗上过冲
 
@@ -96,7 +96,7 @@ $$
 $$
 归一化的三阶积分曲率逐格等于这个正数的负值，因为两端总差是零。式 (4) 因而确定了它的符号及发散下界，全部参与的微观耦合、每个面元的足迹及原始系数都一致有界。它处理的是在正端采用指定二体补入的协议；公平独立补入的对称协议在这对窗上的斜率和曲率均为零，对一般外磁窗的曲率仍待估计。
 
-[cap]: https://github.com/ACACIA0047/ising-model-cache/blob/ca2f7275ef70ec26ecabe165d1f4fdd54ca7c836/research/critical-3d-ising-stress-reconstruction/work/marginal-cap-transport.md
+[cap]: https://github.com/TheorySwampland/ising-model-cache/blob/ca2f7275ef70ec26ecabe165d1f4fdd54ca7c836/research/critical-3d-ising-stress-reconstruction/work/marginal-cap-transport.md
 
 ## 公平端点自身的条件耦合及面积代价
 

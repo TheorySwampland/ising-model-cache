@@ -15,10 +15,10 @@ Astra Pro 建议来自 Owner 贴回的[路线评估原文](https://chatgpt.com/s
 3. 读 [direction.md](direction.md)，持有完整证明粗图并选择进入点。
 4. 按下列顺序进入决定本路线的原稿，其余引用随所用节点读取：
 
-- [整面非线性预测、跨面传播与有限精度检验](../../critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)）。
-- [平方边际分支的幂宽区间与平面残差](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)（[固定版本](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)）。
-- [厚带 Markov 谱版本](../../critical-3d-ising-lorentzian/work/slab-markov-spectrum.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-lorentzian/work/slab-markov-spectrum.md)）。
-- [原磁窗反泡下界与非高斯子列](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)（[固定版本](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)）。
+- [整面非线性预测、跨面传播与有限精度检验](../../critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)）。
+- [平方边际分支的幂宽区间与平面残差](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)）。
+- [厚带 Markov 谱版本](../../critical-3d-ising-lorentzian/work/slab-markov-spectrum.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-lorentzian/work/slab-markov-spectrum.md)）。
+- [原磁窗反泡下界与非高斯子列](../../critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)）。
 
 ## 当前方法基线
 

@@ -42,7 +42,7 @@ $$
 $$
 都满足 $0\le P\le c_*^{-4}Q_a$。这一步使用四槽的逐格正性。
 
-固定八个仍在格点上的间距，改变余下的 $g$，即沿其坐标将切面右边的整组块一起平移。置 $g_0=(m+2)a$。在 $g=g_0$ 的空格层中作轴反射。源块归一化磁化乘积给出两边的可观测量，格点及键中点反射正性给出谱支在 $[0,1]$ 的矩阵 Hausdorff 表示。原四点块矩在 $g=g_0+na$ 由 $\int\lambda^n\,d\mu(\lambda)$ 给出，$n\ge1$，总变差由两边反射平方矩的几何平均控制。所需最高六阶块矩由原格 Wick 上界一致控制，每个小块的方差至多固定常数。每个跨切面 Wick 二点因子有同样的二点表示，同侧二点因子恒定。取乘积及差，用 $\lambda^{(g-g_0)/a}$ 即得 $P$ 在 $\Re g>g_0$ 上的有界全纯插值，绝对值至多共同的 $M_0$。[单位格步的反射正性与矩阵谱表示](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+固定八个仍在格点上的间距，改变余下的 $g$，即沿其坐标将切面右边的整组块一起平移。置 $g_0=(m+2)a$。在 $g=g_0$ 的空格层中作轴反射。源块归一化磁化乘积给出两边的可观测量，格点及键中点反射正性给出谱支在 $[0,1]$ 的矩阵 Hausdorff 表示。原四点块矩在 $g=g_0+na$ 由 $\int\lambda^n\,d\mu(\lambda)$ 给出，$n\ge1$，总变差由两边反射平方矩的几何平均控制。所需最高六阶块矩由原格 Wick 上界一致控制，每个小块的方差至多固定常数。每个跨切面 Wick 二点因子有同样的二点表示，同侧二点因子恒定。取乘积及差，用 $\lambda^{(g-g_0)/a}$ 即得 $P$ 在 $\Re g>g_0$ 上的有界全纯插值，绝对值至多共同的 $M_0$。[单位格步的反射正性与矩阵谱表示](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 对横向六个间距，令 $z=g/G_j$。因为 $g_0/G_j<s/4$，插值在 $\Re z>s/4$ 上一致有界。若起始区间的格点上界为 $u$，Cauchy 导数界在其固定比例的内段给 $u+C a/k$。由两常数定理，把该内段的小量传到 $z=1$ 只损失固定的指数 $\gamma>0$，即新界为 $C(u+C a/k)^\gamma$。调和测度只依赖 $s$，可在固定带缝半圆内计算。
 

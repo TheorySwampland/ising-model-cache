@@ -3587,9 +3587,9 @@ with convergence in S' along **all** a down to zero, convergence of every mixed 
 
 ## 2. Provenance and write boundary
 
-* Destination: `ACACIA0047/ising-model-cache`, branch `main`, this research unit only.
+* Destination: `TheorySwampland/ising-model-cache`, branch `main`, this research unit only.
 * Starting main commit: `cc607915133250b682262c5385a8052277f363cc`.
-* Frozen predecessor: `ACACIA0047/ising-model` at `ad44e35149b82033b1705c47aabe30227b469c73`, read only. The local navigation is a guide to sources, not an assumption that all indexed claims are established.
+* Frozen predecessor: `TheorySwampland/ising-model` at `ad44e35149b82033b1705c47aabe30227b469c73`, read only. The local navigation is a guide to sources, not an assumption that all indexed claims are established.
 * YM inspiration: RP1 at `ethanwsussman/Yang--Mills-LLM-experiment`, commit `af96f9c5ec6d05a5c8f251256d87970d73b7f25a`. Its unvetted general rotation theorem is not used as a black box.
 * A concurrent session-1 retained-response result at 4c5e2dde76579b79e0cc926dbc13b7c40d3bd166 is used read only in annular-screening.md, Section 7. Its deterministic variance ceiling and actual conditional predictor are explicit inputs to that short cross-route corollary.
 * The new reflected-current input is Duminil-Copin--Panis, arXiv:2404.05700v2, Theorem 1.3 and its MMS comparison. The new lattice deductions do not use the frozen tangent package. Magnetic-scale.md separately adopts the Phase 1 signed covariance comparison through session 1's magnetic-inverse-01.md at 49f1c565df74194b36742e46d1d820b2b6409726; its full-test vanishing result also uses the already named tangent clustering inputs.
@@ -5090,7 +5090,7 @@ P(h)-p_L^{\mathrm f}(h)
 \tag{S113}
 \]
 
-The convergence follows from positivity and the telescoping finite free-box pressure, not from identifying separate thermodynamic limsups. The sum of dyadic area-to-volume factors pays the larger scales. Concurrent session 1's [magnetic-interface-01.md](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-interface-01.md), RC1--RC2 and RC18--RC26, gives the overlapping reflected-cut conclusion and credits the previous public scalar derivative proof. This overlap is acknowledged; no priority assertion is made.
+The convergence follows from positivity and the telescoping finite free-box pressure, not from identifying separate thermodynamic limsups. The sum of dyadic area-to-volume factors pays the larger scales. Concurrent session 1's [magnetic-interface-01.md](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-interface-01.md), RC1--RC2 and RC18--RC26, gives the overlapping reflected-cut conclusion and credits the previous public scalar derivative proof. This overlap is acknowledged; no priority assertion is made.
 
 Normalize the collective series as a convex average
 mathfrak K_L=(1/6)sum_(k>=0)2^(-k)sum_(r=1)^3 k_(2^kL,r). The remaining sufficient estimate becomes
@@ -5196,7 +5196,7 @@ If B diverges along a sequence, the pressure-normalized field vanishes there, wh
 
 ### 4.37 A relative nonlinear budget survives on the positive plane source
 
-Concurrent session 1's [normalization-07.md](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-07.md) gives a positive convolution envelope for a full block-average source error. Its gauge argument suggests a different, one-sided consequence for the sparse plane map. The sparse source itself has no small absolute coefficient error: sum|A_m w-w|=2 sum_(x notin Q_m)w_x. Instead compare its m possible offsets before averaging them.
+Concurrent session 1's [normalization-07.md](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-07.md) gives a positive convolution envelope for a full block-average source error. Its gauge argument suggests a different, one-sided consequence for the sparse plane map. The sparse source itself has no small absolute coefficient error: sum|A_m w-w|=2 sum_(x notin Q_m)w_x. Instead compare its m possible offsets before averaging them.
 
 Let w_x=b f((x-c)/R), with f a fixed nonzero nonnegative C^1 profile and f, grad f bounded by C(1+|x|)^(-eta), eta>3. The positive-core covering can be chosen using only translations in Gamma_m=mZ e_1+Z e_2+Z e_3. These commute with A_m. It gives one probability pi supported there and epsilon=C_f m/R such that
 

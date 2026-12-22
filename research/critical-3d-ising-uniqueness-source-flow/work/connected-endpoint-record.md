@@ -21,7 +21,7 @@ $$
  A_R\ge c R^3\chi_R^3,\qquad
  d_R\ge c\,\chi_R/R^3\gtrsim R^{-5/3}.                              \tag{3}
 $$
-末项用已列原易感率下界 $\chi_R\gtrsim R^{4/3}$。单保留两槽重合的求和项只给 $A_R\gtrsim R^3\chi_R^2$。对于格点磁化的局部非线性，(1) 还给任意正磁强下的显式缺口 $1-m_i/(ha_i)\ge 1-\tanh(ha_i)/(ha_i)$。[易感率下界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+末项用已列原易感率下界 $\chi_R\gtrsim R^{4/3}$。单保留两槽重合的求和项只给 $A_R\gtrsim R^3\chi_R^2$。对于格点磁化的局部非线性，(1) 还给任意正磁强下的显式缺口 $1-m_i/(ha_i)\ge 1-\tanh(ha_i)/(ha_i)$。[易感率下界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 ## 以四端接通质量自身归一的碰撞界
 

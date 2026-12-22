@@ -9,7 +9,7 @@ $$
  m_C(h)=M_a\int_C h(u)du,\qquad
  \widetilde X_a(h)=\sum_C\varepsilon_C m_C(h),\qquad Q_h=\sum_C m_C(h)^2 .
 $$
-固定 Schwartz 的 $h$ 时，$\widetilde X_a(h)=M_a\int h s_a$ 与 $X_a(h)$ 相差至多 $C_h M_a a=o(1)$，由各格胞导数积分和[全尺度窗方差式 (2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)即得。对固定非负 Schwartz 窗 $p$，格胞平均由一个共同 Schwartz 包络控制。由已有矩界及 $Q_p=\mathbb E[\widetilde X_a(p)^2\mid\mathrm{FK}]$，Jensen 给出
+固定 Schwartz 的 $h$ 时，$\widetilde X_a(h)=M_a\int h s_a$ 与 $X_a(h)$ 相差至多 $C_h M_a a=o(1)$，由各格胞导数积分和[全尺度窗方差式 (2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)即得。对固定非负 Schwartz 窗 $p$，格胞平均由一个共同 Schwartz 包络控制。由已有矩界及 $Q_p=\mathbb E[\widetilde X_a(p)^2\mid\mathrm{FK}]$，Jensen 给出
 $$
  \sup_a\mathbb E\exp(\eta Q_p)\le\sup_a\mathbb E\exp(\eta\widetilde X_a(p)^2)<\infty
 $$

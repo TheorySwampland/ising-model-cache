@@ -319,7 +319,7 @@ The maximum degree \(b+1\) is fixed. This structural family has a nonvanishing r
 
 ## 6. Provenance and exact boundary
 
-The full prior source normalization, Gaussian filtering derivative, physical comparison, and odd projection are inherited GA identities from the frozen [gaussian-allocation-observation.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md). Their needed derivative and projection arguments are reproduced in [retained-response-21.md](retained-response-21.md), which was read in full for this continuation.
+The full prior source normalization, Gaussian filtering derivative, physical comparison, and odd projection are inherited GA identities from the frozen [gaussian-allocation-observation.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md). Their needed derivative and projection arguments are reproduced in [retained-response-21.md](retained-response-21.md), which was read in full for this continuation.
 
 The arbitrary-field forest covariance bound, source-pair potential, exact optimal allocation, and missing-hub restriction are FC6–FC25 and FC35–FC37. The forest full-response theorem is FT13–FT22 of [overlap-source-16.md](overlap-source-16.md); its complete source-pair/path-covariance proof was read for this new application. No existing covariance theorem is independently re-audited here.
 

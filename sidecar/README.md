@@ -11,7 +11,7 @@
 
 两篇均由 Owner 指定，正文在 `research-discussion` 维护。
 
-路线启发：[让短程相互作用的信息保留到 IR](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/locality-and-universality.md)——把短程结构的跨尺度传递放进证明粗图，讨论局部应力、平面读出与近似重整化中的具体含义。
+路线启发：[让短程相互作用的信息保留到 IR](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/short-range-transport.zh.md)——把短程结构的跨尺度传递放进证明粗图，讨论局部应力、平面读出与近似重整化中的具体含义。
 
 ## 路线入口
 

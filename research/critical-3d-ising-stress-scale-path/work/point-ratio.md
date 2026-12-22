@@ -43,8 +43,8 @@ $$
 $$
 这同时给端点连续及 $B'(0+)=0$。凸性于是给 $B(t)\ge B(0)>0$，与远端衰减矛盾，证明 (1)。这一步从平面上一枚实际正截面测试得到次 Coulomb 奇性不可能，并未假定点归一化的辅助核已具备整套磁矩。
 
-[gradient]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
-[radial]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+[gradient]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
+[radial]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
 
 ## Coulomb 端点失败时的实际平移 Ward 分支
 

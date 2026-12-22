@@ -582,4 +582,4 @@ non-Gaussian conformal-limit target remain open.
 [CI]: quartic-current-limit-identification.md
 [PR]: pinned-current-physical-response.md
 [OS]: odd-source-exterior-comparison.md
-[CMC]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md
+[CMC]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/connected-mark-concentration.md

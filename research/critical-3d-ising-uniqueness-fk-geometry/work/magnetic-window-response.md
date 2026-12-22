@@ -9,7 +9,7 @@
  m_c(h)\ge\frac{c h H_R}{1+C h^2V_R D_R},\qquad
  p_c(h)\ge\frac{c}{R^3D_R}\log(1+c'h^2 V_R D_R).                            \tag{1}
 \]
-结合[原光滑窗同宽泡图估计 (1)](https://github.com/ACACIA0047/research-atlas-cache/blob/dcf2aad2092154c1f12017b6d33cacfbf773da66/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/window-bubble-bound.md)，充分小的真实正外场满足
+结合[原光滑窗同宽泡图估计 (1)](https://github.com/TheorySwampland/research-atlas-cache/blob/dcf2aad2092154c1f12017b6d33cacfbf773da66/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/window-bubble-bound.md)，充分小的真实正外场满足
 \[
  m_c(h)\ge c h^{1/3}[\log\log(1/h)]^{1/3},\qquad
  p_c(h)\ge c h^{4/3}[\log\log(1/h)]^{1/3}.                                  \tag{2}

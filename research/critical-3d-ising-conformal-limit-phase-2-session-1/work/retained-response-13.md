@@ -1,6 +1,6 @@
 # Gaussian overlap and exact reveal: a two-sided physical comparison
 
-Date: 2026-10-28 (America/Los_Angeles). Fourteenth exploration batch, continuing main `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. The repository `AGENTS.md`, the complete assigned `ENTRY.md`, the direction document, [WO](retained-response-12.md), the relevant [RB](retained-response-02.md) section, and frozen [GA](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md) were read. Author derivation without an independent review.
+Date: 2026-10-28 (America/Los_Angeles). Fourteenth exploration batch, continuing main `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. The repository `AGENTS.md`, the complete assigned `ENTRY.md`, the direction document, [WO](retained-response-12.md), the relevant [RB](retained-response-02.md) section, and frozen [GA](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md) were read. Author derivation without an independent review.
 
 ## Outcome and provenance
 

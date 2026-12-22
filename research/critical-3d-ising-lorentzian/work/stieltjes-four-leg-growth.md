@@ -12,7 +12,7 @@ $$
                   q(s)/q(R)\le C(R/s)^a,\qquad q(r)=G(r e_1).
                                                                     \tag{2}
 $$
-旧稿 (HG3)–(HG5) 已证明欧氏球上的固定倍率严格增长、所有尺度对的 $3/2+\varepsilon$ 增长与二点质量反集中等价，也包括从某一足够大尺度开始的量词。此处改用立方盒，以 $B_R\subset Q_R\subset B_{\sqrt3 R}$ 将相对增长 (HG4) 传到另一几何，当 $R/r$ 有界时用单调性调整常数，再取充分大的固定二幂即可回到 (HG5)。为用轴向 $q$ 定四腿规范，取一个固定倍率使外壳质量至少为 $\chi_r$，MMS 使该壳的磁腿至多为 $Cq(r)$，内格壳反向给 $\chi_r\gtrsim r^3q(r)$，故 $q(r)\asymp\chi_r/r^3$。后文使用真实四源与转移谱从该增长条件推出非高斯子列。[空间反集中与增长判据 (HG3)–(HG5)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md)
+旧稿 (HG3)–(HG5) 已证明欧氏球上的固定倍率严格增长、所有尺度对的 $3/2+\varepsilon$ 增长与二点质量反集中等价，也包括从某一足够大尺度开始的量词。此处改用立方盒，以 $B_R\subset Q_R\subset B_{\sqrt3 R}$ 将相对增长 (HG4) 传到另一几何，当 $R/r$ 有界时用单调性调整常数，再取充分大的固定二幂即可回到 (HG5)。为用轴向 $q$ 定四腿规范，取一个固定倍率使外壳质量至少为 $\chi_r$，MMS 使该壳的磁腿至多为 $Cq(r)$，内格壳反向给 $\chi_r\gtrsim r^3q(r)$，故 $q(r)\asymp\chi_r/r^3$。后文使用真实四源与转移谱从该增长条件推出非高斯子列。[空间反集中与增长判据 (HG3)–(HG5)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md)
 
 ## 同一实际尺度上的四点与磁核
 

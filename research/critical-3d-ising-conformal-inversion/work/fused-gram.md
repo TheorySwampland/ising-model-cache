@@ -4,7 +4,7 @@
 
 ## 指定标记对的正矩阵
 
-在有限零场铁磁图上固定一对标记 $u,v$。Ding–Song–Sun 的任意实外场协方差比较给 $\operatorname{Cov}_{th}(\sigma_u,\sigma_v)\le G_{uv}$，其中 $h$ 可带任意符号。零点取二阶导数给 $-\kappa_4(u,v,h,h)\ge0$。于是本单元的正缺口 $U=-\kappa_4$ 对任意固定标记对，都是另外两指标上的正半定矩阵。[Ding–Song–Sun，推论 1.3](https://arxiv.org/pdf/2107.09243v3)；[原仓矩阵推导](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)。
+在有限零场铁磁图上固定一对标记 $u,v$。Ding–Song–Sun 的任意实外场协方差比较给 $\operatorname{Cov}_{th}(\sigma_u,\sigma_v)\le G_{uv}$，其中 $h$ 可带任意符号。零点取二阶导数给 $-\kappa_4(u,v,h,h)\ge0$。于是本单元的正缺口 $U=-\kappa_4$ 对任意固定标记对，都是另外两指标上的正半定矩阵。[Ding–Song–Sun，推论 1.3](https://arxiv.org/pdf/2107.09243v3)；[原仓矩阵推导](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)。
 
 将原图标记用非负窗平均，矩阵仍为正半定，自由指标则允许任意带符号的光滑探针。先过无限体积，再在固定窗形下沿原子列取极限。固定一融合中心 $x$ 和有限组 $z_i\ne x$，先在 $x$ 附近放两个正标记窗，在每个 $z_i$ 放正的自由窗。随后使所有窗的宽度趋零，得到以 $U(x,x,z_i,z_j)$ 为项的正矩阵，这里重标表示**连续分裂后再融合**。在对角元上须用双融合 $U(x,x,z_i,z_i)=2\lambda g(x,z_i)^2$；在非对角元上用单对融合。自由窗与标记窗分开，$U$ 由两个交叉二点乘积一致上盖，支配收敛适用。对标记两点仍分离时同样得到核 $U(x,y,z_i,z_j)$，其对角用 $z_i$ 处的单对融合。固定宽度过原格时，已有配对上界和无接触项给出混合积分收敛。这些极限避免了在格距极限以前令两个指标相等。
 

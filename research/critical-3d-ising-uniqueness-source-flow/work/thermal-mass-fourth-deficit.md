@@ -9,7 +9,7 @@ $$
 $$
  d_R\Xi_R\ge c\,\theta_R^{-2}\exp(-C\theta_R).                    \tag{1}
 $$
-若在固定倍率 $D$ 有 $u_{DR}\ge C_0u_R$，$C_0$ 为下文的模型常数，该半径上右边可加强为 $c_D\theta_R^{-2}$。这里没有高斯性或幂律前提。$d_R$ 是本单元固定窗的四阶缺口；参考热稿的缺口惯例是它的一半。[主仓热质量、窗冷却与谱积分，式 (W1)、(W2)、(W6)、(W9)、(S14)–(S16)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md)
+若在固定倍率 $D$ 有 $u_{DR}\ge C_0u_R$，$C_0$ 为下文的模型常数，该半径上右边可加强为 $c_D\theta_R^{-2}$。这里没有高斯性或幂律前提。$d_R$ 是本单元固定窗的四阶缺口；参考热稿的缺口惯例是它的一半。[主仓热质量、窗冷却与谱积分，式 (W1)、(W2)、(W6)、(W9)、(S14)–(S16)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md)
 
 ## 放大磁窗直至冷态不能保持其方差
 

@@ -83,9 +83,9 @@ $$
 [P2]: https://arxiv.org/abs/1802.07157
 [P3]: https://arxiv.org/abs/1802.02319
 [P4]: https://arxiv.org/abs/2411.15300
-[R1]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/input/problem.md
-[R2]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-rotation-bridge.md
-[R3]: https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md
+[R1]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/input/problem.md
+[R2]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-rotation-bridge.md
+[R3]: https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/output/status.md
 
 - [P1 — Delamotte、Tissier、Wschebor：Scale invariance implies conformal invariance for the three-dimensional Ising model，2016][P1]。
 - [P2 — 同一作者对 structural test 的评论，2018][P2]。

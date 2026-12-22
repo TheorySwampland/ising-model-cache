@@ -70,7 +70,7 @@ $$
 
 对确定设计的实际概率 $P_u(A)$ 作两副本计算。给定两自旋样本，标准化的两个二维参照之间交叉协方差为 $\rho I_2$。两个径向事件指标各自对向量反号不变，因此多元 Hermite 展开的全部一次项为零。按两坐标 Hermite 多项式乘积展开，各总次数 $k$ 成分间的交叉内积乘 $\rho^k$，故协方差绝对值至多 $\rho^2$，不依赖两阈值或目标磁化。$S,S'$ 落在正常区间时 (2) 给平均上盖 $C/N^2$，例外概率亦然。这次无须参照区域远离 $Y$。故在任意两个起点可选同一确定设计，将各自的 $P_u(A)$ 与 $E e^{-\lambda Y^2}$ 的差压至 $C/N$。对每份固定记录，给定容差 $\epsilon>0$，使差距大于 $\epsilon$ 的设计比例至多 $C/(N^2\epsilon^2)$。各单次读数均可用未归一的线性自旋和。
 
-现在取正源 $Y=X_{1/u}(\psi)$，真实方差恰为一。对 $k\ge2$ 令 $D_{2k}=(2k-1)!!-E Y^{2k}$。原零场的[正磁源 Lee–Yang 四阶缺口估计 (3.2)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给
+现在取正源 $Y=X_{1/u}(\psi)$，真实方差恰为一。对 $k\ge2$ 令 $D_{2k}=(2k-1)!!-E Y^{2k}$。原零场的[正磁源 Lee–Yang 四阶缺口估计 (3.2)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md)给
 $$
  D_4=d_u,\qquad
  0\le D_{2k}\le \binom{2k}4(2k-5)!!\,d_u

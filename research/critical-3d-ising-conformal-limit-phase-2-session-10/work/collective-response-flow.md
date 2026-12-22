@@ -820,12 +820,12 @@ that source-scale estimate.
   quantity is the present continuation, not a new attribution
   of the cone or of its sign.
 
-[FL]: https://github.com/ACACIA0047/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md
-[CF]: https://github.com/ACACIA0047/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/cascade-field-stability.md
-[SG]: https://github.com/ACACIA0047/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md
-[PO]: https://github.com/ACACIA0047/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md
-[RR]: https://github.com/ACACIA0047/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md
-[KC]: https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/fk-cut-contact.md
-[CS]: https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
-[CL]: https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/response-covariance-level.md
-[SC]: https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/screened-cluster-susceptibility.md
+[FL]: https://github.com/TheorySwampland/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md
+[CF]: https://github.com/TheorySwampland/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/cascade-field-stability.md
+[SG]: https://github.com/TheorySwampland/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/native-screening-geometry.md
+[PO]: https://github.com/TheorySwampland/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-driver-onset.md
+[RR]: https://github.com/TheorySwampland/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md
+[KC]: https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/fk-cut-contact.md
+[CS]: https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
+[CL]: https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/response-covariance-level.md
+[SC]: https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/screened-cluster-susceptibility.md

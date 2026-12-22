@@ -687,20 +687,20 @@ advances and distinctions:
 
 * Session 8 now pays all remote endpoint geometries, rather than
   the earlier aspect-ratio window. Its
-  [local-physical-response.md](https://github.com/ACACIA0047/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-physical-response.md),
+  [local-physical-response.md](https://github.com/TheorySwampland/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/local-physical-response.md),
   LP25--LP27 and Section 8, controls every bounded defect on a
   fixed physical window in the actual critical quartic law.
   Its signed distant-pair functional is not replaced by a
   positive physical-spin density.
 * The same unit's
-  [quartic-multisource-comparison.md](https://github.com/ACACIA0047/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md),
+  [quartic-multisource-comparison.md](https://github.com/TheorySwampland/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md),
   QMC24--QMC25 and Section 8, genuinely includes the complete
   distant exterior record. It is averaged TV for a fixed,
   source-free local observation, with the stated three-scale
   limits. It is not a bound at every exterior assignment or
   a growing window containing the source endpoints.
 * Session 9's
-  [fixed-strength-contact-transport.md](https://github.com/ACACIA0047/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/fixed-strength-contact-transport.md),
+  [fixed-strength-contact-transport.md](https://github.com/TheorySwampland/ising-model-cache/blob/0b0279a3e709174b94e363dde490f7096df736fb/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/fixed-strength-contact-transport.md),
   FS22--FS26 and Section 10, supplies a controlled quasilocal
   family of conditional means, with the original retained
   marginal and smooth deterministic parameter profiles. Its
@@ -801,7 +801,7 @@ preserved by the integrating commit are outside this bounded reading.
 
 Session 2 supplies an actual adaptive response code with its
 complete complexity paid. In
-[balaban-resolution-stopping.md](https://github.com/ACACIA0047/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-resolution-stopping.md),
+[balaban-resolution-stopping.md](https://github.com/TheorySwampland/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-resolution-stopping.md),
 BRS14--BRS20 give all-record log-MGF approximation on the fixed
 boundary-source ball ||a||_(p,s)<=R, s>1/2, with actual entropy
 n^o(1) under the stated bounded retained-tilt budget A_X. This
@@ -816,7 +816,7 @@ smooth-source chart to the full Euclidean face ball is supplied
 by BRS20.
 
 The same unit's
-[balaban-tube-response.md](https://github.com/ACACIA0047/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-tube-response.md),
+[balaban-tube-response.md](https://github.com/TheorySwampland/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-tube-response.md),
 BTU8--BTU11 and BTU26--BTU27, pays a weighted detail trace and
 operator estimate at every real site field on its specified
 bounded-width raw tubes. The actual changed-law path still keeps
@@ -828,12 +828,12 @@ it does not turn a general nonlinear raw perturbation into a
 pair Ising field for the DSS application in PR9.
 
 Session 5's
-[weak-source-local-concentration.md](https://github.com/ACACIA0047/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/weak-source-local-concentration.md),
+[weak-source-local-concentration.md](https://github.com/TheorySwampland/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/weak-source-local-concentration.md),
 WL19--WL23, proves source-uniform concentration of fixed-dimensional
 diffuse averages of bounded, fixed-radius local covariance records,
 using an original-spin lift with vanishing perturbation site norm.
 Its
-[block-gaussian-source-experiment.md](https://github.com/ACACIA0047/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/block-gaussian-source-experiment.md),
+[block-gaussian-source-experiment.md](https://github.com/TheorySwampland/ising-model-cache/blob/e452aaf074acf517e4fafc26c3fc84aec0c2c291/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/block-gaussian-source-experiment.md),
 BG16--BG29, applies this to an exact boundary prior, unfrozen
 conditional means and three independent Gaussian energy coordinates
 per fixed block. The increasing-block diagonal pays the chosen
