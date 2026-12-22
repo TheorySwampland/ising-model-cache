@@ -510,7 +510,7 @@ Let \(a_j\downarrow0\), let \(b_j>0\), and suppose
 X_j(f)=b_j\sum_{x\in\mathbb Z^3}\sigma_xf(a_jx)
 \]
 
-converges in law and with all mixed Schwartz moments to a field \(X\). The law convergence alone supplies those moment bounds by [the compactness argument](compactness-route.md). Write \(S_m\) for its limiting moment distribution and \(s_m\) for its real-analytic representative on
+converges in law and with all mixed Schwartz moments to a field \(X\). The law convergence alone supplies those moment bounds by [the compactness argument](https://github.com/TheorySwampland/ising-model/blob/1e0db4f578aebec4e91dd2b3bf5f751fb929b07a/research/critical-3d-ising-conformal-limit/work/compactness-route.md). Write \(S_m\) for its limiting moment distribution and \(s_m\) for its real-analytic representative on
 
 \[
 \operatorname{Conf}_m(\mathbb R^3)

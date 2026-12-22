@@ -4808,9 +4808,9 @@ b=\sum_{e\in E_*}|\kappa_1(e)-\kappa_0(e)|.
 \tag{1}
 \]
 
-The midpoint junction has field \(\kappa_0\) at \(z<0\), \((\kappa_0+\kappa_1)/2\) at \(z=0\), and \(\kappa_1\) at \(z>0\). The sharp junction has \(\kappa_0\) at \(z\le0\) and \(\kappa_1\) at \(z\ge1\). Both are actual critically dominated Ising fields, so [signed uniqueness](thermodynamic-limit.md) gives canonical states \(\mu_{\rm mid}\), \(\mu_{\rm sh}\). Let \(\nu\) be the midpoint state's row-zero marginal.
+The midpoint junction has field \(\kappa_0\) at \(z<0\), \((\kappa_0+\kappa_1)/2\) at \(z=0\), and \(\kappa_1\) at \(z>0\). The sharp junction has \(\kappa_0\) at \(z\le0\) and \(\kappa_1\) at \(z\ge1\). Both are actual critically dominated Ising fields, so [signed uniqueness](https://github.com/TheorySwampland/ising-model/blob/908fc2685f2d4ed5cfb6b827e660aeca98c9a98f/research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md) gives canonical states \(\mu_{\rm mid}\), \(\mu_{\rm sh}\). Let \(\nu\) be the midpoint state's row-zero marginal.
 
-For a finite observed physical set \(A\), assume its radius-\(r\) neighborhood and every adjacent edge are retained in \(W\times\mathbb Z\). The [local-agreement coupling and entropy bound](cylinder-observation-transfer.md#finite-energy-converts-transport-to-entropy) give, for either junction,
+For a finite observed physical set \(A\), assume its radius-\(r\) neighborhood and every adjacent edge are retained in \(W\times\mathbb Z\). The [local-agreement coupling and entropy bound](https://github.com/TheorySwampland/ising-model/blob/bcfe1a192eb7fc6360dac05b07dda13b1088fadb/research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md#finite-energy-converts-transport-to-entropy) give, for either junction,
 
 \[
 \operatorname{TV}(\mu_{j,W}|_A,\mu_j|_A)
@@ -5008,7 +5008,7 @@ Let \(K_e\leq\beta_c\), and put
 m_c(r)=\langle\sigma_0\rangle^+_{B_r(0),\beta_c},
 \]
 
-where \(B_r\) is a lattice ball. The critical magnetization theorem gives \(m_c(r)\to0\). The comparison theorem proved in [the thermodynamic-limit note, (11)–(12)](thermodynamic-limit.md) implies, for any signed or weakened background with magnitudes at most \(\beta_c\),
+where \(B_r\) is a lattice ball. The critical magnetization theorem gives \(m_c(r)\to0\). The comparison theorem proved in [the thermodynamic-limit note, (11)–(12)](https://github.com/TheorySwampland/ising-model/blob/908fc2685f2d4ed5cfb6b827e660aeca98c9a98f/research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md) implies, for any signed or weakened background with magnitudes at most \(\beta_c\),
 
 \[
 \boxed{\quad
@@ -5091,7 +5091,7 @@ For any fixed finite family of real Schwartz functions \(f_1,\ldots,f_m\),
 \tag{4}
 \]
 
-The component \(i\) is fixed throughout each assertion (4). The separate [all-order moment theorem](line-moment-bound.md) upgrades (4) to convergence of every mixed Schwartz moment, and the subsequent [distribution-space theorem](line-distribution-limit.md) proves scalar convergence in \(\mathcal S'(\mathbb R)\). A joint Gaussian law combining both vector components and a path-space functional invariance principle are not asserted.
+The component \(i\) is fixed throughout each assertion (4). The separate [all-order moment theorem](https://github.com/TheorySwampland/ising-model/blob/0b2f2894d775f4db28a71e5512c8c510ab192f73/research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md) upgrades (4) to convergence of every mixed Schwartz moment, and the subsequent [distribution-space theorem](https://github.com/TheorySwampland/ising-model/blob/42e70e64137a8bafc55ac7fb91649f3eb68295fd/research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md) proves scalar convergence in \(\mathcal S'(\mathbb R)\). A joint Gaussian law combining both vector components and a path-space functional invariance principle are not asserted.
 
 Source:
 
@@ -5162,7 +5162,7 @@ Downstream: none recorded
 
 ## Exponential moment control for one line component
 
-Research date: 2026-10-08. This note proves an all-order bound for the actual straight-twist component \(V_x\). The exact transverse quarter-turn transfers the entire scalar-process statement to \(V_y\) separately. It uses the spatial fold and allocation FKG theorem in [replica-localization.md](replica-localization.md), the normalized signed raw-moment comparison, and the ferromagnetic Gaussian moment inequality. The bound is uniform in finite free symmetric boxes and passes to the canonical infinite critical signed state.
+Research date: 2026-10-08. This note proves an all-order bound for the actual straight-twist component \(V_x\). The exact transverse quarter-turn transfers the entire scalar-process statement to \(V_y\) separately. It uses the spatial fold and allocation FKG theorem in [replica-localization.md](https://github.com/TheorySwampland/ising-model/blob/964120e60e35456ce1b07052a658249e35ccccae/research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md), the normalized signed raw-moment comparison, and the ferromagnetic Gaussian moment inequality. The bound is uniform in finite free symmetric boxes and passes to the canonical infinite critical signed state.
 
 Set
 
@@ -5199,7 +5199,7 @@ The law of \(X(w)\) is symmetric. In particular, for \(|t|B_*\|w\|_2<1\),
 
 These bounds extend to every \(w\in\ell^2(\mathbb Z)\), with \(X(w)\) defined by the \(L^2\) limit of finite sums; in fact those sums converge in every finite \(L^p\).
 
-all moments are uniformly integrable. Combining this with the proved [one-component weighted central limit theorem](line-average-limit.md) gives convergence of every mixed Schwartz moment. The theorem is about one component of this fixed-lattice line process at a contact normalization; it does not assert a joint Gaussian limit for the two vector components or a displacement-field scaling limit.
+all moments are uniformly integrable. Combining this with the proved [one-component weighted central limit theorem](https://github.com/TheorySwampland/ising-model/blob/0b2f2894d775f4db28a71e5512c8c510ab192f73/research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md) gives convergence of every mixed Schwartz moment. The theorem is about one component of this fixed-lattice line process at a contact normalization; it does not assert a joint Gaussian limit for the two vector components or a displacement-field scaling limit.
 
 Source:
 
@@ -5783,7 +5783,7 @@ Downstream: none recorded
 
 ## Occupation normalization
 
-Positive averaging in (6) has unit mass at each source tuple. Replacing it by an unnormalized hub sum changes the required inequality. The exact tree calculation in [hub-current-bound.md](../msg/hub-current-bound.md) shows why a universal local bubble divisor cannot justify that change.
+Positive averaging in (6) has unit mass at each source tuple. Replacing it by an unnormalized hub sum changes the required inequality. The exact tree calculation in [hub-current-bound.md](https://github.com/TheorySwampland/ising-model/blob/f374f14f1588dfbe447269fb54a6a61a99896505/research/critical-3d-ising-conformal-limit-defect/msg/hub-current-bound.md) shows why a universal local bubble divisor cannot justify that change.
 
 Take a length-\(L\) core path, two source leaves attached at each end, and a fixed edge parameter \(t=\tanh K\in(0,1)\). Its four-point deficit satisfies
 
@@ -5797,7 +5797,7 @@ Take a length-\(L\) core path, two source leaves attached at each end, and a fix
 
 Every one of the \(L+1\) core hubs saturates the lower seed. Thus a universal bound \(Q\ge(2/B)\sum_k\prod_iG(x_i,u_k)\) must pay \(B\ge L+1\), although \(\sup_z\sum_wG(z,w)^2\) stays bounded at this fixed coupling.
 
-For the actual two sourced currents the joining probability is \(t^{2L}\). Adding an independent vacuum current to each source current changes the component-intersection probability to \(t^{2L}[1+L(1-t^2)]\), and their expected overlap count on the core is \((L+1)t^{2L}\). These exact factors retain the distinction between physical joining, augmented intersection, and occupation. The analogous augmented-current obstruction is already recorded in the neighboring [scale-transfer note, Section 4](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md); the new use here is the simultaneous saturation of all hub seeds. This finite tree does not model the full critical cubic state. It rules out a graph-uniform shortcut to escaping (6).
+For the actual two sourced currents the joining probability is \(t^{2L}\). Adding an independent vacuum current to each source current changes the component-intersection probability to \(t^{2L}[1+L(1-t^2)]\), and their expected overlap count on the core is \((L+1)t^{2L}\). These exact factors retain the distinction between physical joining, augmented intersection, and occupation. The analogous augmented-current obstruction is already recorded in the neighboring [scale-transfer note, Section 4](https://github.com/TheorySwampland/ising-model/blob/4a73a5201f04651cf8bdc34794c6c2f369728dc8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md); the new use here is the simultaneous saturation of all hub seeds. This finite tree does not model the full critical cubic state. It rules out a graph-uniform shortcut to escaping (6).
 
 Source:
 
@@ -5946,7 +5946,7 @@ Downstream: none recorded
 
 The unchanged positive source parity law has a polynomial total excess of parity correlations between the first and second original source supports. The proof retains the full prescribed source mixture and uses only the exact clock algebra, GKS, and the standing critical propagator bounds. This is a source-pinned moment bound. It does not yet transfer that excess to a nearest-neighbor bond in the source-excluding collar.
 
-Keep the original profiles, normalization, and notation of [Parity control of the original thermal response](parity-response-control.md). Write
+Keep the original profiles, normalization, and notation of [Parity control of the original thermal response](https://github.com/TheorySwampland/ising-model/blob/8d46858389c697e78b1bc47fed5e9cd4d7c8cd27/research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md). Write
 
 \[
 S_{i,R}=\{x:f_i(x/R)>0\},\qquad
@@ -6081,7 +6081,7 @@ Downstream:
 
 ## Actual straight-line displacement
 
-Use the geometry and normalization of [line-shift.md](line-shift.md):
+Use the geometry and normalization of [line-shift.md](https://github.com/TheorySwampland/ising-model/blob/607381d98d72c0e280fed3942483a479207afa9a/research/critical-3d-ising-conformal-limit-defect/work/line-shift.md):
 
 \[
 e(k)=\{(1,0,k),(1,1,k)\},\qquad
@@ -6243,7 +6243,7 @@ Downstream: none recorded
 
 ## Endpoint energy estimate
 
-Use the folded straight twist and the notation of [boundary-step-response.md](boundary-step-response.md):
+Use the folded straight twist and the notation of [boundary-step-response.md](https://github.com/TheorySwampland/ising-model/blob/7d045d0ac06f5cea38688a48c81f2773392b8b90/research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md):
 
 \[
 \alpha_{r,y,z}=\sigma_{r,y,z}\tau_{r,y,z}=2I_{r,y,z}-1,
@@ -6285,7 +6285,7 @@ Since \(A(0)\le1\),
 \tag{4}
 \]
 
-The energy's own positive longitudinal spectral measure consequently has inverse-gap moments of every order below two. This resolves the finiteness of the original energy source's endpoint susceptibility using additional folding structure. The earlier softened-seam integral alone did not prove it. Finiteness of (4) by itself does not justify twice differentiating the infinite-line pressure at the endpoint. The subsequent [pressure regularity theorem](softened-pressure-regularity.md) supplies the required uniform parameter-limit control through the general signed energy bound, and proves continuous one-sided endpoint curvature.
+The energy's own positive longitudinal spectral measure consequently has inverse-gap moments of every order below two. This resolves the finiteness of the original energy source's endpoint susceptibility using additional folding structure. The earlier softened-seam integral alone did not prove it. Finiteness of (4) by itself does not justify twice differentiating the infinite-line pressure at the endpoint. The subsequent [pressure regularity theorem](https://github.com/TheorySwampland/ising-model/blob/9a8de773fe754625be4bc5f62e0196d77a7497b6/research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md) supplies the required uniform parameter-limit control through the general signed energy bound, and proves continuous one-sided endpoint curvature.
 
 \[
 \boxed{\quad
@@ -6544,7 +6544,7 @@ Downstream: none recorded
 
 ## Submodularity and rectangle concavity
 
-Rotate the convention of [planar-area-bound.md](planar-area-bound.md) so the dual sheet lies in \(x=1/2\). For a finite planar set \(S\subset\mathbb Z^2\), flip the primal bonds
+Rotate the convention of [planar-area-bound.md](https://github.com/TheorySwampland/ising-model/blob/de0526880cd6fd70bb65d9fccf2c75ab9d08f84f/research/critical-3d-ising-conformal-limit-defect/work/planar-area-bound.md) so the dual sheet lies in \(x=1/2\). For a finite planar set \(S\subset\mathbb Z^2\), flip the primal bonds
 
 \[
 \{(0,y,z),(1,y,z)\},\qquad (y,z)\in S.
@@ -6959,7 +6959,7 @@ Cross reference:
 
 ## Obstruction to preserving physical pairs at unchanged allocations
 
-Use the folded half-space coordinates of [boundary-step-response.md](../work/boundary-step-response.md), and take the free induced three-vertex graph
+Use the folded half-space coordinates of [boundary-step-response.md](https://github.com/TheorySwampland/ising-model/blob/7d045d0ac06f5cea38688a48c81f2773392b8b90/research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md), and take the free induced three-vertex graph
 
 \[
 u=(0,0,0),\qquad v=(0,1,0),\qquad w=(1,1,0).
@@ -7300,7 +7300,7 @@ Downstream: none recorded
 
 Keep the four original fixed nonnegative smooth profiles, their product endpoint weights and common normalization, the prescribed homogeneous critical free state, and the complete adaptive charge-stopping rule. The policy may be any fixed nonanticipating function of exposed history and an independent random seed; each query starts at a vertex with nonzero exposed residual charge. It stops when those charges vanish. All queried zero residues remain in its edge set \(F\).
 
-Retain the [original collar](fourth-monotone-response.md#fixed-source-excluding-geometry) \(\Omega\) and thermal window
+Retain the [original collar](https://github.com/TheorySwampland/ising-model/blob/668c45ca2bf062eae0a7d9bb3a84493545122935/research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md#fixed-source-excluding-geometry) \(\Omega\) and thermal window
 
 \[
 W_R=\{e:m(e)/R\in\Omega\}.
@@ -7578,7 +7578,7 @@ one obtains
 \]
 Here \(G_{c,F}\) is the critical covariance after deleting \(F\).
 
-Apply (2) to the almost surely finite complete charge-stopping record under the original four-profile critical law \(\zeta_0\). Queried zero residues count as deleted edges, and the inequality holds for every query order. The [refunded observer](queried-edge-cost-refund.md#retained-edge-observer) satisfies \(\mathfrak R_W(F)\ge\mathcal M_W^{\mathrm{ret}}(F)\), so
+Apply (2) to the almost surely finite complete charge-stopping record under the original four-profile critical law \(\zeta_0\). Queried zero residues count as deleted edges, and the inequality holds for every query order. The [refunded observer](https://github.com/TheorySwampland/ising-model/blob/149c875a9f345b37f9cc0544383cedf45f871b4e/research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md#retained-edge-observer) satisfies \(\mathfrak R_W(F)\ge\mathcal M_W^{\mathrm{ret}}(F)\), so
 
 The result identifies a local cost that remains after the exact queried-edge refund. It does not identify the plaquette boundary with the query count: its definition vanishes if every response edge is queried. No source-scale bound for its mean, upper bound for the retained loss or \(\sqrt{\tau_R}\mathbb E|F\cap W_R|\), or asymptotic obstruction to the full refunded certificate is claimed. The source profiles, normalization, thermal window, and staircase remain fixed.
 
@@ -7598,7 +7598,7 @@ Downstream: none recorded
 
 ## Complete-plane decoupling at moderate segment amplitude
 
-Retain the definitions of the canonical straight critical state, the centered energy source \(B_N\), its normalization \(L_N\), and the complete physical plane laws \(P_{\theta,N},P_0\) from [segment-slice-decoupling.md](segment-slice-decoupling.md). Explicitly,
+Retain the definitions of the canonical straight critical state, the centered energy source \(B_N\), its normalization \(L_N\), and the complete physical plane laws \(P_{\theta,N},P_0\) from [segment-slice-decoupling.md](https://github.com/TheorySwampland/ising-model/blob/a72b2c96f8c6513750f7f3a72bcb93920bb1cff4/research/critical-3d-ising-conformal-limit-defect/work/segment-slice-decoupling.md). Explicitly,
 
 \[
 \kappa=\pi^2/3-1,\qquad
@@ -7695,7 +7695,7 @@ B_N=2\beta\sum_{k=-N}^N
 \tag{2}
 \]
 
-The weak source has a nontrivial effect when the entire Gibbs configuration is observed. This follows from the already sourced associated-sequence central limit theorem in [line-average-limit.md](line-average-limit.md), applied now to the centered energy row
+The weak source has a nontrivial effect when the entire Gibbs configuration is observed. This follows from the already sourced associated-sequence central limit theorem in [line-average-limit.md](https://github.com/TheorySwampland/ising-model/blob/0b2f2894d775f4db28a71e5512c8c510ab192f73/research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md), applied now to the centered energy row
 
 \[
 a_k=\alpha_{q_k}-\mu_0(\alpha_{q_k}),\qquad

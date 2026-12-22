@@ -407,7 +407,7 @@ X_\infty\text{ is non-Gaussian}
 
 Indeed, a Lee–Yang law with zero fourth cumulant has no zeros in its product and is Gaussian; a non-Gaussian limit has a strictly negative fourth cumulant. Equation (3) then proves both directions. Likewise \(R_N\to\infty\) is equivalent to convergence to the standard Gaussian, even without presupposing a weak limit: tightness, (4), and the uniqueness of every subsequential limit suffice.
 
-One non-Gaussian positive-test marginal proves that a field limit is non-Gaussian. The converse reduction from field non-Gaussianity to a compact nonnegative test is explained in [the current route](non-gaussian-route.md). Equation (5) concerns the same scalar obstruction as that note's integrated current-connection probability, rather than a separate established lower bound.
+One non-Gaussian positive-test marginal proves that a field limit is non-Gaussian. The converse reduction from field non-Gaussianity to a compact nonnegative test is explained in [the current route](https://github.com/TheorySwampland/ising-model/blob/2bd92d7d2d549b230b172669fe994563d2d349d5/research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md). Equation (5) concerns the same scalar obstruction as that note's integrated current-connection probability, rather than a separate established lower bound.
 
 There is a useful real-field version. For \(t>0\), set
 
@@ -469,7 +469,7 @@ W_N\asymp N^3,\qquad V_N\asymp N^3\chi_N,
 \quad\chi_N=\sum_{|x|_\infty\leq N}G(x).
 \]
 
-The variance comparison and the unconditional \(\chi_N\geq cN^{4/3}\) are proved in [the susceptibility note](susceptibility-bound.md). Thus (8)–(9) give, for this precise infinite-state observable,
+The variance comparison and the unconditional \(\chi_N\geq cN^{4/3}\) are proved in [the susceptibility note](https://github.com/TheorySwampland/ising-model/blob/48937a732894980e199122243d09763a755cdb45/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md). Thus (8)–(9) give, for this precise infinite-state observable,
 
 \[
 \rho_N\leq C\chi_N^{-1}\leq CN^{-4/3},
@@ -555,7 +555,7 @@ Downstream: none recorded
 
 ## Simple zeros and strict source monotonicity
 
-Take a nonzero source \(w\geq0\), supported in \(K\), and use the notation \(S_w,V_w,\rho_j(w)\) from the [source-weight comparison](source-weight-zero-comparison.md#ordered-zero). Every zero of \(r\mapsto F(rw)\) is simple, including in the infinite state, because its derivative is a sum of nonzero terms of the same sign. More quantitatively, with \(W=\sum_xw_x\) and \(\gamma_K=\min_{x\in K}\gamma_{x,K}>0\),
+Take a nonzero source \(w\geq0\), supported in \(K\), and use the notation \(S_w,V_w,\rho_j(w)\) from the [source-weight comparison](https://github.com/TheorySwampland/ising-model/blob/d5204b63b6f58ac66c67e1228e22d4a15dba4ae1/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#ordered-zero). Every zero of \(r\mapsto F(rw)\) is simple, including in the infinite state, because its derivative is a sum of nonzero terms of the same sign. More quantitatively, with \(W=\sum_xw_x\) and \(\gamma_K=\min_{x\in K}\gamma_{x,K}>0\),
 
 \[
 \left|\frac{d}{dr}F(rw)\bigg|_{r=\rho_j}\right|
@@ -646,7 +646,7 @@ k=\sum_j\pi_j\ell_j,\qquad
 \tag{14}
 \]
 
-The differentiated series converge absolutely and locally uniformly under a continuously differentiable source path. In particular, (14) applies to the actual geometric source \(w_x(t)=\psi(e^{-t}x)\) in [the scale-drift note](scale-drift.md), on each compact time interval. It requires no differentiable selection through multiple limiting zeros, because (5)–(9) exclude those zeros for each finite support.
+The differentiated series converge absolutely and locally uniformly under a continuously differentiable source path. In particular, (14) applies to the actual geometric source \(w_x(t)=\psi(e^{-t}x)\) in [the scale-drift note](https://github.com/TheorySwampland/ising-model/blob/b147d9466a8bfcc442eaee39e8ea4b1ac68e743d/research/critical-3d-ising-conformal-limit/work/scale-drift.md), on each compact time interval. It requires no differentiable selection through multiple limiting zeros, because (5)–(9) exclude those zeros for each finite support.
 
 For an increasing source, \(\ell_j\geq0\), but the centered velocity still has no sign. The exact remaining quantity is
 

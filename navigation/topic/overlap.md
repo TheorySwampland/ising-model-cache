@@ -200,7 +200,7 @@ q_S^0=\frac{q_S^++q_S^-}{2},\qquad
 \tag{10}
 \]
 
-The signed quantity \(\delta_S\) has total mass zero. Color inversion makes it odd, while \(q_S^0\) and \(p_S\) are even. The [revelation note](overlap-reveal-response.md#exact-response-under-random-revelation) defines
+The signed quantity \(\delta_S\) has total mass zero. Color inversion makes it odd, while \(q_S^0\) and \(p_S\) are even. The [revelation note](https://github.com/TheorySwampland/ising-model/blob/da79ba48d14b9a891f660c4ca3f17c094d2cb7c5/research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#exact-response-under-random-revelation) defines
 \(L(S)=-\operatorname{Cov}(\mathbb E[A\mid\rho_S],\mathbb E[B\mid\rho_S])\).
 Equation (9) gives the exact difference
 
@@ -401,7 +401,7 @@ Downstream:
 
 ## Coulomb reveal-response collapse on the quadratic selector
 
-The [quadratic selector](euclidean-tangent-field.md#the-quadratic-upper-growth-branch) under the hypothesis
+The [quadratic selector](https://github.com/TheorySwampland/ising-model/blob/0afa8036a54e6c95836bab50be36d33e5ac70e5c/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#the-quadratic-upper-growth-branch) under the hypothesis
 \(\limsup\log\chi_N/\log N=2\) has an inner envelope with exponents increasing to two and a fixed outer exponent \(\beta>2\). Fix \(a\in(3/2,2)\). At all sufficiently large selected scales,
 
 \[

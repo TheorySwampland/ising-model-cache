@@ -1321,7 +1321,7 @@ Z_{N,t}(f)=V_N^{-1/2}\sum_xf(x/N)\sigma_x^{\beta_c-t}.
 \tag{7}
 \]
 
-The critical normalization is deliberately used for both fields. Under (H), the [local susceptibility proof](boundary-magnetization-bound.md#sharp-length-from-local-susceptibility), at criticality, and the cube variance comparison give
+The critical normalization is deliberately used for both fields. Under (H), the [local susceptibility proof](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#sharp-length-from-local-susceptibility), at criticality, and the cube variance comparison give
 
 \[
 V_N\ge cN^{3+\theta},
@@ -1991,7 +1991,7 @@ For the actual axial transfer measure defined below, with cumulative mass \(M(s)
 \tag{3}
 \]
 
-Equation (1) strengthens \(N^2q(N)\to\infty\) from the inherited [annular growth refinement](../../critical-3d-ising-conformal-limit/work/annular-growth-refinement.md). Equation (3) improves the lower spectral envelope in [the axial spectral route](scale-conformal.md). Neither assertion gives regular variation or a limiting amplitude.
+Equation (1) strengthens \(N^2q(N)\to\infty\) from the inherited [annular growth refinement](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md). Equation (3) improves the lower spectral envelope in [the axial spectral route](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md). Neither assertion gives regular variation or a limiting amplitude.
 
 Source:
 
@@ -2333,7 +2333,7 @@ F_H(z)=\sum_xw_xG_H(x,z),\qquad W=\sum_xw_x.
 \tag{17}
 \]
 
-For use at the bulk scale, a finite universal defect lower bound follows from the already reviewed [visited-loss identities](visited-deletion-loss.md), equations (3), (8), and (9). Those identities give \(p_x=F_H(x)^2/V\le m_x\) and \(\delta=\sum_xw_xF_H(x)m_x/V\). Weighted Hölder, together with \(\sum_xw_xF_H(x)=V\), yields
+For use at the bulk scale, a finite universal defect lower bound follows from the already reviewed [visited-loss identities](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md), equations (3), (8), and (9). Those identities give \(p_x=F_H(x)^2/V\le m_x\) and \(\delta=\sum_xw_xF_H(x)m_x/V\). Weighted Hölder, together with \(\sum_xw_xF_H(x)=V\), yields
 \[
 \boxed{
 \delta\ge\frac{\sum_xw_xF_H(x)^3}{V^2}

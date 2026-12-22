@@ -1031,7 +1031,7 @@ w_x\ge\sum_{\ell=1}^k|b_{\ell,x}|,\qquad
 
 The quantitative law conclusion uses a zero-field original prior. Its signed source marginals have the common unconditional sub-Gaussian proxy \(C\), by positive-envelope moment comparison. No conditional GHS estimate is asserted after observing the baseline.
 
-Let \(\nu_j=\mathcal L(U\mid\mathcal F_j)\). The compact-net proof in [product-record-stability](product-record-stability.md), equations (8)–(11), requires only (6) and common unconditional tails; it does not require that \(\mathcal F_n\) itself be a product record. It gives, for every fixed \(1\le r<\infty\),
+Let \(\nu_j=\mathcal L(U\mid\mathcal F_j)\). The compact-net proof in [product-record-stability](https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md), equations (8)–(11), requires only (6) and common unconditional tails; it does not require that \(\mathcal F_n\) itself be a product record. It gives, for every fixed \(1\le r<\infty\),
 
 \[
 \boxed{\qquad

@@ -857,7 +857,7 @@ Let \(\Phi\) be a real stationary random tempered distribution with continuous t
 \tag{1}
 \]
 
-The pairing inequality means that, on nonnegative test functions, every even moment measure is nonnegative and bounded by the sum over products of its paired covariance measures. In the present contact-free setting the latter have locally integrable densities: each variable belongs to just one pair and \(p<3\). Thus all even moment measures have locally integrable densities, with no contribution on a collision diagonal. On the configuration space of distinct points their representatives \(S_n\) are real analytic by [finite-mirror analyticity](higher-point-analyticity.md). We use that already proved result, but assume no continuous rotation symmetry of \(S_n\).
+The pairing inequality means that, on nonnegative test functions, every even moment measure is nonnegative and bounded by the sum over products of its paired covariance measures. In the present contact-free setting the latter have locally integrable densities: each variable belongs to just one pair and \(p<3\). Thus all even moment measures have locally integrable densities, with no contribution on a collision diagonal. On the configuration space of distinct points their representatives \(S_n\) are real analytic by [finite-mirror analyticity](https://github.com/TheorySwampland/ising-model/blob/1e0db4f578aebec4e91dd2b3bf5f751fb929b07a/research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md). We use that already proved result, but assume no continuous rotation symmetry of \(S_n\).
 
 For any coordinate time, let \(\mathcal H\) be the polynomial OS Hilbert space, \(\Omega=[1]\) its vacuum, and
 
@@ -867,7 +867,7 @@ U_y=e^{iy\cdot P},\qquad s\ge0,
 \tag{2}
 \]
 
-its forward time and transverse translation operators. The [round cone theorem](polynomial-round-cone.md) gives joint spectral support \(E\ge|k|\) on this entire space. Consequently \(e^{-zH+iy\cdot P}\), defined as a combined joint spectral multiplier, is a bounded holomorphic operator with norm at most one whenever \(\Re z>|\Im y|\).
+its forward time and transverse translation operators. The [round cone theorem](https://github.com/TheorySwampland/ising-model/blob/b1ec840d17b3fe2126cc467da5622a3c73870b43/research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md) gives joint spectral support \(E\ge|k|\) on this entire space. Consequently \(e^{-zH+iy\cdot P}\), defined as a combined joint spectral multiplier, is a bounded holomorphic operator with norm at most one whenever \(\Re z>|\Im y|\).
 
 The conclusions are:
 
@@ -904,11 +904,11 @@ Downstream:
 
 ## Initial rotations and full-mesh fourth-order current cancellation
 
-Suppose the exact nearest-neighbor model has the nonzero full pure-power field and moment limit requested in the problem, at some \(\Delta\in(1/2,1)\), without assuming any higher rotation or conformal property. The [homogeneous covariance bridge](homogeneous-spectral-density.md) and [mirror radiality theorem](mirror-radiality.md) give its contact-free covariance \(C(x)=A|x|^{-2\Delta}\), with \(A>0\). Thus (1) holds globally with \(p=2\Delta\in(1,2)\), and all the other hypotheses follow from the field and moment limit. The critical bubble theorem further restricts the candidate range to \(\Delta\le3/4\), but is unnecessary for the four-point conclusion.
+Suppose the exact nearest-neighbor model has the nonzero full pure-power field and moment limit requested in the problem, at some \(\Delta\in(1/2,1)\), without assuming any higher rotation or conformal property. The [homogeneous covariance bridge](https://github.com/TheorySwampland/ising-model/blob/4ae3cb31d7a8a0f11a71f8a529c5fce2b050e8ae/research/critical-3d-ising-conformal-limit/work/homogeneous-spectral-density.md) and [mirror radiality theorem](https://github.com/TheorySwampland/ising-model/blob/4ae3cb31d7a8a0f11a71f8a529c5fce2b050e8ae/research/critical-3d-ising-conformal-limit/work/mirror-radiality.md) give its contact-free covariance \(C(x)=A|x|^{-2\Delta}\), with \(A>0\). Thus (1) holds globally with \(p=2\Delta\in(1,2)\), and all the other hypotheses follow from the field and moment limit. The critical bubble theorem further restricts the candidate range to \(\Delta\le3/4\), but is unnecessary for the four-point conclusion.
 
 For this hypothetical limit, the theorem proves rotations of \(S_n\) whenever \(n\Delta<4\). In particular \(S_4\), and hence its connected four-point function, is rotationally invariant throughout the candidate range. It also proves rotations of \(S_6\) if \(\Delta<2/3\). The strict inequality matters: at equality the angular estimate by itself permits a nonconstant fourth angular mode.
 
-There is a consequence assuming only full covariance convergence, without a full field-law limit. Suppose the fixed pure-power normalization in the problem has a nonzero full second-moment limit for every Schwartz pair, with \(\Delta\in(1/2,1)\). The homogeneous covariance bridge gives the same \(A|x|^{-2\Delta}\). The [compactness argument](compactness-route.md) makes this pure-power field family tight: one bounded positive bump variance controls all Schwartz variances, and the pairing bound gives uniform higher moments. Every sequence of meshes therefore has a law-convergent subsequence with convergence of all mixed moments. Every such tangent has this same Riesz covariance, so the theorem gives its fourth-moment rotation identities.
+There is a consequence assuming only full covariance convergence, without a full field-law limit. Suppose the fixed pure-power normalization in the problem has a nonzero full second-moment limit for every Schwartz pair, with \(\Delta\in(1/2,1)\). The homogeneous covariance bridge gives the same \(A|x|^{-2\Delta}\). The [compactness argument](https://github.com/TheorySwampland/ising-model/blob/1e0db4f578aebec4e91dd2b3bf5f751fb929b07a/research/critical-3d-ising-conformal-limit/work/compactness-route.md) makes this pure-power field family tight: one bounded positive bump variance controls all Schwartz variances, and the pairing bound gives uniform higher moments. Every sequence of meshes therefore has a law-convergent subsequence with convergence of all mixed moments. Every such tangent has this same Riesz covariance, so the theorem gives its fourth-moment rotation identities.
 
 Consequently, for every fixed rotation \(R\) and four Schwartz tests, the difference between the original fourth moment and the moment with all tests rotated by \(R\) tends to zero along the full mesh family. Indeed, any scalar difference staying away from zero would have a law-convergent subsubsequence on which both moments converge to the equal rotated tangent moments. This assertion gives neither a unique fourth-moment limit nor a unique field law.
 
@@ -922,7 +922,7 @@ The centered difference is evaluated on the smooth test at real \(z\), before la
 \tag{27}
 \]
 
-For compact tests with pairwise disjoint supports, the exact decomposition in the [rotation response note](rotation-response-route.md#exact-fourth-cumulant-response), equation (11), now proves
+For compact tests with pairwise disjoint supports, the exact decomposition in the [rotation response note](https://github.com/TheorySwampland/ising-model/blob/b1ec840d17b3fe2126cc467da5622a3c73870b43/research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#exact-fourth-cumulant-response), equation (11), now proves
 
 \[
 a^{12}\sum_{z_1,\ldots,z_4}
@@ -934,7 +934,7 @@ F(z_1,\ldots,z_4)H_a(z_1,\ldots,z_4)
 
 with \(F,H_a,\mathscr B_a,\Pi_a\) as defined there. Its covariance error tends to zero under the present full Riesz covariance convergence, and its lattice remainder is \(O(a)\); the positive amplitude \(A\) only changes constants. Thus the formerly missing fourth-order signed angular current cancellation follows from full pure-power covariance convergence alone. This does not bound the connection probability away from zero or establish its unique limit.
 
-The earlier selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. The direct angular estimate has the finite threshold \(n\Delta<4\); the subsequent endpoint-cluster bootstrap removes that threshold under the same global bound. A later [summable-tail extension and new scale selection](euclidean-tangent-field.md) construct a Euclidean-invariant tangent unconditionally; its nonsummable branch is identified as an exact Coulomb Gaussian field by a separate argument. Full-limit existence, non-Gaussianity, and special conformal covariance remain open.
+The earlier selected contact-free tangents have a short-distance bound of this kind but only an \(O(|x|^{-1})\) far-field bound. That is insufficient for the uniform chain row sum (7), so this theorem does not automatically apply to them. The direct angular estimate has the finite threshold \(n\Delta<4\); the subsequent endpoint-cluster bootstrap removes that threshold under the same global bound. A later [summable-tail extension and new scale selection](https://github.com/TheorySwampland/ising-model/blob/0afa8036a54e6c95836bab50be36d33e5ac70e5c/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md) construct a Euclidean-invariant tangent unconditionally; its nonsummable branch is identified as an exact Coulomb Gaussian field by a separate argument. Full-limit existence, non-Gaussianity, and special conformal covariance remain open.
 
 Source:
 

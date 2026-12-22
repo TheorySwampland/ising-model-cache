@@ -1537,7 +1537,7 @@ h_x=\beta_c\sum_{y\sim x}\sigma_y,
 \qquad \eta_x=\sigma_x-\tanh h_x,
 \qquad v=\mathbb E[\operatorname{sech}^2h_0].
 \]
-The [previous exact calculation](composite-response.md#dlr-innovation) gives
+The [previous exact calculation](https://github.com/TheorySwampland/ising-model/blob/4116f082359164c509ad9a8dde1730eca5c153d5/research/critical-3d-ising-conformal-limit/work/composite-response.md#dlr-innovation) gives
 \[
 \mathbb E[\eta_x\mid\sigma_y:y\ne x]=0,
 \qquad
@@ -1577,7 +1577,7 @@ X_N(g)=b_N\sum_xg(x/N)\sigma_x,
 \qquad N^{3/2}b_N\longrightarrow0.
 \tag{5}
 \]
-Suppose along a sequence that \(X_N\) converges in strong \(\mathcal S'\), with all mixed Schwartz moments, to a field \(\Phi\), and that the uniform spin moment bounds from [the compactness argument](compactness-route.md#lattice-moment-inequality) hold. Then
+Suppose along a sequence that \(X_N\) converges in strong \(\mathcal S'\), with all mixed Schwartz moments, to a field \(\Phi\), and that the uniform spin moment bounds from [the compactness argument](https://github.com/TheorySwampland/ising-model/blob/1e0db4f578aebec4e91dd2b3bf5f751fb929b07a/research/critical-3d-ising-conformal-limit/work/compactness-route.md#lattice-moment-inequality) hold. Then
 \[
 \boxed{\quad (X_N,Y_N)\ \Longrightarrow\ (\Phi,W_\eta),
 \qquad \Phi\text{ and }W_\eta\text{ are independent}.\quad}
@@ -1838,7 +1838,7 @@ Write \(S_\epsilon=\{(t,z):|t|<\epsilon\}\), let \(\mathcal G_\epsilon\) be the 
  \tag{2}
 \]
 
-For the reflected product tests used in [the trace calculation](boundary-information.md#the-additional-saturation-gap), the full-slab conditional cross covariance tends to the strictly positive trace residual as \(\epsilon\downarrow0\). In particular every sufficiently thin fixed full slab leaves a positive residual. Thus even conditioning on the completed Gaussian boundary germ does not make the two Gaussian half-fields independent.
+For the reflected product tests used in [the trace calculation](https://github.com/TheorySwampland/ising-model/blob/43a7159452520d301154bd0389623aac04c4df5a/research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#the-additional-saturation-gap), the full-slab conditional cross covariance tends to the strictly positive trace residual as \(\epsilon\downarrow0\). In particular every sufficiently thin fixed full slab leaves a positive residual. Thus even conditioning on the completed Gaussian boundary germ does not make the two Gaussian half-fields independent.
 
 A separate fractional-energy argument proves more. Let \(f_+,f_-\) be nonnegative, nonzero smooth compact bulk tests supported respectively in \(\{t>d\}\) and \(\{t<-d\}\), for a fixed \(d>0\), and put \(U_\pm=\Phi(f_\pm)\). There is \(b=b(f_+,f_-,p,c_0)>0\) such that for every \(0<\epsilon<d\), every finite slab patch \(S_{\epsilon,R}\), and every finite Gaussian observation strength \(\alpha\),
 

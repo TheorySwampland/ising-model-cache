@@ -614,7 +614,7 @@ exploratory status and ownership.
 - [NF]: [nonlinear-fiber-comparison.md](nonlinear-fiber-comparison.md),
   NF9--NF15 for original pressure envelopes and the canonical source
   space, NF32 for the separate true retained-law contrast.
-  [CT]: [compensated-thermal-score.md](compensated-thermal-score.md).
+  [CT]: compensated-thermal-score.md
 
 No independent audit, numerical experiment, or forum announcement is
 part of this note.

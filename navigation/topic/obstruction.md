@@ -1778,7 +1778,7 @@ Downstream: none recorded
 
 ## Sourced IIC parity is affine rather than even
 
-[Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](../input/arxiv/2607.07616v1/source/main3.tex). It does not establish one-endedness for the sourced IIC pair.
+[Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit/input/arxiv/2607.07616v1/source/main3.tex). It does not establish one-endedness for the sourced IIC pair.
 
 The precise obstruction is visible in finite volume. Given a total integer current \(N=n+m\), label its edge copies and color them red or blue. Conditional on \(N\), assignments are uniform subject to the red source set \(S\). For every edge with \(N_e\ge1\), the sum of \(\binom{N_e}{j}\) over either parity of \(j\) is \(2^{N_e-1}\). Hence the red parity graph is uniform on the affine set of support subgraphs with source set \(S\), rather than on the even subgraphs when \(S\ne\emptyset\).
 
@@ -2152,7 +2152,7 @@ Its law is Euclidean invariant. Wick's formula and Cauchy–Schwarz give (1) for
 
 Thus this example has all the inputs of the analyticity theorem. Its two-point distribution is \(\delta(x-y)\), and its higher even moments are sums of products of pairwise delta distributions. Their restrictions to \(\mathcal C_n\) are zero for \(n\ge1\), so their off-diagonal representatives are analytic. The nonzero contact distributions remain.
 
-This is a logical counterexample to deriving contact exclusion from OS regularity and rotations, not a proposed Ising scaling limit with the requested exponent. For the actual candidate, [the two-point contact argument](symmetry-reduction.md#two-point-contact-term) and [correlation-measure domination](correlation-measure.md) address extension across coincidences. When those results identify the full covariance with a locally integrable Riesz kernel, domination also excludes higher-point contact measures. The present argument then improves the already existing off-diagonal densities to analytic functions once rotations are established.
+This is a logical counterexample to deriving contact exclusion from OS regularity and rotations, not a proposed Ising scaling limit with the requested exponent. For the actual candidate, [the two-point contact argument](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit/work/symmetry-reduction.md#two-point-contact-term) and [correlation-measure domination](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit/work/correlation-measure.md) address extension across coincidences. When those results identify the full covariance with a locally integrable Riesz kernel, domination also excludes higher-point contact measures. The present argument then improves the already existing off-diagonal densities to analytic functions once rotations are established.
 
 Source:
 
@@ -2392,7 +2392,7 @@ v^{\mathsf T}Kv=-\frac{13053935}{337272392}<0.
 \tag{29}
 \]
 
-Thus the signed endpoint observable \(A=3\sigma_{(2,0)}-5\sigma_{(2,1)}+3\sigma_{(2,2)}\) violates positivity of the reflected \(-U_4\) quadratic form. The [exact checker](reflected-cumulant-check.py) verifies the matrix independently by enumerating all \(2^{12}\) spin configurations, with weights \(3^{\#\text{agreeing edges}}\), and all \(2^{17}\) edge subsets in the high-temperature expansion, with weights \(2^{-|\eta|}\). Both calculations use rational arithmetic.
+Thus the signed endpoint observable \(A=3\sigma_{(2,0)}-5\sigma_{(2,1)}+3\sigma_{(2,2)}\) violates positivity of the reflected \(-U_4\) quadratic form. The [exact checker](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit/work/reflected-cumulant-check.py) verifies the matrix independently by enumerating all \(2^{12}\) spin configurations, with weights \(3^{\#\text{agreeing edges}}\), and all \(2^{17}\) edge subsets in the high-temperature expansion, with weights \(2^{-|\eta|}\). Both calculations use rational arithmetic.
 
 This rules out deriving that stronger quadratic-form inequality solely from nearest-neighbor ferromagnetism, reflection positivity, and pointwise Lebowitz negativity. It is not a counterexample to the critical three-dimensional scaling target, and it does not exclude other methods of extending the ordered tube to the tangents with an \(O(|x|^{-1})\) infrared tail.
 
@@ -3224,7 +3224,7 @@ P(C_1\cap C_2\ne\varnothing)
 \tag{3}
 \]
 
-This is an exponential loss at fixed homogeneous coupling, despite macroscopic separation of all four sources and bounded graph degree. It quantifies the alternating-component issue already identified in the inherited [non-Gaussian route](../../critical-3d-ising-conformal-limit/work/non-gaussian-route.md). A lower bound obtained from individual source-component intersection is sufficient for a physical lower bound, but the converse can lose exponentially in a fixed channel.
+This is an exponential loss at fixed homogeneous coupling, despite macroscopic separation of all four sources and bounded graph degree. It quantifies the alternating-component issue already identified in the inherited [non-Gaussian route](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md). A lower bound obtained from individual source-component intersection is sufficient for a physical lower bound, but the converse can lose exponentially in a fixed channel.
 
 This is a fixed-channel example only. It does not contradict the original partition-weighted three-pairing or complete nonnegative same-source averaged two-thirds native comparison.
 
@@ -3761,7 +3761,7 @@ The variance ratio still tends uniformly to one in probability: before the hit t
 
 Every nonextinct remainder is either an equal-coupling star with unit leaf sources or a collection of independent unit-source spins, so the same permutation argument gives zero Schur forcing, corrector, and corrector energy at every history time, with that remainder's own normalization.
 
-This supplement excludes obtaining a stronger universal horizon merely from flat source coefficients and zero original Schur forcing. It retains genuine currents, their integer multiplicities, complete positive-support components, and unchanged sources at every step. The center has degree \(n\), the coupling \(\beta_n\) tends to zero, and the geometry is a star with an unsourced center. The result does not address bounded-degree fixed-coupling graphs or the prescribed smooth source in the critical cubic lattice. The [independent supplement review](relative-deletion-defect-review.md#supplement-review-flat-source-and-zero-endpoint-forcing) passes (21)--(28), including the exact current transition, both relative-history limits, and this scope restriction.
+This supplement excludes obtaining a stronger universal horizon merely from flat source coefficients and zero original Schur forcing. It retains genuine currents, their integer multiplicities, complete positive-support components, and unchanged sources at every step. The center has degree \(n\), the coupling \(\beta_n\) tends to zero, and the geometry is a star with an unsourced center. The result does not address bounded-degree fixed-coupling graphs or the prescribed smooth source in the critical cubic lattice. The [independent supplement review](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect-review.md#supplement-review-flat-source-and-zero-endpoint-forcing) passes (21)--(28), including the exact current transition, both relative-history limits, and this scope restriction.
 
 The earlier independent-spin example with nonuniform source weights already gives the same failure of relative persistence at m√δ→c>0 despite mδ→0. The displayed flat-source star supplement is the stronger additional calibration with zero Schur forcing; both original examples remain part of the recorded scope.
 

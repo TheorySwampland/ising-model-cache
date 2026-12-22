@@ -3273,7 +3273,7 @@ Set
 \mu_{\rm aug}=P^{0\infty}\otimes P^{\emptyset}.
 \]
 
-The augmented occupation identity, with its separate localization justified under (H), is \(\mu_{\rm aug}(0\leftrightarrow z)=G(z)\); see the [original-IIC mass note](original-iic-mass.md). We prove
+The augmented occupation identity, with its separate localization justified under (H), is \(\mu_{\rm aug}(0\leftrightarrow z)=G(z)\); see the [original-IIC mass note](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit/work/original-iic-mass.md). We prove
 
 \[
 \boxed{\gamma(z)\ge G(z).}
@@ -3636,7 +3636,7 @@ Downstream: none recorded
 
 ## A pointwise current connection dichotomy
 
-Suppose the limiting covariance has no contact term and is nonzero. Its function \(C_0\) is strictly positive at every nonzero point by [the positive mass representation](radial-mass-representation.md). Let \(u_4=s_4-\sum_{\pi}\prod_{\{i,\ell\}\in\pi}C_0(y_i-y_\ell)\). Write the current connection probability with the free-box exhaustion convention of [the current criterion](non-gaussian-route.md): take that limit at fixed lattice sources first. No continuity of a global connectivity event under merely local current convergence is used. The exact switching identity and (2) give locally uniform convergence of the original two-source-pair connection probability:
+Suppose the limiting covariance has no contact term and is nonzero. Its function \(C_0\) is strictly positive at every nonzero point by [the positive mass representation](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md). Let \(u_4=s_4-\sum_{\pi}\prod_{\{i,\ell\}\in\pi}C_0(y_i-y_\ell)\). Write the current connection probability with the free-box exhaustion convention of [the current criterion](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md): take that limit at fixed lattice sources first. No continuity of a global connectivity event under merely local current convergence is used. The exact switching identity and (2) give locally uniform convergence of the original two-source-pair connection probability:
 
 \[
 \mathbf P^{x_1x_2,x_3x_4}
@@ -3647,9 +3647,9 @@ p(y)=\frac{-u_4(y)}
 \tag{16}
 \]
 
-whenever \(a_jx_i\to y_i\) with distinct limits. This is the unaugmented current event of [the non-Gaussian criterion](non-gaussian-route.md). The limit \(p\) is real analytic and takes values in \([0,1]\).
+whenever \(a_jx_i\to y_i\) with distinct limits. This is the unaugmented current event of [the non-Gaussian criterion](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md). The limit \(p\) is real analytic and takes values in \([0,1]\).
 
-In this contact-free case, either \(X\) is Gaussian and \(p\) vanishes identically, or \(p\) is positive on an open dense subset of configuration space and its zero set has Lebesgue measure zero. Indeed, pairing domination with a locally integrable covariance makes every moment measure absolutely continuous: each Wick term is a product on disjoint pairs of variables, hence locally integrable. This is the [correlation-measure argument](correlation-measure.md) with \(C_0\) in place of the Riesz kernel. Thus a nonzero fourth defect cannot be supported only on collision sets. Fourth-defect detection for Ising limits and the identity theorem on the connected space \(\operatorname{Conf}_4(\mathbb R^3)\) give the dichotomy. A nonzero real-analytic function has a null zero set.
+In this contact-free case, either \(X\) is Gaussian and \(p\) vanishes identically, or \(p\) is positive on an open dense subset of configuration space and its zero set has Lebesgue measure zero. Indeed, pairing domination with a locally integrable covariance makes every moment measure absolutely continuous: each Wick term is a product on disjoint pairs of variables, hence locally integrable. This is the [correlation-measure argument](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit/work/correlation-measure.md) with \(C_0\) in place of the Riesz kernel. Thus a nonzero fourth defect cannot be supported only on collision sets. Fourth-defect detection for Ising limits and the identity theorem on the connected space \(\operatorname{Conf}_4(\mathbb R^3)\) give the dichotomy. A nonzero real-analytic function has a null zero set.
 
 No argument here selects either alternative or proves a positive connection probability. The result turns any future separated current estimate into a statement about the actual pointwise limiting event and prevents its nonzero analytic defect from being confined to a special open region.
 
@@ -4818,7 +4818,7 @@ E e^{-\mu_f(g)}
 \]
 No raw Gaussian square, ordinary Fredholm determinant, or trace-class claim is needed at \(p=3/2\). The resolvent is a bounded-operator expression paired with compact sources.
 
-For arbitrary nonnegative compact sources and any fixed compact observation region, choose a positive plateau source dominating them. The exact source-record domination in [the deletion-covariance theorem](augmented-deletion-covariance.md#observation-covariance) transfers (20) and tightness to their source-current laws when their variance or cross-covariance normalizer has a positive limit. Applying the original-source or cross-source version of (21), then the same analytic continuation, proves (23) without requiring that those original sources have a plateau. For two such sources \(f_+,f_-\), the cross version is
+For arbitrary nonnegative compact sources and any fixed compact observation region, choose a positive plateau source dominating them. The exact source-record domination in [the deletion-covariance theorem](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/augmented-deletion-covariance.md#observation-covariance) transfers (20) and tightness to their source-current laws when their variance or cross-covariance normalizer has a positive limit. Applying the original-source or cross-source version of (21), then the same analytic continuation, proves (23) without requiring that those original sources have a plateau. For two such sources \(f_+,f_-\), the cross version is
 \[
 \boxed{
 E e^{-\mu_{+-}(g)}
@@ -5210,7 +5210,7 @@ q_{uv}\le\frac{2G_H(u,v)F_uF_v}{V_H}.
 \tag{8}
 \]
 
-The second inequality includes repeated vertices; it need not be sharp on that diagonal. Its primary input is Aizenman–Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), Proposition A.3, equations (A.10)–(A.13). The inherited [source-cluster collision note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md) records the exact source smearing and the distinction between the two component laws. Only the upper bound is transferred to the native law here.
+The second inequality includes repeated vertices; it need not be sharp on that diagonal. Its primary input is Aizenman–Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), Proposition A.3, equations (A.10)–(A.13). The inherited [source-cluster collision note](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md) records the exact source smearing and the distinction between the two component laws. Only the upper bound is transferred to the native law here.
 
 Draw two independent native components `C_1,C_2`, using the same source law, and put
 
@@ -5367,7 +5367,7 @@ Downstream:
 
 ## Native bubble convolution
 
-Now let \(H\) be a finite nearest-neighbor subgraph of \(\mathbb Z^3\), with uniform positive coupling \(\beta\) on its surviving edges, and put \(t=\tanh\beta\). The proved native deletion response in [native-capacity.md, (6)](native-capacity.md#local-response-lower-bound) says, for each edge \(e=\{u,v\}\),
+Now let \(H\) be a finite nearest-neighbor subgraph of \(\mathbb Z^3\), with uniform positive coupling \(\beta\) on its surviving edges, and put \(t=\tanh\beta\). The proved native deletion response in [native-capacity.md, (6)](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#local-response-lower-bound) says, for each edge \(e=\{u,v\}\),
 
 \[
 q_u,q_v\ge\frac{t}{(1-t^2)V}Q_e.
@@ -5390,7 +5390,7 @@ a_z\le\sum_xG_{zx}^2\bigl(r_x+C_\beta q_x\bigr).
 \tag{10}
 \]
 
-Thus the explicit source potential \(a\) is dominated by the bubble kernel acting on the true endpoint marginal and the true native occupation. Although \(a_z\) also has an augmented-current interpretation, (10) does not identify it with \(q_z\). The reviewed upper comparator \(q_z\le a_z\) from [native-capacity.md, (8)](native-capacity.md#native-second-moment) will be used only to control the remote tail.
+Thus the explicit source potential \(a\) is dominated by the bubble kernel acting on the true endpoint marginal and the true native occupation. Although \(a_z\) also has an augmented-current interpretation, (10) does not identify it with \(q_z\). The reviewed upper comparator \(q_z\le a_z\) from [native-capacity.md, (8)](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#native-second-moment) will be used only to control the remote tail.
 
 For any deterministic finite vertex region \(D\), put
 
@@ -5494,7 +5494,7 @@ V_{H,\beta_c}(w_N)\ge\tfrac12V_c(w_N),
 \qquad
 V_{H,\beta_{s_N}}(w_N)\le V_{\beta_{s_N}}(w_N).
 \]
-Therefore the finite global attenuation ratio is at most \(1/4\). The all-edge case of [the finite Laplace comparison](native-component-laplace.md#finite-laplace-comparison) gives, under the original critical sourced parity law,
+Therefore the finite global attenuation ratio is at most \(1/4\). The all-edge case of [the finite Laplace comparison](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md#finite-laplace-comparison) gives, under the original critical sourced parity law,
 \[
 \mathbb E_{Q_{H,w_N}^{\mathrm{odd}}}
 s_N^{|E(C)|}\le\frac14.
@@ -5514,7 +5514,7 @@ Q_{H,w_N}^{\mathrm{odd}}(|E(C)|\ge k_N)
 
 The event in (24) is a cylinder event for fixed \(N\). A rooted connected occupied graph has at least \(k_N\) edges exactly when it contains a connected rooted subgraph with \(k_N\) edges. Every such subgraph lies within graph distance \(k_N\) of the root. Thus the event is determined by finitely many edge parities in the \(k_N\)-neighborhood of the finite source support.
 
-The finite-source current weak limits recorded in [native-pairing.md](native-pairing.md#passage-to-actual-infinite-currents) therefore pass (24) to the actual infinite critical sourced parity law. The endpoint mixture is finite at fixed \(N\), and its correlation weights and normalization converge. This passage does not need a component escape bound or an absence-of-infinite-component assertion, since the threshold event itself is local.
+The finite-source current weak limits recorded in [native-pairing.md](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md#passage-to-actual-infinite-currents) therefore pass (24) to the actual infinite critical sourced parity law. The endpoint mixture is finite at fixed \(N\), and its correlation weights and normalization converge. This passage does not need a component escape bound or an absence-of-infinite-component assertion, since the threshold event itself is local.
 
 Finally \(k_N\ge(8\varepsilon_N)^{-1}\) for large \(N\), proving (4) with \(\eta=1/2\). The limit order is fixed source scale and threshold, then outer volume, then \(N\to\infty\).
 
@@ -5544,7 +5544,7 @@ Downstream:
 
 ## Local quantile
 
-Retain assumptions (1) and (3) of [the offcritical mass theorem](native-offcritical-mass.md#assumption-and-conclusion), in addition to the support condition above. That theorem gives a constant \(c>0\) such that, for sufficiently large \(N\),
+Retain assumptions (1) and (3) of [the offcritical mass theorem](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#assumption-and-conclusion), in addition to the support condition above. That theorem gives a constant \(c>0\) such that, for sufficiently large \(N\),
 
 \[
 Q_N(|\xi|\ge c m_N)\ge\frac12,
@@ -5623,7 +5623,7 @@ C_L(1+\log N),&p=3/2.
 \tag{7}
 \]
 
-Let \(\theta_N\) be the probability that two independent original native components meet, and put \(\delta_N=(3V_N^2-\mathbb E M_{w_N}^4)/(2V_N^2)\). The [native second-moment inequality](native-capacity.md#native-second-moment), applied directly to these infinite-law occupations, therefore gives
+Let \(\theta_N\) be the probability that two independent original native components meet, and put \(\delta_N=(3V_N^2-\mathbb E M_{w_N}^4)/(2V_N^2)\). The [native second-moment inequality](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#native-second-moment), applied directly to these infinite-law occupations, therefore gives
 
 \[
 \delta_N\ge\theta_N\ge
@@ -6027,7 +6027,7 @@ For fixed nonzero \(w\ge0\), define
  \tag{2}
 \]
 
-Choose two ordered endpoint pairs independently, each with probability \(w_aw_bG_H(a,b)/V\), and draw their independent sourced currents \(n^{(1)},n^{(2)}\). Repeated marks cancel in the boundary but remain marked. The standard fourth-Ursell switching identity says that \(\delta\) is the probability that the two marked source pairs meet in the positive support of \(n^{(1)}+n^{(2)}\). This is the physical experiment in [native pairing](native-pairing.md); no extra sourceless current is added to that experiment.
+Choose two ordered endpoint pairs independently, each with probability \(w_aw_bG_H(a,b)/V\), and draw their independent sourced currents \(n^{(1)},n^{(2)}\). Repeated marks cancel in the boundary but remain marked. The standard fourth-Ursell switching identity says that \(\delta\) is the probability that the two marked source pairs meet in the positive support of \(n^{(1)}+n^{(2)}\). This is the physical experiment in [native pairing](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md); no extra sourceless current is added to that experiment.
 
 Condition on a positive-probability complete native record of the first current, whose marked odd-edge component has vertex set \(S\). Set
 
@@ -6248,7 +6248,7 @@ C_L\sqrt{\delta_N\log(2+N)}\,\chi,&p=3/2.
 
 This replaces the earlier fourth-root defect factor in the localized native mass bound. It concerns the original native law and a fixed observation box; no random-domain covariance is replaced.
 
-The existing [localized mass quantile](native-decoration-capacity.md), equation (9c), supplies fixed \(L,c,\eta>0\) with
+The existing [localized mass quantile](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md), equation (9c), supplies fixed \(L,c,\eta>0\) with
 
 \[
 Q_w(S\subseteq\Lambda_{LN},\ |S|\ge c\chi/B_N)\ge\eta.
@@ -6292,7 +6292,7 @@ Downstream:
 
 ## Reoptimized boundary certificate
 
-Now fix \(1<p<3/2\), so \(B=N^{3-2p}\). Use the actual punctured covariance and boundary quantities of [native boundary interaction](native-boundary-interaction.md): \(d_x\) counts neighbors of \(x\in D\) in \(S\),
+Now fix \(1<p<3/2\), so \(B=N^{3-2p}\). Use the actual punctured covariance and boundary quantities of [native boundary interaction](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md): \(d_x\) counts neighbors of \(x\in D\) in \(S\),
 
 \[
 P(S)=\sum_xd_xF_D(x),\qquad
@@ -6354,7 +6354,7 @@ Downstream: none recorded
 
 ## Exact conditional bridge law
 
-Use the original experiment from [native-pairing.md](native-pairing.md): draw independent ordered pairs with law `w_a w_b G(a,b)/V`, then independent currents with those sources. Let `eta_1,eta_2` be their odd edge sets, `C_1,C_2` their individually marked odd components, and
+Use the original experiment from [native-pairing.md](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md): draw independent ordered pairs with law `w_a w_b G(a,b)/V`, then independent currents with those sources. Let `eta_1,eta_2` be their odd edge sets, `C_1,C_2` their individually marked odd components, and
 
 \[
 t=\tanh\beta,\qquad q=t^2,\qquad
@@ -6372,7 +6372,7 @@ Consequently there is the exact joint representation
 
 where `omega_q` is independent Bernoulli bond percolation, independent of the entire sourced parity experiment. Its values on edges already occupied by the parities are irrelevant. This is a derivation from the current weights, not an independent-percolation approximation to the odd graphs.
 
-Equation (2) is first a finite-volume statement. The finite-source free-current limits used in [native-pairing.md](native-pairing.md#passage-to-actual-infinite-currents) preserve this joint law on every finite edge set. Thus the same construction is valid for the actual infinite-volume critical experiment. The inherited no-escape argument and current identity identify its connection probability with the specified critical fourth defect.
+Equation (2) is first a finite-volume statement. The finite-source free-current limits used in [native-pairing.md](https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md#passage-to-actual-infinite-currents) preserve this joint law on every finite edge set. Thus the same construction is valid for the actual infinite-volume critical experiment. The inherited no-escape argument and current identity identify its connection probability with the specified critical fourth defect.
 
 After exposing the parities, choose a finite measurable family of paths `P_j` joining `C_1` to `C_2`. Write
 

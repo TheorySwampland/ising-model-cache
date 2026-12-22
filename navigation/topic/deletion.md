@@ -347,7 +347,7 @@ D=-\kappa_{4,H}\!\left(\sum_xw_x\sigma_x\right),\qquad
 F_H(z)=\sum_xw_xG_H(x,z),\qquad W=\sum_xw_x.
 \tag{17}
 \]
-Use the [actual query law \(Q_{w,A}\)](annealed-defect-deletion.md#finite-model-and-intrinsic-weight): choose the ordered source pair with weights \(w_aw_bG_A(a,b)/V_w(A)\), sample the sourced and vacuum currents, and delete the complete component of the marked source. The coefficients of \(w\) are restricted to each remainder without retuning.
+Use the [actual query law \(Q_{w,A}\)](https://github.com/TheorySwampland/ising-model/blob/e7b224630da795afc296a63e67b2d1306ae00d4e/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#finite-model-and-intrinsic-weight): choose the ordered source pair with weights \(w_aw_bG_A(a,b)/V_w(A)\), sample the sourced and vacuum currents, and delete the complete component of the marked source. The coefficients of \(w\) are restricted to each remainder without retuning.
 
 Independently mark a nonempty finite set \(\Pi\subset H\) with a common probability \(p\in(0,1]\). Let \(B\) be the mark set and \(M=p|\Pi|\). Starting from \(A_0=H\), require the conditional law of every query, given all preceding records and \(B\), to be exactly \(Q_{w,A_j}\). At source extinction use the empty-component cemetery rule. A stopping decision may depend on the marks and the query record. If it stops before a deterministic cap \(m\), pad the history to \(m\) with further genuine queries. The removed union of the original stopped procedure is contained in that of the padded chain.
 
@@ -778,14 +778,14 @@ Downstream:
 
 ## Full profile on the selected scale
 
-Use the selected radii and the plane \(\Pi_R\) of [square-root plane contact](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md). Write
+Use the selected radii and the plane \(\Pi_R\) of [square-root plane contact](https://github.com/TheorySwampland/ising-model/blob/c8122636e77087a92b4aa7dbf967804f406776ad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md). Write
 \[
 h=h_R,\quad \chi_R\asymp R^3h,\quad
 a=a_R=(R+1)/\chi_R\asymp(R^2h)^{-1}.
 \]
-Here \(h\ge cR^{-3/2}\), and the selected past-scale envelope and plane shell bounds apply, including the onsite term. Let \(w_R=f(\cdot/R)\) for any fixed nonzero nonnegative \(f\in C_c^\infty(\mathbb R^3)\). A fixed block source is also allowed by the same smooth-envelope and positive-bump comparison used in [plane clearing, (27)](plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss). No separation of this observing source from the plane is required.
+Here \(h\ge cR^{-3/2}\), and the selected past-scale envelope and plane shell bounds apply, including the onsite term. Let \(w_R=f(\cdot/R)\) for any fixed nonzero nonnegative \(f\in C_c^\infty(\mathbb R^3)\). A fixed block source is also allowed by the same smooth-envelope and positive-bump comparison used in [plane clearing, (27)](https://github.com/TheorySwampland/ising-model/blob/6cbcaa7fd5dab5c2a847e60eb6189d5616f9ee32/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss). No separation of this observing source from the plane is required.
 
-The fixed-shape variance comparison, GKS, and [compact-source response bound](visited-deletion-loss.md#compact-source-plateau) give
+The fixed-shape variance comparison, GKS, and [compact-source response bound](https://github.com/TheorySwampland/ising-model/blob/90f0f9ec188c866dd3906eb5b85540d8bb68c344/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#compact-source-plateau) give
 \[
 V\asymp R^6h,\qquad
 \sup_{\Pi_R}F_H\le C R^3h,\qquad
@@ -860,7 +860,7 @@ First sharpen the positive-source trace comparison. Retain \(P\) and \(S_\vareps
 Let \(u\) be the indicator of a fixed bulk box of side \(O(R)\) containing the support of \(S_\varepsilon\). The compact-response argument also gives
 \(\sup_{x\in\operatorname{supp}u}\mathcal D(u,u,u,e_x)\le CD/R^3\).
 
-Apply the positive-source angle comparison [endpoint corrector, (25)](endpoint-schur-corrector.md#positive-source-angle), with \(Y_\varepsilon\) and \(P\) as its two unit-variance variables. It yields
+Apply the positive-source angle comparison [endpoint corrector, (25)](https://github.com/TheorySwampland/ising-model/blob/03e9862edb7a4fdf54d9816c0fe820975ae7b2cc/research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#positive-source-angle), with \(Y_\varepsilon\) and \(P\) as its two unit-variance variables. It yields
 \[
 \boxed{
 \delta_p\le C\left(\delta_R\varepsilon^{-3}+\varepsilon^{1/2}\right),
@@ -1368,7 +1368,7 @@ M_\Pi=|C_x\cap\Pi|,
 \qquad
 c_g=\frac{\sum_xg_x^2}{aV_g}.
 \]
-Zero-weight pairs are omitted. When \(x=y\), the parity source set is empty, both currents are sourceless, and \(x\) remains the marked root whose component is counted. Thus \(M_\Pi\ge1\) under this law. The [clearing identity, (1)--(3)](plane-vacuum-clearing.md#finite-clearing-identity), including the diagonal component-avoidance identity, and (66) yield
+Zero-weight pairs are omitted. When \(x=y\), the parity source set is empty, both currents are sourceless, and \(x\) remains the marked root whose component is counted. Thus \(M_\Pi\ge1\) under this law. The [clearing identity, (1)--(3)](https://github.com/TheorySwampland/ising-model/blob/6cbcaa7fd5dab5c2a847e60eb6189d5616f9ee32/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#finite-clearing-identity), including the diagonal component-avoidance identity, and (66) yield
 \[
 \boxed{
 \begin{aligned}
@@ -1429,7 +1429,7 @@ E\int_T^\infty\|K_tb\|_2^2\,dt=y_b(T)\le\frac{c_b}{T}
 }
 \tag{66}
 \]
-No pathwise covariance order or sign condition on \(b\) is needed. The complete-plane reconstruction cost in [plane erasure, (33)--(37)](plane-erasure-prediction.md#complete-plane-linear-recovery-2026-10-08) supplies finite regression approximants whose normalized coefficients have \(c_b\le C\). Thus (66) applies uniformly to each such fixed approximant in a finite experiment whose queried plane patch contains its support. It does not assert a complete-plane clock limit, uniform localization of those supports, or a coefficient bound for regression on a random remainder.
+No pathwise covariance order or sign condition on \(b\) is needed. The complete-plane reconstruction cost in [plane erasure, (33)--(37)](https://github.com/TheorySwampland/ising-model/blob/2997cb58bd78dccc8a9f5bcaa068c50b5ca386cd/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#complete-plane-linear-recovery-2026-10-08) supplies finite regression approximants whose normalized coefficients have \(c_b\le C\). Thus (66) applies uniformly to each such fixed approximant in a finite experiment whose queried plane patch contains its support. It does not assert a complete-plane clock limit, uniform localization of those supports, or a coefficient bound for regression on a random remainder.
 
 For the observing source \(p=\mathbf1_{\Pi_R}\), put
 \[
@@ -1562,7 +1562,7 @@ E_{Q_{u,g}}X^{-r}
 \]
 The second line takes \(t=\varepsilon^{-1}\). For the third, integrate the first bound without its minimum against \(t^{r-1}/\Gamma(r)\); after \(t=c_gs\), the integral is the beta integral \(B(r,1/2-r)\). Neither the endpoint \(r=1/2\) nor any reciprocal moment of a bulk-bulk component is asserted.
 
-For a uniform actual-critical example, use the selected radii, \(h=h_R\), \(a=a_R=(R+1)/\chi_R\), the plane \(\Pi_R\), and the positive block \(A_R^+\) in [plane clearing, (5)--(7)](plane-vacuum-clearing.md#actual-critical-contact-input). Take \(g=\mathbf1_{\Pi_R}\), and either \(u=\mathbf1_{A_R^+}\), or \(u_x=f(x/R)\) for one fixed nonzero nonnegative smooth function compactly supported in the interior of \(3e_1+[-1,1]^3\). Then
+For a uniform actual-critical example, use the selected radii, \(h=h_R\), \(a=a_R=(R+1)/\chi_R\), the plane \(\Pi_R\), and the positive block \(A_R^+\) in [plane clearing, (5)--(7)](https://github.com/TheorySwampland/ising-model/blob/6cbcaa7fd5dab5c2a847e60eb6189d5616f9ee32/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#actual-critical-contact-input). Take \(g=\mathbf1_{\Pi_R}\), and either \(u=\mathbf1_{A_R^+}\), or \(u_x=f(x/R)\) for one fixed nonzero nonnegative smooth function compactly supported in the interior of \(3e_1+[-1,1]^3\). Then
 \[
 \boxed{
 V_u\asymp R^6h,\qquad V_g\asymp R^4h,
@@ -1630,7 +1630,7 @@ E_{Q_{p_R}}X_R^{-r}\le16^r\Gamma(1-r)
 \]
 For the finite-to-infinite passage, fix \(R\) and \(a_R\) first. The finite-box constant \(|\Pi_R|/(a_RV_{p_R,H})\) converges to \(c_{p_R}\); translation invariance is used only for the original infinite-state proof of (77). The arbitrary-endpoint screen and closed-component convergence after (73) pass the finite bounds and the contact law, including diagonal roots. Thus the constant in (78) is 16, with no need for a finite-box translation-invariance assertion. The uniform lower tail excludes a zero atom in any weak probability limit of these plane-source contact laws along arbitrary radii. No tightness or upper-moment assertion is needed for that implication.
 
-Here \(\chi_S\ge\chi_R\) follows from positivity. In particular, if \(S=\lceil LR\rceil\) with \(L\ge1\), then \(c_{R,S}\le16L+16\le32L\). In [component likelihood, (57)--(59)](plane-vacuum-clearing.md#plane-source-likelihood-and-bulk-contact-transfer), the plane lower-tail contribution at this larger patch can therefore be bounded by \(C L B\varepsilon\) after the likelihood cutoff \(B\), improving the earlier \(C L^2B\varepsilon\). The bulk localization error and the unproved likelihood uniform-integrability condition retain their existing selected-scale scope.
+Here \(\chi_S\ge\chi_R\) follows from positivity. In particular, if \(S=\lceil LR\rceil\) with \(L\ge1\), then \(c_{R,S}\le16L+16\le32L\). In [component likelihood, (57)--(59)](https://github.com/TheorySwampland/ising-model/blob/6cbcaa7fd5dab5c2a847e60eb6189d5616f9ee32/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#plane-source-likelihood-and-bulk-contact-transfer), the plane lower-tail contribution at this larger patch can therefore be bounded by \(C L B\varepsilon\) after the likelihood cutoff \(B\), improving the earlier \(C L^2B\varepsilon\). The bulk localization error and the unproved likelihood uniform-integrability condition retain their existing selected-scale scope.
 
 Equations (77)--(79) strengthen only the plane-source contact estimate and its patch constant. They do not remove the selected-scale covariance comparison in the mixed theorem (75), bound the plane profile at time zero, give reciprocal moment order one, or transfer the tail to an opposite-bulk-source law.
 
@@ -1668,7 +1668,7 @@ The observation labels \(z,z'\) may coincide or equal source labels.
 
 For nonnegative observing sources \(u,v\), let \(C_H(u,v)=E_H[M_uM_v]\), \(F_u(z)=E_H[M_u\sigma_z]\), and
 \(\mathcal D_H(u,v,e_z,e_{z'})=-\kappa_{4,H}(M_u,M_v,\sigma_z,\sigma_{z'})\).
-The coefficients remain fixed and are zeroed on deleted vertices. Polarizing the [rooted profile identity, (3)](plane-clearing-covariance-flow.md#finite-rooted-coefficient), gives
+The coefficients remain fixed and are zeroed on deleted vertices. Polarizing the [rooted profile identity, (3)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#finite-rooted-coefficient), gives
 
 Suppose \(u,v\) have disjoint supports and \(C_H=C_H(u,v)>0\), and retain exactly the endpoint mixture \(Q_H\) in (4). Summing (43) with weights \(u_xv_y\) proves
 \[
@@ -1712,7 +1712,7 @@ Downstream:
 
 ## Translation modulus of the leading contact kernel
 
-Let \(d=|s-t|\), with \(1\le d\le R\). The selected native additive-gradient bound used in [flow (13)](plane-clearing-covariance-flow.md#quantitative-plane-trace) is
+Let \(d=|s-t|\), with \(1\le d\le R\). The selected native additive-gradient bound used in [flow (13)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#quantitative-plane-trace) is
 
 \[
 \boxed{
@@ -1755,7 +1755,7 @@ Downstream: none recorded
 
 ## Plane-source likelihood and bulk contact transfer
 
-Date: 2026-10-08. This supplement preserves equations (1)–(52) and their proofs at commit `220b5e1`. The new [plane-source lower-tail bound, flow (69)](plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08) concerns an ordered pair of plane sources. An exact component likelihood describes its possible transfer to the original bulk cross-source law. Averaged integrability of that likelihood would suffice; a uniform pointwise bound is false even for positive-mass component records of the actual nearest-neighbor critical model.
+Date: 2026-10-08. This supplement preserves equations (1)–(52) and their proofs at commit `220b5e1`. The new [plane-source lower-tail bound, flow (69)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08) concerns an ordered pair of plane sources. An exact component likelihood describes its possible transfer to the original bulk cross-source law. Averaged integrability of that likelihood would suffice; a uniform pointwise bound is false even for positive-mass component records of the actual nearest-neighbor critical model.
 
 For every cutoff \(B>0\), (55)–(56) give the precise transfer inequality
 \[

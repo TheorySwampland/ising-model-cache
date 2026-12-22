@@ -2291,7 +2291,7 @@ It follows that
 \tag{6}
 \]
 
-This estimate also holds conditionally on every compatible baseline output. Its proof is the same finite Brownian identity and DSS comparison used in [boundary-information](boundary-information.md), equations (6)–(7), now started after a native baseline. No conditional zero-field or conditional GHS assertion is involved. Pins are handled by field limits; deleting pinned sites only decreases the zero-field comparison covariance.
+This estimate also holds conditionally on every compatible baseline output. Its proof is the same finite Brownian identity and DSS comparison used in [boundary-information](https://github.com/TheorySwampland/ising-model/blob/43a7159452520d301154bd0389623aac04c4df5a/research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md), equations (6)–(7), now started after a native baseline. No conditional zero-field or conditional GHS assertion is involved. Pins are handled by field limits; deleting pinned sites only decreases the zero-field comparison covariance.
 
 To compare two ordered precision profiles \(s_i\le t_i\), use common Brownian channels \(B_i(v)=v\sigma_i+W_i(v)\). Observing their paths up to \(s_i\) and \(t_i\) gives nested records. Each path has its endpoint as a sufficient statistic, and the later increment is an independent Gaussian site channel of precision \(t_i-s_i\), conditionally on the spins. Thus (6) holds with \(D=\sum_i(t_i-s_i)F_i^2\). This specifies the coupling of the two posterior laws; independently generated terminal records would not give the same comparison.
 
@@ -2412,7 +2412,7 @@ A_U=\sum_{z\in\Pi}F_z^2,\qquad
 \tag{1}
 \]
 
-For a deterministic observed set \(B\), use the exact quantities inherited from [current-hit-prediction.md, (12)–(15)](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md#nonnegative-linear-target-and-union):
+For a deterministic observed set \(B\), use the exact quantities inherited from [current-hit-prediction.md, (12)–(15)](https://github.com/TheorySwampland/ising-model/blob/5bfbe79dcf785fe7d791ebb30378a10915c806c4/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#nonnegative-linear-target-and-union):
 
 \[
 P_U(B)=\mathbb E_H[\mathbb E_H(U\mid\sigma_B)^2],\qquad
@@ -2740,7 +2740,7 @@ X=\frac{U_R}{\sqrt{V}},\quad V=E U_R^2,\quad
 P=\frac{\sum_{i\in\Pi_R}\sigma_i}{\sqrt{V_p}},\quad
 V_p=E\left(\sum_{i\in\Pi_R}\sigma_i\right)^2.
 \]
-Write \(\mathcal D=-\kappa_4\), \(h=h_R\), and \(a=a_R\). The retained selected-scale comparisons and the sharpened trace estimate [covariance flow, (53)](plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08) give
+Write \(\mathcal D=-\kappa_4\), \(h=h_R\), and \(a=a_R\). The retained selected-scale comparisons and the sharpened trace estimate [covariance flow, (53)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08) give
 \[
 \begin{gathered}
 V\asymp R^6h,\qquad V_p\asymp R^4h,\qquad
@@ -2798,7 +2798,7 @@ X=\frac{U_R}{\sqrt{V}},\quad V=E U_R^2,\quad
 P=\frac{\sum_{i\in\Pi_R}\sigma_i}{\sqrt{V_p}},\quad
 V_p=E\left(\sum_{i\in\Pi_R}\sigma_i\right)^2.
 \]
-Write \(\mathcal D=-\kappa_4\), \(h=h_R\), and \(a=a_R\). The retained selected-scale comparisons and the sharpened trace estimate [covariance flow, (53)](plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08) give
+Write \(\mathcal D=-\kappa_4\), \(h=h_R\), and \(a=a_R\). The retained selected-scale comparisons and the sharpened trace estimate [covariance flow, (53)](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08) give
 
 There is a consequence for a whole polynomial space, not just fixed smooth tests. Set \(\xi_i=\sqrt a\,\sigma_i\), \(K=E[\xi\xi^{\mathsf T}]\), \(f_0=E[X\xi]\), and observe
 \(Y=\eta+\sqrt\alpha\,\xi\), where \(\eta\) is an independent standard Gaussian vector and \(\alpha>0\). These are diagonal site observations, with their actual Ising posterior. Put
@@ -2938,7 +2938,7 @@ Q_t=E\widehat U_t^2
 \]
 At \(t=0\), take \(\widehat U_0=0\), \(Q_0=0\). At finite positive \(t\), \(p<1\), so the displayed inverse is positive definite. Its coefficients may have either sign.
 
-Write \(P_t=E m_t^2\), and let \(H_t\) be the mask-averaged current-hit mass of \(U\). The inherited [prediction and clearing identity](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md), equations (14) and (15b), gives
+Write \(P_t=E m_t^2\), and let \(H_t\) be the mask-averaged current-hit mass of \(U\). The inherited [prediction and clearing identity](https://github.com/TheorySwampland/ising-model/blob/5bfbe79dcf785fe7d791ebb30378a10915c806c4/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md), equations (14) and (15b), gives
 \[
 P_t\le H_t=V E\ell_t.
 \]
@@ -2967,7 +2967,7 @@ Equation (23) now proves
 }
 \tag{27}
 \]
-This is a supremum of mean-square errors at each strength, not the expectation of a pathwise supremum of posterior errors. It concerns the complete actual microscopic mask-and-spin posterior at every fixed bounded strength. It strengthens the earlier [sparse-plane linear-observation estimate](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md), SL7, whose error is controlled as strength tends to zero without a vanishing-defect premise. That manuscript and its complete review were read to distinguish these conclusions.
+This is a supremum of mean-square errors at each strength, not the expectation of a pathwise supremum of posterior errors. It concerns the complete actual microscopic mask-and-spin posterior at every fixed bounded strength. It strengthens the earlier [sparse-plane linear-observation estimate](https://github.com/TheorySwampland/ising-model/blob/4ed9ab75e9af1c18a3b1684746be01d52e81bcf6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md), SL7, whose error is controlled as strength tends to zero without a vanishing-defect premise. That manuscript and its complete review were read to distinguish these conclusions.
 
 Entrywise positivity also transfers the vanishing current-hit/posterior correction to the stated fixed positive cross-source pairs. It remains a supremum of mean errors over bounded strengths, not a pathwise posterior supremum.
 
@@ -3210,7 +3210,7 @@ Downstream:
 
 For the natural plane readout \(X_{a,i}=\sqrt\alpha\,c\,a^{1-\Delta}\sigma_i\), put \(p=2\Delta\). Its unwhitened tensor step kernel is \(\alpha^{N/2}\) times the covariance-Wick kernel of the normalized field \(c\,a^{-\Delta}\sigma_i\).
 
-Assume additionally that, on a smooth nonnegative plane envelope which is at least one on \(D\), the normalized spin smear has moments converging to those of the centered Gaussian with its limiting covariance. This is supplied by the hypothetical joint Gaussian bulk/trace branch in [matched-tensor-control.md](matched-tensor-control.md); it is an additional hypothesis here, not a consequence of (2).
+Assume additionally that, on a smooth nonnegative plane envelope which is at least one on \(D\), the normalized spin smear has moments converging to those of the centered Gaussian with its limiting covariance. This is supplied by the hypothetical joint Gaussian bulk/trace branch in [matched-tensor-control.md](https://github.com/TheorySwampland/ising-model/blob/48996f5976d21726fa40b3df728745b053e6ee42/research/critical-3d-ising-conformal-limit-2/msg/matched-tensor-control.md); it is an additional hypothesis here, not a consequence of (2).
 
 \[
 \boxed{\quad
@@ -3221,7 +3221,7 @@ Assume additionally that, on a smooth nonnegative plane envelope which is at lea
 \tag{G5}
 \]
 
-Whitening contracts these tensor norms, so (G5) supplies the unmarked all-fixed-degree hypothesis of the matched likelihood/OU bridge in [matched-reference.md](matched-reference.md). That existing bridge then gives matched likelihood convergence. The proof here has no isolated-degree cutoff and does not require constants controlled uniformly in \(N\).
+Whitening contracts these tensor norms, so (G5) supplies the unmarked all-fixed-degree hypothesis of the matched likelihood/OU bridge in [matched-reference.md](https://github.com/TheorySwampland/ising-model/blob/48996f5976d21726fa40b3df728745b053e6ee42/research/critical-3d-ising-conformal-limit-2/msg/matched-reference.md). That existing bridge then gives matched likelihood convergence. The proof here has no isolated-degree cutoff and does not require constants controlled uniformly in \(N\).
 
 The retained analytic range is 1<p=2Δ<4/3, with fixed plane patch and fixed finite strength. The Gaussian envelope-moment premise is not implied by the covariance upper bound, and the marked triple-collision theorem alone does not prove the unchanged-source posterior conclusion.
 
@@ -3351,7 +3351,7 @@ Downstream:
 
 ## Conditional trace residual
 
-The theorem now discharges the fixed-strength posterior premise left open in [the boundary-information saturation calculation](boundary-information.md#the-additional-saturation-gap), within \(1<p<4/3\). Retain that note's reflected sources and its diagonal sequence of symmetric finite free boxes. Let \(M_a\) be the conditional mean of the positive-side source given the entire microscopic separating plane, and let \(Y_{a,R,\alpha}\) observe its patch \(D_R\). The exact locality identity there is
+The theorem now discharges the fixed-strength posterior premise left open in [the boundary-information saturation calculation](https://github.com/TheorySwampland/ising-model/blob/43a7159452520d301154bd0389623aac04c4df5a/research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#the-additional-saturation-gap), within \(1<p<4/3\). Retain that note's reflected sources and its diagonal sequence of symmetric finite free boxes. Let \(M_a\) be the conditional mean of the positive-side source given the entire microscopic separating plane, and let \(Y_{a,R,\alpha}\) observe its patch \(D_R\). The exact locality identity there is
 
 \[
 \mathbb E\operatorname{Var}(M_a\mid Y_{a,R,\alpha})
@@ -3462,7 +3462,7 @@ Then
 \tag{5}
 \]
 
-The exponent and constants in (3) may depend on the chosen finite strength. The proof does not need a common exponent for unbounded strengths. In the Ising application, (3) follows from bounded operator and Schatten-three covariance budgets by [the matched-Sobolev audit](matched-sobolev-audit.md).
+The exponent and constants in (3) may depend on the chosen finite strength. The proof does not need a common exponent for unbounded strengths. In the Ising application, (3) follows from bounded operator and Schatten-three covariance budgets by [the matched-Sobolev audit](https://github.com/TheorySwampland/ising-model/blob/48996f5976d21726fa40b3df728745b053e6ee42/research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md).
 
 An anchor set with an accumulation point strictly inside the positive-strength axis also suffices for the analytic continuation argument. The exact degradation residual retains its score correction and needs no complete-likelihood anchor. The natural-plane application uses the cubic Sobolev budget 1/2<Δ<2/3; no unbounded-strength uniformity or microscopic saturation is proved.
 

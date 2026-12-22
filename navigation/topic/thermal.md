@@ -180,7 +180,7 @@
 
 ## Thermal normalization
 
-The variance theorem also identifies the relation between the three directional energy fields at the normalization used in [native energy independence](native-energy-independence.md#cell-energy-field-and-schwartz-scope). Fix \(1<p<3/2\), set \(\chi_N=N^{3-p}\), and use the same cell coefficient and critical centering:
+The variance theorem also identifies the relation between the three directional energy fields at the normalization used in [native energy independence](https://github.com/TheorySwampland/ising-model/blob/5ed62b83c138c2175ad8fe5c41fabc07b0241ff2/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#cell-energy-field-and-schwartz-scope). Fix \(1<p<3/2\), set \(\chi_N=N^{3-p}\), and use the same cell coefficient and critical centering:
 \[
  Q_{N,x}=x/N+[0,1/N)^3,\qquad
  \overline g_N(x)=N^3\int_{Q_{N,x}}g(y)\,dy,
@@ -218,7 +218,7 @@ There is also a conclusion for an actual trace-free thermal perturbation without
  \tag{29}
 \]
 
-At each fixed \(N\), the summable-interaction Gibbs identity in [the inherited deformation theorem](native-energy-independence.md#thermal-deformation-without-a-gaussian-premise) identifies \(L_{N,\lambda}\mu_c\) with the actual free-exhaustion state at
+At each fixed \(N\), the summable-interaction Gibbs identity in [the inherited deformation theorem](https://github.com/TheorySwampland/ising-model/blob/5ed62b83c138c2175ad8fe5c41fabc07b0241ff2/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#thermal-deformation-without-a-gaussian-premise) identifies \(L_{N,\lambda}\mu_c\) with the actual free-exhaustion state at
 \[
  K_{\{x,x+e_i\}}=\beta_c+
  \lambda\,\overline{g_i}_N(x)/\chi_N.
@@ -349,7 +349,7 @@ Retain the source, deterministic perturbation set, attenuation profile, and norm
 \end{cases}
 \tag{19}
 \]
-The [native–augmented collision theorem](native-augmented-collision.md#square-root-native-mass), equation (15), gives
+The [native–augmented collision theorem](https://github.com/TheorySwampland/ising-model/blob/b9be193b7d2a17c9427dc8effcbcbc6d520e6556/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#square-root-native-mass), equation (15), gives
 \[
 E_{Q_N}|S\cap\Lambda_{LN}|
 \le C_{f,L}\chi_N\widetilde d_N(f).
@@ -390,7 +390,7 @@ On a Gaussian moment branch, a single sufficiently slowly diverging \(A_N\) work
 A_N\sqrt{\delta_N(f)\log(2+N)}\longrightarrow0.
 \tag{24}
 \]
-Gaussian convergence alone still does not imply \(\delta_N(f)\log N\to0\), so it does not establish an expanding endpoint window. Additive compact penalties have the corresponding sufficient condition \(\lambda_N\chi_N\widetilde d_N(f)\to0\). This corollary was independently audited in the [dated review supplement](native-thermal-stability-review.md#square-root-supplement); it does not identify the actual thermal crossover.
+Gaussian convergence alone still does not imply \(\delta_N(f)\log N\to0\), so it does not establish an expanding endpoint window. Additive compact penalties have the corresponding sufficient condition \(\lambda_N\chi_N\widetilde d_N(f)\to0\). This corollary was independently audited in the [dated review supplement](https://github.com/TheorySwampland/ising-model/blob/046e94e5b2725176270edc7ffd8eaa3b6be3d4f1/research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md#square-root-supplement); it does not identify the actual thermal crossover.
 
 Source:
 
@@ -579,7 +579,7 @@ Work in the actual infinite-volume free critical nearest-neighbor Ising state on
  \qquad 1<p\le\frac32,\qquad \chi_R=R^{3-p}.
  \tag{1}
 \]
-Write \(\Lambda_R=[-R,R]^3\cap\mathbb Z^3\), and count each unordered edge once. The inherited [fixed local-odd theorem](../../critical-3d-ising-conformal-limit/work/local-odd-projection.md) gives the direction-independent limits
+Write \(\Lambda_R=[-R,R]^3\cap\mathbb Z^3\), and count each unordered edge once. The inherited [fixed local-odd theorem](https://github.com/TheorySwampland/ising-model/blob/9e75c23f42c44a58a2aca4d312c1ee192cd4df39/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md) gives the direction-independent limits
 \[
  a_e=\lim_{|x|\to\infty}
  \frac{\operatorname{Cov}_c(\sigma_0\sigma_x,\sigma_u\sigma_v)}{G(x)}
@@ -652,7 +652,7 @@ Downstream:
 
 ## Actual thermal amplitude
 
-This section assumes \(1<p<3/2\). It uses the uniform centered-current and complex insertion estimates already proved in [growing-energy-odd-projection, (12)–(17)](growing-energy-odd-projection.md#centered-count-exponential-moment), with no Gaussian premise. The endpoint is excluded because that proof uses \(2p<3\) in its energy exponential bound.
+This section assumes \(1<p<3/2\). It uses the uniform centered-current and complex insertion estimates already proved in [growing-energy-odd-projection, (12)–(17)](https://github.com/TheorySwampland/ising-model/blob/e17f5d5d2a59b98af468d94ac3cbd482a2233f6e/research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md#centered-count-exponential-moment), with no Gaussian premise. The endpoint is excluded because that proof uses \(2p<3\) in its energy exponential bound.
 
 More generally, take \(0\le b_e\le B\) supported in \(\Lambda_R\), and put
 \[
@@ -777,7 +777,7 @@ Retain the notation \(D_R=\sigma_0Z_R-\lambda_R\sigma_0\) and
 \[
  \mathcal D_{N,R}(f)=N^{-3+p/2}\sum_xf(x/N)\tau_xD_R
 \]
-from [growing-energy-odd-projection.md](growing-energy-odd-projection.md). Its original uniform centered-current moments, exact factorial treatment of overlapping blocks, and all-distance estimate
+from [growing-energy-odd-projection.md](https://github.com/TheorySwampland/ising-model/blob/e17f5d5d2a59b98af468d94ac3cbd482a2233f6e/research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md). Its original uniform centered-current moments, exact factorial treatment of overlapping blocks, and all-distance estimate
 \[
  |E_c[D_R\,\tau_zD_R]|\le C_BG_c(z)
  \tag{16}
@@ -983,7 +983,7 @@ Downstream: none recorded
 
 ## Thermal-record independence on the Gaussian subsequence
 
-Retain the actual infinite-volume free critical Ising state \(P_c\), the hypotheses, and the Gaussian subsequence of [the native energy theorem](native-energy-independence.md#hypothesis-and-statement):
+Retain the actual infinite-volume free critical Ising state \(P_c\), the hypotheses, and the Gaussian subsequence of [the native energy theorem](https://github.com/TheorySwampland/ising-model/blob/5ed62b83c138c2175ad8fe5c41fabc07b0241ff2/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#hypothesis-and-statement):
 \[
  c(1+|z|)^{-p}\le G_c(z)\le C(1+|z|)^{-p},
  \qquad 1<p<\frac32,\qquad \chi_N=N^{3-p},
