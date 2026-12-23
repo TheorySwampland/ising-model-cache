@@ -2,7 +2,7 @@
 
 ## 目标量
 
-取最近邻、零外场、三轴周期边界的简单立方 Ising 模型，$s_x=\pm1$，$K=0.221654626$。该数值来自 [Ferrenberg、Xu 与 Landau](https://pubmed.ncbi.nlm.nih.gov/29758673/)。这里固定中心值，未传播临界温度输入误差。数学目标是无限体积临界自由态。[Lean 定义](../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Measurement.lean)与[测量定理](../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean)已核对，本单元未重新编译证明。
+取最近邻、零外场、三轴周期边界的简单立方 Ising 模型，$s_x=\pm1$，$K=0.221654626$。该数值来自 [Ferrenberg、Xu 与 Landau](https://pubmed.ncbi.nlm.nih.gov/29758673/)。这里固定中心值，未传播临界温度输入误差。数学目标是无限体积临界自由态。[Lean 定义](../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Measurement.lean)与[测量定理](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean)已核对，本单元未重新编译证明。
 
 $$
 \begin{aligned}
@@ -17,7 +17,7 @@ $$
 
 $R_{n,L}$ 用同一盒子里各量的样本均值计算。保留普通四自旋期望中的交叉配对。所有非分层程序平均全部平移和三个轴向，$M_n$ 还平均两种横向轴选择。改变维数估计的倍数 $b$ 时，磁对的物理间距仍为 $2n$，故其归一化仍用 $t$。
 
-[轴向极限](../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean)中的 `axial_multiple` 对正整数倍成立。对两个固定正整数 $k<m$ 比较 $q_{kn}$ 与 $q_{mn}$ 就有固定有理倍数 $m/k$。正式的读数声明选择两倍。在连续极限所给的同一剪切单位 $\ell_D$ 下，
+[轴向极限](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean)中的 `axial_multiple` 对正整数倍成立。对两个固定正整数 $k<m$ 比较 $q_{kn}$ 与 $q_{mn}$ 就有固定有理倍数 $m/k$。正式的读数声明选择两倍。在连续极限所给的同一剪切单位 $\ell_D$ 下，
 
 $$
 n^6 A_n\to2\ell_D^2 C_T,\qquad

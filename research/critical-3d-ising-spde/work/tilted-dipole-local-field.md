@@ -1,6 +1,6 @@
 # 由原近邻高斯场制备临界二次倾斜
 
-2026-12-01，作者推导。题面初始检验需要原临界自旋按 \(e^{Y_R^2/2}\) 倾斜后的磁化。用一个三维、自由边界的格点高斯场，可以把这份倾斜制成局域 Gibbs 系统。刚度 \(K>0\) 可固定，每个真实自旋只同本站的一个实坐标耦合。平均坐标是原倾斜的 Hubbard 变量，其余全部坐标渐近独立于原倾斜实验，比较的是完整联合律的总变差。也可将与高斯场耦合的自旋替换为固定邻域内的有向键读数。以下只估计局域化的代价。原临界倾斜的归一常数、尺度及其与 Binder 的换算采用已有结果。[本单元的初始检验](../input/README.md) · [临界倾斜与实轴包络 (7)–(9)](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#critical-tilt-theorem)
+2026-12-01，作者推导。题面初始检验需要原临界自旋按 \(e^{Y_R^2/2}\) 倾斜后的磁化。用一个三维、自由边界的格点高斯场，可以把这份倾斜制成局域 Gibbs 系统。刚度 \(K>0\) 可固定，每个真实自旋只同本站的一个实坐标耦合。平均坐标是原倾斜的 Hubbard 变量，其余全部坐标渐近独立于原倾斜实验，比较的是完整联合律的总变差。也可将与高斯场耦合的自旋替换为固定邻域内的有向键读数。以下只估计局域化的代价。原临界倾斜的归一常数、尺度及其与 Binder 的换算采用已有结果。[本单元的初始检验](../input/README.md) · [临界倾斜与实轴包络 (7)–(9)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#critical-tilt-theorem)
 
 ## 真实局域网与参照律
 
@@ -49,7 +49,7 @@
 
 ## 完整联合律与局部时钟
 
-从原临界倾斜的实轴包络直接取 \(E_{P_0}\exp(c\sqrt d\,t^2)\le C\) 以及 \(E|t|^{2j}\le C_jd^{-j/2}\)。这是同一正探针及方差一规范下的 Hubbard 分布。故 (4)、(5) 及 \(\eta\) 的独立性给 \(E_{P_0}U^2\le C_{K,\varphi}\) 乘 (3) 右侧方括号中的量，对箭头用增加后的方括号。[正实轴包络 (7) 与规范 (8)](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#product-envelope)
+从原临界倾斜的实轴包络直接取 \(E_{P_0}\exp(c\sqrt d\,t^2)\le C\) 以及 \(E|t|^{2j}\le C_jd^{-j/2}\)。这是同一正探针及方差一规范下的 Hubbard 分布。故 (4)、(5) 及 \(\eta\) 的独立性给 \(E_{P_0}U^2\le C_{K,\varphi}\) 乘 (3) 右侧方括号中的量，对箭头用增加后的方括号。[正实轴包络 (7) 与规范 (8)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#product-envelope)
 
 还须控制似然尾。给定 \(\eta,t\)，对 \(z_i=a_i\eta_i\) 在 \(\mu_t\) 的磁压力上插值，由任意实场的逐项协方差上界，
 \[

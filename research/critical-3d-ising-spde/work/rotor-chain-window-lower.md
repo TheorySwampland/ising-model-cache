@@ -2,7 +2,7 @@
 
 在精确临界、零场三维最近邻 Ising 的一串无界尺度上，对任何预定的 \(0<s\le1\)，可在原探针正平台内预先选定两片光滑平行薄窗。它们在原空间相距 \(\delta_s R\)，在任意保原方差政策给出的同一条链上，以尺度一致的正概率，有**一个长度 \(s\) 的热窗在两片里各含至少 \(c_s\chi_R\) 个原站**，而且两片在该热窗中的磁权可要求相差至多预定的相对误差。每片的归一化磁权下界是 \(c_s\sqrt{\chi_R/R^3}\)。若原 Binder 趋零，这样的热窗在同一份记录中必须大量出现。在严格 \(p_*<3/2\) 的记录上还可取两份**独立**的真实终端有源电流。两条热长至多 \(s\) 的根路线以固定正概率在两个宏观远窗里各共享至少 \(c_s\chi_R^2/R^3\) 个相同的原格点。原格电流逆抽须承担的损失可在这批多次相遇的路线中单独检测。
 
-采用原保方差链及其单位热窗四次和估计。预选二阶矩可保留和原双副本 FK 四点恒等式均作为输入。记 \(a_i=\varphi(i/R)/\sqrt{V_R}\)，\(Y=\sum a_i\sigma_i\)，\(A=\sum a_i\)，\(a_*=\max a_i\)，\(D=3-\mu Y^4\)。有 \(V_R\asymp R^3\chi_R,\ A\asymp\sqrt{R^3/\chi_R},\ (A a_*)^{-1}\asymp\chi_R\)。给记录 \(L\) 后，记 \(K_L(f,g)=\sum f_i g_j e^{-|t_i-t_j|}\)，不同独立链段间核为零。物理零场形式是 \(C(f,g)=E K_L(f,g)\)，并且 \(K_L(a,a)=1\) 逐记录成立。以下先取充分大的自由盒，热窗在每个独立段内单独计。[原副本归一与四探针公式 (25)–(27)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [原链 (3)–(5)](rotor-forest-step.md) · [原源方差与二点上盖](spatial-field-screen.md)
+采用原保方差链及其单位热窗四次和估计。预选二阶矩可保留和原双副本 FK 四点恒等式均作为输入。记 \(a_i=\varphi(i/R)/\sqrt{V_R}\)，\(Y=\sum a_i\sigma_i\)，\(A=\sum a_i\)，\(a_*=\max a_i\)，\(D=3-\mu Y^4\)。有 \(V_R\asymp R^3\chi_R,\ A\asymp\sqrt{R^3/\chi_R},\ (A a_*)^{-1}\asymp\chi_R\)。给记录 \(L\) 后，记 \(K_L(f,g)=\sum f_i g_j e^{-|t_i-t_j|}\)，不同独立链段间核为零。物理零场形式是 \(C(f,g)=E K_L(f,g)\)，并且 \(K_L(a,a)=1\) 逐记录成立。以下先取充分大的自由盒，热窗在每个独立段内单独计。[原副本归一与四探针公式 (25)–(27)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [原链 (3)–(5)](rotor-forest-step.md) · [原源方差与二点上盖](spatial-field-screen.md)
 
 ## 两片预定薄窗的真实磁化差
 
@@ -141,7 +141,7 @@
    \Pr(\text{原逆抽后两源仍连通}\mid\text{(8) 中的双窗多次相遇})
                        \ \le\ D/(2c_s).                                 \tag{10}
 \]
-因此在这些严格记录上，若 \(D\to0\)，几乎所有这种已具有两个远处、多原站相遇的短路线对，最终都失去两源的原格连通。对 (10a) 的真实早停版本同样成立，此时失去连通必须发生在继续逆转早期报告时。逆向星变换的奇位取异或，两个相继经过新中心的奇边可以变回一条绕过该中心的旧奇边；并联逆抽还带有循环位。这说明保留终端相遇并不能逐站推出原电流相遇。对 (8) 或早停版本这批确切事件给真实逆向存活概率固定正下界，便能用 (10) 证明题面子列。[独立原格电流的逆抽及存活权 (7)–(8)](rotor-forest-current.md) · [原两色 FK 事件的共同概率律 (25)–(27)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)
+因此在这些严格记录上，若 \(D\to0\)，几乎所有这种已具有两个远处、多原站相遇的短路线对，最终都失去两源的原格连通。对 (10a) 的真实早停版本同样成立，此时失去连通必须发生在继续逆转早期报告时。逆向星变换的奇位取异或，两个相继经过新中心的奇边可以变回一条绕过该中心的旧奇边；并联逆抽还带有循环位。这说明保留终端相遇并不能逐站推出原电流相遇。对 (8) 或早停版本这批确切事件给真实逆向存活概率固定正下界，便能用 (10) 证明题面子列。[独立原格电流的逆抽及存活权 (7)–(8)](rotor-forest-current.md) · [原两色 FK 事件的共同概率律 (25)–(27)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)
 
 ## 把共同站放进两对源之间的物理隔层
 

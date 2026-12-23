@@ -23,7 +23,7 @@ $$
     =\tfrac14 G(x,y)G(u,v)-\tfrac18 D_4(x,y,u,v).
 \end{aligned}                                                        \tag{2}
 $$
-给定 \(\xi\)，\(s\) 仅保留正域自旋，\(t\) 仅保留负域自旋，因而该四点切实要求两对端分别在指定号的实开簇。不同的号在几何上强迫两座桥属于不同分量。固定宽高比、四表各占路径一段宏观投影时，离对角原四点定理给 \(D_4=o(q_b^2)\)，一致于各组四表站。这也适用于对每个固定倍率先取极限再慢选的单质量网格。[原格高阶磁矩的离对角收敛](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+给定 \(\xi\)，\(s\) 仅保留正域自旋，\(t\) 仅保留负域自旋，因而该四点切实要求两对端分别在指定号的实开簇。不同的号在几何上强迫两座桥属于不同分量。固定宽高比、四表各占路径一段宏观投影时，离对角原四点定理给 \(D_4=o(q_b^2)\)，一致于各组四表站。这也适用于对每个固定倍率先取极限再慢选的单质量网格。[原格高阶磁矩的离对角收敛](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 为控制桥数的矩，须给定已揭一枚 \(+\) 开簇后继续求另一枚 \(+\) 开簇的概率。固定第一簇 \(C\) 的顶点及内部开闭状态，所有出边均闭。在一条出边上先固定簇号 \((\sigma,\tau)=(a,a)\)。外站取 \((\sigma_z,\tau_z)\) 时，原 Gibbs 权为 \(e^{J a(\sigma_z+\tau_z)}\)，若且唯若两外号都等于 \(a\) 才再付闭边因子 \(e^{-4J}\)。乘积在 \(\xi_z=+\) 时恰为 \(e^{-2J}\)，在 \(\xi_z=-\) 时为一，与 \(a\) 无关。故 \(D=H-C\) 中残余的产品号律恰为通常 \(\xi_D\) 的律乘
 $$

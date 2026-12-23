@@ -40,8 +40,8 @@
 
 旧仓两次写下同一条未证的步骤：把格点的条件独立性传给高斯场极限。
 
-* 第一个单元的边界 Markov 路线需要「微观条件均值可由光滑边界迹的多项式一致逼近」。[旧状态第 490 行](../../../../ising-model/research/critical-3d-ising-conformal-limit/output/status.md)
-* 第二个单元的高斯板定理需要「微观板条件均值的一致可恢复性」。[旧状态第 113 行](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/output/status.md)
+* 第一个单元的边界 Markov 路线需要「微观条件均值可由光滑边界迹的多项式一致逼近」。[旧状态第 490 行](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/output/status.md)
+* 第二个单元的高斯板定理需要「微观板条件均值的一致可恢复性」。[旧状态第 113 行](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/output/status.md)
 
 当时即使补上这一步，也只能排除 $\Delta_\sigma>1/2$ 的高斯候选，$\Delta_\sigma=1/2$ 的自由场仍无法排除。2026-12-01 的一倍率条件定理补上了后一半，所以这条旧缺口现在是充分的。
 

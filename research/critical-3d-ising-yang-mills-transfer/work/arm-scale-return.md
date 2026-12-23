@@ -10,7 +10,7 @@ $$
        d_j\,M_j^2/h_j\ge c_\delta>0.                                      \tag{1}
 $$
 
-确实，$h_j\asymp\chi_{R_j}/R_j^3$ 和严格历史使 $\chi_{\lfloor\rho R_j\rfloor}/\chi_{R_j}\le C\rho^{3/2+\delta}$。在 Atlas 的单截断证书中直接取精确立方指标作有限支撑源，$V/W^2=h_j$，$q\le C\chi_{\lfloor\rho R_j\rfloor}/\chi_{R_j}\le1/2$。这在原无限自由态上给 (1)。同盒的远端钉正推导也可给这个估计。[有限支撑源的接线证书](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [硬端式 (1)–(3)](hard-endpoint.md)
+确实，$h_j\asymp\chi_{R_j}/R_j^3$ 和严格历史使 $\chi_{\lfloor\rho R_j\rfloor}/\chi_{R_j}\le C\rho^{3/2+\delta}$。在 Atlas 的单截断证书中直接取精确立方指标作有限支撑源，$V/W^2=h_j$，$q\le C\chi_{\lfloor\rho R_j\rfloor}/\chi_{R_j}\le1/2$。这在原无限自由态上给 (1)。同盒的远端钉正推导也可给这个估计。[有限支撑源的接线证书](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [硬端式 (1)–(3)](hard-endpoint.md)
 
 定义 $E_j=\log_2(M_j^2/h_j)$、$S_j=E_j+y_j$ 及 $A_{t,s}=\log_2(M_t/M_s)$。$E_j$ 只用边界单臂与体方差，$S_j$ 记录 (1) 的实际松弛量。正边界的区域单调性给 $A_{t,s}\ge0$，(1) 给 $S_j\ge-O_\delta(1)$。在同一记录对上直接相减，有
 
@@ -142,7 +142,7 @@ $$
 $$
  E_j=-y_j^0+O(1)=r(j)+k+O_\delta(1).
 $$
-去掉距低段两端不超过 $k^{3/2}$ 的位置，仅损失 $o(k^2)$ 个中心，余处 $E_j/r(j)\to1$。此处的实际局部磁核也趋于库仑核，因为在低段中 $2^j h_j^0$ 恒定，其内部的 Yukawa 质量增量为零。对深在内部的中心，较大质量的贡献指数小，较小质量的指数截止在任意固定倍率窗内趋一。所有低段总占比趋 $3/5$，其中为收回上一个高段而消耗的比例在 $\delta\downarrow0$ 时趋零。原臂的总对数变差可以全部得到这个匹配的全程指数，而窗口上仍无正比例节省。原两点数值在同一例中还给 $G(R/4)\chi_R=R^{3-2p_0+o(1)}\to\infty$，因此锐性估计 $1\lesssim G(R/4)[\chi_R+R\mathcal H_R]$ 中单是第一项已足够。此项原数值约束也容许上述窗口分配。边界单臂和重接的真实 FK 分布仍是这个标量例以外的输入。[锐性不等式 (8b)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md)
+去掉距低段两端不超过 $k^{3/2}$ 的位置，仅损失 $o(k^2)$ 个中心，余处 $E_j/r(j)\to1$。此处的实际局部磁核也趋于库仑核，因为在低段中 $2^j h_j^0$ 恒定，其内部的 Yukawa 质量增量为零。对深在内部的中心，较大质量的贡献指数小，较小质量的指数截止在任意固定倍率窗内趋一。所有低段总占比趋 $3/5$，其中为收回上一个高段而消耗的比例在 $\delta\downarrow0$ 时趋零。原臂的总对数变差可以全部得到这个匹配的全程指数，而窗口上仍无正比例节省。原两点数值在同一例中还给 $G(R/4)\chi_R=R^{3-2p_0+o(1)}\to\infty$，因此锐性估计 $1\lesssim G(R/4)[\chi_R+R\mathcal H_R]$ 中单是第一项已足够。此项原数值约束也容许上述窗口分配。边界单臂和重接的真实 FK 分布仍是这个标量例以外的输入。[锐性不等式 (8b)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md)
 
 在 $p_*=3/2$ 处 $\alpha=0$，这一严格记录论证失去正门槛。此时已有单截断证书仍可直接使用沿匹配子列有界的 $M_j/\sqrt{h_j}$。例如标量 $h_j=2^{-3j/2}$、$d_j=(1+j)^{-1}$、$M_j=2^{-3j/4}\sqrt{1+j}$ 同时给 (1) 取等、倍径衰减率趋向 $3/4$ 和归一比例发散，说明仅匹配幂指数在该端点仍允许 $d_j\to0$。
 
@@ -163,7 +163,7 @@ $$
   V_{\beta_R}/W\ge(1-C/L)\chi_{2R}(\beta_R)
              \ge \chi_R(\beta_R)+(\tau\gamma/2)u_R .
 $$
-这里 $\chi_{2R}(\beta_R)\le C_0u_R$，固定 $L$ 可让重叠损失小于 $(\tau\gamma/2)u_R$。还有 $V_{\beta_R}\ge c_{\tau,\gamma}Wu_R$ 及 $V_c\le C_LWu_R$。单截断证书在该温度、截断半径恰取 $R$，于是 $W\chi_R(\beta_R)/V_{\beta_R}\le1-\epsilon_{\tau,\gamma}$。这给亚临界端的四点缺口至少 $c_{\tau,\gamma}V_{\beta_R}/[W^2 b_{\beta_R}(R)^2]$。把未归一的负四点用原模型的增耦合单调性传到临界，再除以 $V_c^2$ 即得 (9)。固定立方指标窗的正缺口可由负四点核的非负性传给覆盖它的固定光滑磁源。[有限源单截断证书](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [负四点的增键比较](free-box-transfer.md)
+这里 $\chi_{2R}(\beta_R)\le C_0u_R$，固定 $L$ 可让重叠损失小于 $(\tau\gamma/2)u_R$。还有 $V_{\beta_R}\ge c_{\tau,\gamma}Wu_R$ 及 $V_c\le C_LWu_R$。单截断证书在该温度、截断半径恰取 $R$，于是 $W\chi_R(\beta_R)/V_{\beta_R}\le1-\epsilon_{\tau,\gamma}$。这给亚临界端的四点缺口至少 $c_{\tau,\gamma}V_{\beta_R}/[W^2 b_{\beta_R}(R)^2]$。把未归一的负四点用原模型的增耦合单调性传到临界，再除以 $V_c^2$ 即得 (9)。固定立方指标窗的正缺口可由负四点核的非负性传给覆盖它的固定光滑磁源。[有限源单截断证书](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [负四点的增键比较](free-box-transfer.md)
 
 因此在这些原新高步上，只须以临界 $h_R^{\rm bulk}$ 为单位上盖亚临界端单臂。若选用一段保留分数 $[\tau_0,\tau_1]\subset(0,1)$，$L$ 及下界常数均可按 $\tau_0$ 统一。任取这段中实测单臂最小的温度，或对保留分数按任意概率平均 (9) 中的 $h_R^{\rm bulk}/b_\beta(R)^2$，都针对同一临界四点。亚临界端是否已有有界的单臂比例，仍是原模型的一项估计。
 

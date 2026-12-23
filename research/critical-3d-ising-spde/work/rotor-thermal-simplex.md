@@ -4,7 +4,7 @@
 
 ## 两色共用的全部磁报告
 
-抽两个独立的原自旋，令 $S$ 为两本相同的站集。在 $S$ 及其补集分别抽一张自由边界、耦合 $2J$ 的 FK 图，记颜色为 $+,-$。两图给定 $S$ 后独立。以 $A^s_{ix}$ 记 $i,x$ 同在颜色 $s$ 的一个簇内，重复端点要求该站确属这种颜色。已知 $\Pr(A^s_{ix})=G_{ix}/2$，且 $8\operatorname{Cov}(\mathbf1_{A^+_{ix}},\mathbf1_{A^-_{jy}})=U_4(i,x,j,y)$。[共同稿式 (25)–(27)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [van Engelenburg–Heeney–Lis，命题 6](https://arxiv.org/html/2609.01362v1#S3.SS4)
+抽两个独立的原自旋，令 $S$ 为两本相同的站集。在 $S$ 及其补集分别抽一张自由边界、耦合 $2J$ 的 FK 图，记颜色为 $+,-$。两图给定 $S$ 后独立。以 $A^s_{ix}$ 记 $i,x$ 同在颜色 $s$ 的一个簇内，重复端点要求该站确属这种颜色。已知 $\Pr(A^s_{ix})=G_{ix}/2$，且 $8\operatorname{Cov}(\mathbf1_{A^+_{ix}},\mathbf1_{A^-_{jy}})=U_4(i,x,j,y)$。[共同稿式 (25)–(27)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [van Engelenburg–Heeney–Lis，命题 6](https://arxiv.org/html/2609.01362v1#S3.SS4)
 
 对任意两个确定根分布 $\nu,\upsilon$，在各色各自的图中给每对物理站产生磁权
 

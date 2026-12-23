@@ -46,7 +46,7 @@ $$
 $$
  \delta\le C\int_v^\infty \frac{B(\beta(w))}{w^2}\,dw .                \tag{5}
 $$
-这个积分使用较冷温度的泡图。仅用 $B$ 的单调性无法将其从上换回 $B(\beta(v))$。[有限图微分不等式及无限体积式 (6)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md)
+这个积分使用较冷温度的泡图。仅用 $B$ 的单调性无法将其从上换回 $B(\beta(v))$。[有限图微分不等式及无限体积式 (6)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md)
 
 固定 $R$。若 $w\le u_R$，在 $Q_R$ 外以上界 $C u_R/R^3$ 支付一根磁腿，故 $B(\beta(w))\le B_R+CJ_R$。若 $w\ge u_R$，滑动红外界结合 MMS 得 $G_c(x)\le C u_R/(R^2 |x|_\infty)$ 于 $|x|_\infty\ge R$。在 $R$ 与 $S=R\sqrt{w/u_R}$ 之间平方此界求和，在 $S$ 外以上界 $C u_R/(R^2S)$ 支付一根腿，另一根求和得 $w$。因此
 $$

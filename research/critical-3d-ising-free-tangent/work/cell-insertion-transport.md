@@ -23,7 +23,7 @@ $$
  0\le\operatorname{Cov}(X_C^{2k},X_D^{2l})
  \le C_{k,l}\, C_{CD}^2 C_{CC}^{k-1} C_{DD}^{l-1}.                \tag{2}
 $$
-证明先取两个正磁源中的确定单项式。在总源加零源的真双电流中，截断协方差只保留存在一个分量各含奇数个左右源的事件。选第一个跨左右的相连对并用并集界换源，产生一条跨腿 $G(x,y)$ 和去掉两槽的磁矩上界。余下两组标号各有奇数，完全 Wick 配对仍至少包含一条跨腿。独立求和所有非负系数后，各配对里的其它两条跨腿可用 $C_{CD}^2\le C_{CC}C_{DD}$ 支付。重复格点可先按奇偶去除，在 Wick 上盖中把被去掉的同点槽配回，$G(x,x)=1$。当 $C=D,k=l=2$ 时同阶上界直接用八阶矩。特别地，$l=1$ 时也可在两枚 $D$ 槽上逐个应用有锚配对上盖，得到常数 $(2k)(2k-1)(2k-3)!!$，其中 $(-1)!!=1$。[双电流跨腿界 (8)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/local-vector-contact.md) · [有锚的磁对响应 (19)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)
+证明先取两个正磁源中的确定单项式。在总源加零源的真双电流中，截断协方差只保留存在一个分量各含奇数个左右源的事件。选第一个跨左右的相连对并用并集界换源，产生一条跨腿 $G(x,y)$ 和去掉两槽的磁矩上界。余下两组标号各有奇数，完全 Wick 配对仍至少包含一条跨腿。独立求和所有非负系数后，各配对里的其它两条跨腿可用 $C_{CD}^2\le C_{CC}C_{DD}$ 支付。重复格点可先按奇偶去除，在 Wick 上盖中把被去掉的同点槽配回，$G(x,x)=1$。当 $C=D,k=l=2$ 时同阶上界直接用八阶矩。特别地，$l=1$ 时也可在两枚 $D$ 槽上逐个应用有锚配对上盖，得到常数 $(2k)(2k-1)(2k-3)!!$，其中 $(-1)!!=1$。[双电流跨腿界 (8)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/local-vector-contact.md) · [有锚的磁对响应 (19)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)
 
 令 $P=\frac12\sum_C t_C^2 X_C^4$，在实际倾斜律中，
 $$

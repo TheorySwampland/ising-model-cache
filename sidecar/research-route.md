@@ -22,9 +22,9 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 沿用[既有结论入口](../research/critical-3d-ising-uniqueness-source-flow/input/foundation.md)中的原模型、归一化和量词：方差归一场已有非零子列、同一子列上的全部 Schwartz 混合矩收敛，并有 Euclidean 对称性、反射正性、聚类及分离点正则性的原稿。非零 OS 向量使用相应的子列选择结论，不能只用普通方差等于一替代。
 
-[Atlas #89](../../../research-atlas-cache/problem/0089-ising-subsequential-qft-existence/problem.md)与 [comparator A](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.md)采用允许随格距变化的归一化；已有构造使用实际方差。#89 记录为仓内书面复核通过、外部验证待定。[#13](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/problem.md)还要求固定 $c>0$、固定 $\Delta_\sigma$ 的纯幂归一化、全尺度极限、非高斯性及完整共形协变。
+[Atlas #89](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0089-ising-subsequential-qft-existence/problem.md)与 [comparator A](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.md)采用允许随格距变化的归一化；已有构造使用实际方差。#89 记录为仓内书面复核通过、外部验证待定。[#13](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/problem.md)还要求固定 $c>0$、固定 $\Delta_\sigma$ 的纯幂归一化、全尺度极限、非高斯性及完整共形协变。
 
-[后续归一化核查](https://chatgpt.com/share/6b171b85-96c4-83e8-a6f5-bf5282760f8a)修正了此前讨论：旧仓确实证明过固定纯幂的**条件性**结论，但尚未无条件得到原模型的固定纯幂非零子列。具体见[端点紧性与高斯分支](../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md)。其中 $\Delta_\sigma=3/4$ 的全尺度结论需要相应磁化率上界；不能把该假设当成已有无条件输入。
+[后续归一化核查](https://chatgpt.com/share/6b171b85-96c4-83e8-a6f5-bf5282760f8a)修正了此前讨论：旧仓确实证明过固定纯幂的**条件性**结论，但尚未无条件得到原模型的固定纯幂非零子列。具体见[端点紧性与高斯分支](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md)。其中 $\Delta_\sigma=3/4$ 的全尺度结论需要相应磁化率上界；不能把该假设当成已有无条件输入。
 
 新增的[两点近似重整化单元](../research/critical-3d-ising-two-point-renormalization/ENTRY.md)接续[旧 session 6](../research/critical-3d-ising-conformal-limit-phase-2-session-6/input/direction.md)的指数与振幅问题，优先主目标为原二点的固定振幅纯幂 $G(x)\sim A|x|^{-p}$。$p_*<3/2$ 作为允许振荡与振幅漂移的阶段目标；取得后继续推进全尺度形状和有限正振幅。场律唯一性继续由已有单元推进。
 
@@ -58,7 +58,7 @@ $$
 
 **下一目标。** 在原磁场的球面读数上证明这个次二次界，或直接证明反演下全场律不变。重点保留标量权重与坐标输运的相消；两个部分分别可有 $L^2$ 量级，把它们先取绝对值会丢掉目标结构。相似对称性和齐次二点仍作为明确的条件输入；随后对接唯一性与归一化路线。
 
-原稿：[angular-posterior.md](../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)）、[angular-cancellation.md](../../ising-model/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)。
+原稿：[angular-posterior.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)）、[angular-cancellation.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)。
 
 ## 共形电流输运
 
@@ -66,7 +66,7 @@ $$
 
 **下一目标。** 控制原源律上的特殊共形加权响应，先闭合四点的相消，再推进全偶数阶。真实耦合导数版本的旁观源误差为 $O(a^{2\Delta-1})$，在 $\Delta>1/2$ 下消失；仍需证明主响应的相消。有限 Möbius 升级使用已有桥梁，并匹配其相似对称性、分离点正则性与允许域假设。
 
-原稿：[current-source-transport.md](../../ising-model/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)）、[source-bond-defect.md](../../ising-model/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)、[conformal-bridge.md](../../ising-model/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)。
+原稿：[current-source-transport.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)）、[source-bond-defect.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)、[conformal-bridge.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)。
 
 这条路线直接研究磁关联的特殊共形响应，与建立局部应力并证明平移 Ward 的任务分工不同。两者可以互相提供输入。
 
@@ -91,7 +91,7 @@ $$
 
 优先尝试镜像体窗，使读数属于已有连续场的测试函数类。关键工作是用固定宏观读数捕获残差；$O(1)$ 的微观残差本身还允许信息藏在随尺度增长的复杂面函数中。
 
-原稿：[magnetic-plane-prediction.md](../research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/eb7fe6055152af4ab16f0c7c010594cf629c5ada/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)）、[Atlas 的平面残差](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)、[厚带 Markov 版本](../research/critical-3d-ising-lorentzian/work/slab-markov-spectrum.md)。
+原稿：[magnetic-plane-prediction.md](../research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)（[固定版本](https://github.com/TheorySwampland/ising-model-cache/blob/eb7fe6055152af4ab16f0c7c010594cf629c5ada/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md)）、[Atlas 的平面残差](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)、[厚带 Markov 版本](../research/critical-3d-ising-lorentzian/work/slab-markov-spectrum.md)。
 
 ## 热磁化转折振幅
 
@@ -105,7 +105,7 @@ $$
 
 **下一目标。** 沿一列 $\beta\uparrow\beta_c$ 证明 $H_1/h_0\le C$，随后按原稿的比较得到临界分离磁窗的正常数四阶缺口。两者具有相同的幂指数仍允许比值对数发散；新增工作应落在振幅比上。
 
-原稿：[response-crossover.md](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/6d9e0cf9c413bc8513dcd1e572b48dcaef29c6a2/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)）。
+原稿：[response-crossover.md](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/6d9e0cf9c413bc8513dcd1e572b48dcaef29c6a2/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md)）。
 
 ## 无源电流簇重尾
 
@@ -138,10 +138,10 @@ $$
 
 | 既有路线 | 保留的任务 | 新单元的接口 |
 | --- | --- | --- |
-| [gap-audit](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/ATTEMPT.md) | 原有源电流律上的真实接通与四阶缺口 | 平面路线接用残差定理，独立攻固定宏观读出 |
-| [retained-cluster-growth](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/ATTEMPT.md) | FK 大子簇接通后的新增物理质量 | 无源电流路线研究另一表示的普通根体量尾 |
-| [scale-polyline](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-scale-polyline/ATTEMPT.md) | 同环境中相反重叠符号与固定磁质量的联合供应 | 保留独立的原模型四阶下界机制 |
-| [三个应力单元](stress-tensor.md)及 [Atlas 原生平移 Ward](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md) | 局部应力候选、有限范数与非零平移荷 | 共形路线处理更强的几何协变；可互供响应恒等式 |
+| [gap-audit](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/ATTEMPT.md) | 原有源电流律上的真实接通与四阶缺口 | 平面路线接用残差定理，独立攻固定宏观读出 |
+| [retained-cluster-growth](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261206-retained-cluster-growth/ATTEMPT.md) | FK 大子簇接通后的新增物理质量 | 无源电流路线研究另一表示的普通根体量尾 |
+| [scale-polyline](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261205-scale-polyline/ATTEMPT.md) | 同环境中相反重叠符号与固定磁质量的联合供应 | 保留独立的原模型四阶下界机制 |
+| [三个应力单元](stress-tensor.md)及 [Atlas 原生平移 Ward](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md) | 局部应力候选、有限范数与非零平移荷 | 共形路线处理更强的几何协变；可互供响应恒等式 |
 | [三个子列唯一性单元](subsequence-uniqueness.md) | 方差归一全场律的唯一性及尺度流 | 为共形路线提供相似对称性输入，纯幂振幅另行控制 |
 
 所有新增非高斯方案均可用旧稿尚未排除的 $q(r)\asymp r^{-3/2}\log r$ 轮廓作检验：明确哪一项新的原 Ising 估计排除它。该轮廓下已有真实四阶缺口衰减的条件性计算，见 [localized-magnetic-root-projection.md](../research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md)。这有助于判断一个新表示是否真正加强了结论。

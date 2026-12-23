@@ -11,7 +11,7 @@ $$
  =\frac{\operatorname{Var}_D(M\mid\sigma_T=\eta)}{V_D}\le1 .
  \tag{1}
 $$
-条件化后钉住的磁窗项为常数；其余站所受的有号边界场由 Ding–Song–Sun 的协方差上盖逐项比较到自由零场，再以 GKS 增域到 $D$。将 (1) 在 $\eta\sim\mu_{H,T}$ 上平均，旧余项等于 $A_T-N_T=E[\mathbf1_{K\cap T=\varnothing}\chi^2(\mu_{H-K,T}\Vert\mu_{H,T})]$。本文取 $\chi^2(P\Vert Q)=E_Q[(dP/dQ-1)^2]$。[旧有限图删域恒等式 (6)、(12)–(14)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md) · [任意场下的协方差比较](https://arxiv.org/abs/2107.09243)
+条件化后钉住的磁窗项为常数；其余站所受的有号边界场由 Ding–Song–Sun 的协方差上盖逐项比较到自由零场，再以 GKS 增域到 $D$。将 (1) 在 $\eta\sim\mu_{H,T}$ 上平均，旧余项等于 $A_T-N_T=E[\mathbf1_{K\cap T=\varnothing}\chi^2(\mu_{H-K,T}\Vert\mu_{H,T})]$。本文取 $\chi^2(P\Vert Q)=E_Q[(dP/dQ-1)^2]$。[旧有限图删域恒等式 (6)、(12)–(14)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md) · [任意场下的协方差比较](https://arxiv.org/abs/2107.09243)
 
 取只读 $T$ 及删域几何的有界停时 $\tau\le k$。基础试验在首次命中 $T$ 时终止，记 $U$ 为直至停车均避开的事件。另取 $\eta\sim\mu_{H,T}$，在每份存活历史按 (1) 左端各项作为继续到 $D-K$ 的概率，余下的概率作为当步终止。记 $B$ 为这个第二试验在计划停车前或最后一步因概率缺额而终止的事件。于是
 $$

@@ -17,7 +17,7 @@ $$
 p_0-p_\pm=(p_0-p_{\rm all})+(p_{\rm all}-p_1)+(p_1-p_\pm).
 $$
 
-中间项是在所选簇已经高斯化的条件下，再替换其余簇的效果。改变替换顺序可以改变单簇归因。固定成键图时，每步都保留两块的完整二阶矩。全体簇色高斯化仍保留构形间的随机协方差。[旧稿的有限簇高斯替换](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)
+中间项是在所选簇已经高斯化的条件下，再替换其余簇的效果。改变替换顺序可以改变单簇归因。固定成键图时，每步都保留两块的完整二阶矩。全体簇色高斯化仍保留构形间的随机协方差。[旧稿的有限簇高斯替换](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)
 
 在 $D=\{|u|<a,|v|<b\}$ 上，选中簇的二值颜色将同时决定两个块的符号，所以 $q_\pm=0$，$q_1\ge0$。这部分能以同号贡献单列。若 $\phi$ 是标准正态密度，则在 $D$ 上
 
@@ -39,7 +39,7 @@ $$
 $g$ 在 $[0,1]$ 上凹，第一项非负。由 Cauchy–Schwarz 有 $\rho=r_w Ew/\sqrt{EA\,EB}\le r_w$，第三项也非负。中间项读出按两块条件标准差的乘积加权后，簇权重夹角如何改变，其符号取决于 $w$ 与 $r$ 的相关性。
 
 并列读旧三角量 $T(x,y)=|x|+|y|-|x+y|=2\min(|x|,|y|){\bf1}_{xy<0}$。其条件高斯预测恰为
-$\sqrt{2/\pi}\,[\sqrt A+\sqrt B-\sqrt{A+B+2S}]$。先平均矩再作同样运算给总体高斯预测。两种预测与二值读数在同一位置统一除以 $(EA\,EB)^{1/4}$。振幅加权会降低微弱磁化变号的计数权重。[旧三角缺口](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)
+$\sqrt{2/\pi}\,[\sqrt A+\sqrt B-\sqrt{A+B+2S}]$。先平均矩再作同样运算给总体高斯预测。两种预测与二值读数在同一位置统一除以 $(EA\,EB)^{1/4}$。振幅加权会降低微弱磁化变号的计数权重。[旧三角缺口](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)
 
 ## 有限个簇的上界检验
 
@@ -94,7 +94,7 @@ g_\tau-Ep_{\tau,J}-Ee_J
  \ \le\ g_\tau-Ep_{\tau,\pm}\ \le\
 g_\tau-Ep_{\tau,J}+Ee_J.
 $$
-这是对真概率的确定不等式。表中的上下端点再对随机簇图和保留的颜色采样，两端各自另有蒙特卡洛误差。一般的光滑观测下保留有限簇颜色、用条件协方差替换尾部的原理来自旧仓。这里给出本观测量可实际计算的常数、已替换尾簇带来的额外平滑及在原模型数据上的余量。[原稿 BC13–BC16](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)
+这是对真概率的确定不等式。表中的上下端点再对随机簇图和保留的颜色采样，两端各自另有蒙特卡洛误差。一般的光滑观测下保留有限簇颜色、用条件协方差替换尾部的原理来自旧仓。这里给出本观测量可实际计算的常数、已替换尾簇带来的额外平滑及在原模型数据上的余量。[原稿 BC13–BC16](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md)
 
 ### 只保留前缀向量和一个二阶矩阵
 

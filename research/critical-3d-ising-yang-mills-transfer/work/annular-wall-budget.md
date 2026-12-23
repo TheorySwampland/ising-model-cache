@@ -184,7 +184,7 @@ $$
 $$
        0<\gamma<(17p_*-24)/(5-2p_*)
 $$
-均有一份真实热端将这部分代价在均值中付至 $o(1)$。这一步只用实际能从 $p_*$ 选出的严格幂，在 $3/2$ 处可由先前的边际单臂界保持相同极限门槛 $3/4$。[原正边界单臂的条件式 (1)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md) · [原热长度的条件式 (3)](../../critical-3d-ising-free-tangent/work/ym-propagator.md#温度带的两个边缘)
+均有一份真实热端将这部分代价在均值中付至 $o(1)$。这一步只用实际能从 $p_*$ 选出的严格幂，在 $3/2$ 处可由先前的边际单臂界保持相同极限门槛 $3/4$。[原正边界单臂的条件式 (1)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md) · [原热长度的条件式 (3)](../../critical-3d-ising-free-tangent/work/ym-propagator.md#温度带的两个边缘)
 
 ## 任意局部混合边界的双强臂
 

@@ -83,6 +83,6 @@ $$
            \frac{m^+(r)^2}{\chi_R/R^3}\ p_s\le C_\rho .              \tag{6}
 $$
 
-在已固定足够小 $\rho$ 的无接触尺度上，$\limsup p_s>0$ 即可接入单截止推论。反之，若此列的标准化正边界磁化趋于无穷，则对每个固定 $a$，有线内窗的两枚触壁点同属一个代价 $\log L(C)\le a$ 的物理簇的概率均趋零。特别是同属一个只有固定有界数目外层触点的簇的概率趋零。分量数很多以及少数大分量的接线代价很高，都会使 (6) 的输入退化。当前缺口是三维原有线盒在所需尺度上的接受概率下界。[单截止与尺度选择](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
+在已固定足够小 $\rho$ 的无接触尺度上，$\limsup p_s>0$ 即可接入单截止推论。反之，若此列的标准化正边界磁化趋于无穷，则对每个固定 $a$，有线内窗的两枚触壁点同属一个代价 $\log L(C)\le a$ 的物理簇的概率均趋零。特别是同属一个只有固定有界数目外层触点的簇的概率趋零。分量数很多以及少数大分量的接线代价很高，都会使 (6) 的输入退化。当前缺口是三维原有线盒在所需尺度上的接受概率下界。[单截止与尺度选择](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
 
 旧自由磁化链接测量同一自由 FK 图中一个共享簇对两磁块变号的贡献。旧双硬壁环带判据研究把内外两层都钉住后完全不贯穿的概率。自由面通量估计使用一条原自由两点磁腿。这些结果均未给出 (3) 的孔代价或有线端点 (6) 所需的双点接受概率。关于无限 FK 单臂与二点关系，已有原文将三维固定倍率的同簇比较列为预期，并区分有限有线和无限边界条件。[共享簇读数](../../critical-3d-ising-magnetization-link/output/fk-angle.md) · [环带不贯穿与边界影响](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/annular-screening.md) · [自由面磁通量](magnetic-flux.md) · [One-arm exponents, 式 (1.27) 与其后讨论](https://arxiv.org/html/2510.23423v1)

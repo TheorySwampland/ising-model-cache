@@ -94,7 +94,7 @@ $$
 $$
        \xi(\beta_c-\delta)\le C\delta^{-3/2}.
 $$
-这使用的是三维的 sharp length 内点态下界，而非四维以上的相关长度指数。由此对每个固定 $K$，可选 $A_K<\infty$ 使 $s_R=A_K(\log R/R)^{2/3}$ 时，(4) 在 $p\le1-s_R$ 及 (6) 在 $\lambda\le\beta_c-s_R$ 的整个积分至多 $C_KR^{-K}$。[Aizenman–Fernández 热微分不等式及局部推导](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) · [原点态下界与长度比较](https://arxiv.org/html/2404.05700v2#S1)
+这使用的是三维的 sharp length 内点态下界，而非四维以上的相关长度指数。由此对每个固定 $K$，可选 $A_K<\infty$ 使 $s_R=A_K(\log R/R)^{2/3}$ 时，(4) 在 $p\le1-s_R$ 及 (6) 在 $\lambda\le\beta_c-s_R$ 的整个积分至多 $C_KR^{-K}$。[Aizenman–Fernández 热微分不等式及局部推导](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) · [原点态下界与长度比较](https://arxiv.org/html/2404.05700v2#S1)
 
 取 $p_*=\liminf_{r\to\infty}[-\log G(re_1)]/\log r=3/2$。此时 (4)、(6) 中已能去掉的窗口有明确的幂尺度。任取 $0<\epsilon<1/4$，置 $s_R=R^{-3/2+\epsilon}$。对某个 $c_\epsilon>0$，
 $$
@@ -102,6 +102,6 @@ $$
  \int_0^{\beta_c-s_R}M_R(\lambda)\,d\lambda
  \le C_\epsilon R^6 e^{-R^{c_\epsilon}} .                           \tag{7}
 $$
-确实，$p_*=3/2$ 与 MMS 给对每个固定 $5/4<q<3/2$ 的全格上界 $G(z)\le C_q(1+|z|)^{-q}$。已有三维齐次近临界长度推导仅凭这个上盖给 $\xi(\beta_c-\delta)\le C_q\delta^{-1/\alpha_q}$，其中 $\alpha_q=2q/(5-2q)$。其依据为磁化率的热微分不等式、sharp length 内的 Duminil-Copin–Panis 下界及其外的指数上盖。取 $q$ 使 $\alpha_q>3/2-\epsilon$，并用 $\beta_c-\beta(1-s_R)\asymp s_R$，则 (5) 与纯温度同一 Simon 切割均有 $R/\xi\ge c R^\kappa$，$\kappa>0$。吸收常数并略减指数即得 (7)。这个论证不要求 $G(r)r^{3/2}$ 有界。[齐次长度原推导 (10)–(17)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md) · [最慢指数分支的适用条件](../../critical-3d-ising-lorentzian/work/visited-ball-mass.md)
+确实，$p_*=3/2$ 与 MMS 给对每个固定 $5/4<q<3/2$ 的全格上界 $G(z)\le C_q(1+|z|)^{-q}$。已有三维齐次近临界长度推导仅凭这个上盖给 $\xi(\beta_c-\delta)\le C_q\delta^{-1/\alpha_q}$，其中 $\alpha_q=2q/(5-2q)$。其依据为磁化率的热微分不等式、sharp length 内的 Duminil-Copin–Panis 下界及其外的指数上盖。取 $q$ 使 $\alpha_q>3/2-\epsilon$，并用 $\beta_c-\beta(1-s_R)\asymp s_R$，则 (5) 与纯温度同一 Simon 切割均有 $R/\xi\ge c R^\kappa$，$\kappa>0$。吸收常数并略减指数即得 (7)。这个论证不要求 $G(r)r^{3/2}$ 有界。[齐次长度原推导 (10)–(17)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md) · [最慢指数分支的适用条件](../../critical-3d-ising-lorentzian/work/visited-ball-mass.md)
 
 因此边际分支的环带好尺度上，只须上盖**一个确定的纯近临界积分** $\int_{\beta_c-s_R}^{\beta_c} M_R(\lambda)d\lambda$。若原高斯反设使 $d_R\to0$，便有 $\int_{\beta_c-s_R}^{\beta_c} M_R(\lambda)d\lambda\ge c/d_R-C$。窗口外即使有很多近壁自相关，也无法承担这份硬壁相互作用。对三维的最后一段，需要两种相反重叠色实际相邻的总强度。仅将每个跨簇接触上盖为两条独立单臂，仍未获得有界积分。

@@ -28,7 +28,7 @@ $$
 \langle N_xN_y\rangle=(P^2G)(x-y). \tag{1}
 $$
 
-第二式用到不相邻两点在给定其余自旋时条件独立。按 $\beta_c\approx0.22165$ 直接计算，$a_1=\tfrac16\mathbb E[s\tanh(\beta_cs)]\approx0.1809$，其中 $s$ 为六枚独立公平符号之和。旧稿有同类恒等式 $(I-\alpha A)G=\kappa\delta_0+R$，系数的规范不同。[旧稿的局部质量恒等式](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md)
+第二式用到不相邻两点在给定其余自旋时条件独立。按 $\beta_c\approx0.22165$ 直接计算，$a_1=\tfrac16\mathbb E[s\tanh(\beta_cs)]\approx0.1809$，其中 $s$ 为六枚独立公平符号之和。旧稿有同类恒等式 $(I-\alpha A)G=\kappa\delta_0+R$，系数的规范不同。[旧稿的局部质量恒等式](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md)
 
 推论：$\Theta_y=N_y-(1-6a_1)\sigma_y$ 满足 $\langle\Theta_x\Theta_y\rangle=a_1^2\Delta^2G$。当 $G\approx Ar^{-p}$ 时
 

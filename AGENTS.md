@@ -16,6 +16,9 @@ For other tasks, read `AGENTS2.md`; exploration tasks and their subagents should
 
 ## Convention
 
+* Link
+    * Use relative paths within this repository, and the GitHub address for files of other public repositories.
+
 * LaTeX
     * Prefer `latexmk` for its default configuration.
 

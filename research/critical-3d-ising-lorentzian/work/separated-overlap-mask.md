@@ -1,6 +1,6 @@
 # 人为分隔的重叠采样与两个报告之间的真实掩码
 
-沿单个本征严格磁平方记录取 $h=h_R$，令 $Y=h^{-1}\sum_x\pi_x\sigma^1_x\sigma^2_x$，$\pi$ 为光滑非负体窗的格胞概率。采用该记录本身的平方核近对角界和分离二点稳定性，不要求它的邻近尺度也成为记录。两重叠域的加权连接亏损可直接用旧式 (25)–(27)。这里研究亏损消失时必须出现的全次数稀疏恢复。[两域连接亏损的原式](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [原稀疏重构定理](sparse-overlap-reconstruction.md)
+沿单个本征严格磁平方记录取 $h=h_R$，令 $Y=h^{-1}\sum_x\pi_x\sigma^1_x\sigma^2_x$，$\pi$ 为光滑非负体窗的格胞概率。采用该记录本身的平方核近对角界和分离二点稳定性，不要求它的邻近尺度也成为记录。两重叠域的加权连接亏损可直接用旧式 (25)–(27)。这里研究亏损消失时必须出现的全次数稀疏恢复。[两域连接亏损的原式](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion) · [原稀疏重构定理](sparse-overlap-reconstruction.md)
 
 ## 可强制每两个查询相距发散格距
 

@@ -124,7 +124,7 @@
     \end{cases}
  \end{aligned} \tag{11}
 \]
-收敛在每个紧集上一致。 \(\psi(x)/x^2\) 递减还给 \(V_R(u)\ge\psi(u^2/\sqrt{12})\)，所以参照的 \(U\) 在总变差中趋于 \(P(du)\propto e^{-V(u)}du\)。另一方面 \(V_R(u)/u^2\) 随 \(|u|\) 单调不减，这由 \(\psi(x)/x\) 递增得到。若 \(\tau\) 有限，则 \(\tau\ge1/\sqrt{12}\)。[原标量临界倾斜的实轴包络](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#product-envelope)
+收敛在每个紧集上一致。 \(\psi(x)/x^2\) 递减还给 \(V_R(u)\ge\psi(u^2/\sqrt{12})\)，所以参照的 \(U\) 在总变差中趋于 \(P(du)\propto e^{-V(u)}du\)。另一方面 \(V_R(u)/u^2\) 随 \(|u|\) 单调不减，这由 \(\psi(x)/x\) 递增得到。若 \(\tau\) 有限，则 \(\tau\ge1/\sqrt{12}\)。[原标量临界倾斜的实轴包络](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#product-envelope)
 
 几何常数下文只依赖固定探针、辅助盒倍率和源的位置。(5)、(8)、(9) 针对每个固定 \(p>0\) 取 \(l\ge l_p\)，紧场余项还可依赖 \(M\) 与 \(\inf\lambda_R>0\)。下述亚阈值的指数矩余量可依赖于 \(\alpha<\tau\) 的严格间隔。因 \(\tau\ge1/\sqrt{12}\)，若 \(\lambda>\sqrt3\, b\)，每种零点谱都在亚阈值区。软区 (18) 的常数在 \(L\sqrt d\) 充分小时统一，(19)–(22) 的常数还可依赖固定的 \(l\) 下界。
 

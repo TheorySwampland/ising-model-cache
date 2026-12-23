@@ -105,7 +105,7 @@ $$
  \mathbb E_P\left[(\mathbb E[A\mid M])^2\mathbf1_{H\ge t}\right]
               \le t^{-1}\mathbb E_Q N^2 .
 $$
-在其补集用任意固定 $k>1$ 的 Hölder 与条件 Jensen，代价至多 $\|A\|_{L^{2k}(\mu_0)}^2P(H<t)^{1-1/k}$。令 $k$ 逐次趋大，必要时同时放慢 $L(r)$，即得 (1) 最后一式。即使固定 $k=20$，幂 $19/24>3/4$ 已足以得到 $o(d_r)$。[原场四点下界](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)
+在其补集用任意固定 $k>1$ 的 Hölder 与条件 Jensen，代价至多 $\|A\|_{L^{2k}(\mu_0)}^2P(H<t)^{1-1/k}$。令 $k$ 逐次趋大，必要时同时放慢 $L(r)$，即得 (1) 最后一式。即使固定 $k=20$，幂 $19/24>3/4$ 已足以得到 $o(d_r)$。[原场四点下界](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)
 
 ## 在实际分离位置中保留同一界
 

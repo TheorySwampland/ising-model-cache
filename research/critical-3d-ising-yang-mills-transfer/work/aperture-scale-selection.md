@@ -47,7 +47,7 @@ $$
 误差对这些窗口一致。证明只需在好层保留 $g_j\le2+o(1)$、坏层保留 $g_j=o(1)$，有限初段的费用为 $O(1/(v-u))$。也可令坏层表示有限多个预定环带和路数阈值中有任一个失败，用同一个子列原则即可。
 
 * 令 $p_*=\liminf[-\log q(n)]/\log n$。在任一达到 $\log_2\chi_{2^N}/N\to3-p_*$ 的原前缀上，坏层占比的上极限至多 $(p_*-1)/2$。特别在 $p_*=6/5$ 至多为 $1/10$。这包括每个固定宽度的倍率邻域，且用同一前缀上所有非白两点切向的贡献。[指数与原前缀的比较](susceptibility-record.md) · [库仑窗占比](covariance-spectrum.md)
-* 对每个大截止 $2^N$，只看 $[2^{\lfloor N/2\rfloor},2^N]$。原模型全尺度 $\chi_R\gtrsim R^{4/3}$ 和红外 $\chi_R\lesssim R^2$ 使这段的好层比例至少 $1/3-o(1)$。因而一个完全用有线 FK 检验的充分条件，是在这样选取的任意一列远窗中，坏层占比的上极限严格超过 $2/3$。在 $p_*=3/2$ 分支，全尺度 $q(R)=R^{-3/2+o(1)}$ 给 $\chi_R=R^{3/2+o(1)}$，则每个 $[2^{\lfloor\tau N\rfloor},2^N]$、固定 $0\le\tau<1$ 上好层至少占 $3/4-o(1)$。[全尺度易感率下界](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [轴向端点的全尺度界](../../critical-3d-ising-lorentzian/work/endpoint-axial-window.md)
+* 对每个大截止 $2^N$，只看 $[2^{\lfloor N/2\rfloor},2^N]$。原模型全尺度 $\chi_R\gtrsim R^{4/3}$ 和红外 $\chi_R\lesssim R^2$ 使这段的好层比例至少 $1/3-o(1)$。因而一个完全用有线 FK 检验的充分条件，是在这样选取的任意一列远窗中，坏层占比的上极限严格超过 $2/3$。在 $p_*=3/2$ 分支，全尺度 $q(R)=R^{-3/2+o(1)}$ 给 $\chi_R=R^{3/2+o(1)}$，则每个 $[2^{\lfloor\tau N\rfloor},2^N]$、固定 $0\le\tau<1$ 上好层至少占 $3/4-o(1)$。[全尺度易感率下界](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [轴向端点的全尺度界](../../critical-3d-ising-lorentzian/work/endpoint-axial-window.md)
 
 若在达到指数的前缀还有 $\eta\le g_j\le2-\eta$ 的中间尺度，$0<\eta<1$ 固定，每占一个时刻可再从 (4) 对坏层的上盖扣 $\eta/(2N)$。确实，这些时刻最终与坏层不交，且在 $2-g_j$ 中各留下至少 $\eta$。若坏层占比在某列达到 $(p_*-1)/2$，则其余尺度的平均 $2-g_j$ 趋零，坏层的任一协方差聚点均为纯接触，其余尺度的经验极限只能给唯一达到 $\nu(Q_2)=4$ 的归一库仑核。故等号迫使原经验协方差恰为这两个端点的混合。在 $p_*=6/5$ 时两者质量分别为 $1/10,9/10$。
 
@@ -55,7 +55,7 @@ $$
 $$
        \left[\frac{\gamma(p_*)-\tau(3-p_*)}{2(1-\tau)}\right]_+ .
 $$
-这是 (4) 直接使用同一窗口的两个端点后令 $p\uparrow p_*$。例如 $p_*=6/5$ 时，在每个 $[R^{3/4},R]$ 中至少有 $9/130-o(1)$ 的二幂层整窗通过有线几何检验，此处允许 $R$ 是任意大截止。[原锐性与易感率幂下界 (8b)–(8c)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md)
+这是 (4) 直接使用同一窗口的两个端点后令 $p\uparrow p_*$。例如 $p_*=6/5$ 时，在每个 $[R^{3/4},R]$ 中至少有 $9/130-o(1)$ 的二幂层整窗通过有线几何检验，此处允许 $R$ 是任意大截止。[原锐性与易感率幂下界 (8b)–(8c)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md)
 
 这些有线几何占比可以在任意固定 $K,\varepsilon,w$ 上读。当需同时让路数发散、失败概率趋零及倍率窗加宽，可先在各固定精度上选择足够晚的截止，再取慢对角。窗口内不同半径各用自身的普通有线盒。
 

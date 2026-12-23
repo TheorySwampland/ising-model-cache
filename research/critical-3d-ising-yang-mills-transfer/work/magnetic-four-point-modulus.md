@@ -6,7 +6,7 @@ $$
 $$
 上确界只取格点。下面的 (4) 给不含未知缺口的 $1/8$ 阶位移模量，(8) 将 (1) 的右端改进为 $C_Kd_R[\log(e/d_R)]^9$，并控制每一固定阶的格差。常数与针点集的体密度无关。若在所选子列另有 $G(\lfloor Ry\rfloor)/h_R$ 于离零紧集上一致趋于正质量 Yukawa 核，则对任意预定配对 $12,34$，两份普通有源电流在并图中的四端同通率也有 (1) 的同阶上盖。换源公式中的分母是 $2G(x_1,x_2)G(x_3,x_4)$，在此列上一致下盖于 $c_K h_R^2$。
 
-定性结论已有完整原格证明。取旧定理的 $a=1/R$、$b=1/(R^3\sqrt{h_R})$，其二阶和四阶标度因子恰为 $h_R^{-1},h_R^{-2}$。每个场矩收敛子列上，所有离对角紧集的原格四点矩一致趋于场的四点密度，含任意坐标投影并列的构形。全高斯反设和场紧性因而已给 $\sup_K D_R\to0$。下文量化用到的格点余量。[原格高阶矩的定理 (1)–(2)、真实电流推论 (16)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+定性结论已有完整原格证明。取旧定理的 $a=1/R$、$b=1/(R^3\sqrt{h_R})$，其二阶和四阶标度因子恰为 $h_R^{-1},h_R^{-2}$。每个场矩收敛子列上，所有离对角紧集的原格四点矩一致趋于场的四点密度，含任意坐标投影并列的构形。全高斯反设和场紧性因而已给 $\sup_K D_R\to0$。下文量化用到的格点余量。[原格高阶矩的定理 (1)–(2)、真实电流推论 (16)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 ## 四点在原格上移动的代价
 
@@ -15,7 +15,7 @@ $$
  |\Delta_{q,v}^m M_R|+|\Delta_{q,v}^m D_R|
        \le C_m\gamma^{-6}\left(\frac{|q|}{\gamma R}\right)^m .       \tag{2}
 $$
-把反射面取在隙中，保留两侧固定比例的缓冲。旧稿用正侧两组态的确切格反射，把跨面矩写成矩阵 Hausdorff 测度的非对角元 $\int_{[0,1]}z^k\,dQ_{12}(z)$，$k\ge c\gamma R$。坐标的站面、键面与面对角的站面都使正转移成立。反射两侧态时，每一侧自身和镜像的全部标点间距至少 $c\gamma R$。由 Wick 上盖及矩阵 Cauchy–Schwarz，$\|Q_{12}\|_{\rm TV}\le C\gamma^{-6}$：含 $j$ 个自旋的一侧在镜面内积中的平方范数最多含 $j$ 个二点因子，两侧的 $j$ 之和是四。正向 $m$ 次差分乘 $(1-z^{|q|})^m$，用 $1-z^{|q|}\le |q|(1-z)$ 即得；负步可从最小转移距离起算。对一个 Wick 配对，每枚跨切面的二点也具有这种矩阵表示，同岸二点不变，两跨切面因子的乘积用乘积测度。故 (2) 同时控制 $D_R$。[两种格镜面的矩阵及整组平移 (7)–(12)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#one-lattice-cut)
+把反射面取在隙中，保留两侧固定比例的缓冲。旧稿用正侧两组态的确切格反射，把跨面矩写成矩阵 Hausdorff 测度的非对角元 $\int_{[0,1]}z^k\,dQ_{12}(z)$，$k\ge c\gamma R$。坐标的站面、键面与面对角的站面都使正转移成立。反射两侧态时，每一侧自身和镜像的全部标点间距至少 $c\gamma R$。由 Wick 上盖及矩阵 Cauchy–Schwarz，$\|Q_{12}\|_{\rm TV}\le C\gamma^{-6}$：含 $j$ 个自旋的一侧在镜面内积中的平方范数最多含 $j$ 个二点因子，两侧的 $j$ 之和是四。正向 $m$ 次差分乘 $(1-z^{|q|})^m$，用 $1-z^{|q|}\le |q|(1-z)$ 即得；负步可从最小转移距离起算。对一个 Wick 配对，每枚跨切面的二点也具有这种矩阵表示，同岸二点不变，两跨切面因子的乘积用乘积测度。故 (2) 同时控制 $D_R$。[两种格镜面的矩阵及整组平移 (7)–(12)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#one-lattice-cut)
 
 先说明怎样用原先就有宽空隙的切割打散投影并列。对每对标签 $a,b$ 和每根坐标 $i$，选一个 $i$ 分量非零的法向 $v$ 使 $|v\cdot(p_a-p_b)|\ge\rho$：若主差在 $i$ 就用 $e_i$，否则在 $e_i\pm e_j$ 中取较大者，$j$ 是主差坐标。两投影之间最长的无标点区间长度至少 $\rho/3$。取其切割，保留整组位移向量 $V_j$；集齐这至多十八道切割后，对每个 $(a,b,i)$ 至少有一道能改变该坐标差一个格步。所有这些原切割在一共移动 $c\rho$ 以内始终保有 $c'\rho$ 空隙。
 

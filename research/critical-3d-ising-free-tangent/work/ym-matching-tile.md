@@ -15,7 +15,7 @@ $$
    -\mathbb E_{U\mid\mathcal M,O}\kappa_4(Y\mid\mathcal M,O,U)\right|
          \le r^{-5/6+o(1)}=o(d_r).                                    \tag{1}
 $$
-这里 $\mathcal M$ 取真实零粗场后验的匹配位置边缘。对任意给定位置、方向的正概率配置均保留同一最近邻原自旋条件律。(1) 先在固定位置比较两次条件积分，再对位置取期望。上界对 $D$ 的位置一致。最后一步用旧原场全尺度 $d_r\gg r^{-3/4}/\log r$。对格块指标，可先在内部取固定平滑非负小探针，用负四点逐项正性和方差可比转移。[原场路径容量下界 (5.5) 及后续的径向矩改进](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)
+这里 $\mathcal M$ 取真实零粗场后验的匹配位置边缘。对任意给定位置、方向的正概率配置均保留同一最近邻原自旋条件律。(1) 先在固定位置比较两次条件积分，再对位置取期望。上界对 $D$ 的位置一致。最后一步用旧原场全尺度 $d_r\gg r^{-3/4}/\log r$。对格块指标，可先在内部取固定平滑非负小探针，用负四点逐项正性和方差可比转移。[原场路径容量下界 (5.5) 及后续的径向矩改进](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)
 
 ## 普通方向的影响矩阵
 

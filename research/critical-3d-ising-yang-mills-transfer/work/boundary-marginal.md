@@ -23,7 +23,7 @@ $$
                                      (1+J_r)^{-1/8+\epsilon}.        \tag{2}
 $$
 
-式 (1) 只用 $p_*=3/2$，可用于振荡幅度。式 (2) 在正则分支改善当前尺度的 $J_r$ 因子。以下还给出实际亚临界泡图及温差的上界 (6)，以及在无接触尺度上固定强度锐长度收缩必付的温差 (9)。归一化四点需要的是 $b(\lfloor\rho r\rfloor)/a_r$ 在一列实际尺度上有界。[已有端点幂次](../../critical-3d-ising-lorentzian/work/critical-field-alternative.md) · [单截止边界证书](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
+式 (1) 只用 $p_*=3/2$，可用于振荡幅度。式 (2) 在正则分支改善当前尺度的 $J_r$ 因子。以下还给出实际亚临界泡图及温差的上界 (6)，以及在无接触尺度上固定强度锐长度收缩必付的温差 (9)。归一化四点需要的是 $b(\lfloor\rho r\rfloor)/a_r$ 在一列实际尺度上有界。[已有端点幂次](../../critical-3d-ising-lorentzian/work/critical-field-alternative.md) · [单截止边界证书](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
 
 ## 用同一温度的磁响应恢复冷却键
 
@@ -35,7 +35,7 @@ $$
  D(\beta)=\mathcal B(\beta)^{3/2}\sqrt\delta.                       \tag{3}
 $$
 
-从端点假设在 $p<3/2$ 取任意接近端点的全局上盖 $G(x)\le C_p(1+|x|_\infty)^{-p}$，旧稿的亚临界插值给 $\mathcal B(\beta)\le C_\zeta\delta^{-\zeta}$，其中可选固定 $0<\zeta<1/3$。Aizenman–Fernández 的式 (2.1) 因而包含 $0\le g'\le (K+6)\delta$ 的整条竖段，充分接近临界即可。其式 (2.4) 在该处给 $m_\beta(g')\le C\mathcal B(\beta)(g')^{1/3}$。这一步保留这个温度的真实泡图。写 $m=m_{\beta_c}(h)$，等磁化线上的 GHS 界给 $m\le m_\beta(h+6\delta m)$，也即该文引理 2.1。由于 $m\le1$，可将两式合并为 $m^3\le C\mathcal B(\beta)^3(h+6\delta m)$。按括号中较大的一项解出 (3)。以上 $\zeta<1/3$ 还保证 $D(\beta)\to0$。[旧稿式 (3)–(8)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md) · [Aizenman–Fernández，§2.1–2.3](https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf#page=8)
+从端点假设在 $p<3/2$ 取任意接近端点的全局上盖 $G(x)\le C_p(1+|x|_\infty)^{-p}$，旧稿的亚临界插值给 $\mathcal B(\beta)\le C_\zeta\delta^{-\zeta}$，其中可选固定 $0<\zeta<1/3$。Aizenman–Fernández 的式 (2.1) 因而包含 $0\le g'\le (K+6)\delta$ 的整条竖段，充分接近临界即可。其式 (2.4) 在该处给 $m_\beta(g')\le C\mathcal B(\beta)(g')^{1/3}$。这一步保留这个温度的真实泡图。写 $m=m_{\beta_c}(h)$，等磁化线上的 GHS 界给 $m\le m_\beta(h+6\delta m)$，也即该文引理 2.1。由于 $m\le1$，可将两式合并为 $m^3\le C\mathcal B(\beta)^3(h+6\delta m)$。按括号中较大的一项解出 (3)。以上 $\zeta<1/3$ 还保证 $D(\beta)\to0$。[旧稿式 (3)–(8)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md) · [Aizenman–Fernández，§2.1–2.3](https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf#page=8)
 
 令 $n$ 为二幂，取能在 $Q_{n/2-1}$ 找到含零集合 $S$、$\varphi_\beta(S)<\theta=1/4$ 的温度。冷却 $Q_{n/2}$ 内的键，外部耦合保持 $\beta_c$。记 $F_r(h)=\langle\sigma_0\rangle^+_{Q_r,\beta_c,h}$。由 GHS 对非负边界场比较磁导数，
 

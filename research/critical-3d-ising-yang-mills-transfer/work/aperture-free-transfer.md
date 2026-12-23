@@ -11,7 +11,7 @@ $$
 $$
 $\Phi_{H,h}$ 是带场 FK 的物理键边际，判断实路时去掉鬼点的人工捷径。
 
-具体令 $M_j=\langle F^{2j}\rangle_H$，对 $j$ 取权 $h^{2j}M_j/[(2j)!\langle\cosh(hF)\rangle_H]$。奇边电流补边给出的每一 $2j$ 源边际密度为 $\mathbb E(F^{2j}\mid\omega)/M_j$，故混合后相对普通 FK 的密度是 $\mathbb E(\cosh(hF)\mid\omega)/\langle\cosh(hF)\rangle_H$，恰为 $\Phi_{H,h}$。Lee–Yang 乘积分解使 $j$ 分布为独立 Bernoulli 数之和，参数为 $h^2/(h^2+\alpha_i^2)$，$\pm i\alpha_i$ 为磁源的零点。取其期望为 $m$。由 $h(\log\langle\cosh(hF)\rangle)'/2$ 的 Jensen 下界及 Wick 上界便得 (1) 中的 $h$ 范围。独立 Bernoulli 尾界给 $P(j\notin[m/2,2m])\le2e^{-c m}$，其余所有 $j$ 都有 $jd\le p/32$。在这一整段共用事件 $E_{\lfloor cmp\rfloor}$，对上游失败率求和即证。该做法不逐项除掉可能很小的偶矩。[同一 Lee–Yang 乘积及 Jensen 下界](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
+具体令 $M_j=\langle F^{2j}\rangle_H$，对 $j$ 取权 $h^{2j}M_j/[(2j)!\langle\cosh(hF)\rangle_H]$。奇边电流补边给出的每一 $2j$ 源边际密度为 $\mathbb E(F^{2j}\mid\omega)/M_j$，故混合后相对普通 FK 的密度是 $\mathbb E(\cosh(hF)\mid\omega)/\langle\cosh(hF)\rangle_H$，恰为 $\Phi_{H,h}$。Lee–Yang 乘积分解使 $j$ 分布为独立 Bernoulli 数之和，参数为 $h^2/(h^2+\alpha_i^2)$，$\pm i\alpha_i$ 为磁源的零点。取其期望为 $m$。由 $h(\log\langle\cosh(hF)\rangle)'/2$ 的 Jensen 下界及 Wick 上界便得 (1) 中的 $h$ 范围。独立 Bernoulli 尾界给 $P(j\notin[m/2,2m])\le2e^{-c m}$，其余所有 $j$ 都有 $jd\le p/32$。在这一整段共用事件 $E_{\lfloor cmp\rfloor}$，对上游失败率求和即证。该做法不逐项除掉可能很小的偶矩。[同一 Lee–Yang 乘积及 Jensen 下界](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
 
 以下 $G$ 可取 $H$ 或包含 $H$ 的完整有限自由盒。由于 $hF$ 是非负鬼键，添回其余原物理键和顶点的 FK 单调性将 (1) 的成功率传至 $\Phi_{G,h}$。源外的局部事件在完整盒中仍须按相同的物理位置、端口和实边认证。普通 $G$ 自由律又受原无限自由 FK 支配，所以下面的成功率下界都给原态。
 
@@ -60,7 +60,7 @@ $$
  C_0\le\sum_z w_z G_H(A,z)G_H(z,B),\qquad
  \frac{1}{\sqrt V}\sum_z w_z G_G(z,F)\ge c_\theta\frac{p}{\sqrt{h_R}}. \tag{6}
 $$
-第二式中 $h_R=\chi_R/R^3$。使用原远窗的 $V\asymp_\theta R^3\chi_R$ 以及源与中央区相隔 $cR$，由 MMS 与固定倍率比较得每条远腿 $G_H(A,z),G_H(z,B)\le C_\theta\sqrt{Vh_R}$。恢复真实物理键至 $G$ 只会增大右侧的线性腿。故 $h\sum wG_G(z,F)/(mp)\ge c_\theta/\sqrt{m h_R}$。在宽源原无限缺口满足严格记录单截止下界 $[D_*/V^2] [m^+(\rho R)]^2\gtrsim_\theta h_R$ 的分支，若按原场缺口选择 $mD_*/V^2\le c p$，则 $mh_R\to0$。所以将这个一阶磁腿和优化到所有确定割仍不足以验证 (5)。这里给的是线性上盖的下界，没有给真实鬼簇流量的下界。[骨架首次访问的两段比较](../../critical-3d-ising-lorentzian/work/first-backbone-meeting.md) · [匹配尺度上的单截止](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
+第二式中 $h_R=\chi_R/R^3$。使用原远窗的 $V\asymp_\theta R^3\chi_R$ 以及源与中央区相隔 $cR$，由 MMS 与固定倍率比较得每条远腿 $G_H(A,z),G_H(z,B)\le C_\theta\sqrt{Vh_R}$。恢复真实物理键至 $G$ 只会增大右侧的线性腿。故 $h\sum wG_G(z,F)/(mp)\ge c_\theta/\sqrt{m h_R}$。在宽源原无限缺口满足严格记录单截止下界 $[D_*/V^2] [m^+(\rho R)]^2\gtrsim_\theta h_R$ 的分支，若按原场缺口选择 $mD_*/V^2\le c p$，则 $mh_R\to0$。所以将这个一阶磁腿和优化到所有确定割仍不足以验证 (5)。这里给的是线性上盖的下界，没有给真实鬼簇流量的下界。[骨架首次访问的两段比较](../../critical-3d-ising-lorentzian/work/first-backbone-meeting.md) · [匹配尺度上的单截止](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md)
 
 这些推论对每个有限宿主直接成立；确定事件只读有限实边时，零场有限自由盒的成功率下界可直接传至原无限自由 FK。界面磁化 (3)、普通失败报告的损失 (4)、鬼簇实际流量 (5) 给出三种可分别尝试的一侧输入。尚未在适用的三维孔尺度上证出其中一项总能满足所给费用。
 

@@ -44,9 +44,9 @@ $$
 |X|+|Y|-|X+Y|=2\min(|X|,|Y|)\,\mathbf1_{\{XY<0\}} .
 $$
 
-旧稿取相隔较远的探针，按较小振幅给异号事件加权，并证明沿 Binder 缺口趋零的尺度，任意固定数目的最大簇之外都必须留下正的期望条件方差。本单元取强重叠的近邻块，取消振幅权重，直接以同协方差高斯值校准异号率。改变权重也改变了近零磁化构形对统计量的贡献。[旧仓的三角缺口与有限簇尾界](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)
+旧稿取相隔较远的探针，按较小振幅给异号事件加权，并证明沿 Binder 缺口趋零的尺度，任意固定数目的最大簇之外都必须留下正的期望条件方差。本单元取强重叠的近邻块，取消振幅权重，直接以同协方差高斯值校准异号率。改变权重也改变了近零磁化构形对统计量的贡献。[旧仓的三角缺口与有限簇尾界](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)
 
-旧仓 3.3.8 已为有限组探针保留最大的 $J$ 个簇颜色，用包含交叉协方差的条件高斯向量替换其余簇色，对固定光滑读数给出 $O(1/J)$ 误差。其连续尺度原稿也区分随机条件协方差的响应与簇颜色的非线性响应。洛伦兹原稿用高斯反正弦公式读反射两侧的磁化符号，SPDE 原稿在外场下分别测量给定图的颜色方差和无色图的贡献。本单元现已在零场角度读数上分别测得这两项，并将共享簇的作用单列。[小簇的高斯替换](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md) · [尺度响应的两项分解](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md) · [洛伦兹的半空间符号](../../critical-3d-ising-lorentzian/work/jump-interface-parity.md) · [SPDE 的簇着色实验](../../critical-3d-ising-spde/output/cluster-color-probe.md)
+旧仓 3.3.8 已为有限组探针保留最大的 $J$ 个簇颜色，用包含交叉协方差的条件高斯向量替换其余簇色，对固定光滑读数给出 $O(1/J)$ 误差。其连续尺度原稿也区分随机条件协方差的响应与簇颜色的非线性响应。洛伦兹原稿用高斯反正弦公式读反射两侧的磁化符号，SPDE 原稿在外场下分别测量给定图的颜色方差和无色图的贡献。本单元现已在零场角度读数上分别测得这两项，并将共享簇的作用单列。[小簇的高斯替换](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md) · [尺度响应的两项分解](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md) · [洛伦兹的半空间符号](../../critical-3d-ising-lorentzian/work/jump-interface-parity.md) · [SPDE 的簇着色实验](../../critical-3d-ising-spde/output/cluster-color-probe.md)
 
 本单元相对这些原稿的增量在于同窗相扣的洞数匹配、孔颈厚度检验，以及重叠磁化块在有限盒内的无权异号率偏差。厚环链数配对秩有逐构形的持续洞数上界。证明子列非高斯性仍需原态在无界尺度上的概率差下界。先前的 Binder 数值已经能在有限自由盒分辨四阶缺口。本轮进一步把未决估计压到有限个簇向量与一个尾协方差矩阵。真实临界分布能否在任意大尺度维持净余量，还缺尺度估计。[原有 Binder 数据](../../critical-3d-ising-current-numerics/output/binder.md) · [同窗实验](window.md) · [厚度与角度实验](collar.md)
 

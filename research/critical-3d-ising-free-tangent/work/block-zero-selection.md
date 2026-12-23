@@ -85,7 +85,7 @@ $$
 $$
 满足 (4) 时，把原匹配键的高温权同时调为 $t_u=\lambda q_u$，取 $\lambda=2\varphi^2/\sum q_u|b_{\{u\}}|^2<1$，前述同向虚场和式给出真正的磁零点。式 (4) 的 $E$ 没有 $u=v$ 的格距接触项；按真实的单点响应与格块二点共同选择稀疏面端口，可直接比较多个不同接缝方案。
 
-在边长 $R$ 的两块用体窗总磁源，若 (3) 沿无界尺度在 $y\sqrt{R^3\chi_R}\le C$ 下成立，可在无限临界自由态取得固定光滑宽包络的 Binder 下界。确实，任一零场 Lee–Yang 磁源的负四阶累积量至少为 $12/y^4$，只需一个高度不超过 $y$ 的零点。把弱接缝和删边恢复到原耦合，再耗尽自由外盒，物理四点按铁磁有号 Ursell 单调性保留下界；随后用非负的光滑宽包络逐项支配测试，方差上盖为 $C'R^3\chi_R$。[四阶谱与方差单位](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md) · [Ursell 单调性及修正](https://arxiv.org/abs/2611.09151)
+在边长 $R$ 的两块用体窗总磁源，若 (3) 沿无界尺度在 $y\sqrt{R^3\chi_R}\le C$ 下成立，可在无限临界自由态取得固定光滑宽包络的 Binder 下界。确实，任一零场 Lee–Yang 磁源的负四阶累积量至少为 $12/y^4$，只需一个高度不超过 $y$ 的零点。把弱接缝和删边恢复到原耦合，再耗尽自由外盒，物理四点按铁磁有号 Ursell 单调性保留下界；随后用非负的光滑宽包络逐项支配测试，方差上盖为 $C'R^3\chi_R$。[四阶谱与方差单位](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md) · [Ursell 单调性及修正](https://arxiv.org/abs/2611.09151)
 
 单次判据存在可量化的极限。仍设 $y<\alpha$，$V=\langle S^2\rangle$，$F_u=\langle S\sigma_u\rangle$。混合磁谱的每个正极点高度都至少为 $\alpha$，故
 $$

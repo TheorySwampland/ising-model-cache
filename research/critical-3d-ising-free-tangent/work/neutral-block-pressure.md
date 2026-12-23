@@ -49,7 +49,7 @@ $$
  \mathbb E_G e^{(z+h)^{\mathsf T}J(z+h)/2}
   =Z_G(J)e^{h^{\mathsf T}Th/2}.
 $$
-四阶微分在零点给三种配对，$K$ 对称，常数为 $(3/2)\,3/4!$。重复格点仍按位置计数。所用的 $T$ 可按正几何级数展开，有限体积的交换由单调收敛或高斯行列式收敛保证。[Wick 比较的原格形式，式 (6)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md) · [Aizenman，命题 7.2](https://arxiv.org/abs/2112.04248)
+四阶微分在零点给三种配对，$K$ 对称，常数为 $(3/2)\,3/4!$。重复格点仍按位置计数。所用的 $T$ 可按正几何级数展开，有限体积的交换由单调收敛或高斯行列式收敛保证。[Wick 比较的原格形式，式 (6)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md) · [Aizenman，命题 7.2](https://arxiv.org/abs/2112.04248)
 
 在上述区域 $\sup_{ij}J_{ij}\le 2(s+t)/(\chi r^3)$，$T=(I-JC)^{-1}J$ 的行估计给同阶的最大元。因 $\sum_{D^4}K\le d\langle\Phi_R^2\rangle^2\lesssim d R^6\chi^2$，(3) 在全部真实扰动阶上给 $C(s+t)^2 d(R/r)^6$ 的相对误差。联合正扰动使用相对下界，两份单扰动使用 $Z_\mu\le Z_G$，并取对数得到 (2)。这消去了大体积单区域高斯行列式，即使它随 $r/R$ 缩小而发散，误差里也没有此因子。对任一 $d\to0$ 的增长记录，可令 $r/R\to0$ 同时 $d(R/r)^6\to0$，例如取 $r/R$ 与 $\max(d^{1/12},R^{-1/2})$ 同阶。
 

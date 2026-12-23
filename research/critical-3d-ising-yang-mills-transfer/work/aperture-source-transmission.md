@@ -22,7 +22,7 @@ $$
  \log E_J e^{t(A+B)/\sqrt V}
  \ \le\ \frac{t^2}{2V}G_J(A,A)+tK+\frac{t^2}{2V}C_+ .
 $$
-另一方面零场正磁源的 Lee–Yang 乘积及 $\log(1+x)\ge x-x^2/2$ 给左端至少为 $t^2G_J(A+B,A+B)/(2V)-d_J(A+B)t^4/24$。令方括号为 $\Delta$；$\Delta>0,K>0$ 时取 $t=3K/\Delta$ 得 (1)。这一比较把单盒正边界饱和用到任意真实外接图，同时保留磁源在两侧时的交叉项。[原单盒饱和界](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [正实源的四阶压力余项](../../critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md#真空归一的同向与反向场)
+另一方面零场正磁源的 Lee–Yang 乘积及 $\log(1+x)\ge x-x^2/2$ 给左端至少为 $t^2G_J(A+B,A+B)/(2V)-d_J(A+B)t^4/24$。令方括号为 $\Delta$；$\Delta>0,K>0$ 时取 $t=3K/\Delta$ 得 (1)。这一比较把单盒正边界饱和用到任意真实外接图，同时保留磁源在两侧时的交叉项。[原单盒饱和界](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [正实源的四阶压力余项](../../critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md#真空归一的同向与反向场)
 
 (1) 对整份外侧报告也有约束。给定 $\eta=\sigma_O$，场为 $g_\eta(y)=\sum_{x\in O}J_{xy}\eta_x$，记 $m_\eta=E_{W,g_\eta}B/\sqrt V$。任意场的截断二点由同图零场二点上盖，也由任意逐点上盖 $|g_\eta|$ 的正场的截断二点下盖。后一方向可用两独立自旋的分歧域：给定分歧域，截断二点为其中无场双耦合磁核的平均；外场逐点取更大绝对值且同号时，分歧域在随机序下变小。[有号场与正场的分歧域比较](../../critical-3d-ising-free-tangent/work/ym-matching-overlap.md#普通方向的分歧域四阶比较) · [任意实场的零场上盖](https://arxiv.org/abs/2107.09243)
 

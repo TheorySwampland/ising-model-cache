@@ -1,6 +1,6 @@
 # 临界二次倾斜容许把空间刚度降到多少
 
-2026-12-01，作者推导。取原单位方差体磁源 \(Y=\sum_i a_i\sigma_i\) 和临界二次倾斜 \(\nu\propto e^{Y^2/2}\mu\)。固定正刚度的近邻高斯网能局域制备这份倾斜。以下允许刚度 \(K_R>0\) 随尺度下降，给出完整联合律继续逼近的充要条件。特别是取一套预先确定的本地弹簧 \(K_R=k/R,\ k>0\) 时，若原 Binder 缺口 \(d=D_R\to0\)，从**一份平衡自旋和场的同时快照**取得的归一能量必趋于正无穷。这是空间梯度刚度的条件，对每站的总质量仍取 \(1/N\)。[真实局域网 (1)–(4) 与原 Hubbard 参照](tilted-dipole-local-field.md) · [原临界倾斜的实轴包络](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#product-envelope)
+2026-12-01，作者推导。取原单位方差体磁源 \(Y=\sum_i a_i\sigma_i\) 和临界二次倾斜 \(\nu\propto e^{Y^2/2}\mu\)。固定正刚度的近邻高斯网能局域制备这份倾斜。以下允许刚度 \(K_R>0\) 随尺度下降，给出完整联合律继续逼近的充要条件。特别是取一套预先确定的本地弹簧 \(K_R=k/R,\ k>0\) 时，若原 Binder 缺口 \(d=D_R\to0\)，从**一份平衡自旋和场的同时快照**取得的归一能量必趋于正无穷。这是空间梯度刚度的条件，对每站的总质量仍取 \(1/N\)。[真实局域网 (1)–(4) 与原 Hubbard 参照](tilted-dipole-local-field.md) · [原临界倾斜的实轴包络](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#product-envelope)
 
 ## 可直接读出的临界尺度
 

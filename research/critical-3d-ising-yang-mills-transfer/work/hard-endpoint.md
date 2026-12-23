@@ -45,7 +45,7 @@ $$
                                                                          \tag{3}
 $$
 
-在一般的 $R\to\infty$ 上，亦可取 $s_R\to\infty$、$s_R=o(R)$ 且 $\chi_{s_R}=o(\chi_R)$，因为临界 $\chi_R\to\infty$。例如在 $s\le\sqrt R$ 且 $\chi_s\le\sqrt{\chi_R}$ 的整数中取最大值。临界连续性给 $m_{s_R}^+\to0$，所以沿全部整数尺度都有 $T_\infty/b_R\to\infty$。在严格记录上，用 (3) 减去 $T_{c/\chi_R}=O(b_R)$，得到从软窗口右端到硬端的有号积分至少为 $c' b_R/(m^+_{\lfloor\rho R\rfloor})^2$。一侧传给原无限态再乘已知的 $(v/v_\infty)^2$。普通接线盒的同类门槛已有标量实场推导，(1) 还容许直接使用按根选的部分钉点及其平均饱和值。[原 Atlas 的固定截断推导](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [三维临界磁化连续性](https://arxiv.org/abs/1311.1937)
+在一般的 $R\to\infty$ 上，亦可取 $s_R\to\infty$、$s_R=o(R)$ 且 $\chi_{s_R}=o(\chi_R)$，因为临界 $\chi_R\to\infty$。例如在 $s\le\sqrt R$ 且 $\chi_s\le\sqrt{\chi_R}$ 的整数中取最大值。临界连续性给 $m_{s_R}^+\to0$，所以沿全部整数尺度都有 $T_\infty/b_R\to\infty$。在严格记录上，用 (3) 减去 $T_{c/\chi_R}=O(b_R)$，得到从软窗口右端到硬端的有号积分至少为 $c' b_R/(m^+_{\lfloor\rho R\rfloor})^2$。一侧传给原无限态再乘已知的 $(v/v_\infty)^2$。普通接线盒的同类门槛已有标量实场推导，(1) 还容许直接使用按根选的部分钉点及其平均饱和值。[原 Atlas 的固定截断推导](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/wired-cutoff-certificate.md) · [三维临界磁化连续性](https://arxiv.org/abs/1311.1937)
 
 ## 在有限四次强度传回同盒硬自旋
 

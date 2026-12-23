@@ -15,7 +15,7 @@ $$
 $$
  U_s(y,z)^2\le2D_s^{(4)}(bw,bw,bw,e_z)\,F_s(y)\,G_{D_s}(y,z).
 $$
-非负磁窗有 $D_s^{(4)}(bw,bw,bw,e_z)\le C d_R\sqrt h$：先以原图上扩大的正磁窗支配，再将同一正四槽同时平移 $O(n)$ 个格距以平摊最后一站。$F_s(y)\le C\sqrt h$ 由未删图行和。下文保留实际的 $F_s(y)$ 及根平方里的 $G_{D_s}(y,z)$，只在上式的最后一个平方根用未删图二点上盖。[原一次查询 (1)–(4)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#finite-rooted-coefficient) · [定站四点的真实平移费用](separator-dose-rate.md#终端系数只付空间平方平均)
+非负磁窗有 $D_s^{(4)}(bw,bw,bw,e_z)\le C d_R\sqrt h$：先以原图上扩大的正磁窗支配，再将同一正四槽同时平移 $O(n)$ 个格距以平摊最后一站。$F_s(y)\le C\sqrt h$ 由未删图行和。下文保留实际的 $F_s(y)$ 及根平方里的 $G_{D_s}(y,z)$，只在上式的最后一个平方根用未删图二点上盖。[原一次查询 (1)–(4)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#finite-rooted-coefficient) · [定站四点的真实平移费用](separator-dose-rate.md#终端系数只付空间平方平均)
 
 对二幂 $r\le C'R$，取相对距离在 $[r,2r)$ 的站；$r=1$ 的项亦计重复站。置
 $$
@@ -29,7 +29,7 @@ $$
  \mathcal M_s(p_y^2)\le C/(1+s),\qquad
  \mathcal M_s(g_r)\le C/(1+s\lambda_r).                             \tag{2}
 $$
-第一种时间衰减来自 $-(E v_s)'=E\|f_s\|_2^2=\mathcal M_s(p_y^2)$。该量随 $s$ 下降，并且整段积分至多原方差。对第二种，把 $Q_{CR}$ 按边长 $r$ 的盒平铺，以其固定扩大盒盖住所有对应近对。在每个扩大盒取确定向量 $c=\mathbf1_{P\cap\text{扩大盒}}$，设 $y_c(s)=E[c^\top K_s c]$。原二点漂移给 $-y_c'=E\|K_s c\|_2^2\ge y_c^2/\|c\|_2^2$，而起始 $y_c(0)\le C\lambda_r\|c\|_2^2$。故 $y_c(s)\le C\lambda_r\|c\|_2^2/(1+s\lambda_r)$。扩大盒有有界重叠，$\sum\|c\|_2^2\le Cn$。同一次实际清除的每个距离壳只在其自己的尺度求和，得到 (2)。[确定方向的真方差耗散、式 (66)–(67)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08)
+第一种时间衰减来自 $-(E v_s)'=E\|f_s\|_2^2=\mathcal M_s(p_y^2)$。该量随 $s$ 下降，并且整段积分至多原方差。对第二种，把 $Q_{CR}$ 按边长 $r$ 的盒平铺，以其固定扩大盒盖住所有对应近对。在每个扩大盒取确定向量 $c=\mathbf1_{P\cap\text{扩大盒}}$，设 $y_c(s)=E[c^\top K_s c]$。原二点漂移给 $-y_c'=E\|K_s c\|_2^2\ge y_c^2/\|c\|_2^2$，而起始 $y_c(0)\le C\lambda_r\|c\|_2^2$。故 $y_c(s)\le C\lambda_r\|c\|_2^2/(1+s\lambda_r)$。扩大盒有有界重叠，$\sum\|c\|_2^2\le Cn$。同一次实际清除的每个距离壳只在其自己的尺度求和，得到 (2)。[确定方向的真方差耗散、式 (66)–(67)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08)
 
 结合两项 (2)，Hölder 给
 $$
@@ -81,7 +81,7 @@ $$
  0\preceq S_H^B-E S_{D_T}^{B-L_T}
  \preceq E[S_H^B[:,L_T]\bigl(S_H^B[L_T,L_T]\bigr)^{-1}S_H^B[L_T,:]].         \tag{7}
 $$
-$L_T$ 每个站只由它自己的原双真空分量的首枚时钟纳入。上盖不含查询数或 $T$ 的乘子。先前有限终端的逐次重选已能写成后跳逆矩阵的非负创新和；(7) 则直接计价实际终端的目标站集。[原即时 ridge 的逐跳完成平方及有限终端式 (51)–(58)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
+$L_T$ 每个站只由它自己的原双真空分量的首枚时钟纳入。上盖不含查询数或 $T$ 的乘子。先前有限终端的逐次重选已能写成后跳逆矩阵的非负创新和；(7) 则直接计价实际终端的目标站集。[原即时 ridge 的逐跳完成平方及有限终端式 (51)–(58)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)
 
 ## 一枚深部双真空簇何时能经另一份原真空通到钟壳
 

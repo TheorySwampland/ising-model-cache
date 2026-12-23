@@ -61,4 +61,4 @@ $$
 
 ## 与父题的接口
 
-[Physics Atlas #13 完整题面](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/problem.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/0edf75a8ef47493f432e6becfcf925877382f442/problem/0013-three-dimensional-ising-limit/problem.md)） 还要求固定纯幂归一化、全尺度场律及全部混合矩极限、非高斯性、完整 OS 性质和共形协变。本单元的主目标提供固定纯幂二点规范；全场律唯一性仍由相应单元推进。阶段结果 $p_*<3/2$ 可接入既有原磁窗反泡与非高斯子列桥梁，采用时保留其证明状态。
+[Physics Atlas #13 完整题面](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/problem.md)（[固定版本](https://github.com/TheorySwampland/research-atlas-cache/blob/0edf75a8ef47493f432e6becfcf925877382f442/problem/0013-three-dimensional-ising-limit/problem.md)） 还要求固定纯幂归一化、全尺度场律及全部混合矩极限、非高斯性、完整 OS 性质和共形协变。本单元的主目标提供固定纯幂二点规范；全场律唯一性仍由相应单元推进。阶段结果 $p_*<3/2$ 可接入既有原磁窗反泡与非高斯子列桥梁，采用时保留其证明状态。

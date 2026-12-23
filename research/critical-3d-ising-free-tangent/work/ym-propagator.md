@@ -25,7 +25,7 @@ $$
              +\int_0^{\beta_c}[e_\beta(k)-e_\beta(0)]\,d\beta
                     \quad(k_i>0).                                  \tag{2}
 $$
-第一式也在每个有限周期格的实际 Fourier 动量成立。对每条键微分 $G_\beta(x)$，其结果为两种跨键磁配对减去 $-\kappa_4$。两项配对的 Fourier 和恰好是 $(6-\lambda(k))\widehat G_\beta(k)^2$。GKS 使键微分非负，Lebowitz 使 $-\kappa_4$ 非负，给出绝对可和性及任意紧亚临界温区上的微分支配。在亚临界 $\widehat G_\beta$ 严格正；例如按二分子格条件化，在条件独立的奇点和偶点上分别用单站条件方差下界，可得协方差二次型一致支配一个正的单位阵倍数。用 $Q_0(k)=1$、$Q_c(0)=0$ 积分得第二式。积分在临界端按原函数的极限理解。固定开正八分体动量的点态传递来自弱谱收敛、逐坐标单调性和临界谱在该处的连续性。[原热微分的收敛支配](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) · [原格正动量密度](../../critical-3d-ising-lorentzian/work/microscopic-shell-prediction.md) · [Aizenman–Duminil-Copin 的转移谱](https://arxiv.org/html/1912.07973v4#S5.SS3)
+第一式也在每个有限周期格的实际 Fourier 动量成立。对每条键微分 $G_\beta(x)$，其结果为两种跨键磁配对减去 $-\kappa_4$。两项配对的 Fourier 和恰好是 $(6-\lambda(k))\widehat G_\beta(k)^2$。GKS 使键微分非负，Lebowitz 使 $-\kappa_4$ 非负，给出绝对可和性及任意紧亚临界温区上的微分支配。在亚临界 $\widehat G_\beta$ 严格正；例如按二分子格条件化，在条件独立的奇点和偶点上分别用单站条件方差下界，可得协方差二次型一致支配一个正的单位阵倍数。用 $Q_0(k)=1$、$Q_c(0)=0$ 积分得第二式。积分在临界端按原函数的极限理解。固定开正八分体动量的点态传递来自弱谱收敛、逐坐标单调性和临界谱在该处的连续性。[原热微分的收敛支配](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) · [原格正动量密度](../../critical-3d-ising-lorentzian/work/microscopic-shell-prediction.md) · [Aizenman–Duminil-Copin 的转移谱](https://arxiv.org/html/1912.07973v4#S5.SS3)
 
 ## 温度带的两个边缘
 
@@ -39,7 +39,7 @@ $$
  \xi_\beta\le C_q\delta^{-1/\alpha_q},\qquad
  \alpha_q=\frac{2q}{5-2q}.                                         \tag{3}
 $$
-下盖由 $0\le\partial_\beta\chi_\beta\le6\chi_\beta^2$ 得到。磁化率上盖由真实同温平方泡的热不等式给出。为说明指数长度上盖的范围，令 $a_q=(2-q)/(3-q)$。对 $\sum_{n\ge0}(n+2)G_\beta(ne_1)$ 在 $\chi_\beta^{1/(3-q)}$ 切分，内圈用临界上盖，外圈用 $\sum(n+1)^2G_\beta(ne_1)\lesssim\chi_\beta$，得到 $C_q\chi_\beta^{a_q}$。锐长度以内的 Duminil-Copin–Panis 点态下盖与 $\chi_\beta\ge c r^3G_\beta(re_1)$ 给 $\chi_\beta^2+r\chi_\beta^{1+a_q}\gtrsim r^3$。故锐长度至多 $C_q\chi_\beta^{(1+a_q)/2}$，其外的指数上盖传到 $\xi_\beta$。这些幂不等式对全部 $1<q<3/2$ 成立；旧稿取 $q>5/4$ 用以取得超线性占据质量，此处只取其长度估计。[Duminil-Copin–Panis 的点态及锐长度估计](https://arxiv.org/html/2404.05700v2#S1) · [同温磁化率估计 (2)、(6)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) · [锐长度推导 (10)–(17)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md)
+下盖由 $0\le\partial_\beta\chi_\beta\le6\chi_\beta^2$ 得到。磁化率上盖由真实同温平方泡的热不等式给出。为说明指数长度上盖的范围，令 $a_q=(2-q)/(3-q)$。对 $\sum_{n\ge0}(n+2)G_\beta(ne_1)$ 在 $\chi_\beta^{1/(3-q)}$ 切分，内圈用临界上盖，外圈用 $\sum(n+1)^2G_\beta(ne_1)\lesssim\chi_\beta$，得到 $C_q\chi_\beta^{a_q}$。锐长度以内的 Duminil-Copin–Panis 点态下盖与 $\chi_\beta\ge c r^3G_\beta(re_1)$ 给 $\chi_\beta^2+r\chi_\beta^{1+a_q}\gtrsim r^3$。故锐长度至多 $C_q\chi_\beta^{(1+a_q)/2}$，其外的指数上盖传到 $\xi_\beta$。这些幂不等式对全部 $1<q<3/2$ 成立；旧稿取 $q>5/4$ 用以取得超线性占据质量，此处只取其长度估计。[Duminil-Copin–Panis 的点态及锐长度估计](https://arxiv.org/html/2404.05700v2#S1) · [同温磁化率估计 (2)、(6)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) · [锐长度推导 (10)–(17)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md)
 
 **较热边缘。** 写 $P_\beta(x)=G_\beta(x)/\chi_\beta$，$L_\beta=(1+\xi_\beta)\log(2+\xi_\beta)$。对每个固定 $j\ge1$，$\mathbb E_{P_\beta}|X|^{2j}\le C_jL_\beta^{2j}$。取半径 $C_jL_\beta$，用 GKS 轴向超乘性和 MMS 给出的 $G_\beta(x)\le\exp(-|x|_\infty/\xi_\beta)$ 支付外尾即可。当 $L_\beta/R=o(1)$，对称性和二阶矩给
 $$
@@ -153,7 +153,7 @@ $$
  &\le C'\big[D+M^{4/3}(\chi_R/R^{3/2})^{8/3}\big]\le C''D .
  \end{aligned}
 $$
-两式相除证明 (13)。同温磁化率微分下盖也给 $\Pr(S)=w'/(6w^2)\gtrsim 1/B_\beta$ 于充分大的 $w$；因为 $B_\beta/w\to0$，可直接用旧稿的 $\beta B_\beta w'\ge w(w-B_\beta)$，在有界 $w$ 则由连续性与 $w'>0$。在 $w\le A\chi_R$ 时，$B_\beta\le B_R+C G_c(Re_1)\chi_R\le C'B_R$，用 $G_c(Re_1)\lesssim\chi_R/R^3$ 和 Cauchy–Schwarz 即可。于是 $\operatorname{Cov}(\cos(Z_1/R),\mathbf1_C)=\Pr(S)(-b_w(k))\ge c/(D B_R)$。[实际磁化率的精确换时 (1)–(3)](massive-kinetic-clock.md) · [同温热微分下盖 (6)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md)
+两式相除证明 (13)。同温磁化率微分下盖也给 $\Pr(S)=w'/(6w^2)\gtrsim 1/B_\beta$ 于充分大的 $w$；因为 $B_\beta/w\to0$，可直接用旧稿的 $\beta B_\beta w'\ge w(w-B_\beta)$，在有界 $w$ 则由连续性与 $w'>0$。在 $w\le A\chi_R$ 时，$B_\beta\le B_R+C G_c(Re_1)\chi_R\le C'B_R$，用 $G_c(Re_1)\lesssim\chi_R/R^3$ 和 Cauchy–Schwarz 即可。于是 $\operatorname{Cov}(\cos(Z_1/R),\mathbf1_C)=\Pr(S)(-b_w(k))\ge c/(D B_R)$。[实际磁化率的精确换时 (1)–(3)](massive-kinetic-clock.md) · [同温热微分下盖 (6)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md)
 
 保留裸格步费用，证明实际给出对每个充分大 $R$ 的无条件估计
 $$

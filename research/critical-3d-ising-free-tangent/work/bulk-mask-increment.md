@@ -21,7 +21,7 @@ $$
  2T\,\mathbb E\sum_{s\le T}\|\Delta f_s\|_2^2+
  2T^3\,\mathbb E\sum_{s\le T}\|\Delta K_s h\|_2^2 .               \tag{2}
 $$
-此处只反演初始格点矩阵。已有首标换端在分离远根的双线性期望上使用相同的确定终端系数；(1) 对实际自旋的均方预测保留正平方积分。[有限图预测夹逼 (24)–(27) 和时变岭 (58)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md) · [分离远根上的终端测试](../../critical-3d-ising-lorentzian/work/annular-screening-binder.md)
+此处只反演初始格点矩阵。已有首标换端在分离远根的双线性期望上使用相同的确定终端系数；(1) 对实际自旋的均方预测保留正平方积分。[有限图预测夹逼 (24)–(27) 和时变岭 (58)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md) · [分离远根上的终端测试](../../critical-3d-ising-lorentzian/work/annular-screening-binder.md)
 
 ## 可增长的报告强度
 
@@ -42,7 +42,7 @@ $$
  U(y,z)^2\le2\mathcal D(w',w',w',e_z) F(y)G(y,z),
  \qquad U(y,z)\le 2 F(y)F(z).
 $$
-$\sup F\le C\sqrt{h_R}$，$\sum_{z\in D_R}\mathcal D(w',w',w',e_z)\le C d_R/b_R$；后者用正源逐项支配。由于 $3p/2<3$，$\sup_z\sum_{y\in D_R}G(y,z)^{3/2}\le C n h_R^{3/2}$。将第一式代回根平方预算，对 $z$ 的平方根再作一次 Cauchy–Schwarz，即给 $C T\sqrt{d_R}$；这里 $an h_R\asymp1$、$b_R n\sqrt{h_R}\asymp1$。另一种上盖在 $|y-z|\le\eta R$ 用 $U\le C h_R$，花 $C\eta^{3-p}$，其余用 $G\le C h_R\eta^{-p}$ 和两枚壳源的混合四点，花 $C d_R\eta^{-p}$。取 $\eta=d_R^{1/3}$，给 $CT d_R^{1-p/3}$。该截断在格距以上，因为正源的重复根不等式给 $d_R\gtrsim h_R\gtrsim R^{-p}$；也可保留格距截断的显式余项。[根平方与四点 Hessian (3)–(4)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#positive-form-estimate)
+$\sup F\le C\sqrt{h_R}$，$\sum_{z\in D_R}\mathcal D(w',w',w',e_z)\le C d_R/b_R$；后者用正源逐项支配。由于 $3p/2<3$，$\sup_z\sum_{y\in D_R}G(y,z)^{3/2}\le C n h_R^{3/2}$。将第一式代回根平方预算，对 $z$ 的平方根再作一次 Cauchy–Schwarz，即给 $C T\sqrt{d_R}$；这里 $an h_R\asymp1$、$b_R n\sqrt{h_R}\asymp1$。另一种上盖在 $|y-z|\le\eta R$ 用 $U\le C h_R$，花 $C\eta^{3-p}$，其余用 $G\le C h_R\eta^{-p}$ 和两枚壳源的混合四点，花 $C d_R\eta^{-p}$。取 $\eta=d_R^{1/3}$，给 $CT d_R^{1-p/3}$。该截断在格距以上，因为正源的重复根不等式给 $d_R\gtrsim h_R\gtrsim R^{-p}$；也可保留格距截断的显式余项。[根平方与四点 Hessian (3)–(4)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#positive-form-estimate)
 
 设 $g_R(z)=Ca h_R(R/(1+|z|_\infty))^p\boldsymbol1_{|z|_\infty\le C_DR}$ 为壳内非负矩阵核上盖。$\|g_R\|_{3/2}\le C n^{-1/3}$，故三重 Young 不等式给 $\|K_0^{3/2}\|_{2\to\infty}^2=\max_i(K_0^3)_{ii}\le C/n$。原源与壳的协方差块半正定给 $\|K_0^{1/2}T h\|_2\le\sqrt{v_0}$ 和 $\|h\|_2\le C\min(1,T^{-1/2})$。精确展开 $h=f_0-TK_0 f_0+T^2K_0^2 h$，配合 $\|f_0\|_\infty\le C/\sqrt n$、$K_0$ 的行和界与三重估计，得 $\|h\|_\infty\le C(1+T)/\sqrt n$。若 $p<3/2$，原行平方可积直接给 $\|K_0\|_{2\to\infty}\le C/\sqrt n$；代 $h=f_0-TK_0h$ 得 $\|h\|_\infty\le C(1+\sqrt T)/\sqrt n$。逐次清除使矩阵减量逐项非负，且 $\sqrt{a/n}=b_R$，于是 $\|\Delta K_s h\|_2\le \sqrt n\|h\|_\infty\|\Delta f_s^D\|_2$。与 (2) 和上述两项根平方预算合起来，分别恰给 (3)、(4)。
 

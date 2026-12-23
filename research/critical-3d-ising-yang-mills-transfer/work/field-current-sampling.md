@@ -98,7 +98,7 @@ $$
    \le a_S^2+E[(\Theta-1)\mathbf1_{\rm disj}]+(1-2p/3)t_0
    =a_S^2+\Pr(P\cap Q\ne\varnothing)-2p/3\le a_S^2+p/3 .
 $$
-在每份余图中，未归一负四阶量 $D_{H-C(S)}\le D$，由有限四态钟的四阶耦合单调性。将余图四矩写成 $3V^2r_S^2-D_{H-C(S)}$ 即得 (3)。[两根配分恒等式 (1b)](marginal-cell-fusion.md#两枚原本色根的直接相交与近接代价) · [负四点的有限图增域证明](../../../../ising-model/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#the-fourth-only-coupling-sign-and-its-source-boundary)
+在每份余图中，未归一负四阶量 $D_{H-C(S)}\le D$，由有限四态钟的四阶耦合单调性。将余图四矩写成 $3V^2r_S^2-D_{H-C(S)}$ 即得 (3)。[两根配分恒等式 (1b)](marginal-cell-fusion.md#两枚原本色根的直接相交与近接代价) · [负四点的有限图增域证明](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#the-fourth-only-coupling-sign-and-its-source-boundary)
 
 可对任意预置嵌套障碍 $S_1\subset\cdots\subset S_n$ 用同一份零源电流扫描。$a_{S_j}$、$r_{S_j}$ 都非增，将均值按宽 $\epsilon$ 的区间分组，每组只保留首尾两个指标。若这两处误差都至多 $\epsilon$，组内误差都至多 $2\epsilon$。Chebyshev 及 (3) 给
 $$

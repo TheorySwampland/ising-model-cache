@@ -29,7 +29,7 @@ $$
  \eta=\frac{f^{\mathsf T}(C\circ C)^{-1}f}{v^2},\qquad
  f_x=(Ca)_x^2 .                                                     \tag{3}
 $$
-确实对角矩阵的 Gram 是 $2(C\circ C)$，而 $H_X(B,\operatorname{diag}w)=2\sum_xf_xw_x/v$。$C\circ C$ 为正定，因此 (3) 包括任意号的最优对角补偿。只投到一枚指定对角矩阵也有同样的二项分解。旧仓已提出对非负电荷的逆泡下界问题；(3) 识别了在精确四次流中要支付的有号余项。[正电荷逆泡问题](../../../../ising-model/research/critical-3d-ising-conformal-limit-defect/work/allocation-row-budget.md)
+确实对角矩阵的 Gram 是 $2(C\circ C)$，而 $H_X(B,\operatorname{diag}w)=2\sum_xf_xw_x/v$。$C\circ C$ 为正定，因此 (3) 包括任意号的最优对角补偿。只投到一枚指定对角矩阵也有同样的二项分解。旧仓已提出对非负电荷的逆泡下界问题；(3) 识别了在精确四次流中要支付的有号余项。[正电荷逆泡问题](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/allocation-row-budget.md)
 
 ## 在严格增长记录上定量定位抵消
 

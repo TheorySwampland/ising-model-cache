@@ -106,7 +106,7 @@ $$
 
 若两端在允许图上不能接通，左边精确为零。接通一个簇至少需 $g$ 枚报告，故 (4a) 的鞅证明对 $B_{ab}^2$ 同样适用，其上界为 $C(1+\lfloor k/g\rfloor)d$。这里允许不同簇及不同复制边的查询顺序彼此依赖。
 
-对只依赖已知几何及独立随机数的预定查询表，给定几何后，每个簇上的复制符号独立公平。由 Abbe–Boix 定理 3.6，若第 $j$ 枚二元对称报告的可靠度是 $r_j$，两端解释量由每次查询独立以 $r_j^2$ 开通的连接概率 $p_C$ 上盖，重复报告视作平行边。乘回本题的簇磁质量平方并对几何平均，(6a) 左边至多为 $E\sum_Cm_C^2p_C$。若每个几何中的总平方可靠度至多 $B$，由此得到下式。[Abbe–Boix，定理 3.6](https://arxiv.org/pdf/1806.03227#page=6) · [旧稿的对称信道与揭示比较](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#symmetric-observation-is-dominated-by-perfect-reveal)
+对只依赖已知几何及独立随机数的预定查询表，给定几何后，每个簇上的复制符号独立公平。由 Abbe–Boix 定理 3.6，若第 $j$ 枚二元对称报告的可靠度是 $r_j$，两端解释量由每次查询独立以 $r_j^2$ 开通的连接概率 $p_C$ 上盖，重复报告视作平行边。乘回本题的簇磁质量平方并对几何平均，(6a) 左边至多为 $E\sum_Cm_C^2p_C$。若每个几何中的总平方可靠度至多 $B$，由此得到下式。[Abbe–Boix，定理 3.6](https://arxiv.org/pdf/1806.03227#page=6) · [旧稿的对称信道与揭示比较](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#symmetric-observation-is-dominated-by-perfect-reveal)
 
 $$
  \operatorname{Var} E[B_{ab}\mid\text{几何与全部带噪报告}]

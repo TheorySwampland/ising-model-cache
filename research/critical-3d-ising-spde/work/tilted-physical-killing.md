@@ -10,7 +10,7 @@
  L_C(H)=F_D(aH)-F_{D_C}((aH)|_{D_C}),\qquad
              E_{Q_{ij}}r_H(C)=W_{ij}(H)/P_{ij}.                        \tag{1}
 \]
-该公式对正场的分量配分分解、对有符号场的有限解析延拓均已有。这里用 \(H\) 的整张原值。DSS 保证右端介于零与一。[实场完整分量公式 WR5](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md) · [Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243)
+该公式对正场的分量配分分解、对有符号场的有限解析延拓均已有。这里用 \(H\) 的整张原值。DSS 保证右端介于零与一。[实场完整分量公式 WR5](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md) · [Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243)
 
 从 \(Q_{ij}\) 抽一份真实分量及独立均匀数。原标签 \(C\) 直接接受的质量取 \(Q_{ij}(C)\min\{1,r_H(C)\}\)。余下的可用质量及需要补足的质量分别是
 \[

@@ -41,7 +41,7 @@ $$
                        p_{{\rm o},\psi}\ge d_\psi/3+c/R.            \tag{3}
 $$
 
-取一枚立方对称的小光滑体源 $f$。在增长记录上，两端相距 $\lambda R$ 以上有趋近一的预定下界，取 $\lambda$ 充分小即可；这是 $u_{\lambda R}/u_R\le C_b\lambda^b$ 的端点计数。完整奇分量落在固定大 $Q_{MR}$ 的概率也可取足够高，紧源由同尺度 Gaussian 源的有界密度比较传递。对两份独立记录作立方对称变换，存在一个固定坐标平面，使两源位移的投影行列式绝对值至少 $cR^2$ 有正常数概率。确实，对一个向量作均匀带号坐标置换，两个向量的叉积平方均值是其长度平方乘积的 $2/3$。由投影余类引理，差集 $S_1-S_2$ 至少投影到 $cR^2$ 个不同的二维格点。[增长记录及端点距离](successive-magnetic-component.md#三维的局部必经单位同时出现在许多分量中) · [全尺度完整原生分量的包含 NMT4](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) · [投影余类引理](../../critical-3d-ising-lorentzian/work/translated-path.md)
+取一枚立方对称的小光滑体源 $f$。在增长记录上，两端相距 $\lambda R$ 以上有趋近一的预定下界，取 $\lambda$ 充分小即可；这是 $u_{\lambda R}/u_R\le C_b\lambda^b$ 的端点计数。完整奇分量落在固定大 $Q_{MR}$ 的概率也可取足够高，紧源由同尺度 Gaussian 源的有界密度比较传递。对两份独立记录作立方对称变换，存在一个固定坐标平面，使两源位移的投影行列式绝对值至少 $cR^2$ 有正常数概率。确实，对一个向量作均匀带号坐标置换，两个向量的叉积平方均值是其长度平方乘积的 $2/3$。由投影余类引理，差集 $S_1-S_2$ 至少投影到 $cR^2$ 个不同的二维格点。[增长记录及端点距离](successive-magnetic-component.md#三维的局部必经单位同时出现在许多分量中) · [全尺度完整原生分量的包含 NMT4](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) · [投影余类引理](../../critical-3d-ising-lorentzian/work/translated-path.md)
 
 在每个这样的竖列取**全部差集**的最高点，再向上移一格。这枚平移使两份完整奇分量不相交，但有一枚最近邻横跨键。各列所得相对平移不同，且都落在半宽 $2MR+2$ 的盒里，(1) 给每枚平移至少一个正常数的费用。按全格平移不变性，固定平移后的蓝源是同一形状的平移。在上述盒内平均，并用固定大紧光滑 $\psi$ 逐点上盖所有红、蓝端点权，$V(f_R)/V(\psi_R)$ 有正常数下界。这给 (3)；它强迫的是已分开的独立奇分量所付的真空费用。有限自由图的 (1)–(2) 可先对有限记录求和，再作自由耗尽；完整奇分量在原临界自由态中有限，所用非负局部费用也可由下极限传递。
 

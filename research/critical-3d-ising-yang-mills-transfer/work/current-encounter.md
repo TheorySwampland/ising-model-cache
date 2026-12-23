@@ -269,7 +269,7 @@ $$
  \ \ge\ \frac{\tau_e^4}{\bar g_e}.
 $$
 
-前缀的红入腿贡献 $F_u$，红续腿和蓝两腿贡献 $F_v^3$，分别保住同一份记录上的余图势和真实分离率，得到 (11)。[固定端逐记录的两条揭示式 (11)–(12)](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
+前缀的红入腿贡献 $F_u$，红续腿和蓝两腿贡献 $F_v^3$，分别保住同一份记录上的余图势和真实分离率，得到 (11)。[固定端逐记录的两条揭示式 (11)–(12)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
 
 这个下盖也能在原来没有磁源的单份自由 FK 上取数。对实际开割键 $e$，记 $A_e,B_e$ 为删去该键后原簇的两岸，$m(C)=\sum_{x\in C}f_x$、$X=\sum_Cm(C)^2$。Edwards–Sokal 独立着色给
 

@@ -186,7 +186,7 @@ $$
 $$
 对 $1+|a-b|^2/l^2$ 测试，在每个大 $v$，被去掉的 $\sum F_{\rm s}/p$ 及 $\sum(1-t^2)T/(4v^2p)$ 费用皆为 $O(v^{-c\epsilon})$，其中 $c=c(s)>0$。故它们对数时钟下的总误差有限。在全高斯反设的一般端，可让 $(h,j,k)$ 任意逼近 $(10/27,4/9,13/18)$。在 $p_*=3/2$ 端，可对每个固定 $\epsilon>0$ 将全部三距都限在 $[v^{2/3-\epsilon},v^{2/3+\epsilon}]$。此时 $l=v^{2/3+o(1)}$，(12) 中归一于 $\log V$ 的积分含系数 $3$ 趋于 $1/3$。
 
-证明使用原格亚临界泡 $B=\sum g^2$。取 $L=v^{1/(3-s)}$，其内用临界 $s$ 次幂上包络，其外用 $C_s L^{-s}\sum g$，得 $B\le C_s v^\gamma$。热微分不等式给 $p^{-1}\le C(1+B)\le C_s v^\gamma$。MMS、易感率估计及 Duminil-Copin–Panis 的 sharp length 内点态下界给轴向指数长度 $\xi\le C_s v^k$，且 $g(a)\le\exp(-|a|_\infty/\xi)$。由 (1)、(10) 中向量的一致有界性，两种待估质量除以 $p$ 后皆由 $C\rho(a)\rho(b)/p$ 上盖。[热微分与 sharp length 的长度推导 (10)–(17)](../../../../ising-model/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md)
+证明使用原格亚临界泡 $B=\sum g^2$。取 $L=v^{1/(3-s)}$，其内用临界 $s$ 次幂上包络，其外用 $C_s L^{-s}\sum g$，得 $B\le C_s v^\gamma$。热微分不等式给 $p^{-1}\le C(1+B)\le C_s v^\gamma$。MMS、易感率估计及 Duminil-Copin–Panis 的 sharp length 内点态下界给轴向指数长度 $\xi\le C_s v^k$，且 $g(a)\le\exp(-|a|_\infty/\xi)$。由 (1)、(10) 中向量的一致有界性，两种待估质量除以 $p$ 后皆由 $C\rho(a)\rho(b)/p$ 上盖。[热微分与 sharp length 的长度推导 (10)–(17)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md)
 
 若 $|f_a|\le R$，其中 $R\le l$，对另一端先积分，带权费用至多 $C R^{3-s}v^{\gamma-1}$。若 $|a-b|\le R\le l$，用每一固定移位的两个 $\rho$ 乘积和至多 $B/v^2$，带权费用至多 $C R^3v^{2\gamma-2}$。取 (14) 的两个下截止即得幂衰减，且 $R\le l$ 由 $v\le C_s(1+l)^{3-s}$ 保证。若任一格距大于 $v^{k+\epsilon}$，至少一枚外端距根大于其固定倍数。指数上尾压过 $1/p$ 和全部固定阶矩的多项式前因子。由同一指数上尾，在 $\rho$ 的二次矩中亦可截于 $v^{k+\epsilon}$。当 $s\uparrow3/2$，结合 $l$ 的下界即得最后的长度与动能结论。(14) 仍容许各距离有次幂比率，因此该端点的结论没有给出固定倍率磁盘上的定量径向偏置。
 

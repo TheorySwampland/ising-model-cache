@@ -9,7 +9,7 @@ $$
  L_F=E[T^2 R_F(T)]\asymp\delta_F/d,\qquad
  L_Y=1,\qquad E_\star[Y(F-c_FY)]=c_F(1-L_F).                         \tag{1}
 $$
-第一项直接积分 $xT^4/(1+xT^2)$，因为 $E T^4\le C/d$，而 $|T|\in[d^{-1/4},2d^{-1/4}]$ 有一致正概率。后两式用 $T\mid\sigma=Y+N(0,1)$。所以[近胞三次的任意远端下盖 (2)](anchored-vertex-scale.md#远端只按在小胞内产生的磁势定价)在其正则尺度给每个真实远磁端 $L_F\ge c$，但标量自身已经给一。随一个正窗 $M_s$ 连续扩张，还可支付有号总和：$V_s=E M_s^2,\ Y_s=M_s/\sqrt{V_s},\ F_s=\partial_sM_s\ge0$ 时，直接微分得 $d\log E e^{Y_s^2/2}=(1-L_{F_s})\,d\log V_s/2$，其中 $L_{F_s}$ 总用当时的 $Y_s$。由 $E e^{Y^2/2}\asymp d^{-1/4}$，从起始窗到末窗的这份累计响应若沿无界尺度有统一上盖，就有原非高斯子列。[临界倾斜的真实标量包络](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#critical-tilt-theorem) · [真实有场磁提议的删域核](../../critical-3d-ising-spde/work/tilted-physical-killing.md)
+第一项直接积分 $xT^4/(1+xT^2)$，因为 $E T^4\le C/d$，而 $|T|\in[d^{-1/4},2d^{-1/4}]$ 有一致正概率。后两式用 $T\mid\sigma=Y+N(0,1)$。所以[近胞三次的任意远端下盖 (2)](anchored-vertex-scale.md#远端只按在小胞内产生的磁势定价)在其正则尺度给每个真实远磁端 $L_F\ge c$，但标量自身已经给一。随一个正窗 $M_s$ 连续扩张，还可支付有号总和：$V_s=E M_s^2,\ Y_s=M_s/\sqrt{V_s},\ F_s=\partial_sM_s\ge0$ 时，直接微分得 $d\log E e^{Y_s^2/2}=(1-L_{F_s})\,d\log V_s/2$，其中 $L_{F_s}$ 总用当时的 $Y_s$。由 $E e^{Y^2/2}\asymp d^{-1/4}$，从起始窗到末窗的这份累计响应若沿无界尺度有统一上盖，就有原非高斯子列。[临界倾斜的真实标量包络](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#critical-tilt-theorem) · [真实有场磁提议的删域核](../../critical-3d-ising-spde/work/tilted-physical-killing.md)
 
 确切的临界倾斜能让一枚固定源外磁窗出现正常数的正交响应。为保证真实跨窗二点，在这里取 $G(re_1)\asymp r^{-3/2}(\log r)^a$、$a>0$，并检验全高斯反设。$A,B,F$ 是相同形状的单位方差正磁胞；$A$ 与 $B$ 相隔 $Lr$，$F$ 在 $B$ 外侧，相距一个固定倍数 $r$，故 $G(B,F)\ge\pi_0>0$。取 $Y=(A+bB)/\|A+bB\|_2$，先固定小 $b>0$，再固定大 $L$。沿一条无界二幂列，
 $$

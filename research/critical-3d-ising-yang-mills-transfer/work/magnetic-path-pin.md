@@ -5,7 +5,7 @@ $$
        \frac{G(z)}{h_R}\le C\left(\frac{R}{1+|z|}\right)^a,\qquad
        1<a<2,\qquad h_R=R^{-3/2+o(1)} .                              \tag{1}
 $$
-这包括双侧慢变平方边际，也包括已选正质量 Yukawa 泡半径。在后一情形可用任意固定 $3/2<a<5/3$。两外端窗 $A,B$ 选在互隔宏距处，$A$ 在 $W$ 内有宏观余地，$B$ 不在 $W$ 中。远窗 $F_i$ 与 $W$ 互隔固定正的宏距。取带源报告后，另取独立磁场来施针。每个有限样本中的自旋和键都在原格上。[短距磁腿的范围 (2)](bubble-sampled-shell.md) · [旧 DAG 的高阶格点离对角定理 (1)–(2)](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+这包括双侧慢变平方边际，也包括已选正质量 Yukawa 泡半径。在后一情形可用任意固定 $3/2<a<5/3$。两外端窗 $A,B$ 选在互隔宏距处，$A$ 在 $W$ 内有宏观余地，$B$ 不在 $W$ 中。远窗 $F_i$ 与 $W$ 互隔固定正的宏距。取带源报告后，另取独立磁场来施针。每个有限样本中的自旋和键都在原格上。[短距磁腿的范围 (2)](bubble-sampled-shell.md) · [旧 DAG 的高阶格点离对角定理 (1)–(2)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 ## 路径的投影足以支付三个针端的短距奇性
 

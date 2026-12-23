@@ -98,7 +98,7 @@ $$
 $$
              t\,\frac{R}{\sqrt{1+b_*^2 R^{2-p}}}.                     \tag{10}
 $$
-$t>0$ 为足够小的固定数。在 $p_*=3/2$ 的分支，旧普通单臂界给 $b_*\le R^{-3/4+o(1)}$，允许固定倍 $R$ 枚面针。更一般地，若 $p_*>(23-\sqrt{305})/4$，可取 $p<p_*$ 充分近。此时旧界的 $b_*\lesssim R^{-(7p-9)/(5-2p)}$ 已使 $b_*^2R^{2-p}$ 有界，同样可用 $tR$ 枚面针。[原单臂上盖及其指数范围](../../../../ising-model/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md)
+$t>0$ 为足够小的固定数。在 $p_*=3/2$ 的分支，旧普通单臂界给 $b_*\le R^{-3/4+o(1)}$，允许固定倍 $R$ 枚面针。更一般地，若 $p_*>(23-\sqrt{305})/4$，可取 $p<p_*$ 充分近。此时旧界的 $b_*\lesssim R^{-(7p-9)/(5-2p)}$ 已使 $b_*^2R^{2-p}$ 有界，同样可用 $tR$ 枚面针。[原单臂上盖及其指数范围](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md)
 
 若在两板之间选一枚与板皆隔 $c_0R$ 的三维窗，改沿体积均匀采针，则 (9) 可承受的总强度为
 $$

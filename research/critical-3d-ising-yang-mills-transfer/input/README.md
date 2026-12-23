@@ -6,12 +6,12 @@
 
 | 想找什么 | 从哪里进入 |
 | --- | --- |
-| 旧仓的历次尝试与相互依赖 | [旧仓全部研究单元](../../../../ising-model/research/) · [Finding DAG](../../../../ising-model/navigation/index/INDEX.md) · [全项目会话记录](../../../../../research-task/task/ising-model/session.md) |
+| 旧仓的历次尝试与相互依赖 | [旧仓全部研究单元](https://github.com/TheorySwampland/ising-model/tree/main/research) · [Finding DAG](https://github.com/TheorySwampland/ising-model/blob/main/navigation/index/INDEX.md) · [全项目会话记录](../../../../../research-task/task/ising-model/session.md) |
 | 缓存仓历次尝试，包括未收入旧 DAG 的原稿 | [缓存仓全部单元](../../) · [第二阶段十个单元的方向索引](../../../sidecar/history/20261028-direction.md) |
 | 启动和单步中已经做过的构造 | [第二单元的 Bałaban 异常区及真实带源律](../../critical-3d-ising-conformal-limit-phase-2-session-2/output/status.md) · [第五单元的精确分块与作用](../../critical-3d-ising-conformal-limit-phase-2-session-5/output/status.md) · [上一单元的 YM 迁移汇总](../../critical-3d-ising-free-tangent/output/ym-transfer.md) |
 | 原磁场的两点条件、动力学读数和子列证据 | [洛伦兹](../../critical-3d-ising-lorentzian/output/status.md) · [SPDE](../../critical-3d-ising-spde/output/status.md) · [非高斯切向](../../critical-3d-ising-non-gaussian-tangent/output/status.md) · [OPE 尺度](../../critical-3d-ising-ope-scale/output/status.md) · [磁化与几何连接](../../critical-3d-ising-magnetization-link/output/status.md) |
 | 有限盒数据、实验与检索线索 | [随机电流的有限盒数据](../../critical-3d-ising-current-numerics/output/result.md) · [SPDE 探针输出](../../critical-3d-ising-spde/output/) · 旧 DAG 的导航实验与原稿指针（旧仓 `exp` 分支的 `experiment/LOG.md`，该分支未公开） |
-| Atlas 独立尝试及非零子列的已知部分 | [第 13 题全部尝试](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/) · [分离四点与尺度子列的 B、D 尝试](../../../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md) · [第 89 题的结论与范围](../../../../../research-task/problem/ising-q-v-89/status.toml) · [相应 Lean 尝试](../../../../../Lean/three-dimensional-ising--lean/research/nonzero-qft/ENTRY.md) |
+| Atlas 独立尝试及非零子列的已知部分 | [第 13 题全部尝试](https://github.com/TheorySwampland/research-atlas-cache/tree/main/problem/0013-three-dimensional-ising-limit/attempt) · [分离四点与尺度子列的 B、D 尝试](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md) · [第 89 题的结论与范围](../../../../../research-task/problem/ising-q-v-89/status.toml) · [相应 Lean 尝试](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/nonzero-qft/ENTRY.md) |
 
 旧仓的完整共形极限题面和第 89 题的非零场结论给出了不同范围的材料。本单元终点由[场命题](../proof-graph.md)规定。两点充分条件、在变形测度下得到的四点和有限体积信号，各自带着原有前提进入图。
 

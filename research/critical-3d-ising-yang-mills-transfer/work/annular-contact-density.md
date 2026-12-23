@@ -126,7 +126,7 @@ $$
  \Pr^{0,0}\{C_x^0\cap(x+\partial Q_l)\ne\varnothing\}
          \le 6[2q(2l)-q(2l)^2]\le12q(2l).                            \tag{8}
 $$
-有限反射比较允许两枚标签都放在 $x$，此时源边界为空，$G(x,x)=1$，标记分量即含 $x$ 的完整双真空分量。对距 $x$ 为 $l$ 的一个坐标镜面，其不触概率至少 $(1-G(x,\theta x))^2$。在偶环面应用时同一反射还有正对的第二个固定面；对两个固定面的命中上盖也涵盖第一个面。对六面求和即可。先固定 $R,l$ 并耗尽环面；到达 $x+\partial Q_l$ 在首次到达时已由有限盒内的边见证，各像点两点取原自由态的值。[有限反射比较 (10)–(14)，含重复标签与偶环面](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [一枚镜面的不触平方界 (3)](../../critical-3d-ising-lorentzian/work/folded-brownian-barrier.md#真不触面的完整记录)
+有限反射比较允许两枚标签都放在 $x$，此时源边界为空，$G(x,x)=1$，标记分量即含 $x$ 的完整双真空分量。对距 $x$ 为 $l$ 的一个坐标镜面，其不触概率至少 $(1-G(x,\theta x))^2$。在偶环面应用时同一反射还有正对的第二个固定面；对两个固定面的命中上盖也涵盖第一个面。对六面求和即可。先固定 $R,l$ 并耗尽环面；到达 $x+\partial Q_l$ 在首次到达时已由有限盒内的边见证，各像点两点取原自由态的值。[有限反射比较 (10)–(14)，含重复标签与偶环面](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md) · [一枚镜面的不触平方界 (3)](../../critical-3d-ising-lorentzian/work/folded-brownian-barrier.md#真不触面的完整记录)
 
 由 (6a)，对每份冻结的 $S$，距 $S$ 超过 $l$ 的每个 $x$ 有 $m_x(S)\le12q(2l)$。这里 (8) 用在**独立的全图双真空**，因此可以先固定本色根；没有在随机删域内反射。对固定的窗尺度，磁端均在有限支撑；以同一反射式对每对固定源加其真空估计越出远盒的概率，至多为固定有限个趋于零的像点二点除以该源的原二点。双真空由 (8) 同样紧。故 (6a) 和下述带标及独立测试的估计也可先在偶环面证明，将根记录截在大固定盒内后耗尽，再撤去截断。
 

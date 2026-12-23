@@ -117,7 +117,7 @@ $$
 $$
 取 $0/0=0$。它允许两个根的距离随 $R$ 发散。分子使用两根以外的实际平方泡。
 
-为证，先分别补一份独立物理真空。共同访问某个 $z$ 后，换出的四臂是 $za,zf,zb,zf$。由真实站 $a$ 向 $z$ 沿本色奇边进行首触查询，预定伙伴只取两枚同律的 $zf$，靶为未配的另一枚 $zf$ 路与 $zb$ 路之并。在两个选择中至少一个可翻，仍按固定伙伴逐项注入。这两种输出的源配对都是 $af,bf$，可能不同的 $a,b$ 归一完全保留。故在 $z$ 共访的 Palm 中，原 $af$ 单色根碰另一完整分量的概率至少是 $1/2$；在原律中此单侧命中率至多是 $2\rho(a,b)$，固定各外端的比较再按真实磁势权积分即可。[固定四端的单侧比较 (9)–(10)](../../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
+为证，先分别补一份独立物理真空。共同访问某个 $z$ 后，换出的四臂是 $za,zf,zb,zf$。由真实站 $a$ 向 $z$ 沿本色奇边进行首触查询，预定伙伴只取两枚同律的 $zf$，靶为未配的另一枚 $zf$ 路与 $zb$ 路之并。在两个选择中至少一个可翻，仍按固定伙伴逐项注入。这两种输出的源配对都是 $af,bf$，可能不同的 $a,b$ 归一完全保留。故在 $z$ 共访的 Palm 中，原 $af$ 单色根碰另一完整分量的概率至少是 $1/2$；在原律中此单侧命中率至多是 $2\rho(a,b)$，固定各外端的比较再按真实磁势权积分即可。[固定四端的单侧比较 (9)–(10)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
 
 只在以 $a$ 为心、内半径 $2s$、外半径 $c_\delta' R$ 的壳 $\mathcal A$ 数共同站。置 $r_a(z)=G(a,z)F_z/F_a$，另一项 $r_b$ 同理。共同站数 $X$ 满足
 $$
