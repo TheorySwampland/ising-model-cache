@@ -18,7 +18,7 @@
 \[
  (\log u)'=2e-3/2,\qquad e'=2[K-e(1-e)],\qquad (\log A)'=v .
 \]
-固定 $0<k<3/16$，称 $K\ge k$ 的实宽为好宽。每个充分晚的 $[Y/2,Y]$ 中都有好宽。好宽的整数取整至多把阈值降为 $k/2$，因为 $K$ 对 $y$ 一致 Lipschitz。任意 $K\ge k/2$ 的无界整数列上 $\delta_R$ 均有相同正下界。具体地，原五频差额至少为 $K^3/64$，每个 Stieltjes 子极限的逆谱都非仿射，再用正体窗逐切向频率的严格方差及紧性即可。[逆谱曲率与选宽](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md) · [面投影的方差公式 (3)–(4)](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)
+固定 $0<k<3/16$，称 $K\ge k$ 的实宽为好宽。每个充分晚的 $[Y/2,Y]$ 中都有好宽。好宽的整数取整至多把阈值降为 $k/2$，因为 $K$ 对 $y$ 一致 Lipschitz。任意 $K\ge k/2$ 的无界整数列上 $\delta_R$ 均有相同正下界。具体地，原五频差额至少为 $K^3/64$，每个 Stieltjes 子极限的逆谱都非仿射，再用正体窗逐切向频率的严格方差及紧性即可。[逆谱曲率与选宽](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-spectral-turn.md) · [面投影的方差公式 (3)–(4)](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)
 
 对每条 $K<k$ 的区间 $I$，连同其任意截段，有
 \[
@@ -45,6 +45,6 @@
 
 ## 四阶已保留正份额的原宽
 
-其余情形可取 $d_R\ge d_0>0$ 的整数列。场紧性与同列四矩收敛给出非高斯切线。在这一切线上，非接触协方差的正质量测度支撑无界，允许另有白噪声接触项。实际窗方差与 $R^3F(R^{-2})$ 一致可比，原格与参照的归一行和误差为 $o(1)$，故再取谱子列只改变协方差的共同正标量。在面投影公式的固定非零切向动量矩形上，若等时谱有限，至少两种质量给严格正的深度窗 Laplace 变换方差；若等时谱无穷，线性投影项趋零，剩余反射谱严格正。横窗在该矩形的傅里叶模可取有正下界。Fatou 引理遂给同列 $\liminf\delta_R>0$。两档镜像读数中至少一档沿进一步子列有正常数增益。这也给 (1)。[非高斯切线的无界质量谱及同宽面预测](https://github.com/ACACIA0047/research-atlas-cache/blob/cc5b24b909114ec1af9984cd6f51debfa0483a55/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-mass-tail.md) · [正深度窗的严格方差](https://github.com/ACACIA0047/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)
+其余情形可取 $d_R\ge d_0>0$ 的整数列。场紧性与同列四矩收敛给出非高斯切线。在这一切线上，非接触协方差的正质量测度支撑无界，允许另有白噪声接触项。实际窗方差与 $R^3F(R^{-2})$ 一致可比，原格与参照的归一行和误差为 $o(1)$，故再取谱子列只改变协方差的共同正标量。在面投影公式的固定非零切向动量矩形上，若等时谱有限，至少两种质量给严格正的深度窗 Laplace 变换方差；若等时谱无穷，线性投影项趋零，剩余反射谱严格正。横窗在该矩形的傅里叶模可取有正下界。Fatou 引理遂给同列 $\liminf\delta_R>0$。两档镜像读数中至少一档沿进一步子列有正常数增益。这也给 (1)。[非高斯切线的无界质量谱及同宽面预测](https://github.com/TheorySwampland/research-atlas-cache/blob/cc5b24b909114ec1af9984cd6f51debfa0483a55/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-mass-tail.md) · [正深度窗的严格方差](https://github.com/TheorySwampland/research-atlas-cache/blob/9afd293ac2dfe6829ce45114c19ac8ed98e45f70/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/magnetic-plane-residual.md)
 
 要在端点得到非高斯子列，仍需把 (1) 的增益提高到正常数。
