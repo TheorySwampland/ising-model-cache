@@ -59,7 +59,7 @@ $$
  R_C(\eta)=\frac{Z_{D-C}(b_\eta)/Z_{D-C}(0)}
                   {Z_D(b_\eta)/Z_D(0)} .
 $$
-比较两个边际的配分式，恰有 $R_C(\eta)=\theta_C(d\mu_C/d\mu)(\eta)$。另一方面，任一固定实外场 $b$ 下，单根双真空恒等式给 $E_C R_C(b)^2=1-\langle\sigma_z\rangle_{D,b}^2$。该式可直接由两份带场自旋的协方差展开得到：令 $\tau_i=\sigma_i\sigma'_i$，给定 $\tau$ 时分歧域无场；固定 $z$ 所在的分歧同号 FK 簇并按整数配分权作两色展开，根簇权即为零场完整双真空根簇权乘上所列删簇外场配分比的平方。亦可直接用已有有限格带场协方差的两色公式取两个标记均为 $z$。该公式对任意符号的实场成立。[有限图带场恒等式 OM4、OM6](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) 对 $\eta$ 先后取一、二矩并用 (3)，得 (4)。无需逐边界符号假设 $R_C\le1$。
+比较两个边际的配分式，恰有 $R_C(\eta)=\theta_C(d\mu_C/d\mu)(\eta)$。另一方面，任一固定实外场 $b$ 下，单根双真空恒等式给 $E_C R_C(b)^2=1-\langle\sigma_z\rangle_{D,b}^2$。该式可直接由两份带场自旋的协方差展开得到：令 $\tau_i=\sigma_i\sigma'_i$，给定 $\tau$ 时分歧域无场；固定 $z$ 所在的分歧同号 FK 簇并按整数配分权作两色展开，根簇权即为零场完整双真空根簇权乘上所列删簇外场配分比的平方。亦可直接用已有有限格带场协方差的两色公式取两个标记均为 $z$。该公式对任意符号的实场成立。[有限图带场恒等式 OM4、OM6](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) 对 $\eta$ 先后取一、二矩并用 (3)，得 (4)。无需逐边界符号假设 $R_C\le1$。
 
 对不同的 $x,y\notin P$，同一计算仍给
 $$
@@ -114,7 +114,7 @@ $$
         \frac{G_H(A,B)}{G_{H-T}(A,B)}
         \frac{Z_{H-P-T} Z_H}{Z_{H-P}Z_{H-T}}\ \ge1 .
 $$
-第二因子由 GKS，端点的未归一系数相同。命中记录在删图的质量为零。给两侧的相同内部记录附相同的边序即可同时保留 $\Gamma$。若只保留有序路径而舍去完整单色分量，仍有同一上盖。[单色分量的逐形状删域比较 (7)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+第二因子由 GKS，端点的未归一系数相同。命中记录在删图的质量为零。给两侧的相同内部记录附相同的边序即可同时保留 $\Gamma$。若只保留有序路径而舍去完整单色分量，仍有同一上盖。[单色分量的逐形状删域比较 (7)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 先揭中性 $C$，则真实磁腿在 $H-C$，该删图的相对磁腿系数是 $\gamma_C=G_{H-C}(A,B)/G_H(A,B)$。实际 $C$ 的未归一边际正是 $\gamma_C$ 乘普通双真空的加权边际。对 $\pi_R$ 中一枚独立 $C$，普通 $P$ 的命中率至多 $C L_R\sqrt p$，因为 $\sum_{C:\,P\cap C\ne\varnothing}w(C)$ 受 (1) 对两窗之和的平方质量上盖，而 $E_F\sum_C w(C)$ 的归一常数有共同正下界。若在上式密度中去掉第一因子，避 $C$ 的未归一密度仍不小于一，且总质量就是 $\gamma_C\le1$。故未归一律与原律的变动至多是删前命中率的两倍，磁腿为零的情形也付得起。归一后得到
 $$

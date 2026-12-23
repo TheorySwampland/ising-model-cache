@@ -1,6 +1,6 @@
 # 两枚分离磁化观测迫使中间动量的谱功率反相关
 
-取临界三维最近邻 Ising 无限自由态。假设 $q(R)=G(Re_1)=R^{-1}\ell(R)$，$\ell$ 正慢变，且 $\Lambda_R=1+\sum_{j=1}^R q(j)\to\infty$。用 $q(R)$ 归一化，穿孔紧集上的二点极限为 $1/|v|$，局部 Potter 上界排除接触项。由原模型的 Coulomb 协方差刚性，每个标度子列的固定宏观磁探针都满足 Wick 配对。以下给出这一分支上原格自旋本身的结论，沿用原转移 $D_R=RH$。[变化振幅的二点与径向估计](nonconstant-coulomb-response.md) · [Coulomb 协方差下的场刚性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+取临界三维最近邻 Ising 无限自由态。假设 $q(R)=G(Re_1)=R^{-1}\ell(R)$，$\ell$ 正慢变，且 $\Lambda_R=1+\sum_{j=1}^R q(j)\to\infty$。用 $q(R)$ 归一化，穿孔紧集上的二点极限为 $1/|v|$，局部 Potter 上界排除接触项。由原模型的 Coulomb 协方差刚性，每个标度子列的固定宏观磁探针都满足 Wick 配对。以下给出这一分支上原格自旋本身的结论，沿用原转移 $D_R=RH$。[变化振幅的二点与径向估计](nonconstant-coulomb-response.md) · [Coulomb 协方差下的场刚性](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 取早层上固定非零实光滑小盘形状 $a\ge0$。记
 

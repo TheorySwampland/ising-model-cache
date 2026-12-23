@@ -16,7 +16,7 @@ $$
  \end{aligned}
 $$
 
-后一等式是给定全图 $q$ 的两域独立。写 $L=\sum l_I X_I$、$K=\sum k_JZ_J$。$L\pm F$ 和 $K\pm G$ 都对 $q$ 递增，在重叠律下两两满足 FKG。相同符号和相反符号各加一遍即得前一界。若 $|I|=|J|=2$，右侧该项恰为这四个原磁化探针的负四阶累积量的一半。这是旧稿 (27) 经本单元正交归一换算后的读数。[四探针的原条件协方差](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)因此任一域二点向量的非线性读数同对域读数的协方差，已能被指定的一组原四点严格控制。
+后一等式是给定全图 $q$ 的两域独立。写 $L=\sum l_I X_I$、$K=\sum k_JZ_J$。$L\pm F$ 和 $K\pm G$ 都对 $q$ 递增，在重叠律下两两满足 FKG。相同符号和相反符号各加一遍即得前一界。若 $|I|=|J|=2$，右侧该项恰为这四个原磁化探针的负四阶累积量的一半。这是旧稿 (27) 经本单元正交归一换算后的读数。[四探针的原条件协方差](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion)因此任一域二点向量的非线性读数同对域读数的协方差，已能被指定的一组原四点严格控制。
 
 例如仅取两张分离切片的同一磁腿 $g,h$，写 $A=M^+_{gh}$、$B=M^-_{gh}$。两者同分布，固定 $s,t$ 有 $P(A>s,B>t)\le P(A>s)P(B>t)$。层饼公式给
 

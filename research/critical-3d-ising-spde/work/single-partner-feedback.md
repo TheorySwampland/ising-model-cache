@@ -72,6 +72,6 @@
  \tag{6}
 \end{split}
 \]
-证明：\(L^0 U^{(t)}=P_tY-Y\)，(2) 给出的生成元差为 \(Y B_t-E_t\)。单自旋条件律给 \(\mathbb E_\mu[v_x\partial_x f]=\langle -L^0\sigma_x,f\rangle_\mu\)，于是 \(\mu B_t=\langle -L^0Y,U^{(t)}\rangle=1-C(t)\)。有限 \(t\) 时该 Poisson 截断属于生成元定义域；用有限盒的图形耦合和有界支撑的源也可逐式取极限。它给出的线性修正在零场对 \(Y\) 严格正交，\(\mu[Y(P_tY-C(t)Y)]=0\)。在 \(t\to\infty\) 时累计的平均线性反馈趋于一，因为临界自由态遍历。这解释了仅以平均系数替代 \(B_t\) 会丢失哪一项。[原态正半群表示及遍历性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md)
+证明：\(L^0 U^{(t)}=P_tY-Y\)，(2) 给出的生成元差为 \(Y B_t-E_t\)。单自旋条件律给 \(\mathbb E_\mu[v_x\partial_x f]=\langle -L^0\sigma_x,f\rangle_\mu\)，于是 \(\mu B_t=\langle -L^0Y,U^{(t)}\rangle=1-C(t)\)。有限 \(t\) 时该 Poisson 截断属于生成元定义域；用有限盒的图形耦合和有界支撑的源也可逐式取极限。它给出的线性修正在零场对 \(Y\) 严格正交，\(\mu[Y(P_tY-C(t)Y)]=0\)。在 \(t\to\infty\) 时累计的平均线性反馈趋于一，因为临界自由态遍历。这解释了仅以平均系数替代 \(B_t\) 会丢失哪一项。[原态正半群表示及遍历性](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md)
 
 \(U^{(t)}\) 是奇观测量，单独对其取平稳期望得零。一个回返证明需要在大磁化区间上保住 (6) 中响应与 \(Y\) 的有符号相关，或把 \(U^{(t)}\) 用作偶 Lyapunov 函数的修正并控制乘积的 carré du champ。式 (4) 现已支付逐点热浴关于**远端源**的非线性截断和真实路径传递。六个原邻居产生的局域非线性、响应的空间传播及原有初态的倾斜依然需要估计。

@@ -75,7 +75,7 @@ $$
  I_\phi=\int_{\mathbb R^2} E\left|\sum_i f_i(x)\,
                     \partial_i\phi(\mathbf X_f^\infty)\right|^2\,d^2x .
 $$
-全部能量上的总质量趋 $\gamma I_\phi$。在每个固定紧能窗内，$\Xi_R$ 弱作用于紧支撑连续函数的极限是 $2A_c E\,d\rho_\phi^{\rm GFF}(E)$。事实上，对 $t\ge0$，$U_R$ 在零与 $\lfloor tR\rfloor$ 的两层期望由固定有限组磁化的联合切片收敛确定，包括 $t=0$；Laplace 变换唯一性给 $\rho_R$ 的弱极限。紧窗内的振子权一致趋于 $2A_c E$。[经典规范极限](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [尖锐时间传递](sharp-time-trace.md)
+全部能量上的总质量趋 $\gamma I_\phi$。在每个固定紧能窗内，$\Xi_R$ 弱作用于紧支撑连续函数的极限是 $2A_c E\,d\rho_\phi^{\rm GFF}(E)$。事实上，对 $t\ge0$，$U_R$ 在零与 $\lfloor tR\rfloor$ 的两层期望由固定有限组磁化的联合切片收敛确定，包括 $t=0$；Laplace 变换唯一性给 $\rho_R$ 的弱极限。紧窗内的振子权一致趋于 $2A_c E$。[经典规范极限](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [尖锐时间传递](sharp-time-trace.md)
 
 这项有限宏观能量谱的总振子质量可直接求和。平面空间 Fourier 变换为 $2\pi e^{-|k|t}/|k|$。两组 GFF 磁化随 $t$ 的交叉协方差在 $0+$ 的导数为 $-2\pi\int f_i f_j$。对 Fourier 指数先求导，继而对两组紧支撑 Fourier 测度积分，得
 $$

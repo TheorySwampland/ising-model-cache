@@ -15,7 +15,7 @@ $$
    =\frac{\gamma-4\pi A_c}{2\pi^2}>0 . \tag{2}
 $$
 
-还有一列仅用有限区域原自旋期望确定的上界，可从 $\gamma$ 开始逐阶降低。证明使用精确临界点的已证上界 $e^{4\beta_c}<51/20$，不使用临界温度的数值估计。[Qiu，定理 1.1、命题 6.1](https://arxiv.org/html/2611.31872v1#S6.SS1) · [既有的幂次排除](rotation-infrared-slack.md) · [经典磁化规范及 $4\pi A_c$ 的轴向识别](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
+还有一列仅用有限区域原自旋期望确定的上界，可从 $\gamma$ 开始逐阶降低。证明使用精确临界点的已证上界 $e^{4\beta_c}<51/20$，不使用临界温度的数值估计。[Qiu，定理 1.1、命题 6.1](https://arxiv.org/html/2611.31872v1#S6.SS1) · [既有的幂次排除](rotation-infrared-slack.md) · [经典磁化规范及 $4\pi A_c$ 的轴向识别](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
 
 ## 旋转系数是时间谱的精确总质量
 
@@ -139,7 +139,7 @@ $$
                \qquad m_2\le C_2,\qquad \nu_c(\{0\})=4\pi A_c .
 $$
 
-末项来自原临界轴的振幅识别。由 Cauchy–Schwarz，$\nu_c((0,\infty))\ge m_1^2/m_2>0$，给出 (1)。原经典协方差的 Fourier 收敛将 $R^{-2}\widehat G(p/R)$ 的测度极限确定为 $4\pi A_c|p|^{-2}d^3p$。球面无极限质量，且红外界控制原点，故 (2) 的球积分随之收敛。[原热轴 Stieltjes 表示及完整经典协方差](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
+末项来自原临界轴的振幅识别。由 Cauchy–Schwarz，$\nu_c((0,\infty))\ge m_1^2/m_2>0$，给出 (1)。原经典协方差的 Fourier 收敛将 $R^{-2}\widehat G(p/R)$ 的测度极限确定为 $4\pi A_c|p|^{-2}d^3p$。球面无极限质量，且红外界控制原点，故 (2) 的球积分随之收敛。[原热轴 Stieltjes 表示及完整经典协方差](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
 
 对任意正整数 $n$，由同一组已给局部矩定义
 
@@ -162,7 +162,7 @@ $$
 
 对 $M\ge Cn$，右侧只保留 $|z|_\infty\le M$ 所得 $F_{n,M}$ 满足 $0\le F_n-F_{n,M}\le C n/M$。特别地，取 $M=n^2$ 后 $F_{n,M}+C/n$ 是由实际有限个原二点构成的收敛上界，亦可对先前各项取最小值使之单调。
 
-为证尾界，在 $\beta_c/2\le\beta\le\beta_c$ 统一使用坐标及面对角反射。记 $D_v=\tau_v+\tau_{-v}-2$，若 $v$ 是坐标或面对角原始法向、$|v\cdot x|\ge c|x|$，则 $|D_vG_\beta(x)|\le C_c(1+|x|)^{-3}$。确实，在该方向用两个有间隔的反射面把端点相隔 $l\asymp|x|$ 步，得到 $[0,1]$ 上的正二乘二矩测度。两个对角反射二点质量由三维红外界上盖为 $C/|x|$。在非对角项取两步差，$\sup_{0\le q\le1}q^{l-1}(1-q)^2\le C/l^2$，即得估计。[允许法向上的高阶差分证明，式 F5](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
+为证尾界，在 $\beta_c/2\le\beta\le\beta_c$ 统一使用坐标及面对角反射。记 $D_v=\tau_v+\tau_{-v}-2$，若 $v$ 是坐标或面对角原始法向、$|v\cdot x|\ge c|x|$，则 $|D_vG_\beta(x)|\le C_c(1+|x|)^{-3}$。确实，在该方向用两个有间隔的反射面把端点相隔 $l\asymp|x|$ 步，得到 $[0,1]$ 上的正二乘二矩测度。两个对角反射二点质量由三维红外界上盖为 $C/|x|$。在非对角项取两步差，$\sup_{0\le q\le1}q^{l-1}(1-q)^2\le C/l^2$，即得估计。[允许法向上的高阶差分证明，式 F5](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
 
 取时间单位 $e$，对 $|h|\le |z|_\infty/4$ 令 $w$ 为 $z$ 主横向坐标的单位向量。在 $(h,z)$，$w,w+e,w-e$ 都有足够法向投影。恒等式
 
@@ -181,6 +181,6 @@ $$
                     \quad (k\to0),
 $$
 
-对方向一致，包括原热侧代表在坐标面上的值。确实，正矩测度的证明对任意固定 $j$ 都给 $|\Delta_v^j G_\beta(x)|\le C_j(1+|x|)^{-1-j}$ 于上述投影锥。将位置分成半径 $s$ 的光滑二进壳。在每壳用有限平滑角分片，令其上有同一个允许法向 $v$ 满足 $|v\cdot x|\ge c s$、$|1-e^{ik\cdot v}|\ge c|k|$。若 $k$ 的主坐标在 $x$ 中也大，取该坐标向量；否则与 $x$ 的主坐标作和或差，使空间投影大，而两种号中可保留大动量投影。常数和分片的放缩导数对小 $k$ 一致。对 Fourier 求一次导数会多乘一个 $x_i$。沿该 $v$ 求和分部 $j$ 次，壳对一阶导数的贡献至多 $C_j s^3\min(1,(s|k|)^{-j})$。取 $j>3$ 后按壳求和，得 $|\nabla\widehat G_\beta(k)|\le C|k|^{-3}$，对 $\beta_c/2\le\beta<\beta_c$ 一致。可在每个指定 $k$ 先选分片，再估带 $x_i$ 的原导数，不对依赖 $k$ 的分片作微分。[频率依赖的有限锥分片，式 F6](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
+对方向一致，包括原热侧代表在坐标面上的值。确实，正矩测度的证明对任意固定 $j$ 都给 $|\Delta_v^j G_\beta(x)|\le C_j(1+|x|)^{-1-j}$ 于上述投影锥。将位置分成半径 $s$ 的光滑二进壳。在每壳用有限平滑角分片，令其上有同一个允许法向 $v$ 满足 $|v\cdot x|\ge c s$、$|1-e^{ik\cdot v}|\ge c|k|$。若 $k$ 的主坐标在 $x$ 中也大，取该坐标向量；否则与 $x$ 的主坐标作和或差，使空间投影大，而两种号中可保留大动量投影。常数和分片的放缩导数对小 $k$ 一致。对 Fourier 求一次导数会多乘一个 $x_i$。沿该 $v$ 求和分部 $j$ 次，壳对一阶导数的贡献至多 $C_j s^3\min(1,(s|k|)^{-j})$。取 $j>3$ 后按壳求和，得 $|\nabla\widehat G_\beta(k)|\le C|k|^{-3}$，对 $\beta_c/2\le\beta<\beta_c$ 一致。可在每个指定 $k$ 先选分片，再估带 $x_i$ 的原导数，不对依赖 $k$ 的分片作微分。[频率依赖的有限锥分片，式 F6](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
 
 逐点热极限保留该 Lipschitz 模。于是 $R^{-2}\widehat G_{\beta_c}(p/R)$ 在避开零的每个紧集等度连续，其分布极限已唯一确定，故局部一致收敛。特别地，对充分小的全部非零 $k$，实际有 $\lambda(k)\widehat G_{\beta_c}(k)\le\gamma-\delta_*/2$。

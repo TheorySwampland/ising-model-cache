@@ -58,7 +58,7 @@ $$
 
 **下一目标。** 在原磁场的球面读数上证明这个次二次界，或直接证明反演下全场律不变。重点保留标量权重与坐标输运的相消；两个部分分别可有 $L^2$ 量级，把它们先取绝对值会丢掉目标结构。相似对称性和齐次二点仍作为明确的条件输入；随后对接唯一性与归一化路线。
 
-原稿：[angular-posterior.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)）、[angular-cancellation.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)。
+原稿：[angular-posterior.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md)）、[angular-cancellation.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md)。
 
 ## 共形电流输运
 
@@ -66,7 +66,7 @@ $$
 
 **下一目标。** 控制原源律上的特殊共形加权响应，先闭合四点的相消，再推进全偶数阶。真实耦合导数版本的旁观源误差为 $O(a^{2\Delta-1})$，在 $\Delta>1/2$ 下消失；仍需证明主响应的相消。有限 Möbius 升级使用已有桥梁，并匹配其相似对称性、分离点正则性与允许域假设。
 
-原稿：[current-source-transport.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)）、[source-bond-defect.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)、[conformal-bridge.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)。
+原稿：[current-source-transport.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)）、[source-bond-defect.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)、[conformal-bridge.md](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)。
 
 这条路线直接研究磁关联的特殊共形响应，与建立局部应力并证明平移 Ward 的任务分工不同。两者可以互相提供输入。
 

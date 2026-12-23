@@ -6,7 +6,7 @@ $$
 p\le h\le 2p-p^2. \tag{1}
 $$
 
-上界来自[原生奇边分量与独立增广分量的单侧比较](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)，骨架包含在原生分量内。下界可对每个确定的 $K$ 证明。记 $z_L$ 为图 $L$ 的偶子图高温配分和。骨架 $\gamma$ 在原自旋二点中的未归一权重为 $t^{|\gamma|}z_{H-I_\gamma}/z_H$，$I_\gamma$ 是到终点为止检查过的全部边。对未到达 $K$ 的骨架，限制顺序到 $H-K$ 后，同一条骨架仍可行，检查集也相应限制。对两个不同的键，$\partial_{J_e}\partial_{J_f}\log z_H$ 等于原自旋两键能量的协方差，由 GKS 非负；$z_H$ 也随单键增加。故对任意两组删键，$\log z$ 对保留边集超模，重叠的删边可先从较小边集补回。这给 $z_{H-I_\gamma}/z_H\le z_{(H-K)-I_\gamma}/z_{H-K}$。按全部避开 $K$ 的骨架求和，便有 $G_H(a,b)\mathbb P(\Gamma_{ab}\cap K=\varnothing)\le G_{H-K}(a,b)$。端点落在 $K$ 时右边按零处理。平均并使用[原四点的精确删域式](magnetic-component-deletion.md)，得到 (1)。[骨架权重和连接律，命题 1](https://arxiv.org/html/2011.02814#S2.SS2)
+上界来自[原生奇边分量与独立增广分量的单侧比较](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)，骨架包含在原生分量内。下界可对每个确定的 $K$ 证明。记 $z_L$ 为图 $L$ 的偶子图高温配分和。骨架 $\gamma$ 在原自旋二点中的未归一权重为 $t^{|\gamma|}z_{H-I_\gamma}/z_H$，$I_\gamma$ 是到终点为止检查过的全部边。对未到达 $K$ 的骨架，限制顺序到 $H-K$ 后，同一条骨架仍可行，检查集也相应限制。对两个不同的键，$\partial_{J_e}\partial_{J_f}\log z_H$ 等于原自旋两键能量的协方差，由 GKS 非负；$z_H$ 也随单键增加。故对任意两组删键，$\log z$ 对保留边集超模，重叠的删边可先从较小边集补回。这给 $z_{H-I_\gamma}/z_H\le z_{(H-K)-I_\gamma}/z_{H-K}$。按全部避开 $K$ 的骨架求和，便有 $G_H(a,b)\mathbb P(\Gamma_{ab}\cap K=\varnothing)\le G_{H-K}(a,b)$。端点落在 $K$ 时右边按零处理。平均并使用[原四点的精确删域式](magnetic-component-deletion.md)，得到 (1)。[骨架权重和连接律，命题 1](https://arxiv.org/html/2011.02814#S2.SS2)
 
 ## 在相遇点发出四条原磁腿
 

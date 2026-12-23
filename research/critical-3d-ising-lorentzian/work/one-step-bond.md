@@ -19,7 +19,7 @@ P[Z(i),Z]\Omega=-2PW,\qquad Z(t)=e^{itH}Ze^{-itH}.
 \tag{2}
 $$
 
-这个等式把两个相反次序的差准确地接到一个已有低能谱输入的向量上。[有限圆柱的原转移核](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#native-parity-transfer-and-the-missing-thermal-matrix-element)
+这个等式把两个相反次序的差准确地接到一个已有低能谱输入的向量上。[有限圆柱的原转移核](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#native-parity-transfer-and-the-missing-thermal-matrix-element)
 
 ## 无限体积和逆转移的定义域
 

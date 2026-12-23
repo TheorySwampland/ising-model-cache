@@ -1,6 +1,6 @@
 # 有限平面线性预测的谱尾
 
-**结论。** 在原 [SQ 选定尺度](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)与有限观察方块 \(\Pi_R=\{0\}\times[-R,R]^2\) 上，对原 [协方差流](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)的线性预测量，
+**结论。** 在原 [SQ 选定尺度](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)与有限观察方块 \(\Pi_R=\{0\}\times[-R,R]^2\) 上，对原 [协方差流](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md)的线性预测量，
 \[
 q_R(\infty)-q_R(T_R)\longrightarrow0\qquad(T_R\longrightarrow\infty)
 \]
@@ -8,7 +8,7 @@ q_R(\infty)-q_R(T_R)\longrightarrow0\qquad(T_R\longrightarrow\infty)
 
 ## 频域控制
 
-记 \(h_R\) 为 SQ 轴向比较点的相关值，\(a_R=(R+1)/\chi_R\asymp (R^2h_R)^{-1}\)。写 \(g(x)=G((0,x))\) 为平面二点函数，\(\nu\) 为其正谱测度（傅里叶系数 \(g(x)\)）。令 \(\mu_R=a_RR^2(p\mapsto Rp)_*\nu\)，用 \([-\pi R,\pi R]^2\) 作为基本域。[SQ11–14](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)、MMS 与[滑动红外界](https://arxiv.org/html/1912.07973v4#S5.SS3)给
+记 \(h_R\) 为 SQ 轴向比较点的相关值，\(a_R=(R+1)/\chi_R\asymp (R^2h_R)^{-1}\)。写 \(g(x)=G((0,x))\) 为平面二点函数，\(\nu\) 为其正谱测度（傅里叶系数 \(g(x)\)）。令 \(\mu_R=a_RR^2(p\mapsto Rp)_*\nu\)，用 \([-\pi R,\pi R]^2\) 作为基本域。[SQ11–14](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)、MMS 与[滑动红外界](https://arxiv.org/html/1912.07973v4#S5.SS3)给
 \[
 g(x)\lesssim
 \begin{cases}
@@ -30,7 +30,7 @@ h_R R/(1+|x|_\infty),&|x|_\infty>R.
 \[
  d\mu_{R,\beta}(p)\ \ge\ c\prod_{i=1}^2(1+|p_i|)^{-2}\,dp .
 \]
-固定 \(R\) 取临界自由极限，谱测度由协方差逐点收敛而在环面弱收敛；下界在基本域内传递。临界绝对连续也可直接用 [HPC7–8](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md)：三维谱受可积红外包络支配，再取法向边缘。故没有基本域边界质量。将亚临界密度在基本域外补零，坐标递减给 \(s\in(0,1)\) 时 \((p\mapsto sp)_*\mu_{R,\beta}\le s^{-2}\mu_{R,\beta}\)，固定 \(R\) 的临界极限和任一 \(R\to\infty\) 的模糊极限 \(\mu\) 保留该不等式。
+固定 \(R\) 取临界自由极限，谱测度由协方差逐点收敛而在环面弱收敛；下界在基本域内传递。临界绝对连续也可直接用 [HPC7–8](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md)：三维谱受可积红外包络支配，再取法向边缘。故没有基本域边界质量。将亚临界密度在基本域外补零，坐标递减给 \(s\in(0,1)\) 时 \((p\mapsto sp)_*\mu_{R,\beta}\le s^{-2}\mu_{R,\beta}\)，固定 \(R\) 的临界极限和任一 \(R\to\infty\) 的模糊极限 \(\mu\) 保留该不等式。
 
 ## 有限方块内的变分近似
 

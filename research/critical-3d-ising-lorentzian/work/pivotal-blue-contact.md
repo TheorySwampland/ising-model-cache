@@ -63,4 +63,4 @@ $$
 
 固定 $c\in C$，对 $v,c$ 查询，使用[单份查询的加权访问式 (2)](interior-point-correlation.md)，测试权取 $a_z=f_D(z)/m_D$。因 $z\in D$，有 $G_0(z,c)\asymp h$；整个自由盒上又有 $\sup_x\sum_z a_z G_0(z,x)\le C h$。后式由 SQ 上包络在二维圆盘或三维球上的可积性得到。若 $\bar g=\sum_z a_z G_0(v,z)$，加权访问式的分子至少 $c h^2\bar g^2$，分母至多 $C h^2\bar g$。故 $G_0(v,c)\ge c_2\bar g$；平均 $c$ 再交换两源，得第一式。第二式把第一式代入蓝二访上界 $G_0(v,w)[F_C(v)F_D(w)+F_D(v)F_C(w)]/C_{CD}$ 即得。
 
-若 $Z>0$，红色原生分量与蓝色增广分量相遇。由逐端点的单侧比较，真正两色完整并图的四标记接通率至少 $\mathbb P(Z>0)/2$。式 (1) 提供的是次数期望；要读到常数阶的原实时间响应，仍须估计一次出现时的重复次数。[原生与增广的单侧比较](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
+若 $Z>0$，红色原生分量与蓝色增广分量相遇。由逐端点的单侧比较，真正两色完整并图的四标记接通率至少 $\mathbb P(Z>0)/2$。式 (1) 提供的是次数期望；要读到常数阶的原实时间响应，仍须估计一次出现时的重复次数。[原生与增广的单侧比较](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)

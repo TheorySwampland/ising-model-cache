@@ -45,7 +45,7 @@ $$
        H_v^H(F) H_w^H(F)\ \mathbb P(\mathcal A\mid v,w).
                                                                        \tag{4}
 $$
-[两组完整记录的配分比 (7)–(9)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md)
+[两组完整记录的配分比 (7)–(9)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md)
 
 ## 用原热键支付两个近端归一
 
@@ -64,7 +64,7 @@ $$
 $$
               \frac{4U(v,w,L,M)}{G(v,w)G(L,M)} .
 $$
-这里读取的是一条实际裸磁腿。直接用两份彼此独立的增广源分量会改变这项比较。[双源避免的真空因子 (4)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md) · [原单骨架的单侧比较 (1)](first-backbone-meeting.md)
+这里读取的是一条实际裸磁腿。直接用两份彼此独立的增广源分量会改变这项比较。[双源避免的真空因子 (4)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md) · [原单骨架的单侧比较 (1)](first-backbone-meeting.md)
 
 在 $|v-w|_\infty\ge\epsilon R$ 上，平方磁权消去上式的一个 $G(v,w)$，另一个因子至多 $C_\epsilon h_R$。对 $v,w$ 的未加权双和，四个非负概率源的四阶 Hölder 及同尺度平移覆盖给 $\sum_{v,w}U(v,w,L,M)\le C R^6d_Rh_R^2$，这里每枚软源均受固定宽包络支配。原 $v,w$ 权和为 $\asymp R^3B_{CR}$，且 $B_{CR}\ge c R^3h_R^2$ 由 Cauchy 的盒行和给出。加上小间距的原平方磁权即得 (5)。
 

@@ -8,7 +8,7 @@
 \[
  K(u,u,v,v)\le (7/3)\sqrt{K(u)K(v)}.                                 \tag{1}
 \]
-把 \(u,v\) 各缩至四阶量为一，对 \(u+v\) 的四次展开保留两个纯项和系数为六的二二项即可；退化情形用逼近。[四阶矩阵比较与正锥三角不等式](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+把 \(u,v\) 各缩至四阶量为一，对 \(u+v\) 的四次展开保留两个纯项和系数为六的二二项即可；退化情形用逼近。[四阶矩阵比较与正锥三角不等式](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 写 \(Q_r=[0,r)^3\cap\mathbb Z^3\)、\(K_r=K(\mathbf1_{Q_r})\)、\(H_r=r^{-3}\sqrt{K_r}\)，均取整数 \(r\ge1\)。以 \(\varphi_R(x)=\varphi(x/R)\)。用有界个平移的 \(Q_R\) 覆盖 \(\varphi_R\) 的支撑，再用有界个 \(\varphi_R\) 正平台的平移覆盖 \(Q_R\)，由三角不等式得 \(K_R\asymp_\varphi K(\varphi_R)\)。二点的同一覆盖给 \(V_R\asymp_\varphi R^3\chi_R\)，其中 \(\chi_R=\sum_{|z|_\infty\le R}\mu(\sigma_0\sigma_z)\)。所以
 \[
@@ -50,7 +50,7 @@
     =D_R\,[\,\mathsf U(f_1\otimes f_2\otimes f_3\otimes f_4)+o(1)\,],
  \qquad \mathsf U(f_1\otimes f_2\otimes f_3\otimes f_4)>0 .           \tag{4}
 \]
-具体可在 \(\varphi^{\otimes4}\mathsf U\) 的一个非碰撞支撑点周围取四个不交开球，以光滑截断乘 \(\varphi\) 取得该积测区内的正质量。以往已知方差归一的场极限的四阶分布在对角上无接触质量；(3) 用的是含 \(D_R^{-1}\) 的另一种归一化，在四阶场极限本身为零时仍有内容。[已有的 Schwinger 测度与接触结论](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md)
+具体可在 \(\varphi^{\otimes4}\mathsf U\) 的一个非碰撞支撑点周围取四个不交开球，以光滑截断乘 \(\varphi\) 取得该积测区内的正质量。以往已知方差归一的场极限的四阶分布在对角上无接触质量；(3) 用的是含 \(D_R^{-1}\) 的另一种归一化，在四阶场极限本身为零时仍有内容。[已有的 Schwinger 测度与接触结论](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md)
 
 ## 有界外场下的首项压力
 
@@ -68,7 +68,7 @@
  \kappa_n(v_1,\ldots,v_n)=\frac{n^n}{n!}\sum_{I\subseteq[n]}(-1)^{n-|I|}
                    \kappa_n\!\left(n^{-1}\sum_{i\in I}v_i\right),
 \]
-其中各 \(v_i\) 代表归一化随机读数。平均方向仍受同一正包络控制，且 \(n^n/n!\le e^n\)。将一般实测试拆成正负部分，接着对复参数作多线性展开，各项总计只增加 \(C_{f,L}^{\,n}\) 的因子。零场奇累积量为零，\(m\ge3\) 的级数在更大的固定多圆盘上绝对和为 \(O(D_R^{3/2})\)。指数化后由解析延拓等于精确矩母函数，Cauchy 估计给出导数断言。单方向的既有 Lee–Yang 响应可见[原场三次幅度](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)。
+其中各 \(v_i\) 代表归一化随机读数。平均方向仍受同一正包络控制，且 \(n^n/n!\le e^n\)。将一般实测试拆成正负部分，接着对复参数作多线性展开，各项总计只增加 \(C_{f,L}^{\,n}\) 的因子。零场奇累积量为零，\(m\ge3\) 的级数在更大的固定多圆盘上绝对和为 \(O(D_R^{3/2})\)。指数化后由解析延拓等于精确矩母函数，Cauchy 估计给出导数断言。单方向的既有 Lee–Yang 响应可见[原场三次幅度](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)。
 
 设 \(A_R(p,q)\) 为 \(X_R(f_1),X_R(f_2)\) 的零场协方差减去在场 \(pX_R(f_3)+qX_R(f_4)\) 中的协方差。对 (5) 取观测方向的二阶导数，再取对两个外场的混合有限差分，得
 \[

@@ -54,7 +54,7 @@
  Q_m(x)=x[U_{m-1}(\sqrt{x})/m]^2,\qquad
  \widehat F=Q_m(K)F,\quad \widehat G=Q_m(K)G ,
 \]
-其中 \(U_j\) 为第二类 Chebyshev 多项式。它满足 \(0\le Q_m\le1\)、\(Q_m(1)=1\)、\(\deg Q_m=m\)，并对每个圆柱 \(V\) 满足 \(\mathcal E(Q_m(K)V,Q_m(K)V)\le 36m^{-2}\|V\|_2^2\)。后一个常数来自最多六个相邻的非交换单点更新。前一单元将此能量估计用于磁化，一并给出了适用于圆柱函数的证明；此处保留其半群与归一化。[局域修正原稿，式 (6)–(10)](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md) · [磁化响应时间的原有应用 RS3–RS8](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md)
+其中 \(U_j\) 为第二类 Chebyshev 多项式。它满足 \(0\le Q_m\le1\)、\(Q_m(1)=1\)、\(\deg Q_m=m\)，并对每个圆柱 \(V\) 满足 \(\mathcal E(Q_m(K)V,Q_m(K)V)\le 36m^{-2}\|V\|_2^2\)。后一个常数来自最多六个相邻的非交换单点更新。前一单元将此能量估计用于磁化，一并给出了适用于圆柱函数的证明；此处保留其半群与归一化。[局域修正原稿，式 (6)–(10)](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md) · [磁化响应时间的原有应用 RS3–RS8](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md)
 
 本稿把修正同时用于整个三次扣除量和远区线性探针。将 (1) 用于次数 \(2m\) 的 \(Q_m^2\)，得到 \(\langle\widehat F,\widehat G\rangle=\kappa_R(0)\) 精确成立。令 \(\Pi_\lambda=\mathbf1_{[0,\lambda]}(H)\)。利用高频尾的谱估计和正交分解，
 \[

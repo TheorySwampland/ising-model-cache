@@ -9,7 +9,7 @@ $$
 \tag{1}
 $$
 
-因为记录的原权重是 $f_{a,R}g_{c,R}t^\xi Z_{\rm ev}(H\setminus S)/Z_{\rm ev}(H)$，其中偶图配分比随外域增大而减小。结论也适用于带两个不同形状的球源；每个固定端点权重直接乘在同一比值上。无限自由态取固定 $R$ 耗尽。[原完整记录的删域式 (3)–(7)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+因为记录的原权重是 $f_{a,R}g_{c,R}t^\xi Z_{\rm ev}(H\setminus S)/Z_{\rm ev}(H)$，其中偶图配分比随外域增大而减小。结论也适用于带两个不同形状的球源；每个固定端点权重直接乘在同一比值上。无限自由态取固定 $R$ 耗尽。[原完整记录的删域式 (3)–(7)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 先取一个固定充分大的 $M$，用 $C=Q_{MR}$ 作为各色**未平移**的计算盒。原无限源混合的分量以概率 $\ge3/4$ 留在 $C$；两色的磁腿均满足 $b_R^2 C_i^\infty\ge c>0$。在每个盒内完整记录上选非负顶点权重 $\mu_i$，总质量一，支撑在原生分量上。规则只依赖记录和原点约定，平移时约定随源移动。可用整分量的均匀权重，也可用其中一条确定性源间路径。计算盒里的归一化单色位移分布记为
 

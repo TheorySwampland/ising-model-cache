@@ -112,7 +112,7 @@ $$
  v_j-(I+jJ_0)^{-1}v_0=o(1)\quad\text{于同一 }L^2,\qquad
  v_j=B G_{{\rm rem}(j)}(\cdot,V)/h_R .
 $$
-这些界在 $0\le j\le T$ 和这里的余图中一致。确实，原证明中窗口正包络及 $V$ 的四阶缺口随删键不增，从上由未删全格的同一平滑正包络支付，并沿高斯记录趋零。近对角用全格可积核，行和也由全格上盖。无需预设 $J$ 自身的标度极限。矩阵测试可随余图改变，只要在开始时确定且保持统一的坐标上界。[有限时钟流与矩阵稳定化 (2)–(6)](volume-mask-prediction.md) · [删键下的负四阶单调性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md)
+这些界在 $0\le j\le T$ 和这里的余图中一致。确实，原证明中窗口正包络及 $V$ 的四阶缺口随删键不增，从上由未删全格的同一平滑正包络支付，并沿高斯记录趋零。近对角用全格可积核，行和也由全格上盖。无需预设 $J$ 自身的标度极限。矩阵测试可随余图改变，只要在开始时确定且保持统一的坐标上界。[有限时钟流与矩阵稳定化 (2)–(6)](volume-mask-prediction.md) · [删键下的负四阶单调性](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md)
 
 在三维，由 $\sum_{|x|\le CR}G(x)^2\le C R$ 及 $a_R=O(R^{-2})$，$J_j$ 的空间 $L^2\to L^\infty$ 算子范数一致有界。$A_j$ 也有同一性质，因为谱上的 $(I+jJ_0)^{-1}$ 为压缩。$v_j$ 及 $(I+jJ_0)^{-1}v_0=v_0-j A_j v_0$ 均有坐标上界。因此上段的误差在任意固定有限指数的联合 $L^p$ 中仍趋零。
 

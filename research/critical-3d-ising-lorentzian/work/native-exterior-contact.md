@@ -19,7 +19,7 @@ $$
 
 ## 余图的源只落在两组指定边界
 
-条件于红色原生奇边记录，$H\setminus S_1$ 上的红色整数电流恰为自由无源电流，离开 $S_1$ 的红边均为偶重数，各自按 $\beta^j/j!$ 在偶数上独立抽取。内部奇偶已经固定。此分解由源约束逐项求和，因为所有跨边的偶数单位不改变端点奇偶。蓝色在 $H\setminus S_2$ 有相同的独立分解。[原生分量的条件记录](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
+条件于红色原生奇边记录，$H\setminus S_1$ 上的红色整数电流恰为自由无源电流，离开 $S_1$ 的红边均为偶重数，各自按 $\beta^j/j!$ 在偶数上独立抽取。内部奇偶已经固定。此分解由源约束逐项求和，因为所有跨边的偶数单位不改变端点奇偶。蓝色在 $H\setminus S_2$ 有相同的独立分解。[原生分量的条件记录](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md)
 
 在上述两份余图无源电流中，再条件于各自不属于 $E(D)$ 的边。红色在 $D$ 内所得源集 $A$ 完全位于 $V$，蓝色所得 $B$ 完全位于 $U$。给定这些外部记录，内部两色是通常的独立 $A,B$ 电流。对集合接通事件有
 
@@ -50,4 +50,4 @@ $$
 
 例如取 $N$ 对单位权，$g_i\ge g_*>0$，不同对之间所有端点距离至少 $L$。在三维精确临界，红外界使交叉的四个核均 $\le C/(1+L)$。只要 $N g_*^2$ 与 $(1+L)g_*$ 均有正下界，(1)–(2) 就给尺度一致的条件接通率。这里 $g_*$ 必须在同一实际穿孔自由图里成立。若这样的两份原生记录在一条 SQ 子列有正概率，便能回答原问题。
 
-另一种只标一个 $u\in U$ 的估计是 $q_D(U,V)\ge E_D[E_D(\sigma_u\mid\sigma_V)^2]$。向由 $\sigma_V$ 生成的线性空间投影，给出 $q_D(U,V)\ge(\sum_{v\in V}b_vG_D(u,v))^2/\sum_{v,w\in V}b_v b_wG_D(v,w)$，分母为正时适用。它保留同侧多个可接入顶点之间的相关性。[单根边界预测定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)
+另一种只标一个 $u\in U$ 的估计是 $q_D(U,V)\ge E_D[E_D(\sigma_u\mid\sigma_V)^2]$。向由 $\sigma_V$ 生成的线性空间投影，给出 $q_D(U,V)\ge(\sum_{v\in V}b_vG_D(u,v))^2/\sum_{v,w\in V}b_v b_wG_D(v,w)$，分母为正时适用。它保留同侧多个可接入顶点之间的相关性。[单根边界预测定理](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)

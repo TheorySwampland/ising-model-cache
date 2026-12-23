@@ -1,6 +1,6 @@
 # 一份带场奇边图与独立原生分量的精确总变差
 
-2026-11-30，作者推导。在有限自由图上，保留一份普通带场奇边图中所有恰有两个奇端点的完整分量。它与一族独立零场原生分量的泊松过程之间的**总变差恰等于独立分量有顶点相遇的概率**。在题面的三维临界磁化探针上，由此得到首次碰撞所需的独立分量数为 \(D_R^{-1/2}\) 量级。结论包括增长的样本数，不只控制一对路径相遇的期望。以下 \(D_R=3-\mu Y_R^4\)。已有的单分量比较见[式 (2a)](interaction-transfer.md)，三种配对的有限图切换比较见[原生分量的直接相遇](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md)。
+2026-11-30，作者推导。在有限自由图上，保留一份普通带场奇边图中所有恰有两个奇端点的完整分量。它与一族独立零场原生分量的泊松过程之间的**总变差恰等于独立分量有顶点相遇的概率**。在题面的三维临界磁化探针上，由此得到首次碰撞所需的独立分量数为 \(D_R^{-1/2}\) 量级。结论包括增长的样本数，不只控制一对路径相遇的期望。以下 \(D_R=3-\mu Y_R^4\)。已有的单分量比较见[式 (2a)](interaction-transfer.md)，三种配对的有限图切换比较见[原生分量的直接相遇](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md)。
 
 ## 整个分量族的比较
 
@@ -27,7 +27,7 @@
  \frac{Z_{\rm ev}(H)^{\,n-1}Z_{\rm ev}(H\setminus\bigcup_j V(K_j))}
       {\prod_j Z_{\rm ev}(H\setminus V(K_j))}.                       \tag{3}
 \]
-固定内部记录后所有跨边均空，余图给一个零场偶图和，因而 (3) 对空族也成立。分式的两项均至少为一。对第一项，展开 \(L_H\)，在每个不同端点的偶矩上用零场 Wick 上界。所得是不重复端点的所有匹配权重之和，它被 \(e^{I_s}\) 的非负级数上盖。对第二项，\(\log Z_{\rm ev}\) 在诱导顶点集上超模。确实，在独立耦合坐标中，\(\log Z_{\rm ev}=\log Z_{\rm spin}-|V|\log2-\sum_e\log\cosh J_e\) 的不同键混合导数由 GKS 非负，单键单调性直接来自偶图正系数。两诱导边集的交正好是交集上的边集，而并被并集上的诱导边集包含，故顶点集不等式成立。对互不相交的删点集逐次应用即得 (3) 的第二个因子至少为一。零耦合的记录略去。最后再允许余下四端点及更多端点的分量，故 \(\mathcal Q_s\) 在**每一个**不交配置上的质量均不小于 \(\Pi_s\)。在其余配置上物理概率为零，正负部分的总量即为 (2)。即使给有多端点分量的物理样本单列一个失败标记，也有同样的总变差等式。该标记的概率至多为 (2) 右侧。[Wick 上界及重复端点约定](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md)
+固定内部记录后所有跨边均空，余图给一个零场偶图和，因而 (3) 对空族也成立。分式的两项均至少为一。对第一项，展开 \(L_H\)，在每个不同端点的偶矩上用零场 Wick 上界。所得是不重复端点的所有匹配权重之和，它被 \(e^{I_s}\) 的非负级数上盖。对第二项，\(\log Z_{\rm ev}\) 在诱导顶点集上超模。确实，在独立耦合坐标中，\(\log Z_{\rm ev}=\log Z_{\rm spin}-|V|\log2-\sum_e\log\cosh J_e\) 的不同键混合导数由 GKS 非负，单键单调性直接来自偶图正系数。两诱导边集的交正好是交集上的边集，而并被并集上的诱导边集包含，故顶点集不等式成立。对互不相交的删点集逐次应用即得 (3) 的第二个因子至少为一。零耦合的记录略去。最后再允许余下四端点及更多端点的分量，故 \(\mathcal Q_s\) 在**每一个**不交配置上的质量均不小于 \(\Pi_s\)。在其余配置上物理概率为零，正负部分的总量即为 (2)。即使给有多端点分量的物理样本单列一个失败标记，也有同样的总变差等式。该标记的概率至多为 (2) 右侧。[Wick 上界及重复端点约定](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md)
 
 ## 碰撞概率由真实压力夹住
 

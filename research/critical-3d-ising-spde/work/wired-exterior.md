@@ -22,7 +22,7 @@
 \[
  Z_{S,2J(t)}^{A+}\,Z_{S^c,2J(t)}^{B+}.
 \]
-这个集合律满足 FKG 格条件。具体地，第一因子除去 \(2^{|S\setminus A|}\) 后，可写成固定全集上带正钉的独立自旋对被保留边的相互作用取平均。GKS 给对数配分函数关于边耦合的单调性及非负混合偏导。诱导边集满足 \(E(U\cap V)=E(U)\cap E(V)\)、\(E(U\cup V)\supset E(U)\cup E(V)\)，故第一因子对顶点集对数超模。第二因子取补集后仍对数超模，基数因子满足模等式。这也证明了以下所需的正关联。两副本的一致域分解在仓库已有使用。[一致域与相异域分解，第 5 节](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+这个集合律满足 FKG 格条件。具体地，第一因子除去 \(2^{|S\setminus A|}\) 后，可写成固定全集上带正钉的独立自旋对被保留边的相互作用取平均。GKS 给对数配分函数关于边耦合的单调性及非负混合偏导。诱导边集满足 \(E(U\cap V)=E(U)\cap E(V)\)、\(E(U\cup V)\supset E(U)\cup E(V)\)，故第一因子对顶点集对数超模。第二因子取补集后仍对数超模，基数因子满足模等式。这也证明了以下所需的正关联。两副本的一致域分解在仓库已有使用。[一致域与相异域分解，第 5 节](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 置 \(s_x=(\sigma_x+\tau_x)/2,\ d_x=(\sigma_x-\tau_x)/2\)。条件均值 \(f_x(S)=\mathbb E(s_x\mid S)\) 在 \(S\) 外为零，在 \(S\) 内是带 \(A\) 正钉的磁化，故由 GKS 随 \(S\) 增加。对偶地，\(k_y(S)=\mathbb E(d_y\mid S)\) 随 \(S\) 减少。两者均非负。条件域独立性及 FKG 给
 \[

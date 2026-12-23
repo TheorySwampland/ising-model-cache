@@ -13,7 +13,7 @@ Two native susceptibility bounds suffice. The sliding-scale infrared theorem giv
 \[
           G(x)\le C_b\,S_H/|x|\qquad (|x|\ge bH,\quad H\ge H_0)         \tag{2}
 \]
-for each fixed \(b>0\). Indeed \(G(x)\le q(|x|_\infty)\), \(q(n)=G(ne_1)\), and the cube has at least \(cn^3\) sites with \(\ell^1\) norm at most \(n\) and two-point function at least \(q(n)\). Hence \(q(n)\le C S_n/n\); apply the two scale comparisons just stated. In particular \(S_H\ge H^{-2}\) by the spin diagonal. [Aizenman–Duminil-Copin, Theorem 5.6](https://arxiv.org/html/1912.07973v4#S5) · [Original-state susceptibility and spatial estimate (W3)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md)
+for each fixed \(b>0\). Indeed \(G(x)\le q(|x|_\infty)\), \(q(n)=G(ne_1)\), and the cube has at least \(cn^3\) sites with \(\ell^1\) norm at most \(n\) and two-point function at least \(q(n)\). Hence \(q(n)\le C S_n/n\); apply the two scale comparisons just stated. In particular \(S_H\ge H^{-2}\) by the spin diagonal. [Aizenman–Duminil-Copin, Theorem 5.6](https://arxiv.org/html/1912.07973v4#S5) · [Original-state susceptibility and spatial estimate (W3)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md)
 
 Recall \(U=P*(-\Delta_{\rm lat})\sigma\) with the fixed cubic binomial filter, \(K(x)=\langle U_0 U_x\rangle\), and \(B_v(t)=\sum_{z\in\Lambda_v} [t^2/(t^2+|z|^2)]K(tn+z)\) for \(n=v/|v|\), \(t=k/|v|\), \(k\in2\mathbb Z\). This is nonnegative for \(t\) greater than the fixed support threshold. For each of the nine normals,
 \[

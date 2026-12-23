@@ -18,7 +18,7 @@
  0\le \operatorname{Cov}_{D,0}(B_e,Y^{2k})
        \le k(2k-1)!!\,v_D^{\,k-1}L_e ,\qquad k\ge1 .
 \]
-这使用的辅助键仅用于取导数，(1) 的各项均在原穿孔律及其物理外场下计算。将这些不等式乘 \(s^{2k}/(2k)!\) 求和，低端保留 \(k=1\)，再除 \(M_D(s)\)。最后一步来自实轴 Lee–Yang 压力界 \(\log M_D(s)\ge v_Ds^2/2-d_Ds^4/24\)，也可逐个零点应用 \(\log(1+x)\ge x-x^2/2\)。[有序 Wick 增量定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md) · [本单元的模型比较与使用范围](source-geometry.md) · [原实场压力及零点规范](magnetic-tail.md)
+这使用的辅助键仅用于取导数，(1) 的各项均在原穿孔律及其物理外场下计算。将这些不等式乘 \(s^{2k}/(2k)!\) 求和，低端保留 \(k=1\)，再除 \(M_D(s)\)。最后一步来自实轴 Lee–Yang 压力界 \(\log M_D(s)\ge v_Ds^2/2-d_Ds^4/24\)，也可逐个零点应用 \(\log(1+x)\ge x-x^2/2\)。[有序 Wick 增量定理](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md) · [本单元的模型比较与使用范围](source-geometry.md) · [原实场压力及零点规范](magnetic-tail.md)
 
 每枚单点磁腿还满足全轴下界。写 \(F_i=E_{D,0}(Y\sigma_i)\)、\(m_i(s)=E_{D,s}\sigma_i\)，则对 \(s\ge0\)
 \[

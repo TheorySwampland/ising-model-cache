@@ -57,7 +57,7 @@ $$
  B_R\le C\big[\sqrt{D_R}\,\rho^{3/4}+D_R\rho^{-3/2}\big]\le C D_R^{2/3},\qquad \rho=\min(1,D_R^{2/9}). \tag{6}
 $$
 
-固定配对正性以及两种逐对四点界在原图上使用。清除以后仅调用 (4) 的退火界，不要求余图仍有平移对称性。[固定配对四点正性，§1](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+固定配对正性以及两种逐对四点界在原图上使用。清除以后仅调用 (4) 的退火界，不要求余图仍有平移对称性。[固定配对四点正性，§1](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 向后看剩余强度 $\tau=T-t>0$，以跳前 $K,f$ 定义 $\beta_\tau=(K+\tau^{-1}I)^{-1}f$。真实余图的增广协方差正半定，给 $f\in\operatorname{Ran}K$、$f^{\mathsf T}K^+f\le\operatorname{Var}_{H_{t-}}U\le C$。由谱演算 $\|\beta_\tau\|_2\le C\sqrt\tau$。为控制其坐标，令 $\rho=c(1+\tau)^{-2/3}$，按 $1+|i-j|_\infty\le\rho R$ 拆 $K=K_{\rm near}+K_{\rm far}$。余图逐项由原图上盖，故 $\|K_{\rm near}\|_{\infty\to\infty}\le C\rho^{3/2}\le (2\tau)^{-1}$。远区逐行平方和至多 $C N^{-1}\log(2+1/\rho)$，因为 $a^2G(d)^2\le C N^{-1}(1+|d|_\infty)^{-3}$。当 $\rho R<1$ 时全行的对数至多 $C\log(2+1/\rho)$，同一界适用。将 $\beta_\tau=\tau(f-K\beta_\tau)$ 的近区项吸收到左边，得到
 

@@ -79,7 +79,7 @@
  w\le C D_R^{-1/4}\chi_R^{-1/2}(\log R)^{-3\varepsilon/2}.           \tag{6}
 \]
 
-[原自由盒方差截取，式 (W3)–(W6)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md) · [临界截断易感率的全尺度下界](spatial-field-screen.md)
+[原自由盒方差截取，式 (W3)–(W6)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md) · [临界截断易感率的全尺度下界](spatial-field-screen.md)
 
 对 \(d_H(b)\) 求导恰得 \(d_H'(b)=-\operatorname{Cov}_b(E,H_{4,b}(Y))\)。对每个温度分别先用有限图时间积分，再用这个导数，得到有符号的精确面积
 
@@ -139,7 +139,7 @@
                     +\frac{z_R^{3/2}}{\sqrt{\chi(b)}}\right].
 \]
 
-在 \(\tilde b_1\) 有 \(\chi(\tilde b_1)\ge c\chi_R\)，且 \(\chi_R^2\le C R^3 B_R^c\)，故得到所需宽度。这是已有同尺度热泡估计的截断盒版本。[单尺度热积分，式 (NMT13)–(NMT17)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md)
+在 \(\tilde b_1\) 有 \(\chi(\tilde b_1)\ge c\chi_R\)，且 \(\chi_R^2\le C R^3 B_R^c\)，故得到所需宽度。这是已有同尺度热泡估计的截断盒版本。[单尺度热积分，式 (NMT13)–(NMT17)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md)
 
 在已有的一列无界原电流尺度令 \(a_R=\chi_R/R^{3/2}\)、\(l_R=\log(2+R)\)。同一列有 \(B_{C_1R}^c\le C a_R^2 l_R\)、\(D_R\ge c a_R R^{-1/2}l_R^{-1}\)，其中 \(C_1>2K_0+2\) 固定。第一项来自该尺度的 \(3/2\) 次过去半径包络，延伸到所需固定倍半径用轴向单调性。第二项只取同一组宏观端点窗中的单壳下界。有限盒在全部 \(b\le\beta_c\) 有 \(\operatorname{Var}_{H,b}E\le C R^3 B^c_{C_1R}\)，由对每一对键使用 Lebowitz、随后以临界二点上盖所有磁腿得到。故 (11) 的误差还至多 \(C\tilde w\sqrt{TR^3 B^c_{C_1R}/\chi_R}\)，正是 (9) 的热信息估计用于此固定盒。
 
@@ -183,7 +183,7 @@
  \le C\sqrt{d R^3 B^c_{C_1 R}} .
 \]
 
-这里用的是该估计耗尽前的形式，有限图实际方差与其自归一四点缺口恰合为 \(\sqrt{d_H(b)}\)，并用 \(d_H(b)\le d\)。常数对 \(\tilde b_1\ge\beta_c/2\) 一致，这一条件由 \(\chi(\tilde b_1)\ge c\chi_R\) 保证。积分左端是 \(1/4\)，再代入 \(\tilde w\le C B_R^c/\chi_R\)，就有 \(d\ge c\chi_R^2/[R^3(B^c_{C_1R})^3]\)，即 (13) 第二项。[有限图热斜率，式 (U7) 前的推导](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
+这里用的是该估计耗尽前的形式，有限图实际方差与其自归一四点缺口恰合为 \(\sqrt{d_H(b)}\)，并用 \(d_H(b)\le d\)。常数对 \(\tilde b_1\ge\beta_c/2\) 一致，这一条件由 \(\chi(\tilde b_1)\ge c\chi_R\) 保证。积分左端是 \(1/4\)，再代入 \(\tilde w\le C B_R^c/\chi_R\)，就有 \(d\ge c\chi_R^2/[R^3(B^c_{C_1R})^3]\)，即 (13) 第二项。[有限图热斜率，式 (U7) 前的推导](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md)
 
 现按同一盒子的四阶读数选 \(b'_1,b'_2\)，使 \(d_H(b'_1)=d/4,d_H(b'_2)=d/2\)。高温初值 \(2\sum a_i^4\) 相对 (13) 趋零，故两端严格亚临界。置 \(w'=b'_2-b'_1\)。由 \(\chi(b'_1)\ge c\sqrt d\,\chi_R\) 及 (11) 后的单尺度热积分，
 

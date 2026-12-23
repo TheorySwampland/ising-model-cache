@@ -24,7 +24,7 @@ $$
 \mathcal A=\{S\subset Q_{M_0R},\ N:=|S|\ge b\lambda/B\}
 $$
 
-的概率至少 $1/2$。确实，可将参考测度中两种坏事件的概率各压到密度比上界倒数的四分之一。[带源质量与包含 NMT4–NMT5](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) · [原端点密度比较](../../critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md)
+的概率至少 $1/2$。确实，可将参考测度中两种坏事件的概率各压到密度比上界倒数的四分之一。[带源质量与包含 NMT4–NMT5](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) · [原端点密度比较](../../critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md)
 
 在任意固定倍数 $T$ 的空间范围内，所选 SQ 尺度还有 $G(z)\ge c_T h$（$|z|_1\le TR$）。为见超出原 SQ 裕量时的结论，用同一枚固定非负空间切片 $X$。$C(t)=\langle X,e^{-tRH}X\rangle$ 的 $C(0)\le C_0$、$C(1)\ge c_0$；谱正性与 Jensen 给 $C(T)\ge C(0)[C(1)/C(0)]^T$ 于整数 $T\ge1$。每一条跨切片腿由轴向 $G(TRe_1)$ 上界；切片两份系数和之积为 $O(b_R^2R^6)=O(1/h)$。得轴向下界，再用 MMS 及轴向单调性。[原切片磁腿](interior-cylinder-scale.md)
 
@@ -49,7 +49,7 @@ E_\Gamma |S\cap U|^m
 D_m=2^{1-m}\left|(\operatorname{sech}^4)^{(2m-2)}(0)\right|. \tag{3}
 $$
 
-推导使用已建立的有限图全阶占据矩 OM2。先在红源的未归一化端点和中，以常数倍的全盒源 $w=1$ 上盖 $f_Af_B$，仍除以原红磁腿 $C_2\gtrsim R^3\lambda$。原生分量包含于加独立真空后的实际源分量。对后者的每个根 $k$，取测试率 $q_i=\epsilon{\bf1}_U(i)$，$\epsilon>0$ 取到 $\epsilon(G_\Gamma w)_i\le1$。OM2 上下齐次的 $\epsilon^m$ 可消去。最后按未归一化权重 $w_k(G_\Gamma w)_k$ 对根求和，得分子至多 $D_m F_U^{\mathsf T}(G_\Gamma|_{U\times U})^{m-1} F_U$，其中 $F=G_\Gamma w$。由 $\sup F\le C_M\lambda$ 及逐项非负的行和界即得 (3)。这只借增广上界，分母 $N$ 始终取原红记录自己的顶点数。[OM1–OM2 及完整推导](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) · [全阶 Ursell 单调性](https://arxiv.org/abs/2207.12247) · [该定理的勘误](https://arxiv.org/abs/2611.09151)
+推导使用已建立的有限图全阶占据矩 OM2。先在红源的未归一化端点和中，以常数倍的全盒源 $w=1$ 上盖 $f_Af_B$，仍除以原红磁腿 $C_2\gtrsim R^3\lambda$。原生分量包含于加独立真空后的实际源分量。对后者的每个根 $k$，取测试率 $q_i=\epsilon{\bf1}_U(i)$，$\epsilon>0$ 取到 $\epsilon(G_\Gamma w)_i\le1$。OM2 上下齐次的 $\epsilon^m$ 可消去。最后按未归一化权重 $w_k(G_\Gamma w)_k$ 对根求和，得分子至多 $D_m F_U^{\mathsf T}(G_\Gamma|_{U\times U})^{m-1} F_U$，其中 $F=G_\Gamma w$。由 $\sup F\le C_M\lambda$ 及逐项非负的行和界即得 (3)。这只借增广上界，分母 $N$ 始终取原红记录自己的顶点数。[OM1–OM2 及完整推导](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md) · [全阶 Ursell 单调性](https://arxiv.org/abs/2207.12247) · [该定理的勘误](https://arxiv.org/abs/2611.09151)
 
 以边长约 $r$ 的格盒覆盖 $Q_{M_0R}$ 并向各方向扩大一倍，覆盖重数有界。以 $a_j=|S\cap U_j|$ 计扩大盒中的原点数。由 (3)，$\sum_j E a_j^m\le C D_m\lambda\,\chi_{6\lceil r\rceil}^{m-1}$ 于 $1\le r\le C_{M_0}R$，其中 $\chi_r=\sum_{|z|_\infty\le r}G(z)$。同一记录上的 $r$ 内点对数至多 $\sum_j a_j^2$，且
 
@@ -66,9 +66,9 @@ E_\Gamma\sum_{|v-w|_\infty<r}\mu(v)\mu(w)
 \tag{4}
 $$
 
-这里用的是每个有限图上的全阶不等式，没有对随 $R$ 增长的场矩取连续极限。固定四阶的同样插值曾给出 $B^{4/3}/\lambda$ 的系数。[四阶插值 NLA13–NLA16](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-local-occupation-kernel-average.md)
+这里用的是每个有限图上的全阶不等式，没有对随 $R$ 增长的场矩取连续极限。固定四阶的同样插值曾给出 $B^{4/3}/\lambda$ 的系数。[四阶插值 NLA13–NLA16](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-local-occupation-kernel-average.md)
 
-对 $\mathcal E$ 按距离作二进分解。MMS 给半径 $r$ 壳上 $G\le C\chi_{Cr}/r^3$。用 (4) 的第二个上界后，所收的壳和满足 $\sum_{r=2^j\le C_{M_0}R} r^{-3}\chi_{Cr}^2\le C_{M_0}B$。这是把各二进内壳的 $G$ 平方和开根后，与可和权 $2^{-3j/2}$ 卷积的离散 Hardy 不等式；在固定倍数的 $R$ 内，高斯截权有正下界。原点另付 $1/N\le C B/\lambda$。于是 $E\mathcal E\le C L^2B^2/\lambda$，代入 (2) 得 (1) 第一式。[壳平方和 NBS7–NBS13](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-kernel-bubble-summation.md)
+对 $\mathcal E$ 按距离作二进分解。MMS 给半径 $r$ 壳上 $G\le C\chi_{Cr}/r^3$。用 (4) 的第二个上界后，所收的壳和满足 $\sum_{r=2^j\le C_{M_0}R} r^{-3}\chi_{Cr}^2\le C_{M_0}B$。这是把各二进内壳的 $G$ 平方和开根后，与可和权 $2^{-3j/2}$ 卷积的离散 Hardy 不等式；在固定倍数的 $R$ 内，高斯截权有正下界。原点另付 $1/N\le C B/\lambda$。于是 $E\mathcal E\le C L^2B^2/\lambda$，代入 (2) 得 (1) 第一式。[壳平方和 NBS7–NBS13](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-kernel-bubble-summation.md)
 
 在 SQ 上 $\lambda\asymp R^3h$，且 $B\le C A^2\log(2+R)$：记录内平方壳求和，记录外用轴向单调性及高斯尾。红外还给 $A\le C R^{1/2}$，故 $L\le C\log(2+R)$。第一式至少给 $c A^{-2}\log(2+R)^{-4}$；[路径下界](tetrahedron-contact.md)同时给 $c A R^{-1/2}/\log(2+R)$。取两者按 $1/3,2/3$ 的加权几何平均即得 (1) 第二式。$A$ 有界时保留 $L=O(1+\log\log(3+R))$ 即得所述对数改进。这些已付下界均可趋零。
 
@@ -82,7 +82,7 @@ p_o\ \ge\ c_\varepsilon R^{-(\sqrt{13}-3)/2-\varepsilon}.
 $$
 
 外盒、耦合和四枚宏观磁源与 (1) 相同。设 $q(k)=G(ke_1)$，以
-$p_*=\liminf_{k\to\infty}[-\log q(k)]/\log k$ 记录最慢的多项式衰减。红外及原 SQ 下界给 $1\le p_*\le3/2$，无需假定比值有极限。任取小 $\delta>0$，全尺度有 $G(z)\le C_\delta(1+|z|_\infty)^{-p_*+\delta}$。还有一条 SQ 子列满足 $h\ge c_\delta R^{-p_*-\delta}$。若 $p_*<3/2$，取足够小的 $\delta<3/2-p_*$，在 $q(n)\ge n^{-p_*-\delta}$ 的无界时刻选此前 $(1+k)^{3/2}q(k)$ 的最大值点 $k$。这些记录无界，且该最大值至少是 $c(1+k)^{3/2-p_*-\delta}$；取 $R=\lfloor k/16\rfloor$。若 $p_*=3/2$ 则原 SQ 即可。[实际记录的两种选择](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)
+$p_*=\liminf_{k\to\infty}[-\log q(k)]/\log k$ 记录最慢的多项式衰减。红外及原 SQ 下界给 $1\le p_*\le3/2$，无需假定比值有极限。任取小 $\delta>0$，全尺度有 $G(z)\le C_\delta(1+|z|_\infty)^{-p_*+\delta}$。还有一条 SQ 子列满足 $h\ge c_\delta R^{-p_*-\delta}$。若 $p_*<3/2$，取足够小的 $\delta<3/2-p_*$，在 $q(n)\ge n^{-p_*-\delta}$ 的无界时刻选此前 $(1+k)^{3/2}q(k)$ 的最大值点 $k$。这些记录无界，且该最大值至少是 $c(1+k)^{3/2-p_*-\delta}$；取 $R=\lfloor k/16\rfloor$。若 $p_*=3/2$ 则原 SQ 即可。[实际记录的两种选择](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)
 
 写 $p=p_*$。在所选子列，$\lambda\ge c R^{3-p-\delta}$，$\chi_r\le C_\delta (1+r)^{3-p+\delta}$，$B\le C_\delta R^{3-2p+2\delta}$，故 $L^2 B/\lambda\le C_\delta R^{-p+4\delta}$。取 $k=p/(3-p)$，把能量和分在 $r_*=R^k$。在此以下的二进壳，用 (4) 的第二项与全尺度二点上界，每壳至多 $C_\delta R^{-p+4\delta}r^{3-2p+2\delta}$。增长幂严格正，求和至 $r_*$ 花 $C_\delta R^{-kp+(4+2k)\delta}$，对角点已包含。在此以上用单位总质量及二点上界，至多 $C_\delta R^{-kp+k\delta}$。所以 (2) 给
 

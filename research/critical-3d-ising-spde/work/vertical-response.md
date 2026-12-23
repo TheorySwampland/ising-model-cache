@@ -16,7 +16,7 @@
  \mathbb E e^{\gamma Y_1Y_2}\ \le Z(\gamma)\ \le
           \det(I-\gamma^2 T^2)^{-1/2}\qquad(0\le\gamma<1).            \tag{1}
 \]
-左式在 \(\gamma=1\) 也成立。事实上 \(O=\langle X_1,X_2\rangle\)，其中 \(X=W^{1/2}\sigma,\ u\cdot X=Y\)。两份 \(X\) 独立，故第 \(k\) 阶矩是 \(\|\mathbb E X^{\otimes k}\|^2\)。正交投影至 \(u^{\otimes k}\) 只会减小平方范数，逐项相加得到下界。上界在格点坐标里求同一平方范数。每个自旋偶矩非负且至多为协方差 \(G\) 的高斯 Wick 矩，奇矩为零。因此可把每个格点指标的平方逐项用高斯矩平方上盖。两份独立高斯的内积矩母函数正是右式。在有源电流占据中使用过同一类双层竖键，既有估计适用于特定次临界强度。这里将给定的普通磁化精确地放进竖键的主模。[普通自旋 Wick 上界](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md) · [双层电流表示](../../critical-3d-ising-non-gaussian-tangent/work/native-replica-occupation.md)
+左式在 \(\gamma=1\) 也成立。事实上 \(O=\langle X_1,X_2\rangle\)，其中 \(X=W^{1/2}\sigma,\ u\cdot X=Y\)。两份 \(X\) 独立，故第 \(k\) 阶矩是 \(\|\mathbb E X^{\otimes k}\|^2\)。正交投影至 \(u^{\otimes k}\) 只会减小平方范数，逐项相加得到下界。上界在格点坐标里求同一平方范数。每个自旋偶矩非负且至多为协方差 \(G\) 的高斯 Wick 矩，奇矩为零。因此可把每个格点指标的平方逐项用高斯矩平方上盖。两份独立高斯的内积矩母函数正是右式。在有源电流占据中使用过同一类双层竖键，既有估计适用于特定次临界强度。这里将给定的普通磁化精确地放进竖键的主模。[普通自旋 Wick 上界](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md) · [双层电流表示](../../critical-3d-ising-non-gaussian-tangent/work/native-replica-occupation.md)
 
 在满足以下两个已知空间估计的记录上，右式其余所有特征值只花固定因子。取 \(h_R=\chi_R/R^3\)，在探针支撑的差集有 \(G(i,j)\ge c h_R\)，并有 \(\sum_{|z|_\infty\le C_\varphi R}G(0,z)^2\le C R^3 h_R^2\)。这些估计在 \(p_*<3/2\) 的严格记录上成立，必要时以固定比例缩放记录半径使它覆盖整枚固定探针。定倍比较及内区包络给 \(c\sqrt{h_R}\le F_i\le C\sqrt{h_R}\)，因此 \(w_i\le C/\chi_R\)，\(\operatorname{Tr}(T^2)\le C\)。相似的随机矩阵为
 \[

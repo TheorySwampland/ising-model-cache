@@ -105,7 +105,7 @@ $$
                         \prod_{ij\in\gamma}G(x_i-x_j). \tag{7}
 $$
 
-固定阶的推导与[四个标记的圈乘积界 (2)、(3)](vacuum-magnetic-angle.md)相同。以 $x_1$ 为双真空根，给其它 $k-1$ 个标记各施加两次外场导数。保留 $k-1$ 个同标记二阶导数的乘积，得同簇概率至多 $2^{1-k}$ 乘符号正确的 $2k$ 阶 Ursell 函数，各标记重复两次。按原有限阶 Ursell 分拆式逐步将高次因子分成两点，并按一条从两个 $x_1$ 槽出发返回的 Euler 迹选分拆口，使每个末项保持连通。其余标记度数各为二，所以每个末项恰给 (7) 的一个圈。项数只依赖固定的 $k$；重复物理顶点可保留不同形式槽。[全阶分拆 OM9–OM13](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)
+固定阶的推导与[四个标记的圈乘积界 (2)、(3)](vacuum-magnetic-angle.md)相同。以 $x_1$ 为双真空根，给其它 $k-1$ 个标记各施加两次外场导数。保留 $k-1$ 个同标记二阶导数的乘积，得同簇概率至多 $2^{1-k}$ 乘符号正确的 $2k$ 阶 Ursell 函数，各标记重复两次。按原有限阶 Ursell 分拆式逐步将高次因子分成两点，并按一条从两个 $x_1$ 槽出发返回的 Euler 迹选分拆口，使每个末项保持连通。其余标记度数各为二，所以每个末项恰给 (7) 的一个圈。项数只依赖固定的 $k$；重复物理顶点可保留不同形式槽。[全阶分拆 OM9–OM13](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)
 
 在成功输出的物理图中，$e_j$ 是有唯一相对次序的二对二割桥。用[实际补边的输出密度 (2)](source-switching-entropy.md)，对大小恰为 $k$ 的项，将其条件选路概率上盖为 (7)。此上盖与物理图的奇偶和补边无关。再用[交叉配对的有序切桥式 (4)](source-contact-bridge.md)。每道桥的 $\sinh^2\beta_c$ 恰抵输出密度的开闭赔率。边端之间一步的位移、方向和四外端的源势计入常数，于是
 

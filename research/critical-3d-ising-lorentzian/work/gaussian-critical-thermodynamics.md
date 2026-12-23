@@ -82,7 +82,7 @@
  \qquad(r_0\le r\le c_1 L(\beta)). \tag{4a}
 \]
 
-第二式用 \(s_{\beta,r}\ge c r^3q_\beta(r)\)，调整指数系数即可。取 \(r\asymp L(\beta)\) 且位于所允许的范围，由 \(s_{\beta,r}\le\chi(t,0)\) 和 (3) 得 \(L(\beta_c-t)\le C t^{-3/2}e^{-cJ(1/t)}\)。反向，在半径 \(O(L)\) 的见证集用一次 Simon–Lieb，求和给 \(\chi(t,0)\le s_{\beta,CL}+\chi(t,0)/4\)。伸缩红外随即给 \(L(\beta_c-t)\ge c\sqrt{\chi(t,0)}e^{c'J(\chi(t,0))}\)。这些是原模型锐长度的两侧预算，仍容许纯幂或更快衰减的 Coulomb 振幅。[Duminil-Copin–Panis，定理 1.3 与注 2.6](https://arxiv.org/html/2404.05700v2) · [原格已有的临界 \(s_r/r^{4/3}\) 发散](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+第二式用 \(s_{\beta,r}\ge c r^3q_\beta(r)\)，调整指数系数即可。取 \(r\asymp L(\beta)\) 且位于所允许的范围，由 \(s_{\beta,r}\le\chi(t,0)\) 和 (3) 得 \(L(\beta_c-t)\le C t^{-3/2}e^{-cJ(1/t)}\)。反向，在半径 \(O(L)\) 的见证集用一次 Simon–Lieb，求和给 \(\chi(t,0)\le s_{\beta,CL}+\chi(t,0)/4\)。伸缩红外随即给 \(L(\beta_c-t)\ge c\sqrt{\chi(t,0)}e^{c'J(\chi(t,0))}\)。这些是原模型锐长度的两侧预算，仍容许纯幂或更快衰减的 Coulomb 振幅。[Duminil-Copin–Panis，定理 1.3 与注 2.6](https://arxiv.org/html/2404.05700v2) · [原格已有的临界 \(s_r/r^{4/3}\) 发散](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 ## 以实际零场四阶缺口给等温线定价
 

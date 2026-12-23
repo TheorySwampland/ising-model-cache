@@ -40,7 +40,7 @@ p_R(y)=\frac12 E\sum_C (u_C-w_C)\,
                  {\bf1}_{\,Z_C-v_C<y<Z_C+v_C} . \tag{2}
 \]
 
-条件于 FK 几何及其余颜色，对 \(\epsilon_C\) 作两点平均就得到 (2)。端点约定只影响零测集。任意 Borel 门 \(I\) 的有符号质量 \(\int_I p_R\) 是这些真实区间与 \(I\) 的重叠长度按 \((u_C-w_C)/2\) 计价后的平均。\(\int p_R=h_R\)，因为每个区间长 \(2v_C\)。先固定尺度耗尽自由盒也给相同公式。旧库已有单个正磁化按簇质量平方偏置及整簇符号均匀插值的零偏表示。这里关键的是三个不同位置的固定源、壳投影的减项以及对**整条有符号区间密度**的原四点控制。[普通 FK 的簇颜色及单源零偏插值](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#2-cluster-source-marks-and-zero-bias)
+条件于 FK 几何及其余颜色，对 \(\epsilon_C\) 作两点平均就得到 (2)。端点约定只影响零测集。任意 Borel 门 \(I\) 的有符号质量 \(\int_I p_R\) 是这些真实区间与 \(I\) 的重叠长度按 \((u_C-w_C)/2\) 计价后的平均。\(\int p_R=h_R\)，因为每个区间长 \(2v_C\)。先固定尺度耗尽自由盒也给相同公式。旧库已有单个正磁化按簇质量平方偏置及整簇符号均匀插值的零偏表示。这里关键的是三个不同位置的固定源、壳投影的减项以及对**整条有符号区间密度**的原四点控制。[普通 FK 的簇颜色及单源零偏插值](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#2-cluster-source-marks-and-zero-bias)
 
 ## 一枚固定磁化控制全部阈值
 

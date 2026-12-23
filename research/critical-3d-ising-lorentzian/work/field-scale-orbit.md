@@ -28,7 +28,7 @@ GHS 和 GKS 从两侧给 \(G_c(x)-m(h)^2\le\tau_h(x)\le G_c(x)\)。前一侧是�
  \tag{3}
 \]
 
-末项用原格已得 \(s_R/R^{4/3}\to\infty\)。特别在 \(A_R\to\infty\) 的记录，右侧是 \(C_K/(\sqrt R A_R)\)。若正则变化 \(q(r)=r^{-p}\ell(r)\)，直接代入则为 \(O_K(R^{p-2}/\ell(R))\)。[滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3) · [原格全尺度易感率的严格改进](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+末项用原格已得 \(s_R/R^{4/3}\to\infty\)。特别在 \(A_R\to\infty\) 的记录，右侧是 \(C_K/(\sqrt R A_R)\)。若正则变化 \(q(r)=r^{-p}\ell(r)\)，直接代入则为 \(O_K(R^{p-2}/\ell(R))\)。[滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3) · [原格全尺度易感率的严格改进](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 ## 非零频率的原格上界及下界
 
@@ -47,7 +47,7 @@ GHS 和 GKS 从两侧给 \(G_c(x)-m(h)^2\le\tau_h(x)\le G_c(x)\)。前一侧是�
        \qquad q(n)=G_c(ne_1).
 \]
 
-截断自旋 \(\sigma_x-m(h)\) 仍是相同反射的局部对称插入。将法向间距保留一半作两个自配对，其余转移乘子在 \([0,1]\) 上为 \(z^{c l}(1-z)^j\)，至多 \(C_j l^{-j}\)。两个对角反射配对均由 GHS 与 MMS 上盖于 \(q(\lfloor c'l\rfloor)\)。面对角方向用两个相邻格镜面的合成作整数法向平移，正性估计与零场相同，齐次磁场保持这些反射。[反射正矩的法向差分与锥分片，式 F5–F6](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md) · [原格逐壳 Fourier 分部](rotation-spectral-reserve.md)
+截断自旋 \(\sigma_x-m(h)\) 仍是相同反射的局部对称插入。将法向间距保留一半作两个自配对，其余转移乘子在 \([0,1]\) 上为 \(z^{c l}(1-z)^j\)，至多 \(C_j l^{-j}\)。两个对角反射配对均由 GHS 与 MMS 上盖于 \(q(\lfloor c'l\rfloor)\)。面对角方向用两个相邻格镜面的合成作整数法向平移，正性估计与零场相同，齐次磁场保持这些反射。[反射正矩的法向差分与锥分片，式 F5–F6](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md) · [原格逐壳 Fourier 分部](rotation-spectral-reserve.md)
 
 在 \(|x|\le Cr\) 用 \(\tau_h\le G_c\) 求和。对其外半径 \(l\ge r\) 的每个光滑二进壳，以有限个平滑角分片同时保证 \(|w\cdot x|\ge c l\)、\(|1-e^{ik\cdot w}|\ge c|k|\)。若两个向量的主坐标不同，取这两坐标的和或差，余情形取同一主坐标或相应面对角法向。所用有限锥覆盖由前述原格分片保证。从该壳往 Fourier 侧作 \(j\) 次分部，花费至多 \(C_j l^3 q(\lfloor c'l\rfloor)(l/r)^{-j}\)。由 MMS 和滑动红外，该项至多 \(C_j s_r(l/r)^{2-j}\)。对 Fourier 一阶导数只多 \(l\)，在选定的 \(k\) 处先对原和乘 \(x_i\) 再分片。取 \(j>3\) 即得 (4)。固定 \(h>0\) 先耗尽原格，正场指数聚类保证原 Fourier 和与其导数有意义。
 
@@ -105,7 +105,7 @@ GHS 和 GKS 从两侧给 \(G_c(x)-m(h)^2\le\tau_h(x)\le G_c(x)\)。前一侧是�
  \tag{8}
 \]
 
-这里的三维结论来自按该临界包络重新估计正场骨架导数与冷侧锐长度，原论文的主要质量标度结论以 \(d\ge4\) 为假设。本节只使用既有 (8)。在上端点，每个固定 \(p<3/2\) 都有相应包络，\(D(p)\uparrow3/2\)。令 \(p\uparrow3/2\)，得 \(\limsup_{h\downarrow0}\log(1/\Delta_\sigma(h))/\log(1/h)\le4/9\)。[三维包络下的质量界，式 (1)–(3)、(24)–(27)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md) · [Panis 的原论文与维数范围](https://arxiv.org/abs/2608.24868) · [端点磁化与磁化率，式 (7)](ghost-crossover-scale.md)
+这里的三维结论来自按该临界包络重新估计正场骨架导数与冷侧锐长度，原论文的主要质量标度结论以 \(d\ge4\) 为假设。本节只使用既有 (8)。在上端点，每个固定 \(p<3/2\) 都有相应包络，\(D(p)\uparrow3/2\)。令 \(p\uparrow3/2\)，得 \(\limsup_{h\downarrow0}\log(1/\Delta_\sigma(h))/\log(1/h)\le4/9\)。[三维包络下的质量界，式 (1)–(3)、(24)–(27)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md) · [Panis 的原论文与维数范围](https://arxiv.org/abs/2608.24868) · [端点磁化与磁化率，式 (7)](ghost-crossover-scale.md)
 
 在严格的正则变化分支 \(q(r)=r^{-p_0}\ell(r)\)、\((5-\sqrt5)/2<p_0<3/2\)，(3) 还能判断 (8) 本身在固定磁探针尺度上的量级。可在 (8) 取任一固定 \((5-\sqrt5)/2<p<p_0\)，此时 \(D(p)<3-p_0\)，故
 

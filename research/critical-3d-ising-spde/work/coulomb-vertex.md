@@ -1,6 +1,6 @@
 # Coulomb 分支的首个四点顶角有非局域贡献
 
-2026-11-30，作者推导。假设原临界最近邻 Ising 自旋有正的经典 Coulomb 振幅 \(A_c\)。在此条件下，已有结果给出全尺度的高斯自由场极限，以及方差归一化 Binder 缺口 \(c_\varphi/\log(2+R)\le D_R\to0\)。对**缺口本身**取对数尺度平均，四点函数还有一个非零齐次首项。对它的四条腿各施加 Coulomb 逆协方差后，所得分布的支撑超出四个位置全相等的集合。因此可用四个局域格点 Laplacian 探针测出原物理缺口的正比例，其中至少两枚探针有固定正距离。该支撑结论不需要假设逐尺度展开、慢变化的 \(D_R\) 或旋转对称性。[Coulomb 场极限](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [全尺度四点下界及其原生容量来源](coulomb-screen.md)
+2026-11-30，作者推导。假设原临界最近邻 Ising 自旋有正的经典 Coulomb 振幅 \(A_c\)。在此条件下，已有结果给出全尺度的高斯自由场极限，以及方差归一化 Binder 缺口 \(c_\varphi/\log(2+R)\le D_R\to0\)。对**缺口本身**取对数尺度平均，四点函数还有一个非零齐次首项。对它的四条腿各施加 Coulomb 逆协方差后，所得分布的支撑超出四个位置全相等的集合。因此可用四个局域格点 Laplacian 探针测出原物理缺口的正比例，其中至少两枚探针有固定正距离。该支撑结论不需要假设逐尺度展开、慢变化的 \(D_R\) 或旋转对称性。[Coulomb 场极限](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [全尺度四点下界及其原生容量来源](coulomb-screen.md)
 
 ## 用原四点质量选择平均
 

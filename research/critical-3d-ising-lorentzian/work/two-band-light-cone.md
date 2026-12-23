@@ -1,6 +1,6 @@
 # 两个分离磁盘的中间动量功率在光锥上的迟滞响应
 
-设临界三维最近邻 Ising 自由态的轴向二点为 $q(R)=R^{-1}\ell(R)$，其中 $\ell$ 正慢变，且 $\Lambda_R=1+\sum_{j\le R}q(j)\to\infty$。方差等价规范使三维二点极限为 $1/|x|$。Potter 上界排除接触项，原场的 Coulomb 刚性引理在这支上给全部固定光滑磁化的 GFF 极限，锐时间测试通过切片连续性取得。以下只需这一零温转移族，$D_R=RH$。[该支的原格二点与谱预算](nonconstant-coulomb-response.md) · [原模型 Coulomb 刚性](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [切片的矩识别](sharp-time-trace.md)
+设临界三维最近邻 Ising 自由态的轴向二点为 $q(R)=R^{-1}\ell(R)$，其中 $\ell$ 正慢变，且 $\Lambda_R=1+\sum_{j\le R}q(j)\to\infty$。方差等价规范使三维二点极限为 $1/|x|$。Potter 上界排除接触项，原场的 Coulomb 刚性引理在这支上给全部固定光滑磁化的 GFF 极限，锐时间测试通过切片连续性取得。以下只需这一零温转移族，$D_R=RH$。[该支的原格二点与谱预算](nonconstant-coulomb-response.md) · [原模型 Coulomb 刚性](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [切片的矩识别](sharp-time-trace.md)
 
 在两个不同横向圆盘内取非负非零的 $a,b\in C_c^\infty(\mathbb R^2)$。早、晚两个算符都由同一张横向原自旋切片制备。用 $M_{a,R}(p)=(R^2\sqrt{q(R)})^{-1}\sum_x a(x/R)e^{ip\cdot x/R}\sigma_x$，取非负径向不增 $m\in C_c^\infty$ 在单位盘等于一，在半径二外为零。令
 $$

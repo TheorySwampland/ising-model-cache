@@ -130,7 +130,7 @@ MMS 上界及 \(\chi_r\ge c r^3q(r)\) 给
 \[
  |k|^2g_c(k)\le C[\log(1/|k|)]^{-\varepsilon},\qquad k\to0.           \tag{10}
 \]
-此处使用的轴夹估计包含非零坐标面动量。[临界动量密度与轴夹估计 (9)–(11)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
+此处使用的轴夹估计包含非零坐标面动量。[临界动量密度与轴夹估计 (9)–(11)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
 
 在零场 \(\beta<\beta_c\)，记 \(\xi_\beta^{-1}=-\lim_{r\to\infty}r^{-1}\log G_\beta(re_1)\)。轴向正转移谱的支撑能量至少为 \(1/\xi_\beta\)。取出 \(r-\lfloor r/2\rfloor\) 层的指数，再用温度单调性，得 \(G_\beta(re_1)\le e^{-r/(2\xi_\beta)}q(\lfloor r/2\rfloor)\)。MMS 及 (9) 给
 \[

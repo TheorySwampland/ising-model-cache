@@ -12,9 +12,9 @@ c(s)=\frac{s^2}{2}e^{-s^2/2}(1+e^{-s^2/2}),\qquad C(s)=s^2e^{s^2/2}.
 \tag{1}
 \]
 
-对于任意确定的非负根对权重，两边均可直接加权求和。取权重 \(a_xa_y\)，有 \(\sum a_xa_y T_{xy}(s)=1-\operatorname{Var}_sY\)，\(\sum a_xa_y H_{xy}=(3-\mathbb E_0Y^4)/2\)。已有 Lee–Yang 乘积给出更锋利的标量常数。式 (1) 的用途是保留根点的空间分辨率。[有限强度的标量比较](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-inverse-02.md) · [原场外场响应 CA9](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
+对于任意确定的非负根对权重，两边均可直接加权求和。取权重 \(a_xa_y\)，有 \(\sum a_xa_y T_{xy}(s)=1-\operatorname{Var}_sY\)，\(\sum a_xa_y H_{xy}=(3-\mathbb E_0Y^4)/2\)。已有 Lee–Yang 乘积给出更锋利的标量常数。式 (1) 的用途是保留根点的空间分辨率。[有限强度的标量比较](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-inverse-02.md) · [原场外场响应 CA9](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
 
-以下 (2) 的平方配分函数比沿用 [WR5](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md)，对 (3) 取源平均的恒等式已见[删域电荷原稿 (1)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md)。本稿复写这两步以固定归一化；随后用有序 Wick 增量作有限场的逐记录双边估计。
+以下 (2) 的平方配分函数比沿用 [WR5](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md)，对 (3) 取源平均的恒等式已见[删域电荷原稿 (1)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md)。本稿复写这两步以固定归一化；随后用有序 Wick 增量作有限场的逐记录双边估计。
 
 在零场取两路独立随机电流，源分别是 \(\{x\}\triangle\{y\}\) 和空集。令 \(C_x\) 为并支撑中包含 \(x\) 的顶点分量，保留孤立根。对 \(D\subset\Lambda\) 定义
 \[
@@ -44,7 +44,7 @@ H_{xy}=G_{xy}\,\mathbb E_0^{xy,\varnothing}\ell_{\Lambda\setminus C_x}.
 \le \frac{s^2}{2}e^{s^2/2}\ell_D .
 \tag{4}
 \]
-左界来自矩级数各系数的有序性及二次项。右界采用仓库的有序 Wick 增量比较。为处理被删顶点，将其作为孤点放回，起始探针在这些点取零。先在受限探针上将耦合加回，再在终图将探针恢复。第一步由有序 Wick 定理控制每个偶阶的矩增量。第二步用零场 Wick 上界，求和中新增的探针单项式系数均非负。第 \(2k\) 阶总增量至多为 \((2k-1)!!(1-v_D^k)\)，从而得到 (4)。这里采用的是仓库原稿的模型比较定理。[有序 Wick 增量，式 (3)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)
+左界来自矩级数各系数的有序性及二次项。右界采用仓库的有序 Wick 增量比较。为处理被删顶点，将其作为孤点放回，起始探针在这些点取零。先在受限探针上将耦合加回，再在终图将探针恢复。第一步由有序 Wick 定理控制每个偶阶的矩增量。第二步用零场 Wick 上界，求和中新增的探针单项式系数均非负。第 \(2k\) 阶总增量至多为 \((2k-1)!!(1-v_D^k)\)，从而得到 (4)。这里采用的是仓库原稿的模型比较定理。[有序 Wick 增量，式 (3)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)
 
 现在 \(1\le M_D\le M_\Lambda\le e^{s^2/2}\)。将 (4) 乘上 \((1+M_D/M_\Lambda)/M_\Lambda\)，便得
 \[
@@ -63,7 +63,7 @@ m_x(s)m_y(s)=
 +T_{xy}(s).
 \tag{6}
 \]
-第一项测量外场改变普通簇几何的效应。普通边分布服从正场随机簇倾斜，正场打开一条合并质量 \(b,b'\) 的边时，开闭比相对零场多乘 \(1+\tanh(sb)\tanh(sb')\)，由单调耦合得到 \(p_s\ge p_0\)。第二项是两个不同普通簇在正场下颜色同向的乘积响应。两项之和等于原始二点函数的增量，这给出 (6)。最后一项由 (2) 非负。已有仓库原稿给出物理边倾斜、标量方差/熵补偿及同场双电流鬼连接的校准。[普通边及条件颜色公式 MC3–MC8](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md) · [普通 FK 簇的磁响应](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/fk-magnetic-elasticity.md)
+第一项测量外场改变普通簇几何的效应。普通边分布服从正场随机簇倾斜，正场打开一条合并质量 \(b,b'\) 的边时，开闭比相对零场多乘 \(1+\tanh(sb)\tanh(sb')\)，由单调耦合得到 \(p_s\ge p_0\)。第二项是两个不同普通簇在正场下颜色同向的乘积响应。两项之和等于原始二点函数的增量，这给出 (6)。最后一项由 (2) 非负。已有仓库原稿给出物理边倾斜、标量方差/熵补偿及同场双电流鬼连接的校准。[普通边及条件颜色公式 MC3–MC8](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md) · [普通 FK 簇的磁响应](../../critical-3d-ising-conformal-limit-phase-2-session-6/work/fk-magnetic-elasticity.md)
 
 GHS 给 \(m_x(s)\le sg_x\)，另由 \(\langle \sigma_x\sinh(sY)\rangle_0\) 的非负 Taylor 系数得到 \(m_x(s)\ge s e^{-s^2/2}g_x\)。所以 \(\rho_x=a_xg_x\) 是总质量一的零场源分布，并且 (6) 每项乘 \(a_xa_y\) 后至多为 \(s^2\rho_x\rho_y\)。特别地，对任意确定的根对集合 \(E\)，单位强度外场中 \(E\) 能承担的几何补偿至多为 \((\rho\otimes\rho)(E)\)。该界付的是完整带源簇测度变化，且 \(E\) 以外没有负的 \(T_{xy}\) 能抵消 \(E\) 内的协方差损失。[GHS](https://doi.org/10.1063/1.1665211)
 

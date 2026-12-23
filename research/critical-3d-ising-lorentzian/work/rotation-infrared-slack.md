@@ -48,7 +48,7 @@ $$
 
 ## 任意正幂次内都存在真实远响应
 
-反设有 $s_j\downarrow0$ 及 $\int_{|k|\le s_j}D(k)d\bar k\le C s_j^{1+\delta}$。这已保证正 Coulomb 振幅。确实，在尺度 $t_j=s_j^{-1}$ 任取一枚非零非负光滑体磁化，以 $t_j^{-5/2}$ 归一。其未归一 Fourier 形状在 $|k|\le c s_j$ 上绝对值至少 $c' t_j^3$，而该球中 $\int\widehat G\,d\bar k\ge c''s_j$。因此所选磁化的方差在该子列有正常数下界。原最近邻模型的完整经典二点定理便给所有大尺度 $G(x)\asymp(1+|x|)^{-1}$ 和固定磁化测试的 Coulomb 高斯极限，振幅记为 $A>0$。[原经典场定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+反设有 $s_j\downarrow0$ 及 $\int_{|k|\le s_j}D(k)d\bar k\le C s_j^{1+\delta}$。这已保证正 Coulomb 振幅。确实，在尺度 $t_j=s_j^{-1}$ 任取一枚非零非负光滑体磁化，以 $t_j^{-5/2}$ 归一。其未归一 Fourier 形状在 $|k|\le c s_j$ 上绝对值至少 $c' t_j^3$，而该球中 $\int\widehat G\,d\bar k\ge c''s_j$。因此所选磁化的方差在该子列有正常数下界。原最近邻模型的完整经典二点定理便给所有大尺度 $G(x)\asymp(1+|x|)^{-1}$ 和固定磁化测试的 Coulomb 高斯极限，振幅记为 $A>0$。[原经典场定理](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 选 $0<d<1/20$ 使 $\alpha=1-d>1/(1+\delta)$，取 $r=\lfloor 10/s_j\rfloor$、$R=\lfloor r^{1/\alpha}\rfloor$、$L=R/r\asymp R^d$。早、远两枚非负光滑体源 $a,g_0$ 各在一个预定的不相交小球，留固定正距离，$V_R=R^{-5/2}\sum_y g_0(y/R)\sigma_y$。沿用三维体功率 $Q_R(L)$，这里单磁化改乘 $R^{-5/2}$，固定的振幅因子收入常数。选 $m=(\psi*\psi^\vee)/\|\psi\|_2^2$，其中 $\psi$ 为支撑在单位球的非负径向递减 $C_c^\infty$ 函数、$\psi^\vee(x)=\psi(-x)$。于是 $m(0)=1$、$0\le m\le1$，$m$ 径向递减且支撑于半径二，位置逆核 $\check m\ge0$、总质量为一。
 

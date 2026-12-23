@@ -9,7 +9,7 @@
  cR^{1/2}\le T\le CR^{5/6},\qquad S\le CR^{-4/3},\qquad a_*\le CR^{-13/6}.
  \tag{1}
 \]
-这些界只用于固定探针的空间计数和余项。磁化率取无限体积临界自由态的值。[磁化率推导](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) · [原始两点估计](https://arxiv.org/abs/2404.05700)
+这些界只用于固定探针的空间计数和余项。磁化率取无限体积临界自由态的值。[磁化率推导](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) · [原始两点估计](https://arxiv.org/abs/2404.05700)
 
 ## 全部保留构型上的消元
 

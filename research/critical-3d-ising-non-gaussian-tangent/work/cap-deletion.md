@@ -4,9 +4,9 @@
 
 ## 尖端之后的实际模型
 
-在有限图作可预测的尖端优先查询：每次查询尖端的一条未读边，奇回答使尖端跨过去，偶回答保持尖端，均删除该边。到消源之前，已读奇边有一条从原根到当前尖端 \(u\) 的奇边路；在完整记录条件下，未读图 \(H\) 上的奇边子图是真正的 \(\{u,b\}\) 源律。这是 [TIP4–7](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/tip-priority-current-transverse-budget.md) 的单色情形，也可直接把路径揭示的固定边权从高温展开约掉。
+在有限图作可预测的尖端优先查询：每次查询尖端的一条未读边，奇回答使尖端跨过去，偶回答保持尖端，均删除该边。到消源之前，已读奇边有一条从原根到当前尖端 \(u\) 的奇边路；在完整记录条件下，未读图 \(H\) 上的奇边子图是真正的 \(\{u,b\}\) 源律。这是 [TIP4–7](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/tip-priority-current-transverse-budget.md) 的单色情形，也可直接把路径揭示的固定边权从高温展开约掉。
 
-设尖端已访问第一盒，\(A\) 是与之分开的第二个子盒，不含 \(u,b\)，\(O=H\setminus A\)。[完整奇边分量比较 (3)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md) 给
+设尖端已访问第一盒，\(A\) 是与之分开的第二个子盒，不含 \(u,b\)，\(O=H\setminus A\)。[完整奇边分量比较 (3)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md) 给
 \[
  \mathbb P(\text{原根奇边簇访问 }A\mid\text{记录})
  \ \ge\ \mathbb P_H^{ub}(\text{剩余根簇访问 }A)

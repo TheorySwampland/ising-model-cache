@@ -51,7 +51,7 @@
 
 时间截断使用了同一读数的谱正性。在任一场下，包含零次项的时刻密度为 \(\langle C_a,(-\mathcal L_h)P_t C_a\rangle=\|(-\mathcal L_h)^{1/2}P_{t/2}C_a\|_2^2\le \tau_a\)。于是两份早期路径的总量至多 \(2T\tau_a\)。将 \(v_i\) 全换成 1 后，第 \(n\) 项的格点权至多 \(a^\mathsf TB^{n-1}a\le S b^{n-1}\)。对 \(n<\eta t,\ t\ge T\) 再用 \(e^{-t}t^n/n!\le 2^n e^{-t/2}\)，这部分至多 \(C_b S e^{-T/4}\)。在剩余 \(n\ge\eta T\) 中，若活跃次数不足一半则导数乘积至多 \(v_*^{n/2}\)。整段时间单纯形的积分为 \(\int_0^\infty e^{-t}t^n/n!\,dt=1\)，故再扣除的权重至多 \(C_b S\sum_{n\ge\eta T}2^{-n}\)。这给 (4)，其中总量用 (2) 在固定 \(R\) 先取盒极限。证明没有交换无穷时间积分和热力学极限。
 
-这个活跃条件对普通时空采样有实际限制。给定自旋，\(\ell_i\cdot z\) 的方差为 \(B_{ii}\)，均值为 \(B_{ii}\sigma_i+\beta\sum_{j\sim i}\sigma_j+h w_i\)。对方差一正源有 \(w_i\le1\)；阈值条件要求 \(|\ell_i\cdot z|\le\operatorname{arcosh}(2b)\)。直接用高斯尾，充分大而固定的 \(s\) 给 \(\sup_{i,\Lambda}\rho_h(v_i\ge v_*)\le 2e^{-c s^2}\)，零场也如此。式 (4) 却保留了至少半数访问活跃的响应路径。这里估计的是相互作用背景中的加权轨迹，允许各次访问高度相关。[辅助场单点边际的精确计算](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-instability.md)
+这个活跃条件对普通时空采样有实际限制。给定自旋，\(\ell_i\cdot z\) 的方差为 \(B_{ii}\)，均值为 \(B_{ii}\sigma_i+\beta\sum_{j\sim i}\sigma_j+h w_i\)。对方差一正源有 \(w_i\le1\)；阈值条件要求 \(|\ell_i\cdot z|\le\operatorname{arcosh}(2b)\)。直接用高斯尾，充分大而固定的 \(s\) 给 \(\sup_{i,\Lambda}\rho_h(v_i\ge v_*)\le 2e^{-c s^2}\)，零场也如此。式 (4) 却保留了至少半数访问活跃的响应路径。这里估计的是相互作用背景中的加权轨迹，允许各次访问高度相关。[辅助场单点边际的精确计算](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-instability.md)
 
 ## 在原临界尺度上的大小
 

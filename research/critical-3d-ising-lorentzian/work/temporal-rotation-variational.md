@@ -59,7 +59,7 @@ $$
        \frac{\omega^4}{\omega^2+|k|^2}|\widehat\phi(\omega,k)|^2
                             \frac{d\omega\,d^2k}{(2\pi)^3}.
 $$
-右侧因平面振子核仅有限范围，趋于 $E(F,F)\int |\partial_t\phi|^2$。选 $\phi(t,x)=b(t)a(x/L)$，先取上述极限，再令 $L\to\infty$。两边用同一空间体积除去后，其比由 $k$ 趋零和支配收敛确定，得到 (4)。这一步只用经典二点振幅和固定局部奇算子的原格投影，无需假设其它方差规范下的场为高斯。对 $F=\sigma_0$，$E(F,F)=\gamma$ 即原格旋转系数。[经典规范的二点识别](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+右侧因平面振子核仅有限范围，趋于 $E(F,F)\int |\partial_t\phi|^2$。选 $\phi(t,x)=b(t)a(x/L)$，先取上述极限，再令 $L\to\infty$。两边用同一空间体积除去后，其比由 $k$ 趋零和支配收敛确定，得到 (4)。这一步只用经典二点振幅和固定局部奇算子的原格投影，无需假设其它方差规范下的场为高斯。对 $F=\sigma_0$，$E(F,F)=\gamma$ 即原格旋转系数。[经典规范的二点识别](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 
 例如对 $F_A=\prod_{y\in A}\sigma_y$、$|A|$ 为奇，混合项还能直接用一枚切片自旋翻转来读。以 $w_x$ 为有界正的单翻转速度权，则
 $$

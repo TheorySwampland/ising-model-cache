@@ -39,7 +39,7 @@
    =1-\frac{\langle Y_1Y_2\rangle_\gamma}{\gamma V_\gamma}
    \le \frac1{\gamma V_\gamma} .\ }                                   \tag{4}
 \]
-分母不是逐样本的近似；式 (3) 的正权将 \(H\) 的格点差分精确积分成与 \(Y_2\) 的协方差。正响应随时间积分选取单点翻转的表示在原单层已有推导。这里底层链保留物理竖键，而被测的截断二点可在原**单层**有符号外场中重新采样。[原热浴的正响应记录](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md)
+分母不是逐样本的近似；式 (3) 的正权将 \(H\) 的格点差分精确积分成与 \(Y_2\) 的协方差。正响应随时间积分选取单点翻转的表示在原单层已有推导。这里底层链保留物理竖键，而被测的截断二点可在原**单层**有符号外场中重新采样。[原热浴的正响应记录](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md)
 
 另一方面记录的年龄满足
 \[

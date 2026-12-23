@@ -8,7 +8,7 @@ $$
  R G(\lfloor Rv\rfloor)\longrightarrow A/|v|_2\qquad(v\ne0),
 $$
 
-在避开原点的紧集上一致。原三维分布二点极限给出右侧密度，格点加性梯度 $O((1+|x|)^{-2})$ 将其提升至该一致收敛。[临界 Coulomb 规范的二点与场极限](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [临界格点梯度，命题 5.9](https://arxiv.org/html/1912.07973v4#S5.SS5)
+在避开原点的紧集上一致。原三维分布二点极限给出右侧密度，格点加性梯度 $O((1+|x|)^{-2})$ 将其提升至该一致收敛。[临界 Coulomb 规范的二点与场极限](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [临界格点梯度，命题 5.9](https://arxiv.org/html/1912.07973v4#S5.SS5)
 
 取 $f,g,h\in C_c^\infty(\mathbb R^2)$ 非负非零，支撑在三个互异小盘。选有界正时间开区间 $I$，使 $x,y,z$ 分别在这三枚支撑、$s\in\bar I$ 时，均有 $|x-y|_2<s<|x-z|_2$，两侧留固定余量。取非零格点位移 $u_R$，允许 $|u_R|\to\infty$。记 $\sigma_x$ 为时间零层的自旋算符，定义
 

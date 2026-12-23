@@ -183,7 +183,7 @@ $$
 
 原格二进半径的协方差聚点集 $\mathcal K_2$ 是内部链传递的。可直接看实际序列 $C_{2^n}$，其至 $\mathcal K_2$ 的距离趋零，相邻两项是同一个放缩的连续作用。对 $\mathcal K_2$ 中任意两点以及任意小的容差，选实际轨道在充分晚时刻先后接近两点，将其间每一项替成附近的聚点，由紧性及一致连续性得到一条容差内的伪轨道。尺度作用也可先在测试方差归一的紧场轨道上作，再投影到立方质量归一的协方差；所有极限在 $\partial(sQ)$ 上无质量。若 $\xi\in\mathcal K_2$ 有 $D(\mathcal D_2\xi)>D(\xi)$，在这两个值之间选一个不同于 $1,2,4$ 的数 $l$。$|D-l|\le 2\delta$ 内的增量有共同正下界，只要 $\delta>0$ 充分小。离开此带时 $D$ 亦不会下降。取小步误差，任一伪轨道都不能从 $D>l+\delta$ 回到 $D<l-\delta$，与链传递矛盾。故 $\mathcal K_2$ 只含上述三个固定点中的一个。
 
-若该点为白噪声或 $r^{-2}$，实际 $\chi_{2^{n+1}}/\chi_{2^n}$ 分别趋于 $1$ 或 $2$，从而 $\chi_{2^n}=2^{o(n)}$ 或 $2^{n+o(n)}$。二者均违背原临界格的 $\chi_R/R^{4/3}\to\infty$。所以二进协方差全程趋于 Coulomb。将任意半径写成 $2^ns$，抽取 $s\in[1,2]$ 的收敛子列，原尺度作用把此结论送至全部半径。离原点的二点局部一致收敛给 $R^3q(R)/\chi_R$ 趋于正常数，翻倍比给 $\chi_R=R^{2+o(1)}$，故 $p_*=\liminf[-\log q(R)]/\log R=1$。[全尺度的临界易感率下界](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [原二点穿孔紧性](gaussian-scale-orbit.md)
+若该点为白噪声或 $r^{-2}$，实际 $\chi_{2^{n+1}}/\chi_{2^n}$ 分别趋于 $1$ 或 $2$，从而 $\chi_{2^n}=2^{o(n)}$ 或 $2^{n+o(n)}$。二者均违背原临界格的 $\chi_R/R^{4/3}\to\infty$。所以二进协方差全程趋于 Coulomb。将任意半径写成 $2^ns$，抽取 $s\in[1,2]$ 的收敛子列，原尺度作用把此结论送至全部半径。离原点的二点局部一致收敛给 $R^3q(R)/\chi_R$ 趋于正常数，翻倍比给 $\chi_R=R^{2+o(1)}$，故 $p_*=\liminf[-\log q(R)]/\log R=1$。[全尺度的临界易感率下界](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) · [原二点穿孔紧性](gaussian-scale-orbit.md)
 
 **结论。** 若原模型有任一非 Coulomb 协方差切点，特别是 $p_*>1$ 时，就有一列实际尺度使分离磁腿平方在一个固定的严格类时开窗中有常数级内尾。此结论允许该列并非 SQ，亦无需一个切点本身具有连续尺度对称性。
 

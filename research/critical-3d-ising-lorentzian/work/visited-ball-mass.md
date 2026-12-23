@@ -20,7 +20,7 @@ $$
 
 ## 访问迫使冷区出现长连接
 
-先固定实际的红端点 $a,b$。[内盒任意两点下界](interior-point-correlation.md)给 $G_\Gamma(a,b)\ge c_{\delta,M}h_R$，$h_R\gtrsim R^{-3/2}$。在 $E(U)\cap E(\Gamma)$ 上把 $t_c=\tanh\beta_c$ 换为 $t_c e^{-u}$，其余键保持原值。齐次冷区耦合记为 $\beta(u)=\operatorname{arctanh}(t_ce^{-u})$，$\beta_c-\beta(u)\asymp u$ 于 $0<u\le u_0$。完整记录的未归一化权重为 $t^\xi Z_{\rm ev}(\Gamma\setminus S)/Z_{\rm ev}(\Gamma)$。任意选定键减弱时，后一个比值增大或不变。这源于 GKS 的偶图边占据导数比较。因此对原模型中的事件 $x\in S,\ m_x(r)\le m$，其未归一化质量至多是混合耦合下 $x\in S$ 的未归一化质量乘 $e^{um}$。比较对每条记录逐项成立，允许保留访问点指示函数。[完整记录的局部衰减比较](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md)
+先固定实际的红端点 $a,b$。[内盒任意两点下界](interior-point-correlation.md)给 $G_\Gamma(a,b)\ge c_{\delta,M}h_R$，$h_R\gtrsim R^{-3/2}$。在 $E(U)\cap E(\Gamma)$ 上把 $t_c=\tanh\beta_c$ 换为 $t_c e^{-u}$，其余键保持原值。齐次冷区耦合记为 $\beta(u)=\operatorname{arctanh}(t_ce^{-u})$，$\beta_c-\beta(u)\asymp u$ 于 $0<u\le u_0$。完整记录的未归一化权重为 $t^\xi Z_{\rm ev}(\Gamma\setminus S)/Z_{\rm ev}(\Gamma)$。任意选定键减弱时，后一个比值增大或不变。这源于 GKS 的偶图边占据导数比较。因此对原模型中的事件 $x\in S,\ m_x(r)\le m$，其未归一化质量至多是混合耦合下 $x\in S$ 的未归一化质量乘 $e^{um}$。比较对每条记录逐项成立，允许保留访问点指示函数。[完整记录的局部衰减比较](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md)
 
 混合耦合的自由 FK 模型满足 $G_{\Gamma,u}(a,b)=\phi_{\Gamma,u}(a\leftrightarrow b)$。条件于两端连通后，在开放边中均匀取边界为 $\{a,b\}$ 的模二边集就抽到了真实奇边图。因为 $2r<|a-b|_\infty$，至少一端在 $U$ 外。若 $x\in S$，从 $x$ 到这端的奇边路径必先到 $\partial U$。因此将混合耦合的未归一化访问质量上界为无条件 FK 事件 $\{x\leftrightarrow\partial U\text{ in }U\}$ 的概率。条件于 $U$ 外边，内边由冷耦合且边界全接线的 FK 盒从上支配。$U$ 若超出 $\Gamma$，先以自由域单调性扩到包含整个 $U$ 的大有限图，并在整个 $U$ 内保留冷耦合。[奇边与 FK 的联合构造](translated-path.md)
 
@@ -31,7 +31,7 @@ $$
 \le C h_R^{-1} r^2 \exp\{um-cr/\ell(\beta(u))\}. \tag{3}
 $$
 
-这里 $\ell$ 是齐次模型的 sharp length。已证的近临界比较在全格幂上包络下给 $\ell(\beta(u))\le C u^{-1/\alpha}$。端点 $p=3/2$ 时给 $C u^{-2/3}[\log(1/u)]^{2/3}$。所用外部三维输入为 sharp length 内的二点下界及 sharp length 外的指数衰减。[冷侧长度推导式 (10)–(17)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md) · [Duminil-Copin–Panis，定理 1.3 与式 (1.11)](https://arxiv.org/html/2404.05700v2)
+这里 $\ell$ 是齐次模型的 sharp length。已证的近临界比较在全格幂上包络下给 $\ell(\beta(u))\le C u^{-1/\alpha}$。端点 $p=3/2$ 时给 $C u^{-2/3}[\log(1/u)]^{2/3}$。所用外部三维输入为 sharp length 内的二点下界及 sharp length 外的指数衰减。[冷侧长度推导式 (10)–(17)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md) · [Duminil-Copin–Panis，定理 1.3 与式 (1.11)](https://arxiv.org/html/2404.05700v2)
 
 取 $u=(K\log R/r)^\alpha$，$m=\lfloor\log R/u\rfloor$。固定足够大的 $K=K(D)$ 后，提高 $C_D$ 使 $u\le u_0$。在 (3) 中 $r/\ell\ge cK\log R$，足以支付 $h_R^{-1}$、边面积，以及对 $O_M(R^3)$ 个中心和 $O(R)$ 个整数半径的并集。端点情形取 $u=(K\log R/r)^{3/2}\log(2+r)$，因 $\log(1/u)\le C\log(2+r)$ 仍有相同指数增益，取 $r\ge(\log R)^2$ 保证 $u\le u_0$。得到 (1)、(2)，随后按原二点权重混合端点。全事件的多项式小误差对每对端点一致。$m_x(r)\le3|S\cap U|$ 也给出顶点数的下界。
 

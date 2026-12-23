@@ -6,7 +6,7 @@ $$
                          \lim_{R\to\infty}(\log R)\,p_R=+\infty .       \tag{1}
 $$
 
-只需一族平行坐标面。其共同穿点在法向上的投影覆盖一个区间。正经典振幅给原格二点的全尺度双侧 Coulomb 界及原抹平磁场的高斯极限。三维 Brownian 迹几乎必与任何可求长曲线只有零交长，即使事后观察整个 Brownian 迹再选曲线。因此原单色骨架的任一宏观紧迹都具有无穷 Hausdorff 长度。将电荷均分在已分开的真实红子弧上，格点 Newton 自能中的 $\log R$ 系数可任意缩小。式 (1) 允许接通率趋零，故尚未给出原方差归一化场的常数四点缺口。[正振幅的原经典场定理](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [原首达前缀的共同穿点](entrance-localization.md) · [原磁势的完整格点能量](cutpoint-energy-tail.md)
+只需一族平行坐标面。其共同穿点在法向上的投影覆盖一个区间。正经典振幅给原格二点的全尺度双侧 Coulomb 界及原抹平磁场的高斯极限。三维 Brownian 迹几乎必与任何可求长曲线只有零交长，即使事后观察整个 Brownian 迹再选曲线。因此原单色骨架的任一宏观紧迹都具有无穷 Hausdorff 长度。将电荷均分在已分开的真实红子弧上，格点 Newton 自能中的 $\log R$ 系数可任意缩小。式 (1) 允许接通率趋零，故尚未给出原方差归一化场的常数四点缺口。[正振幅的原经典场定理](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) · [原首达前缀的共同穿点](entrance-localization.md) · [原磁势的完整格点能量](cutpoint-energy-tail.md)
 
 ## Brownian 迹和任意可求长曲线的交长
 

@@ -19,7 +19,7 @@
 \[
  K(F_0,G_0,V,V)\ge K(F_0,G_0,V,T)\ge c b_R^*.                      \tag{2}
 \]
-无界提取只用于固定有限候选之一。在提取后的序列，两个读数位置、法向、平面中心均与 \(R\) 无关。[逐根矩阵 (1.2)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+无界提取只用于固定有限候选之一。在提取后的序列，两个读数位置、法向、平面中心均与 \(R\) 无关。[逐根矩阵 (1.2)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 
 用 \(u=(\chi_R/R^3)^{1/2}\)、\(L=\max(1,\lceil\sqrt{\chi_R/R}\rceil)\)，取到 \(R\) 倍 \(V\) 中心的最近格点 \(c_R\)；令
 \[

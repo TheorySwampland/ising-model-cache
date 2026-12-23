@@ -1,6 +1,6 @@
 # 固定扩散时刻的 OPE 缺口：三维 Coulomb 校准
 
-主仓 [deletion-transfer §5–6](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#5-a-single-diffusive-scale-and-the-noncommuting-limits) 的正热核平均及 [even-port-transfer §2–3](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-port-transfer.md#2-exact-positive-source-weights-for-the-two-near-ports) 的原始双带源电流表示，已把固定正扩散时刻的连通率下界转成正 Binder 缺陷。后者 §7 以 \(G=I\) 校准了 Gram 方法，但其删除余量有负非对角元。本笔记给出一个更强的**代数反模型**：用真实三维格点 Green 函数作 \(G\)，同时保留余量逐项非负与 Loewner 非负、原端点下界和任意预定次宏观尺度上的强融合，固定扩散时刻的缺口仍可消失。
+主仓 [deletion-transfer §5–6](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#5-a-single-diffusive-scale-and-the-noncommuting-limits) 的正热核平均及 [even-port-transfer §2–3](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-port-transfer.md#2-exact-positive-source-weights-for-the-two-near-ports) 的原始双带源电流表示，已把固定正扩散时刻的连通率下界转成正 Binder 缺陷。后者 §7 以 \(G=I\) 校准了 Gram 方法，但其删除余量有负非对角元。本笔记给出一个更强的**代数反模型**：用真实三维格点 Green 函数作 \(G\)，同时保留余量逐项非负与 Loewner 非负、原端点下界和任意预定次宏观尺度上的强融合，固定扩散时刻的缺口仍可消失。
 
 ## 构造
 
@@ -93,7 +93,7 @@
 
 对支撑内的固定根 \(x,y\) 及 \(|x-y|\le N^\gamma,\ \gamma<1\)，用 \(\pi_x(a)\pi_y(b)=w_aw_bG_{ax}G_{by}/(F_xF_y)\) 取样。剔除 \(|a-x|\) 或 \(|b-y|\le\epsilon N\) 的 \(O_g((\epsilon+N^{-1})^2)\) 质量。余下两种交叉 Wick 比例一致趋于 1（Green 渐近和 \(x,y\) 距离次宏观）；近对乘积 \(G_{xy}G_{ab}\) 则至少为交叉项的 \(c_{\epsilon,g}N^{1-\gamma}\) 倍。又 \(d\le N^\gamma,\ b\gtrsim\epsilon N\)，故指数项趋于 1。先取 \(N\to\infty\) 再取 \(\epsilon\downarrow0\)，得归一化核 \(R^{\rm sym}_w(x,y)=\sum_{a,b}w_aw_bQ^{\rm sym}(a,b,x,y)/(2F_xF_y)\) 一致趋于 1。由此，单独加入全张量对称性、共同源、三个配对的逐点正性和重复标签，并不足以排除次宏观融合与宏观缺陷消失并存。
 
-**本构造明确失去的一条强跨尺度约束。** 在真 Ising 模型，对每一对 \((a,b)\)，原 [DSS Hessian 论证](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#1-independently-checked-matrix-input) 给 \(Q(a,b,\cdot,\cdot)\succeq0\)，不只是收缩后 \(L_w\succeq0\)。归一化
+**本构造明确失去的一条强跨尺度约束。** 在真 Ising 模型，对每一对 \((a,b)\)，原 [DSS Hessian 论证](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#1-independently-checked-matrix-input) 给 \(Q(a,b,\cdot,\cdot)\succeq0\)，不只是收缩后 \(L_w\succeq0\)。归一化
 \[
  K_{ab}(x,y)
  =\frac{Q(a,b,x,y)}{2\sqrt{G_{ax}G_{bx}G_{ay}G_{by}}}
@@ -113,9 +113,9 @@
  =G_{ax}\sqrt{G_{bz}/G_{az}}\,
    {\mathbb P}^{ax,bz}(a\leftrightarrow b\text{ in the union}).
 \]
-所以在该判据的右边，\(z\) 可先走到无穷。借 [长对源局部 IIC 传递](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md) 的固定窗极限及固定平移二点比，正下界可用 \(ax\) 原有限对源电流与一条 \(b\)-根原 IIC，在给定有限窗内并集相连的概率代入；无需把 \(ax\) 电流也换成 IIC，无真空增广，无需交换移动窗口和远端极限。这是合法的「三个有限点加一个远端」目标。对每个固定 \(N\)，\((a,b,x)\) 只有有限和，窗口可按 \(N\) 选有限再取远端极限。若对一个良好源区域，\(\sum_x w_xG_{ax}\mathbb P^{ax,b\infty}(\text{窗内相连})\) 为 \(\chi_N\) 同阶，且有 \(cN^6\) 个 \((a,b)\) 的权重下界，则右边有正常数。 现有 source-star 在分离构形只保住多一个衰减的 \(G\) 因子；独立双增广 IIC 的旧相交估计也不给所需的原有限对源–IIC 并集概率。该估计仍未支付。
+所以在该判据的右边，\(z\) 可先走到无穷。借 [长对源局部 IIC 传递](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md) 的固定窗极限及固定平移二点比，正下界可用 \(ax\) 原有限对源电流与一条 \(b\)-根原 IIC，在给定有限窗内并集相连的概率代入；无需把 \(ax\) 电流也换成 IIC，无真空增广，无需交换移动窗口和远端极限。这是合法的「三个有限点加一个远端」目标。对每个固定 \(N\)，\((a,b,x)\) 只有有限和，窗口可按 \(N\) 选有限再取远端极限。若对一个良好源区域，\(\sum_x w_xG_{ax}\mathbb P^{ax,b\infty}(\text{窗内相连})\) 为 \(\chi_N\) 同阶，且有 \(cN^6\) 个 \((a,b)\) 的权重下界，则右边有正常数。 现有 source-star 在分离构形只保住多一个衰减的 \(G\) 因子；独立双增广 IIC 的旧相交估计也不给所需的原有限对源–IIC 并集概率。该估计仍未支付。
 
-**与容量路线可直接合接。** 在取远端之前，用 [固定端点 native–augmented 比较 (9)–(10)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#2-fixed-endpoint-comparison-on-an-arbitrary-finite-graph)，把物理连通率下界成原 \(ax\) 奇边分量 \(S_{ax}\) 与独立 \(bz\) 对源加真空分量相交率的一半。对每个固定 \(N\) 可先限制相交点为任意给定有限集合 \(W\)，然后送 \(z\to\infty\)。保留有限窗口内的增广侧路径再扩大窗口，所得是真正增广 \(b\)-IIC；其 [一、二点命中公式](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-mixed-local-iic-meeting.md#2-gaussian-roots-and-their-true-one-hit-intensity) 是 \(p_b(u)=G(u-b)\) 和 \(P(u,v\text{ 都命中})\le G(u-v)[p_b(u)+p_b(v)]\)。没有假设两个增广分量能替代原物理电流。
+**与容量路线可直接合接。** 在取远端之前，用 [固定端点 native–augmented 比较 (9)–(10)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#2-fixed-endpoint-comparison-on-an-arbitrary-finite-graph)，把物理连通率下界成原 \(ax\) 奇边分量 \(S_{ax}\) 与独立 \(bz\) 对源加真空分量相交率的一半。对每个固定 \(N\) 可先限制相交点为任意给定有限集合 \(W\)，然后送 \(z\to\infty\)。保留有限窗口内的增广侧路径再扩大窗口，所得是真正增广 \(b\)-IIC；其 [一、二点命中公式](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-mixed-local-iic-meeting.md#2-gaussian-roots-and-their-true-one-hit-intensity) 是 \(p_b(u)=G(u-b)\) 和 \(P(u,v\text{ 都命中})\le G(u-v)[p_b(u)+p_b(v)]\)。没有假设两个增广分量能替代原物理电流。
 
 对实际 \(S=S_{ax}\cap W\) 条件二阶矩，得
 \[

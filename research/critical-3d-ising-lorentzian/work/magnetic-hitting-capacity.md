@@ -83,7 +83,7 @@ $$
                     E^{yc}e^{-u W(S_{yc})}\le L_c(y,u).            \tag{7}
 $$
 
-先在有限自由图抽奇边图，标出其完整奇边源分量和内部奇边 $\xi$。这份源分量包含在正整数源分量 $S_{yc}$ 中，且 $\sum_{ij\in\xi}(d_i+d_j)/6\le W(S_{yc})$。逐边削弱后固定这份旧记录，其内部附加因子恰为 $\exp[-u\sum_{ij\in\xi}(d_i+d_j)/6]$，外部乘删掉奇分量后无源偶图的配分比。后者至少是未删全图的偶配分比，因为沿相同逐边削弱插值，偶图一条键为奇的概率随自由域扩大而不减。该概率在高温参数 $v$ 上等于 $v[G(i,j)-v]/(1-v^2)$，故此处的域比较是普通二点 GKS。以全图的偶配分比作归一得到 (7)；每条边的插值速度可依自身的 $d_i+d_j$。有限靶固定后耗尽即可。[完整奇分量记录与外部偶图比的原推导 NMT18–NMT19](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md)
+先在有限自由图抽奇边图，标出其完整奇边源分量和内部奇边 $\xi$。这份源分量包含在正整数源分量 $S_{yc}$ 中，且 $\sum_{ij\in\xi}(d_i+d_j)/6\le W(S_{yc})$。逐边削弱后固定这份旧记录，其内部附加因子恰为 $\exp[-u\sum_{ij\in\xi}(d_i+d_j)/6]$，外部乘删掉奇分量后无源偶图的配分比。后者至少是未删全图的偶配分比，因为沿相同逐边削弱插值，偶图一条键为奇的概率随自由域扩大而不减。该概率在高温参数 $v$ 上等于 $v[G(i,j)-v]/(1-v^2)$，故此处的域比较是普通二点 GKS。以全图的偶配分比作归一得到 (7)；每条边的插值速度可依自身的 $d_i+d_j$。有限靶固定后耗尽即可。[完整奇分量记录与外部偶图比的原推导 NMT18–NMT19](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md)
 
 等式 (1) 中在有限远端 $b$ 先作两次 (7)。由于 $W(C_y)\ge d_y$ 且 $W(C_y)\ge[W(S_{yo})+W(S_{yb})]/2$，有完全确定的上界
 

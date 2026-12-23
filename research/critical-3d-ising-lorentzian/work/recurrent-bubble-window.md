@@ -34,7 +34,7 @@ $$
        \ge (CK)^{-1/2}\,2^{3m/2}\exp[c m/(2K)].                    \tag{1}
 $$
 
-整个尺度尾上的 $\sup_R\Xi_R<\infty$ 与一致严格相对增长等价，直接用旧稿 (HG3)–(HG5)。式 (1) 另外保留仅在有限区间 $[j,k]$ 控制 $\Xi$ 时的常数和端点费用。[全尺度等价式](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md) · [立方盒换算](stieltjes-four-leg-growth.md)
+整个尺度尾上的 $\sup_R\Xi_R<\infty$ 与一致严格相对增长等价，直接用旧稿 (HG3)–(HG5)。式 (1) 另外保留仅在有限区间 $[j,k]$ 控制 $\Xi$ 时的常数和端点费用。[全尺度等价式](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md) · [立方盒换算](stieltjes-four-leg-growth.md)
 
 在这个全尺度分支，固定二幂 $K_0$ 足够大使 $\chi_{K_0r}\ge2\chi_r$。环 $Q_{K_0r}\setminus Q_r$ 上的 MMS 上界给 $\chi_r\le C r^3 q(r)$，反向总是成立。与滑动红外 $\chi_R/\chi_r\le C(R/r)^2$ 联立，置 $a=3-b<3/2$，可得
 

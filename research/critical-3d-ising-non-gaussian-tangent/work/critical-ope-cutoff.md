@@ -32,7 +32,7 @@ First take a finite **layer** spin probe \(S_v=\sum_zv_z\sigma_{(0,z)}\) in a ta
 \[
  0\le c_v(n)\le \|v\|_1^2 q_\beta(n).
 \]
-Any mass below \(m_\beta\) would contradict this upper bound at large \(n\) by positivity, so the measure is supported at normal energies \(\lambda\ge m_\beta\). This is the spin version of the support argument for [the native axis measure](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md#critical-axis-measure). Next take \(v=|D|^{-1/2}{\bf1}_{D}\) for increasing tangential boxes: the overlap coefficient for each lateral displacement is in \([0,1]\) and tends to one. At this **fixed subcritical** parameter, dominated convergence by summable \(G_\beta\) gives the normal moments of
+Any mass below \(m_\beta\) would contradict this upper bound at large \(n\) by positivity, so the measure is supported at normal energies \(\lambda\ge m_\beta\). This is the spin version of the support argument for [the native axis measure](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md#critical-axis-measure). Next take \(v=|D|^{-1/2}{\bf1}_{D}\) for increasing tangential boxes: the overlap coefficient for each lateral displacement is in \([0,1]\) and tends to one. At this **fixed subcritical** parameter, dominated convergence by summable \(G_\beta\) gives the normal moments of
 \[
  A_\beta(n)=\sum_{z\in\mathbb Z^2}G_\beta(ne_0+z).
 \]
@@ -72,7 +72,7 @@ For example, even the unweighted ratio can tend to zero at fixed subcritical \(\
 
 ## 3. The critical input paid so far, and the one that is still missing
 
-At \(\beta_c\), use the actual [SQ record radii and \(h_R\), SQ9–SQ15](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md). They give an unbounded sequence \(R_j\), with \(h_R=q_c(n_j)>0\), \(n_j\ge16R\), such that for bounded separated geometry with \(cR\le |x-y|_\infty\) and \(|x-y|_1\le n_j\),
+At \(\beta_c\), use the actual [SQ record radii and \(h_R\), SQ9–SQ15](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md). They give an unbounded sequence \(R_j\), with \(h_R=q_c(n_j)>0\), \(n_j\ge16R\), such that for bounded separated geometry with \(cR\le |x-y|_\infty\) and \(|x-y|_1\le n_j\),
 \[
  G_c(x-y)\asymp h_R,\qquad \chi_{\beta_c}(R)\asymp R^3h_R .
 \]
@@ -117,7 +117,7 @@ In the actual critical law there is a strict improvement:
  \operatorname{Var}_c E_L=o(L^4).
 \tag{9}
 \]
-Indeed the [native local-even fusion estimate](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md#decay-for-every-fixed-local-even-observable) gives covariance \(o(|z|^{-2})\) for each pair of fixed bond orientations, unconditionally at \(\beta_c\). Its shell sum up to \(CL\) is \(o(L)\) for each first bond, including bounded adjacent contributions. No spatially homogeneous subcritical even decay estimate is needed.
+Indeed the [native local-even fusion estimate](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-3/work/local-even-fusion.md#decay-for-every-fixed-local-even-observable) gives covariance \(o(|z|^{-2})\) for each pair of fixed bond orientations, unconditionally at \(\beta_c\). Its shell sum up to \(CL\) is \(o(L)\) for each first bond, including bounded adjacent contributions. No spatially homogeneous subcritical even decay estimate is needed.
 
 Suppose \(L\to\infty\) and \(\delta L^2\) is bounded. The exponent in (8) tends to zero in \(L^2(\mu_c)\) by (9). If \(K(u)=\log\mu_c e^{-u(E_L-\mu_c E_L)}\), then \(K(0)=K'(0)=0\) and \(K''(u)=\operatorname{Var}_{u,L} E_L\le C L^4\). Accordingly the unnormalized density in (8) has uniformly bounded second moment, also for \(\delta L^2\) bounded away from zero. It converges to \(1\) in probability, hence in \(L^p(\mu_c)\) for every fixed \(1\le p<2\). Its normalization tends to one. This uses the little-\(o\) at the critical **reference**, not an assumed uniform little-\(o\) for the tilted law.
 

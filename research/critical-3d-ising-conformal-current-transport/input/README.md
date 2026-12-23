@@ -13,10 +13,10 @@
 3. 读 [direction.md](direction.md)，持有完整证明粗图并选择进入点。
 4. 按下列顺序进入决定本路线的原稿，其余引用随所用节点读取：
 
-- [原电流换源、占据响应与 pivotal 预算](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)）。
-- [真实键耦合导数与旁观源误差](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)）。
-- [特殊共形 Ward 与几何接触项移除](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md)）。
-- [Ward 到有限 Möbius 变换的桥梁](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)）。
+- [原电流换源、占据响应与 pivotal 预算](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/current-source-transport.md)）。
+- [真实键耦合导数与旁观源误差](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/source-bond-defect.md)）。
+- [特殊共形 Ward 与几何接触项移除](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md)）。
+- [Ward 到有限 Möbius 变换的桥梁](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)（[固定版本](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/conformal-bridge.md)）。
 
 ## 当前方法基线
 

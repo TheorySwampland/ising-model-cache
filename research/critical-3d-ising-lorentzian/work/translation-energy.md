@@ -35,7 +35,7 @@ $$
 B=\{S\subset Q_{MR},\ |S|\ge c_1\lambda/\mathcal B\}.
 $$
 
-并有 $V\asymp R^3\lambda$、$\sup_x(G*w_R)(x)\le\lambda$。原单分量访问上界为 $\mathbb P(x,y\in S)\le 2G(x-y)(G*w_R)(x)(G*w_R)(y)/V$。该上界可以借一个无源副本证明，(1) 的两条相遇分量仍都是各自电流的奇边分量。[NMT1、NMT4、NMT5、NMT9](https://github.com/TheorySwampland/ising-model/blob/4883f0d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) · [单分量访问界](../../critical-3d-ising-non-gaussian-tangent/work/native-energy.md)
+并有 $V\asymp R^3\lambda$、$\sup_x(G*w_R)(x)\le\lambda$。原单分量访问上界为 $\mathbb P(x,y\in S)\le 2G(x-y)(G*w_R)(x)(G*w_R)(y)/V$。该上界可以借一个无源副本证明，(1) 的两条相遇分量仍都是各自电流的奇边分量。[NMT1、NMT4、NMT5、NMT9](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md) · [单分量访问界](../../critical-3d-ising-non-gaussian-tangent/work/native-energy.md)
 
 两色独立取 $\mu(x)={\bf1}_B {\bf1}_{x\in S}/|S|$。其平均总质量至少 $c_0$。对每个 $h$，分母以 $(c_1\lambda/\mathcal B)^2$ 下界，$x$ 只须在 $Q_{MR}$ 中求和。因此
 
