@@ -20,7 +20,7 @@ $\Phi^1,\Phi^2$ 为独立同律的两份原磁切线，$W$ 是与它们联合独
 \[
  k_R(u,v)=(R^3/H_R)G([Ru]-[Rv]).
 \]
-在任意固定有界立方 $D$ 上，$k_R$ 作为 $L^2(D)$ 的核，Hilbert–Schmidt 范数与算子范数都统一有界。更有逐行平方积分 $\sup_{u\in D}\int_D k_R(u,v)^2dv\le C_D$，因为相应的格和至多 $C_D R^3B_R/H_R^2$。非负对称核限制到 $|u-v|<\epsilon$ 的算子范数至多 $C_D\epsilon^{3/2}$，由逐行 Cauchy–Schwarz 和 Schur 界得出。离开对角，$k_R(u,v)\to K(u-v)$ 在紧集上一致。[磁极限规则性](../input/foundation.md)及[参与比的两种球质量极限 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/91f359d0730ed5ad3b612ea61b947801a9017d80d/research/critical-3d-ising-uniqueness-scale-path/work/participation-ratio.md)
+在任意固定有界立方 $D$ 上，$k_R$ 作为 $L^2(D)$ 的核，Hilbert–Schmidt 范数与算子范数都统一有界。更有逐行平方积分 $\sup_{u\in D}\int_D k_R(u,v)^2dv\le C_D$，因为相应的格和至多 $C_D R^3B_R/H_R^2$。非负对称核限制到 $|u-v|<\epsilon$ 的算子范数至多 $C_D\epsilon^{3/2}$，由逐行 Cauchy–Schwarz 和 Schur 界得出。离开对角，$k_R(u,v)\to K(u-v)$ 在紧集上一致。[磁极限规则性](../input/foundation.md)及[参与比的两种球质量极限 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/91f359d0730ed5ad3b612ea61b947801a9017d80/research/critical-3d-ising-uniqueness-scale-path/work/participation-ratio.md)
 
 单个双边的测度满足
 \[
