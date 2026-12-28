@@ -253,7 +253,7 @@ PY
 
 定义为 `latticeStressCoefficient`，极限定理为 `tendsto_lattice_stress_coefficient`，整数倍关联极限为 `axial_multiple`。下列路径相对于 `$HOME/Project/Research`。
 
-* `Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Measurement.lean`
+* `Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Measurement.lean`
 * `Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean`
 * `Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean`
 
