@@ -22,7 +22,7 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 沿用[既有结论入口](../research/critical-3d-ising-uniqueness-source-flow/input/foundation.md)中的原模型、归一化和量词：方差归一场已有非零子列、同一子列上的全部 Schwartz 混合矩收敛，并有 Euclidean 对称性、反射正性、聚类及分离点正则性的原稿。非零 OS 向量使用相应的子列选择结论，不能只用普通方差等于一替代。
 
-[Atlas #89](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0089-ising-subsequential-qft-existence/problem.md)与 [comparator A](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.md)采用允许随格距变化的归一化；已有构造使用实际方差。#89 记录为仓内书面复核通过、外部验证待定。[#13](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/problem.md)还要求固定 $c>0$、固定 $\Delta_\sigma$ 的纯幂归一化、全尺度极限、非高斯性及完整共形协变。
+[Atlas #89](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0089-ising-subsequential-qft-existence/problem.md)与 [comparator A](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.md)采用允许随格距变化的归一化；已有构造使用实际方差。#89 记录为仓内书面复核通过、外部验证待定。[#13](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/problem.md)还要求固定 $c>0$、固定 $\Delta_\sigma$ 的纯幂归一化、全尺度极限、非高斯性及完整共形协变。
 
 [后续归一化核查](https://chatgpt.com/share/6b171b85-96c4-83e8-a6f5-bf5282760f8a)修正了此前讨论：旧仓确实证明过固定纯幂的**条件性**结论，但尚未无条件得到原模型的固定纯幂非零子列。具体见[端点紧性与高斯分支](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md)。其中 $\Delta_\sigma=3/4$ 的全尺度结论需要相应磁化率上界；不能把该假设当成已有无条件输入。
 
