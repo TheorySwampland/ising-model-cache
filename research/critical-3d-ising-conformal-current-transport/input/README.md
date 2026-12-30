@@ -20,8 +20,8 @@
 
 ## 当前方法基线
 
-- [受控近似重整化](../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/approximate-renormalization/approximate-renormalization.zh.md)）：逐层调节模型与粗粒化，控制偏离的累计影响，把所需性质传回原模型。
-- [证明普适类](../../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/ai-research-method/proof-universality-class.zh.md)）：保持从假设通向目标的完整证明粗图，在局部细化与整体调整之间往返。
+- [受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/approximate-renormalization/approximate-renormalization.zh.md)）：逐层调节模型与粗粒化，控制偏离的累计影响，把所需性质传回原模型。
+- [证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/ai-research-method/proof-universality-class.zh.md)）：保持从假设通向目标的完整证明粗图，在局部细化与整体调整之间往返。
 
 两篇均由 Owner 指定，提供研究方法，不提供本单元尚缺的 Ising 估计。方向文件中的切入点可随新结果调整。历史 non-gaussian-principle.md 的适用数学边界随命题核对，研究组织采用上述当前方法。
 

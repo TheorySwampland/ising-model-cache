@@ -6,8 +6,8 @@
 
 | 文档 | 用途 |
 | --- | --- |
-| [受控近似重整化](../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)（[GitHub](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)） | 逐层调节模型，控制累积偏离，将近似轨迹上的性质传回原模型 |
-| [证明普适类](../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md)（[GitHub](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)） | 持有完整证明粗图，在局部细化与整体调整之间往返 |
+| [受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)（[GitHub](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)） | 逐层调节模型，控制累积偏离，将近似轨迹上的性质传回原模型 |
+| [证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)（[GitHub](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)） | 持有完整证明粗图，在局部细化与整体调整之间往返 |
 
 两篇均由 Owner 指定，正文在 `research-discussion` 维护。
 

@@ -30,7 +30,7 @@ Astra Pro 的三条重启建议及对边际四次路线的评价，来自 Owner 
 
 ## 当前方法基线
 
-路线设计采用 Owner 指定的[受控近似重整化](../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)和[证明普适类](../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md)，正文在 `research-discussion` 维护。
+路线设计采用 Owner 指定的[受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)和[证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)，正文在 `research-discussion` 维护。
 
 Owner 提出的进一步路线启发是：证明到了 IR，依然保留“短程相互作用”的信息。具体讨论及对局部应力、平面读出和近似重整化的建议，见[让短程相互作用的信息保留到 IR](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/short-range-transport.zh.md)。
 

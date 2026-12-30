@@ -2,7 +2,7 @@
 
 ## 目标量
 
-取最近邻、零外场、三轴周期边界的简单立方 Ising 模型，$s_x=\pm1$，$K=0.221654626$。该数值来自 [Ferrenberg、Xu 与 Landau](https://pubmed.ncbi.nlm.nih.gov/29758673/)。这里固定中心值，未传播临界温度输入误差。数学目标是无限体积临界自由态。[Lean 定义](../../../../../constructive-qft--comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Measurement.lean)与[测量定理](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean)已核对，本单元未重新编译证明。
+取最近邻、零外场、三轴周期边界的简单立方 Ising 模型，$s_x=\pm1$，$K=0.221654626$。该数值来自 [Ferrenberg、Xu 与 Landau](https://pubmed.ncbi.nlm.nih.gov/29758673/)。这里固定中心值，未传播临界温度输入误差。数学目标是无限体积临界自由态。[Lean 定义](https://github.com/ACACIA0047/constructive-qft--comparator/blob/main/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Measurement.lean)与[测量定理](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean)已核对，本单元未重新编译证明。
 
 $$
 \begin{aligned}
