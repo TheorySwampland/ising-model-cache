@@ -748,8 +748,8 @@ remain open.
 
 No unchanged proof is independently re-audited here.
 
-[CIP]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/compactified-current-projection.md
-[QCM]: https://github.com/ACACIA0047/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quantitative-complete-marks.md
+[CIP]: https://github.com/TheorySwampland/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/compactified-current-projection.md
+[QCM]: https://github.com/TheorySwampland/ising-model-cache/blob/72fac8dfd3ce22046613bbb7708529c565556f4f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quantitative-complete-marks.md
 [GWR]: growing-window-current-projection.md
 [CI]: quartic-current-limit-identification.md
 [OSC]: odd-source-contraction.md

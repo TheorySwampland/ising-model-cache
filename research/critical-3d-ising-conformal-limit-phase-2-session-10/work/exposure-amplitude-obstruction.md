@@ -521,5 +521,5 @@ two-point power law, or conformal-limit proposition is proved.
   from many bounded articulation blocks in one growing connected
   complement; no conflict with EA24's component restriction.
 
-[CE]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
-[KC]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/fk-cut-contact.md
+[CE]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
+[KC]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/fk-cut-contact.md

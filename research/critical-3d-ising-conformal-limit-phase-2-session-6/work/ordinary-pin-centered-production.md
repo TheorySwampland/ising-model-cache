@@ -558,5 +558,5 @@ fixed pure-power amplitude and full conformal-limit target
 remain open.
 
 [L74]: https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf
-[PM]: https://github.com/ACACIA0047/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
-[QSL]: https://github.com/ACACIA0047/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quadratic-spatial-locality.md
+[PM]: https://github.com/TheorySwampland/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-production-measure.md
+[QSL]: https://github.com/TheorySwampland/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quadratic-spatial-locality.md

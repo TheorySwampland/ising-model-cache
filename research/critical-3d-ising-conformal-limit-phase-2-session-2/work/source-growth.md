@@ -576,7 +576,7 @@ lower bound at (b_a=P^{-1}(a^3)) would each be material further input.
 
 - Original problem and state prescription: this unit's `input/problem.md`.
 - Earlier constant-block pressure comparison and explicit unpaid amplitude:
-  [frozen source-audit.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-audit.md).
+  [frozen source-audit.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-audit.md).
   Its Sections "Boundary comparison", "Tiling proof", and "Exact pressure
   scale" were read in full. The present arguments preserve its order of
   limits and do not assume its missing upper input.

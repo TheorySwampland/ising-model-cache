@@ -55,7 +55,7 @@
              \frac{\alpha(dz)}{1+z X_t^2/2}\right)dt+\sqrt2\,dB_t .
  \tag{4}
 \]
-这里允许零点权重逃向 \(z=0\)。静态端点乘积及其谱形状依赖已有先例；(4) 指定的是普通外场完全刷新核的过程极限。[Camia–Jiang–Newman](https://arxiv.org/abs/2111.05146) · [本机 Lee–Yang 乘积原稿](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md)
+这里允许零点权重逃向 \(z=0\)。静态端点乘积及其谱形状依赖已有先例；(4) 指定的是普通外场完全刷新核的过程极限。[Camia–Jiang–Newman](https://arxiv.org/abs/2111.05146) · [本机 Lee–Yang 乘积原稿](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md)
 
 证明要点如下。令 \(m=(\log M)'\)，\(d(h)=h-m(h)\)。一步增量可写为 \(-d(h)+\eta\)，其中 \(\mathbb E[\eta\mid h]=0,\ \mathbb E[\eta^2\mid h]=1+m'(h)\)。由 \((\log M)''\le1\) 在 \([h,h+s]\) 积分并加入独立高斯噪声得 \(\mathbb E[e^{s\eta}\mid h]\le e^{s^2}\)，包括负 \(s\)。对实 \(h\)，乘积公式给
 \[

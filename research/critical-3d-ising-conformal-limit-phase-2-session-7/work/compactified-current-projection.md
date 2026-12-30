@@ -906,12 +906,12 @@ Read and input scope:
   and Propositions C.1--C.2, and [ADC], Theorem 5.6:
   primary scopes opened directly for the new endpoint.
 
-[QC]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-splitting-concentration.md
-[CQ]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/compact-quartic-projection.md
-[QMC]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
-[CI]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-limit-identification.md
+[QC]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-splitting-concentration.md
+[CQ]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/compact-quartic-projection.md
+[QMC]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-multisource-comparison.md
+[CI]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-limit-identification.md
 [DCP]: https://arxiv.org/html/2404.05700v2
 [GPPS]: https://arxiv.org/html/2211.00319v2
 [ADC]: https://arxiv.org/html/1912.07973v4
-[UQR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
-[GWR]: https://github.com/ACACIA0047/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md
+[UQR]: https://github.com/TheorySwampland/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-quartic-rates.md
+[GWR]: https://github.com/TheorySwampland/ising-model-cache/blob/1b06ccbc400418ef9e568767ae95ea48c3e18d9f/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/growing-window-current-projection.md

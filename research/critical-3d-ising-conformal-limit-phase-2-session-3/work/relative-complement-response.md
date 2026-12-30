@@ -684,7 +684,7 @@ exploration is treated as a proof of that missing comparison.
   critical lower constraint in RR32. Its use is algebraic and preserves
   the fixed infinite-state variance normalization.
 
-[GG]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
+[GG]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
 [CJN]: https://arxiv.org/html/2207.12247v2
-[QD]: https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md
-[DG]: https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/two-channel-deletion.md
+[QD]: https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md
+[DG]: https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/two-channel-deletion.md

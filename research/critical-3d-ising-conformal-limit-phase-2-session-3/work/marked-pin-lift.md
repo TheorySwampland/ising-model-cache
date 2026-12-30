@@ -677,10 +677,10 @@ TV 控制；但 ML19–ML21 的单边下界首先是 $0\le h\le1$ 的
 以及它对终点纯反馈的全标签保留。它不是原 pin 与软场响应的
 逐路径等同，也不是对宏观分离源标签正质量的证明。
 
-[CS]: https://github.com/ACACIA0047/ising-model-cache/blob/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
-[FP]: https://github.com/ACACIA0047/ising-model-cache/blob/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
-[PF]: https://github.com/ACACIA0047/ising-model-cache/blob/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md
-[GG]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
+[CS]: https://github.com/TheorySwampland/ising-model-cache/blob/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
+[FP]: https://github.com/TheorySwampland/ising-model-cache/blob/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md
+[PF]: https://github.com/TheorySwampland/ising-model-cache/blob/7650dbc0ddb3a30da3bbbcfeb27668dcecea7990/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md
+[GG]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
 [RP]: relative-pin-transport.md
 [RR]: relative-complement-response.md
 [MC]: mixed-current-budget.md

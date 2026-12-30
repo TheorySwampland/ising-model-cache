@@ -683,6 +683,6 @@ The derivation is analytic. No simulation, numerical extrapolation
 or independent audit of unchanged proofs was performed. Only this
 new note was written; other units remain read-only.
 
-[CC]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
+[CC]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/cluster-coefficient-response.md
 [AL]: https://arxiv.org/abs/math/0603062v6
 

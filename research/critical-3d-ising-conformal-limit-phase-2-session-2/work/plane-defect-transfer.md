@@ -114,11 +114,11 @@ t\ge0,\quad V(q)=E Y_q^2.
 \]
 
 The exact statement is N11 of session-1's
-[normalization-04.md at c0d38e2a](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-04.md).
+[normalization-04.md at c0d38e2a](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-04.md).
 Its relevant derivation and infinite summable-source scope were read for this application. The upper bound on \(C_{tq}\) is its inherited signed Loewner input. Its lower bound follows from the exact two-replica identity and \(Ee^{tY_q}\le e^{t^2V(q)/2}\). These two premises are kept distinct.
 
 The pressure-deficit sublevel-gauge construction is taken from
-[normalization-07.md at c0d38e2a](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-07.md),
+[normalization-07.md at c0d38e2a](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-07.md),
 RS10--RS22, with its inherited provenance. Those parts were read in the preceding synthesis. Its convexity premise is precisely the lower inequality in (PD10), applied to the source Hessian. Coordinatewise monotonicity follows from ordinary positive-field GHS, and translation invariance from the original state. These properties give the uniform offset comparison in Section 3. No separate fourth-root or fractional Minkowski theorem is required here: the fourth and fractional conclusions will be derived from the whole-strength pressure comparison.
 
 Public Ding--Song--Sun controls covariances entrywise. It does not supply (PD10) for signed d. The Jensen direction below is signed, so substituting entrywise DSS for (PD10) would leave the main proof unpaid.
@@ -133,14 +133,14 @@ For the asymptotic applications, f is a fixed nonzero nonnegative smooth compact
 \tag{PD11}
 \]
 Their scope and frozen-Gaussian provenance are stated in normalization-07, RS35, and
-[magnetic-localization-04.md at c0d38e2a](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-localization-04.md),
+[magnetic-localization-04.md at c0d38e2a](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-localization-04.md),
 PC51--PC55. The relevant pin identities and capture estimates were read for this application.
 
 The nonlinear predictor and noisy-channel theorem of session-1's retained-response-07.md is a separate result. No conditional centering of the present plane-source residual is assumed.
 
 ### 2.4 Concurrent whole-axis predictor result
 
-The new [retained-response-08.md at 938e0e7d](https://github.com/ACACIA0047/ising-model-cache/blob/938e0e7dfd1dc2bce65dcb9296a7456289573e51/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-08.md), especially Sections 7--8, was read for this comparison. Its DT66 proves exact mixed-level predictor tensor transport outside terminal-interior collisions. Its DT79--DT83 combine the actual nonlinear predictor with the uniform-fiber source bound to transfer its whole-strength pressure and generalized Mellin budgets, with scale \(D_mS/K\) and the same endpoint \(m=O(R^{7/24}/\sqrt{\log(2+R)})\) as (PD7). The scalar budget and scale conclusions are therefore closely related concurrent progress.
+The new [retained-response-08.md at 938e0e7d](https://github.com/TheorySwampland/ising-model-cache/blob/938e0e7dfd1dc2bce65dcb9296a7456289573e51/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-08.md), especially Sections 7--8, was read for this comparison. Its DT66 proves exact mixed-level predictor tensor transport outside terminal-interior collisions. Its DT79--DT83 combine the actual nonlinear predictor with the uniform-fiber source bound to transfer its whole-strength pressure and generalized Mellin budgets, with scale \(D_mS/K\) and the same endpoint \(m=O(R^{7/24}/\sqrt{\log(2+R)})\) as (PD7). The scalar budget and scale conclusions are therefore closely related concurrent progress.
 
 The observable and mechanism differ. That note keeps \(M=E[X\mid\mathcal S_m]\) and uses conditional-projection compensation; it does not assign Lee--Yang roots to M. Here the explicit positive linear plane source Z is controlled through offset Jensen production. Its genuine original-spin source tilt retains scalar Lee--Yang and the ordinary-pin identities, which support Sections 5--7 below, including its defect-normalized root probability. The larger off-cell windows in DT72--DT73 control a specified positive marked sector, not the complete predictor or plane-source budget at those scales. No theorem from retained-response-08 is needed as an additional premise here.
 

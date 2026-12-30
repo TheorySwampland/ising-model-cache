@@ -104,7 +104,7 @@ The on-site value \(q_g(0)\) is finite and strictly positive; it is
 absorbed in the model-dependent constants.
 
 The following derivation extends the archived Phase 1
-[susceptibility interpolation](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
+[susceptibility interpolation](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
 to the physical quartic law. It does not apply MMS directly to the
 effective multi-spin sign interaction.
 
@@ -386,7 +386,7 @@ mechanism, already included in
 the new point here is its incompatible demand on Poisson energy.
 
 In the original NN
-[local-odd projection theorem](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md),
+[local-odd projection theorem](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md),
 this is also the
 observable with
 \(\lambda_{D_j}=\lambda_{\sigma_{e_j}}-\lambda_{\sigma_0}=0\).
@@ -503,7 +503,7 @@ construction after retaining the separate spatial null class.
 ### Concurrent refinement of the scalar frontier
 
 Session 7's
-[nonlinear observable correctors, NC18--NC19 and NC42--NC58](https://github.com/ACACIA0047/ising-model-cache/blob/114837a7792bb32c1af6d35c535e0670de4f81aa/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md)
+[nonlinear observable correctors, NC18--NC19 and NC42--NC58](https://github.com/TheorySwampland/ising-model-cache/blob/114837a7792bb32c1af6d35c535e0670de4f81aa/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md)
 sharpens the remaining record in PC32. At the actual critical
 \(\beta=\beta_g\), it proves the exact reduction
 \[

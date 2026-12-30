@@ -60,7 +60,7 @@ Use distances in a fixed potential nearest-neighbor graph on `A`, including poss
 
 The first inequality is the arbitrary-real-field Ding--Song--Sun comparison, in its entrywise form. It is not a Loewner comparison. The second and third inequalities are paid graph-specific zero-field estimates.
 
-For an actual two-layer cut film, [session 1, interface-boundary-02.md at the starting main](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md), (FL9)--(FL15), supplies
+For an actual two-layer cut film, [session 1, interface-boundary-02.md at the starting main](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md), (FL9)--(FL15), supplies
 
 \[
  \Delta=5,\qquad \chi=1500,\qquad \rho=1199/1200.
@@ -503,6 +503,6 @@ No original-target conclusion about a fixed nonzero power normalization, uniquen
 
 ## 9. Provenance
 
-The specific film constants and local response estimate come from session 1's [interface-boundary-02.md at f3af2a1](https://github.com/ACACIA0047/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md), read-only and read in full. That source explicitly records the FSS critical-coupling input, its rational certificate, Ding--Song--Sun's arbitrary-field comparison, and the old magnetic lower bound. The current note adopts those already stated results at their exact scopes. The DSS primary abstract and the Bałaban primary publisher record were also consulted during this continuation.
+The specific film constants and local response estimate come from session 1's [interface-boundary-02.md at f3af2a1](https://github.com/TheorySwampland/ising-model-cache/blob/f3af2a10360d98855dff441eec50ba8e9c18fbc2/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md), read-only and read in full. That source explicitly records the FSS critical-coupling input, its rational certificate, Ding--Song--Sun's arbitrary-field comparison, and the old magnetic lower bound. The current note adopts those already stated results at their exact scopes. The DSS primary abstract and the Bałaban primary publisher record were also consulted during this continuation.
 
 The general localization proof, coupling-interpolation potential, uniform exponential-diameter norm, complete action truncation, and fixed-massive-network composition are derived above. The intersecting separator network itself is the parallel lead derivation in [balaban-separator-mass.md](balaban-separator-mass.md). No file in session 1 or the frozen Phase 1 source is modified. These are exploratory written proofs; no independent mathematical review or formal verification is asserted.

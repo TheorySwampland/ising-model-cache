@@ -750,4 +750,4 @@ is used. The local limit and scalar statements use the actual
 weighted concentration theorem, rather than an unproved
 IIC or endpoint-factorization premise.
 
-[GS]: https://github.com/ACACIA0047/ising-model-cache/blob/b9a2b376ce246b89cb4991a86884643f8e1ee4e7/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md
+[GS]: https://github.com/TheorySwampland/ising-model-cache/blob/b9a2b376ce246b89cb4991a86884643f8e1ee4e7/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/gaussian-scalar-projection.md

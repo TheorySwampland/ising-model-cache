@@ -525,7 +525,7 @@ boundary inequalities are retained inputs, not new claims here.
   dependency with its previously recorded scope.
 - [reflection-positive-pair-family.md](reflection-positive-pair-family.md),
   RP19–RP33: all additional inputs specific to the resolvent reference.
-- [QF](https://github.com/ACACIA0047/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md):
+- [QF](https://github.com/TheorySwampland/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md):
   session 8's weighted whole-field construction, previously read in full;
   SW21 retains its construction and displays the new susceptibility costs.
 - [fixed-profile-field-limit.md](fixed-profile-field-limit.md), FP-L and

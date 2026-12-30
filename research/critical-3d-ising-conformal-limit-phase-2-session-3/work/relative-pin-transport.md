@@ -670,4 +670,4 @@ The source ledger is:
 [RR]: relative-complement-response.md
 [MC]: mixed-current-budget.md
 [FP]: pin-forcing-persistence.md
-[PF]: https://github.com/ACACIA0047/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md
+[PF]: https://github.com/TheorySwampland/ising-model-cache/blob/32083393201365103a4f30769edec0cf21c25e83/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md

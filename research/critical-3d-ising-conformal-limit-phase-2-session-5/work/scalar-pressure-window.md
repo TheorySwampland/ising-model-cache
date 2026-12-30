@@ -361,8 +361,8 @@ This is a one-sided sufficient Gaussian regime. It does **not** prove that `R` o
 ## Source record
 
 * Exact model and scope: session-5 `input/problem.md`, `input/direction.md` at the input snapshot.
-* Existing actual scalar law and source map: session-2 [balaban-scalar-decimation.md](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-scalar-decimation.md), SD1--SD18.
-* Existing magnetic pressure comparison: session-2 [balaban-decimation-pressure.md](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-decimation-pressure.md), BDP1--BDP18.
+* Existing actual scalar law and source map: session-2 [balaban-scalar-decimation.md](https://github.com/TheorySwampland/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-scalar-decimation.md), SD1--SD18.
+* Existing magnetic pressure comparison: session-2 [balaban-decimation-pressure.md](https://github.com/TheorySwampland/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-decimation-pressure.md), BDP1--BDP18.
 * Public critical continuity and uniqueness: Aizenman--Duminil-Copin--Sidoravicius, above, Theorem 1.2 and Corollary 1.5. Its Section 1.3 also recalls critical susceptibility divergence.
 * Duminil-Copin--Panis, [arXiv:2404.05700](https://arxiv.org/abs/2404.05700), (1.6), for the pointwise infrared bound used in (CS26). The [scalar influence note](scalar-influence-escape.md) records the source check and the associated influence-escape theorem.
 * (CS5)--(CS35), except explicitly attributed inputs, are deductions written here. The proofs use original-model DLR monotonicity, GKS/FKG/GHS, entropy chain rules, and the displayed existing pressure/source estimates. No conditional covariance theorem for a generated many-body Hamiltonian is assumed.

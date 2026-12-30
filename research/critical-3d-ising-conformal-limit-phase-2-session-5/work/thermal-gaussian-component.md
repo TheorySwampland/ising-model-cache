@@ -802,7 +802,7 @@ factorization, explicit directional covariance, and Gaussian-summand
 consequences are derived above. No additional external limit theorem,
 numerical experiment, or assumed thermal exponent is used.
 
-[tr]: https://github.com/ACACIA0047/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-conditional-reconstruction.md
-[cn]: https://github.com/ACACIA0047/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
-[ec]: https://github.com/ACACIA0047/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-thermal-envelope.md
-[fe]: https://github.com/ACACIA0047/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/gaussian-field-equivalence.md
+[tr]: https://github.com/TheorySwampland/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-conditional-reconstruction.md
+[cn]: https://github.com/TheorySwampland/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/contact-gaussian-sector.md
+[ec]: https://github.com/TheorySwampland/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/even-core-thermal-envelope.md
+[fe]: https://github.com/TheorySwampland/ising-model-cache/blob/acebc241cb3cc1fc21336081b420549786dfc6c3/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/gaussian-field-equivalence.md

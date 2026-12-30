@@ -605,7 +605,7 @@ from suppression of a different residual.
 
 ## 8. Frozen references
 
-[QCP]: https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md
-[PB]: https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-path-bias-control.md
-[SN]: https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md
-[AQS]: https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/augmented-quartic-splitting.md
+[QCP]: https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-current-projection.md
+[PB]: https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quartic-path-bias-control.md
+[SN]: https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md
+[AQS]: https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/augmented-quartic-splitting.md

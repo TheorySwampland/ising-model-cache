@@ -587,5 +587,5 @@ scaling law, or conformal limit is concluded here.
   original law, all source marks, the source amplification example,
   and the positive-probability protected-exposure obstruction.
 
-[CE]: https://github.com/ACACIA0047/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
-[KC]: https://github.com/ACACIA0047/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/fk-cut-contact.md
+[CE]: https://github.com/TheorySwampland/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-exposure-budget.md
+[KC]: https://github.com/TheorySwampland/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/fk-cut-contact.md

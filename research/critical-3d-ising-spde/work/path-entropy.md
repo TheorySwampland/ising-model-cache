@@ -22,11 +22,11 @@
  \nu(|Y|\le b)\le C(b+1)\epsilon,\qquad b\ge0.
  \tag{2}
 \]
-因为 \(|Y|\le b, |G|\le1\) 蕴含 \(|H|\le b+1\)。这里与后文均保留平方倾斜前的归一化。[已有乘积估计 (7)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md) · [Curie–Weiss 扰动的文献来源](https://arxiv.org/abs/2111.05146)
+因为 \(|Y|\le b, |G|\le1\) 蕴含 \(|H|\le b+1\)。这里与后文均保留平方倾斜前的归一化。[已有乘积估计 (7)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md) · [Curie–Weiss 扰动的文献来源](https://arxiv.org/abs/2111.05146)
 
 ## 临界态给出的绝对时间窗
 
-令 \(m_+(s)\) 为精确临界铁磁模型在均匀正场 \(s\) 下的无穷体积加态磁化。定义 \(q_R=m_+(A a_*)\)。紧支撑探针的方差下界 \(V_R\ge c_\varphi R^{13/3}\) 给出 \(a_*\le CR^{-13/6}\)、\(A\le CR^{5/6}\)、\(S\le CR^{-4/3}\)。因此 \(A a_*\to0\)，由临界自发磁化为零及加态的右连续性，\(q_R\to0\)。前述方差下界来自仓库对公开两点不等式的推导，可在探针取正下界的小立方体内应用。[磁化率推导](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) · [临界磁化连续性](https://arxiv.org/abs/1311.1937) · [公开两点界](https://arxiv.org/abs/2404.05700)
+令 \(m_+(s)\) 为精确临界铁磁模型在均匀正场 \(s\) 下的无穷体积加态磁化。定义 \(q_R=m_+(A a_*)\)。紧支撑探针的方差下界 \(V_R\ge c_\varphi R^{13/3}\) 给出 \(a_*\le CR^{-13/6}\)、\(A\le CR^{5/6}\)、\(S\le CR^{-4/3}\)。因此 \(A a_*\to0\)，由临界自发磁化为零及加态的右连续性，\(q_R\to0\)。前述方差下界来自仓库对公开两点不等式的推导，可在探针取正下界的小立方体内应用。[磁化率推导](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) · [临界磁化连续性](https://arxiv.org/abs/1311.1937) · [公开两点界](https://arxiv.org/abs/2404.05700)
 
 在 \(0\le h\le A\) 上，铁磁外场比较给 \(m(h)=\mathbb E_{\mu_h}Y\le A q_R\)，因为每点受到的场至多 \(A a_*\)。在 \(h_R=2A q_R\) 处，充分大尺度有 \(0<h_R\le A\)，从而 \(h_R-m(h_R)\ge h_R/2\)。Lee–Yang 乘积在每个实 \(h>0\) 给 \(h-m(h)\le D h^3/6\)，故
 \[
@@ -34,7 +34,7 @@
  S\epsilon^{-2}\le 2SAq_R=O(R^{-1/2}q_R).
  \tag{3}
 \]
-取 \(q_R=1\) 并改用 \(h=2A\) 及硬上界 \(m(h)\le A\)，也能得到不使用临界连续性的较弱界。式 (3) 的尺度增益没有消去 \(A^2\)。[外场响应比较 CA9](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
+取 \(q_R=1\) 并改用 \(h=2A\) 及硬上界 \(m(h)\le A\)，也能得到不使用临界连续性的较弱界。式 (3) 的尺度增益没有消去 \(A^2\)。[外场响应比较 CA9](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
 
 ## 实际翻转路径的代价
 

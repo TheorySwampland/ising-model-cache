@@ -705,8 +705,8 @@ conformal-limit target.
 
 [SO]: soft-odd-projection.md
 [CP]: changing-law-odd-projection.md
-[RP]: https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
-[WE]: https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
-[QM]: https://github.com/ACACIA0047/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
+[RP]: https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md
+[WE]: https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md
+[QM]: https://github.com/TheorySwampland/ising-model-cache/blob/2b4400ed76ca5dc281ce0b6d05c7d4be92691549/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/quasilocal-odd-matching.md
 [DT]: https://arxiv.org/abs/1502.03050
 [ADCS]: https://www.unige.ch/~duminil/publi/Ising3d.pdf

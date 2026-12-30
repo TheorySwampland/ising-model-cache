@@ -687,10 +687,10 @@ FP20 没有证明 $B_R$ 的正下界。FP29 也没有给补偿后的
 也没有把 current 完整分量的反馈当成单电流 native 几何下界。
 这些限制保留原问题尚未解决的幅度与几何内容。
 
-[GG]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
-[PF]: https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md
-[CS]: https://github.com/ACACIA0047/ising-model-cache/blob/532eb5b89ce67638035da987d61f69cd41e5f202/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
-[FM]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+[GG]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
+[PF]: https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md
+[CS]: https://github.com/TheorySwampland/ising-model-cache/blob/532eb5b89ce67638035da987d61f69cd41e5f202/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/current-survival-clock.md
+[FM]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
 [DSS]: https://arxiv.org/pdf/2107.09243v3
 [ADC]: https://arxiv.org/html/1912.07973v4
 [RP]: relative-pin-transport.md

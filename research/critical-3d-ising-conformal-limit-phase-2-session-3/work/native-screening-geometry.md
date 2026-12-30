@@ -477,7 +477,7 @@ $V_H(f_R)/V_R\to1$，再令 $R\to\infty$。不假定存在已经证明
   范围为所有 $d>2$ 的最近邻铁磁模型、$\beta\le\beta_c$，不是
   只适用于标题中的四维。A.10 是 NS 原单点访问上界的原始输入。
 - **[R1]** Phase 1
-  [native-capacity.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md)，
+  [native-capacity.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md)，
   blob `32998b974c7a06e130d0c59549b2e682b873f3c8`，本批完整读取正文；其 Proposition 1、
   (2)–(3) 已证明 SG9。本文不重新认领 vacancy 恒等式，也不使用
   该稿明确排除的逐偶配置混合删除次模性。

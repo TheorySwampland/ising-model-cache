@@ -582,6 +582,6 @@ or non-Gaussian scaling limit is established by ST4--ST29.
   nonnegative external fields. It does not assert positivity of
   the individual rational root kernels in ST8.
 
-[old-order]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md
-[old-local]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md
-[gaussian-mask]: https://github.com/ACACIA0047/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/sparse-source-normalization.md
+[old-order]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md
+[old-local]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md
+[gaussian-mask]: https://github.com/TheorySwampland/ising-model-cache/blob/51f508d6adac2c2e2b56461c02457646da5acf4b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/sparse-source-normalization.md

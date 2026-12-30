@@ -4,13 +4,13 @@
 
 ## 实际近点对上界
 
-用固定紧支撑的正源抹平，记 \(S\) 为实际带源奇边根簇，\(F_x\) 为源与 \(\sigma_x\) 的协方差。沿用[带源容量](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)的单簇二点访问上界 \(\mathbb P(x,y\in S)\le 2G(x-y)F_xF_y/V\)。这只借一个增广分量上界原始分量的二点访问；实际容量仍测 \(S\)，不把相交改成两个增广分量。
+用固定紧支撑的正源抹平，记 \(S\) 为实际带源奇边根簇，\(F_x\) 为源与 \(\sigma_x\) 的协方差。沿用[带源容量](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)的单簇二点访问上界 \(\mathbb P(x,y\in S)\le 2G(x-y)F_xF_y/V\)。这只借一个增广分量上界原始分量的二点访问；实际容量仍测 \(S\)，不把相交改成两个增广分量。
 
 只看固定倍数 \(R\) 的体区，把 \(S\) 在尺度 \(r\) 的网格盒中计数为 \(m_B\)。由 \(F_x\lesssim\chi_R\)、\(V\asymp R^3\chi_R\)，逐对求和给
 \[
   E\sum_B m_B^2\ \lesssim\ \chi_R\chi_r .
 \]
-对角线保留，常数可吸收盒径与 \(r\) 的固定倍数。与 [NC5–7](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md) 属同一输入。
+对角线保留，常数可吸收盒径与 \(r\) 的固定倍数。与 [NC5–7](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md) 属同一输入。
 
 ## 阈值剪枝的最优账本
 
@@ -35,7 +35,7 @@
 
 目标是在临界原始带源奇边簇的真实首次穿越记录下，排除「事后挑出的少数中尺度盒覆盖固定大比例的带内质量」。记录确定剩余图 \(D_\gamma\) 和源对 \(u,b\)。固定其后方长度 \(\asymp R\) 的带，令 \(K\) 是给定记录后列出的一个覆盖掩膜：保留带外，只限制带内的边。在 \(D_\gamma\cap K\) 内记带中沿纵向的前向边数总计为 \(m\)，根到带以及带到终端均相隔 \(\asymp R\)。
 
-至少固定比例的横截面各有 \(O(1+m/R)\) 条前向边。贪心选取间隔 \(C(1+m/R)\) 的有序截面。对每次下一截面用左侧域的 Simon–Lieb 比较：上一截面后的根离该截面至少为间隔减一，系数和由红外界压到 \(1/2\)。迭代步骤数为 \(\gtrsim R^2/(R+m)-O(1)\)，结束时剩余的二点函数由红外界控制在 \(C/R\)。由[完整分量的删域比较](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md)，并允许删任意边（偶配分函数相对去掉根簇的比值随每条边权递增），真实记录下整个剩余奇边簇被某个掩膜盖住的概率至多
+至少固定比例的横截面各有 \(O(1+m/R)\) 条前向边。贪心选取间隔 \(C(1+m/R)\) 的有序截面。对每次下一截面用左侧域的 Simon–Lieb 比较：上一截面后的根离该截面至少为间隔减一，系数和由红外界压到 \(1/2\)。迭代步骤数为 \(\gtrsim R^2/(R+m)-O(1)\)，结束时剩余的二点函数由红外界控制在 \(C/R\)。由[完整分量的删域比较](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md)，并允许删任意边（偶配分函数相对去掉根簇的比值随每条边权递增），真实记录下整个剩余奇边簇被某个掩膜盖住的概率至多
 \[
  \min\left\{1,\;
   \frac{C\,|\mathcal C_\gamma|}{R\,G_{D_\gamma}(u,b)}
@@ -43,7 +43,7 @@
 \]
 这里最大边预算 \(m\) 对目录统一；目录 \(\mathcal C_\gamma\) 在抽剩余奇边之前定下，实际掩膜可以事后从目录挑。该式没有把删边后的分母换成原图。它只控制**所有边都落在掩膜里**，并不控制聚集质量；任意事后选取的盒族也不能免付目录大小。
 
-为估**盒外有多少质量**，进一步只弱化带中盒外的边，令这些边的双曲正切权乘 \(e^{-s}\)。[原始奇边质量的 Laplace 比较](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md)在真实剩余图上给
+为估**盒外有多少质量**，进一步只弱化带中盒外的边，令这些边的双曲正切权乘 \(e^{-s}\)。[原始奇边质量的 Laplace 比较](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md)在真实剩余图上给
 \[
  P_\gamma(M_{\rm out}\le m_0)
  \le e^{s m_0}\frac{G^{\rm cooled}_{D_\gamma}(u,b)}{G_{D_\gamma}(u,b)},

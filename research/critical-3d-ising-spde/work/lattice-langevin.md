@@ -24,7 +24,7 @@
  C_a(z)=a\cdot\sigma+h\,c_a\cdot c_w+c_a\cdot\xi .
  \tag{2}
 \]
-因而 \(C_a\) 的方差比物理磁化方差多 \(\tau_a\)，所有三阶及以上的联合累积量与对应自旋读数完全相等。这用到了整个探针的条件高斯噪声独立性，包括根点重合的情形。静态平方完成沿用已有固定 Ising 辅助场；此处选择局域的矩阵因子以及只占格点行的外场方向。[原固定模型的 Hubbard–Stratonovich 表示](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-field.md)
+因而 \(C_a\) 的方差比物理磁化方差多 \(\tau_a\)，所有三阶及以上的联合累积量与对应自旋读数完全相等。这用到了整个探针的条件高斯噪声独立性，包括根点重合的情形。静态平方完成沿用已有固定 Ising 辅助场；此处选择局域的矩阵因子以及只占格点行的外场方向。[原固定模型的 Hubbard–Stratonovich 表示](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-field.md)
 
 连续边际在下式中平稳可逆，其中 \(W\) 为各行独立的标准布朗运动，
 \[

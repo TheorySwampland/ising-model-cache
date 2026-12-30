@@ -45,7 +45,7 @@ M'(h)\ge0,\qquad M''(h)\le0.
 \]
 
 The actual-state bound F_B(h)<=|B|P(h) is the frozen
-[source-audit.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-audit.md)
+[source-audit.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-audit.md)
 tiling comparison. That note pays a field-independent boundary estimate
 when identifying the thermodynamic limit. The field-dependent cost
 derived here comes from interpolating the bonds separating tiles.
@@ -62,9 +62,9 @@ Section 5 uses the exact one-pin identity from CR5. Its algebra and the
 scalar regression bounds need only GHS; interpreting each conditional
 covariance difference as a positive form retains the signed-comparison
 adoption. Session 1's
-[magnetic-inverse-02.md](https://github.com/ACACIA0047/ising-model-cache/blob/9511aeb7d09e57e4bb755330e9caa0b088659833/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-inverse-02.md)
+[magnetic-inverse-02.md](https://github.com/TheorySwampland/ising-model-cache/blob/9511aeb7d09e57e4bb755330e9caa0b088659833/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-inverse-02.md)
 and
-[normalization-04.md](https://github.com/ACACIA0047/ising-model-cache/blob/9511aeb7d09e57e4bb755330e9caa0b088659833/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-04.md)
+[normalization-04.md](https://github.com/TheorySwampland/ising-model-cache/blob/9511aeb7d09e57e4bb755330e9caa0b088659833/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/normalization-04.md)
 were read as explicit, read-only provenance. Their relative-operator
 and fractional-response conclusions are not reproved or relabeled here.
 

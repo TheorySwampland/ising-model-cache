@@ -832,8 +832,8 @@ lifting result here.
 [CI]: quartic-current-limit-identification.md
 [LD]: local-defect-field-decoupling.md
 [UP]: uniform-resolvent-projection.md
-[CV]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/calibration-variation.md
-[BP]: https://github.com/ACACIA0047/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-parameter-comparison.md
+[CV]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/calibration-variation.md
+[BP]: https://github.com/TheorySwampland/ising-model-cache/blob/40a552f42f1e9cab3f39244c310d57bcc18f3796/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/bond-parameter-comparison.md
 [GPPS]: https://arxiv.org/html/2211.00319v2
 [DP]: https://arxiv.org/html/2404.05700v2
 [ADC]: https://arxiv.org/html/1912.07973v4

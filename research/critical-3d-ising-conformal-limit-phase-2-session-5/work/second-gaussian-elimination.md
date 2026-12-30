@@ -822,6 +822,6 @@ determinants, the two-prior moment/entropy argument, and the cubic
 obstruction are derived above. No numerical or assumed-exponent input
 is used.
 
-[cg]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/conditional-gaussian-source-experiment.md
-[tr]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-conditional-reconstruction.md
-[tg]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-gaussian-component.md
+[cg]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/conditional-gaussian-source-experiment.md
+[tr]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-conditional-reconstruction.md
+[tg]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/thermal-gaussian-component.md

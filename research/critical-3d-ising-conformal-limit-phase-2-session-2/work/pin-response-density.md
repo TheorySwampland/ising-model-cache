@@ -11,7 +11,7 @@ and does not claim an independent review or literature novelty.
 
 During this derivation, concurrent main
 df84fb4f9a4c238aff8594eac0f2bca520cc3ebe published session 1's
-[magnetic-localization-03.md](https://github.com/ACACIA0047/ising-model-cache/blob/df84fb4f9a4c238aff8594eac0f2bca520cc3ebe/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-localization-03.md),
+[magnetic-localization-03.md](https://github.com/TheorySwampland/ising-model-cache/blob/df84fb4f9a4c238aff8594eac0f2bca520cc3ebe/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/magnetic-localization-03.md),
 which was then read in full. That note proves per-pin domination for
 variance-normalized Gaussian/Poisson sources and stronger normalized
 Poisson mark Harnack and tail bounds without a defect floor. The

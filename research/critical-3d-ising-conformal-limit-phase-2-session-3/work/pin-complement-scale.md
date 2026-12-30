@@ -633,7 +633,7 @@ steps are displayed in the proofs. They use the actual same-source
 Ising conditional means and original covariance budgets; no new
 external model or unproved uniform critical exponent enters the result.
 
-[QD]: https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md
-[IB]: https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/independent-birth-response.md
-[SBP]: https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/sparse-boundary-pins.md
+[QD]: https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md
+[IB]: https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/independent-birth-response.md
+[SBP]: https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/sparse-boundary-pins.md
 [GHS]: https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf

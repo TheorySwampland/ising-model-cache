@@ -665,7 +665,7 @@ The remaining task can now be stated without a hidden boundary cost or an assume
 
 ### 7.3 Concurrent first-order model comparison
 
-Session 6's [weak-even-fk-comparison.md at revision 756b8757d63a79329b7747cb19a0de676afe130b](https://github.com/ACACIA0047/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md), WE30–WE35, derives
+Session 6's [weak-even-fk-comparison.md at revision 756b8757d63a79329b7747cb19a0de676afe130b](https://github.com/TheorySwampland/ising-model-cache/blob/756b8757d63a79329b7747cb19a0de676afe130b/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/weak-even-fk-comparison.md), WE30–WE35, derives
 \[
  |\beta_c(g)-\beta_c^{(1)}(g)|\le Cg^{-2},
 \]

@@ -825,7 +825,7 @@ self-average in the magnetic variance.
 * [NA: session 9 nonlinear contact actions](../../critical-3d-ising-conformal-limit-phase-2-session-9/work/nonlinear-contact-actions.md),
   the fixed one-parity bounded-contact comparison and its mixed-parity
   warning, read in the preceding batch and unchanged at this start.
-* [CC: concurrent session 9 compensated contacts](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/compensated-contact-actions.md),
+* [CC: concurrent session 9 compensated contacts](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/compensated-contact-actions.md),
   Sections 1--4 and CC7--CC14, inspected at publication. It explicitly
   cancels the mixed odd/even conditional quadratic action for bounded
   contacts on one lattice parity of the original Ising model, and

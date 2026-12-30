@@ -682,5 +682,5 @@ external critical relaxation theorem or numerical
 exponent is assumed.
 
 [TQ]: thermal-response-quotient.md
-[BRB]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/block-response-reduction.md
-[MRL]: https://github.com/ACACIA0047/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/merger-response-localization.md
+[BRB]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/block-response-reduction.md
+[MRL]: https://github.com/TheorySwampland/ising-model-cache/blob/6a41cfee1244e2ca767db896370cc0484056e14f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/merger-response-localization.md

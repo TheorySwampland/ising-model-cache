@@ -614,7 +614,7 @@ $\liminf_Rq_n\ge e^{-C^2}$。这只排除固定倍数前缀消除**全部**
 方差，不排除其消除固定正比例。
 
 这条渐近边界本已可由 Phase 1 的
-[ghost-critical-geometry.md，GG12](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)
+[ghost-critical-geometry.md，GG12](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)
 实际磁场残余界与 IP9 推出；固定 blob 为
 `9e5ec48820dd6140f3dfc435b22e4e8b6488d24b`。
 本节的独立微分证明及 SY41 是有限尺度的加强和整理。
@@ -643,11 +643,11 @@ $\liminf_Rq_n\ge e^{-C^2}$。这只排除固定倍数前缀消除**全部**
   IP33–IP39：精确单 pin 正分解、任意背景最大跳跃、全 iid 源
   实验与已证增长前缀。SY33 只是所需的离散补偿版本。
 - session-4 在固定本批起点的
-  [independent-birth-response.md](https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/independent-birth-response.md)
+  [independent-birth-response.md](https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/independent-birth-response.md)
   已完整读取，采用 RT12 的 ghost 上界并保留其分母；IB、RT、IBB
   的原独立流、Hellinger 传递、物理边界预算不作本稿结果。
   同提交的
-  [sparse-boundary-pins.md](https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/sparse-boundary-pins.md)
+  [sparse-boundary-pins.md](https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/sparse-boundary-pins.md)
   也已完整读取；其外部稀疏面、好尺度与不同源时钟没有用于
   替换这里的固定光滑原源。
 - 零场 Lebowitz 配对上界采用本单元既有来源处方：

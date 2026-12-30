@@ -530,16 +530,16 @@ $R\to\infty$。没有假定无限体积完整分量有限，也没有构造一�
   Theorem 1 及 Theorem 2 的证明。读取一手全文的模型、定理与
   加权源段；使用零场、二体、铁磁、重复标记允许的确切范围。
   不使用一般耦合下全部零点的同向移动。
-- [GG] Phase 1 [ghost-critical-geometry.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)，
+- [GG] Phase 1 [ghost-critical-geometry.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)，
   blob `9e5ec48820dd6140f3dfc435b22e4e8b6488d24b`，本批完整读取。
   GG7–GG8 是有限场分量恒等式；GG15–GG25 是已有单步一、二阶
   方差损失和正六阶分解。其旧审查标签不作为本稿独立认证。
-- [GI] Phase 1 [green-interaction-transfer.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/green-interaction-transfer.md)，
+- [GI] Phase 1 [green-interaction-transfer.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/green-interaction-transfer.md)，
   blob `8a5a65b50d980cc717788342717e306dc9b0dcea`，本批完整读取。
   GI3–GI5 定义真正逐次过程；GI15–GI23 已给活动量收缩、接受历史
   和原源端点的有限步比较。本稿没有重作或扩张那些独立性窗口。
 - [PF/QD] session-4 `pin-component-feedback.md` 的 PF12 原访问
-  恒等式；[quenched-deletion-pressure.md](https://github.com/ACACIA0047/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md)，
+  恒等式；[quenched-deletion-pressure.md](https://github.com/TheorySwampland/ising-model-cache/blob/63d2fe9ad0417a97d6245f1f8e890bfe9ee7383d/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/quenched-deletion-pressure.md)，
   blob `d9b5c9b93b97f0c9b324f35cdbfe975891aa3c4f`，本批完整读取。
   QD18–QD23 明确单次删源与纯交互作用的区别；CD22–CD35 把这种
   计费放入真正增长步骤的自由余域实验。

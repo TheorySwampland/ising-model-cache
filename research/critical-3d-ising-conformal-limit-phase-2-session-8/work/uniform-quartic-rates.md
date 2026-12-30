@@ -619,6 +619,6 @@ adopted rather than independently re-audited.
 [GWR]: growing-window-current-projection.md
 [DP]: https://arxiv.org/html/2404.05700v2
 [ADC]: https://arxiv.org/html/1912.07973v4#S5.SS3
-[FA]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/fixed-scalar-amplitude-transport.md
-[GF]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-geometric-flow.md
-[CH]: https://github.com/ACACIA0047/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/completion-compactified-hardness.md
+[FA]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/fixed-scalar-amplitude-transport.md
+[GF]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-geometric-flow.md
+[CH]: https://github.com/TheorySwampland/ising-model-cache/blob/2b532354e5aa6f78bc9cc850e06634421e28062e/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/completion-compactified-hardness.md

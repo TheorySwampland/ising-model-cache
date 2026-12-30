@@ -593,7 +593,7 @@ Poisson 数的集中及 IP26 会把它传回实际磁场；回归误差至多 $e
 
 提交前完整读取 session-4 在
 `97a289a29b8558ba4271c1944680026f6a962950` 发布的
-[pin-component-feedback.md](https://github.com/ACACIA0047/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md)。
+[pin-component-feedback.md](https://github.com/TheorySwampland/ising-model-cache/blob/97a289a29b8558ba4271c1944680026f6a962950/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/pin-component-feedback.md)。
 下面明确采用其 PF6–PF18 的精确分解与自由耗尽次序；这些不是
 本稿新建立的电流恒等式。新后果来自 IP38 的完整增长前缀方差抑制。
 

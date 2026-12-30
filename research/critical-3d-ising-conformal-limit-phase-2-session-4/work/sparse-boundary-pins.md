@@ -69,7 +69,7 @@ It holds on a new, explicitly paid susceptibility-record set, not on
 every radius or automatically on every earlier AV-good radius.
 
 The response comparison itself is inherited from Phase 1's
-[schur-pinning-capacity.md, equations (5)--(11)](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md),
+[schur-pinning-capacity.md, equations (5)--(11)](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md),
 whose complete proof was already read and adopted in OB26. The old note
 constructs dilute interior pins at all scales. The work here pays the
 different physical geometry: a sparse set lying on one actual exterior

@@ -549,8 +549,8 @@ and energy-residual applications are derived above. The
 coupling, interaction decomposition, and finite spectral
 identities need no assumed critical relaxation theorem.
 
-[MRL]: https://github.com/ACACIA0047/ising-model-cache/blob/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/merger-response-localization.md
-[HF]: https://github.com/ACACIA0047/ising-model-cache/blob/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-hardening-flow.md
-[GF]: https://github.com/ACACIA0047/ising-model-cache/blob/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-geometric-flow.md
+[MRL]: https://github.com/TheorySwampland/ising-model-cache/blob/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/merger-response-localization.md
+[HF]: https://github.com/TheorySwampland/ising-model-cache/blob/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-hardening-flow.md
+[GF]: https://github.com/TheorySwampland/ising-model-cache/blob/63f1f2ecbcafe84f1d4dcbc75f06dc486e6cc676/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-geometric-flow.md
 [HO]: heatbath-observable-quotient.md
-[BRB]: https://github.com/ACACIA0047/ising-model-cache/blob/07f89df6b1f96a03b0dd039e9435ece75e874c98/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/block-response-reduction.md
+[BRB]: https://github.com/TheorySwampland/ising-model-cache/blob/07f89df6b1f96a03b0dd039e9435ece75e874c98/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/block-response-reduction.md

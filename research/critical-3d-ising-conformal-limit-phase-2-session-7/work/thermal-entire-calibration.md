@@ -458,4 +458,4 @@ bound, or full conformal covariance is constructed.
   ordered integration scopes. The present endpoint pair
   theorem does not replace those scopes.
 
-[TT]: https://github.com/ACACIA0047/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/thermal-tangent-response.md
+[TT]: https://github.com/TheorySwampland/ising-model-cache/blob/be6c1ea5ccd12b4ccfa116efdbdd802a6073b5f1/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/thermal-tangent-response.md

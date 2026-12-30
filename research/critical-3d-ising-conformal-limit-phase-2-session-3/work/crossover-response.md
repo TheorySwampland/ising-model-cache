@@ -462,19 +462,19 @@ The repository historical sources are pinned to
 ising-model@ad44e35149b82033b1705c47aabe30227b469c73. Relevant proofs
 were read; no old file is modified.
 
-- **[O1]** [lee-yang-route.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md),
+- **[O1]** [lee-yang-route.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md),
   blob a0bc902f8d873a57e828254676ca3b4edf3f3c60.
   The scalar product, fixed-response/first-zero/Binder criterion and
   homogeneous-field comparison are preexisting.
-- **[O2]** [magnetic-saturation-mesoscopic-defect.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md),
+- **[O2]** [magnetic-saturation-mesoscopic-defect.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md),
   blob b84f5e26273e79c259537f97cc5d2a623e756882.
   Its all-root Cauchy--Schwarz magnetization bound and hard-support
   saturation estimate are inherited.
-- **[O3]** [magnetic-root-measure-batch-07.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md),
+- **[O3]** [magnetic-root-measure-batch-07.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md),
   blob c7bd273ae8ea70851906ae75f338b375192505ce.
   MR9--MR19 already give saturation, higher-cumulant lower bounds
   and the rational magnetic-envelope optimization.
-- **[O4]** [pressure-mellin-flow-batch-06.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md),
+- **[O4]** [pressure-mellin-flow-batch-06.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md),
   blob 77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e.
   PL13--PL19 contain the product and positive pressure-weighted
   Mellin root budget; CR14--CR16 concern the different response-time

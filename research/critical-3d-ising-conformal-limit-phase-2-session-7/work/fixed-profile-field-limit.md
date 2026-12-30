@@ -1036,7 +1036,7 @@ stationarity, reflection positivity and clustering
 proved above from the original Ising side.
 
 At synchronization, the concurrent session-8
-[quantitative-full-law-coupling.md, Section 8.3, at 339bf7da](https://github.com/ACACIA0047/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md)
+[quantitative-full-law-coupling.md, Section 8.3, at 339bf7da](https://github.com/TheorySwampland/ising-model-cache/blob/339bf7da1f8b61daac12acbd0fdc34834f2660bb/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/quantitative-full-law-coupling.md)
 was read and independently records the same Paley–Zygmund
 law-only upgrade. That note also proves a quantitative
 weighted-Hilbert coupling for the homogeneous bridge.

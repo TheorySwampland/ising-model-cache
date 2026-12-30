@@ -643,7 +643,7 @@ microscopic-output posterior bound, and a fixed-time positive amplitude
 are not established here. None is inferred from equality or closeness
 of the integrated pair marginals.
 
-[domain]: https://github.com/ACACIA0047/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md
-[retained]: https://github.com/ACACIA0047/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-16.md
-[signal]: https://github.com/ACACIA0047/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-16.md
+[domain]: https://github.com/TheorySwampland/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md
+[retained]: https://github.com/TheorySwampland/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-16.md
+[signal]: https://github.com/TheorySwampland/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-16.md
 [ghs]: https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf

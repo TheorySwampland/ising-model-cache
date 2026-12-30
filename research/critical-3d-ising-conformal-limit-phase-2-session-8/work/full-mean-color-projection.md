@@ -82,10 +82,10 @@ one scalar multiple of the cluster mass.
 
 The conditional-noise estimate is inherited, not a new clustering
 theorem. Session 7's
-[quadratic response geometry, QG16](https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quadratic-response-geometry.md)
+[quadratic response geometry, QG16](https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quadratic-response-geometry.md)
 also bounds the noise of the complete radial velocity. The concurrent
 session 6 note
-[quasilocal color reduction, QC3 and QC15](https://github.com/ACACIA0047/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quasilocal-color-reduction.md)
+[quasilocal color reduction, QC3 and QC15](https://github.com/TheorySwampland/ising-model-cache/blob/150eea200aa9a1db5d78485121f9ad0b0a77b930/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/quasilocal-color-reduction.md)
 explicitly uses that a raw one-site odd velocity is first-color, so
 the higher colors of its conditional mean are bounded by that noise.
 Its QC10--QC12 give a general complete quasilocal color theorem,
@@ -111,7 +111,7 @@ The following results are used as inputs.
   (QCP), Proposition 6. The actual law has no infinite FK clusters.
   The new proof below needs this coloring; it does not need another
   multiple-connection estimate.
-* [Source matching](https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/source-matching.md),
+* [Source matching](https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/source-matching.md),
   SM2, gives the complete conditional covariance row bound.
   With \(N_w=\phi_w-m_w\),
   \[
@@ -123,7 +123,7 @@ The following results are used as inputs.
   \]
   Thus \(Q(w)\leq q_g\|w\|_2^2\), where
   \(q_g=(8g)^{-1}+Cg^{-2}\).
-* [Conditional noise transfer](https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/conditional-noise-transfer.md)
+* [Conditional noise transfer](https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/conditional-noise-transfer.md)
   (CN), CN5, gives, for every fixed \(p\),
   \[
    \sup_s\|N_w\|_{L^p(\mu_g(\cdot\mid s))}
@@ -522,7 +522,7 @@ correction is not identically zero.
 
 Let \(v=(8g)^{-1}\), and take two distinct neighbors \(u,v'\) of
 the origin. Session 7's
-[nonlinear observable correctors, NC8](https://github.com/ACACIA0047/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md)
+[nonlinear observable correctors, NC8](https://github.com/TheorySwampland/ising-model-cache/blob/534333a2609094e7afb9df3a50a9d7817a4a6dd9/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md)
 gives the exact identity
 \[
  m_0=L_0(s)-\tfrac32\beta_g^2v^2s_0N_0^2+r_0^{(3)},

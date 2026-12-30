@@ -97,7 +97,7 @@ The following are inherited results at the stated repository base.
    for nonzero nonnegative smooth Schwartz sources. This was obtained
    from the physical quartic susceptibility inequality before
    transferring to signs.
-3. [Nonlinear observable correctors](https://github.com/ACACIA0047/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md)
+3. [Nonlinear observable correctors](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/nonlinear-observable-correctors.md)
    (NC), NC18--NC19, gives the exact second-order reduction with a
    complete \(O(g^{-3})\) remainder. NC27 supplies the six-spin Walsh
    identity, and NC31--NC32 supply its first-color coefficient bounds.

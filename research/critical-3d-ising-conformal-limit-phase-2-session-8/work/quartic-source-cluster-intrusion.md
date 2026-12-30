@@ -645,7 +645,7 @@ QSI7 and the physical response inequality QSI8.
 [QSC]: quartic-splitting-covariance.md
 [QF]: quantitative-full-law-coupling.md
 [SO]: soft-odd-projection.md
-[QB]: https://github.com/ACACIA0047/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md
+[QB]: https://github.com/TheorySwampland/ising-model-cache/blob/cda7b232ea2e2dd6aaf430f2127e4e5f292209d8/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md
 
 * Gunaratnam, Panagiotis, Panis and Severo,
   [Random tangled currents for the quartic model,

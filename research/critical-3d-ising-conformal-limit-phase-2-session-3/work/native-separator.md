@@ -348,9 +348,9 @@ $$
 
 - **P1（公开原始文献）**：Aizenman–Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4)，§3.1–3.2 与 (A.10)。本批重新打开原文并核对 (A.10) 的 sourced-plus-vacuum 单点连接恒等式；这里只用它作原奇边分量占据的上比较。
 - **P2（公开原始文献）**：Duminil-Copin–Panis, [arXiv:2404.05700v2](https://arxiv.org/html/2404.05700v2)，(1.6)–(1.7)。本批核对 Simon 临界逐点下界及其三维求和 $\chi_R\ge cR$；不采用有条件的指数存在结论作为逐点下界。
-- **R1（Phase 1 作者推导）**：[native-pairing.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md)，blob `9686faa3fef15cace6315cd5a62e7932700eb72d`。前批已完整读取，保留三配对、实际源平均和重复标记范围，不重做例行复核。
+- **R1（Phase 1 作者推导）**：[native-pairing.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md)，blob `9686faa3fef15cace6315cd5a62e7932700eb72d`。前批已完整读取，保留三配对、实际源平均和重复标记范围，不重做例行复核。
 - **R2（本单元既有推导）**：[native-response.md](native-response.md) NR4、NR7–NR8，以及 [pin-evolution.md](pin-evolution.md) PE1–PE12。本批按依赖读取：全空间占据上界、真实源边缘、$B_R/s_R\to\infty$。NS9 是直接收缩，NS10 之后为本稿证明。
-- **R3（Phase 1 作者推导）**：[local-odd-field-projection.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md)，blob `c5d0f8687bf57752aaaa1f0708692681b2b59573`，本批完整读取，特别使用 §8 判别旧有边界计数及其第一入口缺口的范围。本稿没有调用该文的 IIC 振幅定理。
-- **R4（Phase 1 作者推导）**：[ghost-critical-geometry.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)，本批完整读取；六阶分解仅用于说明探索停止点，未用作 NS1–NS24 的证明输入。
+- **R3（Phase 1 作者推导）**：[local-odd-field-projection.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md)，blob `c5d0f8687bf57752aaaa1f0708692681b2b59573`，本批完整读取，特别使用 §8 判别旧有边界计数及其第一入口缺口的范围。本稿没有调用该文的 IIC 振幅定理。
+- **R4（Phase 1 作者推导）**：[ghost-critical-geometry.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)，本批完整读取；六阶分解仅用于说明探索停止点，未用作 NS1–NS24 的证明输入。
 
 本稿没有新数值外推或有限图计算。核心证明是连通分量的确定性分隔关系、已有原源占据估计和完整源平均后的概率收缩。

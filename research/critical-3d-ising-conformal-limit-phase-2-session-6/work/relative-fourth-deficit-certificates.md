@@ -83,7 +83,7 @@ For nonnegative summable sources \(f\), write
 \]
 The frozen Phase 1
 [fourth-cumulant-matrix-and-field-comparison.md,
-Sections 1 and 7](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
+Sections 1 and 7](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)
 proves positivity of the fixed-pair signed quadratic form,
 convexity of \(\mathcal D\) on the nonnegative cone, and
 \[
@@ -115,7 +115,7 @@ corresponding monotonicity because \(G(x,y)\ge0\).
 
 The already published
 [full-list-gaussian-tail.md,
-ST9--ST12](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md)
+ST9--ST12](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md)
 uses the exact convolution
 \[
  \begin{split}
@@ -482,13 +482,13 @@ for \(\beta_c\) or polynomial-time computation is asserted.
 The exact sources used are:
 
 * Frozen Phase 1 unit 3.3.2,
-  [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
+  [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md),
   blob 0737ca3d32e3fbb2078b86e61830b2560bdb92c7:
   complete source read in this continuation; Sections 1 and 7
   supply the signed fixed-pair form, cone convexity, positive
   nondegeneracy, and Minkowski/convolution inequality.
 * Its
-  [full-list-gaussian-tail.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md),
+  [full-list-gaussian-tail.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md),
   blob ccb703e10d97abc514ee7b14e985f2efc411deb7:
   complete source read; ST9--ST12 and the positive source-list
   identity already contain the width and relative-tail
@@ -501,7 +501,7 @@ The exact sources used are:
   repeated-occurrence scope were checked in the primary source.
   Its proof is adopted, not newly audited in this batch.
 * Session 10,
-  [physical-defect-anchors.md](https://github.com/ACACIA0047/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/physical-defect-anchors.md),
+  [physical-defect-anchors.md](https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/physical-defect-anchors.md),
   PA2--PA9, complete source read: the physical free/ambient/
   free-ghost construction, Binder enclosure, and linear
   fourth-defect increment are credited inputs. RF23--RF33

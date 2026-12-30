@@ -342,4 +342,4 @@ The finite FKG/GHS scope was checked against Lebowitz, *GHS and other Inequaliti
 [CR]: crossover-response.md
 [PE]: pin-evolution.md
 [Leb]: https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf
-[WP]: https://github.com/ACACIA0047/ising-model-cache/blob/7e25f32cca0c7ca3ae544f35f52f77f0015fc45a/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/response-weighted-profile.md
+[WP]: https://github.com/TheorySwampland/ising-model-cache/blob/7e25f32cca0c7ca3ae544f35f52f77f0015fc45a/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/response-weighted-profile.md

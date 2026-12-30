@@ -510,9 +510,9 @@ PO9、PO15–PO18 都传到极限。固定 $R$ 的 pin 状态空间仍有限，
   `independent-birth-response.md` 的 RT12；其适用域已在 SY 的
   第 7 节保留。
 - [R4] session-4 于本批固定起点的
-  [iid-formation-curvature.md](https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/iid-formation-curvature.md)、
-  [response-site-isolation.md](https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/response-site-isolation.md)、
-  [two-channel-deletion.md](https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/two-channel-deletion.md)：
+  [iid-formation-curvature.md](https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/iid-formation-curvature.md)、
+  [response-site-isolation.md](https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/response-site-isolation.md)、
+  [two-channel-deletion.md](https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/two-channel-deletion.md)：
   三篇均完整只读。它们的形成曲率法则、全时间隔离和自由删除
   证书与这里逐背景的驱动保留下界不同，具体关系见第 7 节。
 

@@ -707,14 +707,14 @@ $\liminf B_R>0$，也未将相对证书升级为固定宏观四源的正绝对�
   [conditional-nonlinearity.md](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/conditional-nonlinearity.md)，
   CN3、CN17。保持它们的实际方差归一化和固定源外盒极限次序。
 - [R2] Phase 1 固定快照
-  [magnetic-saturation-mesoscopic-defect.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md)。
+  [magnetic-saturation-mesoscopic-defect.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md)。
   全文只读；其硬支撑饱和下界和 Lee–Yang 乘积属于已有输入。
 - [R3] session-2
-  [pressure-scaling.md](https://github.com/ACACIA0047/ising-model-cache/blob/bd2d5fc05459b567c170fc01b952ba95698f5e70/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-scaling.md)，
+  [pressure-scaling.md](https://github.com/TheorySwampland/ising-model-cache/blob/bd2d5fc05459b567c170fc01b952ba95698f5e70/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-scaling.md)，
   LY1–LY3；当前固定快照只读。本文重列其所需的有限源证明，
   不以该稿未支付的压力指数或非塌缩假设作为输入。
 - [R4] session-10 固定快照
-  [field-removal-source-budget.md](https://github.com/ACACIA0047/ising-model-cache/blob/bd2d5fc05459b567c170fc01b952ba95698f5e70/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/field-removal-source-budget.md)，
+  [field-removal-source-budget.md](https://github.com/TheorySwampland/ising-model-cache/blob/bd2d5fc05459b567c170fc01b952ba95698f5e70/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/field-removal-source-budget.md)，
   FS5、FS12。已全文只读；另读取同快照 distinct_pin_budget.md
   以确认其任意源重复标签结论的范围。PE24 采用明确的 FS5 正证书，
   不采用该稿数值温度区间假设。

@@ -43,7 +43,7 @@
  d(h)=\tfrac12 h^3\sum_j\frac{p_j^2}{1+p_j h^2/2}
  \ge\frac{\epsilon^4 h^3}{2(1+\epsilon^2h^2/2)} .
 \]
-对所有 \(h\ge h_0\) 这给 \((1+h)/d(h)\le C_{h_0}/D_R\)。再由[路径熵原稿 (3)](path-entropy.md)的 \(D_R^{-1}\le C A^2 q_R^2\)，以及 \(A\le CR^{5/6}\)、\(a_*\le CR^{-13/6}\)，有 \(a_*/D_R\le C R^{-1/2}q_R^2\)。余下 \(a_*(1+h)\le C R^{-4/3}\)，代入 (3) 即得 (1)。在固定 \(h\) 时 \(d(h)\) 与 \(D_R\) 可用仅依赖 \(h\) 的常数双向比较；在 \(h=u/\epsilon\)、\(0<c\le u\le C\) 时 \(d(h)\asymp\epsilon\)。后一范围在大尺度包含于 \((0,A]\)，因为 \(A\gtrsim R^{1/2},\ \epsilon^{-2}\le2Aq_R\)。[原态有限场 CA9](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
+对所有 \(h\ge h_0\) 这给 \((1+h)/d(h)\le C_{h_0}/D_R\)。再由[路径熵原稿 (3)](path-entropy.md)的 \(D_R^{-1}\le C A^2 q_R^2\)，以及 \(A\le CR^{5/6}\)、\(a_*\le CR^{-13/6}\)，有 \(a_*/D_R\le C R^{-1/2}q_R^2\)。余下 \(a_*(1+h)\le C R^{-4/3}\)，代入 (3) 即得 (1)。在固定 \(h\) 时 \(d(h)\) 与 \(D_R\) 可用仅依赖 \(h\) 的常数双向比较；在 \(h=u/\epsilon\)、\(0<c\le u\le C\) 时 \(d(h)\asymp\epsilon\)。后一范围在大尺度包含于 \((0,A]\)，因为 \(A\gtrsim R^{1/2},\ \epsilon^{-2}\le2Aq_R\)。[原态有限场 CA9](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md)
 
 也可针对单个给定 \(h\) 选取连续延拓的割线速度
 \[

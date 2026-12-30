@@ -587,16 +587,16 @@ Gaussian 分支上，不能通过少量**可预测候选步骤的首次接触**
   有限分量因子化及真实余图相关分母。Theorem 5.6 的滑动红外
   范围已于 SG 核对，此处只沿用该已付输入。
 - **[R1]** Phase 1
-  [native-component-finite-volume-localization.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)，
+  [native-component-finite-volume-localization.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)，
   blob 7884d5518d30a644b4882b25fff05251cf61dc5a。本批读取所用
   完整有限证明；(3)–(6) 是 HA6–HA7 的已有记录因子化与插入比较。
 - **[R2]** Phase 1
-  [native-augmented-collision.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md)，
+  [native-augmented-collision.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md)，
   blob 2054dd3117b45bc616415c53e01df5fb7f92c416。本批完整读取；
   (1)、(4)–(10) 给 HA10，保留 native 与 augmented 两种法则。
   未采用其后额外两侧纯幂假设下的质量或边界推论。
 - **[R3]** Phase 1
-  [source-cluster-collision.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md)，
+  [source-cluster-collision.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md)，
   blob c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a。其 (13) 记录
   已有 source-weighted 删除恒等式；本稿 HA9 明写两个不同非负
   源的求和，仍是相同的 primary switching。

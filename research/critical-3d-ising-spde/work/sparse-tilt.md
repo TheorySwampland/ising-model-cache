@@ -10,7 +10,7 @@
  A\asymp R^{3/2}\chi_R^{-1/2},\quad
  \epsilon^{-2}\le 2Aq_R,\quad cR^{4/3}\le\chi_R\le CR^2 .          \tag{1}
 \]
-方差比较只需探针在一个小立方体上取正下界、紧支撑和 \(\chi_{CR}\asymp_C\chi_R\) 的定倍比较。对联合测度 \(P\propto e^{-h^2/2+hY}\,dh\,d\mu\)，\(\epsilon h\) 的密度具有统一的高斯上包络乘二次多项式。特别地，对某绝对 \(\alpha>0\) 有 \(E_P e^{\alpha\epsilon^2 h^2}\le C\)。[方差计数](tilted-heat.md) · [辅助场包络和 (1)](path-entropy.md) · [磁化率定倍比较](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
+方差比较只需探针在一个小立方体上取正下界、紧支撑和 \(\chi_{CR}\asymp_C\chi_R\) 的定倍比较。对联合测度 \(P\propto e^{-h^2/2+hY}\,dh\,d\mu\)，\(\epsilon h\) 的密度具有统一的高斯上包络乘二次多项式。特别地，对某绝对 \(\alpha>0\) 有 \(E_P e^{\alpha\epsilon^2 h^2}\le C\)。[方差计数](tilted-heat.md) · [辅助场包络和 (1)](path-entropy.md) · [磁化率定倍比较](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
 
 取整数 \(1\le L\le R\)，胞 \(B_z=Lz+\{0,\ldots,L-1\}^3\)，锚点 \(o_z=Lz\)，保留系数 \(b_{o_z}=\sum_{x\in B_z}a_x\)，其余 \(b_x=0\)。记 \(X=\sum b_x\sigma_x,\ U=X-Y,\ v=\mu X^2\)，并设
 \[
@@ -21,7 +21,7 @@
 使用两条可定位的先前结果。
 
 * 胞内中性荷 \(b_x-a_x\) 的红外流能量给 \(\operatorname{Var}_\mu U\le d^2,\ d^2=(29/\beta_c)L^3S\)。原稿 SD4–SD10 以三维胞的 Neumann 格林函数对角界构造流，并给零场次高斯估计 \(\mu(e^{tU})\le e^{d^2t^2/2}\)。其 SD15–SD18 对有界源的比较含随源强增长的 Laplace 因子。[标量抽稀原稿](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-scalar-decimation.md)
-* 对同号外场 \(g\ge0\)，任意**带符号**线性自旋量 \(U\) 满足 \(\operatorname{Var}_{\mu_g}U\le\operatorname{Var}_\mu U\)。全负外场由整体翻转处理。使用的是原稿 (3.1) 的 Loewner 比较，证明先对任意实外场下一个自旋对的协方差在零场处求二阶导，再加上两个可固定的铁磁自旋。单纯的逐项比较在此处不足。对有限支撑外场和探针，有限自由盒结果按有界倾斜传给指定无限体积态。下文也单独使用任意场协方差的逐项零场上界与非负性。[带符号二次型的证明](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) · [Ding–Song–Sun 的原始逐项不等式](https://arxiv.org/abs/2107.09243)
+* 对同号外场 \(g\ge0\)，任意**带符号**线性自旋量 \(U\) 满足 \(\operatorname{Var}_{\mu_g}U\le\operatorname{Var}_\mu U\)。全负外场由整体翻转处理。使用的是原稿 (3.1) 的 Loewner 比较，证明先对任意实外场下一个自旋对的协方差在零场处求二阶导，再加上两个可固定的铁磁自旋。单纯的逐项比较在此处不足。对有限支撑外场和探针，有限自由盒结果按有界倾斜传给指定无限体积态。下文也单独使用任意场协方差的逐项零场上界与非负性。[带符号二次型的证明](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) · [Ding–Song–Sun 的原始逐项不等式](https://arxiv.org/abs/2107.09243)
 
 ## 全实源上的对数母函数误差
 
@@ -71,7 +71,7 @@
 \[
  \Delta_T(h)=\epsilon_T^4h^4/8+O(\epsilon_T^6 h^6).
 \]
-取 \(h=u/\epsilon,\ u^2=\sqrt\theta\) 应用于两组源，消去相同的 \(h^2/2\)。对数母函数误差至多 \(C\theta u^2\)，两个余项至多 \(Cu^6\)。除以 \(u^4\) 得 (6)。[既有 Lee–Yang 乘积](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md)
+取 \(h=u/\epsilon,\ u^2=\sqrt\theta\) 应用于两组源，消去相同的 \(h^2/2\)。对数母函数误差至多 \(C\theta u^2\)，两个余项至多 \(Cu^6\)。除以 \(u^4\) 得 (6)。[既有 Lee–Yang 乘积](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md)
 
 ## 非线性条件预测量与周期的选择
 
@@ -88,7 +88,7 @@
 \]
 右端通过对 (7) 在 \(P_Y\) 的 \(h\) 边际上使用 Jensen 得到。\(\mu m^2\in[1-d^2,1]\) 由原态条件方差最优性给出。在只比较自旋边际时，\(m\) 换成 \(m/\sqrt{\mu m^2}\) 仍改变 \(o(1)\) 的全变差距离：由 (7)–(8)，\(P_m\) 的 \(h\) 边际密度不超过 \(C\) 倍 \(P_Y\) 的相应密度。由于 \(h\mid\sigma\sim N(m,1)\)，Jensen 给 \(E_{P_m} e^{\alpha\epsilon^2m^2}\le C\)。因此增加的二次指数 \(O(d^2)m^2\) 将自旋测度改变的全变差距离为 \(O(d^2/\epsilon^2)\)。此处未使用非线性 \(m\) 的 Lee–Yang 性质。(6) 仅用于线性锚点探针。
 
-由 (1) 令 \(k=L\sqrt{R/\chi_R}\)，则 \(\theta\le C q_R(k+k^3)\)。因此全部大尺度均可取 \(L=\lfloor\sqrt{\chi_R/R}\rfloor\)，也可取完全预定的 \(L=\lfloor R^{1/6}\rfloor\)。后一选择把每胞保留比例降到 \(O(R^{-1/2})\)，且 \(\theta=O(q_R)=o(1)\)。若仅在临界泡图发散选出的无界尺度集上考察，\(\chi_R\ge R^{3/2-o(1)}\) 可使前一选择达到 \(R^{1/4-o(1)}\)。最后的泡图推论使用既有 \(\sup_N\chi_N/N^\alpha=\infty\) 对每个 \(\alpha<3/2\) 的结论并作对角选择。[原尺度选择](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
+由 (1) 令 \(k=L\sqrt{R/\chi_R}\)，则 \(\theta\le C q_R(k+k^3)\)。因此全部大尺度均可取 \(L=\lfloor\sqrt{\chi_R/R}\rfloor\)，也可取完全预定的 \(L=\lfloor R^{1/6}\rfloor\)。后一选择把每胞保留比例降到 \(O(R^{-1/2})\)，且 \(\theta=O(q_R)=o(1)\)。若仅在临界泡图发散选出的无界尺度集上考察，\(\chi_R\ge R^{3/2-o(1)}\) 可使前一选择达到 \(R^{1/4-o(1)}\)。最后的泡图推论使用既有 \(\sup_N\chi_N/N^\alpha=\infty\) 对每个 \(\alpha<3/2\) 的结论并作对角选择。[原尺度选择](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
 
 本估计对源和倾斜实验给出了显式周期。固定周期下隐藏图的质量和完整作用量局域性见[隐藏图原稿](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-hidden-flow.md)，其局域性常数依赖 \(L\)。证明中未对显式增长周期的有效作用量作截断。实际稀疏锚点间仍有来自原态的长距离相关。须在该相依的锚点边际上进一步证明固定区间回返或四阶缺口的正下界，方可取得题面的非高斯子列。
 

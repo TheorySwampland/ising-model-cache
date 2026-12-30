@@ -599,12 +599,12 @@ Möbius 协变均未由本稿解决。
 
 - 本单元 [current-deletion-flow.md](current-deletion-flow.md)，
   已发表提交
-  [d544628b](https://github.com/ACACIA0047/ising-model-cache/commit/d544628bd040d602f735c20fbd9ace3ccf9d4d3a)：
+  [d544628b](https://github.com/TheorySwampland/ising-model-cache/commit/d544628bd040d602f735c20fbd9ace3ccf9d4d3a)：
   CD4–CD12 的真正自由余域过程、全阶单调与统一零点窗口，
   CD21–CD39 的直接源预算、集体屏蔽及必要步数。既有证明
   作为输入，不另作无新增证据的独立复核。
 - Phase 1
-  [ghost-critical-geometry.md](https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)，
+  [ghost-critical-geometry.md](https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)，
   固定提交 `ad44e35149b82033b1705c47aabe30227b469c73`，
   blob `9e5ec48820dd6140f3dfc435b22e4e8b6488d24b`：
   上批完整读取，本批直接重读 GG7–GG25 的原实验、Palm 归一化、
@@ -615,7 +615,7 @@ Möbius 协变均未由本稿解决。
   Theorem 1、Theorem 2 的加权源段。沿用 CD 对一手定理已核对的
   零场二体铁磁及重复标记范围；没有把正场高阶符号当作输入。
 - 本批完整读取 session-4
-  [two-channel-deletion.md](https://github.com/ACACIA0047/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/two-channel-deletion.md)，
+  [two-channel-deletion.md](https://github.com/TheorySwampland/ising-model-cache/blob/9d328408537c028a3687382f527a8eb20de97dbd/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/two-channel-deletion.md)，
   blob `2c4a81c6ee3b3a10f53f30d75dfbf14cd0034ec9`。
   其两通道证书是另一条具体空间接口；本稿证明不依赖该证书，
   未把已知集体压力下界反向代成证书下界。

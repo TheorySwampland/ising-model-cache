@@ -42,7 +42,7 @@ independent-pin positive split, its exact source-weighted interception
 budget, and the original-model spatial estimate in Section 6.
 
 Before publication, concurrent session 3's
-[pin-poissonization at 15b515e7](https://github.com/ACACIA0047/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
+[pin-poissonization at 15b515e7](https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md)
 provided a stronger full-record and full-spin approximation. The
 companion IP note explicitly credits and adopts it. The present
 interception/feedback decomposition is separate: it keeps the complete
@@ -494,7 +494,7 @@ proposition with fixed pure-power normalization.
   covariance row. PF26--PF28 sum its square and introduce no new
   spatial decay or finite-field mass hypothesis.
 
-[GG]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
+[GG]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md
 [ADC]: https://arxiv.org/html/1912.07973v4
 [IP]: independent-pins.md
 [SP]: spatial-pressure-response.md

@@ -10,7 +10,7 @@
 \]
 这是先在给定邻居时求 \(\sigma_0\) 的条件均值得到的。\(g_x,j_x\) 仅依赖一个最近邻星形，且一致有界。
 
-在 \(\nu\) 下有 \(J_R=\sum_xa_x^2 j_x/S\to J\) 于 \(L^2\)。证明同时处理辅助源 \(H\) 很大的情形。给定 \(H=h\)，自旋处于 \(\mu_h\)，各点场 \(ha_x\) 同号。GHS 沿固定非负场射线给 \(\operatorname{Cov}_{\mu_h}(\sigma_i,\sigma_j)\le\mu(\sigma_i\sigma_j)\)，负 \(h\) 用自旋翻转。由铁磁正关联，两个局部函数的协方差绝对值至多为按各坐标半振荡加权的两点协方差和。一个直接证明是以 \(L_f=\sum_i\|\delta_i f\|_\infty\sigma_i\) 及 \(L_g\) 作比较，对 \(L_f\pm f,L_g\pm g\) 的单调组合应用关联性并相加。在紧支撑区域，\(a_x^2/S\le C_\varphi R^{-3}\)。用 \(\chi_{C R}\le C'R^2\) 对扩大的支撑求和，可得 \(\operatorname{Var}_{\mu_h}J_R\le C_\varphi/R\)，一致于实数 \(h\)。这些是已有局域噪声估计的同号场版本。[零场局域方差推导](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-noise.md)
+在 \(\nu\) 下有 \(J_R=\sum_xa_x^2 j_x/S\to J\) 于 \(L^2\)。证明同时处理辅助源 \(H\) 很大的情形。给定 \(H=h\)，自旋处于 \(\mu_h\)，各点场 \(ha_x\) 同号。GHS 沿固定非负场射线给 \(\operatorname{Cov}_{\mu_h}(\sigma_i,\sigma_j)\le\mu(\sigma_i\sigma_j)\)，负 \(h\) 用自旋翻转。由铁磁正关联，两个局部函数的协方差绝对值至多为按各坐标半振荡加权的两点协方差和。一个直接证明是以 \(L_f=\sum_i\|\delta_i f\|_\infty\sigma_i\) 及 \(L_g\) 作比较，对 \(L_f\pm f,L_g\pm g\) 的单调组合应用关联性并相加。在紧支撑区域，\(a_x^2/S\le C_\varphi R^{-3}\)。用 \(\chi_{C R}\le C'R^2\) 对扩大的支撑求和，可得 \(\operatorname{Var}_{\mu_h}J_R\le C_\varphi/R\)，一致于实数 \(h\)。这些是已有局域噪声估计的同号场版本。[零场局域方差推导](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-noise.md)
 
 对 \(h\ge0\)，由单调耦合，固定星形内 \(\mu_h\) 与零场态出现自旋差异的概率至多为 \(C m_+(h a_*)\)，一致于星形位置；对负 \(h\) 同理。辅助表示 \(H=Y+G\)、\(|Y|\le A\) 以及 \(a_*A\to0\) 给出 \(|H|a_*\to0\) 依概率。在精确临界点 \(m_+(0+)=0\)，故条件均值 \(\mu_h J_R\) 在辅助场边际下于 \(L^2\) 趋于 \(J\)，从而得到上述结论。相同证明适用于任意固定形状的有界局部读数。这里允许宏观辅助源逃向无穷。
 

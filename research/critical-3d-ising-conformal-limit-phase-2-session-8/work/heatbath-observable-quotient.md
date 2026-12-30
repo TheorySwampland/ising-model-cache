@@ -714,7 +714,7 @@ theorem has been obtained in this note.
   for the declared physical fixed-power families. Only the original
   Ising side is needed for the conditional fixed-power source claim.
 
-[FH]: https://github.com/ACACIA0047/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/fixed-hardening-observables.md
+[FH]: https://github.com/TheorySwampland/ising-model-cache/blob/1f531937af2adc23b6327716f3c21a77b242da7f/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/fixed-hardening-observables.md
 [PS]: physical-score-transport.md
 [NF]: nonlinear-fiber-comparison.md
 [QF]: quantitative-full-law-coupling.md

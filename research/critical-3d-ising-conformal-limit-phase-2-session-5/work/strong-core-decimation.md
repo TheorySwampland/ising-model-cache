@@ -368,7 +368,7 @@ Optional variant: if `b` is even, eliminate the color class `2 Z^3` instead. It 
 
 ## 7. Application to the actual separator action
 
-The read-only source [session-2/work/balaban-interface-locality.md](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md), BIL27--BIL32, gives the following author-derived input at `m>=12`:
+The read-only source [session-2/work/balaban-interface-locality.md](https://github.com/TheorySwampland/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-interface-locality.md), BIL27--BIL32, gives the following author-derived input at `m>=12`:
 
 \[
 H_{\mathrm{eff},m}=H_{\mathrm{core},m}+W_m+\text{constant},
@@ -394,7 +394,7 @@ Any single-site real source on the full-cell variables can be included in the st
 
 ## 8. Relation to the latest scalar orbit and remaining target
 
-The same snapshot's [balaban-hidden-flow.md](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-hidden-flow.md), HF7--HF16, already proves exponentially local exact scalar laws for every finite accumulated period, with period-dependent hidden mass constants. Its companion [balaban-scalar-decimation.md](https://github.com/ACACIA0047/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-scalar-decimation.md), SD19--SD25, records the exact scalar composition and a slow finite-volume locality diagonal. Those results are not claimed again here.
+The same snapshot's [balaban-hidden-flow.md](https://github.com/TheorySwampland/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-hidden-flow.md), HF7--HF16, already proves exponentially local exact scalar laws for every finite accumulated period, with period-dependent hidden mass constants. Its companion [balaban-scalar-decimation.md](https://github.com/TheorySwampland/ising-model-cache/blob/9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/balaban-scalar-decimation.md), SD19--SD25, records the exact scalar composition and a slow finite-volume locality diagonal. Those results are not claimed again here.
 
 The present gain is a perturbatively stable complete-action class with explicit constants independent of the core and alphabet, an exact rescaled map, and a depth budget that increases with the initial separator scale. Its proof uses only a weak conditional hidden system; the retained law can remain critical.
 
