@@ -17,7 +17,7 @@ Owner 选择只攻原模型二点函数，并指定下列两篇方法文档；�
 ## 当前方法基线
 
 - [受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/approximate-renormalization/approximate-renormalization.zh.md)）：每层可调节模型和粗粒化，控制累计偏离，将所需性质传回原模型。
-- [证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/ai-research-method/proof-universality-class.zh.md)）：从完整粗图进入局部，携带关系、余量与差额返回整图，调整分工后继续推进。
+- [证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/proof-universality-class/proof-universality-class.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/ai-research-method/proof-universality-class.zh.md)）：从完整粗图进入局部，携带关系、余量与差额返回整图，调整分工后继续推进。
 
 两篇提供研究方法。direction 中的初始粗图将形状、指数、累计振幅和原模型比较放在一起；具体模型调节、收敛与误差传播仍待建立，可随局部所得共同调整。累计增益超过代价提供阶段目标的独立完成判据。
 

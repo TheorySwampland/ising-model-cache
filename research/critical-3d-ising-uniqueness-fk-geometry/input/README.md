@@ -24,6 +24,6 @@
 ## 方法
 
 * [受控近似重整化：每层调模型并控制最终可观测量](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/approximate-renormalization/approximate-renormalization.zh.md)）。
-* [证明普适类：持有完整粗图，随障碍形变证明思想](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/ai-research-method/proof-universality-class.zh.md)）。
+* [证明普适类：持有完整粗图，随障碍形变证明思想](https://github.com/ACACIA0047/research-discussion/blob/main/topic/proof-universality-class/proof-universality-class.zh.md)（[固定版本](https://github.com/ACACIA0047/research-discussion/blob/9853052aff72192540bd544f52c6c72da068a51c/topic/ai-research-method/proof-universality-class.zh.md)）。
 
 固定输入基线：`ising-model@36e3c9e22d37`、`ising-model-cache@4420b49c6f7c`、`research-atlas-cache@65ed54f37252`、`research-discussion@9853052aff72`。可以读取参考仓库后续进展；采用修正时记录版本。
