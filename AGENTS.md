@@ -8,6 +8,8 @@ Each **exploration task** works in one **research unit** `research/<unit>/`.
 
 * Its entry is `ENTRY.md`, and its architecture follows the needs of the exploration, for example `input/`, `work/` and `output/`.
 
+* Link files within this repository by relative paths, and files of other public repositories by their GitHub address.
+
 * Exploration tasks must not modify this `AGENTS.md`.
 
 ## Other Task
@@ -15,9 +17,6 @@ Each **exploration task** works in one **research unit** `research/<unit>/`.
 For other tasks, read `AGENTS2.md`; exploration tasks and their subagents should not read it.
 
 ## Convention
-
-* Link
-    * Use relative paths within this repository, and the GitHub address for files of other public repositories.
 
 * LaTeX
     * Prefer `latexmk` for its default configuration.
