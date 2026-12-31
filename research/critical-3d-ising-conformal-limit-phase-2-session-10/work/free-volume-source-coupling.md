@@ -1,7 +1,7 @@
 # Source-adapted FK transport: Hilbert budgets and physical coupling rows
 
 Fifth exploration batch, frozen baseline
-`ACACIA0047/ising-model-cache@c2dee357a8aec69ab20467a588e44bd14622b964`.
+`TheorySwampland/ising-model-cache@c2dee357a8aec69ab20467a588e44bd14622b964`.
 The scalar source-adapted coupling is **prior unit work**: session 1's
 [overlap-source-16.md, Section 9](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md)
 already proves DT2--DT7, including its exact variance-gap cost and one
@@ -408,7 +408,7 @@ in PA1 is not a uniform estimate for growing `R`.
 ## 7. Attribution and computation scope
 
 Session 1's [overlap-source-16.md](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md),
-blob `5911b46f53d800360b8f66a1a2c563af916968e1`, Section 9,
+blob `4ec66ee846a752334cffc53f342bdef29891d890`, Section 9,
 DT2--DT7, is the direct source of the envelope martingale and common
 signed-source coupling. Its DT9--DT11 additionally use the actual
 marked-current deletion and state the unchanged-posterior limitation.

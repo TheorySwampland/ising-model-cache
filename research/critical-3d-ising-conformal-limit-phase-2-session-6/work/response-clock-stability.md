@@ -518,7 +518,7 @@ proofs read:
 
 * Session 3,
   [relative-pin-transport.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-pin-transport.md),
-  blob 0a01230ea1766eef2bfb6fdf1ddae630dc8a819e:
+  blob 2f6f231c66cea872f39511e13b469264b6752582:
   RP1--RP20's actual retained-domain monotonicity, countwise
   field-record comparison, and finite feedback bounds. RP23's
   original absolute tail is the part strengthened in (RC15).
@@ -526,25 +526,25 @@ proofs read:
   credited explicitly above.
 * Session 3,
   [pin-forcing-persistence.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-forcing-persistence.md),
-  blob 5053c5e261140fbfa38368d1267b9303d30e3f28:
+  blob 7c0e6c4a7a397a5b4315278927331f697cc07511:
   FP3--FP17's exact residual current identity and first-hit
   payment; FP24--FP30's compensated fixed-pair matrix and
   multiplicative generator estimate. No stronger lower bound
   on its compensated production term is assumed.
 * Session 3,
   [mixed-current-budget.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/mixed-current-budget.md),
-  blob d24c1c9f0dea1c8f44e537f83c8ed39f482915c4:
+  blob 8ec497302eac49c729ae3eacc7654546d0f124d2:
   MC3--MC15's exact mixed row/visit coefficients and
   variance-loss-weighted avoidance cost.
 * Session 3,
   [relative-complement-response.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/relative-complement-response.md),
-  blob 2c6c0e6d039dfe40814d63030136a3627b60c0f9:
+  blob 26c74b71117883c000bdbc9c75258b1db305af80:
   RR9--RR26's actual Lee--Yang product, cumulant-decrement
   series, and relative soft-interaction error. Its nearest-zero
   radius is kept in (RC16).
 * Session 3,
   [pin-evolution.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-evolution.md),
-  blob e0d0c6fe416cf3ea50f5406c7d81cb69ce9c858a:
+  blob 664f0e90410bc50cd050997907c73b5b71701b4c:
   PE4, PE8 and PE12 give the source-row bounds, the physical
   zero product, and \(M_R^2/\mathfrak B_R\to0\). The
   non-regression one-pin budget is already part of PE1.

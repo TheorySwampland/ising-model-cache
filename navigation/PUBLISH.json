@@ -7,6 +7,6 @@
   "result": 6020,
   "gap": 731,
   "relation": 7299,
-  "graph_sha256": "8842ce1a038f84112cf05c4d18aea9e0be4918cd36f853b1046a04aef58cc207",
+  "graph_sha256": "9ae3ada294b03fd085174647286ff343e6957ea959dba3520b0e1709c100aa4d",
   "command": "uv run navigation/dev/generic/script/build.py --config navigation/dev/config/ising.yaml"
 }

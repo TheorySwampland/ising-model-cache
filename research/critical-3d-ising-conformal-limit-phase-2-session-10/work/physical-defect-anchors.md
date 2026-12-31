@@ -1,7 +1,7 @@
 # Physical fourth-defect anchors and an exact critical cubic base certificate
 
 Fifth exploration batch, from
-`ACACIA0047/ising-model-cache@c2dee357a8aec69ab20467a588e44bd14622b964`.
+`TheorySwampland/ising-model-cache@c2dee357a8aec69ab20467a588e44bd14622b964`.
 The complete unit entry was reread. These are author derivations and a new
 finite certificate; no independent mathematical review is claimed.
 
@@ -399,7 +399,7 @@ interface. The missing scale propagation remains explicit in
   exponential-decay conclusion from that paper is used at criticality.
 * **[FL]** Session 1,
   [interface-boundary-02.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md),
-  FL9--FL10; source blob `b2830de439cb46cd63cc6053975308c5c79a0162`.
+  FL9--FL10; source blob `62fdbc97c6906d42d5e6ee10599ad7edb443b143`.
   Its previously adopted rational certificate gives the upper critical
   inclusion. No fitted temperature or unchanged certificate rerun is used.
 * [replica-factorization.md](replica-factorization.md), QF10a--f:

@@ -1,6 +1,6 @@
 # Optimal overlap signal and the compact-source bubble criterion
 
-Fourteenth exploration batch for phase-2-session-1. Baseline: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Date: 2026-10-28 (America/Los_Angeles). Author derivation without an independent review. The repository `AGENTS.md` and the unit `ENTRY.md` were read in full, as were [WO](retained-response-12.md) and the frozen GA manuscript. This manuscript pays the exact allocation problem and its compact-source geometry; the companion [signal-collapse-13.md](signal-collapse-13.md) pays the unconditional collapse dichotomy and scale consequences.
+Fourteenth exploration batch for phase-2-session-1. Baseline: `TheorySwampland/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`. Date: 2026-10-28 (America/Los_Angeles). Author derivation without an independent review. The repository `AGENTS.md` and the unit `ENTRY.md` were read in full, as were [WO](retained-response-12.md) and the frozen GA manuscript. This manuscript pays the exact allocation problem and its compact-source geometry; the companion [signal-collapse-13.md](signal-collapse-13.md) pays the unconditional collapse dichotomy and scale consequences.
 
 ## 1. Scope and outcome
 

@@ -610,12 +610,12 @@ infinite free state with a fixed finite source.
   MT6 adopts that theorem rather than repeating its proof.
 - Session 1 [overlap-source-16.md, section 9][domain], read at
   `1f531937af2adc23b6327716f3c21a77b242da7f`, blob
-  `5911b46f53d800360b8f66a1a2c563af916968e1`: the source-adapted
+  `4ec66ee846a752334cffc53f342bdef29891d890`: the source-adapted
   actual FK coupling DT2/DT6 and its current-deletion payment
   DT8/DT9. Its forest theorem FT20--FT26 does not cover general
   cubic-lattice free complements and is not applied to them here.
 - Session 1 [retained-response-16.md][retained], blob
-  `4ee8d0e54e18ae26c249985b25f3d15872685aac` at the same baseline,
+  `42d61ba6fae14e08264adbb52c4b447270f70a05` at the same baseline,
   was read for scope. KC8--KC15 give genuine source-current geometric
   estimates; KC17--KC20 retain the shared-output likelihood denominator.
   Neither that denominator nor the physical even response is replaced

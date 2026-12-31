@@ -1,7 +1,7 @@
 # Source-adapted complete actions with the original Ising variance budget
 
 Date: 2026-10-28 (America/Los_Angeles). Session-5 batch-6 forward
-exploration at `ACACIA0047/ising-model-cache@cc76a93ecf8eb9eecfefd60f5b6348d2a19e5200`.
+exploration at `TheorySwampland/ising-model-cache@cc76a93ecf8eb9eecfefd60f5b6348d2a19e5200`.
 The current unit entry was read in full. Published CA, QL, TH, GT,
 and FE are used as established inputs, without an independent audit
 or retesting of their unchanged proofs. This is an author derivation,

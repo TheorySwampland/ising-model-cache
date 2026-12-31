@@ -576,7 +576,7 @@ upper bound or pressure variance floor is asserted.
   weighted-spin product convention. The source at each finite
   mesh is bounded, so its product has no quadratic exponential factor.
 * Session 3, [independent-pin-flow.md][ip], IP10--IP17,
-  IP25--IP35, blob 8aef2fcadb512e99c5bfddc6fa7a88bc93ccacc0:
+  IP25--IP35, blob 1ac35a48147c7812aaca9a8fa3a85d395f45f9f1:
   the actual independent arrival process, its positive nonlinear
   decomposition, uniform \(O_f(\eta_a)\) regression budget and
   complete-history response selection. These are prior results;

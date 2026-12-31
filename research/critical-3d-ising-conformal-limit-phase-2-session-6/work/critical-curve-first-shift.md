@@ -492,7 +492,7 @@ conformal-limit target remains open.
   obeys the earlier interval simplified in CF3.
 - Session 7,
   [critical-hardening-flow.md](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/critical-hardening-flow.md),
-  HF33--HF34, blob 73d77bd2e61c6fc4682c5f83c0a70c215d633acb:
+  HF33--HF34, blob 1954db401485d566a26c7289df8a2a19544c10d3:
   the length-two path sum already suggested by its finite-source
   tangent bound. Here it is used throughout a positive range-two
   pair family and combined with a strict lower response.

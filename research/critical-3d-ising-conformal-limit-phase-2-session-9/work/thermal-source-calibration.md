@@ -553,7 +553,7 @@ used.
 **Concurrent source synchronization.** At the publication refresh
 0b35017f27eac97fd89be654ee2716306f672ca7, session 7's
 [complete-source thermal calibration](https://github.com/TheorySwampland/ising-model-cache/blob/0b35017f27eac97fd89be654ee2716306f672ca7/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/thermal-entire-calibration.md),
-blob 4ca7b05d03204b886052cfa4224f25f3d9f25ec9, was read.
+blob f231b86f0fee1a6b6bfab39bba1a63b368587849, was read.
 TEC3--TEC10 proves an overlapping response-relative entire-source
 envelope and the same reference-including determinant/precision
 criterion, using its TMM positive quadratic-source interpolation

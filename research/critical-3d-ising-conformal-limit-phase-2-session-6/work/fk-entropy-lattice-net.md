@@ -505,7 +505,7 @@ conditioning, or reach the known almost-full response prefix.
   input credited there.
 * Session 3,
   [pin-complement-scale.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-complement-scale.md),
-  blob b97ed9c8972cbc72b98e83f78a745e52eafdd878:
+  blob e3006b97045f7a602ea0feb881f74184e563c3cc:
   PC1 and PC7--PC20, read with their proofs, give the reverse
   entropy and whole ordinary-path formation-logarithm comparison
   used in Section 7. The same unit's new pin-synergy-scale.md

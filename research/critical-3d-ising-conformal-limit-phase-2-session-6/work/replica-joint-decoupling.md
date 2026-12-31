@@ -732,7 +732,7 @@ Section 5 give the one-pair white-noise limit with all moments.
 Its original FKG proof and the signal-collapse equivalence
 remain explicitly inherited from session 1's
 [non-gaussian-01.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/non-gaussian-01.md),
-DG4--DG8, blob 861e8cf8961381178d3d96739c79d89e6382eeb6,
+DG4--DG8, blob 4516d3db6b482fa7a766acc033466b11239ec33a,
 and
 [signal-collapse-13.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/signal-collapse-13.md),
 SC3--SC8, blob 04d1d49dda92abdc96167e57f76ca23d3dbd62b1.
@@ -749,7 +749,7 @@ Gaussian-limit theorem is imported.
 
 Session 1's current
 [overlap-moment-21.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-moment-21.md),
-blob 01453679e15dff5b07deb3c95305100aff1f10cc,
+blob 69bf4b13aace866e3e958d7f183bfd40e1832820,
 and its source-concentration result were consulted.
 Their upper certificates for responses conditioned on the
 complete overlap are different from the conditioning on

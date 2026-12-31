@@ -1613,9 +1613,9 @@ Primary sources opened at the necessary scope:
   no coefficient order is inferred from scalar polarization.
   The pointer came from session 6's
   [relative-fourth-deficit-certificates](https://github.com/TheorySwampland/ising-model-cache/blob/83b55f921701dceb94bec7b2797b804cd2b8f675/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/relative-fourth-deficit-certificates.md),
-  blob 33cb3c07ebed69343fdbb5f4b0c07fe9ac720fe4, and session 10's
+  blob e5df81d46cc889249d8c3b1bba771cf5488fcf1e, and session 10's
   [physical-defect-anchors](https://github.com/TheorySwampland/ising-model-cache/blob/89a25c04e947ccdd0e4eee49ca8d233b15c1842e/research/critical-3d-ising-conformal-limit-phase-2-session-10/work/physical-defect-anchors.md),
-  blob 847e93126c2a1233aa90015e703dc692f336c22b.
+  blob 0c2a0965e134f61175630a5ed27dc2313b84fb42.
   Their relevant hypotheses and physical coupling argument, and
   the primary theorem's endpoint/repeated-occurrence scope, were
   read. CDS25--CDS33 are new applications to the actual deleted
@@ -1661,7 +1661,7 @@ Primary sources opened at the necessary scope:
 
 - Session 6's complete
   [ordinary-pin-centered-production](https://github.com/TheorySwampland/ising-model-cache/blob/976572e071455ab92ea5c0dc8cb0996f9274673a/research/critical-3d-ising-conformal-limit-phase-2-session-6/work/ordinary-pin-centered-production.md),
-  blob bf8db8626edbd4d029e0f45ae10480a7215f032a, was read together
+  blob 679ff6063059854f1027ef3a8fd36ce19695dcdc, was read together
   with its required NP8--NP11/NP29, shifted GP24, and OD29--OD38
   arguments. OC4--OC19 supplies the centered two-replica pin-production
   inequality used by AT. OC24--OC33 is adopted for the full growing
@@ -1716,9 +1716,9 @@ Primary sources opened at the necessary scope:
   No theorem from it is imported here.
 - At the same snapshot, session 3's complete pin-formation-profile,
   marked-response-clock and quenched-marked-clock were read, at
-  blobs f9afe65440cb4281b5ef9127ca8c09f920bf7860,
-  26fd69145b63bad92859a85b6550913e530e6cca and
-  d839ff410cfeaffeefcab37c74bec364d7b29e5f. The scalar, rate and
+  blobs 91b559359346df9943525cf901ff10b38a65d5b2,
+  04a98ddfc0c70d53a5e9e0d8ae11fbb46f22bc24 and
+  9bb9d1c099e4eb81cf76c4597d009065801ba5cd. The scalar, rate and
   transport results stated in Section 1 are adopted at their
   full hypotheses and normalization scopes. PFp4--PFp7 independently
   uses the same classical centered pin inequality as OC and AT.

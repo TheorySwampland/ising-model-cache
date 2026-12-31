@@ -537,7 +537,7 @@ The work uses the following pinned sources.
   exhaustion convention are retained.
 * The Lee--Yang product and nearest-zero bookkeeping come
   from [session 3 relative-complement-response.md][RR],
-  blob `2c6c0e6d039dfe40814d63030136a3627b60c0f9`,
+  blob `26c74b71117883c000bdbc9c75258b1db305af80`,
   as incorporated in RP and RC. The derivative estimates
   UP19 and UP31 are computed explicitly above; no signed
   source extension or new zero theorem is invoked.

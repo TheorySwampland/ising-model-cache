@@ -4,7 +4,7 @@ Date: 2026-10-28 (America/Los_Angeles). Exploratory derivation for phase-2 sessi
 
 ## Research decision
 
-Current input `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` already contains session-2's `balaban-hidden-flow.md` HF13–HF16: every fixed-period scalar decimation has a complete local action, and every finite repeated decimation is associative. Repeating the proposed two-step construction would duplicate that input. The useful next geometric question is whether this scalar orbit can lie in a single uniformly local class after only the usual length relabelling.
+Current input `TheorySwampland/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5` already contains session-2's `balaban-hidden-flow.md` HF13–HF16: every fixed-period scalar decimation has a complete local action, and every finite repeated decimation is associative. Repeating the proposed two-step construction would duplicate that input. The useful next geometric question is whether this scalar orbit can lie in a single uniformly local class after only the usual length relabelling.
 
 The answer below is negative, quantitatively. At least an absolute amount `1/2` of the single-site influence sum lies beyond coarse radius `c sqrt(L)`, i.e. original distance `c L^(3/2)`. Consequently a fixed-exponent exponential-diameter norm of any complete scalar interaction must grow at least like `L^(-3/2) exp(c sqrt(L))`. A fixed-range strong core cannot absorb this obstruction; its remainder obeys the same lower bound. This is a restriction on this raw-spin map and this norm, not a negative answer to the original Ising limit problem.
 

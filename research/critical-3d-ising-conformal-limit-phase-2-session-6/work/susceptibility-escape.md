@@ -553,11 +553,11 @@ response observable to those interfaces.
 
 * Session-5 [scalar-pressure-window.md][window], read at
   56d8b6748f6528c962bb6f63b45124b61c485f04, blob
-  f124a46a2efaa2ec96d0f8e8ad65d2bfdd061da9: exact pressure definition
+  9e4fd72fb1fcb1ff79b14a4272060e815af5ba94: exact pressure definition
   and source-preserving window, local product/entropy results, and
   the distinct sufficient Gaussian regime.
 * Session-5 [scalar-influence-escape.md][influence], same snapshot,
-  blob 35ad77d88af3a67b2eba00cd53d602171e48e7c4: adopted precise
+  blob 08634030b836065790828736e95bffa5d3e4f38b: adopted precise
   original-model scopes of Ding--Song--Sun covariance domination,
   pointwise infrared decay, and critical continuity. Its influence
   lower budget is a different observable from (SE8).

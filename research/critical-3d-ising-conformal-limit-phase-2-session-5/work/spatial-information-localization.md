@@ -1,7 +1,7 @@
 # Spatial information localization for the Gaussian block action
 
 Date: 2026-10-28 (America/Los_Angeles). Session-5 forward exploration at
-`ACACIA0047/ising-model-cache@53cf77c3a579a643986171e287003d2462717fa8`.
+`TheorySwampland/ising-model-cache@53cf77c3a579a643986171e287003d2462717fa8`.
 The complete unit entry and root guide were read. This is an author
 derivation, not an independent review or a claim of literature priority.
 The original non-Gaussian conformal-limit problem remains open.

@@ -764,7 +764,7 @@ The main preceding inputs are retained at the stated snapshot.
   Those are credited preceding results. The new mixed
   product estimate OA17--OA19 supplies the missing payment.
 * [response-clock-stability.md][RC], blob
-  `6adaed300c3f5e3fec95f6fa4b04cee81d57f2f6`:
+  `8e62e4d4e972d746cafdad7f9edb5847ac06ccfb`:
   the original critical source inputs and the discrete
   rate persistence RC21--RC22. The first-order profile
   above is stronger than its lower profile, but uses
@@ -780,12 +780,12 @@ The main preceding inputs are retained at the stated snapshot.
   and its paid ordinary first-order consequence are
   different statements.
 * [Session 3 relative-pin-transport.md][RP], unchanged blob
-  `0a01230ea1766eef2bfb6fdf1ddae630dc8a819e`:
+  `2f6f231c66cea872f39511e13b469264b6752582`:
   the complete-count field record, posterior bridge,
   physical Lee--Yang normalization, and fixed-source
   conventions. OA20 writes its prefix density explicitly.
 * [Session 3 pin-forcing-persistence.md][FP], unchanged blob
-  `5053c5e261140fbfa38368d1267b9303d30e3f28`:
+  `7c0e6c4a7a397a5b4315278927331f697cc07511`:
   the exact variance jump FP6 and compensated generator
   persistence FP29--FP30, used with their original
   nonnegative-field and hard-pin hypotheses.

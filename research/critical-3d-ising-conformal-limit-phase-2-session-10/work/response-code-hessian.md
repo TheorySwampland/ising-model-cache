@@ -770,7 +770,7 @@ scope. These are source-scope comparisons, not independent reviews.
   existing deterministic response label. No FKG-lattice property is
   transferred to either hard-code or collective-channel posteriors.
 * [Session 5, surface-fiber-renormalization.md](../../critical-3d-ising-conformal-limit-phase-2-session-5/work/surface-fiber-renormalization.md),
-  blob `57c440118957e7741feb138c894bc68da5f0dbb3`, SF32--SF35:
+  blob `262cf05583ab546ede2e734e259a26e115829d65`, SF32--SF35:
   exact block-source preservation and the complete surface-fiber
   benchmark; SF36--SF38: its separator-generated-action entry.
   Those complete fibers retain a near-surface logarithmic alphabet

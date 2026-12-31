@@ -687,7 +687,7 @@ specified in the header, without retesting their proofs:
 
 * Session 5,
   [source-adapted-action-localization.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-5/work/source-adapted-action-localization.md),
-  blob ecd8f9e3440aa905e540358c2aeee8373b94b8bc, Section 11,
+  blob 763b152a56c3694cc8658877d426935a7265452d, Section 11,
   improves complete finite-probe source comparison by a paid,
   finite-window source-dependent modification of the approximating
   action. Growing probe families retain their dimension and source
@@ -704,7 +704,7 @@ specified in the header, without retesting their proofs:
   conditional strong-direction source norm in OM18--OM21.
 * Session 8,
   [block-projection-closure.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/block-projection-closure.md),
-  blob 94b6443c8263b1722849eb6f316647bd41be2441, PC29--PC34
+  blob 5f8afbc0865b80c3220daed21dd74d912d52fd24, PC29--PC34
   and its concurrent scalar-frontier paragraph, distinguishes
   actual averaged response, all-boundary predictor defects and
   the separate spatial null class. Its Poisson obstruction and
@@ -712,7 +712,7 @@ specified in the header, without retesting their proofs:
   information for a growing conditional matrix.
 * Session 8,
   [uniform-resolvent-projection.md](https://github.com/TheorySwampland/ising-model-cache/blob/d544628bd040d602f735c20fbd9ace3ccf9d4d3a/research/critical-3d-ising-conformal-limit-phase-2-session-8/work/uniform-resolvent-projection.md),
-  blob b56f60188af1d20bfb660494d694ba286fc06606, UP21--UP33,
+  blob 7ae0b6f44118a73d2f54e2839c580634beb02a13, UP21--UP33,
   makes odd projection uniform on a compact critical resolvent
   parameter interval including the original NN endpoint. Its
   observable family is precompact in summed oscillations, with

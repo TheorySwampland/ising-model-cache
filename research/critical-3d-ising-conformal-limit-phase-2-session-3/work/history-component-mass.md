@@ -619,7 +619,7 @@ The polynomial alternative and the fixed-window relative
   finite proofs were read. HM27 is a new use of those estimates
   with an independent whole deletion history.
 - [IP], IP8–IP17 and IP30–IP31, fetched at the refreshed main,
-  blob 8aef2fcadb512e99c5bfddc6fa7a88bc93ccacc0:
+  blob 1ac35a48147c7812aaca9a8fa3a85d395f45f9f1:
   the entire-time positive nonlinear mass, covariance balance and
   actual arrival-slot convention. HM30 reproduces the precise
   factor-two denominator permutation; it is already stated after

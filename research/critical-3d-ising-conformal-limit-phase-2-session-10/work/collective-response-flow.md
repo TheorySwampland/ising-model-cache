@@ -717,27 +717,27 @@ The following session-3 files were read in full at the research
 baseline. They are used only at their proved scope.
 
 - [cascade-field-stability.md][CF], blob
-  80eae021dddb88137610406c86a445176c308dba, controls the entire
+  1d833c41f2ce0d66a49d2a5f7ad636ba02176220, controls the entire
   original current-deletion cascade and predictable magnetic
   changes of that full history. Its variance-clock and entropy
   bounds preserve a growing adaptive union; they do not compress
   its variance capture into boundedly many components or into a
   uniformly controlled physical cut response.
 - [native-screening-geometry.md][SG], blob
-  93fef8cfe3b02203e7658cda8f04e4bf637461f3, proves that the sparse
+  443209bc2368c9c9555305c16541d1df9a56d311, proves that the sparse
   cascade union has strong mesoscopic contact with appropriately
   conditioned original-current probes. The conditioning mass
   can vanish. This does not replace the actual intermediate
   zero-field response in CR21 by an unconditioned final-state
   quantity.
 - [pin-driver-onset.md][PO], blob
-  5daba4214195bc3773be9982034d9dc7a9726c74, supplies an early
+  07331c98e8ad9079a364a7cea94a04044a8b42de, supplies an early
   positive nonlinear contribution on the unchanged iid source-pin
   path, with explicit lower bounds depending on \(B_R\) and
   \(M_R\). Those bounds can vanish. Its positive-field driver is
   not the zero-field coupling derivative \(\ell_e\).
 - [relative-complement-response.md][RR], blob
-  2c6c0e6d039dfe40814d63030136a3627b60c0f9, pays relative
+  26c74b71117883c000bdbc9c75258b1db305af80, pays relative
   one-component feedback and interaction-removal errors in its
   specified growing field window. It keeps the source law and
   source-loss terms explicit. Relative accuracy of that

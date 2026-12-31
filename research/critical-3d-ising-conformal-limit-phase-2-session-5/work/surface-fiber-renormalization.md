@@ -1,7 +1,7 @@
 # Surface-fiber compression with a contracting complete tail
 
 Date: 2026-10-29 (UTC). Session-5 exploration, based on
-`ACACIA0047/ising-model-cache@56d8b6748f6528c962bb6f63b45124b61c485f04`.
+`TheorySwampland/ising-model-cache@56d8b6748f6528c962bb6f63b45124b61c485f04`.
 The root `AGENTS.md` and the complete unit `ENTRY.md` were read.
 This is an author derivation, not an independent audit, a novelty claim,
 or a solution of the original conformal-limit problem.

@@ -551,7 +551,7 @@ has the bounded information cost needed to invoke it.
   and history-pair independence are inherited results.
 * Session 3,
   [pin-complement-scale.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-complement-scale.md),
-  blob b97ed9c8972cbc72b98e83f78a745e52eafdd878:
+  blob e3006b97045f7a602ea0feb881f74184e563c3cc:
   PC5, PC7--PC10, PC11--PC16's count-path density and reverse
   entropy. The count logarithm is essential here; PC1's
   final set logarithm is a different object.

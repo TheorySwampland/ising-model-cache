@@ -522,7 +522,7 @@ amplitude and the full conformal-limit proposition remain open.
   zero-added-coupling root-deletion calculation and its source
   contacts. CT29's IIC thermal divergence is not used here.
 - Own [critical-curve-first-shift.md](critical-curve-first-shift.md),
-  starting blob `6cc611ca8dd772895eaf673b74d5df701f736448`:
+  starting blob `77faaf988f771a6db197cee16240d4120b90a428`:
   CF4--CF8 fix the complete pair multiplicities and the full
   soft-to-pair error; CF22--CF28 retain the unresolved response
   criterion. No effective-action term is dropped.

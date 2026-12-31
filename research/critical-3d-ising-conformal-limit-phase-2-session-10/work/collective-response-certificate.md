@@ -848,21 +848,21 @@ frozen baseline, with their hypotheses and proofs used
 only at the stated scope.
 
 - [mixed-current-budget.md][MC], blob
-  d24c1c9f0dea1c8f44e537f83c8ed39f482915c4, MC3--MC4,
+  8ec497302eac49c729ae3eacc7654546d0f124d2, MC3--MC4,
   gives the exact mixed row/visit budget; MC13--MC15 pays
   source avoidance under the original loss-selected law.
   Its original component and visit conventions are used
   in RC1--RC6. It does not by itself lower-bound the
   Schur-return functional \(\gamma_C\).
 - [native-hit-attribution.md][HA], blob
-  077fe0bd176659dad31585e92283404849afbabb, gives a genuine
+  8242a35660f5d7098f18d34105e6fbe7e1ec06cc, gives a genuine
   first-hit attribution along the actual deletion cascade,
   including the source-box conditioning and selection
   information costs. Its native probe and successive
   current laws are not substituted for the one original
   component in RC3 or RC27.
 - [pin-forcing-persistence.md][FP], blob
-  5053c5e261140fbfa38368d1267b9303d30e3f28, FP10--FP20,
+  7c0e6c4a7a397a5b4315278927331f697cc07511, FP10--FP20,
   uses residual visits to pay every sequential regression
   loss by first hits and proves a fixed-time \(cB_R\)
   *pin* nonlinearity budget. The compensated generator in
@@ -872,7 +872,7 @@ only at the stated scope.
   \(B_R\); RC10 shows why the two responses must remain
   distinct on a vanishing-Binder branch.
 - [relative-pin-transport.md][RP], blob
-  0a01230ea1766eef2bfb6fdf1ddae630dc8a819e, RP1,
+  2f6f231c66cea872f39511e13b469264b6752582, RP1,
   RP17--RP33, transports pure interaction pressure to
   ordinary independent pin feedback, with relative
   avoidance and counting costs paid. It can retain
@@ -880,7 +880,7 @@ only at the stated scope.
   positive probability for the relay event in RC28.
 
 The unchanged [cascade-field-stability.md][CF], blob
-80eae021dddb88137610406c86a445176c308dba, is used at its
+1d833c41f2ce0d66a49d2a5f7ad636ba02176220, is used at its
 explicit single-step CF9 scope for RC7; its whole-history
 budget is not needed. That single-step identity belongs
 to the cited Phase-1 GG22 source, not to this note.

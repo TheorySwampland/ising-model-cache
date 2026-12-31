@@ -797,7 +797,7 @@ ordinary-Ising field at the growing radius.
 
 The adopted new endpoint input is session 8's
 [quartic-current-limit-identification.md][CI], blob
-6a4313e6192ea8db5658a16df7b84bd87cbe75c0, read in full.
+25863c58b3788dd269b1412febf6c6f2cb46af2d, read in full.
 Its stable deconvolution, exact finite odd insertion,
 endpoint-product theorem, and fixed scalar are credited
 results. The companion

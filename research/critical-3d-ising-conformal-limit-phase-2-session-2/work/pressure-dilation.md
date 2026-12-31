@@ -429,7 +429,7 @@ No Lee--Yang zero distribution or lattice realization is claimed for this illust
 - source-growth.md and pressure-tangent.md: actual pressure normalization, arbitrary-source inequality, compactness and mixed-moment passage.
 - pressure-scaling.md, PS18--PS20: actual convexity/GHS pressure bounds and the amplitude drift identity.
 - pressure-record-selection.md, RS3--RS4: the primary critical magnetic lower bound, sourced there to Duminil-Copin--Tassion, Proposition 2.3 of [arXiv:1502.03050v3](https://arxiv.org/html/1502.03050v3).
-- pressure-rotation-bridge.md: the explicit actual one-bump reduction and frozen radial covariance/regular hierarchy imports from ACACIA0047/ising-model at ad44e35149b82033b1705c47aabe30227b469c73.
+- pressure-rotation-bridge.md: the explicit actual one-bump reduction and frozen radial covariance/regular hierarchy imports from TheorySwampland/ising-model at ad44e35149b82033b1705c47aabe30227b469c73.
 - pressure-endpoint.md: strict exclusion of p=6/5, using corrected OS reconstruction and the massless Jost--Schroer--Pohlmeyer theorem under its named hypotheses.
 - Historical context only: J. Lamperti, Semi-stable stochastic processes, Transactions of the AMS 104 (1962), 62--78. [The author's publication account](https://math.dartmouth.edu/~lamperti/cv1.html) describes the asymptotic scaling mechanism. The direct proofs (PD7)--(PD15) do not import a theorem from that paper; the publisher PDF was not accessible through the current retrieval.
 

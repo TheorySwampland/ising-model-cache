@@ -3371,7 +3371,7 @@ out the stated shortcut from heat structure alone.
 
 At publication refresh, session 8's
 `uniform-quartic-rates.md`, blob
-`5001b874462b8182ef12fff8ac77803ac94587b7`, at
+`3f9c05526ba60c436bb3a70b814241c55d5ca707`, at
 `1b06ccbc400418ef9e568767ae95ea48c3e18d9f`, supplies UQR23--UQR25.
 It tracks common reflected-current and moment constants through
 the hard endpoint and quantifies its own CQ comparison. For every
@@ -4514,7 +4514,7 @@ The twelfth batch's new source layer is pinned at
 40a552f42f1e9cab3f39244c310d57bcc18f3796:
 
 * Session 8's quartic-current-limit-identification.md, blob
-  6a4313e6192ea8db5658a16df7b84bd87cbe75c0, and
+  25863c58b3788dd269b1412febf6c6f2cb46af2d, and
   quartic-splitting-concentration.md, blob
   a26b4030768465506cc9273d378f8cb431f558ed, were read for
   the actual source splitting, one-current endpoint limit,
@@ -4683,7 +4683,7 @@ premise or external exponent theorem is imported.
 At the publication refresh, session 7's thermal-merger-moments.md,
 blob 6c3001bd63f69fbdf6c4890c897999aacf3af62a, TMM1--TMM13,
 and thermal-entire-calibration.md, blob
-4ca7b05d03204b886052cfa4224f25f3d9f25ec9, TEC1--TEC8, were
+f231b86f0fee1a6b6bfab39bba1a63b368587849, TEC1--TEC8, were
 read for their directly overlapping scope. They independently
 pay the complete thermal-source and coefficient-precision
 bound by positive quadratic interpolation. Their proof is

@@ -698,8 +698,8 @@ CO3 直接识别。NR20–NR23 按 SG/HA 已付的有限实验和原源盒
    的原源局部屏蔽及末端方差预算。未追加旧稿独立复核。
 4. [QEC][QEC] 与 [FC][FC] 完整读取，冻结在
    632e6fe8f9c0d4ae3abbbc6af4b4994145f82820；
-   QEC blob 53d0e1218fb2f3858ecf3a7225551e593a992045，
-   FC blob 4ef80a1b987b6fba996d49a4f471bb0471f43abd。
+   QEC blob 588d7ceeb8697c0d7da76942bff8b0ddeb18119a，
+   FC blob bfb21039eae7f451155b1666e026250647bfd5fd。
    用来辨别部分探索与不同补图的费用；本稿不依赖 quartic
    结论向硬自旋的未证传递。
 5. Aizenman–Duminil-Copin [primary 随机电流文献][ADC]，

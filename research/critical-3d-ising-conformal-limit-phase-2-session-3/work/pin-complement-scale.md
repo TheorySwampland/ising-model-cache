@@ -618,7 +618,7 @@ not a new positive Binder floor or a fixed-time capture theorem.
   the bounded likelihood factors studied here. Its ordinary-boundary
   endpoint is not a fixed normalized-time response.
 - Session 4 [sparse-boundary-pins.md][SBP], blob
-  `5559ca255f972c90cd5152a6f549dd3fbeff3c62`, fully read at the same
+  `89bde79ba3ebe31bfee7924f8f9c08b5aa16cf74`, fully read at the same
   baseline: its physical-face covariance certificate and regression
   cost do not supply the missing nonlinear surplus at `O(W)` ordinary
   source visits. No such implication is adopted.

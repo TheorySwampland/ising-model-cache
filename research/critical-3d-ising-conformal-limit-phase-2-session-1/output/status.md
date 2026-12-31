@@ -2110,7 +2110,7 @@ r(h)=\left\lceil2\log(1/h)/[-\log\rho]\right\rceil\vee1,
 \]
 相对于旧的 source-only 替换，本次也逼近了实际 change of measure。每个固定 pressure-scale 倍数的 box 上，相应 exterior laws 的 TV 误差趋零；不宣称对任意远 dyadic box 有同一 law-level 小量。
 
-发布前读到的并行 balaban-interface-locality.md（c394e0d3，blob ba0cc7b4dedd85a145ad9c03c12fd24c389021d1）BIL21–23、BIL34–40 已独立给出同一 complete-action 截断、\(O(h^2/L)\) 切割压力替换和 fixed-pressure-box exterior TV 结论。本段重合结果明确署名为并行进展；EA 保留的不同增量是同一 cut law 的匹配 odd source、force/strict cross-interaction 与下述 intrinsic parity 改进。该并行稿另有 fixed-network composition 和 strong local block core，不作为 EA 本批证明的新前提。
+发布前读到的并行 balaban-interface-locality.md（c394e0d3，blob 8841a5f370b37ef0bb261c287ebe5a827dd60603）BIL21–23、BIL34–40 已独立给出同一 complete-action 截断、\(O(h^2/L)\) 切割压力替换和 fixed-pressure-box exterior TV 结论。本段重合结果明确署名为并行进展；EA 保留的不同增量是同一 cut law 的匹配 odd source、force/strict cross-interaction 与下述 intrinsic parity 改进。该并行稿另有 fixed-network composition 和 strong local block core，不作为 EA 本批证明的新前提。
 
 本批还对同一个旧 \(\mathcal I_L\) 改进为
 \[

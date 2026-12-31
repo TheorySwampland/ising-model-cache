@@ -545,7 +545,7 @@ FP20、PM15 已有的固定时间 Binder **相对**结果。
   IP4、IP8–IP17 的真实记录混合方差、随机序、普通生成元与
   全时间回归支付；IP29、IP37–IP38 的具体捕获上端。
   已读取这些推导，尤其保留 IP9 中的 $r_t$。
-  其文件 blob 为 `8aef2fcadb512e99c5bfddc6fa7a88bc93ccacc0`。
+  其文件 blob 为 `1ac35a48147c7812aaca9a8fa3a85d395f45f9f1`。
 - [pin-selection.md](pin-selection.md)，PS9–PS18 的固定终点
   真实后验鞅及其二次变差证明已完整读取；FW5 只需要该处的
   $r_t\le(1-e^{-Mt})v(t)$，不依赖记录均值三阶偏度估计。

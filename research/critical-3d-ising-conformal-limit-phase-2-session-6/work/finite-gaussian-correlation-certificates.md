@@ -425,7 +425,7 @@ higher-moment uniqueness, or the full conformal limit.
   of [gaussian-variance-phase.md](gaussian-variance-phase.md).
 * Session 10,
   [free-volume-source-coupling.md](../../critical-3d-ising-conformal-limit-phase-2-session-10/work/free-volume-source-coupling.md),
-  blob 68b3b60be59237a308a2e45980e67e334c6d8c21:
+  blob 293fdda74ee8703e79974bb8d056aa4b1c344995:
   its finite physical free/wired variance-gap interface
   and FC2--FC16 retain their attribution to session 1's
   envelope-weighted color coupling. The coupling itself

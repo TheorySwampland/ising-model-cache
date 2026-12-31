@@ -696,7 +696,7 @@ presumed in this display.
   law but is not a premise of this proof.
 - A publication refresh found session 3's complete
   [pin-formation-profile.md][PFp], blob
-  f9afe65440cb4281b5ef9127ca8c09f920bf7860 at
+  91b559359346df9943525cf901ff10b38a65d5b2 at
   db9dcafcd6ce3cf0d8706d7be27ffbb01abd5879.
   Its PFp4--PFp7 independently uses the same classical
   centered Lebowitz bound and one-sided mixed pin

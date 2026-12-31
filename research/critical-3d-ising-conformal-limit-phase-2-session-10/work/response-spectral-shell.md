@@ -564,7 +564,7 @@ composition and its limitation, not an RG closure theorem.
 Sources read at the starting main:
 
 * [Session 1, interface-boundary-02.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md),
-  blob `b2830de439cb46cd63cc6053975308c5c79a0162`: FL10's exact
+  blob `62fdbc97c6906d42d5e6ee10599ad7edb443b143`: FL10's exact
   critical-coupling certificate; FL11--FL16's path/DSS/conditional
   MGF argument; FL21--FL22's finite local predictor; FL28--FL39's
   source replacement and retained-predictor covariance distinction.
@@ -582,7 +582,7 @@ Sources read at the starting main:
   common-record replicated feasible set. The present result gives
   an actual-kernel local-observable interface to that target.
 * [Session 3, response-source-transfer.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/response-source-transfer.md),
-  blob `8238f69c98ad9a6a9b75c6b362ddeb0fad94f25e`, ST4--ST17
+  blob `b565e20355b7e132e559a41c1dba11e24152f049`, ST4--ST17
   and Sections 6--7: deterministic positive-source scope.
 * [Session 3, pin-poissonization.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/pin-poissonization.md),
   blob `218bb52320a60fb0a57212e496fe6ab3cb573e70`, PP2--PP4,
@@ -591,7 +591,7 @@ Sources read at the starting main:
 * [Session 3, response-record.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/response-record.md),
   blob `abed231e71178689d5b4f73feb12500fee1d9a0d`, and
   [native-separator.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/native-separator.md),
-  blob `28ce83f402dbe8d093fbe97b08802178e490d708`: the distinct
+  blob `173210ecb3227d24eb9dfb865e91c6c1670ecbcd`: the distinct
   response-record and native-occupation interfaces summarized above.
 
 The next finite target is a strong-projector or weighted spectral
@@ -611,7 +611,7 @@ A bounded source-scope reading at main
 `0576d407b26890734014f58d8faff8e5e15fffc7` found direct parallel
 overlap with session 8's
 [heatbath-observable-quotient.md](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/heatbath-observable-quotient.md),
-blob `29267a57924ead8ff4a596bbcb4a517d26c939d6`.
+blob `e939da9e1e638bed20de8ff7bdbcd166262dd0b4`.
 HO26--HO28 and HO34--HO35 already give the Dirichlet/spectral
 smoothing and graphical finite-propagation mechanisms used in
 Section 7. Those mechanisms are credited to that parallel account;
@@ -662,7 +662,7 @@ blob `87d568e55d4ed76645ca316cad24df68d1ce6e95`, GT15--GT22
 and Section 9, identifies a stronger source metric and explains why
 small information densities do not pay macroscopic response.
 [Session 1's retained-response-16.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-16.md),
-blob `4ee8d0e54e18ae26c249985b25f3d15872685aac`, KC16--KC20,
+blob `42d61ba6fae14e08264adbb52c4b447270f70a05`, KC16--KC20,
 keeps an unpaid shared-output posterior normalizer after its
 squared-correlation current-cycle bound. None supplies the missing
 strong-predictor-law estimate in (SH18), nor converts those current

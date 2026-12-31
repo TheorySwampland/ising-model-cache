@@ -2538,7 +2538,7 @@ CDF 和真实磁场参考下的单路径 log-Wasserstein 比较。
 采用的原稿均在固定版本阅读：首批仓库基线
 `9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`，第二批基线
 `56d8b6748f6528c962bb6f63b45124b61c485f04`；Phase 1 仓库
-`ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`。
+`TheorySwampland/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`。
 第二批期间远端新增的并行单元内容保留；采用 session-10 相邻场删除
 证书时固定读取 `bd2d5fc05459b567c170fc01b952ba95698f5e70` 并明确归属。
 第三批起点固定为 `39a4810d2c907ef780a912477bb43278d53adcad`；

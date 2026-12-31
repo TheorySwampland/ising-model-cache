@@ -659,7 +659,7 @@ sections of two concurrent notes at the stated frozen main:
   exact entropy scale and full covariance control.
 * Session 1,
   [retained-response-17.md](https://github.com/TheorySwampland/ising-model-cache/blob/c2dee357a8aec69ab20467a588e44bd14622b964/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/retained-response-17.md),
-  blob `c7b491588e5f2406ada1c680a68c3504d8388031`, NR29--NR31
+  blob `de7873878e1cac7809ecbeebacf590ca089e3f91`, NR29--NR31
   and Section 8. Its paid articulation-class example allows a
   collective growing covariance mode, but its star degree grows
   and its couplings vary. That note explicitly excludes an inference

@@ -398,7 +398,7 @@ or the full conformal-limit proposition.
 
 * Session 8,
   [six-neighbor-projection.md](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/six-neighbor-projection.md),
-  blob c255f0d752867ccc456dc7a4f3bd4dcdbd72dc7e.
+  blob 709a0c6e28ea048c47bfa0b23424dc06597bbb6e.
   SN17--SN18 are the actual distinct-cluster product theorem.
   SN24--SN27 prove its earlier application to the specified
   six-neighbor record. The new steps here are the
@@ -414,9 +414,9 @@ or the full conformal-limit proposition.
   is explicitly credited to them.
 * Session 7,
   [susceptibility-adaptive-window.md](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/susceptibility-adaptive-window.md),
-  blob 08cb07d1388430b3a9c05c7d899d1bcb28107c97, SW7--SW8;
+  blob b708584cc27d2f8bd1b2879a1992127b1996d08c, SW7--SW8;
   [quartic-boundary-capture.md](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md),
-  blob a8e149ebb2f755967b6f66a17b592396b695ddf9, QB14--QB16.
+  blob d84a0e693eba695f0e10e257ce25fd6b64b941cf, QB14--QB16.
   These give the uniform sign/physical comparison and
   actual-critical spatial bounds used in QC6.
 * Session 8's

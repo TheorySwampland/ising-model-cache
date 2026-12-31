@@ -720,7 +720,7 @@ mean has been inferred.
   These proofs and their actual-law scopes were read.
 * Session 8,
   [full-mean-color-projection.md](../../critical-3d-ising-conformal-limit-phase-2-session-8/work/full-mean-color-projection.md),
-  blob 4ef80a1b987b6fba996d49a4f471bb0471f43abd:
+  blob bfb21039eae7f451155b1666e026250647bfd5fd:
   FC1--FC23 and FC33--FC47 identify the complete first-color
   representatives, conditional-noise budget, scalar determinant
   and full-field/moment envelopes. Those replacements are
@@ -742,7 +742,7 @@ mean has been inferred.
   spectral comparison needed here directly. No continuum
   covariance or critical exponent is imported.
 * The concurrent session-8 conditional-amplitude-mark-matching.md,
-  blob ecf201731dfe01c75567cc492c08fe31fb222221 at the revision
+  blob e6a762dc67c686e03451cb6e836a8e4fc52b9310 at the revision
   pinned in Section 8, was read in full. CM7, CM19--CM23,
   CM25--CM36 and CM38--CM41 supply exactly the admissible-profile
   smoothing estimate, constraints on attainable empirical laws,

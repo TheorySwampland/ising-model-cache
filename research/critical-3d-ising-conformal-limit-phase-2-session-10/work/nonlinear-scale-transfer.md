@@ -846,12 +846,12 @@ facts.
   `heatbath-observable-quotient.md`, HO11/HO15 and HO18--HO19, at
   `0576d407b26890734014f58d8faff8e5e15fffc7`.
 - **[IP]** Session 3, [independent-pin-flow.md][IP], read in full at
-  this batch's baseline; blob `8aef2fcadb512e99c5bfddc6fa7a88bc93ccacc0`.
+  this batch's baseline; blob `1ac35a48147c7812aaca9a8fa3a85d395f45f9f1`.
   Adopted definitions IP10--IP11/IP33, the all-background bound IP24,
   and the finite-source regression argument IP14--IP15. The new
   tensorization and finite-prefix upper bound are NG38--NG40.
 - **[MT]** Session 3, [marked-response-transfer.md][MT], read in full;
-  blob `1da7fcde2ec3ce0da3d8707c62f129e502819abd`. MT20--MT29 retain
+  blob `fa3d343acf14f1f329521a775c3588d3a84f74b0`. MT20--MT29 retain
   the original normalization and pay an actual free-domain change
   by its variance loss. Its pair-marked source-mask theorem is not
   being silently applied to interaction deletion.
@@ -861,7 +861,7 @@ facts.
   marginal; NG40 concerns the different ordinary iid experiment of
   IP33--IP35.
 - **[FT]** Session 1, [overlap-source-16.md][FT], blob
-  `5911b46f53d800360b8f66a1a2c563af916968e1`. The forest comparison
+  `4ec66ee846a752334cffc53f342bdef29891d890`. The forest comparison
   FT20--FT26 and its scope were read to distinguish them from the new
   original-lattice pruning estimate. Its exact overlap kernel is not
   assumed for block trees with internal cycles or for general cubic

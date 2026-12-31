@@ -494,7 +494,7 @@ and signed integral are distinct unproved targets.
   improvement is unnecessary for this implication.
 * Session 2,
   [pressure-dilation.md](../../critical-3d-ising-conformal-limit-phase-2-session-2/work/pressure-dilation.md),
-  blob bc76f3acf0a65e1aeb5bafbab5239ff8e503b251,
+  blob 4ea02995be0efde6539bbda4c3bd42e4316f4b3a,
   PD7--PD13: V3 implies scalar regular variation by
   exact dilation and two independent ratios.
   Its separate angular-covariance claims are not inputs.

@@ -548,12 +548,12 @@ because \(Q_R\) has a positive floor.
 
 * Session 1,
   [non-gaussian-01.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/non-gaussian-01.md),
-  DG4--DG8, blob 861e8cf8961381178d3d96739c79d89e6382eeb6:
+  DG4--DG8, blob 4516d3db6b482fa7a766acc033466b11239ec33a:
   exact replica-domain weight and FKG of the actual zero-field
   overlap. These are inherited inputs.
 * Session 1,
   [overlap-signal-13.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-signal-13.md),
-  SG29, blob 3ddf35bd249aa889ec14c2fc459b53f6996a0915, and
+  SG29, blob f032a2e245f0e2af05f48352b25a4101090d0f2c, and
   [signal-collapse-13.md](../../critical-3d-ising-conformal-limit-phase-2-session-1/work/signal-collapse-13.md),
   SC3--SC8, blob 04d1d49dda92abdc96167e57f76ca23d3dbd62b1:
   optimized signal geometry and the exact slow-bubble criterion.
@@ -565,7 +565,7 @@ because \(Q_R\) has a positive floor.
   RM6, blob 88b4451700687dc760121d75b32420b3dc9a0218:
   the original sliding infrared estimate.
 * [magnetic-thermal-modulus.md](magnetic-thermal-modulus.md),
-  MT7, blob ff376d731054ad034de8ad012259d304a9cb21e4:
+  MT7, blob 21aa1eba2c2da42079e36b43a841fa7618c1fd07:
   the standard bounded-oscillation consequence of association,
   here applied to the overlap law.
 * Aizenman--Duminil-Copin,

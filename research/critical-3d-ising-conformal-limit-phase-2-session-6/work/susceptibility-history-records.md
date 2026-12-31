@@ -494,13 +494,13 @@ conformal covariance remain open.
   the original spatial monotonicity and sliding infrared
   estimate. No four-dimensional Gaussian conclusion is used.
 * Session 3, [native-entrance.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/native-entrance.md),
-  NE24--NE25, blob 007cb6a468b2c424e45f52544413cd1eda81a83a:
+  NE24--NE25, blob dac635b94fe170d80cf2dfa561652096a2d9c5e6:
   the already established \(n^{4/3}\) lower bound and its
   Phase-1 attribution. Its native-current entrance claims
   are not inputs to the present argument.
   Session 3's
   [independent-pin-flow.md](../../critical-3d-ising-conformal-limit-phase-2-session-3/work/independent-pin-flow.md),
-  IP33--IP45, blob 8aef2fcadb512e99c5bfddc6fa7a88bc93ccacc0,
+  IP33--IP45, blob 1ac35a48147c7812aaca9a8fa3a85d395f45f9f1,
   supplies the complete original iid nonlinear budget and
   its finite-prefix estimate used in Section 4.2. Only the
   comparison of this prefix with \(\chi_R\) on the new good

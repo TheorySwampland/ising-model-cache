@@ -632,7 +632,7 @@ concurrent results. Their relevant proof scopes were read for
 integration; they are not initial dependencies of this note.
 
 * [quartic-boundary-capture.md](../../critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md),
-  blob `a8e149ebb2f755967b6f66a17b592396b695ddf9`, QB3--QB5 and
+  blob `d84a0e693eba695f0e10e257ce25fd6b64b941cf`, QB3--QB5 and
   QB23: for nonnegative sources supported in Lambda_N, the actual
   homogeneous critical quartic variance captured in a fresh free
   box D_L has relative deficit at most A N/(L-N), uniformly for

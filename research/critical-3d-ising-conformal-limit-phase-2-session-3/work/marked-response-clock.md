@@ -334,7 +334,7 @@ The new argument is the uncontracted positive triangle and the endpoint-preservi
 
 The finite FKG/GHS scope was checked against Lebowitz, *GHS and other Inequalities*, Commun. Math. Phys. 35 (1974), 87--92, especially (1.6), (1.8), and the nonnegative-field theorem on pp. 88--89; those PDF pages were inspected. EC3--EC7 are derived above and also cover repeated labels by binary conditioning and the hard-field limit.
 
-[PFp], original blob f9afe65440cb4281b5ef9127ca8c09f920bf7860 in d1222649, supplies the scalar characteristic budgets PFp17--PFp18. The source exhaustion, regression bound, and magnetic tails come from [IP], [CR], and [PE]. The scalar positive triangle overlaps with session 6 OA11; the new claim here is its entrywise pair version, not a new scalar theorem. [WP] was inspected through its statement and finite convention to retain its distinct full-record and fixed-window scope; none of its new estimates is used.
+[PFp], original blob 91b559359346df9943525cf901ff10b38a65d5b2 in d1222649, supplies the scalar characteristic budgets PFp17--PFp18. The source exhaustion, regression bound, and magnetic tails come from [IP], [CR], and [PE]. The scalar positive triangle overlaps with session 6 OA11; the new claim here is its entrywise pair version, not a new scalar theorem. [WP] was inspected through its statement and finite convention to retain its distinct full-record and fixed-window scope; none of its new estimates is used.
 
 [PFp]: pin-formation-profile.md
 [QM]: quenched-marked-clock.md

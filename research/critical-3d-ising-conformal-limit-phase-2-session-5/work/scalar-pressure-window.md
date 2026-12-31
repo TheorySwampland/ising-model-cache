@@ -1,7 +1,7 @@
 # Sparse scalar decimation: pressure, entropy, and a singular critical window
 
 Research note for Phase 2, session 5. Date: 2026-10-28 (America/Los_Angeles).
-Input snapshot: `ACACIA0047/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
+Input snapshot: `TheorySwampland/ising-model-cache@9ff75065a4fdef1b6a5d4e6a06dd53a5982c41e5`.
 The root `AGENTS.md` and the complete session-5 `ENTRY.md` were read; other units were read only.
 
 This is forward exploration, with complete elementary derivations below. It is not an independent audit or a claim of literature novelty. The exact scalar local orbit was already established in session 2, so this note does not claim it again. Its contribution is to locate the singularity of that orbit: the actual scalar laws become locally independent, with vanishing relative entropy per retained spin and uniformly vanishing pressure error at fixed coarse field, while retaining the entire leading singular magnetic pressure in a shrinking field window.

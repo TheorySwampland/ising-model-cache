@@ -644,7 +644,7 @@ The source ledger is:
   full-count and repeated-visit conventions. Their combination with
   the cross-domain agreement ratio is the new use here.
 - [PF][PF], read in full at the present baseline, blob
-  `0aef095dc8ff875ab2e77bc10085250ece094987`: PF4--PF10 supplies the
+  `e4cc88e220bd4faa137c842103d86ca600da5b48`: PF4--PF10 supplies the
   exact hard-pin current identity and its positive interception/
   complement split. Its previous absolute approximation is not used
   as a relative error estimate.

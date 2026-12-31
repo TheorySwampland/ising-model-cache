@@ -711,7 +711,7 @@ baseline. They guide what is and is not gained by the interface
 formula.
 
 - **[CD], current-deletion-flow.md**, blob
-  `0ae5a0a09841b5935e54526a91f59498410af8b6`, CD26--CD38: after
+  `d4dca2eff0ff4f8101839f0f263c64ea4a1601e6`, CD26--CD38: after
   `N_R=ceil(W_R^2 eta_R)` genuine successive current-component
   deletions, the free-complement variance is small while the
   restricted source put back in the original law retains variance
@@ -723,7 +723,7 @@ formula.
   interface bonds. CI36--CI39 make no such compression either.
 
 - **[CB], native-collision-bridge.md**, blob
-  `84a54cddcdbe17bed5fad85e57677c14871147bd`, CB1--CB16: revealing
+  `8f0ed1762f7d44b05242a26998431e3f834d5fa6`, CB1--CB16: revealing
   the complete exterior odd-edge configuration of a cubic box
   produces area-order many actual interior odd sources, and the
   averaged inverse multi-point normalization costs exponentially
@@ -735,7 +735,7 @@ formula.
   background components cannot be discarded.
 
 - **[PC], pin-complement-scale.md**, blob
-  `b97ed9c8972cbc72b98e83f78a745e52eafdd878`, PC1, PC21--PC32:
+  `e3006b97045f7a602ea0feb881f74184e563c3cc`, PC1, PC21--PC32:
   the original independent pin path approximates the true
   complement interaction-pressure likelihood with explicitly paid
   error on horizons `T_R^3 M_R+T_R^2 mathfrak b_R ->0`. The source
@@ -746,7 +746,7 @@ formula.
   pin law or current law is silently substituted.
 
 - **[SY], pin-synergy-scale.md**, blob
-  `376d109eedcbc8479d034eca2ac64519590084f4`, SY20--SY39: the
+  `cf7c8037e59157ac6590d4fb42659bc9215953bf`, SY20--SY39: the
   positive-pin fourth driver has a paid nonnegative damping budget,
   but its positive and negative parts both occur in the proven
   growing iid prefix. This excludes a global one-sign pin

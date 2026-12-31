@@ -798,7 +798,7 @@ New-source scope checked at the starting main above:
   the strong interior marginal retained. It supplies only the
   reversed-conditioning calibration (SP35)--(SP36).
 * [Session 5, spatial-information-localization.md](../../critical-3d-ising-conformal-limit-phase-2-session-5/work/spatial-information-localization.md),
-  blob `4d6428bf6f42a3f80abec200d97ba471347ff973`, SI23--SI32:
+  blob `1bb15d7671e0d1a363b2e9c1063424636693c621`, SI23--SI32:
   Gaussian conditional information-to-score comparison. This does
   not supply the weighted covariance moments in (SP10).
 * [Session 5, gaussian-block-renormalization.md](../../critical-3d-ising-conformal-limit-phase-2-session-5/work/gaussian-block-renormalization.md),

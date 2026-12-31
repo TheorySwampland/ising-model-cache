@@ -607,18 +607,18 @@ conformal-limit claim.
   The surface and carrier refinements are derived above.
 - [Session 8 GOP][GOP], pinned to main
   `6a41cfee1244e2ca767db896370cc0484056e14f`,
-  blob `2a0cd8a8d852e5859b06fc4aa0be5629fd021f31`,
+  blob `e95158ebef622420695a0c1bc205c12804dcb875`,
   was read in full. GOP1--GOP7 is adopted only with its actual
   prior, fixed-source count moments and spatial-hole
   restrictions. The proof of ERC8 states the new support
   modification explicitly.
 - Session 8 TQ, same main, blob
-  `21eb7aa076bc42319d803cbeb8b9e6bf991c7ab5`, was read to avoid
+  `fef99b4a2b428df8201499adb37960fb0feef4d1`, was read to avoid
   duplicating the existing semigroup thermal-response quotient;
   it is not a premise of ERC2--ERC25.
 - Session 8 [TBS][TBS], read in full at the later immutable main
   `14498d1dd732da587d4f1fb170b9e32a9ef8da6e`, blob
-  `3130f368fe5a5cb1d53f14bb015aff2a16d72961`, is recorded only
+  `bd38b6c27d76ebff4410158f69785f9d98ddcf98`, is recorded only
   for the distinct joint block/time scope comparison above.
   Its proof is not independently audited or adopted as a new
   premise here.

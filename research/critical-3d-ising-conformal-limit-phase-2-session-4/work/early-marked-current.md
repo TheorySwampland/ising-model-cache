@@ -26,7 +26,7 @@ terminal-feedback interpretation proved below.
 
 Session 3 concurrently published [marked-pin-lift.md][ML48] at
 48c9ff93dc64f880e7aa12d64d5528021dff930c (blob
-c783ce932a5127c2b0561ad950a8408a801c7132). Its full hypotheses and
+dc567831f555bfdce9477d591ca6ff6ea7951f92). Its full hypotheses and
 proof were read. ML3--ML23 give the same pairwise residual identity,
 direct-hit-only thinning, full marked terminal-feedback restriction
 and fourth-deficit pair marginal as EM4--EM13 and EM43. ML24--ML27,

@@ -712,7 +712,7 @@ Only this new session-1 manuscript is written by this branch. Other units and fr
 
 This supplementary deduction has independent labels `NG1` onward. The Gaussian Binder growth below is an **existing frozen Phase 1 result**, not a seventh-batch result. The addition here is its transfer to the actual Poisson profiles and to every fixed nonzero nonnegative compact smooth profile, uniformly in fractional centers and along all real scales.
 
-All four adopted sources are read at `ACACIA0047/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`. The complete relevant proof portions, rather than navigation summaries, were read; no independent re-audit is added.
+All four adopted sources are read at `TheorySwampland/ising-model@ad44e35149b82033b1705c47aabe30227b469c73`. The complete relevant proof portions, rather than navigation summaries, were read; no independent re-audit is added.
 
 | Frozen source | Blob and adopted portion |
 |---|---|

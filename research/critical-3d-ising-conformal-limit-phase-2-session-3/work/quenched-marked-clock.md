@@ -313,7 +313,7 @@ The magnetic reference can still escape to increasing normalized times. Neither 
 
 - [EC], EC3--EC12 and EC24: the entrywise pin calculus, endpoint mass, and exact-pair annealed magnetic-clock transport. The finite uncontracted proof is supplied in that companion note.
 - [NF], NF3--NF4: the residual-current ellipse and Omega bound. NF7--NF16 proves the already-known q=1 clock concentration. The new partition trace keeps all nonnegative pair increments before summing their squares.
-- [PFp], PFp12 and PFp17--PFp18: the scalar positive magnetic-response balance and characteristic payment. Its original eleventh-batch blob is f9afe65440cb4281b5ef9127ca8c09f920bf7860. Recovery of its publication is recorded separately; recovery is not independent verification.
+- [PFp], PFp12 and PFp17--PFp18: the scalar positive magnetic-response balance and characteristic payment. Its original eleventh-batch blob is 91b559359346df9943525cf901ff10b38a65d5b2. Recovery of its publication is recorded separately; recovery is not independent verification.
 - [IP] and [PE]: the ordinary input convention, full-path regression payment, M_R W_R bound, and M_R^2/B_R->0. The exact total-pair telescope follows directly from their same binary-conditioning calculus.
 
 No numerical example was used to infer these asymptotic assertions. Product variance tensorization and the one-dimensional quantile identity are applied explicitly in QC9--QC12; the decisive new positivity is entrywise covariance loss under actual plus pins.

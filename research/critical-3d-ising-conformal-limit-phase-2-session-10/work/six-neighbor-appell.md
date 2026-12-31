@@ -969,7 +969,7 @@ rerun of the earlier cubic checker was made in this batch.
   preceding batch and is not re-proved or re-audited here.
 - **[FL]** Session 1,
   [interface-boundary-02.md at the current baseline](https://github.com/TheorySwampland/ising-model-cache/blob/15b515e7baef229dc48c925aa722bb5cb84227ca/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/interface-boundary-02.md),
-  FL9--FL10; source blob `b2830de439cb46cd63cc6053975308c5c79a0162`.
+  FL9--FL10; source blob `62fdbc97c6906d42d5e6ee10599ad7edb443b143`.
   The rational bound proves `4 tanh(beta_c)<1199/1200`.
 - **[CS]** This unit,
   [cubic-terminal-sign.md](cubic-terminal-sign.md), CS3 and its
